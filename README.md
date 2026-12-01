@@ -10,11 +10,11 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Scientific implementation in progress on local CPUs. Acquisition and conventional backprojection in development. 0 of 4 methods validated. Catalog processing follows reference validation.
 
-Snapshot at 2026-12-01 14:15:50 PST.
+Snapshot at 2026-12-01 14:16:57 PST.
 
 ```text
-AI cost (est.)       $22.99 used  |  ~$900 remaining  |  ~$923 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 53.7 min
+AI cost (est.)       $23.39 used  |  ~$900 remaining  |  ~$923 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 54.8 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0014 core-h total  |  1.0 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         202 MB peak  |  cap 500 GB
