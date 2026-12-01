@@ -5,3 +5,12 @@ __pycache__/
 /data/
 /results/
 /scratch/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.pub
+.ssh/
+.netrc

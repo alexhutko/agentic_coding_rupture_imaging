@@ -1,0 +1,49 @@
+1. High-level status
+RUPTURE IMAGING   2026-12-01 13:06:04 PST
+Planning complete. Scientific implementation is awaiting authorization.
+Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
+AI cost (est.)       $14.74 used  |  ~$900 remaining  |  ~$915 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 28.4 min
+AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
+Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         0 B peak  |  cap 200 GB
+Project disk         553 kB allocated  |  cap 500 GB
+Cap check            within current guidance
+
+2. Medium-level status
+Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
+Completed: Verified repository reporting, ten-minute publication workflow, concurrent RAM reservations and the Tillicum array templates using local fixtures.
+Next: After authorization, check data access and reproduce reference backprojection.
+Elapsed forecast: about 5–14 days from project start, subject to shared-host availability
+
+Methods, in development order
+  Backprojection — Planned. Check: Reproduce EarthScope stacks and the reference-event rupture and ARF.
+  MUSIC — Planned. Check: Compare subspace images with Palu and Tohoku reference outputs.
+  Compressive sensing — Planned. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
+  Multi-CMT — Planned. Check: Resolve the time and location of published 2012 Sumatra subevents using suitable Green’s functions.
+
+3. Detailed status
+Catalog and validation
+  Planning inventory: 401 events through 2026-12-01. Nine development cases leave 392 other attempts.
+  References: Sumatra (2004 and 2012), Wenchuan, Tohoku, Maule, Myanmar, Türkiye, Palu and Illapel.
+  Record event ID, stations, time windows, method settings, quality, outcome and output paths.
+  Log insufficient coverage and failed attempts. Keep each method's eligible-event denominator.
+
+Local resources
+  Host RAM at snapshot: 810.2 GB total, 708.5 GB available; 546.5 GB of additional headroom to 80%.
+  Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=200. GB is decimal.
+  Reserve memory for each command and its children. Current free RAM is shared by every job.
+  Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 cores at six concurrent jobs. Actual CPU time and peak RAM require benchmark runs.
+  Typical disk estimate: 265 GiB peak on one volume, 318 GiB with margin; the heavy case can exceed the cap.
+
+Compute and spending
+  Astra 6.2 Standard speed. Medium for routine work, High for methods and validation, targeted Xhigh for unresolved discrepancies.
+  CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
+  AI dollars use local Astra token records and estimated cache pricing. Elapsed AI excludes logged tool waits.
+  Local CPU-hours are kernel CPU time; peak busy CPUs are sampled. The peak RAM counter covers all instrumented workers.
+  Tillicum jobs have separate Slurm accounting and UW charges. No cluster usage is inferred from local counters.
+
+Evidence and handoff
+  metaprompt.txt contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
+  TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 13:10:00 PST.

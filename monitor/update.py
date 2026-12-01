@@ -14,12 +14,14 @@ from zoneinfo import ZoneInfo
 
 from limits import HERE, ROOT, REPO, read_caps, save_text
 from reports import publish
+from git_reports import publish_if_enabled
 from local_usage import sample
 
 HOME = Path.home()
 QUEUE = HERE / "schedule.json"
 LAST_REPORT = HERE / "last_report.json"
 PACIFIC = ZoneInfo("America/Los_Angeles")
+REPORT_INTERVAL = 10 * 60
 
 
 def timestamp(epoch):
@@ -149,7 +151,7 @@ def update_report(state, job, cap_result):
         warnings.extend(coverage)
     except (OSError, ValueError, sqlite3.Error, KeyError) as err:
         cost, used_hours = None, {}
-        warnings.append(f"AI accounting unavailable ({err})")
+        warnings.append(f"AI accounting unavailable ({type(err).__name__})")
     remain = state["remaining_api_usd"]
     plan = state["remaining_ai_hours_by_setting"]
     spend = f"${cost:,.2f} used" if cost is not None else "used amount unavailable"
@@ -163,14 +165,14 @@ def update_report(state, job, cap_result):
     except (OSError, ValueError, KeyError) as err:
         cpu_h = cores = ram = None
         cpu_text = ram_text = "unavailable"
-        warnings.append(f"local accounting unavailable ({err})")
+        warnings.append(f"local accounting unavailable ({type(err).__name__})")
     try:
         disk = int(subprocess.check_output(["du","-s","-B1","--",str(ROOT)],text=True).split()[0])
         disk_text = bytes_label(disk) + " allocated"
     except (OSError, subprocess.SubprocessError, ValueError) as err:
         disk = None
         disk_text = "unavailable"
-        warnings.append(f"disk accounting unavailable ({err})")
+        warnings.append(f"disk accounting unavailable ({type(err).__name__})")
 
     observed = {"AI_USD":cost, "AI_HOURS":sum(used_hours.values()) if cost is not None else None,
                 "CPU_HOURS":cpu_h, "CPUS":cores, "DISK_GB":disk / 1e9 if disk is not None else None,
@@ -213,11 +215,12 @@ def update_report(state, job, cap_result):
     lines += ["", "AI includes planning/setup; estimated time excludes logged tool waits.",
               "Local CPU/RAM cover seismic jobs and their workers. Disk is allocated space; GB is decimal.",
               "Host CPU/RAM ceiling: 80% including other users.",
-              ("Next regular report: " + timestamp(next_boundary(now, 1800))
+              ("Next regular report: " + timestamp(next_boundary(now, REPORT_INTERVAL))
                + "  |  cap changes checked every minute.") if job else "Scheduled updates are off."]
-    publish(state=state, lines=lines, summary_length=1+len(cols), limits=caps,
-            generated=timestamp(now), next_refresh=timestamp(next_boundary(now, 1800)) if job else "off")
+    documents = publish(state=state, lines=lines, summary_length=1+len(cols), limits=caps,
+            generated=timestamp(now), next_refresh=timestamp(next_boundary(now, REPORT_INTERVAL)) if job else "off")
     save_text(LAST_REPORT,json.dumps({"time":now,"digest":digest}) + "\n")
+    publish_if_enabled(documents)
 
 
 def schedule_next():
@@ -272,7 +275,7 @@ def main():
         caps = read_caps()
         prior = json.loads(LAST_REPORT.read_text()) if LAST_REPORT.is_file() else {}
         if (action != "tick" or not job or caps[0] != prior.get("digest")
-                or time.time() >= next_boundary(prior.get("time", 0), 1800)):
+                or time.time() >= next_boundary(prior.get("time", 0), REPORT_INTERVAL)):
             update_report(state, job, caps)
 
 

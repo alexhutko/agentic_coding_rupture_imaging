@@ -40,7 +40,7 @@ def read_caps(path=None):
                 raise ValueError("expected a regular file")
             raw = f.read(8193)
     except (OSError, ValueError) as err:
-        return "unreadable", {}, str(err)
+        return "unreadable", {}, f"cannot read limits ({type(err).__name__})"
     digest = hashlib.sha256(raw).hexdigest()
     limits, seen = {}, set()
     try:

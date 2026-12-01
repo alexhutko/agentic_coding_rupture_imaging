@@ -98,7 +98,7 @@ def reserved_ram(group):
 
 def launch(command, reservation):
     # Serialize inspection with scope creation so two launches cannot both
-    # spend the same headroom before Slurm-like job reservations become visible.
+    # reserve the same available RAM before either scope becomes visible.
     with (HERE / "admission.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         _, caps, error = read_caps()
@@ -119,7 +119,8 @@ def launch(command, reservation):
                                   "--unit=" + scope, f"--property=MemoryMax={requested}", "--", *command])
         while child.poll() is None:
             try:
-                if (CGROUP / scope / "memory.max").read_text().strip() == str(requested):
+                installed = (CGROUP / scope / "memory.max").read_text().strip()
+                if installed != "max" and int(installed) <= requested:
                     break
             except FileNotFoundError:
                 pass

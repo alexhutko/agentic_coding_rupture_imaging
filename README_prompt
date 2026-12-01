@@ -1,0 +1,43 @@
+RUPTURE IMAGING — HANDOFF PROMPT
+Snapshot: 2026-12-01 13:06:04 PST
+
+Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
+Planning complete. Scientific implementation is awaiting authorization.
+Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
+AI cost (est.)       $14.74 used  |  ~$900 remaining  |  ~$915 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 28.4 min
+AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
+Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         0 B peak  |  cap 200 GB
+Project disk         553 kB allocated  |  cap 500 GB
+Cap check            within current guidance
+
+Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
+metaprompt.txt first. Check live status against this timestamp. Continue from verified outputs.
+Last milestone: Verified repository reporting, ten-minute publication workflow, concurrent RAM reservations and the Tillicum array templates using local fixtures.
+Next milestone: After authorization, check data access and reproduce reference backprojection.
+Scientific work authorization: Planning and repository operations only. Wait for the user's go-ahead before scientific implementation.
+Tillicum status: CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
+
+After scientific work is authorized, verify local read/write access and a small EarthScope download.
+Cache serialized bulk waveform requests; reuse compatible stations, metadata and preprocessing.
+Develop in this order and compare to the source papers before expanding to the catalog:
+  Backprojection — Planned. Check: Reproduce EarthScope stacks and the reference-event rupture and ARF.
+  MUSIC — Planned. Check: Compare subspace images with Palu and Tohoku reference outputs.
+  Compressive sensing — Planned. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
+  Multi-CMT — Planned. Check: Resolve the time and location of published 2012 Sumatra subevents using suitable Green’s functions.
+
+Benchmark 1 vs 4 CPUs on a few references only. Include linear and default square-root stacks,
+array response functions, record sections, shared-scale maps, rupture-speed plots and final animations.
+Retain diagnostics, quality flags and a reason for each failed attempt. Package code, docs, figures,
+movies and the result index as specified in metaprompt.txt. Keep scientific Python readable for a Fortran-trained seismologist.
+
+Live resource rules: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=200. Reserve aggregate job RAM, including children and concurrent
+arrays. Keep 20% of host RAM and CPU available after accounting for other users. Consult AGENTS.md
+and TILLICUM.md for local admission and Slurm array limits. Ask before exceeding the AI budget.
+Astra 6.2 Standard speed. Medium for routine work, High for methods and validation, targeted Xhigh for unresolved discrepancies.
+Estimated remaining calendar time: about 5–14 days from project start, subject to shared-host availability
+
+Write work to this repository. Update the milestone state and evidence paths as you go.
+Use STATUS_detailed.txt for the current engineering and science inventory and the workbook for assumptions.
+This prompt refreshes every ten minutes without model calls. GitHub shows the most recently pushed snapshot.

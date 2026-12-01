@@ -70,10 +70,12 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
         state["reasoning_plan"], "Estimated remaining calendar time: " + state["remaining_elapsed"],
         "", "Write work to this repository. Update the milestone state and evidence paths as you go.",
         "Use STATUS_detailed.txt for the current engineering and science inventory and the workbook for assumptions.",
-        "This prompt refreshes locally without model calls. A GitHub copy shows the time of its last published snapshot.",
+        "This prompt refreshes every ten minutes without model calls. GitHub shows the most recently pushed snapshot.",
     ]
+    documents = {}
     for name, content in (("STATUS.txt", lines), ("STATUS_detailed.txt", detailed), ("README_prompt", handoff)):
-        save_text(REPO / name, "\n".join(content) + "\n", mode=0o644)
+        documents[name] = "\n".join(content) + "\n"
+        save_text(REPO / name, documents[name], mode=0o644)
 
     readme = REPO / "README.md"
     original = readme.read_text()
@@ -84,4 +86,6 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
         block = [start, "", "## Current status", "", state["phase"] + " " + state["progress"],
                  "", "Snapshot at " + generated + ".", "", "```text", *summary, "```", "",
                  "Next milestone: " + state["next_milestone"], "", stop]
-        save_text(readme, before + "\n".join(block) + after, mode=0o644)
+        documents["README.md"] = before + "\n".join(block) + after
+        save_text(readme, documents["README.md"], mode=0o644)
+    return documents
