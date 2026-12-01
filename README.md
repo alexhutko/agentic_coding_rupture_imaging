@@ -8,21 +8,21 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Scientific implementation in progress on local CPUs. Backprojection, MUSIC and sparse imaging produced Palu and Tohoku products. All three passed an off-origin injection test. Published-reference comparisons and additional events are underway.
+Scientific implementation in progress on local CPUs. Three short-period methods have reference-event products. The first long-period Palu fit has weak held-out prediction. Japanese-array tests support main-burst timing and flag unstable fine locations.
 
-Snapshot at 2026-12-01 14:40:00 PST.
+Snapshot at 2026-12-01 14:47:06 PST.
 
 ```text
-AI cost (est.)       $31.07 used  |  ~$900 remaining  |  ~$931 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.3 h
+AI cost (est.)       $33.62 used  |  ~$900 remaining  |  ~$934 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.4 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0947 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         744 MB peak  |  cap 500 GB
-Project disk         511 MB allocated  |  cap 500 GB
+Local CPU            0.2014 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         956 MB peak  |  cap 500 GB
+Project disk         606 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 
-Next milestone: Compare measured burst trajectories to published references, validate subspace/sparse imaging, and stage the remaining reference waveforms.
+Next milestone: Test multi-CMT against published Sumatra sources, check sparse recovery and independent-array agreement, and continue the remaining reference attempts.
 
 <!-- status:end -->
 
