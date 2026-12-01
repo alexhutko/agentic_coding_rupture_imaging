@@ -2,13 +2,12 @@
 
 This is the decision register for the M7+ rupture-imaging project. Section 4 of the detailed status records the current work and the evidence behind each checkpoint. The choices below distinguish decisions already made from questions that could change the project. [Live detailed status](STATUS_detailed.txt) · [Print copy of this register](pdf/DECISIONS.pdf)
 
-**Open now.** The only immediate operator choice concerns earlier Git history. Reference-event processing can continue while that choice is open. The spending and computing decisions below arise only if their stated triggers occur.
+The spending and computing decisions below apply when their stated triggers occur. The operator’s publication decision for the original prompt is recorded under the settled instructions.
 
 ## Decisions that need an explicit instruction
 
 | Decision | Current action | What your answer would change |
 |---|---|---|
-| Public Git history | The current GitHub tree publishes the cleaned Markdown specification. The original text and its PDF were published before the local-only instruction and remain accessible in older commits. The local checkout retains both originals. | Keep existing history, or authorize a coordinated history rewrite and updates to existing clones. Scientific work can continue either way. |
 | AI budget | Follow the current cap file. If estimated total spending will exceed it, stop and give options with remaining dollars and time. | At that point you can increase the budget, prioritize M7.5+ cases, reduce sensitivity experiments or narrow the products. |
 | Tillicum and GPUs | Run locally on CPUs. Use the 1- and 4-CPU measurements to set concurrency. | A paid cluster or GPU run requires authorization. Include queue time and full-event timings when deciding whether to switch. |
 
@@ -40,6 +39,8 @@ This is the decision register for the M7+ rupture-imaging project. Section 4 of 
 The initial 2012 Indian Ocean fit found a centroid at 32 s but did not recover the published 106 s secondary source. Holding the published positions and times fixed at 30 km changed independent prediction by +1.2 percentage points in the surface-wave window and −0.4 points in the W-phase window when adding the second source. The current decision is to record the failed secondary-source check and test sensitivity to period band, coverage and search resolution. An operator choice becomes relevant if the discrepancy persists and reproducing that feature would require a substantially more expensive method. Catalog tables should keep reference agreement, withheld prediction and successful execution as separate fields. [Observed example and publication](guides/multi-cmt.md#2012-indian-ocean-validation-in-progress)
 
 ## Instructions already settled
+
+On December 1, 2026, the operator authorized removal of the verbatim prompt and its PDF from GitHub history. A fresh clone of the rewritten branch contained neither original in any commit. The local originals matched their pre-rewrite checksums, and the cleaned Markdown and its print copy remained intact. At verification, GitHub still served the originals via their old commit URLs. GitHub controls retention of those unreferenced objects. Use a fresh clone when synchronizing another checkout to avoid reintroducing the old history. [GitHub’s guidance on history rewrites and retained copies](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
 
 - The limits in USAGE_CAP.txt apply across the whole project. Account for other users and retain at least 20% CPU and RAM headroom on each host.
 - Send data requests serially from the staging host. Pause 0.05 s before every request including metadata, controls, redirects and retries. Use at most 200 selection rows per bulk waveform or metadata request.
