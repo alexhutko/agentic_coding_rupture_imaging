@@ -5,7 +5,7 @@ from scipy.ndimage import gaussian_filter1d
 from threadpoolctl import threadpool_limits
 
 from .geometry import SPHERE,dimensions
-from .greens import BASIS_NM,DT,library,synthesize
+from .greens import BASIS_NM,DT,geocentric_latitude,library,synthesize
 
 DEPTHS=np.array([5,10,20,35,60,100,150,250,400,550,700])
 TENSORS=np.eye(6)   # Mrr, Mtt, Mpp, Mrt, Mrp, Mtp; each coefficient is in units of 1e20 N m.
@@ -20,7 +20,8 @@ def source_point(event,east,north):
 
 def basis_functions(event,obs,east,north,depth,width):
     lat,lon=source_point(event,east,north)
-    az,baz,metres=SPHERE.inv(np.full(len(obs['lat']),lon),np.full(len(obs['lat']),lat),obs['lon'],obs['lat'])
+    az,baz,metres=SPHERE.inv(np.full(len(obs['lat']),lon),np.full(len(obs['lat']),geocentric_latitude(lat)),
+                             obs['lon'],geocentric_latitude(obs['lat']))
     dist=metres/111194.9266
     t=obs['time'][::int(STEP/DT)]
     output=np.zeros((len(az),3,len(t),6),np.float32)
@@ -144,12 +145,19 @@ def inversion(event,obs,cpus=1,max_sources=3,depth=None,full_tensor=False):
     if te<tr-.25:quality.append("training and held-out fits differ substantially")
     if rank<len(coef) or condition>100:quality.append("some tensor combinations are weakly constrained")
     total=sum(s['scalar_moment_Nm'] for s in sources)
+    net_moment=scalar_moment(x.sum(axis=0))
+    cancellation=net_moment/max(total,1.e-30)
+    if cancellation<.65:
+        quality.append("subevent tensors partly cancel; summed scalar moments are sensitive to source splitting")
+    if len(sources)>1 and np.min(np.diff(sorted(s['time_s'] for s in sources)))<max(STEP,width):
+        quality.append("overlapping centroid times do not resolve sequential rupture")
     return dict(sources=sources,history=history,quality_flags=quality,variance_reduction_train=tr,
+                summed_scalar_moment_Nm=total,net_tensor_scalar_moment_Nm=net_moment,net_to_summed_moment_ratio=cancellation,
                 variance_reduction_heldout=te,variance_reduction_selection=selection_vr,
                 tensor_constraint='full' if full_tensor else 'zero trace',selection_ids=list(obs['ids'][selection]),
                 heldout_ids=list(obs["ids"][withheld]),
                 tensor_order="rr,tt,pp,rt,rp,tp (up,south,east)",magnitude_from_sum_moments=float((2/3)*(np.log10(total)-9.1)),
-                depth_km=depth,band_period_s=[80,250],model="ak135f_5s",stations=len(obs["ids"])),dict(
+                depth_km=depth,band_period_s=[80,250],model="ak135f_5s",synthetic_latitudes="geocentric WGS84",stations=len(obs["ids"])),dict(
                     time=time,observed=measured,predicted=predicted,holdout=withheld,ids=obs['ids'],
                     lat=obs['lat'],lon=obs['lon'],windows=win,selection=selection,profile=np.array(profile))
 

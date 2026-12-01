@@ -173,4 +173,9 @@ def run(method,args):
 
 
 def main(method):
-    run(method,parser(method).parse_args())
+    try:
+        run(method,parser(method).parse_args())
+    except MissingStage as exc:
+        import sys
+        print(str(exc),file=sys.stderr)
+        raise SystemExit(75) from None

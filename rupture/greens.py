@@ -16,6 +16,12 @@ BASIS_NM=1.e20
 CHANNELS=("ZSS","ZDS","ZDD","ZEP","RSS","RDS","RDD","REP","TSS","TDS")
 
 
+def geocentric_latitude(geodetic):
+    """Earth coordinates for the spherical Instaseis database, using WGS84 flattening."""
+    rad=np.radians(geodetic)
+    return np.degrees(np.arctan2((1-1/298.257223563)**2*np.sin(rad),np.cos(rad)))
+
+
 def tensor_weights(azimuth,mt):
     """Weights follow Instaseis get_greens_function's north-pole source and southward ray."""
     rr,tt,pp,rt,rp,tp=mt

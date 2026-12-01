@@ -4,9 +4,13 @@ import argparse
 import os
 from pathlib import Path
 import sys
+import json
+import subprocess
+from time import monotonic
 
-from rupture.transport import MissingStage,save_json
-from rupture.workflow import parser as method_parser,run
+from rupture.transport import save_json
+
+SCRIPTS={"bp":"run_BP.py","music":"run_MUSIC.py","cs":"run_CS.py","cmt":"run_CMT.py"}
 
 
 def main():
@@ -23,18 +27,21 @@ def main():
     os.environ['RUPTURE_DATA']=str(args.cache.resolve())
     os.environ['RUPTURE_OFFLINE']='1'
     output=args.output.resolve();output.mkdir(parents=True,exist_ok=True)
-    attempts={}
+    ledger=output/'attempts.json'
+    attempts=json.loads(ledger.read_text()) if ledger.is_file() else {}
     for method in args.methods:
         dest=output/method
-        options=method_parser(method).parse_args([args.event,'--cpus',str(args.cpus),'--output',str(dest)])
-        try:
-            run(method,options)
+        command=[sys.executable,str(Path(__file__).resolve().parent/SCRIPTS[method]),args.event,
+                 '--cpus',str(args.cpus),'--output',str(dest)]
+        tic=monotonic()
+        result=subprocess.run(command)
+        if result.returncode==0:
             attempts[method]=dict(status='finished',result=f'{method}/summary.json')
-        except MissingStage as exc:
-            attempts[method]=dict(status='needs staging',reason=str(exc))
-        except (ValueError,RuntimeError) as exc:
-            attempts[method]=dict(status='requires review',reason=str(exc))
-        save_json(output/'attempts.json',attempts)
+        else:
+            status='needs staging' if result.returncode==75 else 'requires review'
+            attempts[method]=dict(status=status,exit_code=result.returncode)
+        attempts[method]['process_elapsed_s']=round(monotonic()-tic,3)
+        save_json(ledger,attempts)
     if any(row['status']=='needs staging' for row in attempts.values()):return 75
     if any(row['status']!='finished' for row in attempts.values()):return 1
     return 0

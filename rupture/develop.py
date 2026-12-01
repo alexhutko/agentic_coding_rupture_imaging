@@ -10,15 +10,15 @@ from .catalog import events,REPO
 from .transport import data_root,save_json
 
 
-def run_references(names,methods,cpus):
+def run_references(names,methods,cpus,force=False):
     root=data_root().parent/"results"
     for name in names:
         e=next(row for row in events() if name in (row["reference"],row["id"],*row.get("aliases","").split("|")))
         for method in methods:
-            extra=["--array","JP"] if "us6000f02w" in (e["id"],*e.get("aliases","").split("|")) else []
+            extra=["--array","JP"] if method!="cmt" and "us6000f02w" in (e["id"],*e.get("aliases","").split("|")) else []
             expected="JP" if extra else None
             location=root/("development" if e["reference"] else "catalog")/e["id"]
-            if any((existing.parent/"rupture.mp4").exists() and (expected is None or existing.parent.parent.name==expected)
+            if not force and any((existing.parent/"rupture.mp4").exists() and (expected is None or existing.parent.parent.name==expected)
                    for existing in location.glob(f"*/{method}/summary.json")):
                 continue
             scripts={"bp":"run_BP.py","music":"run_MUSIC.py","cs":"run_CS.py","cmt":"run_CMT.py"}
@@ -38,4 +38,5 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('names',nargs='+')
     p.add_argument('--methods',nargs='+',default=['bp','music','cs'])
     p.add_argument('--cpus',type=int,default=4)
-    a=p.parse_args();run_references(a.names,a.methods,a.cpus)
+    p.add_argument('--force',action='store_true',help='repeat previously completed reference fits')
+    a=p.parse_args();run_references(a.names,a.methods,a.cpus,a.force)
