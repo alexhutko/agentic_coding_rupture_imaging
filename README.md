@@ -2,27 +2,27 @@
 
 This project compares four ways of imaging a large earthquake as its rupture unfolds. The goal is to validate each method against published cases and then attempt the global M7.0+ catalog since 2000, reporting the outcome for every event.
 
-**This work was done by AI using only publicly available data and references.** The guides currently use original synthetic teaching figures. Validation on observed earthquakes and catalog processing await authorization.
+**This work was done by AI using only publicly available data and references.** The guides currently use original synthetic teaching figures. CPU development is underway. Observed-event validation precedes catalog processing.
 
 <!-- status:start -->
 
 ## Current status
 
-Planning complete. Scientific implementation is awaiting authorization. Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
+Scientific implementation in progress on local CPUs. Acquisition and conventional backprojection in development. 0 of 4 methods validated. Catalog processing follows reference validation.
 
-Snapshot at 2026-12-01 14:10:00 PST.
+Snapshot at 2026-12-01 14:15:50 PST.
 
 ```text
-AI cost (est.)       $22.27 used  |  ~$900 remaining  |  ~$922 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 50.3 min
+AI cost (est.)       $22.99 used  |  ~$900 remaining  |  ~$923 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 53.7 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         647 kB peak  |  cap 500 GB
-Project disk         247 MB allocated  |  cap 500 GB
+Local CPU            0.0014 core-h total  |  1.0 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         202 MB peak  |  cap 500 GB
+Project disk         335 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 
-Next milestone: After authorization, build federated acquisition and validate backprojection and station-count sensitivity on reference events.
+Next milestone: Verify paced bulk acquisition and image the first reference event with linear and square-root backprojection and its array response.
 
 <!-- status:end -->
 
@@ -53,8 +53,7 @@ The values in USAGE_CAP.txt are ceilings for the **entire project**, shared acro
 | Resource guidance | [Text](USAGE_CAP.txt) | [PDF](pdf/USAGE_CAP.pdf) |
 | Running on Tillicum | [Slurm guide](TILLICUM.md) | [PDF](pdf/TILLICUM.pdf) |
 | Operating instructions | [Markdown](AGENTS.md) | [PDF](pdf/AGENTS.pdf) |
-| Current specification | [Text](metaprompt.txt) | [PDF](pdf/metaprompt.pdf) |
-| Original prompt, verbatim | [Text](metaprompt_original.txt) | [PDF](pdf/metaprompt_original.pdf) |
+| Current specification | [Markdown](metaprompt.md) | [PDF](pdf/metaprompt.pdf) |
 | Project overview | [README](README.md) | [PDF](pdf/README.pdf) |
 
 The local reporter refreshes the two status files, the handoff, the overview and their PDFs every ten minutes without an AI call. Cap edits are checked every minute. The live reports show parsed limits. The cap file and its own PDF are published after review. The [estimate workbook](rupture-imaging-estimate.xlsx) contains cost scenarios and disk assumptions. Keep waveforms, private configuration and runtime state outside the public repository.
