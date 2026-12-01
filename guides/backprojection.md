@@ -29,6 +29,14 @@ Check transfer to Japan on the 2021 Mw8.2 Chignik, Alaska, earthquake as a held-
 
 **Reading the figure.** In the clean illustration, a narrow point-source response supports following three separated radiation bursts. In the low-trust example a competing lobe approaches the main peak. A track along that lobe can mimic rupture propagation. Reprocess a simulated pulse through the identical filter, grid, time window, alignment, weights and stack. Repeat with another array before interpreting migration or quoting a speed. The projections and synthetic example conventions are shared across the four guides. [Comparison conventions](comparisons.md)
 
+## First observed-event measurements
+
+![Palu short-period radiation peaks and point-source response](figures/backprojection-palu.png)
+
+The 2018 Palu example used 61 independent Australian sites after noise, timing and duplicate-site checks. The strongest energy moves predominantly south. The point-source half-power footprint at origin time spans about 25 km east–west and 35 km north–south on a 5 km grid. On four CPUs, reading the archived SACs and QC took 3.0 s, computing two stacks and their point-source responses took 1.9 s, and rendering figures and both movies took 6.4 s. The run took 11.4 s including output. The Python worker peaked at 301 MiB RSS; the products occupied about 1.7 MiB. The public SAC archive was already local. These measurements describe this short reference case.
+
+For the Tohoku North American array, coverage-first subsets of 25, 50 and 100 sites displaced bright-frame locations by 594, 36 and 0 km respectively at the 90th percentile relative to all 105 QC-passed sites. The grid spacing was 36 km. All retained the strongest burst time. A single nested subset can exaggerate a competing lobe. This warrants testing F-net for fine-scale features; a Japan-specific decision still needs Japanese observations and repeated subsets. Full-array timing in these initial sweeps includes per-process travel-table startup. [Tohoku four-core sweep](../validation/official20110311054624120_30-4cpu.csv) · [Palu four-core sweep](../validation/us1000h3p4-4cpu.csv)
+
 ## Per-event planning estimates
 
 | CPUs | Wall time, min | Peak RAM | Scratch | Retained |

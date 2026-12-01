@@ -2,29 +2,33 @@
 
 This project compares four ways of imaging a large earthquake as its rupture unfolds. The goal is to validate each method against published cases and then attempt the global M7.0+ catalog since 2000, reporting the outcome for every event.
 
-**This work was done by AI using only publicly available data and references.** The guides currently use original synthetic teaching figures. CPU development is underway. Observed-event validation precedes catalog processing.
+**This work was done by AI using only publicly available data and references.** The guides distinguish synthetic teaching figures from observed-event measurements. CPU development and reference validation are underway.
 
 <!-- status:start -->
 
 ## Current status
 
-Scientific implementation in progress on local CPUs. Acquisition and conventional backprojection in development. 0 of 4 methods validated. Catalog processing follows reference validation.
+Scientific implementation in progress on local CPUs. 401 origins frozen. Backprojection produced observed results for 2 of 9 references. MUSIC and sparse imaging are in development. 0 of 392 other catalog events attempted.
 
-Snapshot at 2026-12-01 14:20:00 PST.
+Snapshot at 2026-12-01 14:28:11 PST.
 
 ```text
-AI cost (est.)       $24.29 used  |  ~$900 remaining  |  ~$924 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 57.4 min
+AI cost (est.)       $27.01 used  |  ~$900 remaining  |  ~$927 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.1 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0041 core-h total  |  1.0 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         269 MB peak  |  cap 500 GB
-Project disk         407 MB allocated  |  cap 500 GB
+Local CPU            0.0472 core-h total  |  4.9 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         602 MB peak  |  cap 500 GB
+Project disk         458 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 
-Next milestone: Verify paced bulk acquisition and image the first reference event with linear and square-root backprojection and its array response.
+Next milestone: Compare measured burst trajectories to published references, validate subspace/sparse imaging, and stage the remaining reference waveforms.
 
 <!-- status:end -->
+
+## Run a reference event
+
+Install the repository in a Python environment with `python -m pip install -e .`. Install FFmpeg for movies. From the checkout, run `./run_BP.py palu --cpus 4` for the published Australian array or `./run_BP.py tohoku --cpus 4` for North America. The first run fetches the pinned public SAC example and later runs reuse its quality-controlled traces. `./run_MUSIC.py` and `./run_CS.py` accept the same event and array options. On the shared project host, invoke scientific scripts through the resource wrapper in AGENTS.md. The [frozen USGS catalog](catalog/events.csv) contains 401 origins. Nine are marked as reference events.
 
 ## Method guides
 

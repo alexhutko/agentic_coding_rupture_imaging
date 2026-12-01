@@ -58,6 +58,10 @@ def render(name, source):
         img = "guides/figures/" + Path(name).stem + ".png"
         images[WEB + img] = REPO / img
 
+    if name == "guides/backprojection.md":
+        observed = "guides/figures/backprojection-palu.png"
+        images[WEB + observed] = REPO / observed
+
     def load_image(url):
         # No external fetching, arbitrary local files or relative path traversal.
         path = images.get(url)

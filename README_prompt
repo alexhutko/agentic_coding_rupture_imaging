@@ -1,21 +1,21 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 14:20:00 PST
+Snapshot: 2026-12-01 14:28:11 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Scientific implementation in progress on local CPUs.
-Acquisition and conventional backprojection in development. 0 of 4 methods validated. Catalog processing follows reference validation.
-AI cost (est.)       $24.29 used  |  ~$900 remaining  |  ~$924 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 57.4 min
+401 origins frozen. Backprojection produced observed results for 2 of 9 references. MUSIC and sparse imaging are in development. 0 of 392 other catalog events attempted.
+AI cost (est.)       $27.01 used  |  ~$900 remaining  |  ~$927 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.1 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0041 core-h total  |  1.0 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         269 MB peak  |  cap 500 GB
-Project disk         407 MB allocated  |  cap 500 GB
+Local CPU            0.0472 core-h total  |  4.9 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         602 MB peak  |  cap 500 GB
+Project disk         458 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
 metaprompt.md first. Check live status against this timestamp. Continue from verified outputs.
-Last milestone: Verified same-host EarthScope waveform and daily availability controls during the legacy endpoint retirement. Documented the Tohoku and Chignik tests for whether F-net adds useful resolution. The 2025 access check returned 25 Japanese station IDs.
-Next milestone: Verify paced bulk acquisition and image the first reference event with linear and square-root backprojection and its array response.
+Last milestone: Verified paced bulk metadata and waveform requests. Imaged Palu (61 usable sites) and Tohoku (105), generated movies, and measured 1/4-CPU station-count sweeps.
+Next milestone: Compare measured burst trajectories to published references, validate subspace/sparse imaging, and stage the remaining reference waveforms.
 Scientific work authorization: Local CPU implementation, reference validation and catalog execution authorized. GPU execution requires separate authorization.
 Tillicum status: CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
 
@@ -28,9 +28,9 @@ For BP cull on SNR and MCCC before selection. Test adaptive counts including all
 Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution or stability improves.
 Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.
 Develop in this order and compare to the source papers before expanding to the catalog:
-  Backprojection — In development. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
-  MUSIC — Planned. Check: Compare subspace images with Palu and Tohoku reference outputs.
-  Compressive sensing — Planned. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
+  Backprojection — Prototype running on reference data. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
+  MUSIC — In development. Check: Compare subspace images with Palu and Tohoku reference outputs.
+  Compressive sensing — In development. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
   Multi-CMT — Planned. Check: Resolve the time and location of published 2012 Sumatra subevents using suitable Green’s functions.
 
 Benchmark 1 vs 4 CPUs on a few references only. Include linear and default square-root stacks,

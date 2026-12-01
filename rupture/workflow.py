@@ -1,0 +1,149 @@
+"""Command-line entry points and file layout for one event and array."""
+import argparse
+from collections import Counter
+import fcntl
+import hashlib
+from io import BytesIO
+import json
+import os
+from pathlib import Path
+import resource
+import tarfile
+import tempfile
+from time import monotonic
+
+import numpy as np
+from obspy import UTCDateTime
+
+from .catalog import events
+from .geometry import distance_deg
+from .transport import Downloader, data_root, save_json
+from .acquire import atomic_bytes, records, select_regions, stage
+from .quality import prepare, sac_records
+
+FIXTURES={"tohoku":"TohokuTAData","palu":"PaluAUData"}
+MUSIC_REV="3c415db41fcb7e478e9c440676b8b7936c97afa5"
+MUSIC_HASH="d557004684bb6598c04aec9242cdeb9786710ed17a2409e9d02151c21b150981"
+
+
+def example_dir(name):
+    base=data_root()/"sources"/"musicbp"
+    dest=base/("MUSICBP-"+MUSIC_REV)/"code"/FIXTURES[name]
+    if dest.exists():return dest
+    response=Downloader().request("https://codeload.github.com/lsmeng/MUSICBP/tar.gz/"+MUSIC_REV)
+    if hashlib.sha256(response.content).hexdigest()!=MUSIC_HASH:
+        raise ValueError("Unexpected reference archive checksum")
+    base.mkdir(parents=True,exist_ok=True)
+    with tarfile.open(fileobj=BytesIO(response.content),mode="r:gz") as f:f.extractall(base,filter="data")
+    return dest
+
+
+def resolve(args):
+    rows=events()
+    if args.event:
+        matches=[e for e in rows if args.event in (e["id"],e["reference"])]
+    else:
+        if args.lat is None or args.lon is None:raise ValueError("Supply an event ID, reference name, or latitude and longitude")
+        matches=[e for e in rows if distance_deg(args.lat,args.lon,e["lat"],e["lon"])<.8]
+        if args.depth is not None:matches=[e for e in matches if abs(e["depth_km"]-args.depth)<=50]
+        if args.origin:matches=[e for e in matches if abs(UTCDateTime(e["utc"])-UTCDateTime(args.origin))<120]
+        if args.mag is not None:matches=[e for e in matches if abs(e["mag"]-args.mag)<.45]
+        if not matches and args.origin and args.depth is not None:
+            ts=UTCDateTime(args.origin)
+            return dict(id="local-"+ts.strftime("%Y%m%dT%H%M%S"),utc=str(ts),lat=args.lat,lon=args.lon,
+                        depth_km=args.depth,mag=args.mag if args.mag is not None else 7.5,
+                        mag_type="user" if args.mag is not None else "assumed",title="User-specified origin",reference="")
+    if len(matches)!=1:
+        raise ValueError("Supply a unique origin or event ID. Candidates: "+(", ".join(e["id"] for e in matches) or "none"))
+    return matches[0]
+
+
+def load_array(event,region=None,local=None):
+    fixture=not local and not region and event.get("reference") in FIXTURES
+    name=("local-"+hashlib.sha256(str(Path(local).resolve()).encode()).hexdigest()[:10] if local else
+          ("published" if fixture else (region or select_regions(event)[0])))
+    cache=data_root()/"prepared"/event["id"]/name
+    cache.mkdir(exist_ok=True,parents=True)
+    with (cache/"prepare.lock").open("a") as f:
+        fcntl.flock(f,fcntl.LOCK_EX)
+        file=cache/"array.npz"
+        if not file.exists():
+            if local:
+                vals=sac_records(local)
+            elif fixture:
+                vals=sac_records(example_dir(event["reference"]))
+            else:
+                vals=records(stage(event,name))
+            data,audit=prepare(event,vals)
+            save_json(cache/"qc.json",audit)
+            with tempfile.NamedTemporaryFile(dir=cache,delete=False) as tmp:
+                np.savez_compressed(tmp,**data);tmp.flush();os.replace(tmp.name,file)
+        with np.load(file) as f:data=dict(f)
+    return data,cache,name
+
+
+def parser(method):
+    p=argparse.ArgumentParser(description=f"Run {method} for a frozen catalog event, a reference name or an explicit origin.")
+    p.add_argument("event",nargs="?",help="USGS event ID or reference such as palu")
+    p.add_argument("-lat",type=float);p.add_argument("-lon",type=float);p.add_argument("-depth",type=float)
+    p.add_argument("-mag",type=float);p.add_argument("--origin")
+    p.add_argument("--array",help="virtual array: NA, EU, AU, JP, AK, SA or AF")
+    p.add_argument("--local-data",type=Path,help="directory of SAC traces with coordinates and UTC timing")
+    p.add_argument("--cpus",type=int,default=1);p.add_argument("--stations",type=int)
+    p.add_argument("--spacing",type=float,help="source grid spacing in km")
+    p.add_argument("--root",type=float,default=2);p.add_argument("--device",choices=["cpu","gpu","auto"],default="cpu")
+    p.add_argument("--rank",type=int,choices=[1,2,3],default=1,help="MUSIC signal subspace rank")
+    p.add_argument("--penalty",type=float,default=.22,help="sparse penalty as a fraction of maximum group correlation")
+    p.add_argument("--output",type=Path);p.add_argument("--no-movies",action="store_true")
+    return p
+
+
+def run(method,args):
+    from .backprojection import bp
+    from .diagnostics import summarize
+    from .figures import plot_event
+    started=monotonic()
+    event=resolve(args)
+    if args.cpus<1 or (args.spacing is not None and args.spacing<=0):raise ValueError("Use positive CPU count and spacing")
+    if args.device=="gpu":raise ValueError("GPU runs require a validated and authorized backend")
+    data,cache,region=load_array(event,args.array,args.local_data)
+    acquisition_s=monotonic()-started
+    default=data_root().parent/"results"/("development" if event["reference"] else "catalog")/event["id"]/region/method
+    output=(args.output or default).resolve()
+    output.mkdir(exist_ok=True,parents=True)
+    name=f"{method} {event['id']}/{region}"
+    with (output/".run.lock").open("a") as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        with tempfile.TemporaryDirectory(dir=output) as tmp:
+            work=Path(tmp)
+            tic=monotonic()
+            if method=="bp":
+                result=bp(event,data,cpus=args.cpus,stations=args.stations,root=args.root,spacing=args.spacing)
+            else:
+                from .spectral import spectral_image
+                result=spectral_image(method,event,data,cpus=args.cpus,stations=args.stations,spacing=args.spacing,
+                                      rank=args.rank,penalty=args.penalty)
+            calc=monotonic()-tic
+            summary=summarize(result)
+            summary["physical_quantity"]={"bp":"relative short-period beam power","music":"MUSIC pseudospectrum","cs":"squared sparse coefficient norm"}[method]
+            np.savez_compressed(work/"image.npz",**result)
+            tic=monotonic();plot_event(event,method,data,result,work,movies=not args.no_movies)
+            usage=resource.getrusage(resource.RUSAGE_SELF)
+            summary.update(event_id=event["id"],origin=event["utc"],method=method,array=region,
+                           acquisition_qc_s=round(acquisition_s,3),compute_s=round(calc,3),
+                           render_s=round(monotonic()-tic,3),elapsed_s=round(monotonic()-started,3),
+                           cpus_requested=args.cpus,process_peak_rss_mib=round(usage.ru_maxrss/1024,1),
+                           process_cpu_s=round(usage.ru_utime+usage.ru_stime,3),band_hz=[.5,1.5],
+                           sites_qc=len(data["ids"]),qc_counts=dict(Counter(x["reason"] for x in json.loads((cache/"qc.json").read_text()))),
+                           fitted_magnitude=None,catalog_magnitude=event["mag"],
+                           array_bytes=sum(p.stat().st_size for p in cache.iterdir() if p.is_file()))
+            summary["retained_product_bytes"]=sum(p.stat().st_size for p in work.iterdir() if p.is_file())
+            save_json(work/"summary.json",summary)
+            (work/"summary.txt").write_text(name+"\n"+"\n".join(f"{k} = {v}" for k,v in summary.items())+"\n")
+            for p in work.iterdir():os.replace(p,output/p.name)
+        print(f"{name}: {summary['stations']} sites, {summary['elapsed_s']} s. {output}",flush=True)
+    return output
+
+
+def main(method):
+    run(method,parser(method).parse_args())
