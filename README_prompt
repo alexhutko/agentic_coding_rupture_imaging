@@ -1,5 +1,5 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 13:17:00 PST
+Snapshot: 2026-12-01 13:20:00 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Planning complete. Scientific implementation is awaiting authorization.
@@ -9,7 +9,7 @@ AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 31.9 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         0 B peak  |  cap 500 GB
-Project disk         799 kB allocated  |  cap 500 GB
+Project disk         823 kB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
