@@ -1,16 +1,16 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 15:41:14 PST
+RUPTURE IMAGING   2026-12-01 15:50:00 PST
 Validating the nine reference earthquakes.
 All four methods produced results for all nine references. Testing MUSIC rank and sparse regularization on staged waveforms. The 392-event production run has not started.
-AI cost (est.)       $43.59 used  |  $956.41 budget left of $1,000
-AI usage             last record 2026-12-01 15:41:12 PST  |  6 new responses (+$0.75) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.8 h
+AI cost (est.)       $46.65 used  |  $953.35 budget left of $1,000
+AI usage             last record 2026-12-01 15:49:57 PST  |  19 new responses (+$3.06) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.9 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.1581 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.5457 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         852 MB allocated  |  cap 500 GB
-Local seismic jobs   1 running
-AI cost forecast     ~$900 additional  |  ~$944 total
+Project disk         857 MB allocated  |  cap 500 GB
+Local seismic jobs   0 running
+AI cost forecast     ~$900 additional  |  ~$947 total
 Cap check            within current guidance
 
 2. Medium-level status
@@ -39,7 +39,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 710.7 GB available; 548.7 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 711.4 GB available; 549.4 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Staged pilot wall time per event, four methods and all figures: roughly 53 s Palu and 94 s Tohoku on four CPUs. Maule acquisition and QC alone took 505 s. See validation/cached-runtimes.csv. Full-catalog cold-cache cost remains provisional.
@@ -55,10 +55,10 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 15:50:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 16:00:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 15:41:14 PST
+Snapshot: 2026-12-01 15:50:00 PST
 Operator notes last revised: 2026-12-01T23:41+00:00
 
 Products present at this snapshot
@@ -68,10 +68,10 @@ Products present at this snapshot
 
 Reference and catalog attempts on this host
   Latest recorded method outcomes
-    2026-12-01 23:12 UTC  sumatra-2004 / Compressive sensing — finished
-    2026-12-01 23:11 UTC  sumatra-2004 / MUSIC — finished
-    2026-12-01 23:11 UTC  sumatra-2004 / Backprojection — finished
-    2026-12-01 23:07 UTC  wenchuan / Compressive sensing — finished
+    2026-12-01 23:12 UTC  2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30 / Compressive sensing — finished
+    2026-12-01 23:11 UTC  2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30 / MUSIC — finished
+    2026-12-01 23:11 UTC  2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30 / Backprojection — finished
+    2026-12-01 23:07 UTC  2008_05_12_M7.9_Wenchuan_usp000g650 / Compressive sensing — finished
 
 Current work and next checkpoints
   - Acquisition: all nine reference events have staged data and results. The current rank and penalty sweeps use the same cached inputs for each comparison.

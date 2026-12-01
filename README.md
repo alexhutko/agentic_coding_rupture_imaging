@@ -10,18 +10,18 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Validating the nine reference earthquakes. All four methods produced results for all nine references. Testing MUSIC rank and sparse regularization on staged waveforms. The 392-event production run has not started.
 
-Snapshot at 2026-12-01 15:41:14 PST.
+Snapshot at 2026-12-01 15:50:00 PST.
 
 ```text
-AI cost (est.)       $43.59 used  |  $956.41 budget left of $1,000
-AI usage             last record 2026-12-01 15:41:12 PST  |  6 new responses (+$0.75) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.8 h
+AI cost (est.)       $46.65 used  |  $953.35 budget left of $1,000
+AI usage             last record 2026-12-01 15:49:57 PST  |  19 new responses (+$3.06) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.9 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.1581 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.5457 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         852 MB allocated  |  cap 500 GB
-Local seismic jobs   1 running
-AI cost forecast     ~$900 additional  |  ~$944 total
+Project disk         857 MB allocated  |  cap 500 GB
+Local seismic jobs   0 running
+AI cost forecast     ~$900 additional  |  ~$947 total
 Cap check            within current guidance
 ```
 
