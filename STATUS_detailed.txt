@@ -1,8 +1,8 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 14:39:43 PST
+RUPTURE IMAGING   2026-12-01 14:40:00 PST
 Scientific implementation in progress on local CPUs.
 Backprojection, MUSIC and sparse imaging produced Palu and Tohoku products. All three passed an off-origin injection test. Published-reference comparisons and additional events are underway.
-AI cost (est.)       $30.93 used  |  ~$900 remaining  |  ~$931 projected  |  cap $1,000
+AI cost (est.)       $31.07 used  |  ~$900 remaining  |  ~$931 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.3 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0947 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
@@ -52,10 +52,10 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 14:40:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 14:50:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 14:39:43 PST
+Snapshot: 2026-12-01 14:40:00 PST
 Operator notes last revised: 2026-12-01T22:39+00:00
 
 Products present at this snapshot

@@ -10,10 +10,10 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Scientific implementation in progress on local CPUs. Backprojection, MUSIC and sparse imaging produced Palu and Tohoku products. All three passed an off-origin injection test. Published-reference comparisons and additional events are underway.
 
-Snapshot at 2026-12-01 14:39:43 PST.
+Snapshot at 2026-12-01 14:40:00 PST.
 
 ```text
-AI cost (est.)       $30.93 used  |  ~$900 remaining  |  ~$931 projected  |  cap $1,000
+AI cost (est.)       $31.07 used  |  ~$900 remaining  |  ~$931 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.3 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0947 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
