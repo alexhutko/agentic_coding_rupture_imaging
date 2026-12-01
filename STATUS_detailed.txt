@@ -1,11 +1,11 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 14:47:40 PST
+RUPTURE IMAGING   2026-12-01 14:50:00 PST
 Scientific implementation in progress on local CPUs.
 Three short-period methods have reference-event products. The first long-period Palu fit has weak held-out prediction. Japanese-array tests support main-burst timing and flag unstable fine locations.
-AI cost (est.)       $33.82 used  |  ~$900 remaining  |  ~$934 projected  |  cap $1,000
+AI cost (est.)       $34.50 used  |  ~$900 remaining  |  ~$934 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.4 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.2014 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            0.2023 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         956 MB peak  |  cap 500 GB
 Project disk         607 MB allocated  |  cap 500 GB
 Cap check            within current guidance
@@ -36,7 +36,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 707.7 GB available; 545.6 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 707.6 GB available; 545.6 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 cores at six concurrent jobs. Actual CPU time and peak RAM require benchmark runs.
@@ -52,10 +52,10 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 14:50:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 15:00:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 14:47:40 PST
+Snapshot: 2026-12-01 14:50:00 PST
 Operator notes last revised: 2026-12-01T22:47+00:00
 
 Products present at this snapshot
