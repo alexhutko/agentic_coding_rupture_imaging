@@ -1,0 +1,186 @@
+"""Linux cgroup accounting for local seismic jobs and all their worker processes.
+
+Invoke: python3 monitor/local_usage.py [--ram-gb N] -- COMMAND [args...]
+"""
+import fcntl
+import json
+import math
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+from limits import HERE, ROOT, read_caps, save_text
+
+SLICE = "ruptureimaging.slice"
+USER_UNIT = f"user@{os.getuid()}.service"
+CGROUP = Path(f"/sys/fs/cgroup/user.slice/user-{os.getuid()}.slice") / USER_UNIT / SLICE
+LEDGER = HERE / "local_usage.json"
+
+
+def sample(group=CGROUP, ledger=LEDGER, final=False):
+    """Save aggregate CPU time and peaks across jobs, cgroup restarts and reboots."""
+    with ledger.with_suffix(".lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        data = json.loads(ledger.read_text()) if ledger.exists() else {
+            "cpu_usec": 0, "peak_cpus": 0.0, "peak_memory_bytes": 0,
+        }
+        try:
+            generation = Path("/proc/sys/kernel/random/boot_id").read_text().strip() + f":{group.stat().st_ino}"
+            cpu = int(dict(line.split() for line in (group / "cpu.stat").read_text().splitlines())["usage_usec"])
+            peak_memory = int((group / "memory.peak").read_text())
+        except FileNotFoundError:
+            return data  # No workload cgroup in the current user session.
+        now = time.monotonic()
+        same = data.get("generation") == generation and cpu >= data.get("last_cpu", 0)
+        data["cpu_usec"] += cpu - data["last_cpu"] if same else cpu
+        data["peak_memory_bytes"] = max(data["peak_memory_bytes"], peak_memory)
+        dt = now - data.get("sample_time", now)
+        take_sample = dt >= 0.1 or (final and dt > 0.001)
+        if same and take_sample:
+            busy_cpus = (cpu - data["sample_cpu"]) / (1_000_000 * dt)
+            data["peak_cpus"] = max(data["peak_cpus"], busy_cpus)
+        if not same or take_sample:
+            data.update(sample_time=now, sample_cpu=cpu)
+        data.update(generation=generation, last_cpu=cpu)
+        save_text(ledger, json.dumps(data) + "\n")
+        return data
+
+
+def admission_limits(caps):
+    """Leave headroom for the load already on the host when starting a job."""
+    def cpu_reading():
+        ticks = [int(n) for n in Path("/proc/stat").read_text().splitlines()[0].split()[1:9]]
+        project_us = int(dict(line.split() for line in (CGROUP / "cpu.stat").read_text().splitlines())["usage_usec"])
+        return sum(ticks), ticks[3] + ticks[4], project_us, time.monotonic()
+
+    total, idle, own, start = cpu_reading()
+    time.sleep(0.25)
+    total2, idle2, own2, end = cpu_reading()
+    host_cpus = os.cpu_count() or 1
+    busy = host_cpus * (1 - (idle2 - idle) / max(1, total2 - total))
+    others = max(0, busy - (own2 - own) / (1e6 * (end - start)))
+    cpu_limit = min(caps.get("CPUS", host_cpus), len(os.sched_getaffinity(0)), 0.8 * host_cpus - others)
+
+    ram_limit = memory_budget(caps)
+    if cpu_limit <= 0 or ram_limit <= int((CGROUP / "memory.current").read_text()):
+        raise SystemExit("Insufficient CPU or memory headroom to admit another project job.")
+    return max(1, int(100 * cpu_limit)), ram_limit
+
+
+def memory_budget(caps):
+    mem = dict(row.split(":", 1) for row in Path("/proc/meminfo").read_text().splitlines())
+    available = int(mem["MemAvailable"].split()[0]) * 1024
+    total = int(mem["MemTotal"].split()[0]) * 1024
+    anon = int(dict(row.split() for row in (CGROUP / "memory.stat").read_text().splitlines())["anon"])
+    # Reserve a further 1% for changes between samples. Only credit resident
+    # project anonymous memory already counted as used by the host.
+    return min(int(caps.get("RAM_GB", total / 1e9) * 1e9), int(available - .21 * total) + anon)
+
+
+def reserved_ram(group):
+    """Count each live scope's promised peak and any memory outside the scopes."""
+    current = int((group / "memory.current").read_text())
+    used_by_scopes, promised = 0, 0
+    for scope in group.glob("*.scope"):
+        try:
+            limit = (scope / "memory.max").read_text().strip()
+            usage = int((scope / "memory.current").read_text())
+        except FileNotFoundError:
+            continue  # This scope completed during the scan.
+        if limit == "max":
+            raise SystemExit("An existing job has no individual RAM reservation; wait for it to finish.")
+        promised += max(int(limit), usage)
+        used_by_scopes += usage
+    return promised + max(0, current - used_by_scopes)
+
+
+def launch(command, reservation):
+    # Serialize inspection with scope creation so two launches cannot both
+    # spend the same headroom before Slurm-like job reservations become visible.
+    with (HERE / "admission.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        _, caps, error = read_caps()
+        if error:
+            raise SystemExit(f"Check USAGE_CAP.txt before starting work: {error}")
+        cpu_percent, ram_limit = admission_limits(caps)
+        available = ram_limit - reserved_ram(CGROUP)
+        # systemd/kernel memory limits are page-granular.
+        page = os.sysconf("SC_PAGE_SIZE")
+        available = (available // page) * page
+        requested = available if reservation is None else math.ceil(reservation / page) * page
+        if requested <= 0 or requested > available:
+            raise SystemExit(f"Available RAM for a new concurrent job: {max(0, available)/1e9:.2f} GB.")
+        subprocess.run(["systemctl", "--user", "set-property", "--runtime", SLICE,
+                        f"CPUQuota={cpu_percent}%", f"MemoryMax={ram_limit}"], check=True)
+        scope = f"rupturejob{os.getpid()}x{time.monotonic_ns()}.scope"
+        child = subprocess.Popen(["systemd-run", "--user", "--scope", "--quiet", "--slice=" + SLICE,
+                                  "--unit=" + scope, f"--property=MemoryMax={requested}", "--", *command])
+        while child.poll() is None:
+            try:
+                if (CGROUP / scope / "memory.max").read_text().strip() == str(requested):
+                    break
+            except FileNotFoundError:
+                pass
+            time.sleep(.02)
+        return child
+
+
+def watch_memory():
+    with (HERE / "admission.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        _, caps, error = read_caps()
+        # An invalid edit keeps the last project cap, and still honors host headroom.
+        if error:
+            caps = {}
+        safe = max(os.sysconf("SC_PAGE_SIZE"), memory_budget(caps))
+        current = (CGROUP / "memory.max").read_text().strip()
+        if current == "max" or safe + os.sysconf("SC_PAGE_SIZE") < int(current):
+            subprocess.run(["systemctl", "--user", "set-property", "--runtime", SLICE,
+                            f"MemoryMax={safe}"], check=True)
+
+
+def run(command):
+    reservation = None
+    if command[:1] == ["--ram-gb"]:
+        try:
+            gb = float(command[1])
+            if not math.isfinite(gb) or gb <= 0:
+                raise ValueError()
+            reservation = math.ceil(gb * 1e9)
+        except (IndexError, ValueError, OverflowError):
+            raise SystemExit("--ram-gb requires a positive finite number")
+        command = command[2:]
+    if command[:1] == ["--"]:
+        command = command[1:]
+    if not command:
+        raise SystemExit("Usage: python3 monitor/local_usage.py [--ram-gb N] -- COMMAND [ARGS...]")
+    _, caps, error = read_caps()
+    if error:
+        raise SystemExit(f"Check USAGE_CAP.txt before starting work: {error}")
+    if any(caps.get(key) == 0 for key in ("CPUS", "RAM_GB", "CPU_HOURS", "DISK_GB")):
+        raise SystemExit("Local work has a zero limit in USAGE_CAP.txt.")
+    if "DISK_GB" in caps:
+        disk = int(subprocess.check_output(["du", "-s", "-B1", "--", str(ROOT)], text=True).split()[0])
+        if disk >= caps["DISK_GB"] * 1e9:
+            raise SystemExit("Project disk use meets or exceeds DISK_GB.")
+    subprocess.run(["systemctl", "--user", "start", SLICE], check=True)
+    previous = sample()
+    if previous["cpu_usec"] / 3_600_000_000 >= caps.get("CPU_HOURS", float("inf")):
+        raise SystemExit("Local CPU-hour limit reached.")
+    child = launch(command, reservation)
+    try:
+        while child.poll() is None:
+            try:
+                child.wait(timeout=1)
+            except subprocess.TimeoutExpired:
+                watch_memory()
+                sample()
+    finally:
+        sample(final=True)
+    return child.returncode
+
+
+if __name__ == "__main__":
+    sys.exit(run(sys.argv[1:]))

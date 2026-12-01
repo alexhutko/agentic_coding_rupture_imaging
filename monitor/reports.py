@@ -1,0 +1,87 @@
+"""Render the three live text reports and the marked summary in the repository README."""
+from pathlib import Path
+from limits import REPO, save_text
+
+
+def publish(*, state, lines, summary_length, limits, generated, next_refresh):
+    summary = lines[1:summary_length]
+    methods = state["methods"]
+    cap_text = ", ".join(f"{key}={value:g}" for key, value in sorted(limits.items())) or "unavailable"
+    host = "Host memory sample unavailable."
+    try:
+        mem = dict(row.split(":", 1) for row in Path("/proc/meminfo").read_text().splitlines())
+        total = int(mem["MemTotal"].split()[0]) * 1024 / 1e9
+        available = int(mem["MemAvailable"].split()[0]) * 1024 / 1e9
+        host = (f"Host RAM at snapshot: {total:.1f} GB total, {available:.1f} GB available; "
+                f"{max(0, available - .2*total):.1f} GB of additional headroom to 80%.")
+    except (OSError, KeyError, ValueError):
+        pass
+    goal = ("Compare four methods for imaging earthquake ruptures against published events, then "
+            "attempt all methods on every global M7.0+ earthquake since 2000.")
+    method_lines = [f"  {m['name']} — {m['status']}. Check: {m['check']}" for m in methods]
+    recent = state["last_milestone"]
+    medium = [
+        "Goal: " + goal, "Completed: " + recent, "Next: " + state["next_milestone"],
+        "Elapsed forecast: " + state["remaining_elapsed"], "",
+        "Methods, in development order", *method_lines,
+    ]
+    details = [
+        "Catalog and validation",
+        "  Planning inventory: 401 events through 2026-12-01. Nine development cases leave 392 other attempts.",
+        "  References: Sumatra (2004 and 2012), Wenchuan, Tohoku, Maule, Myanmar, Türkiye, Palu and Illapel.",
+        "  Record event ID, stations, time windows, method settings, quality, outcome and output paths.",
+        "  Log insufficient coverage and failed attempts. Keep each method's eligible-event denominator.",
+        "", "Local resources",
+        "  " + host, "  Active limits: " + cap_text + ". GB is decimal.",
+        "  Reserve memory for each command and its children. Current free RAM is shared by every job.",
+        "  " + state["local_capacity_estimate"],
+        "  Typical disk estimate: 265 GiB peak on one volume, 318 GiB with margin; the heavy case can exceed the cap.",
+        "", "Compute and spending",
+        "  " + state["reasoning_plan"], "  " + state["cluster_status"],
+        "  AI dollars use local Astra token records and estimated cache pricing. Elapsed AI excludes logged tool waits.",
+        "  Local CPU-hours are kernel CPU time; peak busy CPUs are sampled. The peak RAM counter covers all instrumented workers.",
+        "  Tillicum jobs have separate Slurm accounting and UW charges. No cluster usage is inferred from local counters.",
+        "", "Evidence and handoff",
+        "  metaprompt.txt contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.",
+        "  TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.",
+        "  Live reports share this snapshot. Next regular refresh: " + next_refresh + ".",
+    ]
+    detailed = ["1. High-level status", lines[0], state["phase"], state["progress"], *summary,
+                "", "2. Medium-level status", *medium, "", "3. Detailed status", *details]
+    handoff = [
+        "RUPTURE IMAGING — HANDOFF PROMPT", "Snapshot: " + generated,
+        "", goal, state["phase"], state["progress"], *summary, "",
+        "Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and",
+        "metaprompt.txt first. Check live status against this timestamp. Continue from verified outputs.",
+        "Last milestone: " + recent, "Next milestone: " + state["next_milestone"],
+        "Scientific work authorization: " + state["science_authorization"],
+        "Tillicum status: " + state["cluster_status"], "",
+        "After scientific work is authorized, verify local read/write access and a small EarthScope download.",
+        "Cache serialized bulk waveform requests; reuse compatible stations, metadata and preprocessing.",
+        "Develop in this order and compare to the source papers before expanding to the catalog:",
+        *method_lines, "",
+        "Benchmark 1 vs 4 CPUs on a few references only. Include linear and default square-root stacks,",
+        "array response functions, record sections, shared-scale maps, rupture-speed plots and final animations.",
+        "Retain diagnostics, quality flags and a reason for each failed attempt. Package code, docs, figures,",
+        "movies and the result index as specified in metaprompt.txt. Keep scientific Python readable for a Fortran-trained seismologist.",
+        "", "Live resource rules: " + cap_text + ". Reserve aggregate job RAM, including children and concurrent",
+        "arrays. Keep 20% of host RAM and CPU available after accounting for other users. Consult AGENTS.md",
+        "and TILLICUM.md for local admission and Slurm array limits. Ask before exceeding the AI budget.",
+        state["reasoning_plan"], "Estimated remaining calendar time: " + state["remaining_elapsed"],
+        "", "Write work to this repository. Update the milestone state and evidence paths as you go.",
+        "Use STATUS_detailed.txt for the current engineering and science inventory and the workbook for assumptions.",
+        "This prompt refreshes locally without model calls. A GitHub copy shows the time of its last published snapshot.",
+    ]
+    for name, content in (("STATUS.txt", lines), ("STATUS_detailed.txt", detailed), ("README_prompt", handoff)):
+        save_text(REPO / name, "\n".join(content) + "\n", mode=0o644)
+
+    readme = REPO / "README.md"
+    original = readme.read_text()
+    start, stop = "<!-- status:start -->", "<!-- status:end -->"
+    before, marker, rest = original.partition(start)
+    _, end, after = rest.partition(stop)
+    if marker and end:
+        block = [start, "", "## Current status", "", state["phase"] + " " + state["progress"],
+                 "", "Snapshot at " + generated + ".", "", "```text", *summary, "```", "",
+                 "Next milestone: " + state["next_milestone"], "", stop]
+        save_text(readme, before + "\n".join(block) + after, mode=0o644)

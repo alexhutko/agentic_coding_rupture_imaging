@@ -1,0 +1,9 @@
+# Project limits. Edit numbers in place. Checked locally every minute. GB = 1,000,000,000 bytes.
+# Optional limits: AI_HOURS, AI_HOURS.medium.standard (any effort/speed), CPU_HOURS.
+# Blank = unset. The existing 80% whole-host CPU/RAM ceiling also applies.
+AI_USD=1000
+CPUS=80
+DISK_GB=500
+RAM_GB=200
+AI_HOURS=
+CPU_HOURS=
