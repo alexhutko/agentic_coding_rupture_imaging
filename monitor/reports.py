@@ -1,17 +1,22 @@
 """Render the three live text reports and the marked summary in the repository README."""
-from pathlib import Path
 from collections import defaultdict
+import csv
+from datetime import datetime, timezone
+import json
 import os
+from pathlib import Path
 from git_reports import SENSITIVE
 from pdf_docs import write_pdfs
 from limits import HERE, REPO, save_text
+
+
+METHOD_NAMES = {"bp": "Backprojection", "music": "MUSIC", "cs": "Compressive sensing", "cmt": "Multi-CMT"}
 
 
 def product_counts():
     """Count distinct event/method products on this host, including early development layouts."""
     data = Path(os.environ.get("RUPTURE_DATA", REPO.parent / "data")).resolve()
     results = data.parent / "results"
-    methods = {"bp":"Backprojection", "music":"MUSIC", "cs":"Compressive sensing", "cmt":"Multi-CMT"}
     lines = []
     for phase in ("development", "catalog"):
         base = results / phase
@@ -20,12 +25,50 @@ def product_counts():
             for file in base.glob(pattern):
                 event = file.relative_to(base).parts[0]
                 name = file.parent.name
-                if name in methods and (file.parent/"rupture.png").is_file():
+                if name in METHOD_NAMES and (file.parent/"rupture.png").is_file():
                     found[name].add(event)
-        totals = ", ".join(f"{label} {len(found[key])}" for key,label in methods.items())
+        totals = ", ".join(f"{label} {len(found[key])}" for key,label in METHOD_NAMES.items())
         lines.append(f"  {phase.capitalize()} event IDs with a summary and rupture figure: {totals}.")
     count = sum(1 for _ in (data/"longperiod").glob("*/observed.npz"))
     lines.append(f"  Long-period observation sets prepared for CMT fitting: {count}.")
+    return lines
+
+
+def attempt_lines():
+    """Read bounded public fields from job records. An open log may survive an interrupted job."""
+    root = Path(os.environ.get("RUPTURE_DATA", REPO.parent / "data")).resolve().parent / "results"
+    catalog = REPO / "catalog" / "events.csv"
+    if not catalog.is_file():
+        return []
+    with catalog.open() as src:
+        events = {row["id"]: row.get("reference") or row["id"] for row in csv.DictReader(src)}
+    pending, finished = [], []
+    for log in (root / "attempts").glob("*/*.log"):
+        event, method = log.parent.name, log.stem
+        if event not in events or method not in METHOD_NAMES:
+            continue
+        name = f"{events[event]} / {METHOD_NAMES[method]}"
+        try:
+            logged = log.stat().st_mtime
+            outcome = log.with_suffix(".json")
+            if not outcome.exists() or outcome.stat().st_mtime < logged:
+                pending.append((logged, name))
+                continue
+            item = json.loads(outcome.read_text())
+            if item.get("method") != method or item.get("event") != event:
+                continue
+            status = "finished" if item["returncode"] == 0 else "requires review"
+            finished.append((logged, name + " — " + status))
+        except (OSError, ValueError, KeyError):
+            continue
+    lines = []
+    for heading, entries, count in (("Started with no recorded outcome", pending, 6),
+                                    ("Latest recorded method outcomes", finished, 4)):
+        if entries:
+            lines.append("  " + heading)
+            for timestamp, name in sorted(entries, reverse=True)[:count]:
+                clock = datetime.fromtimestamp(timestamp, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+                lines.append(f"    {clock}  {name}")
     return lines
 
 
@@ -34,6 +77,9 @@ def work_section(state, generated):
     lines = ["4. Very detailed status", "Snapshot: " + generated,
              "Operator notes last revised: " + detail.get("revised","not recorded"),
              "", "Products present at this snapshot", *product_counts()]
+    attempts = attempt_lines()
+    if attempts:
+        lines.extend(["", "Reference and catalog attempts on this host", *attempts])
     for key, heading in (("current","Current work and next checkpoints"),
                          ("resolved","Ambiguities resolved and why"),
                          ("assumptions","Working assumptions and limitations"),
@@ -109,7 +155,7 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
         "Use EarthScope FedCatalog and EIDA routing for station metadata and waveforms at multiple data centers.",
         "Before every request wait 0.05 s. Bulk metadata and waveform POSTs take at most 200 rows; serialize across jobs.",
         "On unexpected empty data, probe a known one-minute waveform first. Only an empty control starts the 330 s cooldown.",
-        "Use full and Japan-sized North American arrays for Tohoku, then Japanese stations for Chignik. Report whether F-net adds resolution.",
+        "Read the measured Chignik and Tohoku subset results in guides/backprojection.md before interpreting Japanese array locations.",
         "For BP cull on SNR and MCCC before selection. Test adaptive counts including all usable sites.",
         "Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution or stability improves.",
         "Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.",
