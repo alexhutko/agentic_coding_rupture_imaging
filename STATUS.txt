@@ -1,6 +1,6 @@
-RUPTURE IMAGING   2026-12-01 13:52:19 PST
-AI cost (est.)       $21.16 used  |  ~$900 remaining  |  ~$921 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 47.6 min
+RUPTURE IMAGING   2026-12-01 14:00:00 PST
+AI cost (est.)       $21.32 used  |  ~$900 remaining  |  ~$921 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 47.9 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         647 kB peak  |  cap 500 GB
@@ -16,4 +16,4 @@ Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 c
 AI includes planning/setup; estimated time excludes logged tool waits.
 Local CPU/RAM cover seismic jobs and their workers. Disk is allocated space; GB is decimal.
 Host CPU/RAM ceiling: 80% including other users.
-Next regular report: 2026-12-01 14:00:00 PST  |  cap changes checked every minute.
+Next regular report: 2026-12-01 14:10:00 PST  |  cap changes checked every minute.
