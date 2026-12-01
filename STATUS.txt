@@ -1,20 +1,20 @@
-RUPTURE IMAGING   2026-12-01 14:28:11 PST
-AI cost (est.)       $27.01 used  |  ~$900 remaining  |  ~$927 projected  |  cap $1,000
+RUPTURE IMAGING   2026-12-01 14:30:00 PST
+AI cost (est.)       $27.69 used  |  ~$900 remaining  |  ~$928 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.1 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0472 core-h total  |  4.9 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         602 MB peak  |  cap 500 GB
-Project disk         458 MB allocated  |  cap 500 GB
+Local CPU            0.0706 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         744 MB peak  |  cap 500 GB
+Project disk         473 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 Scientific implementation in progress on local CPUs.
 401 origins frozen. Backprojection produced observed results for 2 of 9 references. MUSIC and sparse imaging are in development. 0 of 392 other catalog events attempted.
 Next: Compare measured burst trajectories to published references, validate subspace/sparse imaging, and stage the remaining reference waveforms.
 Elapsed forecast: about 5–14 days from project start, subject to shared-host availability
-Elapsed since implementation started: 0.2 h
+Elapsed since implementation started: 0.3 h
 Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 cores at six concurrent jobs. Actual CPU time and peak RAM require benchmark runs.
 
 AI includes planning/setup; estimated time excludes logged tool waits.
 Local CPU/RAM cover seismic jobs and their workers. Disk is allocated space; GB is decimal.
 Host CPU/RAM ceiling: 80% including other users.
-Next regular report: 2026-12-01 14:30:00 PST  |  cap changes checked every minute.
+Next regular report: 2026-12-01 14:40:00 PST  |  cap changes checked every minute.

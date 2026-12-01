@@ -10,15 +10,15 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Scientific implementation in progress on local CPUs. 401 origins frozen. Backprojection produced observed results for 2 of 9 references. MUSIC and sparse imaging are in development. 0 of 392 other catalog events attempted.
 
-Snapshot at 2026-12-01 14:28:11 PST.
+Snapshot at 2026-12-01 14:30:00 PST.
 
 ```text
-AI cost (est.)       $27.01 used  |  ~$900 remaining  |  ~$927 projected  |  cap $1,000
+AI cost (est.)       $27.69 used  |  ~$900 remaining  |  ~$928 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.1 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0472 core-h total  |  4.9 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         602 MB peak  |  cap 500 GB
-Project disk         458 MB allocated  |  cap 500 GB
+Local CPU            0.0706 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         744 MB peak  |  cap 500 GB
+Project disk         473 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 
