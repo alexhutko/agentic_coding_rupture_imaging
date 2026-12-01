@@ -1,6 +1,6 @@
 # Run the earthquake catalog on UW Tillicum
 
-Tillicum can distribute independent earthquakes across Slurm jobs. A GPU helps only after a method has a validated GPU implementation. The repository currently includes the submission and resource-checking tools. The scientific event worker, waveform cache and catalog manifest are still pending. No cluster jobs have been submitted or timed for this project.
+Tillicum can distribute independent earthquakes across Slurm jobs. A GPU helps only after a method has a validated GPU implementation. The repository includes a CPU event worker, a frozen catalog, a manifest generator and Slurm submission tools. The reference-method checks are in progress. Use staged reference events for pilots while catalog validation continues. No cluster jobs have been submitted or timed for this project.
 
 ## Is Tillicum likely to save time?
 
@@ -49,39 +49,40 @@ Home has a small quota. Use project storage for the repository, retained wavefor
 
 ## 2. Transfer the checkout and stage waveforms
 
-From a second terminal **on your workstation** copy the current checkout. Use the same fully expanded project path you selected above.
+From a second terminal on the local staging machine, transfer the tracked repository snapshot. The archive contains only files tracked at the chosen commit. This keeps the verbatim local prompt and private reporting state on the staging host.
 
 ```bash
-rsync -av --exclude='.git/' --exclude='.status' --exclude='__pycache__/' \
-  ~/DATA/RUPTURE_IMAGING/agentic_coding_rupture_imaging/ \
-  YOUR_NETID@tillicum.hyak.uw.edu:/gpfs/projects/YOUR_GROUP/YOUR_NETID/rupture/repo/
+cd ~/DATA/RUPTURE_IMAGING/agentic_coding_rupture_imaging
+git archive --format=tar HEAD | ssh YOUR_NETID@tillicum.hyak.uw.edu \
+  'tar -x -C /gpfs/projects/YOUR_GROUP/YOUR_NETID/rupture/repo'
+rsync -avR ../data/./prepared ../data/./longperiod ../data/./greens \
+  YOUR_NETID@tillicum.hyak.uw.edu:/gpfs/projects/YOUR_GROUP/YOUR_NETID/rupture/cache/
 ```
 
-After the CPU project has produced its cache and manifest, transfer them once with rsync or Globus. Use EarthScope FedCatalog and EIDA routing to discover providers. Stage bulk downloads through a single host using the shared downloader, with 0.05 s before every request, 200 selection rows per metadata or waveform batch and a known one-minute waveform probe on unexpected empty responses. Only an empty waveform control starts the 330 s cooldown. Every array task can read the same cache. A GPU reservation charges for time spent waiting on remote data. Keep project limits synchronized with the monitoring host before each submission.
+The CPU event worker reads prepared short-period arrays and QC records from `prepared/`, global cleaned displacement from `longperiod/` and elementary Green’s functions from `greens/`. Shared data staging on one host uses both federators, a 0.05 s pause and up to 200 selections per metadata or waveform batch. The offline worker returns exit code 75 if any requested input or distance/depth cell still needs staging. The corresponding event attempt records the missing input. Transfer newly staged files before retrying. Check combined local and remote RAM, CPU and disk commitments before submitting.
 
 ## 3. Prepare one event
 
 On the login node, return to the work directory. The manifest is a plain text file with one unique event ID per line, with no header or blank lines. Keep the manifest used by a submitted job unchanged until the array finishes.
 
 ```bash
+cd "$RUPTURE_WORK/repo"
+module load conda
+conda create -y --prefix "$RUPTURE_WORK/env" -c conda-forge python=3.13 ffmpeg obspy numba pyproj threadpoolctl
+conda activate "$RUPTURE_WORK/env"
+python -m pip install --no-deps -e .
+python -m rupture.manifest > "$RUPTURE_WORK/manifests/events.txt"
+python -m rupture.manifest --set development > "$RUPTURE_WORK/manifests/development.txt"
+echo us1000h3p4 > "$RUPTURE_WORK/manifests/pilot.txt"
 cd "$RUPTURE_WORK"
 wc -l manifests/events.txt
-head -n 1 manifests/events.txt > manifests/pilot.txt
 ```
 
-The eventual executable worker must accept four positional arguments: event ID, staged cache directory, attempt output directory, and device (`cpu` or `gpu`). It must initialize the scientific environment, run the validated methods, write results inside the supplied attempt directory, and return zero only for a completed or documented scientific outcome. A GPU request must verify that its numerical backend really selected a GPU. In the commands below, `$RUPTURE_WORK/event-worker` means that executable. A fresh clone still needs the scientific implementation.
-
-When the project supplies its validated Conda environment file, load Conda on Tillicum and install the environment in project storage. The worker should activate that same environment inside every batch job. For example, with a released environment file named `environment.yml`:
-
-```bash
-module load conda
-conda env create --prefix "$RUPTURE_WORK/env" --file "$RUPTURE_WORK/repo/environment.yml"
-conda activate "$RUPTURE_WORK/env"
-```
+The pilot ID is the 2018 Palu earthquake. The frozen production manifest contains 392 distinct events outside the nine development references. Submit from the activated environment so the worker finds Python and FFmpeg. `repo/run_event.py` runs each method on the staged data, writes per-method products and records the outcome in `attempts.json`. A successful pilot exercises all four CPU methods. The guide’s GPU examples apply when an authorized GPU implementation becomes available.
 
 [UW Python environment guide](https://hyak.uw.edu/docs/guides/software/conda-python/)
 
-To learn Slurm before the worker is available, a small CPU-only job can print its hostname. Run it only when you want to submit a real cluster job. Save the job ID printed by `sbatch`.
+To practice submitting a single short job, a small CPU-only job can print its hostname. Run it only when you want to submit a real cluster job. Save the job ID printed by `sbatch`.
 
 ```bash
 sbatch --qos=normal --ntasks=1 --cpus-per-task=1 --mem=1G --time=00:05:00 --wrap='hostname'
@@ -92,7 +93,7 @@ For a scientific pilot, use the submission helper below. Its default action only
 
 ```bash
 cd "$RUPTURE_WORK"
-python3 repo/slurm/submit_catalog.py manifests/pilot.txt ./event-worker cache results/pilot-cpu \
+python3 repo/slurm/submit_catalog.py manifests/pilot.txt repo/run_event.py cache results/pilot-cpu \
   --device cpu --workers 1 --cpus 4 --ram-gib 12
 ```
 
@@ -109,9 +110,9 @@ Start from the pilot's peak memory, add headroom for large events and set `--ram
 Before each submission, use `squeue -u "$USER"` and check with the local operator for overlapping work. Enter the RAM and CPUs already promised to other project jobs with `--other-ram-gb` and `--other-cpus`. Slurm array throttles apply per array. The helper cannot see remote or future submissions from other terminals. Run a single project array at a time if outstanding reservations are unknown.
 
 ```bash
-python3 repo/slurm/submit_catalog.py manifests/events.txt ./event-worker cache results/catalog-cpu \
+python3 repo/slurm/submit_catalog.py manifests/events.txt repo/run_event.py cache results/catalog-cpu \
   --device cpu --workers 6 --cpus 4 --ram-gib 12
-python3 repo/slurm/submit_catalog.py manifests/events.txt ./event-worker cache results/catalog-gpu \
+python3 repo/slurm/submit_catalog.py manifests/events.txt repo/run_event.py cache results/catalog-gpu \
   --device gpu --workers 10 --cpus 4 --ram-gib 12
 ```
 

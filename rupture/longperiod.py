@@ -12,7 +12,7 @@ import requests
 from .acquire import FED,EIDA,atomic_bytes,parse_routes,partition,selection_key
 from .geometry import SPHERE,dimensions
 from .greens import DT,filter_displacement
-from .transport import Downloader,RetryLater,data_root,is_empty,save_json
+from .transport import Downloader,MissingStage,RetryLater,data_root,is_empty,offline,save_json
 
 
 def site_order(sites):
@@ -114,10 +114,12 @@ def one_site(site,stream,inv,origin,t,duration):
 
 
 def observed(event):
-    folder=data_root()/'longperiod'/event['id'];folder.mkdir(parents=True,exist_ok=True)
+    folder=data_root()/'longperiod'/event['id']
     saved=folder/'observed.npz'
     if saved.exists():
         with np.load(saved) as f:return dict(f)
+    if offline():raise MissingStage(f"Stage long-period observations for {event['id']} first")
+    folder.mkdir(parents=True,exist_ok=True)
     client=Downloader();sites=station_sites(event,client,folder)
     origin=UTCDateTime(event['utc']);duration=dimensions(event['mag'])[1]
     t=np.arange(-120.,min(3660.,max(s['dist'] for s in sites)*111.195/3.1+duration*.7+150),DT)

@@ -37,7 +37,7 @@ This is the decision register for the M7+ rupture-imaging project. Section 4 of 
 
 ### What would hold a method back from catalog interpretation?
 
-The initial 2012 Indian Ocean fit found a centroid at 32 s but did not recover the published 106 s secondary source. The current decision is to retain this as a failed secondary-source benchmark and test the published depth, waveform window and search resolution. An operator choice becomes relevant if the discrepancy persists and reproducing that feature would require a substantially more expensive method. Catalog tables should keep reference agreement, withheld prediction and successful execution as separate fields. [Observed example and publication](guides/multi-cmt.md#2012-indian-ocean-validation-in-progress)
+The initial 2012 Indian Ocean fit found a centroid at 32 s but did not recover the published 106 s secondary source. Holding the published positions and times fixed at 30 km improved independent prediction by only 0.5–1.1 percentage points when adding the second source across two tested windows. The current decision is to record the failed secondary-source check and test sensitivity to period band, coverage and search resolution. An operator choice becomes relevant if the discrepancy persists and reproducing that feature would require a substantially more expensive method. Catalog tables should keep reference agreement, withheld prediction and successful execution as separate fields. [Observed example and publication](guides/multi-cmt.md#2012-indian-ocean-validation-in-progress)
 
 ## Instructions already settled
 

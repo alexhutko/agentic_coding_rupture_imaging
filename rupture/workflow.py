@@ -17,7 +17,7 @@ from obspy import UTCDateTime
 
 from .catalog import events
 from .geometry import distance_deg
-from .transport import Downloader, data_root, save_json
+from .transport import Downloader, MissingStage, data_root, offline, save_json
 from .acquire import atomic_bytes, records, select_regions, stage
 from .quality import prepare, sac_records
 
@@ -63,6 +63,10 @@ def load_array(event,region=None,local=None):
     name=("local-"+hashlib.sha256(str(Path(local).resolve()).encode()).hexdigest()[:10] if local else
           ("published" if fixture else (region or select_regions(event)[0])))
     cache=data_root()/"prepared"/event["id"]/name
+    if offline():
+        if not (cache/"array.npz").is_file() or not (cache/"qc.json").is_file():
+            raise MissingStage(f"Stage prepared array {event['id']}/{name} first")
+        with np.load(cache/"array.npz") as f:return dict(f),cache,name
     cache.mkdir(exist_ok=True,parents=True)
     with (cache/"prepare.lock").open("a") as f:
         fcntl.flock(f,fcntl.LOCK_EX)

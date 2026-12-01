@@ -127,14 +127,25 @@ def waveform_control(content, selection=None):
     return None
 
 
+class MissingStage(FileNotFoundError):
+    """An offline worker needs another cached artifact from the staging host."""
+
+
+def offline():
+    return os.environ.get("RUPTURE_OFFLINE") == "1"
+
+
 class Downloader:
     def __init__(self, state_dir=None):
         self.directory = Path(state_dir) if state_dir else data_root() / ".requests"
-        self.directory.mkdir(parents=True, exist_ok=True)
+        if not offline():
+            self.directory.mkdir(parents=True, exist_ok=True)
         self.session = requests.Session()
 
     def request(self, url, params=None, *, body=None, kind="other", expect_data=True):
         """Return a response or raise RetryLater. Cooldowns survive process restarts."""
+        if offline():
+            raise MissingStage("Offline worker needs staged data from " + (urlsplit(url).hostname or "provider"))
         if body is not None and kind in ("stationxml", "waveform"):
             selections = [line for line in body.splitlines() if line.strip() and not line.startswith(b"#")
                           and b"=" not in line.split()[0]]

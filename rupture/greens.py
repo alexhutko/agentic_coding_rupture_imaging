@@ -7,7 +7,7 @@ import numpy as np
 from obspy import read
 from scipy.signal import butter,sosfiltfilt
 from .acquire import atomic_bytes
-from .transport import Downloader,data_root
+from .transport import Downloader,MissingStage,data_root,offline
 
 MODEL="ak135f_5s"
 DT=2.
@@ -43,6 +43,7 @@ def library(distance,depth):
     """One distance/depth cell serves all events; download once, filter and resample locally."""
     path=data_root()/"greens"/MODEL/f"{depth:03d}km"/f"{distance:03d}deg.npz"
     if not path.exists():
+        if offline():raise MissingStage(f"Stage {MODEL} at {distance} degrees and {depth} km first")
         params=dict(model=MODEL,format="miniseed",units="displacement",greensfunction=1,
                     sourcedistanceindegrees=distance,sourcedepthinmeters=depth*1000)
         response=Downloader().request("https://service.earthscope.org/irisws/syngine/1/query",params)
