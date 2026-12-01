@@ -1,13 +1,13 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 13:08:14 PST
+RUPTURE IMAGING   2026-12-01 13:10:00 PST
 Planning complete. Scientific implementation is awaiting authorization.
 Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
-AI cost (est.)       $15.74 used  |  ~$900 remaining  |  ~$916 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 30.5 min
+AI cost (est.)       $16.06 used  |  ~$900 remaining  |  ~$916 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 30.9 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         0 B peak  |  cap 200 GB
-Project disk         709 kB allocated  |  cap 500 GB
+Project disk         737 kB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
@@ -30,7 +30,7 @@ Catalog and validation
   Log insufficient coverage and failed attempts. Keep each method's eligible-event denominator.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 709.8 GB available; 547.8 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 710.1 GB available; 548.1 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=200. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 cores at six concurrent jobs. Actual CPU time and peak RAM require benchmark runs.
@@ -46,4 +46,4 @@ Compute and spending
 Evidence and handoff
   metaprompt.txt contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 13:10:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 13:20:00 PST.
