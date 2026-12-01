@@ -1,13 +1,13 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 15:10:00 PST
+RUPTURE IMAGING   2026-12-01 15:15:51 PST
 Scientific implementation in progress on local CPUs.
 Four methods have observed reference products. Palu’s two fitted centroids overlap in time. The independent 2012 Sumatra check supports the main centroid and leaves the published later subevent unresolved.
-AI cost (est.)       $40.37 used  |  ~$900 remaining  |  ~$940 projected  |  cap $1,000
+AI cost (est.)       $41.78 used  |  ~$900 remaining  |  ~$942 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.7 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.9680 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.0523 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         811 MB allocated  |  cap 500 GB
+Project disk         854 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
@@ -36,7 +36,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 711.7 GB available; 549.7 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 709.0 GB available; 547.0 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Staged pilot wall time per event, four methods and all figures: roughly 53 s Palu and 94 s Tohoku on four CPUs. Maule acquisition and QC alone took 505 s. See validation/cached-runtimes.csv. Full-catalog cold-cache cost remains provisional.
@@ -55,22 +55,20 @@ Evidence and handoff
   Live reports share this snapshot. Next regular refresh: 2026-12-01 15:20:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 15:10:00 PST
-Operator notes last revised: 2026-12-01T23:03+00:00
+Snapshot: 2026-12-01 15:15:51 PST
+Operator notes last revised: 2026-12-01T23:15+00:00
 
 Products present at this snapshot
-  Development event IDs with a summary and rupture figure: Backprojection 8, MUSIC 8, Compressive sensing 8, Multi-CMT 9.
+  Development event IDs with a summary and rupture figure: Backprojection 9, MUSIC 9, Compressive sensing 9, Multi-CMT 9.
   Catalog event IDs with a summary and rupture figure: Backprojection 1, MUSIC 1, Compressive sensing 1, Multi-CMT 0.
   Long-period observation sets prepared for CMT fitting: 9.
 
 Reference and catalog attempts on this host
-  Started with no recorded outcome
-    2026-12-01 23:07 UTC  sumatra-2004 / Backprojection
   Latest recorded method outcomes
+    2026-12-01 23:12 UTC  sumatra-2004 / Compressive sensing — finished
+    2026-12-01 23:11 UTC  sumatra-2004 / MUSIC — finished
+    2026-12-01 23:11 UTC  sumatra-2004 / Backprojection — finished
     2026-12-01 23:07 UTC  wenchuan / Compressive sensing — finished
-    2026-12-01 23:06 UTC  wenchuan / MUSIC — finished
-    2026-12-01 23:06 UTC  wenchuan / Backprojection — finished
-    2026-12-01 23:05 UTC  turkiye / Compressive sensing — finished
 
 Current work and next checkpoints
   - Acquisition: all nine long-period sets are staged. The short-period preprocessor now checks instrument clipping before deconvolution and accepts local miniSEED plus StationXML. Federated staging and alternative-array checks continue.
@@ -87,6 +85,7 @@ Ambiguities resolved and why
   - Used separate model-selection and verification stations. Palu’s model order changed when we corrected synthetic geometry, and its two surviving centroids share the same time. Flagged the timing and moment tradeoff.
   - Changing the 2012 trial depth from 20 to 30 km did not explain the missing late source. Retained the failed subevent benchmark in the guide and decision register.
   - Two independent off-axis Syngine requests showed that spherical travel angles must use geocentric latitude. Unconverted angles changed waveforms by 9–14% in this check. Corrected the forward calculation and repeated the reference fits.
+  - The operator authorized rewriting GitHub history to keep the original prompt local. Verified every published commit in a fresh clone and confirmed that the local text and PDF are byte-identical. GitHub still served the old commit URLs when checked. The cleaned Markdown stays public.
 
 Working assumptions and limitations
   - The current short-period products use direct P, the iasp91 travel-time model, relative onset timing and a 0.5–1.5 Hz imaging band. These measure coherent radiation.
@@ -98,7 +97,6 @@ Working assumptions and limitations
 Operator decisions and triggers
   - Continue CPU work under the shared caps. A forecast above the AI budget or an actual GPU run requires an operator decision.
   - Use the 17 public Japanese sites surviving Chignik QC for main-burst timing. Cross-check finer locations with an independent array. Adding 73 F-net coordinates yielded no narrower epicentral point-source footprint. A direct waveform comparison remains conditional on access.
-  - Open now: the original prompt and its PDF remain recoverable in older Git commits. The current tree has the cleaned Markdown only. An instruction from the operator is required before rewriting shared history. This leaves scientific work free to proceed.
 
   DECISIONS.md records decision options and working defaults.
   validation/ contains measured checks. An image or an attempted run alone does not establish validation.
