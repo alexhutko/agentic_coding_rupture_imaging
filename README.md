@@ -8,21 +8,24 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Scientific implementation in progress on local CPUs. Four methods have observed reference products. Palu’s two fitted centroids overlap in time. The independent 2012 Sumatra check supports the main centroid and leaves the published later subevent unresolved.
+Validating the nine reference earthquakes. All four methods produced results for all nine references. Testing MUSIC rank and sparse regularization on staged waveforms. The 392-event production run has not started.
 
-Snapshot at 2026-12-01 15:40:00 PST.
+Snapshot at 2026-12-01 15:41:14 PST.
 
 ```text
-AI cost (est.)       $42.84 used  |  ~$900 remaining  |  ~$943 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.7 h
+AI cost (est.)       $43.59 used  |  $956.41 budget left of $1,000
+AI usage             last record 2026-12-01 15:41:12 PST  |  6 new responses (+$0.75) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.8 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.0845 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.1581 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         847 MB allocated  |  cap 500 GB
+Project disk         852 MB allocated  |  cap 500 GB
+Local seismic jobs   1 running
+AI cost forecast     ~$900 additional  |  ~$944 total
 Cap check            within current guidance
 ```
 
-Next milestone: Test repeatable reference-event features, remaining array outcomes, longer-period multi-CMT and short-period parameter sensitivity before the 392-event production run.
+Next milestone: Compare burst locations across MUSIC ranks for Palu and Tohoku and test sparse penalties against withheld stations for Palu, Tohoku and Illapel.
 
 <!-- status:end -->
 
