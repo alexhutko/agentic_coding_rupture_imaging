@@ -1,15 +1,15 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 14:47:06 PST
+Snapshot: 2026-12-01 14:47:40 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Scientific implementation in progress on local CPUs.
 Three short-period methods have reference-event products. The first long-period Palu fit has weak held-out prediction. Japanese-array tests support main-burst timing and flag unstable fine locations.
-AI cost (est.)       $33.62 used  |  ~$900 remaining  |  ~$934 projected  |  cap $1,000
+AI cost (est.)       $33.82 used  |  ~$900 remaining  |  ~$934 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.4 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.2014 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         956 MB peak  |  cap 500 GB
-Project disk         606 MB allocated  |  cap 500 GB
+Project disk         607 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
@@ -23,7 +23,7 @@ Check local read/write access and retrieve a known waveform through the guarded 
 Use EarthScope FedCatalog and EIDA routing for station metadata and waveforms at multiple data centers.
 Before every request wait 0.05 s. Bulk metadata and waveform POSTs take at most 200 rows; serialize across jobs.
 On unexpected empty data, probe a known one-minute waveform first. Only an empty control starts the 330 s cooldown.
-Use full and Japan-sized North American arrays for Tohoku, then Japanese stations for Chignik. Report whether F-net adds resolution.
+Read the measured Chignik and Tohoku subset results in guides/backprojection.md before interpreting Japanese array locations.
 For BP cull on SNR and MCCC before selection. Test adaptive counts including all usable sites.
 Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution or stability improves.
 Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.
