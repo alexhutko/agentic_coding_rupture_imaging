@@ -10,7 +10,7 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Scientific implementation in progress on local CPUs. Four methods have observed reference products. Palu’s two fitted centroids overlap in time. The independent 2012 Sumatra check supports the main centroid and leaves the published later subevent unresolved.
 
-Snapshot at 2026-12-01 15:20:00 PST.
+Snapshot at 2026-12-01 15:30:00 PST.
 
 ```text
 AI cost (est.)       $42.08 used  |  ~$900 remaining  |  ~$942 projected  |  cap $1,000
