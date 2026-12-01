@@ -70,13 +70,29 @@ def local_key(directory):
 
 def load_array(event,region=None,local=None):
     if not local and not region and event.get("reference") not in FIXTURES:
-        failures=[]
+        selection_file=data_root()/"prepared"/event["id"]/"selected.json"
+        if selection_file.exists():
+            selection=json.loads(selection_file.read_text())
+            if selection.get("qc_version")==2:
+                try:return load_array(event,selection["selected"])
+                except (ArrayQualityError,MissingStage,RetryLater,RuntimeError):pass
+        trials=[];best=None
         for candidate in select_regions(event):
             try:
-                return load_array(event,candidate)
+                trial=load_array(event,candidate)
             except (ArrayQualityError,MissingStage,RetryLater,RuntimeError) as exc:
-                failures.append(candidate+" "+str(exc))
-        message="No eligible prepared array for "+event["id"]+". "+ " | ".join(failures)
+                trials.append(dict(region=candidate,status=str(exc)))
+                continue
+            sites=len(trial[0]["ids"])
+            trials.append(dict(region=candidate,eligible_sites=sites))
+            if best is None or sites>len(best[0]["ids"]):best=trial
+            # Make an effort to find coverage before accepting a small first choice.
+            # Keep every available site in the selected array; this is no upper bound.
+            if sites>=50:break
+        if best is not None:
+            if not offline():save_json(selection_file,dict(selected=best[2],trials=trials,qc_version=2))
+            return best
+        message="No eligible prepared array for "+event["id"]+". "+str(trials)
         if offline():raise MissingStage(message)
         raise RuntimeError(message)
     fixture=not local and not region and event.get("reference") in FIXTURES
