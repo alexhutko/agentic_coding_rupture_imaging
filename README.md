@@ -10,11 +10,11 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Planning complete. Scientific implementation is awaiting authorization. Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
 
-Snapshot at 2026-12-01 14:08:52 PST.
+Snapshot at 2026-12-01 14:10:00 PST.
 
 ```text
-AI cost (est.)       $22.08 used  |  ~$900 remaining  |  ~$922 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 50.0 min
+AI cost (est.)       $22.27 used  |  ~$900 remaining  |  ~$922 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 50.3 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         647 kB peak  |  cap 500 GB
