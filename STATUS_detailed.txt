@@ -1,13 +1,13 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 14:50:00 PST
+RUPTURE IMAGING   2026-12-01 14:50:53 PST
 Scientific implementation in progress on local CPUs.
 Three short-period methods have reference-event products. The first long-period Palu fit has weak held-out prediction. Japanese-array tests support main-burst timing and flag unstable fine locations.
-AI cost (est.)       $34.50 used  |  ~$900 remaining  |  ~$934 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.4 h
+AI cost (est.)       $34.85 used  |  ~$900 remaining  |  ~$935 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.5 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.2023 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         956 MB peak  |  cap 500 GB
-Project disk         607 MB allocated  |  cap 500 GB
+Local CPU            0.2219 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         1.14 GB peak  |  cap 500 GB
+Project disk         608 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
@@ -55,16 +55,17 @@ Evidence and handoff
   Live reports share this snapshot. Next regular refresh: 2026-12-01 15:00:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 14:50:00 PST
-Operator notes last revised: 2026-12-01T22:47+00:00
+Snapshot: 2026-12-01 14:50:53 PST
+Operator notes last revised: 2026-12-01T22:50+00:00
 
 Products present at this snapshot
-  Development event IDs with a summary and rupture figure: Backprojection 3, MUSIC 3, Compressive sensing 3, Multi-CMT 0.
+  Development event IDs with a summary and rupture figure: Backprojection 3, MUSIC 3, Compressive sensing 3, Multi-CMT 1.
   Catalog event IDs with a summary and rupture figure: Backprojection 1, MUSIC 1, Compressive sensing 1, Multi-CMT 0.
   Long-period observation sets prepared for CMT fitting: 7.
 
 Reference and catalog attempts on this host
   Started with no recorded outcome
+    2026-12-01 22:50 UTC  indian-ocean / Multi-CMT
     2026-12-01 22:43 UTC  maule / Backprojection
   Latest recorded method outcomes
     2026-12-01 22:43 UTC  illapel / Compressive sensing — finished
@@ -94,7 +95,7 @@ Working assumptions and limitations
 Operator decisions and triggers
   - Continue CPU work under the shared caps. A forecast above the AI budget or an actual GPU run requires an operator decision.
   - Use the 17 public Japanese sites surviving Chignik QC for main-burst timing. Cross-check finer locations with an independent array. Adding 73 F-net coordinates yielded no narrower epicentral point-source footprint. A direct waveform comparison remains conditional on access.
-  - Catalog cutoff, Türkiye reference, Green’s-function model and public publication choices are recorded in DECISIONS.md.
+  - Open now: the original prompt and its PDF remain recoverable in older Git commits. The current tree has the cleaned Markdown only. An instruction from the operator is required before rewriting shared history. This leaves scientific work free to proceed.
 
   DECISIONS.md records decision options and working defaults.
   validation/ contains measured checks. An image or an attempted run alone does not establish validation.
