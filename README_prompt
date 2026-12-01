@@ -1,20 +1,20 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 14:50:53 PST
+Snapshot: 2026-12-01 14:52:58 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Scientific implementation in progress on local CPUs.
 Three short-period methods have reference-event products. The first long-period Palu fit has weak held-out prediction. Japanese-array tests support main-burst timing and flag unstable fine locations.
-AI cost (est.)       $34.85 used  |  ~$900 remaining  |  ~$935 projected  |  cap $1,000
+AI cost (est.)       $35.63 used  |  ~$900 remaining  |  ~$936 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.5 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.2219 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         1.14 GB peak  |  cap 500 GB
-Project disk         608 MB allocated  |  cap 500 GB
+Local CPU            0.2816 core-h total  |  6.9 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         1.17 GB peak  |  cap 500 GB
+Project disk         660 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
 metaprompt.md first. Check live status against this timestamp. Continue from verified outputs.
-Last milestone: Measured Chignik and North American station geometry, calibrated physical Green’s functions and fit 23 three-component Palu stations.
+Last milestone: Measured independent-station fits for Palu and 2012 Sumatra. Four complete Palu products and the Japanese station sensitivity experiment are available.
 Next milestone: Test multi-CMT against published Sumatra sources, check sparse recovery and independent-array agreement, and continue the remaining reference attempts.
 Scientific work authorization: Local CPU implementation, reference validation and catalog execution authorized. GPU execution requires separate authorization.
 Tillicum status: CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
@@ -30,8 +30,8 @@ Reuse event map bounds, time/distance axes and compatible stations. Read the fou
 Develop in this order and compare to the source papers before expanding to the catalog:
   Backprojection — Prototype running on reference data. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
   MUSIC — Prototype produced Palu and Tohoku images. Check: Compare subspace images with Palu and Tohoku reference outputs.
-  Compressive sensing — Prototype under stability testing. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
-  Multi-CMT — Calibrated and fit the first observed event. Check: Compare model order, held-out waveforms and reference Sumatra centroids.
+  Compressive sensing — Initial sparse images include held-out predictions and convergence checks. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
+  Multi-CMT — Initial observed fits and clean point-source checks available. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
 
 Benchmark 1 vs 4 CPUs on a few references only. Include linear and default square-root stacks,
 array response functions, record sections, shared-scale maps, rupture-speed plots and final animations.

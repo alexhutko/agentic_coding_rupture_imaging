@@ -1,26 +1,26 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 14:50:53 PST
+RUPTURE IMAGING   2026-12-01 14:52:58 PST
 Scientific implementation in progress on local CPUs.
 Three short-period methods have reference-event products. The first long-period Palu fit has weak held-out prediction. Japanese-array tests support main-burst timing and flag unstable fine locations.
-AI cost (est.)       $34.85 used  |  ~$900 remaining  |  ~$935 projected  |  cap $1,000
+AI cost (est.)       $35.63 used  |  ~$900 remaining  |  ~$936 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.5 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.2219 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         1.14 GB peak  |  cap 500 GB
-Project disk         608 MB allocated  |  cap 500 GB
+Local CPU            0.2816 core-h total  |  6.9 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         1.17 GB peak  |  cap 500 GB
+Project disk         660 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
 Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Completed: Measured Chignik and North American station geometry, calibrated physical Green’s functions and fit 23 three-component Palu stations.
+Completed: Measured independent-station fits for Palu and 2012 Sumatra. Four complete Palu products and the Japanese station sensitivity experiment are available.
 Next: Test multi-CMT against published Sumatra sources, check sparse recovery and independent-array agreement, and continue the remaining reference attempts.
 Elapsed forecast: about 5–14 days from project start, subject to shared-host availability
 
 Methods, in development order
   Backprojection — Prototype running on reference data. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
   MUSIC — Prototype produced Palu and Tohoku images. Check: Compare subspace images with Palu and Tohoku reference outputs.
-  Compressive sensing — Prototype under stability testing. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
-  Multi-CMT — Calibrated and fit the first observed event. Check: Compare model order, held-out waveforms and reference Sumatra centroids.
+  Compressive sensing — Initial sparse images include held-out predictions and convergence checks. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
+  Multi-CMT — Initial observed fits and clean point-source checks available. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
 
 3. Detailed status
 Catalog and validation
@@ -36,7 +36,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 707.6 GB available; 545.6 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 707.9 GB available; 545.9 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 cores at six concurrent jobs. Actual CPU time and peak RAM require benchmark runs.
@@ -55,29 +55,29 @@ Evidence and handoff
   Live reports share this snapshot. Next regular refresh: 2026-12-01 15:00:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 14:50:53 PST
-Operator notes last revised: 2026-12-01T22:50+00:00
+Snapshot: 2026-12-01 14:52:58 PST
+Operator notes last revised: 2026-12-01T22:52+00:00
 
 Products present at this snapshot
-  Development event IDs with a summary and rupture figure: Backprojection 3, MUSIC 3, Compressive sensing 3, Multi-CMT 1.
+  Development event IDs with a summary and rupture figure: Backprojection 4, MUSIC 3, Compressive sensing 3, Multi-CMT 3.
   Catalog event IDs with a summary and rupture figure: Backprojection 1, MUSIC 1, Compressive sensing 1, Multi-CMT 0.
-  Long-period observation sets prepared for CMT fitting: 7.
+  Long-period observation sets prepared for CMT fitting: 9.
 
 Reference and catalog attempts on this host
   Started with no recorded outcome
-    2026-12-01 22:50 UTC  indian-ocean / Multi-CMT
-    2026-12-01 22:43 UTC  maule / Backprojection
+    2026-12-01 22:52 UTC  tohoku / Multi-CMT
+    2026-12-01 22:52 UTC  maule / MUSIC
   Latest recorded method outcomes
+    2026-12-01 22:52 UTC  maule / Backprojection — finished
+    2026-12-01 22:52 UTC  sumatra-2004 / Multi-CMT — finished
+    2026-12-01 22:51 UTC  indian-ocean / Multi-CMT — finished
     2026-12-01 22:43 UTC  illapel / Compressive sensing — finished
-    2026-12-01 22:42 UTC  illapel / MUSIC — finished
-    2026-12-01 22:42 UTC  illapel / Backprojection — finished
-    2026-12-01 22:39 UTC  ak0219neiszm / Compressive sensing — finished
 
 Current work and next checkpoints
   - Acquisition: fixed the shared downloader and verified IU.MAJO.00.BHZ from the staging host. Stage the remaining reference arrays and retain recoverable provider failures.
   - Backprojection: Palu, Tohoku, Illapel and Chignik have products. Compare remaining reference arrays and quantify how array geometry affects each claimed feature.
-  - MUSIC and sparse imaging: both recovered a planted source 20 km east and 20 km south. Compare observed burst locations, rank or penalty changes and held-out traces.
-  - Multi-CMT: processed 23 public Palu stations. One centroid explains 70% of fit data and 27% at withheld sites. A second candidate improved fit but its tensor was rank deficient. Gather observed reference fits and test model assumptions.
+  - MUSIC and sparse imaging: the Palu sparse fit predicted 9% of weighted withheld energy over five windows and reached the map boundary. Check penalty, convergence and alternative arrays before interpreting secondary sources.
+  - Multi-CMT: Palu has a complete fit, records, point-source recovery and two movies. Independent stations give 28% variance reduction. The first 2012 Sumatra pass returns a 32 s centroid but misses the published secondary source at 106 s. Check depth and waveform windows before catalog use.
   - Catalog: the frozen list contains 401 unique event IDs. Hold the production rollout for method validation and measured resource checks.
 
 Ambiguities resolved and why
@@ -85,12 +85,13 @@ Ambiguities resolved and why
   - Selected the later Mw7.5 Türkiye earthquake for supershear development. Kept the Mw7.8 mainshock in the catalog.
   - An empty selection can indicate either absent coverage or a block. Only an empty one-minute waveform control starts the automatic 330 s wait; any matching samples clear that question.
   - Used 2018 Palu and 2011 Tohoku public author-supplied waveforms to separate imaging checks from data-center access problems.
+  - Separated long-period model selection from the final prediction check. For Palu, a second centroid improved the selection score by less than one percentage point, below the five-point working threshold.
 
 Working assumptions and limitations
   - The current short-period products use direct P, the iasp91 travel-time model, relative onset timing and a 0.5–1.5 Hz imaging band. These measure coherent radiation.
   - Across eight 17-station Tohoku subsets chosen to resemble Japanese coverage, strongest-burst timing differed by 0–4 s, while 90th-percentile location shifts reached 692–1,184 km against the full 105-site array. These are relative discrepancies on another earthquake.
   - Matched bright Palu frames against the author example. Conventional BP median separation was about 9 km over 11 frames. MUSIC matched two bright frames and the sparse result was less stable.
-  - Long-period fitting uses observed displacement and physical Green’s functions. A successful numerical calibration establishes units and orientation; earthquake-model validation comes from withheld records.
+  - Multi-CMT assumes 80–250 s displacement, the ak135f_5s model and zero tensor trace for tectonic events. Separate station groups fit the tensors, choose the source count and assess prediction. Palu’s ideal source is recovered exactly, while prediction at independent real stations remains weak.
 
 Operator decisions and triggers
   - Continue CPU work under the shared caps. A forecast above the AI budget or an actual GPU run requires an operator decision.
