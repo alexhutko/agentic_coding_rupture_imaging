@@ -10,15 +10,15 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Scientific implementation in progress on local CPUs. Four methods have observed reference products. Palu’s two fitted centroids overlap in time. The independent 2012 Sumatra check supports the main centroid and leaves the published later subevent unresolved.
 
-Snapshot at 2026-12-01 15:15:51 PST.
+Snapshot at 2026-12-01 15:20:00 PST.
 
 ```text
-AI cost (est.)       $41.78 used  |  ~$900 remaining  |  ~$942 projected  |  cap $1,000
+AI cost (est.)       $42.08 used  |  ~$900 remaining  |  ~$942 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.7 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            1.0523 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         854 MB allocated  |  cap 500 GB
+Project disk         843 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 
