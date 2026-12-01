@@ -34,12 +34,18 @@ def main():
         command=[sys.executable,str(Path(__file__).resolve().parent/SCRIPTS[method]),args.event,
                  '--cpus',str(args.cpus),'--output',str(dest)]
         tic=monotonic()
-        result=subprocess.run(command)
-        if result.returncode==0:
+        last_line=''
+        with (output/(method+'.log')).open('a') as log:
+            with subprocess.Popen(command,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True) as child:
+                for line in child.stdout:
+                    print(line,end='',flush=True);log.write(line)
+                    if line.strip():last_line=line.strip()
+                code=child.wait()
+        if code==0:
             attempts[method]=dict(status='finished',result=f'{method}/summary.json')
         else:
-            status='needs staging' if result.returncode==75 else 'requires review'
-            attempts[method]=dict(status=status,exit_code=result.returncode)
+            status='needs staging' if code==75 else 'requires review'
+            attempts[method]=dict(status=status,exit_code=code,reason=last_line,log=method+'.log')
         attempts[method]['process_elapsed_s']=round(monotonic()-tic,3)
         save_json(ledger,attempts)
     if any(row['status']=='needs staging' for row in attempts.values()):return 75

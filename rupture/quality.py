@@ -32,6 +32,25 @@ def sac_records(directory):
             yield tr,float(tr.stats.sac.stla),float(tr.stats.sac.stlo)
 
 
+class ArrayQualityError(ValueError):
+    def __init__(self, message, audit):
+        super().__init__(message)
+        self.audit=audit
+
+
+def clipped(trace):
+    """Four or more consecutive samples at a nonzero signal rail indicate saturation."""
+    x=np.asarray(trace.data)
+    if x.size<5 or not np.all(np.isfinite(x)) or np.ptp(x.astype(float))==0:return False
+    low,high=np.min(x),np.max(x)
+    center=np.median(x)
+    for rail in (low,high):
+        if rail==0 or abs(rail-center)<.25*(float(high)-float(low)):continue
+        hits=x==rail
+        if np.any(hits[:-3]&hits[1:-2]&hits[2:-1]&hits[3:]):return True
+    return False
+
+
 def rms(x):
     return np.sqrt(np.mean(x*x))
 
@@ -99,6 +118,8 @@ def prepare(event, records):
     for tr,lat,lon in records:
         row=dict(id=tr.id,lat=float(lat),lon=float(lon))
         audit.append(row)
+        if tr.stats.get('rupture_clipped',False) or clipped(tr):
+            row['reason']='sustained clipping at a signal rail';continue
         dist=float(distance_deg(event["lat"],event["lon"],lat,lon))
         if not 25 <= dist <= 94:
             row["reason"]="outside direct-P distance interval";continue
@@ -128,7 +149,7 @@ def prepare(event, records):
             row["reason"]="duplicate site record";continue
         if old is not None:old[-1]["reason"]="duplicate site record"
         candidates[site]=(snr,lat,lon,x/a,y[align],row)
-    if len(candidates)<5:raise ValueError(f"only {len(candidates)} records passed noise and coverage checks")
+    if len(candidates)<5:raise ArrayQualityError(f"only {len(candidates)} records passed noise and coverage checks",audit)
     vals=list(candidates.values())
     lag,cc,error,good=multichannel_lags(np.asarray([v[4] for v in vals]))
     # Different network codes can operate at the same physical facility.
@@ -142,7 +163,7 @@ def prepare(event, records):
         if any(distance_deg(lat,lon,vals[j][1],vals[j][2])<.009 for j in accepted):
             row["reason"]="colocated within 1 km";continue
         accepted.append(idx);row["reason"]="kept"
-    if len(accepted)<5:raise ValueError(f"only {len(accepted)} independent sites passed MCCC")
+    if len(accepted)<5:raise ArrayQualityError(f"only {len(accepted)} independent sites passed MCCC",audit)
     i=np.array(accepted); ids=np.array([vals[j][-1]["id"] for j in i])
     raw=np.array([vals[j][3] for j in i],np.float32)
     aligned=np.array([np.interp(time+lag[j],time,vals[j][3],left=np.nan,right=np.nan) for j in i],np.float32)

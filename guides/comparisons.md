@@ -25,6 +25,19 @@ Add one shared waveform/metadata cache of roughly 40–200 MiB/event and a share
 
 During development, time the same few reference events on 1 and 4 CPUs with identical outputs; add 8 if useful. Include a long rupture and a dense array. Record core-hours, total elapsed minutes, number of workers, aggregate peak RAM, temporary high-water disk usage, final retained bytes, CPU model, stations, grid cells and windows. List download, computation and rendering separately. Use the measured relationship to update these tables before launching the remaining catalog. [Estimate workbook](../rupture-imaging-estimate.xlsx)
 
+## Measured wall time on staged events
+
+Each measurement includes a fresh Python process, the inversion, diagnostic figures and both movies. The Palu and Tohoku references used 61 and 105 short-period sites and 23 and 17 three-component long-period sites, respectively. The measurements overlapped on a shared machine. CPU seconds and peak RSS for each Python worker are in the linked table. Data acquisition is separate. Maule took 505 seconds to acquire and QC its 799 accepted North American sites on its first run.
+
+| Method | Palu 1 CPU | Palu 4 CPUs | Tohoku 1 CPU | Tohoku 4 CPUs |
+|---|---:|---:|---:|---:|
+| Backprojection | 12.6 s | 11.8 s | 26.3 s | 21.5 s |
+| MUSIC | 8.8 s | 9.1 s | 16.9 s | 16.8 s |
+| Compressive sensing | 19.5 s | 20.3 s | 43.3 s | 40.7 s |
+| Multi-CMT | 12.3 s | 12.1 s | 14.7 s | 14.9 s |
+
+Use one to four cores per event according to array size. For small cached events these measurements support parallelizing separate earthquakes before assigning additional cores to each inversion. Downloading, expanding large arrays, retrying providers and additional validation experiments can dominate elapsed time. [Per-method CPU, RAM and product sizes](../validation/cached-runtimes.csv)
+
 ## Acquisition preflight
 
 Build a federated channel inventory for the event time, checking EarthScope FedCatalog and EIDA routing. Resolve overlaps by network, station, location, channel, epoch and actual sample coverage. Request metadata and waveforms from the routed data center over HTTPS, using one shared serial downloader. Wait 0.05 seconds before every request, including metadata, discovery, probes, redirects and retries. Group explicit channel/time selection rows by provider in bulk POSTs of at most 200 rows for both StationXML and waveforms. Check sample rate, continuity and response validity; try an alternate advertised provider for missing segments. Back off on HTTP 429 or service failures and record unavailable segments. Save the exact origin, provider URL, request window, units, response epoch and data checksum in the event manifest. [EarthScope FedCatalog](https://service.earthscope.org/irisws/fedcatalog/1/) · [EIDA routing](https://www.orfeus-eu.org/data/eida/webservices/routing/)

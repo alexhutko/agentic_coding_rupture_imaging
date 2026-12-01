@@ -11,7 +11,7 @@ import subprocess
 import sys
 import time
 
-from limits import HERE, ROOT, read_caps, save_text
+from limits import allocated_bytes, HERE, ROOT, read_caps, save_text
 
 SLICE = "ruptureimaging.slice"
 USER_UNIT = f"user@{os.getuid()}.service"
@@ -183,7 +183,7 @@ def run(command):
     if any(caps.get(key) == 0 for key in ("CPUS", "RAM_GB", "CPU_HOURS", "DISK_GB")):
         raise SystemExit("Local work has a zero limit in USAGE_CAP.txt.")
     if "DISK_GB" in caps:
-        disk = int(subprocess.check_output(["du", "-s", "-B1", "--", str(ROOT)], text=True).split()[0])
+        disk = allocated_bytes(ROOT)
         if disk >= caps["DISK_GB"] * 1e9:
             raise SystemExit("Project disk use meets or exceeds DISK_GB.")
     subprocess.run(["systemctl", "--user", "start", SLICE], check=True)

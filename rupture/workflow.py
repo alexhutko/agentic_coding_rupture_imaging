@@ -17,9 +17,9 @@ from obspy import UTCDateTime
 
 from .catalog import events
 from .geometry import distance_deg
-from .transport import Downloader, MissingStage, data_root, offline, save_json
-from .acquire import atomic_bytes, records, select_regions, stage
-from .quality import prepare, sac_records
+from .transport import Downloader, MissingStage, RetryLater, data_root, offline, save_json
+from .acquire import atomic_bytes, local_records, records, select_regions, stage
+from .quality import ArrayQualityError, prepare, sac_records
 
 FIXTURES={"tohoku":"TohokuTAData","palu":"PaluAUData"}
 MUSIC_REV="3c415db41fcb7e478e9c440676b8b7936c97afa5"
@@ -58,9 +58,29 @@ def resolve(args):
     return matches[0]
 
 
+def local_key(directory):
+    root=Path(directory).resolve()
+    digest=hashlib.sha256(str(root).encode())
+    for file in sorted(root.iterdir()):
+        if file.is_file():
+            info=file.stat()
+            digest.update(str((file.name,info.st_size,info.st_mtime_ns)).encode())
+    return "local-"+digest.hexdigest()[:12]
+
+
 def load_array(event,region=None,local=None):
+    if not local and not region and event.get("reference") not in FIXTURES:
+        failures=[]
+        for candidate in select_regions(event):
+            try:
+                return load_array(event,candidate)
+            except (ArrayQualityError,MissingStage,RetryLater,RuntimeError) as exc:
+                failures.append(candidate+" "+str(exc))
+        message="No eligible prepared array for "+event["id"]+". "+ " | ".join(failures)
+        if offline():raise MissingStage(message)
+        raise RuntimeError(message)
     fixture=not local and not region and event.get("reference") in FIXTURES
-    name=("local-"+hashlib.sha256(str(Path(local).resolve()).encode()).hexdigest()[:10] if local else
+    name=(local_key(local) if local else
           ("published" if fixture else (region or select_regions(event)[0])))
     cache=data_root()/"prepared"/event["id"]/name
     if offline():
@@ -71,14 +91,27 @@ def load_array(event,region=None,local=None):
     with (cache/"prepare.lock").open("a") as f:
         fcntl.flock(f,fcntl.LOCK_EX)
         file=cache/"array.npz"
-        if not file.exists():
+        # Online staging upgrades old QC caches from their original inputs.
+        # An offline clone may still run an older prepared cache, marked in its summary.
+        fresh=False
+        if file.is_file():
+            with np.load(file) as saved:fresh="qc_version" in saved and int(saved["qc_version"])>=2
+        if not fresh:
             if local:
-                vals=sac_records(local)
+                vals=local_records(local)
             elif fixture:
                 vals=sac_records(example_dir(event["reference"]))
             else:
-                vals=records(stage(event,name))
-            data,audit=prepare(event,vals)
+                store=data_root()/"fdsn"/event["id"]/name
+                if not (store/"manifest.json").is_file() or not json.loads((store/"manifest.json").read_text()).get("files"):
+                    store=stage(event,name)
+                vals=records(store)
+            try:
+                data,audit=prepare(event,vals)
+            except ArrayQualityError as exc:
+                save_json(cache/"qc.json",exc.audit)
+                raise
+            data["qc_version"]=2
             save_json(cache/"qc.json",audit)
             with tempfile.NamedTemporaryFile(dir=cache,delete=False) as tmp:
                 np.savez_compressed(tmp,**data);tmp.flush();os.replace(tmp.name,file)
@@ -96,7 +129,7 @@ def parser(method):
         p.add_argument("--cmt-depth",type=int,help="trial centroid depth in km")
         p.add_argument("--full-tensor",action="store_true",help="allow an isotropic component")
     p.add_argument("--array",help="virtual array: NA, EU, AU, JP, AK, SA or AF")
-    p.add_argument("--local-data",type=Path,help="local SAC directory for short periods, or an observed.npz file for CMT")
+    p.add_argument("--local-data",type=Path,help="local SAC or miniSEED + StationXML directory for short periods, or an observed.npz file for CMT")
     p.add_argument("--cpus",type=int,default=1);p.add_argument("--stations",type=int)
     p.add_argument("--spacing",type=float,help="source grid spacing in km")
     p.add_argument("--root",type=float,default=2);p.add_argument("--device",choices=["cpu","gpu","auto"],default="cpu")
@@ -161,7 +194,7 @@ def run(method,args):
                            render_s=round(monotonic()-tic,3),elapsed_s=round(monotonic()-started,3),
                            cpus_requested=args.cpus,process_peak_rss_mib=round(usage.ru_maxrss/1024,1),
                            process_cpu_s=round(usage.ru_utime+usage.ru_stime,3),band_hz=[.5,1.5],
-                           sites_qc=len(data["ids"]),qc_counts=dict(Counter(x["reason"] for x in json.loads((cache/"qc.json").read_text()))),
+                           sites_qc=len(data["ids"]),qc_version=int(data.get("qc_version",1)),qc_counts=dict(Counter(x["reason"] for x in json.loads((cache/"qc.json").read_text()))),
                            fitted_magnitude=None,catalog_magnitude=event["mag"],
                            array_bytes=sum(p.stat().st_size for p in cache.iterdir() if p.is_file()))
             summary["retained_product_bytes"]=sum(p.stat().st_size for p in work.iterdir() if p.is_file())

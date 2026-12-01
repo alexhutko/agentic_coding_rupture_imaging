@@ -13,6 +13,7 @@ from obspy import read, read_inventory, UTCDateTime
 import requests
 
 from .geometry import dimensions, distance_deg, p_time
+from .quality import clipped,sac_records
 from .transport import Downloader, RetryLater, data_root, is_empty, save_json
 
 REGIONS={"NA":(24,62,-127,-65), "EU":(36,67,-11,32), "AU":(-45,-12,112,155),
@@ -171,15 +172,38 @@ def records(store):
     for obj in manifest["files"]:
         inv=read_inventory(str(store/obj["xml"]),format="STATIONXML")
         streams=read(str(store/obj["wave"]),format="MSEED")
-        streams.merge(method=0,fill_value=None)
-        for tr in streams.split():
-            try:
-                coordinates=inv.get_coordinates(tr.id,tr.stats.starttime)
-                # Remove the instrument response on the full segment before filtering.
-                if tr.stats.npts<tr.stats.sampling_rate*25:continue
-                nyq=tr.stats.sampling_rate/2.
-                tr.remove_response(inventory=inv,output="VEL",pre_filt=(.04,.08,min(2.,.75*nyq),min(3.,.95*nyq)),
-                                   water_level=60,zero_mean=True,taper=True)
-            except (ValueError,LookupError,KeyError) :
-                continue
-            yield tr,float(coordinates["latitude"]),float(coordinates["longitude"])
+        yield from corrected_records(streams,inv)
+
+
+def corrected_records(streams,inv):
+    """Preserve physical gaps and check instrument rails before deconvolution."""
+    streams.merge(method=0,fill_value=None)
+    for tr in streams.split():
+        try:
+            coordinates=inv.get_coordinates(tr.id,tr.stats.starttime)
+            if tr.stats.npts<tr.stats.sampling_rate*25:continue
+            tr.stats.rupture_clipped=clipped(tr)
+            nyq=tr.stats.sampling_rate/2.
+            tr.remove_response(inventory=inv,output="VEL",pre_filt=(.04,.08,min(2.,.75*nyq),min(3.,.95*nyq)),
+                               water_level=60,zero_mean=True,taper=True)
+        except (ValueError,LookupError,KeyError):
+            continue
+        yield tr,float(coordinates["latitude"]),float(coordinates["longitude"])
+
+
+def local_records(directory):
+    """Read local SAC or miniSEED with time-matched response StationXML in the same directory."""
+    directory=Path(directory)
+    yield from sac_records(directory)
+    files=sorted(directory.iterdir())
+    waves=[p for p in files if p.suffix.lower() in ('.mseed','.miniseed','.seed')]
+    if not waves:return
+    inventory=None
+    for file in files:
+        if file.suffix.lower() not in ('.xml','.stationxml'):continue
+        piece=read_inventory(str(file),format='STATIONXML')
+        inventory=piece if inventory is None else inventory+piece
+    if inventory is None:raise ValueError('Local miniSEED input requires epoch-matched StationXML in the same directory')
+    for file in waves:
+        streams=read(str(file),format='MSEED').select(component='Z')
+        yield from corrected_records(streams,inventory)

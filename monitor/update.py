@@ -12,7 +12,7 @@ import time
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-from limits import HERE, ROOT, REPO, read_caps, save_text
+from limits import allocated_bytes, HERE, ROOT, REPO, read_caps, save_text
 from reports import publish
 from git_reports import publish_if_enabled
 from local_usage import sample
@@ -167,7 +167,7 @@ def update_report(state, job, cap_result):
         cpu_text = ram_text = "unavailable"
         warnings.append(f"local accounting unavailable ({type(err).__name__})")
     try:
-        disk = int(subprocess.check_output(["du","-s","-B1","--",str(ROOT)],text=True).split()[0])
+        disk = allocated_bytes(ROOT)
         disk_text = bytes_label(disk) + " allocated"
     except (OSError, subprocess.SubprocessError, ValueError) as err:
         disk = None

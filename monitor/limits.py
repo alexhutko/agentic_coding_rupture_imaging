@@ -5,6 +5,8 @@ import os
 from pathlib import Path
 import re
 import stat
+import subprocess
+import time
 import tempfile
 
 REPO = Path(__file__).resolve().parent.parent
@@ -30,6 +32,22 @@ def save_text(path, text, mode=0o600):
     finally:
         Path(tmp).unlink(missing_ok=True)
 
+
+def allocated_bytes(root):
+    """Sample allocated disk blocks while workers atomically replace temporary files."""
+    env=dict(os.environ,LC_ALL="C")
+    for attempt in range(3):
+        proc=subprocess.run(["du","-s","-B1","--",str(root)],capture_output=True,text=True,env=env)
+        if proc.returncode==0:
+            return int(proc.stdout.split()[0])
+        transient=proc.returncode==1 and proc.stdout and proc.stderr and all(
+            line.endswith("No such file or directory") for line in proc.stderr.splitlines())
+        if not transient:
+            proc.check_returncode()
+        # A vanished directory entry is no longer occupying a block at that name.
+        if attempt==2:
+            return int(proc.stdout.split()[0])
+        time.sleep(.02)
 
 def read_caps(path=None):
     """Return a fingerprint, numeric caps, and a short diagnostic for invalid edits."""
