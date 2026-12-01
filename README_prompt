@@ -1,5 +1,5 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 13:16:00 PST
+Snapshot: 2026-12-01 13:17:00 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Planning complete. Scientific implementation is awaiting authorization.
@@ -8,8 +8,8 @@ AI cost (est.)       $16.63 used  |  ~$900 remaining  |  ~$917 projected  |  cap
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 31.9 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         0 B peak  |  cap 400 GB
-Project disk         774 kB allocated  |  cap 500 GB
+Local memory         0 B peak  |  cap 500 GB
+Project disk         799 kB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
@@ -32,7 +32,7 @@ array response functions, record sections, shared-scale maps, rupture-speed plot
 Retain diagnostics, quality flags and a reason for each failed attempt. Package code, docs, figures,
 movies and the result index as specified in metaprompt.txt. Keep scientific Python readable for a Fortran-trained seismologist.
 
-Live resource rules: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=400. Reserve aggregate job RAM, including children and concurrent
+Live resource rules: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. Reserve aggregate job RAM, including children and concurrent
 arrays. Keep 20% of host RAM and CPU available after accounting for other users. Consult AGENTS.md
 and TILLICUM.md for local admission and Slurm array limits. Ask before exceeding the AI budget.
 Astra 6.2 Standard speed. Medium for routine work, High for methods and validation, targeted Xhigh for unresolved discrepancies.
