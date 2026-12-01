@@ -19,6 +19,28 @@ CGROUP = Path(f"/sys/fs/cgroup/user.slice/user-{os.getuid()}.slice") / USER_UNIT
 LEDGER = HERE / "local_usage.json"
 
 
+def worker_activity(group=CGROUP):
+    """Count populated project scopes. The reporting timer runs outside this slice."""
+    try:
+        events = dict(line.split() for line in (group / "cgroup.events").read_text().splitlines())
+        if events["populated"] == "0":
+            return "0 running"
+        count = 0
+        for scope in group.glob("*.scope"):
+            try:
+                flags = dict(line.split() for line in (scope / "cgroup.events").read_text().splitlines())
+            except FileNotFoundError:
+                continue  # The worker exited between listing and reading this scope.
+            count += int(flags["populated"])
+        if events.get("frozen") == "1":
+            return f"{count} paused by resource limits"
+        return f"{count} running"
+    except FileNotFoundError:
+        return "0 running" if Path("/sys/fs/cgroup/cgroup.controllers").exists() else "unavailable"
+    except (OSError, KeyError, ValueError):
+        return "unavailable"
+
+
 def sample(group=CGROUP, ledger=LEDGER, final=False):
     """Save aggregate CPU time and peaks across jobs, cgroup restarts and reboots."""
     with ledger.with_suffix(".lock").open("a") as lock:

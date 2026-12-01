@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 from limits import allocated_bytes, HERE, ROOT, REPO, read_caps, save_text
 from reports import publish
 from git_reports import publish_if_enabled
-from local_usage import sample
+from local_usage import sample, worker_activity
 
 HOME = Path.home()
 QUEUE = HERE / "schedule.json"
@@ -32,7 +32,7 @@ def next_boundary(now, seconds):
     return (int(now) // seconds + 1) * seconds
 
 
-def estimate_usage(state):
+def estimate_usage(state, since=None, through=None):
     """Price reported tokens and estimate model time between logged tool waits."""
     roots = (ROOT, HOME / "DATA" / ROOT.name, HOME / ROOT.name, REPO)
     # Include new threads opened in the clone or its subdirectories.
@@ -47,6 +47,7 @@ def estimate_usage(state):
         ).fetchall()
     seen, hours = set(), defaultdict(float)
     cost, skipped, missing = 0.0, 0, 0
+    interval_cost, interval_count, latest = 0.0, 0, None
     tags = [b'"type":"' + k + b'"' for k in (
         b'thread_settings_applied', b'turn_context', b'token_usage_record',
         b'task_started', b'task_complete', b'turn_aborted', b'function_call',
@@ -69,6 +70,8 @@ def estimate_usage(state):
                 kind = p.get("type") if event["type"] in ("event_msg", "response_item") else event["type"]
                 dt = datetime.fromisoformat(event["timestamp"].replace("Z", "+00:00"))
                 now = dt.timestamp()
+                if through is not None and now > through:
+                    continue
                 if active and not waiting:
                     seconds += max(0, now - last)
                 last = now
@@ -108,7 +111,12 @@ def estimate_usage(state):
                         multiplier = 2
                     elif tier == "ultrafast":
                         multiplier = 3 if dt.astimezone(PACIFIC).date().isoformat() < "2027-03-01" else 6
-                    cost += (input_cost + output_cost) * multiplier / 1_000_000
+                    charge = (input_cost + output_cost) * multiplier / 1_000_000
+                    cost += charge
+                    latest = now if latest is None else max(latest, now)
+                    if since is not None and now > since:
+                        interval_cost += charge
+                        interval_count += 1
     if not seen:
         raise ValueError("no local token records found")
     warnings = []
@@ -116,7 +124,7 @@ def estimate_usage(state):
         warnings.append(f"{skipped} responses have an unpriced model or tier")
     if missing:
         warnings.append(f"{missing} sessions have missing usage logs")
-    return cost, dict(hours), warnings
+    return cost if latest is not None else None, dict(hours), warnings, latest, interval_count, interval_cost
 
 
 def bytes_label(value):
@@ -140,22 +148,36 @@ def cap_label(caps, key, unit):
     return f"{caps[key]:g}{unit}"
 
 
-def update_report(state, job, cap_result):
+def update_report(state, job, cap_result, previous):
     digest, caps, error = cap_result
     now = time.time()
     warnings = []
     if error:
         warnings.append("HOLD: invalid USAGE_CAP.txt (" + error + ")")
     try:
-        cost, used_hours, coverage = estimate_usage(state)
+        since = previous.get("time")
+        cost, used_hours, coverage, latest, new_count, new_cost = estimate_usage(state, since, now)
         warnings.extend(coverage)
+        activity = "no priced usage records"
+        if latest is not None:
+            activity = "last record " + timestamp(latest)
+            if since is not None:
+                count = f"{new_count} new response" + ("" if new_count == 1 else "s")
+                activity += f"  |  {count} (+${new_cost:,.2f}) since previous report"
     except (OSError, ValueError, sqlite3.Error, KeyError) as err:
         cost, used_hours = None, {}
+        activity = "usage records unavailable"
         warnings.append(f"AI accounting unavailable ({type(err).__name__})")
     remain = state["remaining_api_usd"]
     plan = state["remaining_ai_hours_by_setting"]
     spend = f"${cost:,.2f} used" if cost is not None else "used amount unavailable"
-    total = f"  |  ~${cost + remain:,.0f} projected" if cost is not None else ""
+    budget = caps.get("AI_USD")
+    if budget is not None and cost is not None:
+        balance = budget - cost
+        budget_text = (f"${balance:,.2f} budget left" if balance >= 0 else f"${-balance:,.2f} over budget") + f" of ${budget:,.0f}"
+    else:
+        budget_text = "cap " + cap_label(caps, "AI_USD", "$")
+    forecast_total = f"  |  ~${cost + remain:,.0f} total" if cost is not None else ""
     try:
         cpu = sample()
         cpu_h = cpu["cpu_usec"] / 3_600_000_000
@@ -192,12 +214,15 @@ def update_report(state, job, cap_result):
 
     cap_state = "  |  ".join(warnings) or "within current guidance"
     cols = [
-        ("AI cost (est.)", f"{spend}  |  ~${remain:,.0f} remaining{total}  |  cap {cap_label(caps,'AI_USD','$')}"),
+        ("AI cost (est.)", f"{spend}  |  {budget_text}"),
+        ("AI usage", activity),
         ("AI time used (est.)", time_split(used_hours) if cost is not None else "unavailable"),
         ("AI time remaining", time_split(plan) + f"  ({sum(plan.values()):g} h total)"),
         ("Local CPU", cpu_text + "  |  cap " + cap_label(caps,"CPUS"," CPUs")),
         ("Local memory", ram_text + "  |  cap " + cap_label(caps,"RAM_GB"," GB")),
         ("Project disk", disk_text + "  |  cap " + cap_label(caps,"DISK_GB"," GB")),
+        ("Local seismic jobs", worker_activity()),
+        ("AI cost forecast", f"~${remain:,.0f} additional{forecast_total}"),
         ("Cap check", cap_state),
     ]
     lines = ["RUPTURE IMAGING   " + timestamp(now)]
@@ -212,7 +237,8 @@ def update_report(state, job, cap_result):
         lines.append(f"Elapsed since implementation started: {(now-started.timestamp())/3600:.1f} h")
     if state.get("local_capacity_estimate"):
         lines.append(state["local_capacity_estimate"])
-    lines += ["", "AI includes planning/setup; estimated time excludes logged tool waits.",
+    lines += ["", "AI spending is estimated from logged model responses and includes planning and setup.",
+              "The ten-minute report refresh and local seismic jobs run without AI calls.",
               "Local CPU/RAM cover seismic jobs and their workers. Disk is allocated space; GB is decimal.",
               "Host CPU/RAM ceiling: 80% including other users.",
               ("Next regular report: " + timestamp(next_boundary(now, REPORT_INTERVAL))
@@ -276,7 +302,7 @@ def main():
         prior = json.loads(LAST_REPORT.read_text()) if LAST_REPORT.is_file() else {}
         if (action != "tick" or not job or caps[0] != prior.get("digest")
                 or time.time() >= next_boundary(prior.get("time", 0), REPORT_INTERVAL)):
-            update_report(state, job, caps)
+            update_report(state, job, caps, prior)
 
 
 if __name__ == "__main__":
