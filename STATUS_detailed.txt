@@ -1,19 +1,19 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 14:52:58 PST
+RUPTURE IMAGING   2026-12-01 14:57:06 PST
 Scientific implementation in progress on local CPUs.
 Three short-period methods have reference-event products. The first long-period Palu fit has weak held-out prediction. Japanese-array tests support main-burst timing and flag unstable fine locations.
-AI cost (est.)       $35.63 used  |  ~$900 remaining  |  ~$936 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.5 h
+AI cost (est.)       $37.41 used  |  ~$900 remaining  |  ~$937 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.6 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.2816 core-h total  |  6.9 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         1.17 GB peak  |  cap 500 GB
-Project disk         660 MB allocated  |  cap 500 GB
+Local CPU            0.5712 core-h total  |  9.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         1.42 GB peak  |  cap 500 GB
+Project disk         721 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
 Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Completed: Measured independent-station fits for Palu and 2012 Sumatra. Four complete Palu products and the Japanese station sensitivity experiment are available.
-Next: Test multi-CMT against published Sumatra sources, check sparse recovery and independent-array agreement, and continue the remaining reference attempts.
+Next: Check independent reference-array features, remaining event outcomes and longer-period sensitivity. Benchmark 1 and 4 CPUs on the same cached inputs.
 Elapsed forecast: about 5–14 days from project start, subject to shared-host availability
 
 Methods, in development order
@@ -36,7 +36,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 707.9 GB available; 545.9 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 707.7 GB available; 545.7 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 cores at six concurrent jobs. Actual CPU time and peak RAM require benchmark runs.
@@ -55,29 +55,28 @@ Evidence and handoff
   Live reports share this snapshot. Next regular refresh: 2026-12-01 15:00:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 14:52:58 PST
-Operator notes last revised: 2026-12-01T22:52+00:00
+Snapshot: 2026-12-01 14:57:06 PST
+Operator notes last revised: 2026-12-01T22:56+00:00
 
 Products present at this snapshot
-  Development event IDs with a summary and rupture figure: Backprojection 4, MUSIC 3, Compressive sensing 3, Multi-CMT 3.
+  Development event IDs with a summary and rupture figure: Backprojection 5, MUSIC 4, Compressive sensing 4, Multi-CMT 9.
   Catalog event IDs with a summary and rupture figure: Backprojection 1, MUSIC 1, Compressive sensing 1, Multi-CMT 0.
   Long-period observation sets prepared for CMT fitting: 9.
 
 Reference and catalog attempts on this host
   Started with no recorded outcome
-    2026-12-01 22:52 UTC  tohoku / Multi-CMT
-    2026-12-01 22:52 UTC  maule / MUSIC
+    2026-12-01 22:57 UTC  myanmar / MUSIC
   Latest recorded method outcomes
-    2026-12-01 22:52 UTC  maule / Backprojection — finished
-    2026-12-01 22:52 UTC  sumatra-2004 / Multi-CMT — finished
-    2026-12-01 22:51 UTC  indian-ocean / Multi-CMT — finished
-    2026-12-01 22:43 UTC  illapel / Compressive sensing — finished
+    2026-12-01 22:57 UTC  myanmar / Backprojection — finished
+    2026-12-01 22:56 UTC  maule / Compressive sensing — finished
+    2026-12-01 22:55 UTC  turkiye / Multi-CMT — finished
+    2026-12-01 22:54 UTC  wenchuan / Multi-CMT — finished
 
 Current work and next checkpoints
   - Acquisition: fixed the shared downloader and verified IU.MAJO.00.BHZ from the staging host. Stage the remaining reference arrays and retain recoverable provider failures.
   - Backprojection: Palu, Tohoku, Illapel and Chignik have products. Compare remaining reference arrays and quantify how array geometry affects each claimed feature.
   - MUSIC and sparse imaging: the Palu sparse fit predicted 9% of weighted withheld energy over five windows and reached the map boundary. Check penalty, convergence and alternative arrays before interpreting secondary sources.
-  - Multi-CMT: Palu has a complete fit, records, point-source recovery and two movies. Independent stations give 28% variance reduction. The first 2012 Sumatra pass returns a 32 s centroid but misses the published secondary source at 106 s. Check depth and waveform windows before catalog use.
+  - Multi-CMT: all nine long-period observation sets are staged. On 2012 Sumatra the fixed published secondary source improved independent prediction by only 0.5–1.1 percentage points at 30 km across two waveform windows. On 2004 Sumatra the five-centroid surface-wave fit predicted under 8% at independent sites. Investigate longer periods and more stations.
   - Catalog: the frozen list contains 401 unique event IDs. Hold the production rollout for method validation and measured resource checks.
 
 Ambiguities resolved and why
@@ -86,6 +85,7 @@ Ambiguities resolved and why
   - An empty selection can indicate either absent coverage or a block. Only an empty one-minute waveform control starts the automatic 330 s wait; any matching samples clear that question.
   - Used 2018 Palu and 2011 Tohoku public author-supplied waveforms to separate imaging checks from data-center access problems.
   - Separated long-period model selection from the final prediction check. For Palu, a second centroid improved the selection score by less than one percentage point, below the five-point working threshold.
+  - Changing the 2012 trial depth from 20 to 30 km did not explain the missing late source. Retained the failed subevent benchmark in the guide and decision register.
 
 Working assumptions and limitations
   - The current short-period products use direct P, the iasp91 travel-time model, relative onset timing and a 0.5–1.5 Hz imaging band. These measure coherent radiation.
