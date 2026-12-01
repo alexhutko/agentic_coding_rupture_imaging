@@ -2,11 +2,13 @@
 
 This is the decision register for the M7+ rupture-imaging project. Section 4 of the detailed status records the current work and the evidence behind each checkpoint. The choices below distinguish decisions already made from questions that could change the project. [Live detailed status](STATUS_detailed.txt) · [Print copy of this register](pdf/DECISIONS.pdf)
 
+**Open now.** The only immediate operator choice concerns earlier Git history. Reference-event processing can continue while that choice is open. The spending and computing decisions below arise only if their stated triggers occur.
+
 ## Decisions that need an explicit instruction
 
 | Decision | Current action | What your answer would change |
 |---|---|---|
-| Public Git history | The active branch publishes the cleaned Markdown specification. The verbatim original and its PDF are local. Rewriting previously published commit IDs is awaiting the operator's choice. | Keep existing history, or authorize a coordinated history rewrite and updates to existing clones. Scientific work can continue either way. |
+| Public Git history | The current GitHub tree publishes the cleaned Markdown specification. The original text and its PDF were published before the local-only instruction and remain accessible in older commits. The local checkout retains both originals. | Keep existing history, or authorize a coordinated history rewrite and updates to existing clones. Scientific work can continue either way. |
 | AI budget | Follow the current cap file. If estimated total spending will exceed it, stop and give options with remaining dollars and time. | At that point you can increase the budget, prioritize M7.5+ cases, reduce sensitivity experiments or narrow the products. |
 | Tillicum and GPUs | Run locally on CPUs. Use the 1- and 4-CPU measurements to set concurrency. | A paid cluster or GPU run requires authorization. Include queue time and full-event timings when deciding whether to switch. |
 
@@ -23,6 +25,15 @@ This is the decision register for the M7+ rupture-imaging project. Section 4 of 
 | What if an event has little usable coverage? | Keep its identity, actual returned/accepted sites, reason and retry status. An empty provider selection triggers a separate waveform control. Only an empty known one-minute control starts the 330 s cooldown. | New routed data, a local file with public provenance or permission to use a registration-only dataset can change a missing-data outcome. A failed attempt remains distinct from a validated result. |
 | Which time span and origin revisions define the catalog? | Freeze the USGS preferred origins at 2026-12-01 00:00 UTC. Preserve IDs, aliases, magnitude type and origin revisions; nine reference events leave 392 other events in this snapshot. | A new freeze or a different magnitude/catalog convention changes the denominator. Keep the original snapshot reproducible when updating. |
 | What should survive a disk squeeze? | Budget separately for shared input data, Green's functions, scratch, final figures, compact arrays, movies and the result archive. Reuse the input cache. | If the measured peak threatens the cap, present retention options before discarding data needed to reproduce results. |
+
+## Method and publication choices
+
+| Question | Working decision | When it merits operator input |
+|---|---|---|
+| Which moment-tensor components, source counts and time scales should be reported? | Start with a zero-trace tensor for a tectonic earthquake. Fit a full tensor as a sensitivity test. For at least 12 sites, reserve separate stations for selecting the source count and for measuring the final prediction. Keep the simplest supported source count. | A specific target involving an isotropic source or a preferred published Earth model warrants an explicit alternative. A poorly predicted event retains its quality flags. |
+| Which extra phases, bands or arrays deserve extended work? | Use direct P for the primary high-frequency comparison. Test a second geometry when a result depends on a weakly resolved direction. A different phase requires suitable arrivals, its own alignment and its own resolution test. | A named phase, segment or earthquake can be prioritized if resolving it would require a substantial expansion of the reference study. |
+| What can a public release include? | Publish the code, guides, progress, reviewed derived figures and validation tables. Keep source URLs and acquisition selections so public observations can be reacquired. Check redistribution terms for any additional dataset in a result archive. | Approval would be needed to distribute privately supplied or registration-only data. Repository write access and credential handling stay independent of that decision. |
+| What happens if different methods disagree? | Report the discrepancy by feature. Compare imaging period, observable, time reference, spatial resolution, stable direction and independent stations. Keep both outcomes and their quality flags. | If a combined catalog label or a single preferred rupture model is required, the choice of observable and acceptable uncertainty changes which result should lead. |
 
 ## Instructions already settled
 
