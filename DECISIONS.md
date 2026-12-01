@@ -35,6 +35,10 @@ This is the decision register for the M7+ rupture-imaging project. Section 4 of 
 | What can a public release include? | Publish the code, guides, progress, reviewed derived figures and validation tables. Keep source URLs and acquisition selections so public observations can be reacquired. Check redistribution terms for any additional dataset in a result archive. | Approval would be needed to distribute privately supplied or registration-only data. Repository write access and credential handling stay independent of that decision. |
 | What happens if different methods disagree? | Report the discrepancy by feature. Compare imaging period, observable, time reference, spatial resolution, stable direction and independent stations. Keep both outcomes and their quality flags. | If a combined catalog label or a single preferred rupture model is required, the choice of observable and acceptable uncertainty changes which result should lead. |
 
+### What would hold a method back from catalog interpretation?
+
+The initial 2012 Indian Ocean fit found a centroid at 32 s but did not recover the published 106 s secondary source. The current decision is to retain this as a failed secondary-source benchmark and test the published depth, waveform window and search resolution. An operator choice becomes relevant if the discrepancy persists and reproducing that feature would require a substantially more expensive method. Catalog tables should keep reference agreement, withheld prediction and successful execution as separate fields. [Observed example and publication](guides/multi-cmt.md#2012-indian-ocean-validation-in-progress)
+
 ## Instructions already settled
 
 - The limits in USAGE_CAP.txt apply across the whole project. Account for other users and retain at least 20% CPU and RAM headroom on each host.

@@ -13,9 +13,9 @@ from .transport import data_root,save_json
 def run_references(names,methods,cpus):
     root=data_root().parent/"results"
     for name in names:
-        e=next(row for row in events() if row["reference"]==name or row["id"]==name)
+        e=next(row for row in events() if name in (row["reference"],row["id"],*row.get("aliases","").split("|")))
         for method in methods:
-            extra=["--array","JP"] if e["id"]=="us6000f02w" else []
+            extra=["--array","JP"] if "us6000f02w" in (e["id"],*e.get("aliases","").split("|")) else []
             expected="JP" if extra else None
             location=root/("development" if e["reference"] else "catalog")/e["id"]
             if any((existing.parent/"rupture.mp4").exists() and (expected is None or existing.parent.parent.name==expected)

@@ -12,6 +12,12 @@ Inject known single and paired bursts into realistic noise and repeat across nei
 
 **Reading the figure.** In the clean example the low held-out error persists across a range of penalties, with small location offsets. In the low-trust example training error is small at weak penalties while held-out error stays high. Isolated spikes there have little predictive support. Report sensitivity to penalty, noise, grid offset and station subset with each claimed secondary burst. [Common axes and synthetic example](comparisons.md)
 
+## Observed Palu example
+
+![Palu sparse radiation estimates and point-source response](figures/compressive-sensing-palu-rupture.png)
+
+Run `python run_CS.py palu --cpus 4`. The 61-site result used 0.5–1.5 Hz waveforms and the default penalty of 0.22 times the maximum group correlation. The weighted prediction at withheld sites explained 9% of energy over five windows, and some bright peaks reached the grid edge. The 90th-percentile relative primal–dual objective gap was 0.137. An isolated bright patch is too sensitive to fit quality to support a rupture-speed estimate here. The run, including QC cache reads, figures and movies, took 17.1 s on four CPUs with 261 MiB peak Python RSS and 0.45 MiB of products. A rerun with `--penalty` permits independent parameter checks.
+
 ## Per-event planning estimates
 
 | CPUs | Wall time, min | Peak RAM | Scratch | Retained |

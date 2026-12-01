@@ -37,7 +37,7 @@ def freeze():
         events.append(dict(id=f["id"], utc=origin.isoformat(timespec="milliseconds"), lat=lat,
                            lon=lon, depth_km=depth, mag=p["mag"], mag_type=p["magType"],
                            updated_utc=datetime.fromtimestamp(p["updated"]/1000, timezone.utc).isoformat(),
-                           reference=reference, title=p["title"]))
+                           reference=reference, aliases="|".join(sorted(set(p.get("ids","").strip(",").split(","))-{f["id"]})), title=p["title"]))
     selected = [e["reference"] for e in events if e["reference"]]
     if sorted(selected) != sorted(REFERENCES):
         raise ValueError(f"Check reference-event matches: {selected}")

@@ -12,6 +12,22 @@ Compare improvements at stations left out of the fit. Inspect individual compone
 
 **Reading the figure.** The clean model predicts the timing and polarity of the main held-out pulses. In the low-trust example the fit misses their phase and the centroid footprints overlap. Another source may absorb a depth or Earth-model error. Try a simpler model and a different held-out azimuth, and report which components of the solution remain resolvable. The displacements shown here are normalized synthetic traces. [Common axes and synthetic example](comparisons.md)
 
+## Reproducing the Palu fit
+
+Run `python run_CMT.py palu --cpus 4`. The first run stages public global long-period records and Green’s functions. The fitted band spans 80–250 s. The default tensor has zero trace, and `--full-tensor` allows an isotropic component for comparison. Use `--cmt-depth` to test a different depth and `--max-subevents` for the limit on accepted centroids. A station group reserved for model selection determines whether to keep another source. A separate group measures prediction after selection.
+
+![Observed and synthetic Palu multi-CMT maps and moment rate](figures/multi-cmt-palu-rupture.png)
+
+At Palu, 23 sites supported a single centroid 61 km south at 16 s and 20 km depth. Its scalar moment was 2.4 × 10²⁰ N m (Mw 7.52). Variance reduction was 70% for the stations used to fit the tensor, 65% for the model-selection group and 28% for the independent final check. The injected point source recovered its location, time and moment on the modeled grid. The observed data provide weaker support for the precise centroid coordinates. This test used one Earth model and depth.
+
+![Observed and predicted Palu displacement waveforms, with independent checks in orange](figures/multi-cmt-palu-records.png)
+
+Processing the staged inputs on four CPUs took 9.95 s, including the resolution trial and both movies. Python peaked at 257 MiB RSS. The compact results occupy 0.61 MiB, excluding shared waveforms and Green’s functions. The planning ranges below include larger searches and events. [Model basis and units](https://instaseis.net/_modules/instaseis/database_interfaces/base_instaseis_db.html)
+
+## 2012 Indian Ocean validation in progress
+
+Duputel and colleagues inferred two long-period centroids near 36 and 106 s, about 209 km apart, at 30 km depth. The initial 18-site surface-wave fit at 20 km depth selected a 32 s centroid with independent variance reduction of 56%. A second candidate improved model-selection variance reduction by three percentage points and was rejected under the five-point rule. Its position was north of the epicenter, whereas the published second source is southwest of the first. The early centroid time agrees within four seconds. The late source remains unresolved in this run. The next comparison changes depth, window and search resolution and evaluates the published two-source geometry as a fixed prediction. [Duputel et al., 2012](https://zduputel.github.io/papers/DKTRMAS_2012.pdf)
+
 ## Per-event planning estimates
 
 | CPUs | Wall time, min | Peak RAM | Scratch | Retained |

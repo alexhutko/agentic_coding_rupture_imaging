@@ -8,46 +8,63 @@ from .geometry import dimensions, source_grid, travel_shifts
 from .quality import RATE
 
 
-def group_lasso(atoms, observation, penalty=.22, iterations=60):
-    """Complex group LASSO on an active set, with a full-grid residual-gradient check.
-
-    At each frequency each source has one complex coefficient per taper. The
-    shrinkage norm combines frequencies and tapers, so support is shared.
-    """
+def group_lasso(atoms, observation, penalty=.22, iterations=160):
+    """Complex group LASSO with warm active sets and a primal–dual convergence check."""
+    if not 0 < penalty < 1:raise ValueError("Sparse penalty must be between 0 and 1")
     adj=atoms.conj().transpose(0,2,1)
-    grad=adj @ observation
-    score=np.sqrt(np.sum(abs(grad)**2,axis=(0,2)))
+    correlations=adj@observation
+    def group_norm(values):
+        return np.sqrt(np.sum(abs(values)**2,axis=(0,2)))
+    score=group_norm(correlations)
     lam=penalty*float(score.max())
-    active=np.argsort(score)[-min(32,len(score)):]
-    all_coef=np.zeros_like(score)
-    violation=np.inf
-    for change in range(3):
-        a=np.ascontiguousarray(atoms[:,:,active])
-        ah=a.conj().transpose(0,2,1)
-        # An exact spectral norm on the small active set bounds the gradient step.
-        step=1/max(float(np.max(np.linalg.svd(a,compute_uv=False)[:,0]**2)),1e-12)
-        x=np.zeros((a.shape[0],a.shape[2],observation.shape[2]),np.complex64)
-        y=x.copy();moment=1.
-        for _ in range(iterations):
-            z=y-step*(ah@(a@y-observation))
-            n=np.sqrt(np.sum(abs(z)**2,axis=(0,2)))
-            nxt=z*np.maximum(0.,1-step*lam/np.maximum(n,1e-15))[None,:,None]
-            nxt_m=(1+np.sqrt(1+4*moment**2))/2
-            y=nxt+((moment-1)/nxt_m)*(nxt-x)
-            diff=np.linalg.norm(nxt-x);x=nxt;moment=nxt_m
-            if diff<=.0005*max(np.linalg.norm(x),1e-12):break
-        residual=observation-a@x
-        gradient=np.sqrt(np.sum(abs(adj@residual)**2,axis=(0,2)))
-        gradient[active]=0
-        violation=float(gradient.max()/max(lam,1e-15))
-        if violation<=1.05 or change==2:break
-        extra=np.where(gradient>lam*1.05)[0]
-        active=np.union1d(active,extra[np.argsort(gradient[extra])[-24:]])
-    all_coef[active]=np.sum(abs(x)**2,axis=(0,2))
-    return all_coef,violation
+    active=np.sort(np.argsort(score)[-min(24,len(score)):])
+    x=np.zeros((atoms.shape[0],len(active),observation.shape[2]),np.complex64)
+    violation=0.;gap=0.
+    if lam>1.e-15:
+        for _ in range(10):
+            a=np.ascontiguousarray(atoms[:,:,active])
+            ah=a.conj().transpose(0,2,1)
+            gram=ah@a
+            step=1/max(float(np.linalg.eigvalsh(gram)[:,-1].max()),1.e-12)
+            target=correlations[:,active]
+            z=x.copy();moment=1.
+            for k in range(iterations):
+                candidate=z-step*(gram@z-target)
+                n=group_norm(candidate)
+                nxt=candidate*np.maximum(0.,1-step*lam/np.maximum(n,1.e-15))[None,:,None]
+                next_moment=(1+np.sqrt(1+4*moment**2))/2
+                z=nxt+((moment-1)/next_moment)*(nxt-x)
+                change=np.linalg.norm(nxt-x);x=nxt;moment=next_moment
+                if k>20 and change<=.00015*max(np.linalg.norm(x),1.e-12):break
+            residual=observation-a@x
+            gradient=group_norm(adj@residual)
+            # Scale the residual to a dual-feasible point on the full grid.
+            dual=residual*min(1.,lam/max(gradient.max(),1.e-15))
+            primal=.5*np.vdot(residual,residual).real+lam*group_norm(x).sum()
+            dual_value=np.vdot(dual,observation).real-.5*np.vdot(dual,dual).real
+            gap=float(max(0.,primal-dual_value)/max(primal,1.e-15))
+            gradient[active]=0.
+            violation=float(gradient.max()/lam)
+            if violation<=1.025 and gap<=.025:break
+            new=np.flatnonzero(gradient>lam*1.015)
+            if not len(new):continue
+            new=new[np.argsort(gradient[new])[-20:]]
+            # A pruned atom can re-enter on the next full-grid gradient check.
+            keep=group_norm(x)>1.e-7*max(group_norm(x).max(),1.e-15)
+            enlarged=np.union1d(active[keep],new)
+            warm=np.zeros((x.shape[0],len(enlarged),x.shape[2]),dtype=x.dtype)
+            warm[:,np.searchsorted(enlarged,active[keep])]=x[:,keep]
+            active,x=enlarged,warm
+        else:
+            # The last iteration can admit inactive atoms. Their warm coefficients
+            # are zero, so the model and the last objective are unchanged.
+            pass
+    image=np.zeros(atoms.shape[2],np.float32)
+    image[active]=np.sum(abs(x)**2,axis=(0,2))
+    return image,violation,gap,active,x
 
 
-def slices(method, traces, t, frames, shifts, weights, *, rank=1, penalty=.22):
+def slices(method,traces,t,frames,shifts,weights,*,rank=1,penalty=.22,holdout=None):
     length=120
     half=length//2
     tapers=dpss(length,2.5,Kmax=4)
@@ -59,7 +76,8 @@ def slices(method, traces, t, frames, shifts, weights, *, rank=1, penalty=.22):
     atoms=atoms.astype(np.complex64)
     ngrid=shifts.shape[0]
     raw=np.full((len(frames),ngrid),np.nan,np.float32)
-    diagnostics=[]
+    diagnostics=[];gaps=[];checks=[]
+    control_frames=set(np.linspace(0,len(frames)-1,min(12,len(frames))).round().astype(int))
     for it,sec in enumerate(frames):
         j=int(round((sec-t[0])*RATE))
         if j<half or j+half>traces.shape[1]:continue
@@ -79,14 +97,22 @@ def slices(method, traces, t, frames, shifts, weights, *, rank=1, penalty=.22):
             raw[it]=np.mean(1/residual-1,axis=0)
             diagnostics.append(float(np.median(singular[:,r-1]/np.maximum(singular[:,r],1e-12))))
         else:
-            image,violation=group_lasso(a,z,penalty)
-            raw[it]=image;diagnostics.append(violation)
+            image,violation,gap,_,_=group_lasso(a,z,penalty)
+            raw[it]=image;diagnostics.append(violation);gaps.append(gap)
+            if holdout is not None and it in control_frames:
+                test=holdout[valid];train=~test
+                if test.sum()>=2 and train.sum()>=5:
+                    _,_,dual_gap,active,coef=group_lasso(a[:,train,:],z[:,train,:],penalty)
+                    predicted=a[:,test,:][:,:,active]@coef
+                    error=np.linalg.norm(z[:,test,:]-predicted)**2
+                    energy=np.linalg.norm(z[:,test,:])**2
+                    checks.append((sec,float(1-error/max(energy,1.e-20)),dual_gap,float(energy)))
     # A fixed hypocentral time window sees a trial source at t + mean moveout.
     # Remap to the common source-time axis after the frequency-domain inversion.
     corrected=np.full_like(raw,np.nan)
     for g in range(ngrid):
         corrected[:,g]=np.interp(frames+center[g],frames,raw[:,g],left=np.nan,right=np.nan)
-    return corrected, np.asarray(diagnostics)
+    return corrected,np.asarray(diagnostics),np.asarray(gaps),np.asarray(checks).reshape(-1,4)
 
 
 def spectral_image(method,event,data,*,cpus=1,stations=None,spacing=None,rank=1,penalty=.22):
@@ -107,7 +133,11 @@ def spectral_image(method,event,data,*,cpus=1,stations=None,spacing=None,rank=1,
     frames=np.arange(max(-48.,t[0]+6),min(t[-1]-6,end+48),4.)
     science=(frames>=0)&(frames<=end)
     with threadpool_limits(limits=cpus):
-        im,diag=slices(method,traces,t,frames,shifts,weight,rank=rank,penalty=penalty)
+        center_lon=(station_lon-event["lon"]+180)%360-180
+        order=np.lexsort((station_lat,center_lon));holdout=np.zeros(len(ix),bool)
+        holdout[order[1::5]]=True
+        im,diag,gaps,checks=slices(method,traces,t,frames,shifts,weight,rank=rank,penalty=penalty,
+                                  holdout=holdout if method=="cs" else None)
         # Use recorded pre-P noise and a narrow band-limited packet at the origin.
         pulse=np.cos(2*np.pi*.9*t)*np.exp(-.5*(t/.8)**2)
         ambient=np.nan_to_num(traces[:,(t>=-40)&(t< -20)])
@@ -115,7 +145,7 @@ def spectral_image(method,event,data,*,cpus=1,stations=None,spacing=None,rank=1,
         indices=np.arange(len(t))%ambient.shape[1]
         synthetic=(pulse[None,:]+.03*ambient[:,indices]).astype(np.float32)
         arf_frames=np.arange(-36.,40.,4.)
-        arf,_=slices(method,synthetic,t,arf_frames,shifts,weight,rank=rank,penalty=penalty)
+        arf,_,_,_=slices(method,synthetic,t,arf_frames,shifts,weight,rank=rank,penalty=penalty)
     selected=im[science]
     keep=abs(arf_frames)<=16
     def expand(frames):
@@ -124,4 +154,5 @@ def spectral_image(method,event,data,*,cpus=1,stations=None,spacing=None,rank=1,
         return grid.reshape((-1,len(axis),len(axis)))
     return dict(axis=axis,lat=lat,lon=lon,time=frames[science],images=expand(selected),
                 arf=expand(arf[keep]),valid_grid_fraction=float(np.mean(supported)),arf_time=arf_frames[keep],weights=weight,stations=ix,
-                window_diagnostic=diag,rank=rank,penalty=penalty)
+                window_diagnostic=diag,relative_duality_gaps=gaps,heldout_checks=checks,
+                heldout_station_indices=ix[holdout] if method=="cs" else np.array([],int),rank=rank,penalty=penalty)

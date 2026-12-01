@@ -12,6 +12,12 @@ Map the peak and competing lobes for a plausible range of ranks around the selec
 
 **Reading the figure.** The clean example has a marked drop after the second eigenvalue; the colored locations also land near the synthetic sources. The low-trust spectrum has no clear break, and the inferred positions shift. Inspect rank and window perturbations before interpreting an extra branch. A convincing eigengap alone cannot validate a source location. [Common axes and synthetic example](comparisons.md)
 
+## Observed Palu example
+
+![Palu MUSIC estimates and point-source response](figures/music-palu-rupture.png)
+
+Run `python run_MUSIC.py palu --cpus 4`. In the authors’ Palu example, two bright frames overlapped the published reference track and had a median separation of about 5 km. Two frames leave the rest of the rupture poorly checked. Vary the signal subspace with `--rank 2`, inspect competing peaks and compare positions with the conventional beam before interpreting a secondary burst. [Palu reference comparison](../validation/palu-reference.csv)
+
 ## Per-event planning estimates
 
 | CPUs | Wall time, min | Peak RAM | Scratch | Retained |

@@ -62,6 +62,16 @@ def render(name, source):
         observed = "guides/figures/backprojection-palu.png"
         images[WEB + observed] = REPO / observed
 
+    for guide, files in {
+        "multi-cmt": ("multi-cmt-palu-rupture", "multi-cmt-palu-records"),
+        "music": ("music-palu-rupture",),
+        "compressive-sensing": ("compressive-sensing-palu-rupture",),
+    }.items():
+        if name == f"guides/{guide}.md":
+            for file in files:
+                path = f"guides/figures/{file}.png"
+                images[WEB + path] = REPO / path
+
     def load_image(url):
         # No external fetching, arbitrary local files or relative path traversal.
         path = images.get(url)

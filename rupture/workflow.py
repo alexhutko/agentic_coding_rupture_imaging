@@ -41,7 +41,7 @@ def example_dir(name):
 def resolve(args):
     rows=events()
     if args.event:
-        matches=[e for e in rows if args.event in (e["id"],e["reference"])]
+        matches=[e for e in rows if args.event in (e["id"],e["reference"],*e.get("aliases","").split("|"))]
     else:
         if args.lat is None or args.lon is None:raise ValueError("Supply an event ID, reference name, or latitude and longitude")
         matches=[e for e in rows if distance_deg(args.lat,args.lon,e["lat"],e["lon"])<.8]
@@ -87,8 +87,12 @@ def parser(method):
     p.add_argument("event",nargs="?",help="USGS event ID or reference such as palu")
     p.add_argument("-lat",type=float);p.add_argument("-lon",type=float);p.add_argument("-depth",type=float)
     p.add_argument("-mag",type=float);p.add_argument("--origin")
+    if method=="cmt":
+        p.add_argument("--max-subevents",type=int,choices=range(1,6),default=3)
+        p.add_argument("--cmt-depth",type=int,help="trial centroid depth in km")
+        p.add_argument("--full-tensor",action="store_true",help="allow an isotropic component")
     p.add_argument("--array",help="virtual array: NA, EU, AU, JP, AK, SA or AF")
-    p.add_argument("--local-data",type=Path,help="directory of SAC traces with coordinates and UTC timing")
+    p.add_argument("--local-data",type=Path,help="local SAC directory for short periods, or an observed.npz file for CMT")
     p.add_argument("--cpus",type=int,default=1);p.add_argument("--stations",type=int)
     p.add_argument("--spacing",type=float,help="source grid spacing in km")
     p.add_argument("--root",type=float,default=2);p.add_argument("--device",choices=["cpu","gpu","auto"],default="cpu")
@@ -106,6 +110,9 @@ def run(method,args):
     event=resolve(args)
     if args.cpus<1 or (args.spacing is not None and args.spacing<=0):raise ValueError("Use positive CPU count and spacing")
     if args.device=="gpu":raise ValueError("GPU runs require a validated and authorized backend")
+    if method=="cmt":
+        from .cmt_workflow import run_cmt
+        return run_cmt(event,args,started)
     data,cache,region=load_array(event,args.array,args.local_data)
     acquisition_s=monotonic()-started
     default=data_root().parent/"results"/("development" if event["reference"] else "catalog")/event["id"]/region/method
@@ -125,6 +132,22 @@ def run(method,args):
                                       rank=args.rank,penalty=args.penalty)
             calc=monotonic()-tic
             summary=summarize(result)
+            if method=="cs":
+                gaps=result["relative_duality_gaps"]
+                summary["p90_relative_duality_gap"]=float(np.percentile(gaps,90)) if len(gaps) else None
+                if len(gaps) and np.percentile(gaps,90)>.05:
+                    summary["quality_flags"].append("sparse fit convergence varies by window")
+                checks=result["heldout_checks"]
+                check=checks[(checks[:,0]>=0)&(checks[:,0]<=result['time'][-1])]
+                summary['withheld_station_count']=len(result['heldout_station_indices'])
+                summary['withheld_window_count']=len(check)
+                if len(check):
+                    vr=float(np.average(check[:,1],weights=check[:,3]))
+                    summary['heldout_energy_weighted_variance_reduction']=vr
+                    if vr<.25:summary['quality_flags'].append("poor prediction of withheld short-period data")
+                else:summary['quality_flags'].append("insufficient withheld short-period data")
+            if method=="music" and len(result["window_diagnostic"]):
+                summary["median_subspace_gap"]=float(np.median(result["window_diagnostic"]))
             summary["physical_quantity"]={"bp":"relative short-period beam power","music":"MUSIC pseudospectrum","cs":"squared sparse coefficient norm"}[method]
             np.savez_compressed(work/"image.npz",**result)
             tic=monotonic();plot_event(event,method,data,result,work,movies=not args.no_movies)
