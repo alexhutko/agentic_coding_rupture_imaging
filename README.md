@@ -8,17 +8,17 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Scientific implementation in progress on local CPUs. Three short-period methods have reference-event products. The first long-period Palu fit has weak held-out prediction. Japanese-array tests support main-burst timing and flag unstable fine locations.
+Scientific implementation in progress on local CPUs. Four methods have observed reference products. Palu’s two fitted centroids overlap in time. The independent 2012 Sumatra check supports the main centroid and leaves the published later subevent unresolved.
 
-Snapshot at 2026-12-01 14:57:06 PST.
+Snapshot at 2026-12-01 14:59:23 PST.
 
 ```text
-AI cost (est.)       $37.41 used  |  ~$900 remaining  |  ~$937 projected  |  cap $1,000
+AI cost (est.)       $38.53 used  |  ~$900 remaining  |  ~$939 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.6 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.5712 core-h total  |  9.5 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         1.42 GB peak  |  cap 500 GB
-Project disk         721 MB allocated  |  cap 500 GB
+Local CPU            0.7453 core-h total  |  12.3 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local memory         1.95 GB peak  |  cap 500 GB
+Project disk         751 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 
