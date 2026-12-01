@@ -18,6 +18,18 @@ Inject known single and paired bursts into realistic noise and repeat across nei
 
 Run `python run_CS.py palu --cpus 4`. The 61-site result used 0.5–1.5 Hz waveforms and the default penalty of 0.22 times the maximum group correlation. The weighted prediction at withheld sites explained 9% of energy over five windows, and some bright peaks reached the grid edge. The 90th-percentile relative primal–dual objective gap was 0.137. An isolated bright patch is too sensitive to fit quality to support a rupture-speed estimate here. The run, including QC cache reads, figures and movies, took 17.1 s on four CPUs with 261 MiB peak Python RSS and 0.45 MiB of products. A rerun with `--penalty` permits independent parameter checks.
 
+Changing the penalty across 0.12, 0.22 and 0.35 gave energy-weighted withheld variance reductions of −4%, 9% and 11% for Palu, 24%, 24% and 22% for Tohoku, and 31%, 29% and 25% for Illapel. At Illapel the weakest penalty also had a 90th-percentile relative duality gap of 0.606, leaving considerable solver uncertainty. Treat its apparent prediction gain cautiously. [Rank and penalty measurements](../validation/spectral-sensitivity.csv)
+
+At Illapel, increasing the inner solver limit from 160 to 640 and 1,280 steps preserved the strongest grid point in three 12 s observed windows centered at 0, 24 and 60 s, for all three penalties. The low-penalty gap at 60 s remained about 0.15. A stable maximum can coexist with an uncertain amplitude distribution. At 24 s the maximum also depended on the penalty. These checks use station-window times before conversion to source time. [Window-by-window solver results](../validation/illapel-solver-iterations.csv)
+
+## Stations and waveforms for Palu
+
+The station map and record section show the 61 P records used in the full image. Triangles mark the stations also withheld for a separate prediction check. Check that these stations sample the aperture before interpreting the prediction score. Open the same files, `figures/stations.png` and `figures/waveforms.png`, in any method result. [Palu station roster](figures/compressive-sensing-palu-stations.csv)
+
+![Palu station locations and epicenter for compressive-sensing](figures/compressive-sensing-palu-stations.png)
+
+![Observed Palu waveforms for compressive-sensing](figures/compressive-sensing-palu-waveforms.png)
+
 ## Per-event planning estimates
 
 | CPUs | Wall time, min | Peak RAM | Scratch | Retained |

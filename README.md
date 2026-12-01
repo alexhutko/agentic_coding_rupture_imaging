@@ -8,30 +8,34 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Validating the nine reference earthquakes. All four methods produced results for all nine references. Testing MUSIC rank and sparse regularization on staged waveforms. The 392-event production run has not started.
+Validating the nine reference earthquakes. All four methods produced results for nine reference earthquakes. Fifteen sensitivity runs are complete. Checking reference agreement before the 392-event production run.
 
-Snapshot at 2026-12-01 15:50:00 PST.
+Snapshot at 2026-12-01 15:56:22 PST.
 
 ```text
-AI cost (est.)       $46.65 used  |  $953.35 budget left of $1,000
-AI usage             last record 2026-12-01 15:49:57 PST  |  19 new responses (+$3.06) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.9 h
+AI cost (est.)       $49.28 used  |  $950.72 budget left of $1,000
+AI usage             last record 2026-12-01 15:56:19 PST  |  35 new responses (+$2.64) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.5457 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         857 MB allocated  |  cap 500 GB
+Project disk         938 MB allocated  |  cap 500 GB
 Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$947 total
+AI cost forecast     ~$900 additional  |  ~$949 total
 Cap check            within current guidance
 ```
 
-Next milestone: Compare burst locations across MUSIC ranks for Palu and Tohoku and test sparse penalties against withheld stations for Palu, Tohoku and Illapel.
+Next milestone: Check sparse convergence in the weakest Illapel windows and compare computed long-period Sumatra subevents with the published results.
 
 <!-- status:end -->
 
 ## Run a reference event
 
 Install the repository in a Python environment with `python -m pip install -e .`. Install FFmpeg for movies. From the checkout, run `./run_BP.py palu --cpus 4` for the published Australian array or `./run_BP.py tohoku --cpus 4` for North America. The first run fetches the pinned public SAC example and later runs reuse its quality-controlled traces. `./run_MUSIC.py` and `./run_CS.py` accept the same event and array options. On the shared project host, invoke scientific scripts through the resource wrapper in AGENTS.md. The [frozen USGS catalog](catalog/events.csv) contains 401 origins. Nine are marked as reference events.
+
+Event folders use the UTC origin date, magnitude to one decimal place, locality and complete USGS ID. For example, the Tohoku earthquake is `2011_03_11_M9.1_Tohoku_official20110311054624120_30`. The four run commands accept the full name, original ID, catalog alias or short reference name. The inventory lists all 401 names. [Frozen catalog](catalog/events.csv)
+
+Open `figures/stations.png` and `figures/waveforms.png` inside a method result to see the receivers and observations behind that image. The adjacent `stations.csv` lists each receiver, coordinates, epicentral distance and role. For an example, see the [Palu station map](guides/figures/backprojection-palu-stations.png) and [Palu waveforms](guides/figures/backprojection-palu-waveforms.png).
 
 ## Method guides
 

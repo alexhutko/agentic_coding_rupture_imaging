@@ -1,6 +1,5 @@
 """Produce one event's moment tensors, waveform fits, resolution test and figures."""
 import fcntl
-import os
 from pathlib import Path
 import resource
 from tempfile import TemporaryDirectory
@@ -9,6 +8,9 @@ from time import monotonic
 import numpy as np
 
 from .cmt_figures import plot
+from .data_figures import long_period
+from .products import DATA_FIGURES, install_products, link_overviews, product_bytes
+from .catalog import event_dir, event_name
 from .geometry import dimensions
 from .longperiod import observed
 from .multicmt import injection, inversion
@@ -28,7 +30,7 @@ def run_cmt(event,args,start):
         obs=observed(event)
     acquisition=monotonic()-start
     base=data_root().parent/"results"/("development" if event["reference"] else "catalog")
-    output=(args.output or base/event["id"]/"global"/"cmt").resolve()
+    output=(args.output or event_dir(base,event)/"global"/"cmt").resolve()
     output.mkdir(parents=True,exist_ok=True)
     options=dict(cpus=args.cpus,depth=args.cmt_depth,full_tensor=args.full_tensor)
     with (output/".run.lock").open("a") as lock:
@@ -55,8 +57,10 @@ def run_cmt(event,args,start):
             resolution_seconds=monotonic()-tic
             tic=monotonic()
             plot(event,summary,fit,check['profile'],t,rates,work,movies=not args.no_movies,spacing=args.spacing)
+            long_period(event,fit,work/"figures")
+            link_overviews(work/"figures")
             usage=resource.getrusage(resource.RUSAGE_SELF)
-            summary.update(event_id=event["id"],origin=event["utc"],method="cmt",array="global",
+            summary.update(event_id=event["id"],event_name=event_name(event),origin=event["utc"],method="cmt",array="global",
                            catalog_magnitude=event["mag"],fitted_magnitude=summary["magnitude_from_sum_moments"],
                            physical_quantity="Gaussian source moment rate in N m/s",max_sources=args.max_subevents,
                            fit_step_s=8,relative_singular_value_cutoff=.01,selection_vr_gain_required=.05,
@@ -66,10 +70,10 @@ def run_cmt(event,args,start):
                            process_cpu_s=round(usage.ru_utime+usage.ru_stime,3),
                            farthest_centroid_km=max(float(np.hypot(s["east_km"],s["north_km"])) for s in source),
                            centroid_span_s=max(s["time_s"] for s in source)-min(s["time_s"] for s in source))
-            summary["retained_product_bytes"]=sum(p.stat().st_size for p in work.iterdir() if p.is_file())
+            summary["data_figures"]=DATA_FIGURES
+            summary["retained_product_bytes"]=product_bytes(work)
             save_json(work/"summary.json",summary)
-            (work/"summary.txt").write_text("Multi-CMT   "+event["id"]+"\n"+"\n".join(f"{k} = {v}" for k,v in summary.items())+"\n")
-            for p in sorted(work.iterdir(),key=lambda p:p.name=="summary.json"):
-                os.replace(p,output/p.name)
-    print(f"Multi-CMT {event['id']}: {len(source)} centroids, held-out VR {summary['variance_reduction_heldout']:.3f}, {summary['elapsed_s']} s",flush=True)
+            (work/"summary.txt").write_text("Multi-CMT   "+event_name(event)+"\n"+"\n".join(f"{k} = {v}" for k,v in summary.items())+"\n")
+            install_products(work,output)
+    print(f"Multi-CMT {event_name(event)}: {len(source)} centroids, held-out VR {summary['variance_reduction_heldout']:.3f}, {summary['elapsed_s']} s",flush=True)
     return output

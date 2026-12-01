@@ -18,6 +18,16 @@ Map the peak and competing lobes for a plausible range of ranks around the selec
 
 Run `python run_MUSIC.py palu --cpus 4`. In the authors’ Palu example, two bright frames overlapped the published reference track and had a median separation of about 5 km. Two frames leave the rest of the rupture poorly checked. Vary the signal subspace with `--rank 2`, inspect competing peaks and compare positions with the conventional beam before interpreting a secondary burst. [Palu reference comparison](../validation/palu-reference.csv)
 
+In a rank sweep on the same waveforms, ranks 1, 2 and 3 all put Palu's strongest frame at 0 s. All three shared only three bright frames, and their maxima differed by up to one 5 km grid step on those frames. At Tohoku the strongest frame moved between 0 and 8 s. Across the 20 common bright frames, 90% of locations were within 40 km of rank 1. These differences measure rank sensitivity. Independent reference agreement is a separate test. Bright frames reached at least 15% of each run’s peak in the origin-time analysis window. [Rank and penalty measurements](../validation/spectral-sensitivity.csv)
+
+## Stations and waveforms for Palu
+
+The station map and record section show the 61 P records used in the covariance calculation. The shared array lets you compare differences in the MUSIC and backprojection images on the same waveforms. Open the same files, `figures/stations.png` and `figures/waveforms.png`, in any method result. [Palu station roster](figures/music-palu-stations.csv)
+
+![Palu station locations and epicenter for music](figures/music-palu-stations.png)
+
+![Observed Palu waveforms for music](figures/music-palu-waveforms.png)
+
 ## Per-event planning estimates
 
 | CPUs | Wall time, min | Peak RAM | Scratch | Retained |

@@ -21,14 +21,20 @@ def product_counts():
     for phase in ("development", "catalog"):
         base = results / phase
         found = defaultdict(set)
+        plotted = 0
+        products = 0
         for pattern in ("*/*/summary.json", "*/*/*/summary.json"):
             for file in base.glob(pattern):
                 event = file.relative_to(base).parts[0]
                 name = file.parent.name
                 if name in METHOD_NAMES and (file.parent/"rupture.png").is_file():
                     found[name].add(event)
+                    products += 1
+                    if all((file.parent / "figures" / item).is_file() for item in ("stations.png", "waveforms.png", "stations.csv")):
+                        plotted += 1
         totals = ", ".join(f"{label} {len(found[key])}" for key,label in METHOD_NAMES.items())
         lines.append(f"  {phase.capitalize()} event IDs with a summary and rupture figure: {totals}.")
+        lines.append(f"  {phase.capitalize()} method results with a station map, waveforms and roster: {plotted}/{products}.")
     count = sum(1 for _ in (data/"longperiod").glob("*/observed.npz"))
     lines.append(f"  Long-period observation sets prepared for CMT fitting: {count}.")
     return lines
@@ -41,13 +47,18 @@ def attempt_lines():
     if not catalog.is_file():
         return []
     with catalog.open() as src:
-        events = {row["id"]: row.get("reference") or row["id"] for row in csv.DictReader(src)}
+        events = {}
+        for row in csv.DictReader(src):
+            label = row.get("event_name") or row.get("reference") or row["id"]
+            for key in (row["id"], label):
+                events[key] = (row["id"], label)
     pending, finished = [], []
     for log in (root / "attempts").glob("*/*.log"):
         event, method = log.parent.name, log.stem
         if event not in events or method not in METHOD_NAMES:
             continue
-        name = f"{events[event]} / {METHOD_NAMES[method]}"
+        identifier, label = events[event]
+        name = f"{label} / {METHOD_NAMES[method]}"
         try:
             logged = log.stat().st_mtime
             outcome = log.with_suffix(".json")
@@ -55,7 +66,7 @@ def attempt_lines():
                 pending.append((logged, name))
                 continue
             item = json.loads(outcome.read_text())
-            if item.get("method") != method or item.get("event") != event:
+            if item.get("method") != method or item.get("event") != identifier:
                 continue
             status = "finished" if item["returncode"] == 0 else "requires review"
             finished.append((logged, name + " — " + status))
@@ -158,6 +169,7 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
         "Read the measured Chignik and Tohoku subset results in guides/backprojection.md before interpreting Japanese array locations.",
         "For BP cull on SNR and MCCC before selection. Test adaptive counts including all usable sites.",
         "Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution or stability improves.",
+        "Save stations.png, waveforms.png and stations.csv in each method’s figures directory.",
         "Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.",
         "Develop in this order and compare to the source papers before expanding to the catalog:",
         *method_lines, "",

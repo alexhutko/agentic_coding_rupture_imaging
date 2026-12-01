@@ -12,6 +12,7 @@ import numpy as np
 from obspy import read, read_inventory, UTCDateTime
 import requests
 
+from .catalog import event_dir, event_name
 from .geometry import dimensions, distance_deg, p_time
 from .quality import clipped,sac_records
 from .transport import Downloader, RetryLater, data_root, is_empty, save_json
@@ -100,7 +101,7 @@ def selection_key(url,rows):
 def stage(event,region,client=None):
     """Cache successful responses; mirrors can supply channels absent from the primary."""
     client=client or Downloader()
-    store=data_root()/"fdsn"/event["id"]/region
+    store=event_dir(data_root()/"fdsn",event)/region
     store.mkdir(parents=True,exist_ok=True)
     routes=cached_routes(client,store,event,region)
     providers=defaultdict(set)
@@ -158,7 +159,7 @@ def stage(event,region,client=None):
                 break
             except (requests.RequestException,ValueError,OSError) as err:
                 problems.append(dict(provider=urlsplit(ds).hostname,rows=len(selection),error=str(err)[:240]))
-    manifest=dict(event=event["id"],region=region,files=files,errors=problems,deferred=deferred,
+    manifest=dict(event=event["id"],event_name=event_name(event),region=region,files=files,errors=problems,deferred=deferred,
                   routed_rows=len(routes),channels_returned=len(acquired))
     save_json(store/"manifest.json",manifest)
     if not files and deferred:raise RetryLater(deferred[0]["reason"])

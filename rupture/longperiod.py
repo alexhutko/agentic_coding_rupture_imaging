@@ -10,6 +10,7 @@ from obspy.signal.rotate import rotate2zne,rotate_ne_rt
 import requests
 
 from .acquire import FED,EIDA,atomic_bytes,parse_routes,partition,selection_key
+from .catalog import event_dir
 from .geometry import SPHERE,dimensions
 from .greens import DT,filter_displacement
 from .transport import Downloader,MissingStage,RetryLater,data_root,is_empty,offline,save_json
@@ -114,7 +115,7 @@ def one_site(site,stream,inv,origin,t,duration):
 
 
 def observed(event):
-    folder=data_root()/'longperiod'/event['id']
+    folder=event_dir(data_root()/'longperiod',event)
     saved=folder/'observed.npz'
     if saved.exists():
         with np.load(saved) as f:return dict(f)

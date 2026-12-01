@@ -1,5 +1,6 @@
 """Check reporter accounting on active and quiet intervals without private session data."""
 import json
+from contextlib import closing
 from pathlib import Path
 import sqlite3
 import sys
@@ -18,9 +19,10 @@ class UsageReportTest(unittest.TestCase):
             db_dir = home / ".codex"
             db_dir.mkdir()
             rollout = home / "usage.jsonl"
-            with sqlite3.connect(db_dir / "state_5.sqlite") as db:
+            with closing(sqlite3.connect(db_dir / "state_5.sqlite")) as db:
                 db.execute("CREATE TABLE threads(id, rollout_path, cwd, created_at)")
                 db.execute("INSERT INTO threads VALUES(?, ?, ?, ?)", ("project", str(rollout), str(home), 0))
+                db.commit()
 
             def record(sec, kind, **data):
                 return json.dumps({"timestamp": f"1970-01-01T00:00:{sec:02d}Z", "type": "event_msg",

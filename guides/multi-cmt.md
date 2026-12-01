@@ -32,6 +32,14 @@ With the 2012 geometry fixed to the publication at 30 km, variance reduction at 
 
 For the 2004 event, we fixed five centroid times and locations to the Tsai et al. solution at 25 km. With the 16 usable public sites and the 80–250 s surface-wave window, independent variance reduction increased from 1.7% for the first source to 5.2% for five. On the W-phase window the five-source variance reduction was negative. Tsai et al. had 81 stations and 200–500 s mantle-wave observations extending to later orbits. The present early-wave, shorter-period fit cannot reproduce that study’s full rupture history. The test used Gaussian pulses matched to the reported source durations and refit each tensor. [Tsai et al., 2005](https://doi.org/10.1029/2005GL023813) · [Fixed-geometry measurements](../validation/cmt-fixed-reference.csv)
 
+## Stations and waveforms for Palu
+
+The station map and record section show the 23 long-period sites. The symbols distinguish the tensor fit, model selection and independent tests. Compare the timing and polarity of each predicted component against the observed trace, especially at the held-out sites. Open the same files, `figures/stations.png` and `figures/waveforms.png`, in any method result. [Palu station roster](figures/multi-cmt-palu-stations.csv)
+
+![Palu station locations and epicenter for multi-cmt](figures/multi-cmt-palu-stations.png)
+
+![Observed Palu waveforms for multi-cmt](figures/multi-cmt-palu-waveforms.png)
+
 ## Per-event planning estimates
 
 | CPUs | Wall time, min | Peak RAM | Scratch | Retained |

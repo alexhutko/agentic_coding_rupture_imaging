@@ -1,5 +1,6 @@
 """Refresh STATUS.txt locally. Use start, stop, or refresh from the command line."""
 from collections import defaultdict
+from contextlib import closing
 import fcntl
 import json
 from pathlib import Path
@@ -39,7 +40,7 @@ def estimate_usage(state, since=None, through=None):
     path_filter = " OR ".join("cwd=? OR instr(cwd, ?)=1" for _ in roots)
     paths = [value for root in roots for value in (str(root), str(root) + "/")]
     db_uri = (HOME / ".codex/state_5.sqlite").as_uri() + "?mode=ro"
-    with sqlite3.connect(db_uri, uri=True, timeout=2) as db:
+    with closing(sqlite3.connect(db_uri, uri=True, timeout=2)) as db:
         rows = db.execute(
             "SELECT id, rollout_path FROM threads WHERE id=? OR "
             f"(created_at >= ? AND ({path_filter}))",

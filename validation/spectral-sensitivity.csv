@@ -1,0 +1,16 @@
+event_name,method,parameter,value,stations,withheld_sites,withheld_windows,energy_weighted_withheld_vr,p90_relative_duality_gap,rank1_bright_frames,both_bright_frames,strongest_time_s,median_offset_km,p90_offset_km,median_subspace_gap
+2011_03_11_M9.1_Tohoku_official20110311054624120_30,cs,penalty,0.12,105,21,8,0.236,0.274,,,,,,
+2011_03_11_M9.1_Tohoku_official20110311054624120_30,cs,penalty,0.22,105,21,8,0.244,0.117,,,,,,
+2011_03_11_M9.1_Tohoku_official20110311054624120_30,cs,penalty,0.35,105,21,8,0.222,0.027,,,,,,
+2011_03_11_M9.1_Tohoku_official20110311054624120_30,music,rank,1,105,,,,,20,20,4.0,0.0,0.0,1.348
+2011_03_11_M9.1_Tohoku_official20110311054624120_30,music,rank,2,105,,,,,20,20,0.0,0.0,36.0,1.29
+2011_03_11_M9.1_Tohoku_official20110311054624120_30,music,rank,3,105,,,,,20,20,8.0,0.0,39.6,1.347
+2015_09_16_M8.3_Illapel_us20003k7a,cs,penalty,0.12,679,136,8,0.305,0.606,,,,,,
+2015_09_16_M8.3_Illapel_us20003k7a,cs,penalty,0.22,679,136,8,0.292,0.381,,,,,,
+2015_09_16_M8.3_Illapel_us20003k7a,cs,penalty,0.35,679,136,8,0.247,0.176,,,,,,
+2018_09_28_M7.5_Palu_us1000h3p4,cs,penalty,0.12,61,12,5,-0.035,0.261,,,,,,
+2018_09_28_M7.5_Palu_us1000h3p4,cs,penalty,0.22,61,12,5,0.091,0.137,,,,,,
+2018_09_28_M7.5_Palu_us1000h3p4,cs,penalty,0.35,61,12,5,0.113,0.049,,,,,,
+2018_09_28_M7.5_Palu_us1000h3p4,music,rank,1,61,,,,,3,3,0.0,0.0,0.0,1.524
+2018_09_28_M7.5_Palu_us1000h3p4,music,rank,2,61,,,,,3,3,0.0,5.0,5.0,1.356
+2018_09_28_M7.5_Palu_us1000h3p4,music,rank,3,61,,,,,3,3,0.0,5.0,5.0,1.465

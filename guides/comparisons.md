@@ -8,7 +8,24 @@ Choose an event-centered projection and bounds that cover the hypothesized ruptu
 
 Use seconds since the same origin and horizontal distance in km from the same epicenter on all distance–time plots. Where needed, show along-strike or 3-D distance on a separate labelled panel. Draw common 2, 3 and 4 km/s slopes. Distinguish burst times from finite window widths and CMT centroids. Encode time with one color scale; give each physical quantity its own units and legend. Identify normalized amplitudes and the normalization denominator. Compare a shared station subset where bands, phases and distances permit, alongside the method's preferred dataset. Record differences in stations, windows, coverage and filters.
 
-The four guide figures below use one synthetic event. The maps span −40 to 120 km east and −50 to 50 km north. Gray crosses mark the same three input source positions. Colored points mark hypothetical recovered locations with the same time colors. Ellipses illustrate spatial ambiguity or a resolution footprint. They have no calibrated probability level. Each guide's lower panel illustrates a different diagnostic on an explicitly labelled scale. Scientific event products will add station maps, record sections, distance–time plots, resolution tests and animations.
+The four guide figures below use one synthetic event. The maps span −40 to 120 km east and −50 to 50 km north. Gray crosses mark the same three input source positions. Colored points mark hypothetical recovered locations with the same time colors. Ellipses illustrate spatial ambiguity or a resolution footprint. They have no calibrated probability level. Each guide's lower panel illustrates a different diagnostic on an explicitly labelled scale. The observed examples in each method guide come from the Palu earthquake.
+
+## Inspect the observations for an event
+
+Open `results/development/<event>/<array>/<method>/figures/` for reference earthquakes or `results/catalog/<event>/<array>/<method>/figures/` for other local catalog runs. An explicit output directory or a Slurm worker puts the same `figures/` directory inside its method result.
+
+| File | What it shows |
+|---|---|
+| `stations.png` | Epicenter and receivers used in the calculation. Dashed contours mark epicentral distance in degrees. The global view has the same event-centered longitude bounds across methods. The regional close-up uses the full QC-passed array as its frame, including when the method uses a subset. |
+| `stations.csv` | Every plotted station identifier, latitude, longitude, epicentral distance in degrees and role, sorted by distance. |
+| `waveforms.png` | For the short-period methods, all selected P records before and after MCCC alignment, followed by individual trace pairs. For multi-CMT, observed and predicted vertical, radial and transverse displacements at every site, including independent checks. |
+| `records.png` and `rupture.png` | The existing combined record plot and rupture overview, also accessible at the method directory's top level. |
+
+The station overview uses public-domain Natural Earth coastlines at 1:110 million. The receiver coordinates come from the event's observations. [Natural Earth coastlines](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-coastline/) · [Terms of use](https://www.naturalearthdata.com/about/terms-of-use/)
+
+To rebuild the observation figures from existing local results, run `python -m rupture.backfill_figures path/to/results` with the matching prepared waveform cache. It checks short-period receiver identities or historical geometry weights and uses the saved multi-CMT waveforms. On the shared host, use the resource wrapper in AGENTS.md.
+
+The original benchmark table predates the two standalone data figures. Its times and retained sizes describe the outputs present during those runs. New method summaries include the standalone figures in rendering time and product size. Across the 74 existing results, the two standalone PNGs and roster added 74.5 MB in total.
 
 ## Reading the resource estimates
 

@@ -63,7 +63,7 @@ The CPU event worker reads prepared short-period arrays and QC records from `pre
 
 ## 3. Prepare one event
 
-On the login node, return to the work directory. The manifest is a plain text file with one unique event ID per line, with no header or blank lines. Keep the manifest used by a submitted job unchanged until the array finishes.
+On the login node, return to the work directory. The manifest is a plain text file with one unique earthquake per line and no header or blank lines. The generator writes the full event names. Existing manifests can also use USGS IDs or reference names. Keep the manifest used by a submitted job unchanged until the array finishes.
 
 ```bash
 cd "$RUPTURE_WORK/repo"
@@ -73,12 +73,12 @@ conda activate "$RUPTURE_WORK/env"
 python -m pip install --no-deps -e .
 python -m rupture.manifest > "$RUPTURE_WORK/manifests/events.txt"
 python -m rupture.manifest --set development > "$RUPTURE_WORK/manifests/development.txt"
-echo us1000h3p4 > "$RUPTURE_WORK/manifests/pilot.txt"
+python -m rupture.manifest --lookup palu > "$RUPTURE_WORK/manifests/pilot.txt"
 cd "$RUPTURE_WORK"
 wc -l manifests/events.txt
 ```
 
-The pilot ID is the 2018 Palu earthquake. The frozen production manifest contains 392 distinct events outside the nine development references. Submit from the activated environment so the worker finds Python and FFmpeg. `repo/run_event.py` runs each method on the staged data, writes per-method products and records the outcome in `attempts.json`. A successful pilot exercises all four CPU methods. The guide’s GPU examples apply when an authorized GPU implementation becomes available.
+The pilot entry is the 2018 Palu earthquake. The frozen production manifest contains 392 distinct events outside the nine development references. Submit from the activated environment so the worker finds Python and FFmpeg. `repo/run_event.py` runs each method on the staged data, writes per-method products and records the outcome in `attempts.json`. A successful pilot exercises all four CPU methods. The guide’s GPU examples apply when an authorized GPU implementation becomes available.
 
 [UW Python environment guide](https://hyak.uw.edu/docs/guides/software/conda-python/)
 

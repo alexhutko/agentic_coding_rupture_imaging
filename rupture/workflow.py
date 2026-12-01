@@ -15,10 +15,11 @@ from time import monotonic
 import numpy as np
 from obspy import UTCDateTime
 
-from .catalog import events
+from .catalog import event_dir, event_keys, event_name, events
 from .geometry import distance_deg
 from .transport import Downloader, MissingStage, RetryLater, data_root, offline, save_json
 from .acquire import atomic_bytes, local_records, records, select_regions, stage
+from .products import DATA_FIGURES, install_products, link_overviews, product_bytes
 from .quality import ArrayQualityError, prepare, sac_records
 
 FIXTURES={"tohoku":"TohokuTAData","palu":"PaluAUData"}
@@ -41,7 +42,7 @@ def example_dir(name):
 def resolve(args):
     rows=events()
     if args.event:
-        matches=[e for e in rows if args.event in (e["id"],e["reference"],*e.get("aliases","").split("|"))]
+        matches=[e for e in rows if args.event in event_keys(e)]
     else:
         if args.lat is None or args.lon is None:raise ValueError("Supply an event ID, reference name, or latitude and longitude")
         matches=[e for e in rows if distance_deg(args.lat,args.lon,e["lat"],e["lon"])<.8]
@@ -70,7 +71,7 @@ def local_key(directory):
 
 def load_array(event,region=None,local=None):
     if not local and not region and event.get("reference") not in FIXTURES:
-        selection_file=data_root()/"prepared"/event["id"]/"selected.json"
+        selection_file=event_dir(data_root()/"prepared",event)/"selected.json"
         if selection_file.exists():
             selection=json.loads(selection_file.read_text())
             if selection.get("qc_version")==2:
@@ -98,7 +99,7 @@ def load_array(event,region=None,local=None):
     fixture=not local and not region and event.get("reference") in FIXTURES
     name=(local_key(local) if local else
           ("published" if fixture else (region or select_regions(event)[0])))
-    cache=data_root()/"prepared"/event["id"]/name
+    cache=event_dir(data_root()/"prepared",event)/name
     if offline():
         if not (cache/"array.npz").is_file() or not (cache/"qc.json").is_file():
             raise MissingStage(f"Stage prepared array {event['id']}/{name} first")
@@ -118,7 +119,7 @@ def load_array(event,region=None,local=None):
             elif fixture:
                 vals=sac_records(example_dir(event["reference"]))
             else:
-                store=data_root()/"fdsn"/event["id"]/name
+                store=event_dir(data_root()/"fdsn",event)/name
                 if not (store/"manifest.json").is_file() or not json.loads((store/"manifest.json").read_text()).get("files"):
                     store=stage(event,name)
                 vals=records(store)
@@ -137,7 +138,7 @@ def load_array(event,region=None,local=None):
 
 def parser(method):
     p=argparse.ArgumentParser(description=f"Run {method} for a frozen catalog event, a reference name or an explicit origin.")
-    p.add_argument("event",nargs="?",help="USGS event ID or reference such as palu")
+    p.add_argument("event",nargs="?",help="catalog event name, USGS ID or alias, or a reference such as palu")
     p.add_argument("-lat",type=float);p.add_argument("-lon",type=float);p.add_argument("-depth",type=float)
     p.add_argument("-mag",type=float);p.add_argument("--origin")
     if method=="cmt":
@@ -159,6 +160,7 @@ def run(method,args):
     from .backprojection import bp
     from .diagnostics import summarize
     from .figures import plot_event
+    from .data_figures import short_period
     started=monotonic()
     event=resolve(args)
     if args.cpus<1 or (args.spacing is not None and args.spacing<=0):raise ValueError("Use positive CPU count and spacing")
@@ -168,10 +170,11 @@ def run(method,args):
         return run_cmt(event,args,started)
     data,cache,region=load_array(event,args.array,args.local_data)
     acquisition_s=monotonic()-started
-    default=data_root().parent/"results"/("development" if event["reference"] else "catalog")/event["id"]/region/method
+    base=data_root().parent/"results"/("development" if event["reference"] else "catalog")
+    default=event_dir(base,event)/region/method
     output=(args.output or default).resolve()
     output.mkdir(exist_ok=True,parents=True)
-    name=f"{method} {event['id']}/{region}"
+    name=f"{method} {event_name(event)}/{region}"
     with (output/".run.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
         with tempfile.TemporaryDirectory(dir=output) as tmp:
@@ -202,10 +205,13 @@ def run(method,args):
             if method=="music" and len(result["window_diagnostic"]):
                 summary["median_subspace_gap"]=float(np.median(result["window_diagnostic"]))
             summary["physical_quantity"]={"bp":"relative short-period beam power","music":"MUSIC pseudospectrum","cs":"squared sparse coefficient norm"}[method]
+            result["station_ids"]=data["ids"][result["stations"]]
             np.savez_compressed(work/"image.npz",**result)
             tic=monotonic();plot_event(event,method,data,result,work,movies=not args.no_movies)
+            short_period(event,method,data,result,work/"figures")
+            link_overviews(work/"figures")
             usage=resource.getrusage(resource.RUSAGE_SELF)
-            summary.update(event_id=event["id"],origin=event["utc"],method=method,array=region,
+            summary.update(event_id=event["id"],event_name=event_name(event),origin=event["utc"],method=method,array=region,
                            acquisition_qc_s=round(acquisition_s,3),compute_s=round(calc,3),
                            render_s=round(monotonic()-tic,3),elapsed_s=round(monotonic()-started,3),
                            cpus_requested=args.cpus,process_peak_rss_mib=round(usage.ru_maxrss/1024,1),
@@ -213,10 +219,11 @@ def run(method,args):
                            sites_qc=len(data["ids"]),qc_version=int(data.get("qc_version",1)),qc_counts=dict(Counter(x["reason"] for x in json.loads((cache/"qc.json").read_text()))),
                            fitted_magnitude=None,catalog_magnitude=event["mag"],
                            array_bytes=sum(p.stat().st_size for p in cache.iterdir() if p.is_file()))
-            summary["retained_product_bytes"]=sum(p.stat().st_size for p in work.iterdir() if p.is_file())
+            summary["data_figures"]=DATA_FIGURES
+            summary["retained_product_bytes"]=product_bytes(work)
             save_json(work/"summary.json",summary)
             (work/"summary.txt").write_text(name+"\n"+"\n".join(f"{k} = {v}" for k,v in summary.items())+"\n")
-            for p in work.iterdir():os.replace(p,output/p.name)
+            install_products(work,output)
         print(f"{name}: {summary['stations']} sites, {summary['elapsed_s']} s. {output}",flush=True)
     return output
 

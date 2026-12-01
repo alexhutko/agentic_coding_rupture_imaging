@@ -35,7 +35,7 @@ Check transfer to Japan on the 2021 Mw8.2 Chignik, Alaska, earthquake as a held-
 
 The 2018 Palu example used 61 independent Australian sites after noise, timing and duplicate-site checks. The strongest energy moves predominantly south. The point-source half-power footprint at origin time spans about 25 km east–west and 35 km north–south on a 5 km grid. On four CPUs, reading the archived SACs and QC took 3.0 s, computing two stacks and their point-source responses took 1.9 s, and rendering figures and both movies took 6.4 s. The run took 11.4 s including output. The Python worker peaked at 301 MiB RSS; the products occupied about 1.7 MiB. The public SAC archive was already local. These measurements describe this short reference case.
 
-For the Tohoku North American array, coverage-first subsets of 25, 50 and 100 sites displaced bright-frame locations by 594, 36 and 0 km respectively at the 90th percentile relative to all 105 QC-passed sites. The grid spacing was 36 km. All retained the strongest burst time. A single nested subset can exaggerate a competing lobe. The Japan-specific test below examines how this uncertainty affects an operational decision. Full-array timing in these initial sweeps includes per-process travel-table startup. [Tohoku four-core sweep](../validation/official20110311054624120_30-4cpu.csv) · [Palu four-core sweep](../validation/us1000h3p4-4cpu.csv)
+For the Tohoku North American array, coverage-first subsets of 25, 50 and 100 sites displaced bright-frame locations by 594, 36 and 0 km respectively at the 90th percentile relative to all 105 QC-passed sites. The grid spacing was 36 km. All retained the strongest burst time. A single nested subset can exaggerate a competing lobe. The Japan-specific test below examines how this uncertainty affects an operational decision. Full-array timing in these initial sweeps includes per-process travel-table startup. [Tohoku four-core sweep](../validation/2011_03_11_M9.1_Tohoku_official20110311054624120_30-4cpu.csv) · [Palu four-core sweep](../validation/2018_09_28_M7.5_Palu_us1000h3p4-4cpu.csv)
 
 ## Japanese coverage for Chignik
 
@@ -44,6 +44,14 @@ For the 2021 Mw8.2 Chignik earthquake, 17 independent Japanese sites passed QC. 
 For a test with real earthquake signals, we selected eight 17-site subsets from the North American recordings of Tohoku. Each approximates the Japanese array’s relative travel-time gradients. The strongest burst fell within 0–4 s of the full 105-site result. Across subsets, the 90th-percentile displacement of bright-frame locations ranged from 692 to 1,184 km. The subsets overlap, and Tohoku was a different rupture. These are discrepancies relative to the full array, not absolute errors in Chignik. [Subset measurements](../validation/tohoku-japan-matched.csv)
 
 **Recommendation.** Start with the public Japanese stations for timing the main burst. For secondary-source locations or rupture speed, seek independent array agreement and use actual F-net recordings for a paired comparison if available. This test gives no evidence that adding F-net coordinates alone improves epicentral resolution. More sensors might still reduce noise, fill gaps or stabilize individual bursts.
+
+## Stations and waveforms for Palu
+
+The station map and record section show the 61 Australian-array P records. Look for a coherent onset after MCCC alignment and compare the early pulse with later arrivals before interpreting a moving maximum. Open the same files, `figures/stations.png` and `figures/waveforms.png`, in any method result. [Palu station roster](figures/backprojection-palu-stations.csv)
+
+![Palu station locations and epicenter for backprojection](figures/backprojection-palu-stations.png)
+
+![Observed Palu waveforms for backprojection](figures/backprojection-palu-waveforms.png)
 
 ## Per-event planning estimates
 

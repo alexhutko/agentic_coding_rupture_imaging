@@ -57,6 +57,9 @@ def render(name, source):
     if name in (f"guides/{guide}.md" for guide in GUIDES):
         img = "guides/figures/" + Path(name).stem + ".png"
         images[WEB + img] = REPO / img
+        for kind in ("stations", "waveforms"):
+            observed = f"guides/figures/{Path(name).stem}-palu-{kind}.png"
+            images[WEB + observed] = REPO / observed
 
     if name == "guides/backprojection.md":
         observed = "guides/figures/backprojection-palu.png"

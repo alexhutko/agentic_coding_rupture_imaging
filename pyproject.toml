@@ -11,3 +11,6 @@ dependencies = ["obspy>=1.4", "numpy>=1.24", "scipy>=1.11", "matplotlib>=3.7", "
 
 [tool.setuptools]
 packages = ["rupture"]
+
+[tool.setuptools.package-data]
+rupture = ["coastline-110m.json"]

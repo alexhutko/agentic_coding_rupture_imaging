@@ -9,13 +9,16 @@ import subprocess
 import sys
 
 REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(REPO / "monitor"))
 from limits import read_caps
+from rupture.catalog import events as catalog_events
+from rupture.manifest import identities
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("events", type=Path, help="one unique event ID per line")
+    parser.add_argument("events", type=Path, help="one event name or ID per line")
     parser.add_argument("worker", type=Path, help="validated executable adapter")
     parser.add_argument("data", type=Path, help="staged waveform cache")
     parser.add_argument("results", type=Path)
@@ -32,8 +35,11 @@ def main():
     if not events.is_file() or not data.is_dir() or not worker.is_file() or not os.access(worker, os.X_OK):
         parser.error("provide a manifest, an executable worker and a readable waveform cache directory")
     ids = events.read_text().splitlines()
-    if not ids or len(ids) != len(set(ids)) or any(not re.fullmatch(r"[a-zA-Z0-9_-]+", eid) for eid in ids):
-        parser.error("use one unique letter/digit/underscore/hyphen event ID per line, without blank lines")
+    known = identities(catalog_events())
+    if not ids or any(not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", key) for key in ids):
+        parser.error("use one event name or ID per line, without blank lines")
+    if len({known.get(key, (key, key))[0] for key in ids}) != len(ids):
+        parser.error("the manifest includes the same event more than once")
     if min(a.workers, a.cpus, a.ram_gib) < 1 or a.other_cpus < 0 or not math.isfinite(a.other_ram_gb) or a.other_ram_gb < 0:
         parser.error("check requested resources and existing reservations")
     _, caps, err = read_caps()

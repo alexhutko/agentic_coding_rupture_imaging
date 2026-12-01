@@ -44,6 +44,7 @@ On December 1, 2026, the operator authorized removal of the verbatim prompt and 
 
 - The limits in USAGE_CAP.txt apply across the whole project. Account for other users and retain at least 20% CPU and RAM headroom on each host.
 - Send data requests serially from the staging host. Pause 0.05 s before every request including metadata, controls, redirects and retries. Use at most 200 selection rows per bulk waveform or metadata request.
+- Name each earthquake using its frozen UTC date, magnitude, locality and complete preferred ID. Tohoku occurred on 2011-03-11. Include the chosen stations and observed waveforms in each method’s figures directory.
 - Use the same event map and time/distance axes across methods. Identify the units, frequency band and station differences on the product.
 - Keep the four methods scientifically distinct. A high-frequency radiation maximum and a long-period moment centroid can occur at different positions and times.
 - Keep raw observations, private state and the verbatim original prompt outside public artifacts. Publish the cleaned Markdown specification and the reviewed project reports.

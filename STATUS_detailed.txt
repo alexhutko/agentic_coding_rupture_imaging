@@ -1,29 +1,29 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 15:50:00 PST
+RUPTURE IMAGING   2026-12-01 15:56:22 PST
 Validating the nine reference earthquakes.
-All four methods produced results for all nine references. Testing MUSIC rank and sparse regularization on staged waveforms. The 392-event production run has not started.
-AI cost (est.)       $46.65 used  |  $953.35 budget left of $1,000
-AI usage             last record 2026-12-01 15:49:57 PST  |  19 new responses (+$3.06) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.9 h
+All four methods produced results for nine reference earthquakes. Fifteen sensitivity runs are complete. Checking reference agreement before the 392-event production run.
+AI cost (est.)       $49.28 used  |  $950.72 budget left of $1,000
+AI usage             last record 2026-12-01 15:56:19 PST  |  35 new responses (+$2.64) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.5457 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         857 MB allocated  |  cap 500 GB
+Project disk         938 MB allocated  |  cap 500 GB
 Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$947 total
+AI cost forecast     ~$900 additional  |  ~$949 total
 Cap check            within current guidance
 
 2. Medium-level status
 Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Completed: Completed the nine-event reference runs. For Türkiye, the Alaska array provided 211 independent sites after the first African array yielded seven.
-Next: Compare burst locations across MUSIC ranks for Palu and Tohoku and test sparse penalties against withheld stations for Palu, Tohoku and Illapel.
+Completed: Named all 401 frozen origins. Added station maps, waveforms and rosters to all 74 existing method results, including reference, pilot, benchmark and sensitivity runs.
+Next: Check sparse convergence in the weakest Illapel windows and compare computed long-period Sumatra subevents with the published results.
 Elapsed forecast: about 5–14 days from project start, subject to shared-host availability
 
 Methods, in development order
-  Backprojection — Prototype running on reference data. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
-  MUSIC — Prototype produced Palu and Tohoku images. Check: Compare subspace images with Palu and Tohoku reference outputs.
-  Compressive sensing — Initial sparse images include held-out predictions and convergence checks. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
-  Multi-CMT — Initial observed fits and clean point-source checks available. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
+  Backprojection — Images available for all nine references. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
+  MUSIC — All reference images and two rank sweeps complete. Check: Compare subspace images with Palu and Tohoku reference outputs.
+  Compressive sensing — All reference images and three penalty sweeps complete. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
+  Multi-CMT — Global-waveform fits available for all nine references. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
 
 3. Detailed status
 Catalog and validation
@@ -39,10 +39,10 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 711.4 GB available; 549.4 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 711.3 GB available; 549.2 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
-  Staged pilot wall time per event, four methods and all figures: roughly 53 s Palu and 94 s Tohoku on four CPUs. Maule acquisition and QC alone took 505 s. See validation/cached-runtimes.csv. Full-catalog cold-cache cost remains provisional.
+  Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
   Typical disk estimate: 265 GiB peak on one volume, 318 GiB with margin; the heavy case can exceed the cap.
 
 Compute and spending
@@ -58,12 +58,14 @@ Evidence and handoff
   Live reports share this snapshot. Next regular refresh: 2026-12-01 16:00:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 15:50:00 PST
-Operator notes last revised: 2026-12-01T23:41+00:00
+Snapshot: 2026-12-01 15:56:22 PST
+Operator notes last revised: 2026-12-01T23:56+00:00
 
 Products present at this snapshot
   Development event IDs with a summary and rupture figure: Backprojection 9, MUSIC 9, Compressive sensing 9, Multi-CMT 9.
+  Development method results with a station map, waveforms and roster: 40/40.
   Catalog event IDs with a summary and rupture figure: Backprojection 1, MUSIC 1, Compressive sensing 1, Multi-CMT 0.
+  Catalog method results with a station map, waveforms and roster: 3/3.
   Long-period observation sets prepared for CMT fitting: 9.
 
 Reference and catalog attempts on this host
@@ -74,9 +76,9 @@ Reference and catalog attempts on this host
     2026-12-01 23:07 UTC  2008_05_12_M7.9_Wenchuan_usp000g650 / Compressive sensing — finished
 
 Current work and next checkpoints
-  - Acquisition: all nine reference events have staged data and results. The current rank and penalty sweeps use the same cached inputs for each comparison.
+  - Acquisition and products: all nine references have staged observations and four method results. Each figures directory contains its station map, observed waveforms and CSV roster. Existing inversions and movies were retained.
   - Backprojection: all nine reference events have products. Türkiye’s alternative Alaska array supplied 211 independent stations. The original seven-station result is retained for comparison.
-  - MUSIC and sparse imaging: compare ranks 1, 2 and 3 for Palu and Tohoku. Compare penalties 0.12, 0.22 and 0.35 for Palu, Tohoku and Illapel. Use independent-station predictions to assess sparse fits.
+  - MUSIC ranks 1–3 shared three bright frames on Palu and 20 on Tohoku. Tohoku peak time shifted from 0 to 8 s across ranks. Sparse held-out scores ranged from −4% to 11% at Palu, 22–24% at Tohoku and 25–31% at Illapel. The low-penalty Illapel fit had weak convergence. See validation/spectral-sensitivity.csv. In 27 Illapel solver checks, increasing the inner iteration limit left the strongest grid point unchanged in all three sampled windows. The weak-penalty 60 s window retained a 0.15 relative gap.
   - Multi-CMT: all nine observations are staged. At the published 2012 depth, adding the late fixed source changed independent prediction by +1.2 points for surface waves and −0.4 points for the W phase. The 2004 five-centroid surface-wave fit predicted only 5% at independent sites. Test longer periods and denser coverage.
   - Catalog: the frozen list contains 401 unique event IDs. Hold the production rollout for method validation and measured resource checks.
 
@@ -89,6 +91,7 @@ Ambiguities resolved and why
   - Changing the 2012 trial depth from 20 to 30 km did not explain the missing late source. Retained the failed subevent benchmark in the guide and decision register.
   - Two independent off-axis Syngine requests showed that spherical travel angles must use geocentric latitude. Unconverted angles changed waveforms by 9–14% in this check. Corrected the forward calculation and repeated the reference fits.
   - The operator authorized rewriting GitHub history to keep the original prompt local. Verified every published commit in a fresh clone and confirmed that the local text and PDF are byte-identical. GitHub still served the old commit URLs when checked. The cleaned Markdown stays public.
+  - Used the frozen UTC origin and full USGS identifier in each event name. The Tohoku origin is March 11, 2011. Catalog aliases and short names still resolve to the same event.
 
 Working assumptions and limitations
   - The current short-period products use direct P, the iasp91 travel-time model, relative onset timing and a 0.5–1.5 Hz imaging band. These measure coherent radiation.
@@ -96,6 +99,7 @@ Working assumptions and limitations
   - Matched bright Palu frames against the author example. Conventional BP median separation was about 9 km over 11 frames. MUSIC matched two bright frames and the sparse result was less stable.
   - The current multi-CMT model uses 80–250 s displacement, zero trace and ak135f_5s. Palu’s corrected fit explains 48% at independent stations. Its two co-temporal tensors partly cancel, so the summed scalar moments overestimate the net moment.
   - Palu and Tohoku full-process timings use fresh Python processes, staged inputs, figures and movies. They exclude network wait. The four methods took about 53 and 94 seconds sequentially at four CPUs.
+  - Short-period plots use saved station indices checked against the staged input geometry, including the actual imaged subset. Multi-CMT station roles and observed/predicted displacement come directly from the saved fit.
 
 Operator decisions and triggers
   - Continue CPU work under the shared caps. A forecast above the AI budget or an actual GPU run requires an operator decision.

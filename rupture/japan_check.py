@@ -11,7 +11,7 @@ from scipy.optimize import linear_sum_assignment
 
 from .acquire import atomic_bytes
 from .backprojection import bp
-from .catalog import events
+from .catalog import event_dir, events
 from .diagnostics import footprint,tracks
 from .geometry import SPHERE,distance_deg,p_time
 from .transport import Downloader,data_root
@@ -65,10 +65,10 @@ def run():
     ch=next(x for x in es if 'us6000f02w' in x['aliases'].split('|'))
     toh=next(x for x in es if x['reference']=='tohoku')
     root=data_root();res=root.parent/'results';out=res/'station-study';out.mkdir(exist_ok=True)
-    with np.load(root/'prepared'/ch['id']/'JP/array.npz') as f:japan=dict(f)
-    with np.load(root/'prepared'/toh['id']/'array.npz') as f:na=dict(f)
-    with np.load(res/'catalog'/ch['id']/'JP/bp/image.npz') as f:jimage=dict(f)
-    with np.load(res/'development'/toh['id']/'bp/image.npz') as f:full=dict(f)
+    with np.load(event_dir(root/'prepared',ch)/'JP/array.npz') as f:japan=dict(f)
+    with np.load(event_dir(root/'prepared',toh)/'array.npz') as f:na=dict(f)
+    with np.load(event_dir(res/'catalog',ch)/'JP/bp/image.npz') as f:jimage=dict(f)
+    with np.load(event_dir(res/'development',toh)/'bp/image.npz') as f:full=dict(f)
     coords=list(zip(japan['lat'],japan['lon']));all_fnet=fnet_sites(date(2021,7,29))
     for name,lat,lon in all_fnet:
         if all(distance_deg(lat,lon,a,b)>=.009 for a,b in coords):coords.append((lat,lon))
@@ -90,7 +90,7 @@ def run():
         allowed=rng.choice(len(available),size=round(len(available)*(.85 if trial else 1.)),replace=False)
         cost=np.linalg.norm(target[:,None,:]-available[None,allowed,:],axis=2)
         rows,cols=linear_sum_assignment(cost)
-        ids=allowed[cols];d={k:(v[ids] if k!='time' else v) for k,v in na.items()}
+        ids=allowed[cols];d={k:(v[ids] if k!='time' and v.ndim else v) for k,v in na.items()}
         im=bp(toh,d,cpus=4);tt,ex,ny,pp=tracks(im)
         _,a,b=np.intersect1d(t,tt,return_indices=True);valid=bright[a]
         shift=np.hypot(x[a]-ex[b],y[a]-ny[b])[valid]

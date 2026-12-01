@@ -6,7 +6,8 @@ from time import monotonic
 
 import numpy as np
 from .backprojection import bp
-from .catalog import events
+from .catalog import event_keys, event_name, events
+from .workflow import load_array
 from .diagnostics import summarize, tracks
 from .transport import data_root
 
@@ -29,12 +30,12 @@ def compare(event, data, counts, cpus, output):
         use=useful[full_idx]
         err=np.hypot(xt[sub_idx]-x[full_idx],yt[sub_idx]-y[full_idx])[use]
         info=summarize(trial);arf=info["arf"]
-        results.append(dict(event=event["id"],sites=k,cpus=cpus,imaging_s=round(elapsed,3),
+        results.append(dict(event=event["id"],event_name=event_name(event),sites=k,cpus=cpus,imaging_s=round(elapsed,3),
                             east_width_km=arf["east_width_km"],north_width_km=arf["north_width_km"],
                             bright_frames_compared=len(err),median_offset_km=round(float(np.median(err)),2),
                             p90_offset_km=round(float(np.percentile(err,90)),2),
                             peak_time_change_s=float(tt[np.argmax(pt)]-t[np.argmax(power)])))
-    path=output/f'{event["id"]}-{cpus}cpu.csv'
+    path=output/f'{event_name(event)}-{cpus}cpu.csv'
     with path.open("w",newline="") as f:
         writer=csv.DictWriter(f,fieldnames=results[0],lineterminator="\n")
         writer.writeheader();writer.writerows(results)
@@ -46,7 +47,7 @@ if __name__=="__main__":
     parser.add_argument("reference");parser.add_argument("--cpus",type=int,default=1)
     parser.add_argument("--counts",type=int,nargs="+",default=[25,50,75,100])
     args=parser.parse_args()
-    event=next(e for e in events() if e["reference"]==args.reference)
-    with np.load(data_root()/"prepared"/event["id"]/"array.npz") as f:data=dict(f)
+    event=next(e for e in events() if args.reference in event_keys(e))
+    data,_,_=load_array(event)
     rows=compare(event,data,args.counts,args.cpus,data_root().parent/"results"/"station-study")
     for row in rows:print(row,flush=True)

@@ -1,24 +1,24 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 15:50:00 PST
+Snapshot: 2026-12-01 15:56:22 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Validating the nine reference earthquakes.
-All four methods produced results for all nine references. Testing MUSIC rank and sparse regularization on staged waveforms. The 392-event production run has not started.
-AI cost (est.)       $46.65 used  |  $953.35 budget left of $1,000
-AI usage             last record 2026-12-01 15:49:57 PST  |  19 new responses (+$3.06) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.9 h
+All four methods produced results for nine reference earthquakes. Fifteen sensitivity runs are complete. Checking reference agreement before the 392-event production run.
+AI cost (est.)       $49.28 used  |  $950.72 budget left of $1,000
+AI usage             last record 2026-12-01 15:56:19 PST  |  35 new responses (+$2.64) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.5457 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         857 MB allocated  |  cap 500 GB
+Project disk         938 MB allocated  |  cap 500 GB
 Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$947 total
+AI cost forecast     ~$900 additional  |  ~$949 total
 Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
 metaprompt.md first. Check live status against this timestamp. Continue from verified outputs.
-Last milestone: Completed the nine-event reference runs. For Türkiye, the Alaska array provided 211 independent sites after the first African array yielded seven.
-Next milestone: Compare burst locations across MUSIC ranks for Palu and Tohoku and test sparse penalties against withheld stations for Palu, Tohoku and Illapel.
+Last milestone: Named all 401 frozen origins. Added station maps, waveforms and rosters to all 74 existing method results, including reference, pilot, benchmark and sensitivity runs.
+Next milestone: Check sparse convergence in the weakest Illapel windows and compare computed long-period Sumatra subevents with the published results.
 Scientific work authorization: Local CPU implementation, reference validation and catalog execution authorized. GPU execution requires separate authorization.
 Tillicum status: CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
 
@@ -29,12 +29,13 @@ On unexpected empty data, probe a known one-minute waveform first. Only an empty
 Read the measured Chignik and Tohoku subset results in guides/backprojection.md before interpreting Japanese array locations.
 For BP cull on SNR and MCCC before selection. Test adaptive counts including all usable sites.
 Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution or stability improves.
+Save stations.png, waveforms.png and stations.csv in each method’s figures directory.
 Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.
 Develop in this order and compare to the source papers before expanding to the catalog:
-  Backprojection — Prototype running on reference data. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
-  MUSIC — Prototype produced Palu and Tohoku images. Check: Compare subspace images with Palu and Tohoku reference outputs.
-  Compressive sensing — Initial sparse images include held-out predictions and convergence checks. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
-  Multi-CMT — Initial observed fits and clean point-source checks available. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
+  Backprojection — Images available for all nine references. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
+  MUSIC — All reference images and two rank sweeps complete. Check: Compare subspace images with Palu and Tohoku reference outputs.
+  Compressive sensing — All reference images and three penalty sweeps complete. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
+  Multi-CMT — Global-waveform fits available for all nine references. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
 
 Benchmark 1 vs 4 CPUs on a few references only. Include linear and default square-root stacks,
 array response functions, record sections, shared-scale maps, rupture-speed plots and final animations.
