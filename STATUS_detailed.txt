@@ -1,13 +1,13 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 15:30:00 PST
+RUPTURE IMAGING   2026-12-01 15:40:00 PST
 Scientific implementation in progress on local CPUs.
 Four methods have observed reference products. Palu’s two fitted centroids overlap in time. The independent 2012 Sumatra check supports the main centroid and leaves the published later subevent unresolved.
-AI cost (est.)       $42.08 used  |  ~$900 remaining  |  ~$942 projected  |  cap $1,000
+AI cost (est.)       $42.84 used  |  ~$900 remaining  |  ~$943 projected  |  cap $1,000
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.7 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.0523 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.0845 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         843 MB allocated  |  cap 500 GB
+Project disk         847 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
@@ -36,7 +36,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 707.6 GB available; 545.6 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 710.4 GB available; 548.4 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Staged pilot wall time per event, four methods and all figures: roughly 53 s Palu and 94 s Tohoku on four CPUs. Maule acquisition and QC alone took 505 s. See validation/cached-runtimes.csv. Full-catalog cold-cache cost remains provisional.
@@ -52,10 +52,10 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 15:40:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 15:50:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 15:30:00 PST
+Snapshot: 2026-12-01 15:40:00 PST
 Operator notes last revised: 2026-12-01T23:15+00:00
 
 Products present at this snapshot
