@@ -1,13 +1,13 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 15:02:06 PST
+RUPTURE IMAGING   2026-12-01 15:03:03 PST
 Scientific implementation in progress on local CPUs.
 Four methods have observed reference products. Palu’s two fitted centroids overlap in time. The independent 2012 Sumatra check supports the main centroid and leaves the published later subevent unresolved.
-AI cost (est.)       $39.77 used  |  ~$900 remaining  |  ~$940 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.6 h
+AI cost (est.)       $40.22 used  |  ~$900 remaining  |  ~$940 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.7 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.8777 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            0.8792 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         757 MB allocated  |  cap 500 GB
+Project disk         759 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
@@ -36,7 +36,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 708.0 GB available; 545.9 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 707.8 GB available; 545.8 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Staged pilot wall time per event, four methods and all figures: roughly 53 s Palu and 94 s Tohoku on four CPUs. Maule acquisition and QC alone took 505 s. See validation/cached-runtimes.csv. Full-catalog cold-cache cost remains provisional.
@@ -55,8 +55,8 @@ Evidence and handoff
   Live reports share this snapshot. Next regular refresh: 2026-12-01 15:10:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 15:02:06 PST
-Operator notes last revised: 2026-12-01T23:02+00:00
+Snapshot: 2026-12-01 15:03:03 PST
+Operator notes last revised: 2026-12-01T23:03+00:00
 
 Products present at this snapshot
   Development event IDs with a summary and rupture figure: Backprojection 7, MUSIC 7, Compressive sensing 7, Multi-CMT 9.
@@ -65,6 +65,7 @@ Products present at this snapshot
 
 Reference and catalog attempts on this host
   Started with no recorded outcome
+    2026-12-01 23:02 UTC  turkiye / Backprojection
     2026-12-01 23:00 UTC  wenchuan / Backprojection
   Latest recorded method outcomes
     2026-12-01 23:00 UTC  indian-ocean / Compressive sensing — finished
@@ -74,7 +75,7 @@ Reference and catalog attempts on this host
 
 Current work and next checkpoints
   - Acquisition: all nine long-period sets are staged. The short-period preprocessor now checks instrument clipping before deconvolution and accepts local miniSEED plus StationXML. Federated staging and alternative-array checks continue.
-  - Conventional backprojection: Palu, Tohoku, Illapel, Maule, Myanmar, Türkiye, the Indian Ocean and the Chignik check have runs. Continue the remaining event-specific attempts. Maule used all 799 accepted sites.
+  - Backprojection: Maule used all 799 accepted sites. The initial Türkiye array had only seven. Try the other eligible regional arrays for that event, keep the larger usable geometry, and log every attempt.
   - MUSIC and sparse imaging: the Palu sparse fit predicted 9% of weighted withheld energy over five windows and reached the map boundary. Check penalty, convergence and alternative arrays before interpreting secondary sources.
   - Multi-CMT: all nine observations are staged. At the published 2012 depth, adding the late fixed source changed independent prediction by +1.2 points for surface waves and −0.4 points for the W phase. The 2004 five-centroid surface-wave fit predicted only 5% at independent sites. Test longer periods and denser coverage.
   - Catalog: the frozen list contains 401 unique event IDs. Hold the production rollout for method validation and measured resource checks.
@@ -93,7 +94,7 @@ Working assumptions and limitations
   - Across eight 17-station Tohoku subsets chosen to resemble Japanese coverage, strongest-burst timing differed by 0–4 s, while 90th-percentile location shifts reached 692–1,184 km against the full 105-site array. These are relative discrepancies on another earthquake.
   - Matched bright Palu frames against the author example. Conventional BP median separation was about 9 km over 11 frames. MUSIC matched two bright frames and the sparse result was less stable.
   - The current multi-CMT model uses 80–250 s displacement, zero trace and ak135f_5s. Palu’s corrected fit explains 48% at independent stations. Its two co-temporal tensors partly cancel, so the summed scalar moments overestimate the net moment.
-  - Measured full-process times on staged Palu and Tohoku inputs at 1 and 4 CPUs with fresh Python processes. These include figures and movies. They exclude network wait and capture shared-host variability.
+  - Palu and Tohoku full-process timings use fresh Python processes, staged inputs, figures and movies. They exclude network wait. The four methods took about 53 and 94 seconds sequentially at four CPUs.
 
 Operator decisions and triggers
   - Continue CPU work under the shared caps. A forecast above the AI budget or an actual GPU run requires an operator decision.

@@ -1,10 +1,10 @@
-RUPTURE IMAGING   2026-12-01 15:02:06 PST
-AI cost (est.)       $39.77 used  |  ~$900 remaining  |  ~$940 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.6 h
+RUPTURE IMAGING   2026-12-01 15:03:03 PST
+AI cost (est.)       $40.22 used  |  ~$900 remaining  |  ~$940 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.7 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.8777 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            0.8792 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         757 MB allocated  |  cap 500 GB
+Project disk         759 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 Scientific implementation in progress on local CPUs.
