@@ -22,8 +22,14 @@ SENSITIVE = re.compile(
 
 
 def git(*args, check=True):
-    result = subprocess.run(["git", *args], cwd=REPO, env={**os.environ, "GIT_TERMINAL_PROMPT":"0",
-                            "GIT_EDITOR":"true"}, capture_output=True, text=True, timeout=18)
+    env = {**os.environ, "GIT_TERMINAL_PROMPT":"0", "GIT_EDITOR":"true"}
+    if args[:2] == ("push", "rupture-reports"):
+        # Only the automatic publisher uses the repository-specific identity.
+        ssh = subprocess.run(["git","config","--local","--get","rupturestatus.sshcommand"],
+                             cwd=REPO,capture_output=True,text=True,check=True)
+        env["GIT_SSH_COMMAND"] = ssh.stdout.strip()
+    result = subprocess.run(["git", *args], cwd=REPO, env=env,
+                            capture_output=True, text=True, timeout=18)
     if check and result.returncode:
         reason = result.stderr.lower()
         if "publickey" in reason or "authentication" in reason or "could not read username" in reason:
@@ -45,7 +51,7 @@ def readme_body(text):
 def sync(documents, config):
     if set(documents) != set(FILES):
         raise ValueError("generated report set incomplete")
-    if git("remote","get-url","--push","origin").strip() != REMOTE:
+    if git("remote","get-url","--push","rupture-reports").strip() != REMOTE:
         raise ValueError("unexpected push destination")
     if git("symbolic-ref","--quiet","--short","HEAD").strip() != "main":
         raise ValueError("local branch is not main")
@@ -59,7 +65,7 @@ def sync(documents, config):
             raise ValueError("unreviewed local commits or divergent branch; manual review required")
         # Publish a previously reviewed commit first. A credential outage leaves
         # at most one pending automatic commit and never prevents local refreshes.
-        git("push","origin",head+":refs/heads/main")
+        git("push","rupture-reports",head+":refs/heads/main")
     if git("diff","--cached","--quiet",check=False).returncode:
         raise ValueError("operator has staged changes")
     if readme_body(git("show",head+":README.md")) != readme_body(documents["README.md"]):
@@ -81,7 +87,7 @@ def sync(documents, config):
             raise ValueError("committed report differs from approved snapshot")
     config["reviewed_tip"] = commit
     save_text(SETTINGS,json.dumps(config)+"\n")
-    git("push","origin",commit+":refs/heads/main")
+    git("push","rupture-reports",commit+":refs/heads/main")
     return commit
 
 
@@ -95,6 +101,6 @@ def publish_if_enabled(documents):
     try:
         config["published_tip"] = sync(documents, config)
         config["result"] = "published"
-    except (OSError, ValueError, subprocess.TimeoutExpired) as err:
+    except (OSError, ValueError, subprocess.SubprocessError) as err:
         config["result"] = str(err) if isinstance(err, ValueError) else type(err).__name__
     save_text(SETTINGS,json.dumps(config)+"\n")
