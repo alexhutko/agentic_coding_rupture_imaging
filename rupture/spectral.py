@@ -96,7 +96,11 @@ def spectral_image(method,event,data,*,cpus=1,stations=None,spacing=None,rank=1,
     station_lat,station_lon=data["lat"][ix],data["lon"][ix]
     weight=density_weights(station_lat,station_lon)
     shifts=travel_shifts(event,lat,lon,station_lat,station_lon)
-    if not np.all(np.isfinite(shifts)):raise ValueError("Trial grid extends beyond supported direct-P distances")
+    # Use one common station dictionary per image. Exclude trial positions where any
+    # receiver would require a phase outside the direct-P travel-time table.
+    supported=np.all(np.isfinite(shifts),axis=1)
+    if not np.any(supported):raise ValueError("No trial positions share direct P across this array")
+    shifts=shifts[supported]
     traces=data["aligned"][ix];support=np.sum(weight[:,None]*np.isfinite(traces),axis=0)>=.85
     end=min(dimensions(event["mag"])[1],t[np.where(support)[0][-1]]-6)
     # Buffer both ends for conversion between hypocentral and trial source time.
@@ -112,7 +116,12 @@ def spectral_image(method,event,data,*,cpus=1,stations=None,spacing=None,rank=1,
         synthetic=(pulse[None,:]+.03*ambient[:,indices]).astype(np.float32)
         arf_frames=np.arange(-36.,40.,4.)
         arf,_=slices(method,synthetic,t,arf_frames,shifts,weight,rank=rank,penalty=penalty)
-    shape=(-1,len(axis),len(axis));keep=abs(arf_frames)<=16
-    return dict(axis=axis,lat=lat,lon=lon,time=frames[science],images=im[science].reshape(shape),
-                arf=arf[keep].reshape(shape),arf_time=arf_frames[keep],weights=weight,stations=ix,
+    selected=im[science]
+    keep=abs(arf_frames)<=16
+    def expand(frames):
+        grid=np.full((len(frames),len(supported)),np.nan,dtype=np.float32)
+        grid[:,supported]=frames
+        return grid.reshape((-1,len(axis),len(axis)))
+    return dict(axis=axis,lat=lat,lon=lon,time=frames[science],images=expand(selected),
+                arf=expand(arf[keep]),valid_grid_fraction=float(np.mean(supported)),arf_time=arf_frames[keep],weights=weight,stations=ix,
                 window_diagnostic=diag,rank=rank,penalty=penalty)

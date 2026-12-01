@@ -57,7 +57,7 @@ rsync -av --exclude='.git/' --exclude='.status' --exclude='__pycache__/' \
   YOUR_NETID@tillicum.hyak.uw.edu:/gpfs/projects/YOUR_GROUP/YOUR_NETID/rupture/repo/
 ```
 
-After the CPU project has produced its cache and manifest, transfer them once with rsync or Globus. Use EarthScope FedCatalog and EIDA routing to discover providers. Stage bulk downloads through a single host using the shared downloader, with 0.05 s before every request, 200 selection rows per metadata or waveform batch and an initial 330 s cooldown on unexpected empty responses. Every array task can read the same cache. A GPU reservation charges for time spent waiting on remote data. Keep project limits synchronized with the monitoring host before each submission.
+After the CPU project has produced its cache and manifest, transfer them once with rsync or Globus. Use EarthScope FedCatalog and EIDA routing to discover providers. Stage bulk downloads through a single host using the shared downloader, with 0.05 s before every request, 200 selection rows per metadata or waveform batch and a known one-minute waveform probe on unexpected empty responses. Only an empty waveform control starts the 330 s cooldown. Every array task can read the same cache. A GPU reservation charges for time spent waiting on remote data. Keep project limits synchronized with the monitoring host before each submission.
 
 ## 3. Prepare one event
 

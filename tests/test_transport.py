@@ -1,5 +1,9 @@
 """Check request limits and silent blocking without sending a network request."""
+from io import BytesIO
 from pathlib import Path
+import json
+import numpy as np
+from obspy import Stream, Trace, UTCDateTime
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -38,24 +42,46 @@ class RequestsTest(unittest.TestCase):
                 self.assertEqual(self.sleep.call_count,3)
                 self.sleep.reset_mock()
 
-    def test_empty_and_server_backoff_persist_across_clients(self):
-        for response, delay in [(reply(content=b""),330), (reply(204,b""),330),
-                                (reply(404,b"No data matched request"),330),
-                                (reply(429,b"",**{"Retry-After":"810"}),810)]:
-            with self.subTest(status=response.status_code):
-                url=t.EARTHSCOPE+"dataselect/1/query"
-                with patch.object(t.time,"time",return_value=1000), patch.object(self.downloader.session,"request",return_value=response):
-                    with self.assertRaises(t.RetryLater):
-                        self.downloader.request(url)
-                other=t.Downloader(self.downloader.directory)
-                with patch.object(t.time,"time",return_value=1000+delay-1), patch.object(other.session,"request") as network:
-                    with self.assertRaises(t.RetryLater):
-                        other.request(url)
-                    network.assert_not_called()
-                with patch.object(t.time,"time",return_value=1000+delay+1), patch.object(other.session,"request") as network:
-                    network.side_effect=[reply(404,b"This service has been retired"), reply(content=b"000001M trace"),reply(content=b"trace")]
-                    self.assertEqual(other.request(url).content,b"trace")
-                    self.assertEqual(network.call_count,3)
+    def control_response(self,npts=2400):
+        tr=Trace(np.arange(npts,dtype=np.int32),dict(network="IU",station="MAJO",location="00",
+                 channel="BHZ",sampling_rate=40.,starttime=UTCDateTime(t.CONTROL["starttime"])+.019538))
+        f=BytesIO();Stream([tr]).write(f,format="MSEED");return reply(content=f.getvalue())
+
+    def test_only_empty_control_starts_330_seconds(self):
+        url=t.EARTHSCOPE+"station/1/query"
+        for empty in (reply(content=b""),reply(204,b""),reply(404,b"No data matched request"),
+                      reply(content=b"<FDSNStationXML/>")):
+            with self.subTest(status=empty.status_code), patch.object(self.downloader.session,"request") as network:
+                network.side_effect=[empty,self.control_response(npts=2)]
+                self.assertIs(self.downloader.request(url,kind="stationxml"),empty)
+                self.assertEqual(network.call_count,2)
+                self.assertEqual(network.call_args.kwargs["params"],t.CONTROL)
+                self.assertFalse((self.downloader.directory/"cooldowns.json").exists())
+        with patch.object(t.time,"time",return_value=1000),patch.object(self.downloader.session,"request") as network:
+            network.side_effect=[reply(204,b""),reply(204,b"")]
+            with self.assertRaises(t.RetryLater):self.downloader.request(url,kind="stationxml")
+            self.assertEqual(network.call_count,2)
+        other=t.Downloader(self.downloader.directory)
+        with patch.object(t.time,"time",return_value=1329),patch.object(other.session,"request") as network:
+            with self.assertRaises(t.RetryLater):other.request(url)
+            network.assert_not_called()
+        with patch.object(t.time,"time",return_value=1330),patch.object(other.session,"request") as network:
+            network.side_effect=[self.control_response(),reply(content=b"data")]
+            self.assertEqual(other.request(url).content,b"data")
+            self.assertEqual(network.call_count,2)
+
+    def test_explicit_retry_after_and_indeterminate_control(self):
+        url=t.EARTHSCOPE+"station/1/query"
+        with patch.object(t.time,"time",return_value=1000),patch.object(self.downloader.session,"request") as network:
+            network.return_value=reply(429,b"",**{"Retry-After":"12"})
+            with self.assertRaises(t.RetryLater):self.downloader.request(url)
+            sched=json.loads((self.downloader.directory/"cooldowns.json").read_text())
+            self.assertEqual(sched["earthscope"]["until"],1012)
+            network.assert_called_once()
+        with patch.object(t.time,"time",return_value=1013),patch.object(self.downloader.session,"request") as network:
+            network.return_value=reply(content=b"a nonempty response without waveform data")
+            with self.assertRaises(t.RetryLater):self.downloader.request(url)
+            self.assertEqual(json.loads((self.downloader.directory/"cooldowns.json").read_text()),sched)
 
     def test_redirect_has_its_own_pause(self):
         with patch.object(self.downloader.session,"request",side_effect=[reply(307,Location="https://mirror.invalid/"),reply()]):

@@ -105,7 +105,7 @@ def stage(event,region,client=None):
     providers=defaultdict(set)
     for st,ds,row in routes:providers[(st,ds)].add(row)
     origin=UTCDateTime(event["utc"]);duration=dimensions(event["mag"])[1]
-    acquired=set();files=[];problems=[]
+    acquired=set();files=[];problems=[];deferred=[]
     # Try the largest inventory first, then every routed mirror for outstanding records.
     for (st,ds),offered in sorted(providers.items(),key=lambda x:-len(x[1])):
         queries=sorted(r for r in offered if tuple(r[:4]) not in acquired)
@@ -126,6 +126,10 @@ def stage(event,region,client=None):
                 windows={}
                 for network in inv:
                     for site in network:
+                        if region=="JP":
+                            site_description=" ".join(str(v or "") for v in (site.site.name,site.site.country))
+                            if network.code not in ("JP","BO") and "japan" not in site_description.lower():
+                                continue
                         for channel in site:
                             if channel.code!="BHZ" or channel.sample_rate<4:continue
                             ident=(network.code,site.code,channel.location_code or "--",channel.code)
@@ -148,11 +152,15 @@ def stage(event,region,client=None):
                     acquired.update(got)
                     files.append(dict(wave=wave.name,xml=xml.name,provider=ds,stations=len(got),
                                       sha256=hashlib.sha256(wave.read_bytes()).hexdigest()))
+            except RetryLater as err:
+                deferred.append(dict(provider=urlsplit(ds).hostname,reason=str(err)))
+                break
             except (requests.RequestException,ValueError,OSError) as err:
                 problems.append(dict(provider=urlsplit(ds).hostname,rows=len(selection),error=str(err)[:240]))
-    manifest=dict(event=event["id"],region=region,files=files,errors=problems,
+    manifest=dict(event=event["id"],region=region,files=files,errors=problems,deferred=deferred,
                   routed_rows=len(routes),channels_returned=len(acquired))
     save_json(store/"manifest.json",manifest)
+    if not files and deferred:raise RetryLater(deferred[0]["reason"])
     if not files:raise RuntimeError(f"No waveforms acquired for {event['id']}/{region}; see provider diagnostics")
     return store
 

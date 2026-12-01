@@ -1,0 +1,41 @@
+"""Stage public reference arrays and retain distinct, resumable method outcomes."""
+import argparse
+import json
+from pathlib import Path
+import subprocess
+import sys
+from time import time
+
+from .catalog import events,REPO
+from .transport import data_root,save_json
+
+
+def run_references(names,methods,cpus):
+    root=data_root().parent/"results"
+    for name in names:
+        e=next(row for row in events() if row["reference"]==name or row["id"]==name)
+        for method in methods:
+            extra=["--array","JP"] if e["id"]=="us6000f02w" else []
+            expected="JP" if extra else None
+            location=root/("development" if e["reference"] else "catalog")/e["id"]
+            if any((existing.parent/"rupture.mp4").exists() and (expected is None or existing.parent.parent.name==expected)
+                   for existing in location.glob(f"*/{method}/summary.json")):
+                continue
+            scripts={"bp":"run_BP.py","music":"run_MUSIC.py","cs":"run_CS.py","cmt":"run_CMT.py"}
+            cmd=[sys.executable,str(REPO/scripts[method]),e["id"],"--cpus",str(cpus),*extra]
+            out=root/"attempts"/e["id"];out.mkdir(parents=True,exist_ok=True)
+            with (out/(method+".log")).open("a") as log:
+                log.write(f"Run started at {time()} UTC epoch\n");log.flush()
+                result=subprocess.run(cmd,stdout=log,stderr=subprocess.STDOUT)
+            print(name,method,result.returncode,flush=True)
+            save_json(out/(method+".json"),dict(event=e["id"],method=method,returncode=result.returncode,
+                         timestamp=time(),status="complete" if result.returncode==0 else "pending review"))
+            if result.returncode and method=='bp':
+                break  # Other array methods share these waveforms; preserve the failure for retry.
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('names',nargs='+')
+    p.add_argument('--methods',nargs='+',default=['bp','music','cs'])
+    p.add_argument('--cpus',type=int,default=4)
+    a=p.parse_args();run_references(a.names,a.methods,a.cpus)

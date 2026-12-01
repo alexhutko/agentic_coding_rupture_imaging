@@ -1,0 +1,4 @@
+method,matched_frames,median_separation_km,p90_separation_km,reference_time_span_s,source
+bp,11,8.954945615466539,19.812106491139357,"[0.65966189, 23.948452]",MUSICBP code/HFdots
+music,2,5.009952903182017,7.4116562624239055,"[0.65966189, 23.948452]",MUSICBP code/HFdots
+cs,4,41.50636821569129,83.0545556754901,"[0.65966189, 23.948452]",MUSICBP code/HFdots
