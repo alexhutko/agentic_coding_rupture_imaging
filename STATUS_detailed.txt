@@ -1,23 +1,23 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 13:41:00 PST
+RUPTURE IMAGING   2026-12-01 13:50:00 PST
 Planning complete. Scientific implementation is awaiting authorization.
 Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
-AI cost (est.)       $18.11 used  |  ~$900 remaining  |  ~$918 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 36.5 min
+AI cost (est.)       $20.27 used  |  ~$900 remaining  |  ~$920 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 45.5 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         0 B peak  |  cap 500 GB
-Project disk         195 MB allocated  |  cap 500 GB
+Local memory         647 kB peak  |  cap 500 GB
+Project disk         198 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
 Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Completed: Verified repository reporting, ten-minute publication workflow, concurrent RAM reservations and the Tillicum array templates using local fixtures.
-Next: After authorization, check data access and reproduce reference backprojection.
+Completed: Completed four illustrated method guides and PDF copies, preserved the original prompt, verified public NIED metadata/catalog access and retrieved a GEOFON waveform through EIDA routing.
+Next: After authorization, build federated acquisition and validate backprojection and station-count sensitivity on reference events.
 Elapsed forecast: about 5–14 days from project start, subject to shared-host availability
 
 Methods, in development order
-  Backprojection — Planned. Check: Reproduce EarthScope stacks and the reference-event rupture and ARF.
+  Backprojection — Planned. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
   MUSIC — Planned. Check: Compare subspace images with Palu and Tohoku reference outputs.
   Compressive sensing — Planned. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
   Multi-CMT — Planned. Check: Resolve the time and location of published 2012 Sumatra subevents using suitable Green’s functions.
@@ -28,9 +28,13 @@ Catalog and validation
   References: Sumatra (2004 and 2012), Wenchuan, Tohoku, Maule, Myanmar, Türkiye, Palu and Illapel.
   Record event ID, stations, time windows, method settings, quality, outcome and output paths.
   Log insufficient coverage and failed attempts. Keep each method's eligible-event denominator.
+  Request serial bulk data from providers discovered through EarthScope FedCatalog and EIDA routing.
+  Match map bounds and x/y limits across methods. Record the origin, units, bands and station differences.
+  Apply SNR and MCCC quality cuts before thinning. Test larger arrays through all eligible stations;
+  50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 709.2 GB available; 547.1 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 709.5 GB available; 547.4 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 cores at six concurrent jobs. Actual CPU time and peak RAM require benchmark runs.
@@ -46,4 +50,4 @@ Compute and spending
 Evidence and handoff
   metaprompt.txt contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 13:50:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 14:00:00 PST.

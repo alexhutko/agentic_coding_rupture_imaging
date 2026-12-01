@@ -57,7 +57,7 @@ rsync -av --exclude='.git/' --exclude='.status' --exclude='__pycache__/' \
   YOUR_NETID@tillicum.hyak.uw.edu:/gpfs/projects/YOUR_GROUP/YOUR_NETID/rupture/repo/
 ```
 
-After the CPU project has produced its cache and manifest, transfer them once with rsync or Globus. Stage EarthScope bulk downloads sequentially. Every array task can read the same cache. A GPU reservation charges for time spent waiting on remote data. Keep project limits synchronized with the monitoring host before each submission.
+After the CPU project has produced its cache and manifest, transfer them once with rsync or Globus. Use EarthScope FedCatalog and EIDA routing to discover providers. Stage bulk downloads sequentially from the routed data centers. Every array task can read the same cache. A GPU reservation charges for time spent waiting on remote data. Keep project limits synchronized with the monitoring host before each submission.
 
 ## 3. Prepare one event
 
@@ -99,6 +99,8 @@ python3 repo/slurm/submit_catalog.py manifests/pilot.txt ./event-worker cache re
 Once a GPU backend is ready and a GPU run is authorized, repeat with `--device gpu` and `results/pilot-gpu`. Compare timings and scientific results. Issue `nvidia-smi` inside the allocated compute job to confirm the GPU model; GPU visibility alone does not establish acceleration.
 
 ## 4. Submit the catalog within the shared RAM limit
+
+Budget CPU and RAM across all users on each node. The node guard checks Slurm reservations and host load before starting, then samples total CPU and available RAM while the worker runs. A one-percentage-point cushion allows for changes between samples. Sudden allocations by other users can cross a limit between checks.
 
 Slurm **job arrays** run copies of a job with different indices. Each array task here processes one event and requests one GPU in GPU mode. A limit such as `%10` permits up to ten tasks in that array at once. Slurm decides which nodes they use. Ten full H200s span at least two nodes. [Slurm job arrays](https://slurm.schedmd.com/job_array.html)
 

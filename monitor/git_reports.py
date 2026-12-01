@@ -6,8 +6,9 @@ import subprocess
 from datetime import datetime, timezone
 
 from limits import HERE, REPO, save_text
+from pdf_docs import LIVE, pdf_path
 
-FILES = ("STATUS.txt", "STATUS_detailed.txt", "README_prompt", "README.md")
+FILES = (*LIVE, *(pdf_path(name) for name in LIVE))
 REMOTE = "git@github.com:alexhutko/agentic_coding_rupture_imaging.git"
 SETTINGS = HERE / "publish.json"
 # Reject common credential material without logging the offending text.
@@ -71,7 +72,12 @@ def sync(documents, config):
     if readme_body(git("show",head+":README.md")) != readme_body(documents["README.md"]):
         raise ValueError("static README edits need a reviewed commit")
     for path, content in documents.items():
-        if SENSITIVE.search(content) or (REPO / path).is_symlink() or (REPO / path).read_text() != content:
+        target = REPO / path
+        if isinstance(content, str):
+            if SENSITIVE.search(content):
+                raise ValueError("report safety check failed: " + path)
+            content = content.encode("utf-8")
+        if target.resolve() != target or target.read_bytes() != content:
             raise ValueError("report safety or content check failed: " + path)
     if git("diff","--quiet","--",*FILES,check=False).returncode == 0:
         return head
@@ -83,7 +89,11 @@ def sync(documents, config):
     if git("rev-parse",commit+"^").strip() != head or not changed.issubset(FILES):
         raise ValueError("commit or parent changed during report publication")
     for name in FILES:
-        if git("show",commit+":"+name) != documents[name]:
+        expected = documents[name]
+        if isinstance(expected, str):
+            expected = expected.encode("utf-8")
+        actual = subprocess.check_output(["git", "cat-file", "blob", commit+":"+name], cwd=REPO)
+        if actual != expected:
             raise ValueError("committed report differs from approved snapshot")
     config["reviewed_tip"] = commit
     save_text(SETTINGS,json.dumps(config)+"\n")

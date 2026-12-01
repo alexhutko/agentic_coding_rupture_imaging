@@ -48,8 +48,8 @@ def sample(group=CGROUP, ledger=LEDGER, final=False):
         return data
 
 
-def admission_limits(caps):
-    """Leave headroom for the load already on the host when starting a job."""
+def cpu_budget(caps):
+    """Budget for the whole project slice after subtracting unrelated host load."""
     def cpu_reading():
         ticks = [int(n) for n in Path("/proc/stat").read_text().splitlines()[0].split()[1:9]]
         project_us = int(dict(line.split() for line in (CGROUP / "cpu.stat").read_text().splitlines())["usage_usec"])
@@ -61,10 +61,15 @@ def admission_limits(caps):
     host_cpus = os.cpu_count() or 1
     busy = host_cpus * (1 - (idle2 - idle) / max(1, total2 - total))
     others = max(0, busy - (own2 - own) / (1e6 * (end - start)))
-    cpu_limit = min(caps.get("CPUS", host_cpus), len(os.sched_getaffinity(0)), 0.8 * host_cpus - others)
+    # A one-percent margin cushions changes between samples.
+    return min(caps.get("CPUS", host_cpus), len(os.sched_getaffinity(0)), .79 * host_cpus - others)
+
+
+def admission_limits(caps):
+    cpu_limit = cpu_budget(caps)
 
     ram_limit = memory_budget(caps)
-    if cpu_limit <= 0 or ram_limit <= int((CGROUP / "memory.current").read_text()):
+    if cpu_limit < .01 or ram_limit <= int((CGROUP / "memory.current").read_text()):
         raise SystemExit("Insufficient CPU or memory headroom to admit another project job.")
     return max(1, int(100 * cpu_limit)), ram_limit
 
@@ -128,18 +133,33 @@ def launch(command, reservation):
         return child
 
 
-def watch_memory():
+def watch_resources():
+    # A single watcher can update the shared slice for every concurrent worker.
     with (HERE / "admission.lock").open("a") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            return
         _, caps, error = read_caps()
-        # An invalid edit keeps the last project cap, and still honors host headroom.
-        if error:
-            caps = {}
+        cpu = 0 if error else int(100 * cpu_budget(caps))
+        frozen = (CGROUP / "cgroup.freeze").read_text().strip() == "1"
+        may_run = cpu >= 1
+        if not may_run and not frozen:
+            subprocess.run(["systemctl", "--user", "freeze", SLICE], check=True)
+        current_cpu, period = (CGROUP / "cpu.max").read_text().split()
+        properties = []
+        if may_run:
+            applied = float("inf") if current_cpu == "max" else 100 * int(current_cpu) / int(period)
+            if cpu < applied or cpu > applied + 100:
+                properties.append(f"CPUQuota={cpu}%")
         safe = max(os.sysconf("SC_PAGE_SIZE"), memory_budget(caps))
         current = (CGROUP / "memory.max").read_text().strip()
         if current == "max" or safe + os.sysconf("SC_PAGE_SIZE") < int(current):
-            subprocess.run(["systemctl", "--user", "set-property", "--runtime", SLICE,
-                            f"MemoryMax={safe}"], check=True)
+            properties.append(f"MemoryMax={safe}")
+        if properties:
+            subprocess.run(["systemctl", "--user", "set-property", "--runtime", SLICE, *properties], check=True)
+        if may_run and frozen:
+            subprocess.run(["systemctl", "--user", "thaw", SLICE], check=True)
 
 
 def run(command):
@@ -176,7 +196,7 @@ def run(command):
             try:
                 child.wait(timeout=1)
             except subprocess.TimeoutExpired:
-                watch_memory()
+                watch_resources()
                 sample()
     finally:
         sample(final=True)

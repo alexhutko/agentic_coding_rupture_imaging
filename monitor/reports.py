@@ -1,6 +1,7 @@
 """Render the three live text reports and the marked summary in the repository README."""
 from pathlib import Path
 from git_reports import SENSITIVE
+from pdf_docs import write_pdfs
 from limits import HERE, REPO, save_text
 
 
@@ -32,6 +33,10 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
         "  References: Sumatra (2004 and 2012), Wenchuan, Tohoku, Maule, Myanmar, Türkiye, Palu and Illapel.",
         "  Record event ID, stations, time windows, method settings, quality, outcome and output paths.",
         "  Log insufficient coverage and failed attempts. Keep each method's eligible-event denominator.",
+        "  Request serial bulk data from providers discovered through EarthScope FedCatalog and EIDA routing.",
+        "  Match map bounds and x/y limits across methods. Record the origin, units, bands and station differences.",
+        "  Apply SNR and MCCC quality cuts before thinning. Test larger arrays through all eligible stations;",
+        "  50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.",
         "", "Local resources",
         "  " + host, "  Active limits: " + cap_text + ". GB is decimal.",
         "  Reserve memory for each command and its children. Current free RAM is shared by every job.",
@@ -58,7 +63,11 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
         "Scientific work authorization: " + state["science_authorization"],
         "Tillicum status: " + state["cluster_status"], "",
         "After scientific work is authorized, verify local read/write access and a small EarthScope download.",
-        "Cache serialized bulk waveform requests; reuse compatible stations, metadata and preprocessing.",
+        "Use EarthScope FedCatalog and EIDA routing for station metadata and waveforms at multiple data centers.",
+        "Send serial bulk requests to the routed provider, deduplicate and cache traces and record provenance.",
+        "For BP cull on SNR and MCCC before selection. Test adaptive counts including all usable sites.",
+        "Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution or stability improves.",
+        "Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.",
         "Develop in this order and compare to the source papers before expanding to the catalog:",
         *method_lines, "",
         "Benchmark 1 vs 4 CPUs on a few references only. Include linear and default square-root stacks,",
@@ -99,4 +108,4 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
     for name, content in documents.items():
         save_text(REPO / name, content, mode=0o644)
     warning.unlink(missing_ok=True)
-    return documents
+    return {**documents, **write_pdfs(documents)}
