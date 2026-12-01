@@ -1,11 +1,11 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 13:50:00 PST
+Snapshot: 2026-12-01 13:50:45 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Planning complete. Scientific implementation is awaiting authorization.
 Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
-AI cost (est.)       $20.27 used  |  ~$900 remaining  |  ~$920 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 45.5 min
+AI cost (est.)       $20.54 used  |  ~$900 remaining  |  ~$921 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 46.2 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         647 kB peak  |  cap 500 GB
