@@ -8,15 +8,15 @@ Build readable Python implementations of backprojection, MUSIC, compressive sens
 
 Planning complete. Scientific implementation is awaiting authorization. Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
 
-Snapshot at 2026-12-01 13:30:00 PST.
+Snapshot at 2026-12-01 13:40:00 PST.
 
 ```text
-AI cost (est.)       $16.63 used  |  ~$900 remaining  |  ~$917 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 31.9 min
+AI cost (est.)       $18.01 used  |  ~$900 remaining  |  ~$918 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 36.1 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         0 B peak  |  cap 500 GB
-Project disk         848 kB allocated  |  cap 500 GB
+Project disk         893 kB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 
