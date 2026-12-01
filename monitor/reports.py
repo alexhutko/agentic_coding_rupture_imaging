@@ -1,6 +1,7 @@
 """Render the three live text reports and the marked summary in the repository README."""
 from pathlib import Path
-from limits import REPO, save_text
+from git_reports import SENSITIVE
+from limits import HERE, REPO, save_text
 
 
 def publish(*, state, lines, summary_length, limits, generated, next_refresh):
@@ -75,9 +76,12 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
     documents = {}
     for name, content in (("STATUS.txt", lines), ("STATUS_detailed.txt", detailed), ("README_prompt", handoff)):
         documents[name] = "\n".join(content) + "\n"
-        save_text(REPO / name, documents[name], mode=0o644)
 
     readme = REPO / "README.md"
+    warning = HERE / "public-report-warning.txt"
+    if readme.is_symlink():
+        save_text(warning, "README.md is a symlink; publication paused.\n")
+        return {}
     original = readme.read_text()
     start, stop = "<!-- status:start -->", "<!-- status:end -->"
     before, marker, rest = original.partition(start)
@@ -87,5 +91,12 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
                  "", "Snapshot at " + generated + ".", "", "```text", *summary, "```", "",
                  "Next milestone: " + state["next_milestone"], "", stop]
         documents["README.md"] = before + "\n".join(block) + after
-        save_text(readme, documents["README.md"], mode=0o644)
+    for name, content in documents.items():
+        if (REPO / name).is_symlink() or SENSITIVE.search(content):
+            # Keep private state and the previous safe snapshot intact.
+            save_text(warning, f"Review public fields for {name}; publication paused.\n")
+            return {}
+    for name, content in documents.items():
+        save_text(REPO / name, content, mode=0o644)
+    warning.unlink(missing_ok=True)
     return documents
