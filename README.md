@@ -8,17 +8,17 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Scientific implementation in progress on local CPUs. 401 origins frozen. Backprojection produced observed results for 2 of 9 references. MUSIC and sparse imaging are in development. 0 of 392 other catalog events attempted.
+Scientific implementation in progress on local CPUs. Backprojection, MUSIC and sparse imaging produced Palu and Tohoku products. All three passed an off-origin injection test. Published-reference comparisons and additional events are underway.
 
-Snapshot at 2026-12-01 14:30:00 PST.
+Snapshot at 2026-12-01 14:35:37 PST.
 
 ```text
-AI cost (est.)       $27.69 used  |  ~$900 remaining  |  ~$928 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.1 h
+AI cost (est.)       $29.94 used  |  ~$900 remaining  |  ~$930 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.2 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0706 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            0.0754 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         744 MB peak  |  cap 500 GB
-Project disk         473 MB allocated  |  cap 500 GB
+Project disk         474 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 

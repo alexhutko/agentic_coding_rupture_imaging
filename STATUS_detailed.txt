@@ -1,26 +1,26 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 14:30:00 PST
+RUPTURE IMAGING   2026-12-01 14:35:37 PST
 Scientific implementation in progress on local CPUs.
-401 origins frozen. Backprojection produced observed results for 2 of 9 references. MUSIC and sparse imaging are in development. 0 of 392 other catalog events attempted.
-AI cost (est.)       $27.69 used  |  ~$900 remaining  |  ~$928 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.1 h
+Backprojection, MUSIC and sparse imaging produced Palu and Tohoku products. All three passed an off-origin injection test. Published-reference comparisons and additional events are underway.
+AI cost (est.)       $29.94 used  |  ~$900 remaining  |  ~$930 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.2 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0706 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            0.0754 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         744 MB peak  |  cap 500 GB
-Project disk         473 MB allocated  |  cap 500 GB
+Project disk         474 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 2. Medium-level status
 Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Completed: Verified paced bulk metadata and waveform requests. Imaged Palu (61 usable sites) and Tohoku (105), generated movies, and measured 1/4-CPU station-count sweeps.
+Completed: Verified the one-minute waveform control cleared an EarthScope hold. Only an empty control triggers 330 s. Compared three Palu tracks to the authors’ published dot catalog; weak sparse-image features need further validation.
 Next: Compare measured burst trajectories to published references, validate subspace/sparse imaging, and stage the remaining reference waveforms.
 Elapsed forecast: about 5–14 days from project start, subject to shared-host availability
 
 Methods, in development order
   Backprojection — Prototype running on reference data. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
-  MUSIC — In development. Check: Compare subspace images with Palu and Tohoku reference outputs.
-  Compressive sensing — In development. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
-  Multi-CMT — Planned. Check: Resolve the time and location of published 2012 Sumatra subevents using suitable Green’s functions.
+  MUSIC — Prototype produced Palu and Tohoku images. Check: Compare subspace images with Palu and Tohoku reference outputs.
+  Compressive sensing — Prototype under stability testing. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
+  Multi-CMT — Green’s-function calibration in progress. Check: Resolve the time and location of published 2012 Sumatra subevents using suitable Green’s functions.
 
 3. Detailed status
 Catalog and validation
@@ -29,14 +29,14 @@ Catalog and validation
   Record event ID, stations, time windows, method settings, quality, outcome and output paths.
   Log insufficient coverage and failed attempts. Keep each method's eligible-event denominator.
   Serialize all requests. Wait 0.05 s before each, including metadata. Limit each metadata/waveform bulk POST to 200 rows.
-  For suspected EarthScope throttling, use the same-host availability and waveform controls in guides/comparisons.md.
+  On suspected silent blocking, probe a known one-minute waveform first. Only an empty control starts the 330 s cooldown.
   Assess F-net with full and thinned North American array results, then test the Japanese array on Chignik.
   Match map bounds and x/y limits across methods. Record the origin, units, bands and station differences.
   Apply SNR and MCCC quality cuts before thinning. Test larger arrays through all eligible stations;
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 708.4 GB available; 546.3 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 708.3 GB available; 546.3 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Catalog estimate: 1,050–4,050 allocated core-h at four cores/event, about 24 cores at six concurrent jobs. Actual CPU time and peak RAM require benchmark runs.
