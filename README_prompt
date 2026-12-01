@@ -1,15 +1,15 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 13:06:04 PST
+Snapshot: 2026-12-01 13:08:00 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Planning complete. Scientific implementation is awaiting authorization.
 Estimate workbook complete. 0 of 4 methods implemented. 0 of 9 reference events and 0 of 392 remaining catalog events attempted.
-AI cost (est.)       $14.74 used  |  ~$900 remaining  |  ~$915 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 28.4 min
+AI cost (est.)       $15.35 used  |  ~$900 remaining  |  ~$915 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 30.2 min
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            0.0000 core-h total  |  0.0 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         0 B peak  |  cap 200 GB
-Project disk         553 kB allocated  |  cap 500 GB
+Project disk         676 kB allocated  |  cap 500 GB
 Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
