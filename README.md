@@ -10,15 +10,15 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Scientific implementation in progress on local CPUs. Backprojection, MUSIC and sparse imaging produced Palu and Tohoku products. All three passed an off-origin injection test. Published-reference comparisons and additional events are underway.
 
-Snapshot at 2026-12-01 14:35:37 PST.
+Snapshot at 2026-12-01 14:39:43 PST.
 
 ```text
-AI cost (est.)       $29.94 used  |  ~$900 remaining  |  ~$930 projected  |  cap $1,000
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.2 h
+AI cost (est.)       $30.93 used  |  ~$900 remaining  |  ~$931 projected  |  cap $1,000
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 1.3 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            0.0754 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            0.0947 core-h total  |  5.1 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         744 MB peak  |  cap 500 GB
-Project disk         474 MB allocated  |  cap 500 GB
+Project disk         511 MB allocated  |  cap 500 GB
 Cap check            within current guidance
 ```
 
@@ -53,6 +53,7 @@ The values in USAGE_CAP.txt are ceilings for the **entire project**, shared acro
 |---|---|---|
 | Sysadmin status | [Text](STATUS.txt) | [PDF](pdf/STATUS.pdf) |
 | Detailed status | [Text](STATUS_detailed.txt) | [PDF](pdf/STATUS_detailed.pdf) |
+| Operator decisions and assumptions | [Decision register](DECISIONS.md) | [PDF](pdf/DECISIONS.pdf) |
 | Handoff prompt | [Text](README_prompt) | [PDF](pdf/README_prompt.pdf) |
 | Resource guidance | [Text](USAGE_CAP.txt) | [PDF](pdf/USAGE_CAP.pdf) |
 | Running on Tillicum | [Slurm guide](TILLICUM.md) | [PDF](pdf/TILLICUM.pdf) |

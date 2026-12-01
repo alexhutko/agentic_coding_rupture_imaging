@@ -1,0 +1,35 @@
+# Operator decisions and working assumptions
+
+This is the decision register for the M7+ rupture-imaging project. Section 4 of the detailed status records the current work and the evidence behind each checkpoint. The choices below distinguish decisions already made from questions that could change the project. [Live detailed status](STATUS_detailed.txt) · [Print copy of this register](pdf/DECISIONS.pdf)
+
+## Decisions that need an explicit instruction
+
+| Decision | Current action | What your answer would change |
+|---|---|---|
+| Public Git history | The active branch publishes the cleaned Markdown specification. The verbatim original and its PDF are local. Rewriting previously published commit IDs is awaiting the operator's choice. | Keep existing history, or authorize a coordinated history rewrite and updates to existing clones. Scientific work can continue either way. |
+| AI budget | Follow the current cap file. If estimated total spending will exceed it, stop and give options with remaining dollars and time. | At that point you can increase the budget, prioritize M7.5+ cases, reduce sensitivity experiments or narrow the products. |
+| Tillicum and GPUs | Run locally on CPUs. Use the 1- and 4-CPU measurements to set concurrency. | A paid cluster or GPU run requires authorization. Include queue time and full-event timings when deciding whether to switch. |
+
+## Choices where observations will inform a decision
+
+| Scientific or operational question | Working choice and reason | Evidence or operator preference that would change it |
+|---|---|---|
+| Does Japan need F-net? | Use the event-epoch JMA, IU and other routed sites. The 2025 check found 25 station IDs with data among 28 advertised. Colocated instruments count once for imaging. Test subsets of a dense North American array, then the actual Japanese array for Chignik. | If the smaller array loses a repeatable feature or has a competing resolution lobe, report the benefit that additional geometry could provide. Direct measurement with F-net waveforms requires a permitted source of those records. Geometry alone supports a prediction. |
+| Which 2023 Türkiye rupture? | Use the 10:24 UTC Mw7.5 Elbistan event as the supershear development case. Keep the earlier Mw7.8 event in the catalog. Pin the publication, phase, frequency and segment for each comparison. | A different intended event or segment changes the reference assignment. Both earthquakes retain catalog entries. |
+| How many stations and arrays? | Cull by SNR, MCCC and site independence before selecting nested subsets. Compare 25, 50, 75, 100 and larger sets through all usable sites. Preserve aperture and azimuth and give M7.5+ cases priority. | A stable time history can coexist with an unstable position. When directions, secondary bursts or sidelobes change appreciably, retain larger arrays or report lower confidence by feature. Additional independent arrays can test a disputed feature. |
+| What counts as scientific agreement? | Compare like periods and quantities first. Use an off-origin injected source to check sign and timing. Compare observed tracks, point-source resolution, published features and parameter sensitivity. Record RMS or separation with the number of matched frames. | A match in a couple of bright frames supports only those frames. If quantitative publication-level thresholds are important for a particular region, state the desired feature and tolerance. |
+| Which Green's functions for multi-CMT? | Use a shared cache of Syngine elementary responses for long-period displacement. Check tensor orientation and amplitude against a direct synthetic before observed inversions. Test an additional centroid using held-out stations. | A preferred Earth model or public Green's-function library, or persistent coherent residuals in a region, would justify another model. A cloud-service outage changes acquisition timing. |
+| How much weight should small or ambiguous subevents receive? | Give priority to the main rupture and reproducible secondary sources. Show unresolved alternatives and the simplest model supported by withheld waveforms. | If a particular phase, band or subevent is important to you, identify it before interpreting a marginal source. |
+| What if an event has little usable coverage? | Keep its identity, actual returned/accepted sites, reason and retry status. An empty provider selection triggers a separate waveform control. Only an empty known one-minute control starts the 330 s cooldown. | New routed data, a local file with public provenance or permission to use a registration-only dataset can change a missing-data outcome. A failed attempt remains distinct from a validated result. |
+| Which time span and origin revisions define the catalog? | Freeze the USGS preferred origins at 2026-12-01 00:00 UTC. Preserve IDs, aliases, magnitude type and origin revisions; nine reference events leave 392 other events in this snapshot. | A new freeze or a different magnitude/catalog convention changes the denominator. Keep the original snapshot reproducible when updating. |
+| What should survive a disk squeeze? | Budget separately for shared input data, Green's functions, scratch, final figures, compact arrays, movies and the result archive. Reuse the input cache. | If the measured peak threatens the cap, present retention options before discarding data needed to reproduce results. |
+
+## Instructions already settled
+
+- The limits in USAGE_CAP.txt apply across the whole project. Account for other users and retain at least 20% CPU and RAM headroom on each host.
+- Send data requests serially from the staging host. Pause 0.05 s before every request including metadata, controls, redirects and retries. Use at most 200 selection rows per bulk waveform or metadata request.
+- Use the same event map and time/distance axes across methods. Identify the units, frequency band and station differences on the product.
+- Keep the four methods scientifically distinct. A high-frequency radiation maximum and a long-period moment centroid can occur at different positions and times.
+- Keep raw observations, private state and the verbatim original prompt outside public artifacts. Publish the cleaned Markdown specification and the reviewed project reports.
+
+Add an entry when a choice changes the event set, measurements, cost, interpretation, or publication permissions. Record the chosen option, the reason, and what observation would warrant revisiting it.

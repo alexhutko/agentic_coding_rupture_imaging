@@ -1,8 +1,48 @@
 """Render the three live text reports and the marked summary in the repository README."""
 from pathlib import Path
+from collections import defaultdict
+import os
 from git_reports import SENSITIVE
 from pdf_docs import write_pdfs
 from limits import HERE, REPO, save_text
+
+
+def product_counts():
+    """Count distinct event/method products on this host, including early development layouts."""
+    data = Path(os.environ.get("RUPTURE_DATA", REPO.parent / "data")).resolve()
+    results = data.parent / "results"
+    methods = {"bp":"Backprojection", "music":"MUSIC", "cs":"Compressive sensing", "cmt":"Multi-CMT"}
+    lines = []
+    for phase in ("development", "catalog"):
+        base = results / phase
+        found = defaultdict(set)
+        for pattern in ("*/*/summary.json", "*/*/*/summary.json"):
+            for file in base.glob(pattern):
+                event = file.relative_to(base).parts[0]
+                name = file.parent.name
+                if name in methods and (file.parent/"rupture.png").is_file():
+                    found[name].add(event)
+        totals = ", ".join(f"{label} {len(found[key])}" for key,label in methods.items())
+        lines.append(f"  {phase.capitalize()} event IDs with a summary and rupture figure: {totals}.")
+    count = sum(1 for _ in (data/"longperiod").glob("*/observed.npz"))
+    lines.append(f"  Long-period observation sets prepared for CMT fitting: {count}.")
+    return lines
+
+
+def work_section(state, generated):
+    detail = state.get("work_detail", {})
+    lines = ["4. Very detailed status", "Snapshot: " + generated,
+             "Operator notes last revised: " + detail.get("revised","not recorded"),
+             "", "Products present at this snapshot", *product_counts()]
+    for key, heading in (("current","Current work and next checkpoints"),
+                         ("resolved","Ambiguities resolved and why"),
+                         ("assumptions","Working assumptions and limitations"),
+                         ("decisions","Operator decisions and triggers")):
+        lines.extend(["",heading])
+        lines.extend("  - "+entry for entry in detail.get(key,[]))
+    lines.extend(["", "  DECISIONS.md records decision options and working defaults.",
+                  "  validation/ contains measured checks. An image or an attempted run alone does not establish validation."])
+    return lines
 
 
 def publish(*, state, lines, summary_length, limits, generated, next_refresh):
@@ -55,7 +95,8 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
         "  Live reports share this snapshot. Next regular refresh: " + next_refresh + ".",
     ]
     detailed = ["1. High-level status", lines[0], state["phase"], state["progress"], *summary,
-                "", "2. Medium-level status", *medium, "", "3. Detailed status", *details]
+                "", "2. Medium-level status", *medium, "", "3. Detailed status", *details,
+                "", *work_section(state, generated)]
     handoff = [
         "RUPTURE IMAGING — HANDOFF PROMPT", "Snapshot: " + generated,
         "", goal, state["phase"], state["progress"], *summary, "",
@@ -83,7 +124,7 @@ def publish(*, state, lines, summary_length, limits, generated, next_refresh):
         "and TILLICUM.md for local admission and Slurm array limits. Ask before exceeding the AI budget.",
         state["reasoning_plan"], "Estimated remaining calendar time: " + state["remaining_elapsed"],
         "", "Write work to this repository. Update the milestone state and evidence paths as you go.",
-        "Use STATUS_detailed.txt for the current engineering and science inventory and the workbook for assumptions.",
+        "Read section 4 of STATUS_detailed.txt for current steps, assumptions and evidence. Read DECISIONS.md for operator choices.",
         "This prompt refreshes every ten minutes without model calls. GitHub shows the most recently pushed snapshot.",
     ]
     documents = {}
