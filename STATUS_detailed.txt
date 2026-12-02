@@ -1,11 +1,11 @@
-RUPTURE IMAGING   2026-12-01 18:57:20 PST
-AI dollars, estimated  $75.20 cumulative | cap $1000
-AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.21 h
-Local CPU              2.4880 core-h | peak 12.5 busy CPUs | cap 80
-Local memory peak      2.21 GB | cap 500 GB
+RUPTURE IMAGING   2026-12-02 03:00:00 UTC
+AI dollars, estimated  $75.93 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.25 h
+Local CPU              2.6837 core-h | peak 12.5 busy CPUs | cap 80
+Local memory peak      2.73 GB | cap 500 GB
 Project disk           1.34 GB | cap 500 GB
-AI estimate through    2026-12-01 18:57:18 PST | unpriced or missing 0
-Active reference jobs  4 | within limits | reasoning floor xhigh
+AI estimate through    2026-12-02 02:59:45 UTC | unpriced or missing 0
+Active reference jobs  5 | within limits | reasoning floor xhigh
 
 Palu backprojection reference qualification in progress.
 A frozen-input 169-point run reproduced the original EarthScope peak table and station file byte for byte. Its 36 final records include 27 BHZ and 9 HHZ channels. Full-resolution comparison pending.
