@@ -5,12 +5,12 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 13:30:00 UTC
+RUPTURE IMAGING   2026-12-02 13:40:00 UTC
 AI dollars, estimated  $151.69 cumulative | cap $1000
 AI time, estimated     max/standard 2.95 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              41.3209 core-h | peak 47.3 busy CPUs | cap 50
-Local memory peak      70.87 GB | cap 500 GB
-Project disk           69.34 GB | cap 500 GB
+Local CPU              44.5367 core-h | peak 47.3 busy CPUs | cap 50
+Local memory peak      71.73 GB | cap 500 GB
+Project disk           71.81 GB | cap 500 GB
 AI estimate through    2026-12-02 10:23:16 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and iteration
                        max
@@ -21,7 +21,7 @@ Catalog                401 events = 9 original references + 2 additional compari
 Backprojection         5/11 reference images complete | 0/390 catalog-only imaged
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
-Acquisition            59 federated inventories | 13 event requests finished
+Acquisition            60 federated inventories | 13 event requests finished
 Other event outcomes   6 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the
                        reference comparisons.
