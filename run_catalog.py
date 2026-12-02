@@ -1,0 +1,349 @@
+"""Read the frozen earthquake catalog and prepare teleseismic P observations."""
+
+import argparse
+import csv
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+import subprocess
+import sys
+import time
+import shutil
+import hashlib
+import tempfile
+import traceback
+import os
+from datetime import datetime, timezone
+from operations.federated import atomic, exclusive
+
+import numpy as np
+from obspy import UTCDateTime
+import bp_data
+import bp_params
+import bp_stack
+
+ROOT = Path(__file__).resolve().parent
+CACHE = ROOT.parent / "data" / "backprojection"
+EXTRA = {"us1000778i", "usp000bjmg"}
+
+
+def event(row):
+    return dict(
+        id=row["event_name"],
+        time=UTCDateTime(row["utc"]),
+        lat=float(row["lat"]),
+        lon=float(row["lon"]),
+        depth=float(row["depth_km"]),
+        mag=float(row["mag"]),
+    )
+
+
+def prepare(job):
+    row, stage = job
+    ev = event(row)
+    directory = CACHE / ev["id"]
+    directory.mkdir(exist_ok=True, parents=True)
+    try:
+        channels = ("HHZ", "BHZ")
+        sta, _ = bp_data.find_stations(ev, 30, 90, True, channels, directory)
+        print(ev["id"], len(sta["net"]), "stations identified", flush=True)
+        if stage == "inventory":
+            return True
+        par = bp_params.event_parameters(ev)
+        distance, tt = bp_stack.tt_table(ev["depth"], cache_dir=directory)
+        totals = {"received": 0, "requested": 0, "nodata": 0, "errors": 0}
+        for preferred_channel in channels:
+            sta, _ = bp_data.find_stations(ev, 30, 90, True, channels, directory)
+            sta["tt_p"] = np.interp(sta["dist"], distance, tt)
+            idx = np.flatnonzero(sta["cha"] == preferred_channel)
+            counts = bp_data.get_waveforms(ev, sta, idx, par["t_end"], directory)
+            print(ev["id"], preferred_channel, counts, flush=True)
+            for key in totals:
+                totals[key] += counts[key]
+        waveform_count = len(list((directory / "waveforms").glob("*.mseed")))
+        fields = {
+            "utc": datetime.now(timezone.utc).isoformat(),
+            "waveforms_on_disk": waveform_count,
+            **totals,
+        }
+        atomic(
+            directory / "acquisition.tsv",
+            (
+                "field\tvalue\n" + "".join(f"{k}\t{v}\n" for k, v in fields.items())
+            ).encode(),
+        )
+        return True
+    except Exception:
+        traceback.print_exc()
+        print("Acquisition incomplete", ev["id"], flush=True)
+        return False
+
+
+def status(path, **values):
+    atomic(
+        path,
+        ("field\tvalue\n" + "".join(f"{k}\t{v}\n" for k, v in values.items())).encode(),
+    )
+
+
+def image(job):
+    row, cpus, mode = job
+    case = row["event_name"]
+    results = (
+        ROOT.parent
+        / "results"
+        / ("qualification" if mode == "snapshot" else "backprojection")
+    )
+    results.mkdir(parents=True, exist_ok=True)
+    catalog = results / "progress"
+    catalog.mkdir(exist_ok=True)
+    report = catalog / (case + ".tsv")
+    src = CACHE / case
+    with exclusive(catalog / (case + ".lock")):
+        if mode != "snapshot" and not (src / "acquisition.tsv").exists():
+            status(report, event=case, state="awaiting acquisition")
+            return False
+        if mode == "snapshot":
+            if not (src / "federated_channels.tsv").exists():
+                return False
+            # Freeze the available files once so active downloads cannot change
+            # a development comparison midway through processing.
+            target = ROOT.parent / "data" / "qualification" / case
+            if not (target / "snapshot.tsv").exists():
+                for name in ("waveforms", "stations"):
+                    (target / name).mkdir(exist_ok=True, parents=True)
+                for name in ("federated_channels.tsv", "routing_notes.txt"):
+                    if (src / name).exists():
+                        shutil.copy2(src / name, target / name)
+                for wave in sorted((src / "waveforms").glob("*.mseed")):
+                    xml = src / "stations" / (wave.stem + ".xml")
+                    if not xml.exists() or not wave.stat().st_size:
+                        continue
+                    for name, path in [("waveforms", wave), ("stations", xml)]:
+                        dest = target / name / path.name
+                        if not dest.exists():
+                            os.link(path, dest)
+                status(
+                    target / "snapshot.tsv",
+                    utc=datetime.now(timezone.utc).isoformat(),
+                    channels=len(list((target / "waveforms").glob("*.mseed"))),
+                )
+            base = target.parent
+        else:
+            base = CACHE
+        stamp = hashlib.sha256()
+        for name in (
+            "bp_align.py",
+            "bp_data.py",
+            "bp_metrics.py",
+            "bp_params.py",
+            "bp_plots.py",
+            "bp_stack.py",
+            "run_BP.py",
+        ):
+            stamp.update((ROOT / name).read_bytes())
+        stamp.update(
+            (
+                base
+                / case
+                / ("snapshot.tsv" if mode == "snapshot" else "acquisition.tsv")
+            ).read_bytes()
+        )
+        digest = stamp.hexdigest()
+        if (
+            report.exists()
+            and ("signature\t" + digest + "\n") in report.read_text()
+            and "state\timaged\n" in report.read_text()
+        ):
+            return True
+        start = time.time()
+        status(
+            report,
+            event=case,
+            state="imaging",
+            started_utc=datetime.now(timezone.utc).isoformat(),
+            signature=digest,
+        )
+        with tempfile.TemporaryDirectory(dir=results, prefix=".work_") as scratch:
+            dest = Path(scratch)
+            command = [
+                sys.executable,
+                str(ROOT / "run_BP.py"),
+                "-id",
+                case,
+                "-lat",
+                row["lat"],
+                "-lon",
+                row["lon"],
+                "-depth",
+                row["depth_km"],
+                "-time",
+                row["utc"],
+                "-mag",
+                row["mag"],
+                "-ncpu",
+                str(cpus),
+                "-cachedir",
+                str(base),
+                "-outdir",
+                str(dest),
+                "-prepared",
+            ]
+            logpath = catalog / (case + ".log")
+            with logpath.open("w") as log:
+                runner = subprocess.run(
+                    command,
+                    stdout=log,
+                    stderr=subprocess.STDOUT,
+                    env={
+                        **os.environ,
+                        "OPENBLAS_NUM_THREADS": "1",
+                        "OMP_NUM_THREADS": str(cpus),
+                        "NUMBA_NUM_THREADS": str(cpus),
+                    },
+                )
+            if runner.returncode:
+                content = logpath.read_text(errors="replace")
+                inadequate = any(
+                    x in content
+                    for x in (
+                        "No array has sufficient",
+                        "no array had enough usable",
+                        "too few stations found",
+                    )
+                )
+                state = "no usable array" if inadequate else "failed"
+                description = next(
+                    (v.strip() for v in reversed(content.splitlines()) if v.strip()),
+                    "worker exited",
+                )
+            else:
+                state = "imaged"
+                description = "completed"
+            event_dir = dest / case
+            if event_dir.is_dir() and (not runner.returncode or inadequate):
+                if (dest / "bp_catalog.csv").exists():
+                    shutil.move(
+                        dest / "bp_catalog.csv", event_dir / "array-results.csv"
+                    )
+                final = results / case
+                prior = results / (case + ".previous")
+                if prior.exists():
+                    shutil.rmtree(prior)
+                if final.exists():
+                    final.rename(prior)
+                event_dir.rename(final)
+                if prior.exists():
+                    shutil.rmtree(prior)
+            status(
+                report,
+                event=case,
+                state=state,
+                elapsed_s=round(time.time() - start, 1),
+                cpus=cpus,
+                signature=digest,
+                reason=description,
+                utc=datetime.now(timezone.utc).isoformat(),
+            )
+            print(case, state, round(time.time() - start, 1), "s", flush=True)
+        return state in ("imaged", "no usable array")
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument(
+        "--stage",
+        choices=["inventory", "prepare", "backprojection", "snapshot"],
+        default="prepare",
+    )
+    p.add_argument(
+        "--set", choices=["reference", "all", "production"], default="reference"
+    )
+    p.add_argument("--event", help="substring of catalog event name or identifier")
+    p.add_argument("--workers", type=int, default=1)
+    p.add_argument("--cpus-per-event", type=int, default=4)
+    p.add_argument(
+        "--wait",
+        action="store_true",
+        help="start event imaging when its federated acquisition finishes",
+    )
+    args = p.parse_args()
+    if min(args.workers, args.cpus_per_event) < 1 or (
+        args.stage in ("backprojection", "snapshot")
+        and args.workers * args.cpus_per_event > 50
+    ):
+        p.error("Choose a positive reservation within the 50 CPU project limit")
+    with (ROOT / "catalog/events.csv").open() as src:
+        rows = list(csv.DictReader(src))
+    refs = [
+        r
+        for r in rows
+        if r["reference"]
+        or r["id"] in EXTRA
+        or r["utc"].startswith(("2016-11-13T11:02", "2002-11-03T22:12"))
+    ]
+    priority = (
+        "2016-11-13T11:02",
+        "2018-09-28T10:02",
+        "2008-05-12T06:28",
+        "2010-02-27T06:34",
+        "2011-03-11T05:46",
+    )
+    refs.sort(
+        key=lambda r: next(
+            (i for i, t in enumerate(priority) if r["utc"].startswith(t)), len(priority)
+        )
+    )
+    rows = (
+        refs
+        if args.set == "reference"
+        else [r for r in rows if r not in refs]
+        if args.set == "production"
+        else rows
+    )
+    if args.event:
+        rows = [
+            r for r in rows if args.event.lower() in (r["event_name"] + r["id"]).lower()
+        ]
+    if not rows:
+        p.error("No matching event")
+    if args.stage in ("backprojection", "snapshot"):
+        ok = []
+        pending = rows[:]
+        from concurrent.futures import wait, FIRST_COMPLETED
+
+        with ProcessPoolExecutor(max_workers=args.workers) as pool:
+            running = {}
+            while pending or running:
+                ready = [
+                    r
+                    for r in pending
+                    if args.stage == "snapshot"
+                    or (CACHE / r["event_name"] / "acquisition.tsv").exists()
+                ]
+                for r in ready[: max(0, args.workers - len(running))]:
+                    running[
+                        pool.submit(image, (r, args.cpus_per_event, args.stage))
+                    ] = r
+                    pending.remove(r)
+                if running:
+                    done, _ = wait(running, timeout=15, return_when=FIRST_COMPLETED)
+                    for future in done:
+                        r = running.pop(future)
+                        try:
+                            ok.append(future.result())
+                        except Exception:
+                            traceback.print_exc()
+                            ok.append(False)
+                elif pending:
+                    if not args.wait:
+                        ok.append(False)
+                        break
+                    time.sleep(15)
+    else:
+        with ProcessPoolExecutor(max_workers=args.workers) as pool:
+            ok = list(pool.map(prepare, [(r, args.stage) for r in rows]))
+    raise SystemExit(0 if all(ok) else 1)
+
+
+if __name__ == "__main__":
+    main()

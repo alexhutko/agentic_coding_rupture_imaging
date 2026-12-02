@@ -1,0 +1,262 @@
+"""Passbands, time windows, array geometry and magnitude-dependent map extents.
+
+The regional P stacks follow the 0.25–1 Hz EarthScope analysis. A lower
+frequency band is used for the global array. All distances given as degrees
+are epicentral distances on the travel-time sphere.
+"""
+
+import math
+
+# ----------------------------------------------------------------------
+# Fixed constants
+# ----------------------------------------------------------------------
+
+# Frequency bands (Hz).  EarthScope values.
+BAND_HIGH = (0.25, 1.0)  # regional (continental-scale) arrays
+BAND_LOW = (0.05, 0.25)  # global low-frequency array; also the check band
+BAND_BROAD = (0.02, 2.0)  # only for showing waveforms in figure 1
+FILTER_POLES = 4  # Butterworth, run forward and backward (zero phase)
+
+SAMPLE_RATE = 25.0  # all traces are resampled to this (Hz)
+
+# Signal-to-noise windows, seconds relative to predicted P.  EarthScope values.
+SNR_SIGNAL_WIN = (-5.0, 35.0)
+SNR_NOISE_WIN = (-50.0, -10.0)
+SNR_MIN = 2.0
+
+# Cross-correlation thresholds for keeping a station.  EarthScope values.
+CC_MIN_REGIONAL = 0.55
+CC_MIN_GLOBAL = 0.45
+CC_MIN_REFINE = 0.60  # second alignment pass (BP band)
+XC_MAX_LAG = 5.0  # largest time shift searched in pass 1 (s)
+
+# Stacking.  N = 2 chosen by the user on 2026-11-16 (EarthScope parameter
+# file value).  Linear stacking (N = 1) is always computed as the baseline.
+NROOT = 2
+TT_MODEL = "iasp91"  # EarthScope
+T_START = -30.0  # BP start time relative to origin (s), EarthScope
+DT_OUT = 1.0  # time step of the output images (s)
+
+# Station selection.
+AZ_HALFWIDTH = 25.0  # half-width of an array's azimuth window (deg), EarthScope
+MIN_ARRAY_STA = 15  # fewest stations to form an array
+MIN_ARRAY_STA_AFTER_CULL = 10  # an array with fewer good stations is dropped
+N_ARRAYS = 8  # most automatic arrays (1 in fast mode)
+WEIGHT_DIST_KM = 250.0  # neighbors inside this distance share weight (EarthScope)
+
+# Fixed array centers of the EarthScope archive (used with -arrays NA,EU,AU).
+FIXED_ARRAY_CENTERS = {"NA": (38.9, -98.4), "EU": (51.6, 20.6), "AU": (-24.3, 134.4)}
+
+# Region names for automatic arrays: the array is named after the nearest
+# center to the mean station position.  NA, EU, AU are the EarthScope centers;
+# the others are and only affect the name, not the processing.
+REGION_CENTERS = {
+    "NA": (38.9, -98.4),
+    "EU": (51.6, 20.6),
+    "AU": (-24.3, 134.4),
+    "AK": (63.0, -150.0),
+    "SA": (-15.0, -60.0),
+    "AF": (5.0, 20.0),
+    "AS": (40.0, 95.0),
+    "JP": (37.0, 138.0),
+    "PAC": (15.0, -165.0),
+    "ANT": (-80.0, 0.0),
+}
+
+# Thresholds for rupture metrics.
+LEVEL_DUR_LOW = 0.10  # duration measured where peak power >= this
+LEVEL_DUR_HIGH = 0.25  # and this
+LEVEL_TRACK = 0.05  # relative peak power for a compact, isolated source
+LEVEL_BURST = 0.50  # local maxima called "bursts" (EarthScope)
+LEVEL_MANY_PEAKS = 0.70  # quality rule: count of local maxima above this (EarthScope)
+MAX_MANY_PEAKS = 5
+MAG_DESIGN_MIN = 6.5  # below this the method is not expected to resolve the source
+
+# ----------------------------------------------------------------------
+# Figure style shared by all figures (and by later methods, so that
+# images can be compared side by side).
+# ----------------------------------------------------------------------
+FIG_DPI = 300
+FONT_SIZE = 8
+COLOR_EPICENTER = "k"
+COLOR_COAST = "0.35"
+COLOR_TRENCH = "#1f77b4"
+COLOR_LINEAR = "#1f77b4"  # linear stack curves
+COLOR_ROOT = "0.25"  # Nth-root stack curves
+COLOR_ARF = "#d62728"  # array response curves and contours
+COLOR_SPEED_LINES = ["#7f7f7f", "#7f7f7f", "#7f7f7f"]  # 2, 3, 4 km/s reference lines
+SPEED_LINES = [2.0, 3.0, 4.0]
+# Beam-power ramp sampled from the color bar in Lay et al. (2016), Fig. 3.
+# Time uses green through crimson with a white and black marker outline.
+TIME_CMAP = "rupture_source_time"
+POWER_CMAP_COLORS = [
+    (0.0, "#ffffff"),
+    (0.04, "#f9f7f6"),
+    (0.08, "#f2f0f0"),
+    (0.12, "#e0d0cb"),
+    (0.16, "#c7a59f"),
+    (0.2, "#b2896c"),
+    (0.24, "#a27f30"),
+    (0.28, "#96761d"),
+    (0.32, "#9a8620"),
+    (0.36, "#9e9720"),
+    (0.4, "#bdb039"),
+    (0.44, "#e2c671"),
+    (0.48, "#eed8a7"),
+    (0.52, "#dbe2da"),
+    (0.56, "#cce5f5"),
+    (0.6, "#a9d1ed"),
+    (0.64, "#89bbe3"),
+    (0.68, "#75a2d3"),
+    (0.72, "#6589c2"),
+    (0.76, "#5a71b1"),
+    (0.8, "#5b61a6"),
+    (0.84, "#5d559d"),
+    (0.88, "#654a94"),
+    (0.92, "#714490"),
+    (0.96, "#7f4390"),
+    (1.0, "#7e428f"),
+]
+
+
+# ----------------------------------------------------------------------
+# Magnitude and depth scaling
+# ----------------------------------------------------------------------
+def rupture_duration(mag, depth):
+    """
+    Rough rupture duration T_rup in seconds.
+
+    T_rup = 10**(0.5*mag - 2.2), which gives 20 s at M7, 63 s at M8,
+    158 s at M8.8 and 200 s at M9.  Deep earthquakes are shorter for the
+    same magnitude, so the value is multiplied by a factor that falls
+    linearly from 1.0 at 50 km depth to 0.6 at 600 km depth.
+
+    This number is used only for window lengths and warnings, never for
+    the grid size or the BP time span.
+    """
+    t_rup = 10.0 ** (0.5 * mag - 2.2)
+    if depth <= 50.0:
+        factor = 1.0
+    elif depth >= 600.0:
+        factor = 0.6
+    else:
+        factor = 1.0 - 0.4 * (depth - 50.0) / 550.0
+    return t_rup * factor
+
+
+def clip(x, low, high):
+    """Return x limited to the range low..high."""
+    return max(low, min(high, x))
+
+
+def power_window(fmin, fmax):
+    """
+    Length (s) of the sliding window used to turn the beam into beam power:
+    2.5 periods of the band's center frequency sqrt(fmin*fmax).
+    5 s for 0.25-1 Hz (the EarthScope value), 22 s for 0.05-0.25 Hz.
+    """
+    return 2.5 / math.sqrt(fmin * fmax)
+
+
+def scale_by_magnitude(mag, depth, fast=False):
+    """
+    Return a dictionary with every processing value that depends on
+    magnitude or depth.  Each value can be overridden on the command line.
+
+    Inputs:  mag, depth (km), fast (True for the quick-look mode)
+    Output:  dictionary; see the comments at each entry.
+    """
+    par = {}
+
+    # Search half-width, in km at the epicenter. Interpolate between the
+    # tabulated magnitudes. A documented asymmetric extent is used for the
+    # 2004 Sumatra–Andaman rupture, whose hypocenter is near its southern end.
+    ladder = [
+        (6.5, 75),
+        (7.0, 105),
+        (7.5, 175),
+        (7.9, 315),
+        (8.3, 375),
+        (8.8, 525),
+        (9.2, 675),
+    ]
+    half = ladder[-1][1]
+    for (m0, w0), (m1, w1) in zip(ladder, ladder[1:]):
+        if mag <= m1:
+            half = w0 + max(0.0, mag - m0) * (w1 - w0) / (m1 - m0)
+            break
+    par["grid_hw"] = half / 111.195
+    # A common 2 km interval along a meridian samples the array response.
+    # The map extent grows with magnitude. Sumatra requires room north of 14 N.
+    par["grid_step"] = 2.0 / 111.195
+    # --- BP time span relative to the origin time (EarthScope ladder).
+    par["t_start"] = T_START
+    if mag >= 9.0:
+        par["t_end"] = 600.0
+    elif mag >= 8.5:
+        par["t_end"] = 250.0
+    elif mag >= 8.0:
+        par["t_end"] = 180.0
+    elif mag >= 7.5:
+        par["t_end"] = 150.0
+    elif mag >= 7.0:
+        par["t_end"] = 100.0
+    else:
+        par["t_end"] = 60.0
+
+    # Compute both beams at 12.5 Hz with fractionally shifted 25 Hz traces.
+    par["dt_beam"] = 0.08
+
+    # --- Frame averaging length (s) (EarthScope ladder; Koper used 20 s).
+    #     Averaging damps the artifact that makes energy drift ("swim")
+    #     toward the array.
+    if mag >= 9.0:
+        par["t_avg"] = 30.0
+    elif mag >= 8.5:
+        par["t_avg"] = 20.0
+    elif mag >= 8.0:
+        par["t_avg"] = 15.0
+    else:
+        par["t_avg"] = 10.0
+
+    # --- Station distance range (deg).
+    #     Chosen so that every grid point, not only the epicenter, sees
+    #     direct P between about 28 and 98 deg: beyond the upper-mantle
+    #     triplications and before the core shadow.
+    par["dmin"], par["dmax"] = 30.0, 90.0
+
+    # --- Rough rupture duration and the windows scaled with it.
+    t_rup = rupture_duration(mag, depth)
+    par["t_rup"] = t_rup
+    # Cross-correlation windows: they cover the first coherent part of the
+    # P wave, not the whole rupture, and are never longer than 20 s.
+    par["xc_win_lo"] = clip(0.3 * t_rup, 10.0, 20.0)  # low band, pass 1
+    par["xc_win_hi"] = clip(0.15 * t_rup, 5.0, 10.0)  # BP band, pass 2
+    # Base width of the triangle used for the array response function.
+    # 5 s is the EarthScope code value; it is reached near M 7.9.
+    par["tri_width"] = clip(0.1 * t_rup, 1.0, 5.0)
+    # Window in which each trace is normalized by its largest amplitude:
+    # from 5 s before P to at most this many seconds after P (EarthScope:
+    # fixed 120 s).  The actual end is chosen for each array from a stack of
+    # its aligned P waves (bp_stack.normalization_window) and is never later
+    # than this value.
+    par["norm_win_end"] = min(300.0, max(30.0, 1.5 * t_rup))
+
+    return par
+
+
+def event_parameters(ev, fast=False):
+    """Reserve search area and recording time for the full rupture.
+
+    The reference-specific bounds reflect independent source dimensions. The
+    2004 Sumatra rupture extended north roughly 1,300 km. The Tohoku recording
+    window includes the late short-period radiation and a post-rupture margin.
+    """
+    par = scale_by_magnitude(ev["mag"], ev["depth"], fast)
+    date = str(ev["time"])[:10]
+    par["grid_bounds_km"] = None
+    if date == "2004-12-26" and 90 < ev["lon"] < 100:
+        par["grid_bounds_km"] = (-480.0, 280.0, -240.0, 1320.0)
+    if date == "2011-03-11" and 140 < ev["lon"] < 145:
+        par["t_end"] = 240.0
+    return par

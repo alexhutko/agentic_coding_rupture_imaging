@@ -48,7 +48,9 @@ def iso(t):
 def ai_usage(info):
     """Price project responses once by response ID. Estimate active model time excluding tool waits."""
     home = Path.home()
-    with sqlite3.connect((home / ".codex/state_5.sqlite").as_uri() + "?mode=ro", uri=True) as db:
+    with sqlite3.connect(
+        (home / ".codex/state_5.sqlite").as_uri() + "?mode=ro", uri=True
+    ) as db:
         sessions = db.execute(
             "SELECT id, cwd, rollout_path FROM threads WHERE created_at>=? OR id=?",
             (info["tracking_since"], info["planning_thread"]),
@@ -90,7 +92,9 @@ def ai_usage(info):
                 event = json.loads(raw)
                 payload = event.get("payload", {})
                 kind = payload.get("type", event["type"])
-                ts = datetime.fromisoformat(event["timestamp"].replace("Z", "+00:00")).timestamp()
+                ts = datetime.fromisoformat(
+                    event["timestamp"].replace("Z", "+00:00")
+                ).timestamp()
                 if running and not pending:
                     elapsed += max(0, ts - last)
                 last = ts
@@ -122,7 +126,9 @@ def ai_usage(info):
                     pending.add(payload.get("call_id"))
                 elif kind in ("function_call_output", "custom_tool_call_output"):
                     pending.discard(payload.get("call_id"))
-                elif kind == "token_usage_record" and payload.get("thread_id") == thread:
+                elif (
+                    kind == "token_usage_record" and payload.get("thread_id") == thread
+                ):
                     rid = payload["response_id"]
                     if rid not in seen:
                         seen.add(rid)
@@ -149,7 +155,8 @@ def ai_usage(info):
                             total += (
                                 rate
                                 * (
-                                    (8 * plain + 0.4 * read + 10 * write_cache) * (2 if long else 1)
+                                    (8 * plain + 0.4 * read + 10 * write_cache)
+                                    * (2 if long else 1)
                                     + tokens["output_tokens"] * (60 if long else 40)
                                 )
                                 / 1e6
@@ -160,7 +167,9 @@ def ai_usage(info):
                     elapsed = 0.0
     if not latest:
         raise ValueError("No priced local API usage records")
-    return dict(dollars=total, hours=dict(hours), last=latest, unpriced_or_unavailable=missing)
+    return dict(
+        dollars=total, hours=dict(hours), last=latest, unpriced_or_unavailable=missing
+    )
 
 
 def git(*args, env=None):
@@ -192,7 +201,9 @@ def publish():
         return
     head = git("rev-parse", "HEAD")
     remote = git("ls-remote", "origin", "refs/heads/main").split()[0]
-    if git("branch", "--show-current") != "main" or git("diff", "--cached", "--name-only"):
+    if git("branch", "--show-current") != "main" or git(
+        "diff", "--cached", "--name-only"
+    ):
         return
     if head != remote:
         pending = STATE / "restart-pending-tip"
@@ -208,7 +219,9 @@ def publish():
             raise ValueError("Missing live section")
         return start.rstrip(), after.rstrip()
 
-    if outside(git("show", "HEAD:README.md")) != outside((REPO / "README.md").read_text()):
+    if outside(git("show", "HEAD:README.md")) != outside(
+        (REPO / "README.md").read_text()
+    ):
         return
     for n in LIVE_PATHS:
         if (REPO / n).resolve() != REPO / n:
@@ -252,9 +265,36 @@ def refresh():
     active = len(active_reservations())
     with (REPO / "catalog/events.csv").open() as stream:
         catalog = list(csv.DictReader(stream))
-    development = sum(bool(row["reference"]) for row in catalog)
+    extra_dates = ("2016-11-13T11:02", "2002-11-03T22:12")
+    dev = {
+        r["event_name"]
+        for r in catalog
+        if r["reference"] or r["utc"].startswith(extra_dates)
+    }
+    root = REPO.parent
+    development = len(dev)
     production = len(catalog) - development
-    phase = info.get("phase", "Validating backprojection on a development earthquake")
+    records = {}
+    for path in (root / "results/backprojection/progress").glob("*.tsv"):
+        with path.open() as stream:
+            item = dict(
+                (r["field"], r["value"]) for r in csv.DictReader(stream, delimiter="\t")
+            )
+        if "event" in item:
+            records[item["event"]] = item.get("state", "unknown")
+    done = lambda names: sum(records.get(n) == "imaged" for n in names)
+    rest = {r["event_name"] for r in catalog} - dev
+    acquired = list((root / "data/backprojection").glob("*/acquisition.tsv"))
+    searched = list((root / "data/backprojection").glob("*/federated_channels.tsv"))
+    counts = {
+        s: sum(v == s for v in records.values())
+        for s in ("imaging", "no usable array", "failed")
+    }
+    phase = info.get("phase", "Backprojection development")
+    if any(n in rest for n in records):
+        phase = "Backprojection catalog execution"
+    elif done(dev):
+        phase = "Backprojection reference comparisons and validation"
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
         f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g}",
@@ -263,12 +303,17 @@ def refresh():
         f"Local memory peak      {local['peak_memory_bytes'] / 1e9:.2f} GB | cap {limits.get('RAM_GB', 0):g} GB",
         f"Project disk           {disk / 1e9:.2f} GB | cap {limits.get('DISK_GB', 0):g} GB",
         f"AI estimate through    {iso(usage['last'])} | unpriced or missing {usage['unpriced_or_unavailable']}",
-        f"Active reference jobs  {int(active)} | {check} | reasoning floor xhigh; validation and iteration max",
+        f"Active worker groups   {int(active)} | {check} | reasoning floor xhigh; validation and iteration max",
         "",
         "Phase                  " + phase,
-        f"Catalog                {len(catalog)} events = {development} development + {production} production | post-restart production {info.get('production_done', 0)}/{production}",
+        f"Catalog                {len(catalog)} events = 9 original references + 2 additional comparisons + {production} catalog-only",
+        f"Backprojection         {done(dev)}/{development} reference images complete | {done(rest)}/{production} catalog-only imaged",
+        f"Acquisition            {len(searched)} federated inventories | {len(acquired)} event requests finished",
+        f"Other event outcomes   {counts['imaging']} imaging | {counts['no usable array']} insufficient data | {counts['failed']} execution errors",
         "Current constraint     " + info["hold_reason"],
-        "Questions for operator  " + info["operator_questions"] + " | Current_sticking_points.md",
+        "Questions for operator  "
+        + info["operator_questions"]
+        + " | Current_sticking_points.md",
         info["stage"],
         info["result"],
         "Next milestone         " + info["next"],
@@ -312,7 +357,9 @@ def refresh():
     _, end, after = tail.partition("<!-- /live -->")
     if not marker or not end:
         raise ValueError("Missing README status markers")
-    write(p, before + marker + "\n\n```text\n" + simple + "```\n\n" + end + after, 0o644)
+    write(
+        p, before + marker + "\n\n```text\n" + simple + "```\n\n" + end + after, 0o644
+    )
     print_docs(LIVE)
     store(
         STATE / "reference-report.json",
@@ -326,7 +373,9 @@ def schedule():
     now = time.time()
     due = (int(now) // 60 + 1) * 60
     when = datetime.fromtimestamp(due, timezone.utc).strftime("%Y%m%d%H%M")
-    command = shlex.join(["/usr/bin/python3", str(Path(__file__).resolve()), "tick", str(due)])
+    command = shlex.join(
+        ["/usr/bin/python3", str(Path(__file__).resolve()), "tick", str(due)]
+    )
     job = subprocess.run(
         ["at", "-M", "-t", when],
         input=command + "\n",
@@ -349,7 +398,10 @@ if __name__ == "__main__":
     action = sys.argv[1] if len(sys.argv) > 1 else "refresh"
     with lock(STATE / "lock"):
         if action == "tick":
-            if not SCHEDULE.exists() or int(sys.argv[2]) != json.loads(SCHEDULE.read_text())["due"]:
+            if (
+                not SCHEDULE.exists()
+                or int(sys.argv[2]) != json.loads(SCHEDULE.read_text())["due"]
+            ):
                 sys.exit()
             schedule()
             prior = (

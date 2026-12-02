@@ -4,10 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rupture-imaging"
-version = "0.2.0"
-description = "Reproducible EarthScope backprojection reference runs"
+version = "0.3.0"
+description = "Teleseismic P-wave backprojection and rupture imaging"
 requires-python = ">=3.11"
-dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "basemap", "basemap-data-hires", "pyproj", "requests", "Pillow", "numba>=0.59"]
+dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "pyproj", "requests", "Pillow", "numba>=0.59"]
 
 [tool.setuptools]
-packages = ["rupture_imaging"]
+py-modules = ["bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events"]
+packages = ["operations"]

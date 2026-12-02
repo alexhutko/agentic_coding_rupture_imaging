@@ -1,0 +1,4 @@
+Figure 1. Kaikōura, New Zealand. Vertical 0.02–2 Hz seismograms from the original station set
+plotted at epicentral distance. All records are normalized by peak amplitude. Left: original static
+corrections. Center: retained records after checking two first-arrival windows. Right: excluded
+records on their original shifts. The dashed line marks the onset on the median array envelope.

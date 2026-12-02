@@ -19,7 +19,6 @@ DOCS = (
     "Current_sticking_points.md",
     "Project_iteration.md",
     "TILLICUM.md",
-    "guides/backprojection.md",
     "USAGE_CAP.txt",
     "STATUS.txt",
     "STATUS_detailed.txt",
@@ -29,9 +28,15 @@ DOCS = (
 # the verbatim original prompt never become eligible through discovery.
 DOCS += tuple(
     str(p.relative_to(REPO))
-    for root in ("reference_results", "validation")
+    for root in ("reference_results", "validation", "guides")
     for p in sorted((REPO / root).rglob("*"))
-    if p.is_file() and not p.is_symlink() and (p.name == "README.md" or p.suffix == ".txt")
+    if p.is_file()
+    and not p.is_symlink()
+    and (
+        p.name == "README.md"
+        or p.suffix == ".txt"
+        or (root == "guides" and p.suffix == ".md")
+    )
 )
 WEB = "https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/main/"
 STYLE = """
@@ -77,20 +82,35 @@ def print_docs(names):
     for name in names:
         if name not in DOCS:
             raise ValueError("Unknown document")
-        text = (REPO / name).read_text().replace("<!-- live -->", "").replace("<!-- /live -->", "")
-        body = markdown.render(text) if name.endswith(".md") else "<pre>" + escape(text) + "</pre>"
+        text = (
+            (REPO / name)
+            .read_text()
+            .replace("<!-- live -->", "")
+            .replace("<!-- /live -->", "")
+        )
+        body = (
+            markdown.render(text)
+            if name.endswith(".md")
+            else "<pre>" + escape(text) + "</pre>"
+        )
         extra = (
             "table{table-layout:fixed}th:first-child{width:26%}"
             if name in {"Project_iteration.md", "DECISIONS.md"}
             else ""
         )
-        body = re.sub(r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>",
-                      r"<figure>\1<figcaption>\2</figcaption></figure>", body, flags=re.S)
+        body = re.sub(
+            r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>",
+            r"<figure>\1<figcaption>\2</figcaption></figure>",
+            body,
+            flags=re.S,
+        )
         extra += "figure{margin:.15in 0;break-inside:avoid}figure img{max-height:5.9in;object-fit:contain}figcaption{font-size:9pt}"
         if name == "STATUS_detailed.txt":
             sections = re.split(r"(?m)^([1-4]\. [^\n]+)\n\n", text)
             pieces = []
-            for number, (title, content) in enumerate(zip(sections[1::2], sections[2::2])):
+            for number, (title, content) in enumerate(
+                zip(sections[1::2], sections[2::2])
+            ):
                 pieces.append("<h2>" + escape(title) + "</h2>")
                 if number == 0:
                     pieces.append("<pre>" + escape(content.strip()) + "</pre>")

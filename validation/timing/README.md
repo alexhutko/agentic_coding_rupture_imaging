@@ -1,0 +1,3 @@
+# Kaikōura beam calculation on one and four CPUs
+
+The same 48 observed station seismograms were stacked at 10,201 locations, 2 km apart, for 46 one-second output times. Trial positions were distributed among the available CPU threads. The median of three warmed runs was 2.107 s with one CPU and 1.097 s with four, a speedup of 1.92. Both complete power fields matched bit for bit in all six runs. These measurements exclude waveform acquisition, response removal, drawing and movie encoding. The separate fixed-input run took 86 s end to end with six CPUs reserved. [Measurements and checksums](Kaikoura_stack.tsv)

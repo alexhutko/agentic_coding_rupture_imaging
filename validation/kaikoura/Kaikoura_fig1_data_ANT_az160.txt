@@ -2,5 +2,5 @@ Figure 1. Vertical P seismograms for Kaikōura, New Zealand. Red stations enter 
 stations were excluded. Panels b and c show the same records at their epicentral distances before
 and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the
 shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels
-span −5 to +30 s relative to P. Antarctica (azimuth 160°). N stations = 48. Passband 0.25–1 Hz.
-Signed Nth-root stack, N = 2.
+span −5 to +30 s relative to P. Antarctica and southern South America. N stations = 48. Passband
+0.25–1 Hz. Signed Nth-root stack, N = 2.

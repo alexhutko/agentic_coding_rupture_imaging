@@ -61,3 +61,7 @@ Keep code, figures, method references and guides in Git with PDF copies of the R
 - [Tsai et al. (2005), 2004 Sumatra multiple CMTs](https://doi.org/10.1029/2005GL023813)
 - [Duputel et al. (2012), Indian Ocean earthquake sequence](https://doi.org/10.1016/j.epsl.2012.07.017)
 - [Meng et al. (2012), Sumatra rupture branching](https://doi.org/10.1126/science.1224030)
+
+## Investigator's December 2 revision
+
+Use the supplied Backprojection code and its straightforward layout. Evaluate Kaikōura P-wave cycle skipping with broadband as well as filtered seismograms. Keep a common spatial grid interval across magnitudes and vary the search extent. Prefer HHZ when both verticals are available. Use geographically named arrays, common station-map symbols and an arrow toward the regional array. Name the earthquake in every figure and movie title, caption and filename. Show time marks for isolated source maxima above a configurable 5% power threshold when the observed half-power footprint fits the point-source response. Begin and end each movie with the time-integrated view. After reference validation, process the full catalog and continue to the next method. The whole project may use at most 50 CPU cores within the shared host limits.
