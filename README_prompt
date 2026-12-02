@@ -1,16 +1,16 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 15:56:47 PST
+Snapshot: 2026-12-01 16:00:00 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
 Validating the nine reference earthquakes.
 All four methods produced results for nine reference earthquakes. Fifteen sensitivity runs are complete. Checking reference agreement before the 392-event production run.
-AI cost (est.)       $49.54 used  |  $950.46 budget left of $1,000
-AI usage             last record 2026-12-01 15:56:47 PST  |  4 new responses (+$0.26) since previous report
+AI cost (est.)       $49.67 used  |  $950.33 budget left of $1,000
+AI usage             last record 2026-12-01 15:57:06 PST  |  2 new responses (+$0.13) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         945 MB allocated  |  cap 500 GB
+Project disk         951 MB allocated  |  cap 500 GB
 Local seismic jobs   0 running
 AI cost forecast     ~$900 additional  |  ~$950 total
 Cap check            within current guidance

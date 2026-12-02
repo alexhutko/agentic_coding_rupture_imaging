@@ -1,14 +1,14 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 15:56:47 PST
+RUPTURE IMAGING   2026-12-01 16:00:00 PST
 Validating the nine reference earthquakes.
 All four methods produced results for nine reference earthquakes. Fifteen sensitivity runs are complete. Checking reference agreement before the 392-event production run.
-AI cost (est.)       $49.54 used  |  $950.46 budget left of $1,000
-AI usage             last record 2026-12-01 15:56:47 PST  |  4 new responses (+$0.26) since previous report
+AI cost (est.)       $49.67 used  |  $950.33 budget left of $1,000
+AI usage             last record 2026-12-01 15:57:06 PST  |  2 new responses (+$0.13) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         945 MB allocated  |  cap 500 GB
+Project disk         951 MB allocated  |  cap 500 GB
 Local seismic jobs   0 running
 AI cost forecast     ~$900 additional  |  ~$950 total
 Cap check            within current guidance
@@ -39,7 +39,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 711.3 GB available; 549.3 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 711.3 GB available; 549.2 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
@@ -55,10 +55,10 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 16:00:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 16:10:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 15:56:47 PST
+Snapshot: 2026-12-01 16:00:00 PST
 Operator notes last revised: 2026-12-01T23:56+00:00
 
 Products present at this snapshot
