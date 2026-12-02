@@ -290,6 +290,13 @@ def refresh():
         s: sum(v == s for v in records.values())
         for s in ("imaging", "no usable array", "failed")
     }
+    snapshots = {}
+    for path in (root / "results/qualification/progress").glob("*.tsv"):
+        with path.open() as stream:
+            item = {
+                r["field"]: r["value"] for r in csv.DictReader(stream, delimiter="\t")
+            }
+        snapshots[item.get("event", path.stem)] = item.get("state")
     phase = info.get("phase", "Backprojection development")
     if any(n in rest for n in records):
         phase = "Backprojection catalog execution"
@@ -308,6 +315,7 @@ def refresh():
         "Phase                  " + phase,
         f"Catalog                {len(catalog)} events = 9 original references + 2 additional comparisons + {production} catalog-only",
         f"Backprojection         {done(dev)}/{development} reference images complete | {done(rest)}/{production} catalog-only imaged",
+        f"Development subsets    {sum(v == 'imaged' for v in snapshots.values())} frozen event images | {sum(v == 'imaging' for v in snapshots.values())} imaging | separate from final event-wide searches",
         f"Acquisition            {len(searched)} federated inventories | {len(acquired)} event requests finished",
         f"Other event outcomes   {counts['imaging']} imaging | {counts['no usable array']} insufficient data | {counts['failed']} execution errors",
         "Current constraint     " + info["hold_reason"],

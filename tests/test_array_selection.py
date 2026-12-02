@@ -3,6 +3,8 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
+import requests
 
 import numpy as np
 from obspy import UTCDateTime
@@ -29,6 +31,99 @@ class ArrayTests(unittest.TestCase):
                 ev, 30, 90, True, ("BHZ", "HHZ"), p, available_only=True
             )
             self.assertEqual(list(available["cha"]), ["BHZ"])
+
+    def test_provider_fallback_before_choosing_bhz(self):
+        ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            heading = "net\tsta\tloc\tcha\tlat\tlon\tprovider\n"
+            (folder / "federated_channels.tsv").write_text(
+                heading
+                + "XX\tONE\t--\tBHZ\t0\t60\thttps://B\nXX\tONE\t--\tHHZ\t0\t60\thttps://A\n"
+            )
+            (folder / "alternative_routes.tsv").write_text(
+                heading + "XX\tONE\t--\tHHZ\t0\t60\thttps://B\n"
+            )
+            tried = []
+
+            def fake(host, rows, unused, cache):
+                n, station, loc, channel, a, b = rows[0]
+                tried.append((channel, host))
+                state = "error" if host == "https://A" else "ok"
+                return [f"{n}.{station}.{loc}.{channel} {a} {b} {state} {host}\n"], [
+                    "attempt\n"
+                ]
+
+            with (
+                patch.object(bp_data, "fetch_chunk", fake),
+                patch.object(bp_data, "archive_cache", return_value=None),
+            ):
+                counts, _ = bp_data.acquire_observations(
+                    ev, 30, 90, ("HHZ", "BHZ"), folder, ([30, 90], [365, 780]), 120
+                )
+            self.assertEqual(tried, [("HHZ", "https://A"), ("HHZ", "https://B")])
+            self.assertEqual(counts["unresolved_stations"], 0)
+            self.assertIn("HHZ", (folder / "selected_channels.tsv").read_text())
+
+    def test_split_only_a_recoverable_bulk_failure(self):
+        rows = [
+            ("XX", f"S{i}", "", "HHZ", UTCDateTime(0), UTCDateTime(300))
+            for i in range(4)
+        ]
+        for code, expected in [(413, 3), (429, 1)]:
+            calls = []
+
+            class Service:
+                def fetch(self, url, *, body, kind):
+                    n = body.count("\n")
+                    calls.append(n)
+                    if n > 2:
+                        response = requests.Response()
+                        response.status_code = code
+                        raise requests.HTTPError(f"HTTP {code}", response=response)
+                    return b""
+
+            with TemporaryDirectory() as tmp:
+                lines, _ = bp_data.fetch_chunk(
+                    "https://test.invalid", rows, tmp, Service()
+                )
+            self.assertEqual(len(lines), 4)
+            self.assertEqual(len(calls), expected)
+
+    def test_direct_p_shadow_cannot_generate_a_peak(self):
+        import bp_stack
+
+        d = np.r_[30.0, 80.0, 90.0]
+        tt = np.r_[350.0, 700.0, np.nan]
+        dt, _, _ = bp_stack.time_shifts(
+            np.array([0.0, 0.0]),
+            np.array([0.0, -31.0]),
+            np.array([0.0]),
+            np.array([60.0]),
+            0.0,
+            0.0,
+            d,
+            tt,
+        )
+        self.assertEqual(dt[0, 0], 0.0)
+        self.assertFalse(np.isfinite(dt[1, 0]))
+        p = bp_stack.stack(
+            np.ones((1, 300)),
+            -10.0,
+            0.1,
+            dt,
+            np.zeros(1),
+            np.ones(1),
+            0.0,
+            3.0,
+            0.1,
+            1.0,
+            2,
+            1.0,
+            1.0,
+        )
+        np.testing.assert_array_equal(p["direct_p"], [True, False])
+        self.assertFalse(p["root"][1].any())
 
     def test_footprint_controls(self):
         y, x = np.mgrid[-20:21, -20:21]
@@ -88,6 +183,16 @@ class ArrayTests(unittest.TestCase):
             self.assertAlmostEqual(w["fraction_achieved"], 0.4, places=3)
             self.assertLessEqual(w["end_s"], 25.0)
             self.assertGreater(w["end_s"], 16.0)
+
+    def test_one_second_labels_interpolate_half_beam_samples(self):
+        import bp_stack
+
+        t = np.arange(-5.04, 10.0, 0.08)
+        # Squaring the beam yields an exactly linear power history.
+        observed = np.sqrt(8.0 + t)[None, :]
+        out, power, raw = bp_stack.beam_power(observed, t, 0.0, 5.0, 1.0, 0.08, 0.0)
+        np.testing.assert_allclose(power[0], 8.0 + out, atol=2e-6)
+        np.testing.assert_allclose(raw, power)
 
     def test_event_filenames(self):
         self.assertEqual(

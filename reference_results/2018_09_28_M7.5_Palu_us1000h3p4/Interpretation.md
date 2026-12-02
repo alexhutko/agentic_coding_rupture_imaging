@@ -1,0 +1,7 @@
+## Which parts of the Palu rupture are resolved?
+
+Bao et al. obtained a sustained rupture speed of 4.1 km/s using slowness-enhanced backprojection and checked the trajectory against surface offsets. The four conventional arrays tested here do not independently recover that speed. The distinction matters because a long beam-power time series can be produced by a poorly located source. [Bao et al. (2019)](https://www.nature.com/articles/s41561-018-0297-z)
+
+The 86-station array northwest of Palu images a stronger early pulse north of the hypocenter, followed by a separate group of maxima about 100–125 km to the south at 25–36 s. The sign of the fitted axis is defined by the side with more summed power. Calling its fitted positive-axis slope the southward rupture speed would therefore be incorrect. The change of position is visible. The intervening migration is poorly sampled. [Northwestern array maps and seismograms](AS_az325/README.md)
+
+Only five one-second samples for the Australian array pass the 5% beam-power and half-power footprint tests, at 20–23 s and 86 s. Its half-power point-source response measures about 162 × 62 km. The dominant location at +22 s is 57 km from EarthScope's Australian maximum at +6.75 s on the catalog clock. Neither the Alaskan array nor the global stack has a single time sample that passes the location tests. No rupture speed is reported from those three arrays. [Australian array](AU_az150/README.md) · [EarthScope comparison](EarthScope-comparison.tsv)

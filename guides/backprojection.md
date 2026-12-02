@@ -35,3 +35,7 @@ python3 operations/resources.py --cpus 1 --ram-gb 8 -- python3 run_BP.py \
 ```
 
 The event directory contains the station maps and seismograms, both stacks, point-source tests, time histories and per-station quality decisions. Use `-peakfraction 0.05` to set the minimum power for a time symbol. The half-power footprint test still applies. `plot_event.py EVENT_DIRECTORY` redraws completed results. Coastlines are from Natural Earth. The plate boundaries are those distributed with the EarthScope code. [Natural Earth coastline data](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [EarthScope backprojection](https://github.com/iris-edu/backprojection)
+
+## Resolution of the source extent
+
+Each array has its own point-source test. For a rupture with a measurable track, project the spatial half-power widths of the point source onto that track's axis. We report the spatial extent as resolved when the measured length exceeds 1.5 times this width, the half-power response lies inside the grid, and isolated locations span at least the 25%-power duration of the point source. The factor of 1.5 is an empirical screening convention. The duration of the observed beam can exceed the point-source duration even when the stations do not resolve a rupture length or speed. At trial locations outside the direct-P branch for one or more stations the field is masked.

@@ -11,6 +11,7 @@ def draw(directory, movies=True):
     with (directory / "render-state.json").open() as source:
         state = json.load(source)
     ev, par, arrays = state["ev"], state["par"], state["arrays"]
+    par["migration_axes"] = bp_plots.migration_limits(arrays)
     for res in arrays:
         res["npz"] = str(directory / Path(res["npz"]).name)
         bp_plots.fig_data(res, ev, par, [], {}, directory, True)

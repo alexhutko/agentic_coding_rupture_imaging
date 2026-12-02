@@ -119,6 +119,8 @@ def map_extent(d):
 
 def draw_image(ax, image, d):
     """Draw a power map (values 0 to 1) with the common color scale."""
+    if "direct_p" in d:
+        image = np.ma.masked_where(~d["direct_p"].reshape(image.shape), image)
     return ax.imshow(
         image,
         origin="lower",
@@ -327,7 +329,7 @@ def banner_text(res, par):
     lines = []
     if not res["m_root"]["resolved"]:
         lines.append(
-            "SOURCE NOT RESOLVED: image is not distinguishable from a point source for this array"
+            "SOURCE SPATIAL EXTENT UNRESOLVED: image is not distinguishable from a point source for this array"
         )
     if res.get("grade", "") == "D":
         lines.append("LOW QUALITY (grade D): %s" % "; ".join(res["reasons"]))
@@ -729,6 +731,16 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
     save_figure(fig, ev, out_dir, "fig1_data_" + res["name"], caption, make_pdf)
 
 
+def migration_limits(arrays):
+    """Use the same distance and source-time limits for all arrays of an event."""
+    ms = [r["m_root"] for r in arrays]
+    last = max((t for m in ms for t in m["track_time"]), default=0.0)
+    far = max((d for m in ms for d in m["track_dist"]), default=0.0)
+    return max(20.0, 10 * np.ceil((last + 2.0) / 10)), max(
+        40.0, 20 * np.ceil(1.05 * far / 20)
+    )
+
+
 def fig_summary(res, ev, par, out_dir, make_pdf):
     """Time-integrated power, source migration and the peak beam-power history."""
     d = load_cube(res)
@@ -775,8 +787,7 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
     tau = np.asarray(m["track_time"])
     dist = np.asarray(m["track_dist"])
     power = np.asarray(m["track_pow"])
-    t_hi = max(20.0, 5.0 + max(tau, default=0.0))
-    d_hi = max(40.0, 1.15 * max(dist, default=0.0))
+    t_hi, d_hi = par.get("migration_axes", migration_limits([res]))
     for v in (2.0, 3.0, 4.0):
         ax.plot([0, t_hi], [0, v * t_hi], color=".80", lw=0.65, zorder=1)
     if len(tau):
@@ -959,7 +970,7 @@ def fig_velocity(res, ev, par, out_dir, make_pdf):
         "intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90%% of "
         "the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the "
         "same projection for the array response, i.e. the apparent motion that a stationary point "
-        "source would show. Peak tracking gives speeds good to about 0.5 km/s at best."
+        "source would show. The slope measures apparent migration along this axis."
         % (str(ev["time"])[:19], res["name"])
     )
     save_figure(
@@ -1135,7 +1146,7 @@ def fig_arrays(good, combined, ev, par, out_dir, make_pdf):
         sc = draw_track(ax, m, par, label_bursts=False)
         if res["kind"] == "regional":
             array_arrow(ax, res["az_center"], "")
-        note = "" if m["resolved"] else "\nNOT RESOLVED"
+        note = "" if m["resolved"] else "\nSPATIAL EXTENT UNRESOLVED"
         ax.set_title(
             "%s (%d sta, %.2f-%.2f Hz)%s"
             % (res["name"], res["n_used"], res["fmin"], res["fmax"], note),
@@ -1451,11 +1462,16 @@ def animation(res, ev, par, out_dir):
         for k in [-1, *range(len(tau)), -1]:
             integrated = k < 0
             for col, cube in enumerate((data, arf)):
-                images[col].set_data(
+                frame_field = (
                     sums[col]
                     if integrated
                     else cube[:, k].reshape(d["n_lat"], d["n_lon"])
                 )
+                if "direct_p" in d:
+                    frame_field = np.ma.masked_where(
+                        ~d["direct_p"].reshape(frame_field.shape), frame_field
+                    )
+                images[col].set_data(frame_field)
                 g = int(np.argmax(cube[:, k]))
                 show = not integrated and (
                     tau[k] in clean if col == 0 else cube[g, k] >= par["peak_fraction"]

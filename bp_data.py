@@ -8,6 +8,9 @@ patches only after the SNR and first-arrival correlation checks.
 
 from pathlib import Path
 import csv
+from fnmatch import fnmatchcase
+from io import BytesIO
+import re
 from operations.federated import Cache, Federation, atomic, exclusive
 import glob
 import os
@@ -47,7 +50,9 @@ def archive_cache():
     return Cache(Path(__file__).resolve().parent.parent / "data/restart/fdsn")
 
 
-def find_stations(ev, dmin, dmax, clients, chans, cache_dir, available_only=False):
+def find_stations(
+    ev, dmin, dmax, clients, chans, cache_dir, available_only=False, all_routes=False
+):
     """Read the federated inventory for the whole direct-P annulus at origin time.
 
     Select one vertical component per NET.STA. Prefer HHZ to BHZ, then
@@ -90,30 +95,37 @@ def find_stations(ev, dmin, dmax, clients, chans, cache_dir, available_only=Fals
         )
     best = {}
     if clients:
-        received = read_index(cache_dir)
-        with table.open() as src:
-            for row in csv.DictReader(src, delimiter="\t"):
-                row["loc"] = "" if row["loc"] == "--" else row["loc"]
-                key = row["net"], row["sta"]
-                sid = ".".join((*key, row["loc"], row["cha"]))
-                if (
-                    available_only
-                    and not (directory / "waveforms" / (sid + ".mseed")).exists()
-                ):
-                    continue
-                if (
-                    row["cha"] not in chans
-                    or received.get(sid, ("", "", ""))[2] == "nodata"
-                ):
-                    continue
-                rank = (
-                    ("HHZ", "BHZ").index(row["cha"]),
-                    location_rank(row["loc"]),
-                    row["loc"],
-                    row["provider"],
-                )
-                if key not in best or rank < best[key][0]:
-                    best[key] = rank, row
+        # After a completed search use the channel with continuous P coverage
+        # and a matching response at each station. A fixed-input snapshot may
+        # instead contain just the inventory and the original downloaded files.
+        verified = directory / "selected_channels.tsv"
+        routes = directory / "alternative_routes.tsv"
+        sources = [verified] if available_only and verified.exists() else [table]
+        if all_routes and routes.is_file():
+            sources.append(routes)
+        for source in sources:
+            with source.open() as src:
+                for row in csv.DictReader(src, delimiter="\t"):
+                    row["loc"] = "" if row["loc"] == "--" else row["loc"]
+                    key = row["net"], row["sta"]
+                    sid = ".".join((*key, row["loc"], row["cha"]))
+                    if row["cha"] not in chans:
+                        continue
+                    if (
+                        available_only
+                        and not (directory / "waveforms" / (sid + ".mseed")).is_file()
+                    ):
+                        continue
+                    rank = (
+                        ("HHZ", "BHZ").index(row["cha"]),
+                        location_rank(row["loc"]),
+                        row["loc"],
+                        row["provider"],
+                    )
+                    if all_routes:
+                        key += (sid, row["provider"])
+                    if key not in best or rank < best[key][0]:
+                        best[key] = rank, row
     rows = [best[k][1] for k in sorted(best)]
     sta = {
         k: np.asarray(
@@ -240,23 +252,85 @@ def fixed_arrays(sta, available, ev, names, az_halfwidth, min_n):
     return arrays
 
 
+def alternative_routes(ev, directory):
+    """Keep additional EIDA dataselect routes for the identified channel epochs."""
+    table = directory / "alternative_routes.tsv"
+    if table.exists():
+        return
+    federation = Federation(archive_cache())
+    federation.catalog(ev["time"], ev["time"] + 60, ev["lat"], ev["lon"], 30, 90)
+    by_network = {}
+    for address, pattern in federation.eida_routes:
+        by_network.setdefault(
+            pattern[0] if not any(c in pattern[0] for c in "*?[") else "*", []
+        ).append((address, pattern))
+    with (directory / "federated_channels.tsv").open() as f:
+        src = csv.DictReader(f, delimiter="\t")
+        names = src.fieldnames
+        lines = ["\t".join(names)]
+        for row in src:
+            key = tuple(row[k] for k in ("net", "sta", "loc", "cha"))
+            for address, pattern in by_network.get(key[0], []) + by_network.get(
+                "*", []
+            ):
+                if address != row["provider"] and all(
+                    fnmatchcase(k, pat) for k, pat in zip(key, pattern)
+                ):
+                    lines.append(
+                        "\t".join(row[k] if k != "provider" else address for k in names)
+                    )
+    atomic(table, ("\n".join(dict.fromkeys(lines)) + "\n").encode())
+
+
 def read_index(cache_dir):
-    """
-    Read waveforms/index.txt: what has been requested before.
-    Returns {NET.STA.LOC.CHA: (start, end, status)} with times as text and
-    status 'ok' (file present) or 'nodata' (the data center had nothing).
-    """
+    """Past requests keyed by channel and data center, including the requested dates."""
     index = {}
-    fname = os.path.join(cache_dir, "waveforms", "index.txt")
-    if os.path.exists(fname):
-        for line in open(fname):
+    path = Path(cache_dir) / "waveforms/index.txt"
+    if path.exists():
+        for line in path.read_text().splitlines():
             c = line.split()
-            if len(c) >= 4:
-                index[c[0]] = (c[1], c[2], c[3])
+            if len(c) >= 5:
+                index[c[0], c[4]] = (c[1], c[2], c[3])
     return index
 
 
-def fetch_chunk(client_name, bulk, cache_dir):
+def covered(stream, start, end):
+    """Does at least one continuous segment cover the required noise and P coda?"""
+    boundary = None
+    last_rate = None
+    for tr in sorted(stream, key=lambda tr: tr.stats.starttime):
+        h = tr.stats
+        if h.npts < 2 or h.sampling_rate <= 0:
+            continue
+        if (
+            boundary is None
+            or h.sampling_rate != last_rate
+            or h.starttime > boundary + 1.01 / h.sampling_rate
+        ):
+            first, boundary = h.starttime, h.endtime
+        else:
+            boundary = max(boundary, h.endtime)
+        last_rate = h.sampling_rate
+        if first <= start and boundary >= end:
+            return True
+    return False
+
+
+def cached_p(directory, sid, start, end):
+    """Check the actual MiniSEED epochs in an older cache before preferring HHZ."""
+    from obspy import read
+
+    file = directory / "waveforms" / (sid + ".mseed")
+    xml = directory / "stations" / (sid + ".xml")
+    if not file.is_file() or not xml.is_file() or not xml.stat().st_size:
+        return False
+    try:
+        return covered(read(str(file), format="MSEED", headonly=True), start, end)
+    except (ValueError, OSError, TypeError):
+        return False
+
+
+def fetch_chunk(client_name, bulk, cache_dir, cache=None):
     """
     One bulk request for up to CHUNK stations: waveforms, then responses.
     bulk is a list of (net, sta, loc, cha, start, end).
@@ -265,7 +339,7 @@ def fetch_chunk(client_name, bulk, cache_dir):
     from obspy import read, read_inventory, Stream
     from io import BytesIO
 
-    cache = archive_cache()
+    cache = cache or archive_cache()
     stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     index_lines, log_lines, status = [], [], {}
     try:
@@ -288,8 +362,6 @@ def fetch_chunk(client_name, bulk, cache_dir):
             else b""
         )
         inventory = read_inventory(BytesIO(xml)) if xml else None
-        import re
-
         damaged = set()
         with warnings.catch_warnings(record=True) as messages:
             warnings.simplefilter("always")
@@ -318,26 +390,55 @@ def fetch_chunk(client_name, bulk, cache_dir):
                 )
             else:
                 part = []
-            if len(part) == 0 or inventory is None:
-                status[sid] = ("nodata", "no data")
-                continue
-            wfile = os.path.join(cache_dir, "waveforms", sid + ".mseed")
-            with warnings.catch_warnings():
-                # ObsPy warns about mixed encodings and empty segments
-                # when it writes miniSEED; the file is still complete.
-                warnings.simplefilter("ignore")
-                part.write(wfile, format="MSEED")
-            if inventory is not None:
-                inv = inventory.select(
-                    network=net, station=code, location=loc, channel=cha
+            if (
+                not covered(
+                    part,
+                    t1 + T_BEFORE_P - T_GAP_BEFORE,
+                    t2 - T_AFTER_END + T_GAP_AFTER_END,
                 )
-                if len(inv) > 0:
-                    inv.write(
-                        os.path.join(cache_dir, "stations", sid + ".xml"),
-                        format="STATIONXML",
-                    )
-            status[sid] = ("ok", "%d bytes" % os.path.getsize(wfile))
+                or inventory is None
+            ):
+                status[sid] = (
+                    "nodata",
+                    "no continuous P record and matching inventory",
+                )
+                continue
+            inv = inventory.select(
+                network=net,
+                station=code,
+                location=loc,
+                channel=cha,
+                time=t1 + T_BEFORE_P,
+            )
+            try:
+                response = inv.get_response(sid, t1 + T_BEFORE_P)
+                if not response.response_stages:
+                    raise ValueError("empty response")
+            except Exception:
+                status[sid] = ("nodata", "no response at P")
+                continue
+            wave, response = BytesIO(), BytesIO()
+            with warnings.catch_warnings():
+                warnings.simplefilter("ignore")
+                part.write(wave, format="MSEED")
+                inv.write(response, format="STATIONXML")
+            atomic(Path(cache_dir) / "stations" / (sid + ".xml"), response.getvalue())
+            atomic(Path(cache_dir) / "waveforms" / (sid + ".mseed"), wave.getvalue())
+            status[sid] = ("ok", "%d bytes" % len(wave.getbuffer()))
     except Exception as err:
+        http = getattr(getattr(err, "response", None), "status_code", None)
+        damaged_bulk = (
+            type(err).__module__.startswith("obspy.io.mseed")
+            or "MiniSEED integrity" in str(err)
+            or "readMSEEDBuffer" in str(err)
+        )
+        if len(bulk) > 1 and (http == 413 or damaged_bulk):
+            middle = len(bulk) // 2
+            left, first_log = fetch_chunk(client_name, bulk[:middle], cache_dir, cache)
+            right, second_log = fetch_chunk(
+                client_name, bulk[middle:], cache_dir, cache
+            )
+            return left + right, first_log + second_log
         # Timeout, refused connection, server error: nothing is recorded in
         # the index, so these stations are asked for again in the next run.
         text = "ERROR " + str(err).strip().split("\n")[0]
@@ -361,93 +462,139 @@ def fetch_chunk(client_name, bulk, cache_dir):
                 status[sid][1],
             )
         )
-        if status[sid][0] != "error":
-            index_lines.append(
-                "%s %s %s %s %s\n" % (sid, t1, t2, status[sid][0], client_name)
-            )
+        index_lines.append(
+            "%s %s %s %s %s\n" % (sid, t1, t2, status[sid][0], client_name)
+        )
     return index_lines, log_lines
 
 
-def get_waveforms(ev, sta, idx, t_end, cache_dir):
-    """
-    Make sure the cache holds a waveform file for every station in idx,
-    covering predicted P - 150 s to P + t_end + 60 s.
+def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end):
+    """Obtain one usable vertical P record per station, preferring HHZ.
 
-    Inputs:  ev, sta   event and station table (needs tt_p, client)
-             idx       rows wanted (union of all arrays)
-             t_end     end of the BP time span (s after origin)
-             cache_dir data_cache/<id>
-    Output:  dictionary with counts: wanted, in_cache, requested, received,
-             nodata, errors
-
-    A station whose earlier request covered the window (file present, or
-    the data center had no data) is never requested again.  Every request
-    is written to request_log.txt so that it can be repeated exactly.
-    Stations with client 'LOCAL' come from the local directory and are skipped.
+    Try the advertised routes for a channel before moving to another location
+    or to BHZ. A provider's empty response applies only to that channel, time
+    window and provider. A network error remains retryable. Preserve both the
+    full attempt history and the actual selection for replay without the network.
     """
     from obspy import UTCDateTime
 
-    for sub in ["waveforms", "stations"]:
-        os.makedirs(os.path.join(cache_dir, sub), exist_ok=True)
-    index = read_index(cache_dir)
-    counts = {
-        "wanted": 0,
-        "in_cache": 0,
-        "requested": 0,
-        "received": 0,
-        "nodata": 0,
-        "errors": 0,
-    }
-
-    todo = {}  # client name -> list of bulk lines
-    for i in idx:
-        if sta["client"][i] == "LOCAL":
-            continue
-        counts["wanted"] += 1
-        t1 = ev["time"] + float(sta["tt_p"][i]) - T_BEFORE_P
-        t2 = ev["time"] + float(sta["tt_p"][i]) + t_end + T_AFTER_END
-        sid = station_id(sta, i)
-        if sid in index:
-            old1, old2, status = index[sid]
-            # 1 s tolerance so that tiny changes of the predicted P time do not force a new request
-            if (
-                UTCDateTime(old1) <= t1 + T_BEFORE_P - 75
-                and UTCDateTime(old2) >= t2 - T_AFTER_END + 45
-            ):
+    directory = Path(directory)
+    for sub in ("waveforms", "stations"):
+        (directory / sub).mkdir(exist_ok=True, parents=True)
+    alternative_routes(ev, directory)
+    sta, _ = find_stations(ev, dmin, dmax, True, channels, directory, all_routes=True)
+    pred = np.interp(sta["dist"], *table)
+    options, usable, selected = {}, {}, {}
+    for i in range(len(pred)):
+        options.setdefault((sta["net"][i], sta["sta"][i]), []).append(i)
+    for choices in options.values():
+        choices.sort(
+            key=lambda i: (
+                ("HHZ", "BHZ").index(sta["cha"][i]),
+                location_rank(sta["loc"][i]),
+                sta["loc"][i],
+                sta["client"][i],
+            )
+        )
+    past = read_index(directory)
+    counts = dict(
+        wanted=len(options), in_cache=0, requested=0, received=0, nodata=0, errors=0
+    )
+    cache = archive_cache()
+    rounds = 0
+    errors = set()
+    # At each pass try the next choice at every station still missing data.
+    for rank in range(max(map(len, options.values()), default=0)):
+        groups = {}
+        for station, choices in options.items():
+            if station in selected or rank >= len(choices):
+                continue
+            i = choices[rank]
+            sid, host = station_id(sta, i), sta["client"][i]
+            arrival = ev["time"] + float(pred[i])
+            t1, t2 = arrival - T_BEFORE_P, arrival + t_end + T_AFTER_END
+            if sid not in usable:
+                usable[sid] = cached_p(
+                    directory,
+                    sid,
+                    arrival - T_GAP_BEFORE,
+                    arrival + t_end + T_GAP_AFTER_END,
+                )
+            if usable[sid]:
+                selected[station] = i
                 counts["in_cache"] += 1
                 continue
-        todo.setdefault(sta["client"][i], []).append(
-            (sta["net"][i], sta["sta"][i], sta["loc"][i], sta["cha"][i], t1, t2)
+            old = past.get((sid, host))
+            if (
+                old
+                and old[2] == "nodata"
+                and UTCDateTime(old[0]) <= t1 + 1
+                and UTCDateTime(old[1]) >= t2 - 1
+            ):
+                continue
+            groups.setdefault(host, []).append(
+                (
+                    station,
+                    i,
+                    (
+                        sta["net"][i],
+                        sta["sta"][i],
+                        sta["loc"][i],
+                        sta["cha"][i],
+                        t1,
+                        t2,
+                    ),
+                )
+            )
+        if groups:
+            rounds += 1
+        for host, rows in groups.items():
+            for j in range(0, len(rows), CHUNK):
+                batch = rows[j : j + CHUNK]
+                results, log = fetch_chunk(
+                    host, [line for _, _, line in batch], directory, cache
+                )
+                with exclusive(directory / "index.lock"):
+                    with (directory / "waveforms/index.txt").open("a") as out:
+                        out.writelines(results)
+                    with (directory / "request_log.txt").open("a") as out:
+                        out.writelines(log)
+                for (station, i, _), line in zip(batch, results, strict=True):
+                    sid, t1, t2, outcome, route = line.split()
+                    past[sid, route] = (t1, t2, outcome)
+                    counts["requested"] += 1
+                    counts[
+                        {"ok": "received", "nodata": "nodata", "error": "errors"}[
+                            outcome
+                        ]
+                    ] += 1
+                    if outcome == "ok":
+                        usable[sid] = True
+                        selected[station] = i
+                    elif outcome == "error":
+                        errors.add(station)
+    lines = ["net\tsta\tloc\tcha\tlat\tlon\tprovider"]
+    for station, i in sorted(selected.items()):
+        lines.append(
+            "\t".join(
+                map(
+                    str,
+                    (
+                        sta["net"][i],
+                        sta["sta"][i],
+                        sta["loc"][i] or "--",
+                        sta["cha"][i],
+                        sta["lat"][i],
+                        sta["lon"][i],
+                        sta["client"][i],
+                    ),
+                )
+            )
         )
-
-    jobs = []
-    for client_name in todo:
-        bulk = todo[client_name]
-        for k in range(0, len(bulk), CHUNK):
-            jobs.append((client_name, bulk[k : k + CHUNK]))
-            counts["requested"] += len(bulk[k : k + CHUNK])
-    if len(jobs) == 0:
-        return counts
-
-    results = (fetch_chunk(host, rows, cache_dir) for host, rows in jobs)
-    with (
-        open(os.path.join(cache_dir, "waveforms", "index.txt"), "a") as f_index,
-        open(os.path.join(cache_dir, "request_log.txt"), "a") as f_log,
-    ):
-        for index_lines, log_lines in results:
-            with exclusive(Path(cache_dir) / "index.lock"):
-                f_index.writelines(index_lines)
-                f_index.flush()
-            f_log.writelines(log_lines)
-            for line in index_lines:
-                if line.split()[3] == "ok":
-                    counts["received"] += 1
-                else:
-                    counts["nodata"] += 1
-            counts["errors"] += len(log_lines) - len(index_lines)
-            f_index.flush()
-            f_log.flush()
-    return counts
+    atomic(directory / "selected_channels.tsv", ("\n".join(lines) + "\n").encode())
+    counts["unresolved_stations"] = len(errors - selected.keys())
+    counts["usable_stations"] = len(selected)
+    return counts, rounds
 
 
 # ----------------------------------------------------------------------
@@ -551,23 +698,19 @@ def read_local(local_dir, cache_dir):
 
 
 def merge_tables(sta_local, sta_fdsn):
-    """Join two station tables; a local station replaces an FDSN station of the same NET.STA."""
-    local_keys = set(
-        [
-            sta_local["net"][i] + "." + sta_local["sta"][i]
-            for i in range(len(sta_local["net"]))
-        ]
-    )
-    keep = np.array(
-        [
-            (sta_fdsn["net"][i] + "." + sta_fdsn["sta"][i]) not in local_keys
-            for i in range(len(sta_fdsn["net"]))
-        ],
-        dtype=bool,
-    )
-    return {
-        key: np.concatenate([sta_local[key], sta_fdsn[key][keep]]) for key in sta_local
-    }
+    """Join the station lists, preferring HHZ and then the primary location."""
+    both = {k: np.concatenate([sta_local[k], sta_fdsn[k]]) for k in sta_local}
+    selected = {}
+    for i in range(len(both["net"])):
+        site = both["net"][i], both["sta"][i]
+        rank = (
+            both["cha"][i] != "HHZ",
+            location_rank(both["loc"][i]),
+            both["client"][i] != "LOCAL",
+        )
+        if site not in selected or rank < selected[site][0]:
+            selected[site] = rank, i
+    return subset(both, [row[1] for row in selected.values()])
 
 
 # ----------------------------------------------------------------------

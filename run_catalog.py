@@ -38,10 +38,21 @@ def event(row):
 
 
 def prepare(job):
-    row, stage = job
+    row, stage, attempt = job
     ev = event(row)
     directory = CACHE / ev["id"]
     directory.mkdir(exist_ok=True, parents=True)
+    finished = directory / "acquisition.tsv"
+    previous = directory / "acquisition-attempt.tsv"
+    if stage == "prepare" and finished.exists() and attempt == 1:
+        fields = dict(
+            line.split("\t", 1) for line in finished.read_text().splitlines()[1:]
+        )
+        if (
+            fields.get("search_version") == "3"
+            and fields.get("coverage") == "search complete"
+        ):
+            return True
     try:
         channels = ("HHZ", "BHZ")
         sta, _ = bp_data.find_stations(ev, 30, 90, True, channels, directory)
@@ -50,30 +61,40 @@ def prepare(job):
             return True
         par = bp_params.event_parameters(ev)
         distance, tt = bp_stack.tt_table(ev["depth"], cache_dir=directory)
-        totals = {"received": 0, "requested": 0, "nodata": 0, "errors": 0}
-        for preferred_channel in channels:
-            sta, _ = bp_data.find_stations(ev, 30, 90, True, channels, directory)
-            sta["tt_p"] = np.interp(sta["dist"], distance, tt)
-            idx = np.flatnonzero(sta["cha"] == preferred_channel)
-            counts = bp_data.get_waveforms(ev, sta, idx, par["t_end"], directory)
-            print(ev["id"], preferred_channel, counts, flush=True)
-            for key in totals:
-                totals[key] += counts[key]
-        waveform_count = len(list((directory / "waveforms").glob("*.mseed")))
+        # Failed providers get a second opportunity after all other events have
+        # had their first attempt. A pending provider is reported separately.
+        with exclusive(directory / "acquisition.lock"):
+            totals, rounds = bp_data.acquire_observations(
+                ev, 30, 90, channels, directory, (distance, tt), par["t_end"]
+            )
+        print(ev["id"], totals, flush=True)
         fields = {
             "utc": datetime.now(timezone.utc).isoformat(),
-            "waveforms_on_disk": waveform_count,
+            "search_version": 3,
+            "attempt": attempt,
+            "waveforms_on_disk": len(list((directory / "waveforms").glob("*.mseed"))),
+            "rounds": rounds,
+            "coverage": "provider failures outstanding"
+            if totals["unresolved_stations"]
+            else "search complete",
             **totals,
         }
-        atomic(
-            directory / "acquisition.tsv",
-            (
-                "field\tvalue\n" + "".join(f"{k}\t{v}\n" for k, v in fields.items())
-            ).encode(),
-        )
-        return True
-    except Exception:
+        status(previous, **fields)
+        if not totals["unresolved_stations"] or attempt == 2:
+            status(finished, **fields)
+        return not totals["unresolved_stations"] or attempt == 2
+    except Exception as err:
         traceback.print_exc()
+        fields = dict(
+            utc=datetime.now(timezone.utc).isoformat(),
+            search_version=3,
+            attempt=attempt,
+            coverage="acquisition failed",
+            reason=str(err).split("\n")[0][:240],
+        )
+        status(previous, **fields)
+        if attempt == 2:
+            status(finished, **fields)
         print("Acquisition incomplete", ev["id"], flush=True)
         return False
 
@@ -101,6 +122,17 @@ def image(job):
     with exclusive(catalog / (case + ".lock")):
         if mode != "snapshot" and not (src / "acquisition.tsv").exists():
             status(report, event=case, state="awaiting acquisition")
+            return False
+        if (
+            mode != "snapshot"
+            and "coverage\tacquisition failed" in (src / "acquisition.tsv").read_text()
+        ):
+            status(
+                report,
+                event=case,
+                state="acquisition failed",
+                reason="Federated inventory or waveform search failed after two attempts",
+            )
             return False
         if mode == "snapshot":
             if not (src / "federated_channels.tsv").exists():
@@ -335,7 +367,13 @@ def main():
                     time.sleep(15)
     else:
         with ProcessPoolExecutor(max_workers=args.workers) as pool:
-            ok = list(pool.map(prepare, [(r, args.stage) for r in rows]))
+            ok = list(pool.map(prepare, [(r, args.stage, 1) for r in rows]))
+            if args.stage == "prepare":
+                retry = [(i, row) for i, row in enumerate(rows) if not ok[i]]
+                for (i, _), complete in zip(
+                    retry, pool.map(prepare, [(row, args.stage, 2) for _, row in retry])
+                ):
+                    ok[i] = complete
     raise SystemExit(0 if all(ok) else 1)
 
 

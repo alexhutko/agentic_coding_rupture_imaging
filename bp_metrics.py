@@ -54,7 +54,7 @@ def peaks(power, tau, glat, glon):
     return pk
 
 
-def isolated_power_peaks(power, response, grid_shape, threshold=0.05):
+def isolated_power_peaks(power, response, grid_shape, threshold=0.05, valid_grid=None):
     """Test the half-power footprint of each candidate against the point source.
 
     Register the point-source half-power contour on the observed maximum.
@@ -73,6 +73,13 @@ def isolated_power_peaks(power, response, grid_shape, threshold=0.05):
     main = arflabel == arflabel[center]
     allowed = binary_dilation(main, structure=connected)
     clip = np.any(np.r_[main[0], main[-1], main[:, 0], main[:, -1]])
+    missing = (
+        (np.asarray(valid_grid).reshape(grid_shape) == 0)
+        if valid_grid is not None
+        else np.zeros(grid_shape, bool)
+    )
+    boundary = binary_dilation(missing, structure=connected)
+    clip = clip or np.any(main & boundary)
     peak = power.max(axis=0)
     eligible = peak >= threshold * peak.max()
     clean = np.zeros(len(peak), bool)
@@ -98,6 +105,8 @@ def isolated_power_peaks(power, response, grid_shape, threshold=0.05):
                 reason = "array response clipped"
             elif np.any(np.r_[mask[0], mask[-1], mask[:, 0], mask[:, -1]]):
                 reason = "half-power contour reaches boundary"
+            elif np.any(mask & boundary):
+                reason = "half-power contour reaches direct-P limit"
             elif ncomp > 1:
                 reason = "separate half-power lobes"
             elif overlap < 0.8:
@@ -371,7 +380,7 @@ def rupture_metrics(pk, ev_lat, ev_lon, n_lat, n_lon, arf):
 
         # 7. Percent unilateral: 100 = one-sided, 0 = symmetric bilateral.
         if m["length"] > 0.0:
-            m["unilateral_pct"] = 100.0 * (m["l_plus"] - m["l_minus"]) / m["length"]
+            m["unilateral_pct"] = 100.0 * abs(m["l_plus"] - m["l_minus"]) / m["length"]
         m["power_frac_plus"] = float(np.sum(w_tr[s_tr > 0]) / np.sum(w_tr))
 
         # 8. Speed on the positive side, from the track points up to the
@@ -414,13 +423,30 @@ def rupture_metrics(pk, ev_lat, ev_lon, n_lat, n_lon, arf):
     m["track_lon"] = [float(v) for v in pk["lon"][track]]
     m["track_dist"] = [float(v) for v in np.hypot(x_tr, y_tr)]
 
-    # 9. Resolved?  If the image is neither longer nor longer-lasting than
-    #    1.5 times the array response, it cannot be told from a point source.
-    m["resolved"] = True
+    # A long wave train alone does not establish spatial migration. Compare
+    # the along-axis extent with the projected half-power width of the ARF.
+    # Record temporal broadening separately. Distinct source times can share
+    # a location or have no unique location at all.
+    m["spatial_resolved"] = False
+    m["temporal_resolved"] = False
     if arf is not None:
-        length = m["length"] if m["length"] == m["length"] else 0.0
-        if length < 1.5 * arf["major_km"] and m["dur25"] < 1.5 * arf["dur25"]:
-            m["resolved"] = False
+        m["temporal_resolved"] = bool(
+            np.isfinite(m["dur25"]) and m["dur25"] >= 1.5 * arf["dur25"]
+        )
+        delta = np.radians(m["axis_az"] - arf["major_az"])
+        width = np.hypot(
+            arf["major_km"] * np.cos(delta), arf["minor_km"] * np.sin(delta)
+        )
+        m["arf_width_along_axis_km"] = float(width)
+        distinct = len(t_tr) >= 2 and (t_tr[-1] - t_tr[0]) >= arf["dur25"]
+        m["spatial_resolved"] = bool(
+            distinct
+            and np.isfinite(width)
+            and width > 0
+            and m["length"] >= 1.5 * width
+            and not arf["clipped"]
+        )
+    m["resolved"] = m["spatial_resolved"]
 
     # 10. Crude magnitude from duration alone (inverse of the duration rule
     #     in bp_params.rupture_duration; rough, half a unit or worse).
@@ -1106,19 +1132,26 @@ def combine_cubes(regional, ev, out_dir, threshold=0.05):
              'COMBINED'), with the cube written to cube_COMBINED.npz
     """
     total = {}
+    coverage = None
     for res in regional:
-        d = np.load(res["npz"])
-        for key in ["lin", "root", "arf_lin", "arf_root"]:
-            total[key] = total.get(key, 0.0) + d[key] / d[key].max()
-    for key in total:
-        total[key] = (total[key] / total[key].max()).astype(np.float32)
-    tau, glat, glon, lat_vec, lon_vec = (
-        d["tau"],
-        d["glat"],
-        d["glon"],
-        d["lat_vec"],
-        d["lon_vec"],
-    )
+        with np.load(res["npz"]) as d:
+            mask = d["direct_p"] if "direct_p" in d else np.ones(len(d["glat"]), bool)
+            coverage = mask.copy() if coverage is None else coverage & mask
+            for key in ("lin", "root", "arf_lin", "arf_root"):
+                field = d[key]
+                peak = field.max()
+                if key not in total:
+                    total[key] = np.zeros_like(field)
+                if peak > 0:
+                    total[key] += field / peak
+            tau, glat, glon, lat_vec, lon_vec = (
+                d[k] for k in ("tau", "glat", "glon", "lat_vec", "lon_vec")
+            )
+    for field in total.values():
+        field[~coverage] = 0.0
+        peak = field.max()
+        if peak > 0:
+            field /= peak
     out = {
         "name": "COMBINED",
         "kind": "combined",
@@ -1139,6 +1172,7 @@ def combine_cubes(regional, ev, out_dir, threshold=0.05):
         glon=glon,
         lat_vec=lat_vec,
         lon_vec=lon_vec,
+        direct_p=coverage,
         **total,
     )
     for key in ["lin", "root"]:
@@ -1147,7 +1181,11 @@ def combine_cubes(regional, ev, out_dir, threshold=0.05):
         )
         pk = peaks(total[key], tau, glat, glon)
         pk["clean"], _ = isolated_power_peaks(
-            total[key], total["arf_" + key], (len(lat_vec), len(lon_vec)), threshold
+            total[key],
+            total["arf_" + key],
+            (len(lat_vec), len(lon_vec)),
+            threshold,
+            coverage,
         )
         pk["threshold"] = threshold
         out["m_" + key] = rupture_metrics(

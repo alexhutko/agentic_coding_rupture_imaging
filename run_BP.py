@@ -602,6 +602,7 @@ def process_array(job):
         par["t_avg"],
     )
     tau = cube["tau"]
+    res["grid_without_direct_p"] = int((~cube["direct_p"]).sum())
 
     # ------------------------------------------------------------------
     # Step 11. Array response: the same stack with a synthetic pulse on
@@ -635,7 +636,7 @@ def process_array(job):
     for key in ["lin", "root"]:
         pk[key] = bp_metrics.peaks(cube[key], tau, glat, glon)
         clean, shape = bp_metrics.isolated_power_peaks(
-            cube[key], arf[key], (n_lat, n_lon), par["peak_fraction"]
+            cube[key], arf[key], (n_lat, n_lon), par["peak_fraction"], cube["direct_p"]
         )
         pk[key]["clean"], pk[key]["threshold"] = clean, par["peak_fraction"]
         with open(
@@ -723,6 +724,7 @@ def process_array(job):
         tau=tau,
         glat=glat,
         glon=glon,
+        direct_p=cube["direct_p"],
         lat_vec=lat_vec,
         lon_vec=lon_vec,
         lin=cube["lin"],
@@ -884,12 +886,12 @@ def main():
     do_global = not (args.nolf or args.fast)
     make_pdf = not args.fast
     print(
-        "  rough rupture duration %.0f s; grid +-%.1f deg at %.2f deg; BP time %.0f to %.0f s; "
+        "  rough rupture duration %.0f s; trial-source interval %.2f km; latitude half-width %.1f deg; BP time %.0f to %.0f s; "
         "frame averaging %.0f s; stations %.0f-%.0f deg"
         % (
             par["t_rup"],
+            par["grid_step"] * bp_stack.KM_PER_DEG,
             par["grid_hw"],
-            par["grid_step"],
             par["t_start"],
             par["t_end"],
             par["t_avg"],
@@ -907,12 +909,21 @@ def main():
     # Step 3. Station search.
     # ==================================================================
     t1 = time.time()
+    if (
+        args.prepared
+        and clients
+        and not (Path(cache_dir) / "federated_channels.tsv").is_file()
+    ):
+        raise FileNotFoundError(
+            "Prepared event is missing its federated channel inventory"
+        )
     sta, messages = bp_data.find_stations(
         ev, par["dmin"], par["dmax"], clients, chans, cache_dir
     )
     for text in messages:
         print("  WARNING: %s" % text)
     n_found_fdsn = len(sta["net"])
+    sta_local = None
     if args.localdir:
         sta_local = bp_data.read_local(args.localdir, cache_dir)
         if sta_local is not None:
@@ -953,26 +964,22 @@ def main():
     t1 = time.time()
     counts = dict(wanted=0, in_cache=0, requested=0, received=0, nodata=0, errors=0)
     n_rounds = 0
-    if not args.prepared:
-        for channel in ("HHZ", "BHZ"):
-            sta, _ = (
-                bp_data.find_stations(
-                    ev, par["dmin"], par["dmax"], clients, chans, cache_dir
-                )
-                if not args.localdir
-                else (sta, [])
-            )
-            sta["tt_p"] = np.interp(sta["dist"], tab_dist, tab_time)
-            got = bp_data.get_waveforms(
-                ev, sta, np.flatnonzero(sta["cha"] == channel), par["t_end"], cache_dir
-            )
-            for key, val in got.items():
-                counts[key] += val
-            n_rounds += 1
-    if not args.localdir:
+    if not args.prepared and clients:
+        counts, n_rounds = bp_data.acquire_observations(
+            ev,
+            par["dmin"],
+            par["dmax"],
+            chans,
+            cache_dir,
+            (tab_dist, tab_time),
+            par["t_end"],
+        )
+    if clients:
         sta, _ = bp_data.find_stations(
             ev, par["dmin"], par["dmax"], clients, chans, cache_dir, available_only=True
         )
+        if sta_local is not None:
+            sta = bp_data.merge_tables(sta_local, sta)
         sta["tt_p"] = np.interp(sta["dist"], tab_dist, tab_time)
     has_data = np.array(
         [
@@ -1138,6 +1145,7 @@ def main():
             "STOP: no array had enough usable stations. See stations_*.txt in %s"
             % out_dir
         )
+    par["migration_axes"] = bp_plots.migration_limits(good)
     regional = [res for res in good if res["kind"] == "regional"]
 
     # Combined image of two or more regional arrays: the sum of the

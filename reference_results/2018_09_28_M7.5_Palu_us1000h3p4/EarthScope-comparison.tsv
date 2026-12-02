@@ -1,0 +1,5 @@
+earthscope_array	array	stations_this_study	stations_earthscope	membership	this_peak_s	earthscope_peak_s	separation_of_strongest_peaks_km	curve_cc	earthscope_minus_catalog_origin_s
+EU	AS_az325	86	≥ 15	EarthScope omits station IDs. Overlapping symbols may conceal stations.	17.0	14.75	22.8596	0.7181	-2.25
+NA	AK_az050	23	unreported	EarthScope omits station IDs. Overlapping symbols may conceal stations.	9.0	15.75	12.8793	0.7277	-2.25
+AU	AU_az150	27	≥ 11	EarthScope omits station IDs. Overlapping symbols may conceal stations.	22.0	6.75	57.0238	0.7185	-2.25
+GSN	GLOBAL_LF	12	≥ 52	EarthScope omits station IDs. Overlapping symbols may conceal stations.	18.0	15.75	23.3675	0.78	-2.25

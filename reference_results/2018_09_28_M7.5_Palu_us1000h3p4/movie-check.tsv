@@ -1,0 +1,5 @@
+movie	frames	fps	width_px	height_px	first_last_mean_abs_8bit	middle_first_mean_abs_8bit
+Palu_anim_AK_az050.mp4	183	6/1	880	660	0.568	30.855
+Palu_anim_AS_az325.mp4	183	6/1	880	660	0.288	7.472
+Palu_anim_AU_az150.mp4	183	6/1	880	660	0.466	27.828
+Palu_anim_GLOBAL_LF.mp4	183	6/1	880	660	0.428	21.654

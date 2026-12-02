@@ -1,0 +1,10 @@
+Palu, Indonesia. Figure 4. Data (left) and array response function (right) for the event of
+2018-09-28T10:02:45, array AK_az050, Nth-root stack, with identical map extent, color scale and
+processing. The array response is obtained by replacing every seismogram by a triangle of 3.5 s base
+width at the predicted P time (a point source at the hypocenter at the origin time), filtered and
+stacked like the data. Top: beam power summed over time. Middle: six snapshots between the first and
+last time the peak power exceeds 10% of its maximum (dotted lines in the bottom panels); each
+snapshot is scaled to its own maximum, given in the title as a percentage of the largest value of
+the sequence. Bottom: largest beam power on the grid against time. Features of the data image that
+are no larger and no longer-lasting than the array response carry no information about the rupture.
+Alaska (azimuth 50°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

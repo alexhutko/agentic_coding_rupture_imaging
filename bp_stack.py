@@ -169,24 +169,22 @@ def make_grid(ev_lat, ev_lon, half_width, step, bounds_km=None):
 # Travel times
 # ----------------------------------------------------------------------
 def tt_table(depth, model_name="iasp91", cache_dir=None):
-    """
-    Table of first-arriving P travel time against distance for one source
-    depth, from 12 to 100 deg every 0.25 deg (about 350 TauP calls, about
-    15 s, done once per event).  Later look-ups are linear interpolation.
+    """Tabulate direct P at the hypocentral depth, every 0.25°.
 
-    Inputs:  depth (km), model_name (a TauP model, e.g. iasp91 or ak135)
-             cache_dir  optional directory; the table is saved there as a
-                        two-column text file and read back the next time
-    Outputs: tab_dist[n] (deg), tab_time[n] (s)
-
-    The earliest of the phases p, P and Pdiff is taken.  Between 12 and
-    about 28 deg the first arrival jumps between triplication branches;
-    stations are chosen so that no grid point is that close (bp_params).
+    Stations span 30°–90° from the epicenter. The wider distance interval
+    covers paths from trial sources away from the hypocenter. Where the
+    model predicts no direct P, leave the travel time undefined. The array
+    has no image at a trial source without direct P to every station.
     """
     import os
+    from io import StringIO
+    from pathlib import Path
+    from operations.federated import atomic
 
     if cache_dir is not None:
-        fname = os.path.join(cache_dir, "tt_P_%s_depth%.2fkm.txt" % (model_name, depth))
+        fname = os.path.join(
+            cache_dir, "tt_direct_P_%s_depth%.4fkm.txt" % (model_name, depth)
+        )
         if os.path.exists(fname):
             table = np.loadtxt(fname)
             return table[:, 0], table[:, 1]
@@ -199,18 +197,20 @@ def tt_table(depth, model_name="iasp91", cache_dir=None):
         arrivals = model.get_travel_times(
             source_depth_in_km=depth,
             distance_in_degree=tab_dist[j],
-            phase_list=["p", "P", "Pdiff"],
+            phase_list=["P"],
         )
-        tab_time[j] = min([a.time for a in arrivals])
+        tab_time[j] = min((a.time for a in arrivals), default=np.nan)
     if cache_dir is not None:
         os.makedirs(cache_dir, exist_ok=True)
+        output = StringIO()
         np.savetxt(
-            fname,
+            output,
             np.column_stack([tab_dist, tab_time]),
-            fmt="%.2f %.4f",
+            fmt=["%.2f", "%.17g"],
             header="distance(deg) first P time(s); model %s, depth %.2f km"
             % (model_name, depth),
         )
+        atomic(Path(fname), output.getvalue().encode())
     return tab_dist, tab_time
 
 
@@ -236,7 +236,9 @@ def time_shifts(glat, glon, sta_lat, sta_lon, ev_lat, ev_lon, tab_dist, tab_time
             glat[block, None], glon[block, None], sta_lat[None, :], sta_lon[None, :]
         )
         near, far = min(near, float(dist.min())), max(far, float(dist.max()))
-        delays[block] = np.interp(dist, tab_dist, tab_time) - tt_hypo
+        delays[block] = (
+            np.interp(dist, tab_dist, tab_time, left=np.nan, right=np.nan) - tt_hypo
+        )
     return delays, near, far
 
 
@@ -484,8 +486,19 @@ def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg):
         p_avg = p
     n_out = int(round((t_end - t_start) / dt_out)) + 1
     tau_out = t_start + dt_out * np.arange(n_out)
-    k = np.rint((tau_out - tau[0]) / dt_beam).astype(int)
-    return tau_out, p_avg[:, k], p[:, k]
+    # At 25 samples/s an 0.08 s beam interval spans two original samples.
+    # A 1 s output interval spans 12.5 beam samples. Interpolate the smooth
+    # power to the labelled source time so the result is independent of
+    # whether the calculation began at -30 s or at 0 s.
+    sample = (tau_out - tau[0]) / dt_beam
+    left = np.clip(np.floor(sample).astype(int), 0, len(tau) - 1)
+    right = np.minimum(left + 1, len(tau) - 1)
+    frac = (sample - left).astype(np.float32)
+
+    def at_source_times(field):
+        return field[:, left] + frac * (field[:, right] - field[:, left])
+
+    return tau_out, at_source_times(p_avg), at_source_times(p)
 
 
 def stack(
@@ -523,10 +536,19 @@ def stack(
     if save_unsmoothed:
         for key in ("lin_raw", "root_raw"):
             out[key] = np.empty((len(dT), n_out), np.float32)
+    # A point outside the direct-P branch for any station cannot be compared
+    # with the same array. Keep a coverage mask and zero power there.
+    valid = np.isfinite(dT).all(axis=1)
+    out["direct_p"] = valid
     for first in range(0, len(dT), 256):
         block = slice(first, first + 256)
-        beams = stack_beams(tr, t0, dt, dT[block], shift, weight, tau, nroot)
+        delays = dT[block]
+        if not valid[block].all():
+            delays = delays.copy()
+            delays[~valid[block]] = 0
+        beams = stack_beams(tr, t0, dt, delays, shift, weight, tau, nroot)
         for key, beam in zip(("lin", "root"), beams):
+            beam[~valid[block]] = 0
             out["tau"], out[key][block], raw = beam_power(
                 beam, tau, t_start, t_end, dt_out, t_win, t_avg
             )
