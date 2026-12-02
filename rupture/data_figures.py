@@ -118,7 +118,8 @@ def short_period(event, method, data, image, dest):
     # Keep a separately rendered raster row for every receiver, including dense arrays.
     section_height = max(3.2, len(ix) / 100)
     fig = plt.figure(figsize=(11, section_height + 4.2), layout="constrained")
-    grid = fig.add_gridspec(2, 2, height_ratios=(section_height, 3.2 / 1.2))
+    grid = fig.add_gridspec(2, 3, width_ratios=(1, 1, .035),
+                            height_ratios=(section_height, 3.2 / 1.2))
     ticks = np.unique(np.linspace(0, len(ix)-1, min(7,len(ix))).round().astype(int))
     tick_labels = [f"{ids[order[k]]}  {dist[order[k]]:.1f}°" for k in ticks]
     top = [fig.add_subplot(grid[0, k]) for k in (0, 1)]
@@ -128,18 +129,29 @@ def short_period(event, method, data, image, dest):
         ax.axvline(0, color="0.25", lw=.65)
         ax.set(title=heading, xlabel="Time relative to predicted P (s)")
         ax.set_yticks(ticks, tick_labels if ax is top[0] else [], fontsize=7)
-    fig.colorbar(img, ax=top, shrink=.8, label="Onset-normalized amplitude")
-    ax = fig.add_subplot(grid[1, :])
-    for row, k in enumerate(ticks):
-        peak = np.nanmax(np.abs(np.stack((raw[k], aligned[k]))))
-        scale = .43 / max(peak, 1.e-12)
-        ax.plot(t, row+scale*raw[k], color=".48", lw=.7)
-        ax.plot(t, row+scale*aligned[k], color="#006a75", lw=.7, alpha=.88)
-    ax.set_yticks(np.arange(len(ticks)), tick_labels, fontsize=7)
-    ax.set(xlim=(t[0],t[-1]), ylim=(len(ticks)-.45,-.55), xlabel="Time relative to predicted P (s)",
-           title="Individual traces in gray before alignment and teal after alignment")
-    ax.axvline(0,color=".35",lw=.6)
-    fig.suptitle(f"{title(event,method)}\n0.5–1.5 Hz observed P waveforms from {len(ix)} stations · Gray cells mark gaps",fontsize=13)
+    fig.colorbar(img, cax=fig.add_subplot(grid[0, 2]), label="Trace amplitude / P-window RMS")
+
+    onset_limits = (-5., 30.)
+    first, last = (np.argmin(np.abs(t - bound)) for bound in onset_limits)
+    onset = slice(first, last + 1)
+    pairs = np.stack((raw[ticks, onset], aligned[ticks, onset]))
+    # One gain per station across both panels. Preserve gaps in the plotted samples.
+    peaks = np.max(np.abs(pairs), axis=(0, 2), where=np.isfinite(pairs), initial=0.)
+    gains = .43 / np.maximum(peaks, 1.e-12)
+    before = fig.add_subplot(grid[1, 0])
+    after = fig.add_subplot(grid[1, 1], sharex=before, sharey=before)
+    for ax, traces, heading in zip((before, after), pairs, ("P onset before alignment", "P onset after alignment")):
+        ax.axvline(0, color=".5", ls="--", lw=.7, zorder=0)
+        for row, trace in enumerate(traces):
+            ax.plot(t[onset], row - gains[row] * trace, color="#25313a", lw=.7)
+        ax.set(title=heading, xlabel="Time relative to predicted P (s)")
+    before.set(xlim=onset_limits, ylim=(len(ticks)-.5, -.5), xticks=np.arange(-5, 31, 5))
+    before.set_yticks(np.arange(len(ticks)), tick_labels, fontsize=8)
+    after.tick_params(axis="y", left=False, labelleft=False)
+    subtitle = f"0.5–1.5 Hz observed P waveforms · N stations = {len(ix)}"
+    if np.isnan(raw).any() or np.isnan(aligned).any():
+        subtitle += " · Gray cells mark gaps"
+    fig.suptitle(f"{title(event,method)}\n{subtitle}", fontsize=13)
     write(fig, dest / "waveforms.png")
 
 

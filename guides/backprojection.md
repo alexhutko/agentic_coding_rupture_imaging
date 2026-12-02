@@ -51,7 +51,9 @@ The station map and record section show the 61 Australian-array P records. Look 
 
 ![Palu station locations and epicenter for backprojection](figures/backprojection-palu-stations.png)
 
-![Observed Palu waveforms for backprojection](figures/backprojection-palu-waveforms.png)
+The upper panels show all 61 records. The lower panels show the same seven stations, sampled across epicentral distance, from −5 to +30 s relative to predicted P. Read across each row to see the timing change from MCCC. Each station uses the same amplitude scale in both panels.
+
+![Palu P waveforms before and after alignment, with side-by-side onset detail from −5 to +30 seconds](figures/backprojection-palu-waveforms.png)
 
 ## Per-event planning estimates
 
