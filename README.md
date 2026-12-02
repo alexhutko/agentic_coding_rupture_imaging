@@ -4,6 +4,8 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 
 <!-- live -->
 
+## Status
+
 ```text
 RUPTURE IMAGING   2026-12-02 18:00:00 UTC
 AI dollars, estimated  $177.50 cumulative | cap $1000
@@ -40,6 +42,12 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 ```
+
+## Usage/resource caps
+
+AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
+
+**[USAGE_CAP.txt](USAGE_CAP.txt)** sets the limits for all project jobs combined. CPU and RAM allocations account for other users and leave at least 20% of the host free. The monitor reads edits every minute. [Formatted limits](USAGE_CAP.md) · [PDF](pdfs/USAGE_CAP.pdf)
 
 <!-- /live -->
 

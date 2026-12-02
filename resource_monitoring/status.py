@@ -248,6 +248,27 @@ def publish():
         push(head)
 
 
+def landing_status(summary, limits):
+    """Format the two sections at the top of the GitHub project page."""
+    labels = {"AI_USD": "AI budget", "CPUS": "CPUs", "RAM_GB": "RAM", "DISK_GB": "Project disk",
+              "AI_HOURS": "AI hours", "CPU_HOURS": "CPU hours"}
+    values = []
+    for key in dict.fromkeys([*labels, *sorted(limits)]):
+        if key in limits:
+            value = f"{limits[key]:,g}"
+            if key == "AI_USD":
+                value = "$" + value
+            elif key.endswith("_GB"):
+                value += " GB"
+            values.append(f"{labels.get(key, key)} **{value}**")
+    amounts = " · ".join(values) or "See the editable limits file for the current settings."
+    return ("## Status\n\n```text\n" + summary.rstrip() + "\n```\n\n"
+            "## Usage/resource caps\n\n" + amounts + "\n\n"
+            "**[USAGE_CAP.txt](USAGE_CAP.txt)** sets the limits for all project jobs combined. "
+            "CPU and RAM allocations account for other users and leave at least 20% of the host free. "
+            "The monitor reads edits every minute. [Formatted limits](USAGE_CAP.md) · [PDF](pdfs/USAGE_CAP.pdf)")
+
+
 def refresh():
     now = time.time()
     info = json.loads(STATUS.read_text())
@@ -384,7 +405,7 @@ def refresh():
     if not marker or not end:
         raise ValueError("Missing README status markers")
     write(
-        p, before + marker + "\n\n```text\n" + simple + "```\n\n" + end + after, 0o644
+        p, before + marker + "\n\n" + landing_status(simple, limits) + "\n\n" + end + after, 0o644
     )
     print_docs((*LIVE, "USAGE_CAP.txt"))
     store(
