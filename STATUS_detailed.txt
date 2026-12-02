@@ -1,13 +1,13 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 09:00:00 UTC
-AI dollars, estimated  $122.71 cumulative | cap $1000
-AI time, estimated     max/standard 1.58 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.3488 core-h | peak 47.3 busy CPUs | cap 50
+RUPTURE IMAGING   2026-12-02 09:10:00 UTC
+AI dollars, estimated  $125.41 cumulative | cap $1000
+AI time, estimated     max/standard 1.74 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.6987 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           2.09 GB | cap 500 GB
-AI estimate through    2026-12-02 09:00:00 UTC | unpriced or missing 0
-Active reference jobs  1 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           3.68 GB | cap 500 GB
+AI estimate through    2026-12-02 09:09:33 UTC | unpriced or missing 0
+Active reference jobs  4 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
@@ -20,14 +20,14 @@ Forecast               Kaikōura fixed-input run: 86 s end to end on a six-CPU r
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-02 09:00:00 UTC
-AI dollars, estimated  $122.71 cumulative | cap $1000
-AI time, estimated     max/standard 1.58 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.3488 core-h | peak 47.3 busy CPUs | cap 50
+RUPTURE IMAGING   2026-12-02 09:10:00 UTC
+AI dollars, estimated  $125.41 cumulative | cap $1000
+AI time, estimated     max/standard 1.74 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.6987 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           2.09 GB | cap 500 GB
-AI estimate through    2026-12-02 09:00:00 UTC | unpriced or missing 0
-Active reference jobs  1 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           3.68 GB | cap 500 GB
+AI estimate through    2026-12-02 09:09:33 UTC | unpriced or missing 0
+Active reference jobs  4 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
@@ -44,14 +44,14 @@ southern South America. The event-wide runs cast a new federated network-wide se
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-02 09:00:00 UTC
-AI dollars, estimated  $122.71 cumulative | cap $1000
-AI time, estimated     max/standard 1.58 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.3488 core-h | peak 47.3 busy CPUs | cap 50
+RUPTURE IMAGING   2026-12-02 09:10:00 UTC
+AI dollars, estimated  $125.41 cumulative | cap $1000
+AI time, estimated     max/standard 1.74 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.6987 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           2.09 GB | cap 500 GB
-AI estimate through    2026-12-02 09:00:00 UTC | unpriced or missing 0
-Active reference jobs  1 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           3.68 GB | cap 500 GB
+AI estimate through    2026-12-02 09:09:33 UTC | unpriced or missing 0
+Active reference jobs  4 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
@@ -77,14 +77,14 @@ separate counts.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-02 09:00:00 UTC
-AI dollars, estimated  $122.71 cumulative | cap $1000
-AI time, estimated     max/standard 1.58 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.3488 core-h | peak 47.3 busy CPUs | cap 50
+RUPTURE IMAGING   2026-12-02 09:10:00 UTC
+AI dollars, estimated  $125.41 cumulative | cap $1000
+AI time, estimated     max/standard 1.74 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.6987 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           2.09 GB | cap 500 GB
-AI estimate through    2026-12-02 09:00:00 UTC | unpriced or missing 0
-Active reference jobs  1 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           3.68 GB | cap 500 GB
+AI estimate through    2026-12-02 09:09:33 UTC | unpriced or missing 0
+Active reference jobs  4 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
