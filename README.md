@@ -5,7 +5,7 @@ The goal is to image where and when large earthquakes radiate seismic waves and 
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 05:00:00 UTC
+RUPTURE IMAGING   2026-12-02 05:10:00 UTC
 AI dollars, estimated  $97.34 cumulative | cap $1000
 AI time, estimated     max/standard 0.55 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
 Local CPU              5.1874 core-h | peak 12.5 busy CPUs | cap 80
