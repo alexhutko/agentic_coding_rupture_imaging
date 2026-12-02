@@ -1,17 +1,17 @@
-RUPTURE IMAGING   2026-12-02 08:50:00 UTC
-AI dollars, estimated  $118.60 cumulative | cap $1000
-AI time, estimated     max/standard 1.41 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.2491 core-h | peak 47.3 busy CPUs | cap 50
+RUPTURE IMAGING   2026-12-02 08:59:46 UTC
+AI dollars, estimated  $122.52 cumulative | cap $1000
+AI time, estimated     max/standard 1.57 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.3488 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           1.78 GB | cap 500 GB
-AI estimate through    2026-12-02 08:49:48 UTC | unpriced or missing 0
+Project disk           2.09 GB | cap 500 GB
+AI estimate through    2026-12-02 08:59:42 UTC | unpriced or missing 0
 Active reference jobs  1 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
 Current constraint     Reference validation is in progress. The catalog follows the reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
-Replacing the backprojection implementation and testing station alignment
-The investigator withdrew the previous images. No result from the replacement has yet passed review.
-Next milestone         Check Kaikōura P alignment, compare reference earthquakes with EarthScope, then image the full catalog and proceed to MUSIC.
-Forecast               New end-to-end runtime and disk estimates await measurements.
+Checking reference earthquakes; federated data acquisition is active.
+Kaikōura fixed-input check: 48/53 original stations passed; 25 versus 50 Hz changed pair lags by at most 0.00020 s.
+Next milestone         Complete event-wide reference comparisons and then image the rest of the frozen catalog.
+Forecast               Kaikōura fixed-input run: 86 s end to end on a six-CPU reservation. It used a single array of 48 stations and cached observations. Large-event costs are being measured.
