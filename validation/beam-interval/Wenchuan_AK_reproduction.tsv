@@ -1,0 +1,5 @@
+region	stations	grid_points	times	field	max_abs_error_over_peak
+AK	102	65	181	lin	0.0
+AK	102	65	181	root	0.0
+AK	102	65	181	arf_lin	0.0
+AK	102	65	181	arf_root	0.0
