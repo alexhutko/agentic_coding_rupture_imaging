@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 15:57:51 UTC
-AI dollars, estimated  $167.93 cumulative | cap $1000
-AI time, estimated     max/standard 3.86 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              67.0178 core-h | now 2.0 busy | peak 47.3 | cap 50
-CPU allocation         11 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 16:00:00 UTC
+AI dollars, estimated  $168.71 cumulative | cap $1000
+AI time, estimated     max/standard 3.89 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              67.0618 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         10 reserved | 50.0 available to project incl. reservations
 Local memory peak      78.18 GB | cap 500 GB
-Project disk           88.18 GB | cap 500 GB
-AI estimate through    2026-12-02 15:57:49 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           88.23 GB | cap 500 GB
+AI estimate through    2026-12-02 15:59:38 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -26,7 +26,7 @@ Backprojection         10/11 reference images complete | 0/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            87 federated inventories | 13 event requests finished
+Acquisition            88 federated inventories | 13 event requests finished
 Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     The shared queue starts the 50 Hz series after the last original
                        reference calculation. Each subsequent event starts when its
@@ -49,15 +49,15 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-02 15:57:51 UTC
-AI dollars, estimated  $167.93 cumulative | cap $1000
-AI time, estimated     max/standard 3.86 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              67.0178 core-h | now 2.0 busy | peak 47.3 | cap 50
-CPU allocation         11 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 16:00:00 UTC
+AI dollars, estimated  $168.71 cumulative | cap $1000
+AI time, estimated     max/standard 3.89 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              67.0618 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         10 reserved | 50.0 available to project incl. reservations
 Local memory peak      78.18 GB | cap 500 GB
-Project disk           88.18 GB | cap 500 GB
-AI estimate through    2026-12-02 15:57:49 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           88.23 GB | cap 500 GB
+AI estimate through    2026-12-02 15:59:38 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -70,7 +70,7 @@ Backprojection         10/11 reference images complete | 0/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            87 federated inventories | 13 event requests finished
+Acquisition            88 federated inventories | 13 event requests finished
 Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     The shared queue starts the 50 Hz series after the last original
                        reference calculation. Each subsequent event starts when its
@@ -110,15 +110,15 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-02 15:57:51 UTC
-AI dollars, estimated  $167.93 cumulative | cap $1000
-AI time, estimated     max/standard 3.86 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              67.0178 core-h | now 2.0 busy | peak 47.3 | cap 50
-CPU allocation         11 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 16:00:00 UTC
+AI dollars, estimated  $168.71 cumulative | cap $1000
+AI time, estimated     max/standard 3.89 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              67.0618 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         10 reserved | 50.0 available to project incl. reservations
 Local memory peak      78.18 GB | cap 500 GB
-Project disk           88.18 GB | cap 500 GB
-AI estimate through    2026-12-02 15:57:49 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           88.23 GB | cap 500 GB
+AI estimate through    2026-12-02 15:59:38 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -131,7 +131,7 @@ Backprojection         10/11 reference images complete | 0/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            87 federated inventories | 13 event requests finished
+Acquisition            88 federated inventories | 13 event requests finished
 Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     The shared queue starts the 50 Hz series after the last original
                        reference calculation. Each subsequent event starts when its
@@ -197,15 +197,15 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-02 15:57:51 UTC
-AI dollars, estimated  $167.93 cumulative | cap $1000
-AI time, estimated     max/standard 3.86 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              67.0178 core-h | now 2.0 busy | peak 47.3 | cap 50
-CPU allocation         11 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 16:00:00 UTC
+AI dollars, estimated  $168.71 cumulative | cap $1000
+AI time, estimated     max/standard 3.89 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              67.0618 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         10 reserved | 50.0 available to project incl. reservations
 Local memory peak      78.18 GB | cap 500 GB
-Project disk           88.18 GB | cap 500 GB
-AI estimate through    2026-12-02 15:57:49 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           88.23 GB | cap 500 GB
+AI estimate through    2026-12-02 15:59:38 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -218,7 +218,7 @@ Backprojection         10/11 reference images complete | 0/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            87 federated inventories | 13 event requests finished
+Acquisition            88 federated inventories | 13 event requests finished
 Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     The shared queue starts the 50 Hz series after the last original
                        reference calculation. Each subsequent event starts when its
