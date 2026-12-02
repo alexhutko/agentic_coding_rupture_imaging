@@ -8,6 +8,8 @@ At 0.26 s, 49 of the 54 peak locations were within 3 km of their 0.08 s position
 
 **Figure 1.** M7.9 Wenchuan, China. Top panels show the maximum 0.25–1 Hz second-root beam power on the full source grid at each second, divided by the strongest 0.08 s value for the same station set. Numbers at the open circles mark the control pulse times. Middle panels give the largest matched peak displacement at each station count. Dashed horizontal lines mark 3 km. Bottom panels show peak locations projected along N45°E at the 14 seconds shared by all seven station sets at both beam intervals. Open symbols show 0.08 s and filled symbols 0.26 s. Lines give the 0.26 s fits through the origin. [Vector figure](Wenchuan_beam_interval.pdf)
 
+A second experiment holds the 0.26 s beam interval fixed and changes the support of the two Hann averages for 100 and 25 stations in Europe and Alaska. [Hann taper results and movies](../hann-trimming/README.md)
+
 ## Experiment
 
 The test varies the time between evaluations of the 0.25–1 Hz beam for the 12 May 2008 M7.9 Wenchuan earthquake. Seismograms retain their 50 Hz sampling. Every run uses the catalog's 317 × 317 source grid at 2 km spacing and reports an image at each integer second from −30 through +150 s. Each station keeps its measured MCCC correction. We form both the linear and signed second-root stacks and their weighted point-source responses.

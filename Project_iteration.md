@@ -2,6 +2,10 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 2, 2026 UTC · retaining the Hann taper tails
+
+The investigator asked whether the low-weight tails of the 5 s and 10 s Hann averages justified their cost, using only 100 and 25 stations in Europe and Alaska. The four Wenchuan arrays were imaged at 10%, 20%, 30% and 50% cutoff, changing each window separately and both together. Cutting both at 10% preserved the 31 signed second-root peak times and grid locations. At 20% one peak shifted 4.45 km on the catalog grid. All four joint cutoffs preserved the common-track speed within 0.014 km/s. The 20% cutoff saved an estimated 3.4 s of a 749 s event. The catalog retains the full tapers. [Peak shifts, faint power, timings and movies](validation/hann-trimming/README.md)
+
 ## December 2, 2026 UTC · beam sampling and time averaging
 
 The investigator selected 0.26 s for the 1 Hz regional high corner and requested that the interval scale with the high corner of each array’s filter. This gives 1.04 s for the 0.25 Hz global high corner. Wenchuan’s strongest global signed second-root peak retained its time and position on the 49-station array. A weaker pulse moved one second and 4.0 km. For each array the event summary records the interval between beams, the window used to estimate power, and the subsequent smoothing window. Maps are written every second. [Measurements and peak tables](validation/beam-interval/README.md)
