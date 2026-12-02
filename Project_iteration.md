@@ -2,6 +2,12 @@
 
 The investigator withdrew the previous implementation on December 1, 2026. The observations below document that iteration. The current restart uses the pinned EarthScope program. [Current reference guide](guides/backprojection.md)
 
+## Clean restart and first verification
+
+The investigator directed a complete code restart with xhigh as the minimum reasoning effort. The earlier implementations, launchers and operating scripts were removed from the active branch. Original inputs and review history were preserved. The new baseline executes EarthScope’s pinned Python program using raw waveform data and station responses. The first fixed-input Palu test reproduced all 181 coarse-grid data peaks, their locations, times and median powers byte-for-byte across the plotting changes. Its accepted receiver file also matched exactly. Its grid was too coarse to qualify the science.
+
+For the full Palu Australian run, compare the archived and fresh peak-power curves over all common source times. Inspect the early burst (0–18 s) and the later burst (20–40 s) separately, including timing, relative strength and location. These windows were recorded from the published array product before examining the full-resolution rerun. Compare same-time location differences to the measured point-source width in the relevant direction. The independent Palu literature uses a different passband and empirical slowness calibration. Rupture speed requires independent evidence. [Investigator’s reference run](guides/backprojection.md) · [Palu archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2018/es-dp-bp_eseid-10953070/) · [Bao et al.](https://www.nature.com/articles/s41561-018-0297-z)
+
 ## December 1, 2026 · Why backprojection came back for review
 
 The investigator stopped the catalog work after inspecting the 2011 Tohoku, Japan figures. The figures made it hard to tell which stations contributed, whether the first P arrivals aligned, what the colors measured, and how well the array could locate a source. The request was for professor-level scientific judgment. Producing a file for every event had been counted as progress before anyone had established whether the files supported the conclusions. The instruction on resuming was to reassess backprojection (BP) first and defer other methods until BP is credible. The following points paraphrase the investigator’s review.

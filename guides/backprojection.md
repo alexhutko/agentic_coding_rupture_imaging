@@ -8,21 +8,31 @@ The 2018 Palu Australian product has an archived origin of 10:02:43 UTC on Septe
 
 ## Running the reference
 
-Use a separate upstream checkout and the dependencies in pyproject.toml. The reference machine has ObsPy, SciPy, Matplotlib, Basemap with high-resolution map data, and FFmpeg. Create a new output directory name on each run. The program refuses to overwrite existing results. The example below starts in the project checkout and uses an already staged copy of the public archive metadata.
+Install FFmpeg and the Python dependencies from the repository. Use a new output directory for each run. On the shared project host, this command stages the upstream source at the pinned revision, downloads the official reference, and runs both the square-root and the linear stack on the same observed records. Each run includes the native point-source calculation and both movies. One CPU does the grid scan. The other reserved CPUs are available to the video encoder.
 
 ```sh
-git clone https://github.com/iris-edu/backprojection.git ../data/upstream/earthscope-backprojection
-git -C ../data/upstream/earthscope-backprojection checkout --detach f435643bb1be3387d273dae7b6e7ba22bca16eb2
-python3 operations/resources.py --cpus 4 --ram-gb 12 -- \
-  python -m rupture_imaging.earthscope \
-  --upstream ../data/upstream/earthscope-backprojection \
-  --cache ../data/restart/fdsn \
-  --event-metadata ../data/sources/earthscope-bp-products/palu/meta_data.json \
-  --array AU --root 2 --grid-factor 1 --movies \
-  --output ../results/restart/palu-au-earthscope
+python3 operations/resources.py --cpus 3 --ram-gb 9 -- \
+  python -m rupture_imaging palu --output ../results/restart/palu-au-paired
 ```
 
-The role of rupture_imaging is to supply raw data and save provenance. The upstream main script controls the scientific calculation. The settings changed from the public defaults include searches for BHZ and HHZ, the 30°–90° direct-P interval, and local output paths. An adapter removes a duplicate Matplotlib line-width keyword affecting marker outlines. The software records the unmodified upstream commit. Use `--replay PATH/manifest.json` with the original response cache for a same-input run. Use `--root 1` for the linear-stack comparison. EarthScope’s `--movies` mode computes the synthetic response as well as the movies. A grid factor above one is a coarse diagnostic.
+The scientific Python environment must have this package and its dependencies. The resource guard in the example uses the existing project ledger and the shared host’s systemd account. On another managed host, run the inner Python command in the scheduler allocation. The lower-level entry point `python -m rupture_imaging.earthscope --help` exposes output paths, the archive metadata, array, root and grid factor. Give it `--replay RUN/manifest.json` to use the recorded input bytes and HTTP outcomes offline. Keep the referenced cache with the manifest. A grid factor of one uses the native grid. Larger factors provide coarse developer checks.
+
+### What the solver calculates
+
+1. The archive supplies the event origin time, epicenter and depth. The driver discovers public BHZ and HHZ channel epochs through EarthScope FedCatalog and obtains EIDA fallback routes. The upstream virtual network selects stations by source azimuth for a regional array. The direct-P search spans 30°–90°. For the reference, EarthScope thins dense patches before the waveform request, then applies waveform QC, additional thinning, MCCC and neighbor-based weights. Production station selection requires a separate QC-first experiment.
+2. At station *i*, let *T₀* be the predicted P travel time from the epicenter and *dᵢ* the empirical MCCC delay. The software centers the observed trace on origin + *T₀* + *dᵢ*. A positive 0.5 s correction moves a feature originally at +0.5 s relative to predicted P to 0 s on the aligned clock. Absolute amplitudes are removed during trace preprocessing. The waveform display uses a common per-station scale for its two panels.
+3. For each trial point, EarthScope predicts a new travel time *T*. At source time *t* the station contributes the aligned sample at *t + T − T₀*. For example, if a candidate has a 2 s longer travel time to a station, its 10 s emission is sampled at 12 s on that station’s aligned clock. The native code shifts and trims in sample space and resamples the window. The grid scan loops over trial locations and receivers.
+4. The upstream implementation weights the trace, takes its signed square root, sums across stations and squares the sum. It then applies two centered Hann averages and squares the smoothed beam to produce the tabulated power. The linear control uses root one with the same records, delays and weights. The peaks in each observed series are scaled by that series’ largest post-origin peak for comparisons. Thus a value of 0.3 means 30% of that run’s peak beam power. It has no absolute radiated-energy interpretation. [Upstream stack, timing and synthetics](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/lib/back_projection_lib.py) · [Upstream averaging, squaring and output](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/src/back_projection_r2.py)
+
+### Palu receiver and waveform evidence
+
+The Australian virtual network is a source-azimuth sector. Its 36 accepted receiver identifiers include Australia, New Zealand and Antarctica. There are 27 BHZ and nine HHZ channels at 30.49°–81.40°. AU.CTA and IU.CTAO are nearly colocated, so 36 identifiers represent fewer independent spatial samples. The native weight is 1 for 24 stations, ½ for ten and ⅓ for two. A manifest records successful and empty bulk replies. The accepted station table gives each channel, location, source azimuth, theoretical P travel time, MCCC delay and weight. [Receiver table](../validation/palu-au/accepted-stations.csv)
+
+![Palu epicenter and accepted stations for the Australian array](figures/palu-au-stations.png)
+
+The two panels below show the actual 0.25–1.0 Hz waveforms before and after EarthScope’s MCCC timing correction. Each row uses the same scale in the two panels. The red line marks zero on the corresponding time axis. The chosen correlation window was 30 s, and corrections ranged from −1.60 to +2.35 s. Inspect individual channels and coherent later arrivals as well as the onset before interpreting a beam.
+
+![Palu before and after MCCC, minus five through plus thirty seconds](figures/palu-au-waveforms.png)
 
 ## Scientific acceptance
 

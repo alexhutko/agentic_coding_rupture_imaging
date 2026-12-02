@@ -6,8 +6,9 @@ program performs response removal, P alignment, station selection, beamforming,
 temporal averaging, peak picking and plotting. Only data access is supplied
 locally, so every input can be audited and the run repeated without the network.
 """
+
 import argparse
-from contextlib import redirect_stdout
+from contextlib import ExitStack, redirect_stdout
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -19,93 +20,234 @@ import time
 from unittest.mock import patch
 
 from .fdsn import Cache, Federation, atomic
+from .observations import save_receivers
+from .products import save_power, validate_products, validate_table
 
 REVISION = "f435643bb1be3387d273dae7b6e7ba22bca16eb2"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--upstream",required=True,type=Path)
-    parser.add_argument("--cache",required=True,type=Path)
-    parser.add_argument("--output",required=True,type=Path,help="a new directory for this run")
-    parser.add_argument("--event-metadata",required=True,type=Path,help="EarthScope product meta_data.json")
-    parser.add_argument("--array",choices=["AU","EU","NA","GSN"],required=True)
-    parser.add_argument("--grid-factor",type=int,default=1,help="upstream default 1; larger gives a coarser diagnostic grid")
-    parser.add_argument("--root",type=int,choices=(1,2),default=2)
-    parser.add_argument("--movies",action="store_true",help="upstream option enables movies and the point-source calculation together")
-    parser.add_argument("--offline",action="store_true",help="use only cached native FDSN responses")
-    parser.add_argument("--replay",type=Path,help="replay the exact HTTP outcomes recorded by an earlier run")
+    parser.add_argument("--upstream", required=True, type=Path)
+    parser.add_argument("--cache", required=True, type=Path)
+    parser.add_argument("--output", required=True, type=Path, help="a new directory for this run")
+    parser.add_argument(
+        "--event-metadata", required=True, type=Path, help="EarthScope product meta_data.json"
+    )
+    parser.add_argument("--array", choices=["AU", "EU", "NA", "GSN"], required=True)
+    parser.add_argument(
+        "--grid-factor",
+        type=int,
+        default=1,
+        help="upstream default 1; larger gives a coarser diagnostic grid",
+    )
+    parser.add_argument("--root", type=int, choices=(1, 2), default=2)
+    parser.add_argument(
+        "--movies",
+        action="store_true",
+        help="upstream option enables movies and the point-source calculation together",
+    )
+    parser.add_argument(
+        "--offline", action="store_true", help="use only cached native FDSN responses"
+    )
+    parser.add_argument(
+        "--replay", type=Path, help="replay the exact HTTP outcomes recorded by an earlier run"
+    )
+    parser.add_argument(
+        "--weighted-point-source-control",
+        action="store_true",
+        help="pass each receiver's own native synthetic to the observed-data arm; run separately from data",
+    )
+    parser.add_argument(
+        "--native-witness",
+        action="store_true",
+        help="independent observed-data check: execute upstream with no scientific-function wrappers",
+    )
     args = parser.parse_args()
-    if args.grid_factor<1:
+    if args.native_witness and (args.movies or args.weighted_point_source_control):
+        parser.error("Run the independent native witness on observed data without synthetics")
+    if args.weighted_point_source_control and args.movies:
+        parser.error("The weighted point-source control is a numeric sensitivity test")
+    if args.grid_factor < 1:
         parser.error("grid factor must be a positive integer")
     upstream = args.upstream.resolve()
-    rev=subprocess.check_output(["git","-C",str(upstream),"rev-parse","HEAD"],text=True).strip()
-    dirty=subprocess.check_output(["git","-C",str(upstream),"status","--porcelain","--untracked-files=no"],text=True)
-    if rev!=REVISION or dirty:
-        raise ValueError("Use a clean upstream checkout at "+REVISION)
-    event=json.loads(args.event_metadata.read_text())["BackProjection"]["Event"]
-    output=args.output.resolve()
-    output.mkdir(parents=True,exist_ok=False)
-    sys.path[:0]=[str(upstream/"param"),str(upstream/"lib")]
+    rev = subprocess.check_output(
+        ["git", "-C", str(upstream), "rev-parse", "HEAD"], text=True
+    ).strip()
+    dirty = subprocess.check_output(
+        ["git", "-C", str(upstream), "status", "--porcelain", "--untracked-files=no"], text=True
+    )
+    if rev != REVISION or dirty:
+        raise ValueError("Use a clean upstream checkout at " + REVISION)
+    event = json.loads(args.event_metadata.read_text())["BackProjection"]["Event"]
+    output = args.output.resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    sys.path[:0] = [str(upstream / "param"), str(upstream / "lib")]
     import back_projection_param as parameters
-    import back_projection_lib as science
-    snapshot=json.loads(args.replay.read_text())["inputs"] if args.replay else None
-    cache=Cache(args.cache.resolve(),args.offline or snapshot is not None,snapshot)
-    federation=Federation(cache)
-    for name in ("image","log","video","data","scratch","metadata","xml"):
-        path=output/name
+
+    snapshot = json.loads(args.replay.read_text())["inputs"] if args.replay else None
+    cache = Cache(args.cache.resolve(), args.offline or snapshot is not None, snapshot)
+    federation = Federation(cache)
+    for name in ("image", "log", "video", "data", "scratch", "metadata", "xml"):
+        path = output / name
         path.mkdir()
-        setattr(parameters,name+"_dir",str(path))
-    parameters.eq_max_radius=90.
-    parameters.eq_min_radius=30.
-    parameters.stacking_root=float(args.root)
-    parameters.channel_order={"BHZ":1,"HHZ":2}
-    parameters.request_channel="BHZ,HHZ"
+        setattr(parameters, name + "_dir", str(path))
+    parameters.eq_max_radius = 90.0
+    parameters.eq_min_radius = 30.0
+    parameters.stacking_root = float(args.root)
+    parameters.channel_order = {"BHZ": 1, "HHZ": 2}
+    parameters.request_channel = "BHZ,HHZ"
     # The library imports this dictionary by reference at module initialization.
-    science.channel_order=parameters.channel_order
-    script=upstream/"src"/"back_projection_r2.py"
-    argv=[str(script),"-l","-n",args.array,"-m",event["Magnitude"],"-x",event["Longitude"],"-y",event["Latitude"],
-          "-z",event["Depth"],"-t",event["Time"],"-f",str(args.grid_factor),"-s","true","-a",str(args.movies).lower()]
-    started=time.monotonic()
-    manifest=dict(upstream=rev,event=event,array=args.array,root=args.root,grid_factor=args.grid_factor,
-                  movies=args.movies,channels=["BHZ","HHZ"],distance_deg=[30,90],
-                  event_metadata_sha256=hashlib.sha256(args.event_metadata.read_bytes()).hexdigest(),
-                  started_utc=datetime.now(timezone.utc).isoformat())
+    import back_projection_lib as science
+    from importlib.metadata import version
+
+    script = upstream / "src" / "back_projection_r2.py"
+    argv = [
+        str(script),
+        "-l",
+        "-n",
+        args.array,
+        "-m",
+        event["Magnitude"],
+        "-x",
+        event["Longitude"],
+        "-y",
+        event["Latitude"],
+        "-z",
+        event["Depth"],
+        "-t",
+        event["Time"],
+        "-f",
+        str(args.grid_factor),
+        "-s",
+        "true",
+        "-a",
+        str(args.movies).lower(),
+    ]
+    started = time.monotonic()
+    manifest = dict(
+        upstream=rev,
+        event=event,
+        array=args.array,
+        root=args.root,
+        grid_factor=args.grid_factor,
+        movies=args.movies,
+        native_witness=args.native_witness,
+        input_type="weighted_point_source" if args.weighted_point_source_control else "observed",
+        channels=["BHZ", "HHZ"],
+        distance_deg=[30, 90],
+        event_metadata_sha256=hashlib.sha256(args.event_metadata.read_bytes()).hexdigest(),
+        started_utc=datetime.now(timezone.utc).isoformat(),
+    )
     # Run their CLI in this interpreter so its ObsPy network calls can use paced
     # bulk data and epoch-matched responses. Keep the scientific source unmodified.
+    manifest["packages"] = {
+        name: version(name)
+        for name in ("obspy", "numpy", "scipy", "matplotlib", "basemap", "basemap-data-hires")
+    }
+    import matplotlib as mpl
     from matplotlib.axes import Axes
+
+    native_trim = science.trace_trimmer
+    originals = {}
+
+    def observed_trim(trace, *args, **kwargs):
+        trimmed = native_trim(trace, *args, **kwargs)
+        originals[id(trimmed)] = trace
+        return trimmed
+
+    # The pinned script takes the Nth power, smooths twice, and finally
+    # squares the smoothed beams. Only the last operation yields beam power.
+    native_hann, native_root = science.hann, science.stack_root
+    last_smoothing_finished = False
+
+    def observed_hann(*args, **kwargs):
+        nonlocal last_smoothing_finished
+        result = native_hann(*args, **kwargs)
+        last_smoothing_finished = "resamp" in kwargs
+        return result
+
+    def observed_root(*args, **kwargs):
+        result = native_root(*args, **kwargs)
+        if last_smoothing_finished:
+            save_power(output, *result)
+        return result
+
+    native_stack = science.stacker
+
+    def observed_stack(traces, network, offset, average, origin, *values, **options):
+        # The upstream supplies response-corrected, aligned traces with final
+        # weights here. Record evidence before the first trial grid point.
+        save_receivers(output, traces, origin, event, network, originals)
+        if args.weighted_point_source_control:
+            # Native gen_synthetics encodes each receiver's actual weight in its
+            # pulse. Passing those pulses through the observed-data arm provides
+            # an independent check of the array-response arm of this revision.
+            pulses = science.gen_synthetics(traces, origin, network, create_synthetics=True)
+            traces = {k: {**row, "tr_filter": pulses[k]} for k, row in traces.items()}
+        return native_stack(traces, network, offset, average, origin, *values, **options)
+
     native_scatter = Axes.scatter
+
     def scatter(ax, *values, **style):
         # The 2023 upstream calls supply both aliases at four map-marker sites.
         # Matplotlib 3.10 raises on that combination. Preserve the explicit 1 pt outline.
         if "linewidth" in style and "linewidths" in style:
             style.pop("linewidths")
         return native_scatter(ax, *values, **style)
+
     try:
-        with (output/"upstream.log").open("w",buffering=1) as log, redirect_stdout(log), \
-             patch.object(science,"get_fedcatalog_stations",federation.catalog), \
-             patch.object(science,"get_dc_dataselect_url",federation.service), \
-             patch("obspy.clients.fdsn.Client",federation.client), patch.object(Axes,"scatter",scatter), patch.object(sys,"argv",argv):
+        with (
+            (output / "upstream.log").open("w", buffering=1) as log,
+            redirect_stdout(log),
+            mpl.rc_context({"lines.scale_dashes": False}),
+            ExitStack() as observers,
+            patch.object(science, "get_fedcatalog_stations", federation.catalog),
+            patch.object(science, "get_dc_dataselect_url", federation.service),
+            patch("obspy.clients.fdsn.Client", federation.client),
+            patch.object(Axes, "scatter", scatter),
+            patch.object(sys, "argv", argv),
+        ):
+            if not args.native_witness:
+                for name, observer in (
+                    ("stacker", observed_stack),
+                    ("trace_trimmer", observed_trim),
+                    ("hann", observed_hann),
+                    ("stack_root", observed_root),
+                ):
+                    observers.enter_context(patch.object(science, name, observer))
             try:
-                runpy.run_path(str(script),run_name="__main__")
+                runpy.run_path(str(script), run_name="__main__")
             except SystemExit as exc:
-                if exc.code not in (None,0):
+                if exc.code not in (None, 0):
                     raise RuntimeError(f"EarthScope exited {exc.code}; see upstream.log") from exc
         if cache.missing:
-            raise RuntimeError(f"Incomplete cache replay with {len(cache.missing)} unavailable inputs")
-        products=list((output/"data").glob("*"))
-        if not any("peak" in p.name.lower() or "amp" in p.name.lower() for p in products):
-            raise RuntimeError("EarthScope produced no peak table; see upstream.log")
-        manifest["status"]="completed"
+            raise RuntimeError(
+                f"Incomplete cache replay with {len(cache.missing)} unavailable inputs"
+            )
+        if args.native_witness:
+            table = validate_table(output, False)
+            manifest["products"] = {
+                "peak_frames": len(table),
+                "witness": "native data table and native final station file",
+            }
+        else:
+            manifest["products"] = validate_products(output, args.movies)
+        manifest["status"] = "completed"
     except BaseException as exc:
-        manifest["status"]="failed"
-        manifest["error"]=str(exc)
+        manifest["status"] = "failed"
+        manifest["error"] = str(exc)
         raise
     finally:
-        manifest.update(seconds=round(time.monotonic()-started,3),inputs=cache.inputs,
-                        acquisition_notes=federation.failures)
-        atomic(output/"manifest.json",(json.dumps(manifest,indent=2)+"\n").encode())
+        manifest.update(
+            seconds=round(time.monotonic() - started, 3),
+            inputs=cache.inputs,
+            acquisition_notes=federation.failures,
+            control_checks=cache.probes,
+        )
+        atomic(output / "manifest.json", (json.dumps(manifest, indent=2) + "\n").encode())
     print(output)
 
-if __name__=="__main__":
+
+if __name__ == "__main__":
     main()
