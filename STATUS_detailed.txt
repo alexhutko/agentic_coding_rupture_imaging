@@ -1,10 +1,10 @@
-RUPTURE IMAGING   2026-12-02 03:28:23 UTC
-AI dollars, estimated  $84.90 cumulative | cap $1000
-AI time, estimated     max/standard 0.02 h | xhigh/fast 0.10 h | xhigh/standard 3.57 h
-Local CPU              4.6415 core-h | peak 12.5 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 03:30:00 UTC
+AI dollars, estimated  $85.80 cumulative | cap $1000
+AI time, estimated     max/standard 0.03 h | xhigh/fast 0.10 h | xhigh/standard 3.57 h
+Local CPU              4.6953 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
 Project disk           1.41 GB | cap 500 GB
-AI estimate through    2026-12-02 03:28:23 UTC | unpriced or missing 0
+AI estimate through    2026-12-02 03:29:07 UTC | unpriced or missing 0
 Active reference jobs  2 | within limits | reasoning floor xhigh; validation and iteration max
 
 Square-root backprojection matches native output. Linear point-source control failed.
