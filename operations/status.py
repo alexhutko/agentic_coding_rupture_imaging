@@ -226,7 +226,7 @@ def refresh():
         f"Local memory peak      {local['peak_memory_bytes'] / 1e9:.2f} GB | cap {limits.get('RAM_GB', 0):g} GB",
         f"Project disk           {disk / 1e9:.2f} GB | cap {limits.get('DISK_GB', 0):g} GB",
         f"AI estimate through    {iso(usage['last'])} | unpriced or missing {usage['unpriced_or_unavailable']}",
-        f"Active reference jobs  {int(active)} | {check} | reasoning floor xhigh",
+        f"Active reference jobs  {int(active)} | {check} | reasoning floor xhigh; validation and iteration max",
         "",
         info["stage"],
         info["result"],
@@ -251,7 +251,7 @@ def refresh():
         "Earthquake rupture imaging handoff\n"
         + simple
         + "\nRead AGENTS.md, metaprompt.md and Project_iteration.md. "
-        "Verify xhigh or higher in the current turn before development. Use the pinned EarthScope checkout and its published event products. "
+        "Verify max for validation and iteration and xhigh or higher for other work. Use the pinned EarthScope checkout and its published event products. "
         "Record your inputs, comparisons and unresolved discrepancies. The retired results are historical.\n\n"
         + info["scope"]
         + "\n"

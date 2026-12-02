@@ -1,6 +1,6 @@
 # Global earthquake rupture imaging
 
-The December 1 restart supersedes earlier implementation choices. Use xhigh or higher for every project AI task. Start with the upstream EarthScope backprojection program and qualify it against archived event products. Use rupture_imaging/ for the new package and pdfs/ for print copies.
+The December 1 restart supersedes earlier implementation choices. Use xhigh or higher for every project AI task and max for validation and iteration. Start with the upstream EarthScope backprojection program and qualify it against archived event products. Use rupture_imaging/ for the new package and pdfs/ for print copies.
 
 ## Goal and deliverables
 

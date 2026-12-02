@@ -1,6 +1,6 @@
 # Working on the restart
 
-Use **xhigh as the minimum reasoning effort for every project task**. Check the effective setting in the active turn at handoff. A client setting can override the repository default. If the turn is below xhigh, stop project development until the requested setting is in effect. Record actual model usage separately from forecasts.
+Use **xhigh as the minimum reasoning effort for every project task**. Use max reasoning effort for validation and iteration. The project default is max so those steps keep the requested setting. Check the effective setting in the active turn at handoff. A client setting can override the repository default. If the turn is below xhigh, stop project development until the requested setting is in effect. Record actual model usage separately from forecasts.
 
 Read the current handoff, USAGE_CAP.txt, metaprompt.md, Project_iteration.md and the backprojection guide. Use the investigator’s original text locally as guidance. Keep the original prompt and its print copy private. Use the new rupture_imaging package and the pinned upstream EarthScope checkout. The earlier science code was withdrawn. Prior scientific products have historical status.
 
