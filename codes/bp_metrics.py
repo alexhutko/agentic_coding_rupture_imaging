@@ -939,7 +939,7 @@ def write_summary(filename, ev, par, run, results):
         % (par["fmin"], par["fmax"], par["lfmin"], par["lfmax"], par["t_avg"])
     )
     add(
-        "  stations: %.1f to %.1f degrees, azimuth half-width %.0f degrees. Thin dense clusters after waveform checks."
+        "  stations: %.1f to %.1f degrees, azimuth half-width %.0f degrees."
         % (par["dmin"], par["dmax"], par["azwidth"])
     )
     add(
@@ -1021,6 +1021,9 @@ def write_summary(filename, ev, par, run, results):
             "  assigned %d, after SNR and continuity checks %d, used %d"
             % (res["n_assigned"], res["n_after_preprocess"], res["n_used"])
         )
+        if "n_after_stack_cc" in res:
+            add("  %d passed SNR, MCCC and the aligned P-stack correlation; minimum retained station spacing %.4g km"
+                % (res["n_after_stack_cc"], res["station_min_spacing_km"]))
         for reason in sorted(res["culls"]):
             add("    culled, %-32s: %d" % (reason, res["culls"][reason]))
         if res["dropped"]:

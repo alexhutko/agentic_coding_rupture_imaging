@@ -381,6 +381,31 @@ def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=Fal
     return updated, good, result, onset
 
 
+def correlation_with_p_stack(traces, t0, dt, shifts, polarity, keep, onset, global_array=False):
+    """Correlate each MCCC-shifted first P wave with the stack of the other stations.
+
+    Measure the zero-lag correlation in the BP band, using the extended first-P
+    window from the independent onset check. Demean and scale each contributing
+    trace to unit energy so that one large amplitude cannot set the reference.
+    """
+    cc = np.full(len(keep), np.nan)
+    ids = np.flatnonzero(keep)
+    if len(ids) < 2 or not np.isfinite(onset):
+        return cc
+    begin, end = (-1., 10.) if global_array else (-.8, 7.)
+    seconds = onset + begin + dt * np.arange(round((end - begin) / dt) + 1)
+    time = t0 + dt * np.arange(traces.shape[1])
+    waves = np.array([np.interp(seconds + shifts[i], time, traces[i]) * polarity[i] for i in ids])
+    waves -= waves.mean(axis=1, keepdims=True)
+    energy = np.linalg.norm(waves, axis=1)
+    waves /= np.maximum(energy[:, None], np.finfo(float).tiny)
+    other = waves.sum(axis=0) - waves
+    norm = np.linalg.norm(other, axis=1)
+    good = (energy > 0.) & (norm > 0.)
+    cc[ids[good]] = np.clip(np.sum(waves[good] * other[good], axis=1) / norm[good], -1., 1.)
+    return cc
+
+
 def stack_for_first_pass(records, t0, dt, selected, shifts, signs, end):
     """Mean low-frequency P stack normalized by its largest absolute amplitude.
 

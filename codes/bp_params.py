@@ -42,6 +42,7 @@ AZ_HALFWIDTH = 25.0  # half-width of an array's azimuth window (deg), EarthScope
 MIN_ARRAY_STA = 15  # fewest stations to form an array
 MIN_ARRAY_STA_AFTER_CULL = 10  # an array with fewer good stations is dropped
 N_ARRAYS = 8  # most automatic arrays (1 in fast mode)
+MIN_STATION_SPACING_KM = 10.0  # Elbistan, Illapel and Mandalay paired source tests
 WEIGHT_DIST_KM = 250.0  # neighbors inside this distance share weight (EarthScope)
 
 # Fixed array centers of the EarthScope archive (used with -arrays NA,EU,AU).

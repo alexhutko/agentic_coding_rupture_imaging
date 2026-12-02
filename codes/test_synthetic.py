@@ -488,18 +488,16 @@ def test_10_thinning():
     lat = np.r_[40 + rng.normal(0, 0.01, 100), 50 + np.arange(8)]
     lon = np.r_[10 + rng.normal(0, 0.01, 100), np.full(8, -5.0)]
     n = len(lat)
-    mask, _ = bp_data.thin_dense_patches(
-        dict(lat=lat, lon=lon),
-        np.ones(n, bool),
-        np.full(n, 0.85),
-        np.linspace(3, 20, n),
-    )
-    return mask[-8:].all() and mask[
-        :100
-    ].sum() < 5, "retained %d clustered and %d isolated stations" % (
-        mask[:100].sum(),
-        mask[-8:].sum(),
-    )
+    ids = np.array([f"ST{i:03d}" for i in range(n)])
+    cc = np.full(n, .85)
+    cc[0] = .95
+    good = np.ones(n, bool)
+    good[1] = False
+    snr = np.linspace(3, 20, n)
+    mask = bp_data.spaced_stations(lat, lon, ids, good, cc, snr, 20.)
+    all_good = bp_data.spaced_stations(lat, lon, ids, good, cc, snr, 0.)
+    ok = mask[-8:].all() and mask[0] and mask[:100].sum() == 1 and np.array_equal(all_good, good)
+    return ok, "retained %d clustered and %d isolated stations" % (mask[:100].sum(), mask[-8:].sum())
 
 
 def test_11_ladders():

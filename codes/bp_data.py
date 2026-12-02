@@ -2,8 +2,8 @@
 
 Search the federation at the origin time, select active BHZ and HHZ epochs
 in the direct-P annulus, and group stations by source-to-station azimuth.
-Remove the instrument response and filter each gap-free P record. Thin dense
-patches only after the SNR and first-arrival correlation checks.
+Remove the instrument response and filter each gap-free P record. Choose well-spaced
+stations after the SNR and aligned P-wave correlation checks.
 """
 
 from pathlib import Path
@@ -887,31 +887,32 @@ def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min, first_band=N
     return tr_lo, tr_bp, tr_bb, t0, dt, keep, reason, snr, n_no_response
 
 
-def thin_dense_patches(sta, keep, cc, snr):
-    """Thin only clusters of coherent, high-SNR stations with close neighbors.
+def spaced_stations(lat, lon, station, keep, stack_cc, snr, spacing_km):
+    """Keep the best-correlated P record within the chosen station spacing.
 
-    The fourth-nearest-station distance sets the scale for this array.
-    Within a patch containing at least five stations, prefer the largest
-    onset correlation and then the largest SNR. Isolated stations survive.
+    Visit the quality-passed stations in order of decreasing correlation with
+    the aligned P stack. Break ties by signal-to-noise ratio, then station ID.
+    Retain a station if no previously retained station is within spacing_km.
+    Every discarded station therefore has a retained neighbor within that
+    distance. A spacing of zero preserves the complete quality-passed array.
     """
     from scipy.spatial import cKDTree
 
-    ids = np.flatnonzero(keep)
-    if len(ids) < 12:
-        return keep.copy(), 0.0
-    lat = np.radians(sta["lat"][ids])
-    lon = np.radians(sta["lon"][ids])
-    xyz = 6371.0 * np.column_stack(
-        (np.cos(lat) * np.cos(lon), np.cos(lat) * np.sin(lon), np.sin(lat))
-    )
+    if not np.isfinite(spacing_km) or not 0 <= spacing_km <= np.pi * 6371.:
+        raise ValueError("Station spacing must be a finite great-circle distance in km")
+    accepted = np.flatnonzero(keep)
+    if spacing_km == 0 or len(accepted) < 2:
+        return keep.copy()
+    phi = np.radians(bp_stack.geocentric_lat(lat[accepted]))
+    lam = np.radians(lon[accepted])
+    xyz = np.column_stack((np.cos(phi) * np.cos(lam), np.cos(phi) * np.sin(lam), np.sin(phi)))
     tree = cKDTree(xyz)
-    radius = float(np.clip(0.65 * np.median(tree.query(xyz, k=5)[0][:, -1]), 8, 65))
-    neighbors = tree.query_ball_point(xyz, radius)
-    order = np.lexsort((ids, -snr[ids], -np.nan_to_num(cc[ids], nan=-1.0)))
-    retained = keep.copy()
-    for k in order:
-        if retained[ids[k]] and len(neighbors[k]) >= 5:
-            for j in neighbors[k]:
-                if j != k and len(neighbors[j]) >= 5:
-                    retained[ids[j]] = False
-    return retained, radius
+    chord = 2 * np.sin(spacing_km / (2 * 6371.))
+    order = np.lexsort((station[accepted], -snr[accepted], -stack_cc[accepted]))
+    retained = np.zeros_like(keep)
+    covered = np.zeros(len(accepted), dtype=bool)
+    for j in order:
+        if not covered[j]:
+            retained[accepted[j]] = True
+            covered[tree.query_ball_point(xyz[j], chord)] = True
+    return retained

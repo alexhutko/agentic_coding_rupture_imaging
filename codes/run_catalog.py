@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Read the frozen earthquake catalog and prepare teleseismic P observations."""
 
 import argparse
@@ -277,6 +278,8 @@ def image(job):
                 params = products["par"]
                 settings = {"waveform_sample_hz": params["sample_rate"],
                             "trace_delay_method": params.get("sampling", "interpolated")}
+                if "station_min_spacing_km" in params:
+                    settings["station_min_spacing_km"] = params["station_min_spacing_km"]
             status(
                 report,
                 event=case,

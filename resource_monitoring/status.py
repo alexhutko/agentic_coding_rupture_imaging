@@ -306,6 +306,7 @@ def refresh():
     production = len(catalog) - development
     records = {}
     current_sampling = set()
+    spaced_events = set()
     for path in (root / "results/backprojection/progress").glob("*.tsv"):
         with path.open() as stream:
             item = dict(
@@ -315,6 +316,8 @@ def refresh():
             records[item["event"]] = item.get("state", "unknown")
             if item.get("waveform_sample_hz") in ("50", "50.0") and item.get("trace_delay_method") == "nearest":
                 current_sampling.add(item["event"])
+            if item.get("state") == "imaged" and item.get("station_min_spacing_km") in {"10", "10.0"}:
+                spaced_events.add(item["event"])
     done = lambda names: sum(records.get(n) == "imaged" for n in names)
     rest = {r["event_name"] for r in catalog} - dev
     acquired = list((root / "data/backprojection").glob("*/acquisition.tsv"))
@@ -354,6 +357,7 @@ def refresh():
         f"Catalog                {len(catalog)} events = 9 original references + 2 additional comparisons + {production} catalog-only",
         f"Backprojection         {done(dev)}/{development} reference images complete | {done(rest)}/{production} catalog-only imaged",
         f"50 Hz nearest sample   {len(dev & current_sampling)}/{development} reference events | {len(rest & current_sampling)}/{production} catalog-only",
+        f"10 km station spacing  {len(dev & spaced_events)}/{development} reference events | {len(rest & spaced_events)}/{production} catalog-only",
         f"Development subsets    {sum(v == 'imaged' for v in snapshots.values())} frozen event images | {sum(v == 'imaging' for v in snapshots.values())} imaging | separate from final event-wide searches",
         f"Acquisition            {len(searched)} federated inventories | {len(acquired)} event requests finished",
         f"Other event outcomes   {counts['imaging']} imaging | {counts['no usable array']} insufficient data | {counts['failed']} execution errors",

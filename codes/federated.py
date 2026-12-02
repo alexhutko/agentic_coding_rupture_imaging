@@ -25,11 +25,13 @@ CONTROL = "IU MAJO 00 BHZ 2025-06-01T00:00:00 2025-06-01T00:01:00"
 
 
 def atomic(path, data):
+    """Publish the complete public seismic record or receipt with mode 0644."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
         try:
             tmp.write(data)
             tmp.flush()
+            os.fchmod(tmp.fileno(), 0o644)
             os.replace(tmp.name, path)
         finally:
             Path(tmp.name).unlink(missing_ok=True)

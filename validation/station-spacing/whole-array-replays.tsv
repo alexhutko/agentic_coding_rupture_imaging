@@ -1,0 +1,7 @@
+earthquake	array	spacing_km	stations	difference_in_station_IDs	pulse	reference_time_s	complete_run_peak_s	peak_power_difference_vs_control_global
+Elbistan	EU_az295	10	116	0	strongest	16.0	16.0	3.5301736e-06
+Elbistan	EU_az295	10	116	0	secondary	3.0	3.0	7.2653981e-07
+Elbistan	EU_az295	100	50	0	strongest	16.0	16.0	7.0800375e-08
+Elbistan	EU_az295	100	50	0	secondary	3.0	3.0	2.3630883e-06
+Illapel	NA_az345	100	182	0	strongest	28.0	28.0	6.3724593e-07
+Illapel	NA_az345	100	182	0	secondary	14.0	14.0	9.6717322e-07

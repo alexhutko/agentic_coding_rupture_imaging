@@ -2,6 +2,12 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 2, 2026 UTC · interstation spacing and waveform sampling
+
+The investigator requested a direct test of station spacing after SNR and MCCC checks. The 30°–50° Elbistan and 70°–90° Illapel controls each had two isolated observed P-wave sources. An additional 70°–90° Mandalay test showed why the single largest spacing that happened to pass could be misleading. At 100 km all six peak positions passed. Three intermediate spacings moved one Mandalay peak by 4.7 km on the 0.5 km refinement. Ten kilometers was the largest spacing that passed at every finer setting, including repeat measurements at 0.25 km. The resulting whole-event savings project to about 1% for the already-thinned Wenchuan and Mandalay European arrays. [Station geometry, peak locations and timings](validation/station-spacing/README.md)
+
+The investigator also distinguished preprocessing from the beam calculation. Each record is resampled once in preprocessing. At either 50 or 100 Hz the observed regional beam reads one sample per station every 0.08 s. With 168 Palu stations, fixed MCCC corrections and identical grid and source times, four repeats gave median scan times of 2.35 and 2.98 s. Nearly all the difference arose while summing stations. [Matched timings](validation/timing/README.md)
+
 ## December 2, 2026 UTC · sampling, array response and elapsed time
 
 The investigator asked whether rounding each station's P delay changes the position of a well-resolved radiating source. A broad or split maximum from a small array cannot settle that question. We compared the European arrays for Wenchuan and Mandalay at adjacent times near half their maximum observed power. An independent 2 Hz comparison used Palu stations as close as 30.19°. The investigator selected 50 Hz waveforms with nearest-sample delays after the complete 50 Hz Palu run took 176 s versus 179 s with optimized 25 Hz interpolation. The 100 Hz run took 217 s. All include figures and movies. [Paired source maps](validation/sampling/README.md) · [Event timings](validation/timing/README.md)

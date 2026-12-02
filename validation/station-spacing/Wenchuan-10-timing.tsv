@@ -1,0 +1,5 @@
+array	repeat	selection	spacing_km	stations	grid_points	full_event_s	full_observed_s	full_arf_s	replay_observed_s	replay_arf_s
+EU_az320	1	archived	archived	574	2010	926.2	147.238	39.24	3.192	0.858
+EU_az320	2	spaced	10.0	539	2010	926.2	147.238	39.24	3.267	0.789
+EU_az320	3	spaced	10.0	539	2010	926.2	147.238	39.24	3.217	0.776
+EU_az320	4	archived	archived	574	2010	926.2	147.238	39.24	3.481	0.811

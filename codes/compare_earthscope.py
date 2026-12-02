@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Compare regional or global P-wave stacks with the EarthScope backprojection.
 
 Pair regional arrays by source-to-array azimuth and frequency band. Register

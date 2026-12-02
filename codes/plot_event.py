@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Redraw a completed earthquake from its saved grids and station seismograms."""
 
 from argparse import ArgumentParser

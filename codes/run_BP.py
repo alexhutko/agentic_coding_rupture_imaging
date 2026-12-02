@@ -233,6 +233,13 @@ def read_command_line():
         default=bp_params.SNR_MIN,
         help="signal-to-noise threshold",
     )
+    p.add_argument("-minspacing", "--station-spacing-km", dest="minspacing", type=float,
+                   default=None, metavar="KM",
+                   help=f"minimum retained station spacing in km (default {bp_params.MIN_STATION_SPACING_KM:g}); zero disables thinning")
+    p.add_argument("-stack-distance", type=float, nargs=2, metavar=("MIN_DEG", "MAX_DEG"),
+                   help="restrict imaging distances after estimating MCCC delays on the complete array")
+    p.add_argument("-save-spacing-input", action="store_true",
+                   help="save full filtered records for a spacing experiment with -minspacing 0")
     p.add_argument(
         "-norefine",
         action="store_true",
@@ -470,14 +477,36 @@ def process_array(job):
     )
     reason[initial & ~keep] = "ambiguous first P arrival"
     sta["onset_cc"] = checks[:, 2]
-    retained, radius = bp_data.thin_dense_patches(sta, keep, checks[:, 2], snr)
-    reason[keep & ~retained] = "redundant in dense station cluster"
+    # Correlate the corrected first P with the other stations before testing
+    # interstation spacing. An incoherent close neighbor cannot remove a good record.
+    stack_cc = bp_align.correlation_with_p_stack(
+        tr_bp, t0, dt, ali["shift"], ali["pol"], keep, onset, is_global
+    )
+    coherent = np.isfinite(stack_cc) & (stack_cc >= apar["ccmin"])
+    reason[keep & ~coherent] = "low correlation with aligned P stack"
+    keep &= coherent
+    if par.get("stack_distance") is not None:
+        lo, hi = par["stack_distance"]
+        inside = (sta["dist"] >= lo) & (sta["dist"] <= hi)
+        reason[keep & ~inside] = "outside requested post-alignment distance interval"
+        keep &= inside
+    station_ids = np.array([bp_data.station_id(sta, i) for i in range(n_sta)])
+    res["n_after_stack_cc"] = int(keep.sum())
+    radius = par["station_min_spacing_km"]
+    retained = bp_data.spaced_stations(sta["lat"], sta["lon"], station_ids, keep,
+                                       stack_cc, snr, radius)
+    # Preserve an otherwise usable sparse array when the catalog default alone
+    # would put it below the existing ten-station processing minimum.
+    if (par["automatic_station_spacing"]
+            and retained.sum() < bp_params.MIN_ARRAY_STA_AFTER_CULL <= keep.sum()):
+        retained, radius = keep.copy(), 0.
+    reason[keep & ~retained] = "within %.4g km of a better-ranked station" % radius
     keep = retained
-    res["density_radius_km"] = radius
+    res["station_min_spacing_km"] = res["density_radius_km"] = radius
     res["first_P_s"] = float(onset)
     with open(os.path.join(job["out_dir"], "onsets_" + name + ".tsv"), "w") as log:
         print(
-            "station\tearly_lag_s\textended_lag_s\tearly_cc\textended_cc\tcc_margin\taccepted",
+            "station\tearly_lag_s\textended_lag_s\tearly_cc\textended_cc\tcc_margin\taccepted\tstack_cc\tsnr",
             file=log,
         )
         for i in np.flatnonzero(initial):
@@ -485,6 +514,8 @@ def process_array(job):
                 bp_data.station_id(sta, i),
                 *["%.4f" % v for v in checks[i]],
                 int(keep[i]),
+                "%.5f" % stack_cc[i],
+                "%.3f" % snr[i],
                 sep="\t",
                 file=log,
             )
@@ -533,6 +564,12 @@ def process_array(job):
     tr_use = (
         tr_bp[used] * sta["pol"][used][:, None]
     )  # polarity flips (global array only)
+    if par["save_spacing_input"]:
+        np.savez(os.path.join(job["out_dir"], f"spacing_input_{name}.npz"),
+                 traces=tr_use.astype(np.float32), t0=t0, dt=dt, shifts=shift,
+                 lat=sta["lat"][used], lon=sta["lon"][used], station=station_ids[used],
+                 stack_cc=stack_cc[used], snr=snr[used],
+                 distance=sta["dist"][used], azimuth=sta["az"][used])
     # Normalization window: from 5 s before P to an end chosen from a stack
     # of the aligned P waves, just after the first large arrival and at a
     # place where the scale factors do not depend on the exact end.
@@ -752,6 +789,9 @@ def process_array(job):
         used_dist=sta["dist"][used],
         used_az=sta["az"][used],
         used_cc=sta["cc_lo"][used],
+        used_stack_cc=stack_cc[used],
+        used_snr=snr[used],
+        used_id=station_ids[used],
         used_lat=sta["lat"][used],
         used_lon=sta["lon"][used],
         norm_t=norm_t,
@@ -892,6 +932,18 @@ def main():
     par["ccmin_global"] = (
         args.ccmin if args.ccmin is not None else bp_params.CC_MIN_GLOBAL
     )
+    par["automatic_station_spacing"] = args.minspacing is None
+    if args.minspacing is None:
+        args.minspacing = bp_params.MIN_STATION_SPACING_KM
+    if not np.isfinite(args.minspacing) or not 0 <= args.minspacing <= np.pi * 6371.:
+        raise ValueError("Station spacing must be a finite great-circle distance in km")
+    if args.save_spacing_input and args.minspacing != 0.:
+        raise ValueError("Use -minspacing 0 to save the unthinned spacing control")
+    par["station_min_spacing_km"] = args.minspacing
+    par["save_spacing_input"] = args.save_spacing_input
+    if args.stack_distance and not par["dmin"] <= args.stack_distance[0] <= args.stack_distance[1] <= par["dmax"]:
+        raise ValueError("Post-alignment distances must lie within the station search interval")
+    par["stack_distance"] = args.stack_distance
     par["snrmin"] = args.snrmin
     par["norefine"] = args.norefine
     par["normwin"] = args.normwin

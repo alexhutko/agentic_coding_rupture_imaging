@@ -577,7 +577,7 @@ def stack_beams(tr, t0, dt, dT, shift, weight, tau, nroot):
     return beams_on_grid(prepared, t0, dt, dT, shift, tau, nroot)
 
 
-def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg):
+def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg, *, beam_interval=None):
     """
     Turn beams into beam power and sample it every dt_out seconds.
 
@@ -591,7 +591,9 @@ def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg):
     Outputs: tau_out[n_out], power[n_g, n_out] after step 3,
              power_raw[n_g, n_out] after step 2 only
     """
-    dt_beam = tau[1] - tau[0]
+    # A short replay uses the exact interval from the complete event, so a
+    # half-integer Hann window rounds to the same number of samples.
+    dt_beam = tau[1] - tau[0] if beam_interval is None else beam_interval
     p = beam * beam
     h_win = hann_weights(t_win, dt_beam).astype(np.float32)
     p = signal.fftconvolve(p, h_win[None, :], mode="same", axes=1).clip(min=0)

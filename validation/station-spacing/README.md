@@ -1,0 +1,44 @@
+# Interstation spacing and P-wave source locations
+
+The catalog uses **10 km minimum interstation spacing** after waveform quality control. On three continental arrays, this was the largest tested spacing for which the two source positions remained within 3 km of the unthinned control and within one second at every finer spacing. A 100 km spacing passed at that particular setting, but intermediate spacings displaced a Mandalay source by more than 3 km. The experiment measures the repeatability of a beam maximum. The point-source responses are tens to more than 100 km wide.
+
+## Observed sources
+
+| Earthquake and array | Epicentral distances | Stations before → after | Strongest pulse | Weaker pulse | Position shift, strongest / weaker |
+|---|---|---:|---:|---:|---:|
+| M7.5 Elbistan, Europe | 30.2°–48.6° | 176 → 116 | 16 s | 3 s, 33% | 0.00 / 1.27 km |
+| M8.3 Illapel, North America | 70.0°–89.8° | 635 → 524 | 28 s | 14 s, 25% | 0.00 / 0.00 km |
+| M7.7 Mandalay, Europe | 70.0°–89.5° | 834 → 663 | 30 s | 18 s, 21% | 0.00 / 2.70 km |
+
+Times are seconds after origin. The percentages are relative to the maximum unthinned signed second-root beam power on that array. The table uses a 0.25 km refinement of the source grid. All six pulse times stayed unchanged to the one-second output interval. Both pulses on each array remained single-lobed at half power. At 10 km, the epicentral-distance ranges retained their endpoints in all three cases. The greatest change in an azimuth endpoint was 0.06°. The half-power widths at the strongest instant of the synthetic response changed by less than 1 km along either principal axis. [Elbistan measurements](Elbistan-quarter-km.tsv) · [Illapel measurements](Illapel-quarter-km.tsv) · [Mandalay measurements](Mandalay-quarter-km.tsv)
+
+![Station maps, retained counts and displacement of two sources for Elbistan, Illapel and Mandalay](Elbistan_Illapel_Mandalay_station_spacing.png)
+
+**Figure 1.** Station selection and P-wave source sensitivity for the M7.5 Elbistan, M8.3 Illapel and M7.7 Mandalay earthquakes. The top maps show stations retained at 10 km in red and omitted stations in gray. The middle panels give the number retained at each tested spacing. The lower panels show the distance between the unthinned source and the source at the local power maximum after thinning, using a 0.5 km refinement. The legend identifies each pulse by its time after origin and percentage of peak unthinned power. The dotted line marks 3 km. The vertical line marks the 10 km catalog setting. Spacings are shown at equal horizontal intervals for legibility. [Vector figure](Elbistan_Illapel_Mandalay_station_spacing.pdf) · [Caption](Elbistan_Illapel_Mandalay_station_spacing.txt) · [Printable report](../../pdfs/validation/station-spacing/README.pdf)
+
+## Station selection and controls
+
+Each array used one vertical seismogram per station, 0.25–1 Hz filtering and 50 samples/s. To pass the initial SNR test, the peak P amplitude had to exceed twice the peak noise amplitude. MCCC supplied the station corrections. An independent two-window first-P check rejected ambiguous delays. We correlated each polarity-corrected and aligned first P with the stack of the other accepted stations in the imaging band. The regional threshold was 0.55. We considered the surviving stations in descending correlation order, breaking ties by SNR and then station ID. Each retained station excluded lower-ranked neighbors within the specified radius. Every omitted station lay within that radius of a retained station. Stations without a nearby neighbor were preserved. For each subset we recalculated the normalization window and neighborhood weights and put the same weights into the observed and synthetic beams. [Elbistan station list](Elbistan-stations.tsv) · [Illapel station list](Illapel-stations.tsv) · [Mandalay station list](Mandalay-stations.tsv)
+
+Elbistan and Illapel were aligned and imaged within their respective distance bands. For Mandalay, 1,040 stations passed the first alignment in a distant-only European array, but the broadband first-P detector found no sustained onset. We retained that failure. We then used the usual 30°–90° European alignment, selected only its quality-passed 70°–90° records, and ran both the unthinned and thinned beams on those records. The nearer records contributed to the alignment reference only. The narrower Mandalay distance interval therefore tests a different alignment condition from Illapel.
+
+Before thinning, we selected the strongest source-time maximum and a distinct local maximum between 20% and 50% of that power. Among weaker maxima with a single half-power lobe, we chose the strongest. We scanned the full 2 km grid over each pulse, up to five seconds on either side, bounded by the neighboring minima in the unthinned power history. Both centered averaging windows were included. We recorded the peak at the original second and at the strongest interior local maximum of the same pulse after thinning. We searched again on a 0.5 km grid around every region reaching 98% of the coarse peak. At 20, 10, 5, 2 and 1 km station spacing we repeated the location search at 0.25 km. Every unthinned replay reproduced the archived full-grid power within 0.005% of the pulse peak. Changes of a few kilometers should be interpreted alongside the much broader array response.
+
+At 200 km the two Elbistan locations moved 11.4 and 5.0 km, the weaker Illapel source moved 4.0 km, and the two Mandalay sources moved 15.1 and 10.1 km. At 100 km all six moved less than 3 km. At 50, 30 and 20 km, Mandalay’s strongest pulse moved 4.7 km on the 0.5 km refinement. At 20 km, refining to 0.25 km placed that shift at 2.5 km and the weaker source shift at 4.3 km. At Illapel, 30 and 50 km also broadened the weaker observed lobe sufficiently to change its isolation flag. A denser subset can change which of several nearby cells carries the most power. No other event times are certified by this two-pulse test. [Elbistan sweep](Elbistan-peaks.tsv) · [Illapel sweep](Illapel-peaks.tsv) · [Mandalay sweep](Mandalay-peaks.tsv)
+
+Complete reruns through the event driver reproduced the station IDs and the two local maxima in the 10 km Elbistan case and in the 100 km Elbistan and Illapel cases. The strongest source remained the global maximum of the complete time history in all three reruns. [Whole-array replays](whole-array-replays.tsv)
+
+## Effect on elapsed time for a complete earthquake
+
+| Earthquake | Recorded event time | European stations at 10 km | Projected event saving at 10 km | European stations at 100 km | Projected event saving at 100 km |
+|---|---:|---:|---:|---:|---:|
+| Wenchuan | 926 s | 574 → 539 | 7 s, 0.7% | 574 → 209 | 115 s, 12.4% |
+| Mandalay | 1,738 s | 1,339 → 1,233 | 25 s, 1.4% | 1,339 → 323 | 195 s, 11.2% |
+
+A separate test replayed the European arrays from the earlier one-CPU, 50 Hz Wenchuan and Mandalay runs. Those station sets had already undergone the previous dense-cluster selection. Each replay used roughly 2,000 evenly spaced grid points, the entire original sequence of beam times, and the production code for the observed beams and shared-pulse array response. We ran the two settings in alternating order and applied each measured time ratio to its own stage in the recorded event. We held all other arrays, preprocessing, alignment, plotting and movies at their measured time. These projections isolate the effect of further thinning the archived array.
+
+The 10 km estimates are small relative to run-to-run variability on a shared host. Only the more aggressive 100 km option projected a saving above 10% on these complete events. At a given trial location and source time, removing half the stations removes half the weighted additions. The power averaging, movie rendering and much of the shared point-source calculation have different costs. [Wenchuan at 10 km](Wenchuan-10-timing.tsv) · [Mandalay at 10 km](Mandalay-10-timing.tsv) · [Wenchuan at 100 km](Wenchuan-100-timing.tsv) · [Mandalay at 100 km](Mandalay-100-timing.tsv)
+
+## Reproducing the experiment
+
+Use the catalog event origin and cached waveforms with `codes/run_BP.py`. For an unthinned control, add `-minspacing 0 -save-spacing-input -narrays 1 -nolf -noanim -prepared` and use a separate output directory. For Elbistan set `-dmin 30 -dmax 50`. For Illapel set `-dmin 70 -dmax 90`. For Mandalay set `-dmin 30 -dmax 90 -stack-distance 70 90`. Then run `python codes/check_station_spacing.py EVENT_DIRECTORY EVENT_NAME OUTPUT_DIRECTORY`. The optional `--subdivisions 8 --spacing 20 10 5 2 1` produces the quarter-kilometer repeats. The station lists give every quality-passed station, its measured correlation and SNR, and its inclusion at each spacing. [Spacing experiment](../../codes/check_station_spacing.py) · [Whole-event timing replay](../../codes/benchmark_station_spacing.py)

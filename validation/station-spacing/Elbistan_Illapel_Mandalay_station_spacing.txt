@@ -1,0 +1,8 @@
+Figure 1. Station selection and P-wave source sensitivity for the M7.5 Elbistan, M8.3
+Illapel and M7.7 Mandalay earthquakes. The top maps show stations retained at 10 km in
+red and omitted stations in gray. The middle panels give the number retained at each
+tested spacing. The lower panels show the distance between the unthinned source and the
+source at the local power maximum after thinning, using a 0.5 km refinement. The legend
+identifies each pulse by its time after origin and percentage of peak unthinned power.
+The dotted line marks 3 km. The vertical line marks the 10 km catalog setting. Spacings
+are shown at equal horizontal intervals for legibility.

@@ -187,7 +187,8 @@ def run(args):
                 "MemorySwapMax=0",
                 "--",
                 *command,
-            ]
+            ],
+            umask=0o022,
         )
         store(active, dict(unit=unit, cpus=args.cpus, reserved_memory=reserve, started=time.time()))
     try:
