@@ -1,8 +1,8 @@
 """Compare regional or global P-wave stacks with the EarthScope backprojection.
 
 Pair regional arrays by source-to-array azimuth and frequency band. Register
-source times to the catalog origin. The two station maps remain visible even
-for older EarthScope releases that publish a map without a station list.
+source times to the catalog origin. Use published station IDs and epoch-specific
+coordinates wherever EarthScope provides a final trace list.
 """
 
 import argparse
@@ -14,8 +14,7 @@ import re
 import matplotlib.pyplot as plt
 import numpy as np
 from obspy import UTCDateTime
-from PIL import Image
-from scipy.ndimage import label
+from operations.earthscope_archive import station_requests
 import bp_params
 import bp_plots
 import bp_stack
@@ -26,47 +25,18 @@ def official_array(path):
     return match.group(1).upper() if match else None
 
 
-def station_panel(path):
-    """Crop the archive's station map and count distinct red station symbols.
-
-    Overlapping symbols can touch. Their connected components give a lower
-    bound on the number of plotted stations. The raster supplies no station IDs.
-    """
-    if path is None:
-        return None, None
-    im = Image.open(path).convert("RGB")
-    w, h = im.size
-    if not (0.70 < w / h < 1.05):
-        return None, None
-    # Locate the four map spines in the upper-right quadrant. Older
-    # EarthScope sheets have a neighboring source map at the left edge.
-    dark = np.asarray(im).max(axis=2) < 210
-    cols = np.flatnonzero(dark[round(0.065 * h) : round(0.37 * h)].mean(axis=0) > 0.78)
-    cols = cols[cols > 0.54 * w]
-    rows = np.flatnonzero(
-        dark[:, round(0.59 * w) : round(0.90 * w)].mean(axis=1) > 0.78
-    )
-    rows = rows[(rows > 0.015 * h) & (rows < 0.455 * h)]
-    if (
-        len(cols) < 2
-        or len(rows) < 2
-        or cols[-1] - cols[0] < 0.25 * w
-        or rows[-1] - rows[0] < 0.26 * h
-    ):
-        return None, None
-    patch = im.crop(
-        (int(cols[0]) - 1, int(rows[0]) - 1, int(cols[-1]) + 2, int(rows[-1]) + 2)
-    )
-    rgb = np.asarray(patch)
-    mask = (rgb[:, :, 0] > 190) & (rgb[:, :, 1] < 90) & (rgb[:, :, 2] < 90)
-    groups, n = label(mask, np.ones((3, 3), int))
-    count = int(np.count_nonzero(np.bincount(groups.ravel(), minlength=n + 1)[1:] >= 3))
-    return patch, count if count else None
-
-
 def read_station_list(path):
-    """Read a table explicitly identifying NET, STA, latitude and longitude."""
-    lines = path.read_text().splitlines()
+    """Read used NET.STA codes. Missing coordinates do not change the count."""
+    content = path.read_text()
+    routed = station_requests(content)
+    if routed:
+        stations = {r[0] + "." + r[1]: (np.nan, np.nan) for rows in routed.values() for r in rows}
+        coordinates = path.with_suffix(".coordinates.tsv")
+        if coordinates.is_file():
+            positions = read_station_list(coordinates)
+            stations.update({key: xy for key, xy in positions.items() if key in stations})
+        return stations
+    lines = content.splitlines()
     for k, line in enumerate(lines):
         columns = line.lstrip("# ").lower().replace("|", " ").split()
         lookup = {s: i for i, s in enumerate(columns)}
@@ -103,39 +73,76 @@ def read_station_list(path):
     return {}
 
 
-def pairs(arrays, archived, ev):
-    """Match the actual regional arrays and allow two azimuth ranges on a continent."""
+def roster_for(archive, code):
+    for path in sorted(archive.glob("*.txt")):
+        if official_array(path) == code and "station" in path.name.lower():
+            return read_station_list(path)
+    return {}
+
+
+def pairs(arrays, archived, ev, event_dir, archive):
+    """Compare arrays at like bearings. Exact membership is an independent test.
+
+    A named R1 array may span two of the local geographic groups. The three
+    reviewed historical events below were paired by the geography shown on
+    EarthScope's station maps. Some Palu and Kaikōura arrays share a bearing
+    while occupying separate regions. Their individual memberships are unknown.
+    """
+    historical = {
+        "2008-05-12": {"EU": ("EU",), "AU": ("AU",), "NA": ("AK", "NA")},
+        "2018-09-28": {"EU": ("AS",), "AU": ("AU",), "NA": ("AK", "NA")},
+        "2016-11-13": {"EU": ("AU", "JP"), "AU": ("AU",), "NA": ()},
+    }.get(ev["time"][:10], {})
     result = []
-    for r in arrays:
-        if r["kind"] == "global":
-            if "GSN" in archived:
-                result.append(("GSN", r["name"]))
-            continue
-        scores = []
-        for code, position in bp_params.FIXED_ARRAY_CENTERS.items():
-            if code not in archived:
+    for code in sorted(archived):
+        external = roster_for(archive, code)
+        coordinates = np.asarray([xy for xy in external.values() if np.isfinite(xy).all()])
+        for r in arrays:
+            if r["kind"] == "global" or code == "GSN":
+                if r["kind"] == "global" and code == "GSN":
+                    result.append((code, r["name"], "global low-frequency stacks"))
                 continue
-            az = bp_stack.dist_az(ev["lat"], ev["lon"], *position)[1]
-            difference = abs((az - r["az_center"] + 180) % 360 - 180)
-            same_region = code == r["name"].split("_")[0]
-            if difference <= bp_params.AZ_HALFWIDTH or (
-                same_region and difference <= 2 * bp_params.AZ_HALFWIDTH
-            ):
-                scores.append((difference, code))
-        if scores:
-            result.append((min(scores)[1], r["name"]))
+            if len(coordinates):
+                az = bp_stack.dist_az(ev["lat"], ev["lon"], coordinates[:, 0], coordinates[:, 1])[1]
+                with np.load(event_dir / Path(r["npz"]).name) as cube:
+                    local = cube["used_az"]
+                gap = abs((local[:, None] - az[None, :] + 180) % 360 - 180)
+                matched = (gap.min(axis=1) <= 10).mean() >= 0.5 and (gap.min(axis=0) <= 10).mean() >= 0.2
+                reason = "overlap of measured station bearings"
+            elif code in historical:
+                matched = r["name"].split("_")[0] in historical[code]
+                reason = "regional bearing from the archived station map; membership unavailable"
+            elif code in bp_params.FIXED_ARRAY_CENTERS:
+                az = bp_stack.dist_az(ev["lat"], ev["lon"], *bp_params.FIXED_ARRAY_CENTERS[code])[1]
+                matched = abs((az - r["az_center"] + 180) % 360 - 180) <= bp_params.AZ_HALFWIDTH
+                reason = "nominal regional bearing; archived aperture unavailable"
+            else:
+                continue
+            if matched:
+                result.append((code, r["name"], reason))
     return result
+
+
+def station_points(ax, ev, stations, selected, marker, color, label):
+    """Draw original map symbols from station coordinates in an azimuthal projection."""
+    coordinates = np.asarray([stations[key] for key in sorted(selected) if np.isfinite(stations[key]).all()])
+    if not len(coordinates):
+        return
+    dist, az = bp_stack.dist_az(ev["lat"], ev["lon"], coordinates[:, 0], coordinates[:, 1])
+    az = np.radians(az)
+    ax.scatter(dist*np.sin(az), dist*np.cos(az), marker=marker, s=19, fc=color, ec="white",
+               lw=0.35, label=label, zorder=4)
 
 
 def compare(event_dir, archive):
     state = json.loads((event_dir / "render-state.json").read_text())
     ev, par, arrays = state["ev"], state["par"], state["arrays"]
     files = {
-        official_array(p): p for p in archive.glob("*PeakAmps.txt") if official_array(p)
+        official_array(p): p for p in archive.glob("*PeakAmps*.txt") if official_array(p)
     }
     if not archive.is_dir():
         raise FileNotFoundError(archive)
-    offers = pairs(arrays, files, ev)
+    offers = pairs(arrays, files, ev, event_dir, archive)
     meta_path = archive / "meta_data.json"
     meta = (
         json.loads(meta_path.read_text())["BackProjection"]
@@ -147,36 +154,24 @@ def compare(event_dir, archive):
         raise ValueError("EarthScope origin time is required for time registration")
     offset = float(UTCDateTime(origin) - UTCDateTime(ev["time"])) if origin else 0.0
     rows = []
-    for code, name in offers:
+    for code, name, pairing in offers:
         res = next(r for r in arrays if r["name"] == name)
         local = read_station_list(event_dir / ("stations_" + name + ".txt"))
-        external = {}
-        for f in archive.glob("*.txt"):
-            if official_array(f) == code and "station" in f.name.lower():
-                external = read_station_list(f)
-                break
-        png = next(
-            (
-                p
-                for p in archive.glob("*.png")
-                if official_array(p) == code and "summary" in p.name.lower()
-            ),
-            None,
-        )
-        raster, visible = station_panel(png)
+        external = roster_for(archive, code)
+        common = local.keys() & external.keys()
         if external:
-            membership = (
-                "same stations used"
-                if local.keys() == external.keys()
-                else f"{len(local.keys() & external.keys())} common, {len(local.keys() - external.keys())} only here, {len(external.keys() - local.keys())} only at EarthScope"
-            )
+            membership = ("same stations used" if local.keys() == external.keys() else
+                          f"{len(common)} in both, {len(local)-len(common)} only here, {len(external)-len(common)} only at EarthScope")
         else:
-            membership = "EarthScope omits station IDs. Overlapping symbols may conceal stations."
-        n_es = (
-            str(len(external))
-            if external
-            else ("≥ " + str(visible) if visible else "unreported")
-        )
+            membership = "EarthScope did not publish a station list for this release. Station count and overlap are unknown."
+        n_es = str(len(external)) if external else "unreported"
+        station_table = bp_plots.event_filename(ev, f"station_membership_{code}_{name}.tsv")
+        with (event_dir / station_table).open("w") as out:
+            print("network_station\tlatitude\tlongitude\tthis_study\tearthscope", file=out)
+            for station in sorted(local.keys() | external.keys()):
+                lat, lon = local.get(station, external.get(station))
+                present = str(int(station in external)) if external else "unknown"
+                print(f"{station}\t{lat:.5f}\t{lon:.5f}\t{int(station in local)}\t{present}", file=out)
         with np.load(event_dir / Path(res["npz"]).name) as z:
             tau = z["tau"]
             lat = z["lat_vec"]
@@ -221,46 +216,29 @@ def compare(event_dir, archive):
         )
         ax = axes[0, 0]
         bp_plots.station_projection(ax, ev)
-        for st, (la, lo) in local.items():
-            dist, az = bp_stack.dist_az(ev["lat"], ev["lon"], la, lo)
-            a = np.radians(az)
-            ax.plot(
-                dist * np.sin(a), dist * np.cos(a), "o", ms=2.8, color="#bd3330", mew=0
-            )
         if external:
-            for st, (la, lo) in external.items():
-                dist, az = bp_stack.dist_az(ev["lat"], ev["lon"], la, lo)
-                a = np.radians(az)
-                ax.plot(
-                    dist * np.sin(a),
-                    dist * np.cos(a),
-                    "o",
-                    ms=4.3,
-                    mfc="none",
-                    mec="#16778c",
-                    mew=0.6,
-                )
-        ax.set_title(
-            "This study · N stations = " + str(len(local)), loc="left", fontsize=9
-        )
-        ax = axes[0, 1]
-        ax.axis("off")
-        if raster:
-            ax.imshow(raster)
+            station_points(ax, ev, local, local.keys() - common, "^", "#c64332", "Only this study")
+            station_points(ax, ev, local, common, "o", "#694781", "Used by both")
         else:
-            ax.text(
-                0.5,
-                0.52,
-                "Station map unavailable in the archive",
-                ha="center",
-                transform=ax.transAxes,
-                fontsize=8,
-            )
-        ax.set_title(
-            "EarthScope " + code + " · N stations " + ("= " if external else "") + n_es,
-            loc="left",
-            fontsize=8.5,
-        )
+            station_points(ax, ev, local, local.keys(), "^", "#c64332", "Stations used")
+        ax.set_title(f"This study · N stations = {len(local)}", loc="left", fontsize=9)
+        ax.legend(loc="lower left", frameon=False, fontsize=6)
+        ax = axes[0, 1]
+        if external:
+            bp_plots.station_projection(ax, ev)
+            station_points(ax, ev, external, external.keys() - common, "s", "#247781", "Only EarthScope")
+            station_points(ax, ev, external, common, "o", "#694781", "Used by both")
+            ax.legend(loc="lower left", fontsize=6, frameon=False)
+            ax.set_title(f"EarthScope {code} · N stations = {n_es}", loc="left", fontsize=9)
+            located = sum(np.isfinite(xy).all() for xy in external.values())
+            if located < len(external):
+                membership += f" Epoch coordinates are available for {located} of the {len(external)} archived stations."
+        else:
+            ax.axis("off")
+            ax.set_title(f"EarthScope {code} · station coverage", loc="left", fontsize=9)
+            ax.text(0.06, 0.68, "Station count unreported", fontsize=10, va="top", transform=ax.transAxes)
+            ax.text(0.06, 0.50, "The archived release supplies peak powers\nand locations. It omits individual station IDs.\nStation overlap cannot be measured.",
+                    fontsize=8, linespacing=1.6, va="top", transform=ax.transAxes)
         ax = axes[1, 0]
         ax.plot(tau, z, "k", lw=1.3, label="This study")
         ax.plot(tes, y, color="#ad4131", lw=1.0, label="EarthScope, as archived")
@@ -317,8 +295,8 @@ def compare(event_dir, archive):
             ev["place"]
             + ". "
             + membership
-            + " The station maps show the two apertures. Red on the left marks stations used here. "
-            "The EarthScope count is exact only when the archive supplies a station list. Peak locations are compared at common times relative to the catalog origin. "
+            + " The station map is drawn from epoch coordinates. "
+            "When EarthScope supplies a roster, colors distinguish common stations from stations used by one analysis. Peak locations are compared at common times relative to the catalog origin. "
             "An EarthScope square is shown when the local maximum passed the half-power footprint test and both images exceeded the plotting threshold. "
             "The historical archive supplies peak values, without the half-power footprint at each time."
         )
@@ -347,11 +325,14 @@ def compare(event_dir, archive):
                 float(dr),
                 corr,
                 offset,
+                pairing,
+                files[code].name,
+                station_table,
             )
         )
     with (event_dir / "EarthScope-comparison.tsv").open("w") as f:
         print(
-            "earthscope_array\tarray\tstations_this_study\tstations_earthscope\tmembership\tthis_peak_s\tearthscope_peak_s\tseparation_of_strongest_peaks_km\tcurve_cc\tearthscope_minus_catalog_origin_s",
+            "earthscope_array\tarray\tstations_this_study\tstations_earthscope\tmembership\tthis_peak_s\tearthscope_peak_s\tseparation_of_strongest_peaks_km\tcurve_cc\tearthscope_minus_catalog_origin_s\taperture_comparison\tearthscope_peak_file\tstation_membership_file",
             file=f,
         )
         for r in rows:

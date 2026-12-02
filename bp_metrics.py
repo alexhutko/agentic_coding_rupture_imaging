@@ -33,7 +33,7 @@ import bp_stack
 # ----------------------------------------------------------------------
 # Peak curve and track
 # ----------------------------------------------------------------------
-def peaks(power, tau, glat, glon):
+def peaks(power, tau, glat, glon, valid_grid=None):
     """
     Largest beam power on the grid at each output time, and where it is.
 
@@ -42,15 +42,23 @@ def peaks(power, tau, glat, glon):
              time, lat, lon, pow (the maximum), median (grid median, a
              measure of the background), idx (grid point number)
     """
+    # Require a direct P arrival to every station for each trial hypocenter.
+    # Zero-filled cells outside the common aperture would bias the grid median.
+    cells = np.flatnonzero(valid_grid) if valid_grid is not None else None
+    if cells is not None and not len(cells):
+        raise ValueError("No trial hypocenter has direct P coverage at every station")
+    covered = power if cells is None or len(cells) == len(power) else power[cells]
     n_tau = power.shape[1]
-    idx = np.argmax(power, axis=0)
+    idx = np.argmax(covered, axis=0)
+    if covered is not power:
+        idx = cells[idx]
     pk = {}
     pk["time"] = np.array(tau, dtype=float)
     pk["idx"] = idx
     pk["lat"] = glat[idx]
     pk["lon"] = glon[idx]
     pk["pow"] = power[idx, np.arange(n_tau)].astype(float)
-    pk["median"] = np.median(power, axis=0).astype(float)
+    pk["median"] = np.median(covered, axis=0).astype(float)
     return pk
 
 
@@ -649,6 +657,39 @@ def metric_lines(m, arf, indent="    "):
     return lines
 
 
+def peak_filename(ev, array, stack):
+    """Use the earthquake and array names to identify each six-column text file."""
+    suffix = "_linear_PeakAmps.txt" if stack == "lin" else "_PeakAmps.txt"
+    return bp_params.event_filename(ev, array + suffix)
+
+
+def write_peak_history(directory, ev, array, stack, observed, response):
+    """Write EarthScope's six columns for one stack, in its native beam-power units.
+
+    Each output time contributes one row, including noise before origin and weak
+    late arrivals. Latitude and longitude locate the largest observed power on
+    the covered source grid. A zero field has no location. DataMedian is the
+    spatial median of the observations. ARFPeak is the largest point-source power
+    anywhere on the same grid at the same time. Its maximum can lie elsewhere.
+    """
+    rows = np.column_stack((observed["time"], observed["lat"], observed["lon"],
+                            observed["pow"], observed["median"], response["pow"]))
+    rows[observed["pow"] == 0, 1:3] = np.nan
+    path = os.path.join(directory, peak_filename(ev, array, stack))
+    np.savetxt(path, rows, header="Time        Lat         Lon        DataPeak       DataMedian     ARFPeak",
+               comments="", fmt=("%8.2f", "%10.5f", "%11.5f", "%14.7e", "%14.7e", "%14.7e"))
+
+
+def export_peak_histories(directory, ev, res):
+    """Recover the six-column products exactly from a previously saved beam cube."""
+    with np.load(os.path.join(directory, os.path.basename(res["npz"]))) as cube:
+        grid = [cube["tau"], cube["glat"], cube["glon"], cube.get("direct_p")]
+        for stack in ("root", "lin"):
+            observed = peaks(cube[stack], *grid)
+            response = peaks(cube["arf_" + stack], *grid)
+            write_peak_history(directory, ev, res["name"], stack, observed, response)
+
+
 def write_peaks(filename, tau, pk_lin, pk_root, arf_lin, arf_root, nroot):
     """
     Peak file: one line per second, for the linear and the Nth-root stack.
@@ -1179,7 +1220,9 @@ def combine_cubes(regional, ev, out_dir, threshold=0.05):
         out["arf_" + key] = arf_metrics(
             total["arf_" + key], tau, glat, glon, lat_vec, lon_vec, ev["lat"], ev["lon"]
         )
-        pk = peaks(total[key], tau, glat, glon)
+        pk = peaks(total[key], tau, glat, glon, coverage)
+        point = peaks(total["arf_" + key], tau, glat, glon, coverage)
+        write_peak_history(out_dir, ev, out["name"], key, pk, point)
         pk["clean"], _ = isolated_power_peaks(
             total[key],
             total["arf_" + key],

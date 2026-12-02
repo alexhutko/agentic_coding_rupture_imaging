@@ -260,3 +260,14 @@ def event_parameters(ev, fast=False):
     if date == "2011-03-11" and 140 < ev["lon"] < 145:
         par["t_end"] = 240.0
     return par
+
+
+def event_filename(ev, base):
+    """Prefix each result file with the earthquake's place name."""
+    import re
+    import unicodedata
+
+    name = ev["place"].split(",")[0]
+    ascii_name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+    prefix = re.sub(r"[^A-Za-z0-9]+", "_", ascii_name).strip("_")
+    return prefix + "_" + base

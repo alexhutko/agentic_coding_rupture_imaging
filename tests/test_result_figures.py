@@ -1,0 +1,71 @@
+"""Regression checks for the published peak histories, snapshots and station counts."""
+
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+import bp_metrics
+import bp_plots
+from compare_earthscope import read_station_list
+
+
+class ResultFigureTests(unittest.TestCase):
+    def test_six_native_power_columns_and_grid_coverage(self):
+        with TemporaryDirectory() as temp:
+            ev = {"place": "Wenchuan, China"}
+            path = Path(temp)
+            # Row 0 lies beyond the common direct-P branch. The maximum
+            # there cannot enter the file or depress its spatial median.
+            grid = np.array([[90., 99., 99.], [3., 7., 0.], [1., 9., 0.]])
+            tau = np.array([-1., 0., 1.])
+            field = dict(root=grid, lin=grid*2, arf_root=grid*.25, arf_lin=grid*.5,
+                         tau=tau, glat=np.array([2., 32., 33.]), glon=np.array([3., 103., 104.]),
+                         direct_p=np.array([False, True, True]))
+            np.savez(path / "cube.npz", **field)
+            bp_metrics.export_peak_histories(path, ev, dict(name="EU", npz="cube.npz"))
+            for stack, factor in (("root", 1), ("lin", 2)):
+                file = path / bp_metrics.peak_filename(ev, "EU", stack)
+                self.assertEqual(file.read_text().splitlines()[0].split(),
+                                 "Time Lat Lon DataPeak DataMedian ARFPeak".split())
+                rows = np.loadtxt(file, skiprows=1)
+                np.testing.assert_array_equal(rows[:, 0], tau)
+                np.testing.assert_array_equal(rows[:2, 1:3], [[32., 103.], [33., 104.]])
+                np.testing.assert_allclose(rows[:2, 3:], np.array([[3., 2., .75], [9., 8., 2.25]])*factor)
+                self.assertTrue(np.isnan(rows[-1, 1:3]).all())
+
+    def test_snapshots_include_global_peak_and_only_local_maxima(self):
+        seconds = np.arange(-2, 14)
+        curve = [50, 8, 1, 7, 7, 4, 5, 4, 2, 1, 6, 9, 1, 0, 0, .5]
+        selected = bp_plots.snapshot_indices(seconds, curve, fraction=.05, separation_s=1)
+        self.assertEqual(selected.tolist(), [0, 3, 6, 11])
+        best = bp_plots.snapshot_indices(seconds, curve, limit=1)
+        self.assertEqual(best.tolist(), [0])
+        self.assertEqual(bp_plots.snapshot_indices([0, 1, 2], [0, 1, 3]).tolist(), [2])
+        self.assertFalse(len(bp_plots.snapshot_indices([0, 1], [0, 0])))
+
+    def test_each_mapped_pulse_has_a_boxed_time_even_if_weak(self):
+        m = dict(track_time=[7, 8, 9, 89], track_pow=[.8, 1, .7, .055],
+                 track_lon=[103, 103.1, 103.2, 104], track_lat=[31, 31.1, 31.2, 32])
+        fig, ax = plt.subplots()
+        ax.set(xlim=(102, 105), ylim=(30, 33))
+        points = bp_plots.draw_track(ax, m, {"t_end": 150})
+        self.assertEqual(len(points.get_offsets()), 2)
+        self.assertEqual({artist.get_text() for artist in ax.texts}, {"8 s", "89 s"})
+        self.assertTrue(all(a.get_bbox_patch() is not None for a in ax.texts))
+        plt.close(fig)
+
+    def test_count_station_ids_independently_of_success_finding_coordinates(self):
+        with TemporaryDirectory() as td:
+            p = Path(td) / "BP_NA_2026.11.30.03.07_stations.txt"
+            p.write_text("DATACENTER=IRISDMC\nDATASELECTSERVICE=https://service.earthscope.org/fdsnws/dataselect/1/\n"
+                         "IU MAJO 00 BHZ 2026-11-30T02:00:00 2026-11-30T04:00:00\n"
+                         "IU MAJO 10 HHZ 2026-11-30T02:00:00 2026-11-30T04:00:00\n"
+                         "CU ABC -- BHZ 2026-11-30T02:00:00 2026-11-30T04:00:00\n")
+            p.with_suffix(".coordinates.tsv").write_text("network\tstation\tlatitude\tlongitude\nIU\tMAJO\t36.5\t138.2\n")
+            stations = read_station_list(p)
+            self.assertEqual(set(stations), {"IU.MAJO", "CU.ABC"})
+            self.assertEqual(stations["IU.MAJO"], (36.5, 138.2))
+            self.assertTrue(np.isnan(stations["CU.ABC"]).all())

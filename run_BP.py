@@ -634,7 +634,7 @@ def process_array(job):
     n_lat, n_lon = len(lat_vec), len(lon_vec)
     pk, pk_arf = {}, {}
     for key in ["lin", "root"]:
-        pk[key] = bp_metrics.peaks(cube[key], tau, glat, glon)
+        pk[key] = bp_metrics.peaks(cube[key], tau, glat, glon, cube["direct_p"])
         clean, shape = bp_metrics.isolated_power_peaks(
             cube[key], arf[key], (n_lat, n_lon), par["peak_fraction"], cube["direct_p"]
         )
@@ -656,7 +656,8 @@ def process_array(job):
                     sep="\t",
                     file=log,
                 )
-        pk_arf[key] = bp_metrics.peaks(arf[key], tau, glat, glon)
+        pk_arf[key] = bp_metrics.peaks(arf[key], tau, glat, glon, cube["direct_p"])
+        bp_metrics.write_peak_history(job["out_dir"], ev, name, key, pk[key], pk_arf[key])
         res["arf_" + key] = bp_metrics.arf_metrics(
             arf[key], tau, glat, glon, lat_vec, lon_vec, ev["lat"], ev["lon"]
         )
