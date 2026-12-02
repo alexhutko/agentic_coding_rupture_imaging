@@ -7,28 +7,28 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-02 19:40:02 UTC
-AI dollars, estimated  $199.64 cumulative | cap $1000
-AI time, estimated     max/standard 5.35 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              83.9537 core-h | now 14.6 busy | peak 47.3 | cap 50
-CPU allocation         21 reserved | 50.0 available to project incl. reservations
-Local memory peak      103.30 GB | cap 500 GB
-Project disk           181.48 GB | cap 500 GB
-AI estimate through    2026-12-02 19:39:59 UTC | unpriced or missing 0
-Active worker groups   15 | within limits | reasoning floor xhigh; validation and iteration
+RUPTURE IMAGING   2026-12-02 19:50:00 UTC
+AI dollars, estimated  $200.41 cumulative | cap $1000
+AI time, estimated     max/standard 5.39 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              85.5882 core-h | now 6.0 busy | peak 47.3 | cap 50
+CPU allocation         12 reserved | 50.0 available to project incl. reservations
+Local memory peak      109.72 GB | cap 500 GB
+Project disk           194.50 GB | cap 500 GB
+AI estimate through    2026-12-02 19:49:54 UTC | unpriced or missing 0
+Active worker groups   7 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
-Backprojection         0/11 reference images complete | 1/390 catalog-only imaged
-50 Hz nearest sample   0/11 reference events | 1/390 catalog-only
-10 km station spacing  0/11 reference events | 1/390 catalog-only
-0.26 of shortest period 0/11 reference events | 1/390 catalog-only
+Backprojection         5/11 reference images complete | 3/390 catalog-only imaged
+50 Hz nearest sample   5/11 reference events | 3/390 catalog-only
+10 km station spacing  5/11 reference events | 3/390 catalog-only
+0.26 of shortest period 4/11 reference events | 3/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Acquisition            117 federated inventories | 14 event requests finished
-Other event outcomes   13 imaging | 0 insufficient data | 0 execution errors
+Other event outcomes   6 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
