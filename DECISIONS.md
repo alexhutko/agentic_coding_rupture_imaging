@@ -1,12 +1,12 @@
 # Operator decisions and working assumptions
 
-The investigator withdrew the previous implementation on December 1, 2026. The observations below document that iteration. The current restart uses the pinned EarthScope program. [Current reference guide](guides/backprojection.md)
+The investigator withdrew the previous implementation on December 1, 2026. The observations below document that iteration. The pinned EarthScope program provides the comparison calculation. Questions awaiting an answer are kept together. [Current sticking points](Current_sticking_points.md) [Current reference guide](guides/backprojection.md)
 
 This is the decision register for the M7+ rupture-imaging project. Section 4 of the detailed status records the current work and the evidence behind each checkpoint. The choices below distinguish decisions already made from questions that could change the project. [Live detailed status](STATUS_detailed.txt) · [Print copy of this register](pdfs/DECISIONS.pdf)
 
 The spending and computing decisions below apply when their stated triggers occur. The operator’s publication decision for the original prompt is recorded under the settled instructions.
 
-## Decisions that need an explicit instruction
+## Operating choices if a limit is reached
 
 | Decision | Current action | What your answer would change |
 |---|---|---|
@@ -54,6 +54,8 @@ On December 1, 2026, the operator authorized removal of the verbatim prompt and 
 
 Add an entry when a choice changes the event set, measurements, cost, interpretation, or publication permissions. Record the chosen option, the reason, and what observation would warrant revisiting it.
 
-## Local station clusters in regional backprojection
+## Station selection for the 2004 Sumatra earthquake
 
-For the 2004 Sumatra European array, apply the 30°–90° cut, identify unusually dense patches after SNR/MCCC QC, and retain high-quality local representatives. Give each representative the sum of the original neighborhood weights. In 105 bright frames, 102 locations agreed with the 137-station control and three shifted 36 km on the sampled grid. The alternative of re-estimating density across the thinned continent sometimes changed which burst ranked first. Reconsider the radius, correlation condition and retained count for another geometry if important bursts change relative to the full-array control. Use all QC-passed stations for the worldwide GSN comparison. [Station selection and measurements](https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/75888dd3bc51/guides/backprojection-audit.md)
+This is a historical test of the European receiver array. Of 139 stations that passed waveform screening, two lay beyond 90°. We imaged the same records twice, first with all 137 eligible stations, then with 114. We removed ten of the 23 stations in the northern Italian map window and thirteen elsewhere. We assigned the removed stations’ original weights to nearby retained stations so thinning would preserve the influence of each cluster.
+
+At each source time we found the trial source position with the highest beam power. Both station selections gave their largest power at 74 s, at a trial source 36 km west and 36 km north of the epicenter. Of the 105 time steps included in the published comparison, 102 gave the same position with both station sets. The other three moved by one 36 km grid interval. That grid was too coarse to measure smaller shifts. When we recalculated station weights across Europe after thinning, some selections gave the largest beam power at 122 s instead of 74 s. Neither source time refers to a station arrival. The two peaks competed in amplitude. [Historical station selection and measurements](https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/75888dd3bc51/guides/backprojection-audit.md)

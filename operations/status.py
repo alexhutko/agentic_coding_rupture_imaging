@@ -267,6 +267,8 @@ def refresh():
         "",
         "Phase                  " + phase,
         f"Catalog                {len(catalog)} events = {development} development + {production} production | post-restart production {info.get('production_done', 0)}/{production}",
+        "Reason for hold        " + info["hold_reason"],
+        "Questions for operator  " + info["operator_questions"] + " | Current_sticking_points.md",
         info["stage"],
         info["result"],
         "Next milestone         " + info["next"],

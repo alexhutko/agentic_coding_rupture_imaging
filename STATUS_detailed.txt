@@ -1,22 +1,29 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 05:20:00 UTC
-AI dollars, estimated  $100.24 cumulative | cap $1000
-AI time, estimated     max/standard 0.60 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+RUPTURE IMAGING   2026-12-02 05:21:15 UTC
+AI dollars, estimated  $100.80 cumulative | cap $1000
+AI time, estimated     max/standard 0.62 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
 Local CPU              5.1874 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
 Project disk           1.47 GB | cap 500 GB
-AI estimate through    2026-12-02 05:19:57 UTC | unpriced or missing 0
+AI estimate through    2026-12-02 05:21:14 UTC | unpriced or missing 0
 Active reference jobs  0 | within limits | reasoning floor xhigh; validation and iteration max
 
-Phase                  Backprojection validation | first development case complete | catalog production on hold
+Phase                  Developing and validating backprojection | catalog production on hold
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
-Palu, Indonesia | Australian-sector array | 36 stations | 0.25–1.0 Hz
+Reason for hold        Source tracking, spatial resolution and array dependence are unqualified. Other methods await backprojection validation.
+Questions for operator  None pending | Current_sticking_points.md
+Reference events        Maule, Tohoku and Wenchuan for source migration; Palu for archive reproduction.
 All 181 native square-root frames match. Both calibrated estimators recover the injection at 0 s. The historical and current earthquake images agree on two bursts and differ on the intervening path.
-Next milestone         Evaluate independent array geometry and QC-first station selection before extending the method to the other development earthquakes.
-Forecast               The Palu reference workflow took about 60 serial CPU-job minutes. Production runtime and AI cost forecasts await additional reference measurements.
+Next milestone         Measure fine-grid sampling, moving-source recovery and actual parallel scan time on the reference earthquakes.
+Forecast               Existing upstream Palu scan: 522 s on one or four allocated CPUs. Parallel rewrite timings are being measured.
 
 2. Project progress
+
+The present work is development and validation. The catalog is paused because
+reproducing the Palu peak table did not show that an array can locate a source as it
+moves. The investigator has already specified the next experiments. No decision is
+blocking them.
 
 Project phase. The replacement backprojection code has finished its first full
 development case, the Mw 7.5 Palu earthquake. The scientific work is still in
@@ -44,6 +51,11 @@ next scientific decision is whether the observed features survive an independent
 and station selection performed after waveform QC.
 
 3. Detailed status and measurements
+
+The native source loop runs serially. Its one- and four-CPU comparison used nearly
+identical CPU seconds. On the factor-one Palu grid the spacing was 0.1 degree. A
+separate, withdrawn Sumatra experiment used a 36 km source grid. Neither measurement
+supports kilometre-scale migration.
 
 Data and aperture. The Australian-sector virtual network retained 27 BHZ and nine HHZ
 channels at 30.49°–81.40° epicentral distance. The 0.25–1.0 Hz waveforms, response
@@ -86,6 +98,12 @@ measured memory and disk where available. The headline dollars and AI hours cove
 entire project, including the withdrawn work.
 
 4. Very detailed status, decisions and assumptions
+
+Current turn. The active turn was verified at max before scientific work. The
+immediate task is a documented delay-and-sum calculation, real parallel work over
+trial sources, and comparison to large events and known moving sources. Public
+operating status now states the scientific reason for the hold and where an
+investigator can find every question.
 
 01. Authorization and current scope. The investigator withdrew the previous
 implementation and required a clean restart, xhigh or higher for project development,

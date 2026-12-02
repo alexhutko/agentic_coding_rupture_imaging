@@ -1,23 +1,26 @@
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 05:20:00 UTC
-AI dollars, estimated  $100.24 cumulative | cap $1000
-AI time, estimated     max/standard 0.60 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+RUPTURE IMAGING   2026-12-02 05:21:15 UTC
+AI dollars, estimated  $100.80 cumulative | cap $1000
+AI time, estimated     max/standard 0.62 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
 Local CPU              5.1874 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
 Project disk           1.47 GB | cap 500 GB
-AI estimate through    2026-12-02 05:19:57 UTC | unpriced or missing 0
+AI estimate through    2026-12-02 05:21:14 UTC | unpriced or missing 0
 Active reference jobs  0 | within limits | reasoning floor xhigh; validation and iteration max
 
-Phase                  Backprojection validation | first development case complete | catalog production on hold
+Phase                  Developing and validating backprojection | catalog production on hold
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
-Palu, Indonesia | Australian-sector array | 36 stations | 0.25–1.0 Hz
+Reason for hold        Source tracking, spatial resolution and array dependence are unqualified. Other methods await backprojection validation.
+Questions for operator  None pending | Current_sticking_points.md
+Reference events        Maule, Tohoku and Wenchuan for source migration; Palu for archive reproduction.
 All 181 native square-root frames match. Both calibrated estimators recover the injection at 0 s. The historical and current earthquake images agree on two bursts and differ on the intervening path.
-Next milestone         Evaluate independent array geometry and QC-first station selection before extending the method to the other development earthquakes.
-Forecast               The Palu reference workflow took about 60 serial CPU-job minutes. Production runtime and AI cost forecasts await additional reference measurements.
+Next milestone         Measure fine-grid sampling, moving-source recovery and actual parallel scan time on the reference earthquakes.
+Forecast               Existing upstream Palu scan: 522 s on one or four allocated CPUs. Parallel rewrite timings are being measured.
 
 Read AGENTS.md, metaprompt.md and Project_iteration.md. Verify max for validation and iteration and xhigh or higher for other work. Use the pinned EarthScope checkout and its published event products. Record your inputs, comparisons and unresolved discrepancies. The retired results are historical.
 
 Backprojection is in reference-event validation. The first Palu Australian-sector comparison is complete. Of 401 frozen event IDs, nine are development references and 392 are production cases. Post-restart catalog production is at 0/392. MUSIC, compressive sensing and multiple centroid moment tensors remain on hold.
+Current turn. The active turn was verified at max before scientific work. The immediate task is a documented delay-and-sum calculation, real parallel work over trial sources, and comparison to large events and known moving sources. Public operating status now states the scientific reason for the hold and where an investigator can find every question.
 01. Authorization and current scope. The investigator withdrew the previous implementation and required a clean restart, xhigh or higher for project development, and max for validation and iteration. The new active validation turn recorded gpt-6.2-astra at max at 03:28:49 UTC on December 2. The earlier xhigh turn launched the deterministic linear jobs. AI accounting attributes effort to the active turn and keeps the project totals across the restart.
 02. Event identity and origin. Use the archive origin at 10:02:43 UTC on 2018-09-28, 0.1781 degrees south and 119.8401 degrees east, depth 10 km. Both observed series use this clock and the same Australian 0.25–1.0 Hz band. The local event directory includes the full USGS ID us1000h3p4. The 2018 attachment lacks a machine-readable station roster, so the cause of differences with that historical product remains unresolved.
 03. Data and station choice. EarthScope FedCatalog and routed providers supplied the public BHZ/HHZ records and station responses. The driver enforces direct P at 30–90 degrees and records successful and empty replies with input hashes. The native program thins dense geometry before fetching some records. We preserved that behavior for reproduction. Determining whether waveform QC followed by local thinning improves imaging is a further controlled experiment. Fifty and 100 stations are illustrative, not quotas.

@@ -14,6 +14,7 @@ DOCS = (
     "AGENTS.md",
     "metaprompt.md",
     "DECISIONS.md",
+    "Current_sticking_points.md",
     "Project_iteration.md",
     "TILLICUM.md",
     "guides/backprojection.md",
