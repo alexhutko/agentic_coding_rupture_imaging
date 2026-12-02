@@ -3,32 +3,31 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-02 16:00:00 UTC
+RUPTURE IMAGING   2026-12-02 16:10:00 UTC
 AI dollars, estimated  $168.71 cumulative | cap $1000
 AI time, estimated     max/standard 3.89 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              67.0618 core-h | now 1.0 busy | peak 47.3 | cap 50
-CPU allocation         10 reserved | 50.0 available to project incl. reservations
+Local CPU              67.5948 core-h | now 10.8 busy | peak 47.3 | cap 50
+CPU allocation         18 reserved | 50.0 available to project incl. reservations
 Local memory peak      78.18 GB | cap 500 GB
-Project disk           88.23 GB | cap 500 GB
+Project disk           75.74 GB | cap 500 GB
 AI estimate through    2026-12-02 15:59:38 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Active worker groups   13 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection reference comparisons and validation
+Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         10/11 reference images complete | 0/390 catalog-only imaged
-50 Hz nearest sample   0/11 reference events | 0/390 catalog-only
+Backprojection         0/11 reference images complete | 1/390 catalog-only imaged
+50 Hz nearest sample   0/11 reference events | 1/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            88 federated inventories | 13 event requests finished
-Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
-Current constraint     The shared queue starts the 50 Hz series after the last original
-                       reference calculation. Each subsequent event starts when its
-                       federated acquisition and host resources are ready.
+Acquisition            89 federated inventories | 13 event requests finished
+Other event outcomes   12 imaging | 0 insufficient data | 0 execution errors
+Current constraint     Ready events share available CPU and RAM. Other events await
+                       federated input.
 Questions for operator  None pending | Current_sticking_points.md
 The 50 Hz nearest-sample catalog solver is ready. Reference and catalog imaging share
     the
