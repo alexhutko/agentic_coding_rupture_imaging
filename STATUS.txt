@@ -1,13 +1,13 @@
-RUPTURE IMAGING   2026-12-02 02:50:00 UTC
-AI dollars, estimated  $73.23 cumulative | cap $1000
-AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.10 h
-Local CPU              2.0780 core-h | peak 12.5 busy CPUs | cap 80
-Local memory peak      1.95 GB | cap 500 GB
+RUPTURE IMAGING   2026-12-01 18:57:20 PST
+AI dollars, estimated  $75.20 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.21 h
+Local CPU              2.4880 core-h | peak 12.5 busy CPUs | cap 80
+Local memory peak      2.21 GB | cap 500 GB
 Project disk           1.34 GB | cap 500 GB
-AI estimate through    2026-12-02 02:49:59 UTC | unpriced or missing 0
-Active reference jobs  1 | within limits | reasoning floor xhigh
+AI estimate through    2026-12-01 18:57:18 PST | unpriced or missing 0
+Active reference jobs  4 | within limits | reasoning floor xhigh
 
-Clean restart. EarthScope full-resolution reference run in progress.
-Palu, Australia: original upstream code processed raw waveforms, accepted 36 stations and wrote a coarse diagnostic peak table. Scientific acceptance remains open.
-Next milestone         Compare the complete upstream full-resolution peak track and point-source response against the archived Palu Australian product.
+Palu backprojection reference qualification in progress.
+A frozen-input 169-point run reproduced the original EarthScope peak table and station file byte for byte. Its 36 final records include 27 BHZ and 9 HHZ channels. Full-resolution comparison pending.
+Next milestone         Compare square-root and linear results on 3,782 points, verify both movies, and test the point-source weights against station-specific synthetics.
 Forecast               First matched-case benchmark, roughly 0.5–1.5 active AI h at xhigh/standard and $10–40 additional (planning estimate). Whole-catalog forecast pending rebenchmark.
