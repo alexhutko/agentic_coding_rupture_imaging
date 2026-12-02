@@ -1,26 +1,26 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 17:20:00 PST
-Backprojection reference audit in progress.
-Scientific acceptance is open. Prototype products are available for inspection. Other methods and the production catalog are on hold.
-AI cost (est.)       $64.07 used  |  $935.93 budget left of $1,000
-AI usage             last record 2026-12-01 17:19:56 PST  |  26 new responses (+$2.66) since previous report
+RUPTURE IMAGING   2026-12-01 17:21:17 PST
+Backprojection reference validation.
+Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
+AI cost (est.)       $64.60 used  |  $935.40 budget left of $1,000
+AI usage             last record 2026-12-01 17:21:14 PST  |  6 new responses (+$0.53) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.7 h
-AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.7592 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+AI time remaining    high/standard 29.0 h  |  xhigh/standard 10.0 h  (39 h total)
+Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
 Project disk         1.11 GB allocated  |  cap 500 GB
-Local seismic jobs   1 running
-AI cost forecast     ~$900 additional  |  ~$964 total
+Local seismic jobs   0 running
+AI cost forecast     ~$900 additional  |  ~$965 total
 Cap check            within current guidance
 
 2. Medium-level status
 Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Completed: Published Project_iteration.md and its print copy with the investigator’s criticisms and follow-up criteria.
-Next: Test the documented BP scan against an independent calculation and compare real earthquake images with archived EarthScope products.
+Completed: Recomputed the Sumatra European and Tohoku North American BP figures, tested localized station thinning, profiled the documented scan, and compared two regional arrays and the observed GSN trial to EarthScope.
+Next: Check Tohoku burst locations against independent regional waveforms and event-specific array resolution before clearing BP for catalog execution.
 Elapsed forecast: Reference validation in progress. A catalog completion forecast depends on reference acceptance.
 
 Methods, in development order
-  Backprojection — Reference images under scientific review. Check: Measure peak tracks and resolution against archived regional arrays. Check calculation independently.
+  Backprojection — Sumatra thinning verified against the full eligible array. Scientific acceptance remains open.. Check: Palu peak UTC within 0.75 s under matched band. Tohoku North America strongest peaks remain 135 km apart in the 30 s smoothing comparison.
   MUSIC — All reference images and two rank sweeps complete. Check: Compare subspace images with Palu and Tohoku reference outputs.
   Compressive sensing — All reference images and three penalty sweeps complete. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
   Multi-CMT — Global-waveform fits available for all nine references. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
@@ -39,14 +39,14 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 712.4 GB available; 550.3 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 712.6 GB available; 550.6 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
   Typical disk estimate: 265 GiB peak on one volume, 318 GiB with margin; the heavy case can exceed the cap.
 
 Compute and spending
-  Astra 6.2 Standard speed. Medium for routine work, High for methods and validation, targeted Xhigh for unresolved discrepancies.
+  Planned effort for this review: High for coding and validation, Xhigh for method choices and conflicting observations. The usage lines show the settings actually recorded by the client.
   CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
   AI dollars use local Astra token records and estimated cache pricing. Elapsed AI excludes logged tool waits.
   Local CPU-hours are kernel CPU time; peak busy CPUs are sampled. The peak RAM counter covers all instrumented workers.
@@ -58,7 +58,7 @@ Evidence and handoff
   Live reports share this snapshot. Next regular refresh: 2026-12-01 17:30:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 17:20:00 PST
+Snapshot: 2026-12-01 17:21:17 PST
 Operator notes last revised: 2026-12-02T00:46+00:00
 
 Products present at this snapshot
@@ -76,7 +76,10 @@ Reference and catalog attempts on this host
     2026-12-01 23:07 UTC  2008_05_12_M7.9_Wenchuan_usp000g650 / Compressive sensing — finished
 
 Current work and next checkpoints
-  - Reviewed geometry, waveform figures, phase selection, code, peak tracks and print legibility. The dedicated Project_iteration page records findings. Separate 1- and 4-CPU timings for Palu and Tohoku are available for the original BP calculation.
+  - Project_iteration.md records the investigator’s criticisms and the corrected Sumatra case. guides/backprojection-audit.md links the data, reproducible tests and remaining scientific differences.
+  - Sumatra EU had 139 legacy stations. The direct-P aperture retained 137. Local thinning retained 114, including 13 of the original 23 in the northern Italian map window. Strongest burst was 74 s in both controls. 102/105 bright frames retained identical peak cells, three moved one 36 km cell. The origin-time response was 65 by 75 km on a 5 km grid.
+  - Tohoku: surveyed 3,389 event-epoch network-station IDs through the EarthScope federator, with both BHZ and HHZ. Retrieved 138 actual GSN channels, retained 58 stations at 0.05–0.25 Hz. None of 72 held-out signed-onset checks on 12 rejected candidates supported a polarity flip under the stated criteria.
+  - The checked waveform, rupture, station and selection figures are saved in the Sumatra and Tohoku development BP directories. The earlier files are archived separately under results/validation/bp-prototype-before-review.
   - Acquisition and products: all nine references have staged observations and four method results. Each figures directory contains its station map, observed waveforms and CSV roster. Existing inversions and movies were retained.
   - Backprojection: all nine reference events have products. Türkiye’s alternative Alaska array supplied 211 independent stations. The original seven-station result is retained for comparison.
   - MUSIC ranks 1–3 shared three bright frames on Palu and 20 on Tohoku. Tohoku peak time shifted from 0 to 8 s across ranks. Sparse held-out scores ranged from −4% to 11% at Palu, 22–24% at Tohoku and 25–31% at Illapel. The low-penalty Illapel fit had weak convergence. See validation/spectral-sensitivity.csv. In 27 Illapel solver checks, increasing the inner iteration limit left the strongest grid point unchanged in all three sampled windows. The weak-penalty 60 s window retained a 0.15 relative gap.
@@ -84,6 +87,7 @@ Current work and next checkpoints
   - Catalog: the frozen list contains 401 unique event IDs. Hold the production rollout for method validation and measured resource checks.
 
 Ambiguities resolved and why
+  - The prior 25–94 degree selector admitted two out-of-aperture Sumatra stations. BP now enforces 30–90 degrees even on legacy inputs. In the validation runs the observed and point-source float32 planes were identical before and after the scan optimization for Palu and Tohoku with unchanged stations.
   - Used the USGS preferred Chignik ID together with its NEIC alias so that the Japanese test maps to a single catalog event.
   - Selected the later Mw7.5 Türkiye earthquake for supershear development. Kept the Mw7.8 mainshock in the catalog.
   - An empty selection can indicate either absent coverage or a block. Only an empty one-minute waveform control starts the automatic 330 s wait; any matching samples clear that question.
@@ -103,6 +107,7 @@ Working assumptions and limitations
   - Short-period plots use saved station indices checked against the staged input geometry, including the actual imaged subset. Multi-CMT station roles and observed/predicted displacement come directly from the saved fit.
 
 Operator decisions and triggers
+  - Use targeted dense-patch representatives after waveform QC, preserving each patch’s original geographic weight. Compare each new geometry against its full-array control and leave the worldwide GSN unthinned.
   - Continue CPU work under the shared caps. A forecast above the AI budget or an actual GPU run requires an operator decision.
   - Use the 17 public Japanese sites surviving Chignik QC for main-burst timing. Cross-check finer locations with an independent array. Adding 73 F-net coordinates yielded no narrower epicentral point-source footprint. A direct waveform comparison remains conditional on access.
   - For future direct-P runs, use both BHZ and HHZ through both federators across all azimuths at 30–90 degrees. Build coherent swaths, test the lower-frequency GSN separately, and document and test any P-onset polarity corrections. The historical BHZ-only regional examples do not meet this specification.

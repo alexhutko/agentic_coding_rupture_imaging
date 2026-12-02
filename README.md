@@ -8,24 +8,24 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Backprojection reference audit in progress. Scientific acceptance is open. Prototype products are available for inspection. Other methods and the production catalog are on hold.
+Backprojection reference validation. Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
 
-Snapshot at 2026-12-01 17:20:00 PST.
+Snapshot at 2026-12-01 17:21:17 PST.
 
 ```text
-AI cost (est.)       $64.07 used  |  $935.93 budget left of $1,000
-AI usage             last record 2026-12-01 17:19:56 PST  |  26 new responses (+$2.66) since previous report
+AI cost (est.)       $64.60 used  |  $935.40 budget left of $1,000
+AI usage             last record 2026-12-01 17:21:14 PST  |  6 new responses (+$0.53) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.7 h
-AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.7592 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+AI time remaining    high/standard 29.0 h  |  xhigh/standard 10.0 h  (39 h total)
+Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
 Project disk         1.11 GB allocated  |  cap 500 GB
-Local seismic jobs   1 running
-AI cost forecast     ~$900 additional  |  ~$964 total
+Local seismic jobs   0 running
+AI cost forecast     ~$900 additional  |  ~$965 total
 Cap check            within current guidance
 ```
 
-Next milestone: Test the documented BP scan against an independent calculation and compare real earthquake images with archived EarthScope products.
+Next milestone: Check Tohoku burst locations against independent regional waveforms and event-specific array resolution before clearing BP for catalog execution.
 
 <!-- status:end -->
 
