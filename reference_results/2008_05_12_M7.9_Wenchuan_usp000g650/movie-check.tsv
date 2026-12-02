@@ -1,0 +1,7 @@
+movie	frames	fps	width_px	height_px	first_last_mean_abs_8bit	middle_first_mean_abs_8bit
+Wenchuan_anim_AF_az245.mp4	183	6/1	880	660	0.222	7.704
+Wenchuan_anim_AK_az020.mp4	183	6/1	880	660	0.144	4.249
+Wenchuan_anim_AU_az115.mp4	183	6/1	880	660	0.203	5.27
+Wenchuan_anim_AU_az165.mp4	183	6/1	880	660	0.226	6.416
+Wenchuan_anim_EU_az315.mp4	183	6/1	880	660	0.102	3.031
+Wenchuan_anim_GLOBAL_LF.mp4	183	6/1	880	660	0.113	2.31

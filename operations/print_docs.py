@@ -35,7 +35,7 @@ DOCS += tuple(
     and (
         p.name == "README.md"
         or p.suffix == ".txt"
-        or (root == "guides" and p.suffix == ".md")
+        or p.suffix == ".md"
     )
 )
 WEB = "https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/main/"

@@ -1,0 +1,6 @@
+Wenchuan, China. EarthScope omits station IDs. Overlapping symbols may conceal stations. The station
+maps show the two apertures. Red on the left marks stations used here. The EarthScope count is exact
+only when the archive supplies a station list. Peak locations are compared at common times relative
+to the catalog origin. An EarthScope square is shown when the local maximum passed the half-power
+footprint test and both images exceeded the plotting threshold. The historical archive supplies peak
+values, without the half-power footprint at each time.

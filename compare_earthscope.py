@@ -38,8 +38,24 @@ def station_panel(path):
     w, h = im.size
     if not (0.70 < w / h < 1.05):
         return None, None
+    # Locate the four map spines in the upper-right quadrant. Older
+    # EarthScope sheets have a neighboring source map at the left edge.
+    dark = np.asarray(im).max(axis=2) < 210
+    cols = np.flatnonzero(dark[round(0.065 * h) : round(0.37 * h)].mean(axis=0) > 0.78)
+    cols = cols[cols > 0.54 * w]
+    rows = np.flatnonzero(
+        dark[:, round(0.59 * w) : round(0.90 * w)].mean(axis=1) > 0.78
+    )
+    rows = rows[(rows > 0.015 * h) & (rows < 0.455 * h)]
+    if (
+        len(cols) < 2
+        or len(rows) < 2
+        or cols[-1] - cols[0] < 0.25 * w
+        or rows[-1] - rows[0] < 0.26 * h
+    ):
+        return None, None
     patch = im.crop(
-        (round(0.501 * w), round(0.040 * h), round(0.969 * w), round(0.434 * h))
+        (int(cols[0]) - 1, int(rows[0]) - 1, int(cols[-1]) + 2, int(rows[-1]) + 2)
     )
     rgb = np.asarray(patch)
     mask = (rgb[:, :, 0] > 190) & (rgb[:, :, 1] < 90) & (rgb[:, :, 2] < 90)
@@ -88,26 +104,27 @@ def read_station_list(path):
 
 
 def pairs(arrays, archived, ev):
-    options = []
-    for code in sorted(archived):
-        for r in arrays:
-            if code == "GSN":
-                if r["name"] == "GLOBAL_LF":
-                    options.append((0.0, code, r["name"]))
-            elif code in bp_params.FIXED_ARRAY_CENTERS and r["kind"] == "regional":
-                az = bp_stack.dist_az(
-                    ev["lat"], ev["lon"], *bp_params.FIXED_ARRAY_CENTERS[code]
-                )[1]
-                diff = abs((az - r["az_center"] + 180) % 360 - 180)
-                if diff <= bp_params.AZ_HALFWIDTH:
-                    options.append((diff, code, r["name"]))
-    taken = set()
-    matched = {}
-    for diff, code, name in sorted(options):
-        if code not in matched and name not in taken:
-            matched[code] = name
-            taken.add(name)
-    return matched
+    """Match the actual regional arrays and allow two azimuth ranges on a continent."""
+    result = []
+    for r in arrays:
+        if r["kind"] == "global":
+            if "GSN" in archived:
+                result.append(("GSN", r["name"]))
+            continue
+        scores = []
+        for code, position in bp_params.FIXED_ARRAY_CENTERS.items():
+            if code not in archived:
+                continue
+            az = bp_stack.dist_az(ev["lat"], ev["lon"], *position)[1]
+            difference = abs((az - r["az_center"] + 180) % 360 - 180)
+            same_region = code == r["name"].split("_")[0]
+            if difference <= bp_params.AZ_HALFWIDTH or (
+                same_region and difference <= 2 * bp_params.AZ_HALFWIDTH
+            ):
+                scores.append((difference, code))
+        if scores:
+            result.append((min(scores)[1], r["name"]))
+    return result
 
 
 def compare(event_dir, archive):
@@ -116,6 +133,8 @@ def compare(event_dir, archive):
     files = {
         official_array(p): p for p in archive.glob("*PeakAmps.txt") if official_array(p)
     }
+    if not archive.is_dir():
+        raise FileNotFoundError(archive)
     offers = pairs(arrays, files, ev)
     meta_path = archive / "meta_data.json"
     meta = (
@@ -128,7 +147,7 @@ def compare(event_dir, archive):
         raise ValueError("EarthScope origin time is required for time registration")
     offset = float(UTCDateTime(origin) - UTCDateTime(ev["time"])) if origin else 0.0
     rows = []
-    for code, name in offers.items():
+    for code, name in offers:
         res = next(r for r in arrays if r["name"] == name)
         local = read_station_list(event_dir / ("stations_" + name + ".txt"))
         external = {}
@@ -156,7 +175,7 @@ def compare(event_dir, archive):
         n_es = (
             str(len(external))
             if external
-            else ("≥ " + str(visible) + " visible groups" if visible else "unreported")
+            else ("≥ " + str(visible) if visible else "unreported")
         )
         with np.load(event_dir / Path(res["npz"]).name) as z:
             tau = z["tau"]
@@ -240,7 +259,7 @@ def compare(event_dir, archive):
         ax.set_title(
             "EarthScope " + code + " · N stations " + ("= " if external else "") + n_es,
             loc="left",
-            fontsize=9,
+            fontsize=8.5,
         )
         ax = axes[1, 0]
         ax.plot(tau, z, "k", lw=1.3, label="This study")
@@ -309,7 +328,12 @@ def compare(event_dir, archive):
             left=0.1, right=0.96, top=0.87, bottom=0.12, wspace=0.31, hspace=0.27
         )
         bp_plots.save_figure(
-            fig, ev, event_dir, "EarthScope_comparison_" + code, caption, True
+            fig,
+            ev,
+            event_dir,
+            "EarthScope_comparison_" + code + "_" + name,
+            caption,
+            True,
         )
         rows.append(
             (
