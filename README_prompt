@@ -1,11 +1,11 @@
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 02:40:00 UTC
-AI dollars, estimated  $70.37 cumulative | cap $1000
-AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 2.93 h
-Local CPU              1.8463 core-h | peak 12.5 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 02:50:00 UTC
+AI dollars, estimated  $73.23 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.10 h
+Local CPU              2.0780 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      1.95 GB | cap 500 GB
-Project disk           1.31 GB | cap 500 GB
-AI estimate through    2026-12-02 02:39:55 UTC | unpriced or missing 0
+Project disk           1.34 GB | cap 500 GB
+AI estimate through    2026-12-02 02:49:59 UTC | unpriced or missing 0
 Active reference jobs  1 | within limits | reasoning floor xhigh
 
 Clean restart. EarthScope full-resolution reference run in progress.
