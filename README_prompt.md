@@ -4,15 +4,15 @@
 
 ```text
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 18:10:00 UTC
-AI dollars, estimated  $180.50 cumulative | cap $1000
-AI time, estimated     max/standard 4.52 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              74.8565 core-h | now 0.0 busy | peak 47.3 | cap 50
-CPU allocation         6 reserved | 50.0 available to project incl. reservations
-Local memory peak      85.98 GB | cap 500 GB
-Project disk           128.30 GB | cap 500 GB
-AI estimate through    2026-12-02 18:09:49 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+RUPTURE IMAGING   2026-12-02 18:20:00 UTC
+AI dollars, estimated  $183.98 cumulative | cap $1000
+AI time, estimated     max/standard 4.63 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              75.9369 core-h | now 10.0 busy | peak 47.3 | cap 50
+CPU allocation         17 reserved | 50.0 available to project incl. reservations
+Local memory peak      88.30 GB | cap 500 GB
+Project disk           132.24 GB | cap 500 GB
+AI estimate through    2026-12-02 18:19:28 UTC | unpriced or missing 0
+Active worker groups   12 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -20,13 +20,14 @@ Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 3/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 3/390 catalog-only
+Backprojection         0/11 reference images complete | 3/390 catalog-only imaged
+50 Hz nearest sample   0/11 reference events | 3/390 catalog-only
+10 km station spacing  0/11 reference events | 3/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Acquisition            108 federated inventories | 14 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
+Other event outcomes   11 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
@@ -54,6 +55,12 @@ Read AGENTS.md, metaprompt.md and Project_iteration.md. Verify max for validatio
 
 401 frozen earthquakes. References and catalog execution are authorized. No investigator
     decision is pending.
+For 20 to 10 km station spacing, the weaker Mandalay source shifted 5.27 km and all six
+    peak
+    times stayed unchanged. The same source shifted 4.07 km from 10 to 5 km. Every
+    successive change from 5 km through the unthinned control met the 3 km threshold.
+    The
+    catalog uses the existing 10 km comparison to the full array.
 The selected 10 km spacing passed at every finer tested spacing on the Elbistan, Illapel
     and
     Mandalay arrays. On a 0.25 km refinement it retained 116 of 176, 524 of 635 and 663
