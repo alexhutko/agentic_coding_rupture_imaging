@@ -3,12 +3,12 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-02 14:30:00 UTC
+RUPTURE IMAGING   2026-12-02 14:40:00 UTC
 AI dollars, estimated  $151.69 cumulative | cap $1000
 AI time, estimated     max/standard 2.95 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              56.0117 core-h | peak 47.3 busy CPUs | cap 50
+Local CPU              57.4972 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      74.87 GB | cap 500 GB
-Project disk           85.41 GB | cap 500 GB
+Project disk           90.66 GB | cap 500 GB
 AI estimate through    2026-12-02 10:23:16 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -22,7 +22,7 @@ Backprojection         7/11 reference images complete | 0/390 catalog-only image
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            69 federated inventories | 13 event requests finished
+Acquisition            70 federated inventories | 13 event requests finished
 Other event outcomes   4 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the
                        reference comparisons.
