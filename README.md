@@ -1,73 +1,39 @@
 # Earthquake rupture imaging
 
-This project compares four ways of imaging a large earthquake as its rupture unfolds. The goal is to validate each method against published cases and then attempt the global M7.0+ catalog since 2000, reporting the outcome for every event.
+The goal is to image where and when large earthquakes radiate seismic waves and to test each inference against observations and published studies. **This project is developed by AI using publicly available data.** The investigator withdrew the first implementation. Backprojection is being restarted from the published IRIS/EarthScope program. Conventional BP must pass reference-event review before work on MUSIC, compressive sensing, multiple centroid moment tensors or catalog production resumes.
 
-**This work was done by AI using only publicly available data and references.** The guides distinguish synthetic teaching figures from observed-event measurements. CPU development and reference validation are underway.
-
-<!-- status:start -->
-
-## Current status
-
-Restart authorized. Previous scientific implementation withdrawn. Fresh EarthScope baseline in progress. No catalog runs or other methods authorized during BP qualification.
-
-Snapshot at 2026-12-01 18:30:16 PST.
+<!-- live -->
 
 ```text
-AI cost (est.)       $67.31 used  |  $932.69 budget left of $1,000
-AI usage             last record 2026-12-01 18:30:16 PST  |  1 new response (+$0.15) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.8 h
-AI time remaining    xhigh/standard 39.0 h  (39 h total)
-Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         1.11 GB allocated  |  cap 500 GB
-Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$967 total
-Cap check            within current guidance
+RUPTURE IMAGING   2026-12-02 02:40:00 UTC
+AI dollars, estimated  $70.37 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 2.93 h
+Local CPU              1.8463 core-h | peak 12.5 busy CPUs | cap 80
+Local memory peak      1.95 GB | cap 500 GB
+Project disk           1.31 GB | cap 500 GB
+AI estimate through    2026-12-02 02:39:55 UTC | unpriced or missing 0
+Active reference jobs  1 | within limits | reasoning floor xhigh
+
+Clean restart. EarthScope full-resolution reference run in progress.
+Palu, Australia: original upstream code processed raw waveforms, accepted 36 stations and wrote a coarse diagnostic peak table. Scientific acceptance remains open.
+Next milestone         Compare the complete upstream full-resolution peak track and point-source response against the archived Palu Australian product.
+Forecast               First matched-case benchmark, roughly 0.5–1.5 active AI h at xhigh/standard and $10–40 additional (planning estimate). Whole-catalog forecast pending rebenchmark.
 ```
 
-Next milestone: Run the stock EarthScope program and compare with a published regional event product.
+<!-- /live -->
 
-<!-- status:end -->
+## EarthScope reference
 
-## Run a reference event
+The first case is the 2018 Palu, Indonesia earthquake recorded towards Australia. The driver invokes the upstream main program on raw MiniSEED and epoch-matched StationXML. The source, package versions, settings, receiver list, input checksums and comparison with the historical EarthScope product belong with each result. [Reference guide](guides/backprojection.md) · [EarthScope implementation](https://github.com/iris-edu/backprojection) · [Palu archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2018/es-dp-bp_eseid-10953070/)
 
-Install the repository in a Python environment with `python -m pip install -e .`. Install FFmpeg for movies. From the checkout, run `./run_BP.py palu --cpus 4` for the published Australian array or `./run_BP.py tohoku --cpus 4` for North America. The first run fetches the pinned public SAC example and later runs reuse its quality-controlled traces. `./run_MUSIC.py` and `./run_CS.py` accept the same event and array options. On the shared project host, invoke scientific scripts through the resource wrapper in AGENTS.md. The [frozen USGS catalog](catalog/events.csv) contains 401 origins. Nine are marked as reference events.
+| Project document | Print |
+|---|---|
+| [Scientific specification](metaprompt.md) | [PDF](pdfs/metaprompt.pdf) |
+| [Investigator’s criticisms and iteration history](Project_iteration.md) | [PDF](pdfs/Project_iteration.pdf) |
+| [Backprojection reference guide](guides/backprojection.md) | [PDF](pdfs/guides/backprojection.pdf) |
+| [System status](STATUS.txt) and [detailed status](STATUS_detailed.txt) | [Status PDF](pdfs/STATUS.pdf) · [Detailed PDF](pdfs/STATUS_detailed.pdf) |
+| [Handoff](README_prompt) and [operator decisions](DECISIONS.md) | [Handoff PDF](pdfs/README_prompt.pdf) · [Decisions PDF](pdfs/DECISIONS.pdf) |
+| [Resource limits](USAGE_CAP.txt) and [operating instructions](AGENTS.md) | [Limits PDF](pdfs/USAGE_CAP.pdf) · [Instructions PDF](pdfs/AGENTS.pdf) |
+| [Tillicum guide](TILLICUM.md) | [PDF](pdfs/TILLICUM.pdf) |
 
-Event folders use the UTC origin date, magnitude to one decimal place, locality and complete USGS ID. For example, the Tohoku earthquake is `2011_03_11_M9.1_Tohoku_official20110311054624120_30`. The four run commands accept the full name, original ID, catalog alias or short reference name. The inventory lists all 401 names. [Frozen catalog](catalog/events.csv)
-
-Open `figures/stations.png` and `figures/waveforms.png` inside a method result to see the receivers and observations behind that image. The adjacent `stations.csv` lists each receiver, coordinates, epicentral distance and role. For an example, see the [Palu station map](guides/figures/backprojection-palu-stations.png) and [Palu waveforms](guides/figures/backprojection-palu-waveforms.png).
-
-The investigator’s review of the Tohoku and Palu backprojections records the problems found in the data selection, figures, code and scientific interpretation, with the evidence required to resolve them. [Project iteration](Project_iteration.md) · [PDF](pdf/Project_iteration.pdf)
-
-## Method guides
-
-| Method | What to look for | Print |
-|---|---|---|
-| [Backprojection](guides/backprojection.md) | Coherent P-wave radiation, array response and how to choose station count | [PDF](pdf/guides/backprojection.pdf) |
-| [MUSIC](guides/music.md) | Subspace peaks and their stability under a change of signal rank | [PDF](pdf/guides/music.pdf) |
-| [Compressive sensing](guides/compressive-sensing.md) | Sparse bursts, held-out predictions and regularization sensitivity | [PDF](pdf/guides/compressive-sensing.pdf) |
-| [Multi-CMT](guides/multi-cmt.md) | Long-period moment release, waveform fit and resolvable subevents | [PDF](pdf/guides/multi-cmt.pdf) |
-
-Each guide includes a clean and a low-trust example and per-event CPU, RAM and disk estimates. The [comparison conventions](guides/comparisons.md) define common map and plot limits, resource estimates and validation measurements. [Print version](pdf/guides/comparisons.pdf)
-
-## Data and shared resources
-
-Discover channels across providers through EarthScope FedCatalog and EIDA routing. Request station metadata and waveforms from their actual data centers. A federated access check retrieved a GEOFON waveform and its instrument response from Germany. Cache serial bulk downloads and record provenance and missing coverage. For Japan, NIED publishes F-net station and moment-tensor information. Treat registered waveform access separately from anonymous FDSN coverage. [EarthScope federation](https://service.earthscope.org/irisws/fedcatalog/1/) · [EIDA routing](https://www.orfeus-eu.org/data/eida/webservices/routing/) · [NIED data access](https://www.hinet.bosai.go.jp/about_data/?LANG=en)
-
-The values in USAGE_CAP.txt are ceilings for the **entire project**, shared across methods, simultaneous events and hosts. Each host must also keep at least 20% of CPU and RAM available, counting every user's load. On a 96-CPU host with 60 CPUs busy on unrelated jobs, about 16.8 CPUs remain under the host ceiling even with a project cap of 80. RAM works the same way using available memory and outstanding reservations. Other users can change the headroom between samples. Disk use must fit both the project budget and actual free/quota space. Charge only project AI activity to the shared dollar and time budgets. Declare overlapping local/cluster reservations before submission. [Live limits](USAGE_CAP.txt) · [Operating instructions](AGENTS.md)
-
-## Project files and print copies
-
-| Document | Source | PDF |
-|---|---|---|
-| Sysadmin status | [Text](STATUS.txt) | [PDF](pdf/STATUS.pdf) |
-| Detailed status | [Text](STATUS_detailed.txt) | [PDF](pdf/STATUS_detailed.pdf) |
-| Operator decisions and assumptions | [Decision register](DECISIONS.md) | [PDF](pdf/DECISIONS.pdf) |
-| Handoff prompt | [Text](README_prompt) | [PDF](pdf/README_prompt.pdf) |
-| Resource guidance | [Text](USAGE_CAP.txt) | [PDF](pdf/USAGE_CAP.pdf) |
-| Running on Tillicum | [Slurm guide](TILLICUM.md) | [PDF](pdf/TILLICUM.pdf) |
-| Operating instructions | [Markdown](AGENTS.md) | [PDF](pdf/AGENTS.pdf) |
-| Current specification | [Markdown](metaprompt.md) | [PDF](pdf/metaprompt.pdf) |
-| Project overview | [README](README.md) | [PDF](pdf/README.pdf) |
-
-The local reporter refreshes the two status files, the handoff, the overview and their PDFs every ten minutes without an AI call. Cap edits are checked every minute. The live reports show parsed limits. The cap file and its own PDF are published after review. The [estimate workbook](rupture-imaging-estimate.xlsx) contains cost scenarios and disk assumptions. Keep waveforms, private configuration and runtime state outside the public repository.
+The limits apply to the entire project. Shared hosts must leave at least 20% of CPU and RAM available after accounting for other users. The status timer checks limits every minute and publishes every ten minutes without an AI call. Raw data, private credentials and the verbatim original prompt stay outside Git.

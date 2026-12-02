@@ -4,13 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rupture-imaging"
-version = "0.1.0"
-description = "Public seismic waveform acquisition and earthquake rupture imaging"
+version = "0.2.0"
+description = "Reproducible EarthScope backprojection reference runs"
 requires-python = ">=3.11"
-dependencies = ["obspy>=1.4", "numpy>=1.24", "scipy>=1.11", "matplotlib>=3.7", "requests>=2.28", "numba>=0.59", "pyproj>=3.5", "threadpoolctl>=3"]
+dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "basemap", "basemap-data-hires", "requests", "Pillow"]
 
 [tool.setuptools]
-packages = ["rupture"]
-
-[tool.setuptools.package-data]
-rupture = ["coastline-110m.json"]
+packages = ["rupture_imaging"]

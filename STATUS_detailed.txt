@@ -1,90 +1,28 @@
+RUPTURE IMAGING   2026-12-02 02:40:00 UTC
+AI dollars, estimated  $70.37 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 2.93 h
+Local CPU              1.8463 core-h | peak 12.5 busy CPUs | cap 80
+Local memory peak      1.95 GB | cap 500 GB
+Project disk           1.31 GB | cap 500 GB
+AI estimate through    2026-12-02 02:39:55 UTC | unpriced or missing 0
+Active reference jobs  1 | within limits | reasoning floor xhigh
+
+Clean restart. EarthScope full-resolution reference run in progress.
+Palu, Australia: original upstream code processed raw waveforms, accepted 36 stations and wrote a coarse diagnostic peak table. Scientific acceptance remains open.
+Next milestone         Compare the complete upstream full-resolution peak track and point-source response against the archived Palu Australian product.
+Forecast               First matched-case benchmark, roughly 0.5–1.5 active AI h at xhigh/standard and $10–40 additional (planning estimate). Whole-catalog forecast pending rebenchmark.
+
 1. High-level status
-RUPTURE IMAGING   2026-12-01 18:30:16 PST
-Restart authorized. Previous scientific implementation withdrawn.
-Fresh EarthScope baseline in progress. No catalog runs or other methods authorized during BP qualification.
-AI cost (est.)       $67.31 used  |  $932.69 budget left of $1,000
-AI usage             last record 2026-12-01 18:30:16 PST  |  1 new response (+$0.15) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.8 h
-AI time remaining    xhigh/standard 39.0 h  (39 h total)
-Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         1.11 GB allocated  |  cap 500 GB
-Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$967 total
-Cap check            within current guidance
+Clean restart. EarthScope full-resolution reference run in progress.
 
-2. Medium-level status
-Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Completed: The investigator withdrew the previous implementations. Historical results carry no acceptance into this restart.
-Next: Run the stock EarthScope program and compare with a published regional event product.
-Elapsed forecast: Reference validation in progress. A catalog completion forecast depends on reference acceptance.
-
-Methods, in development order
-  Backprojection — Withdrawn for clean restart. Check: EarthScope backprojection first.
-  MUSIC — Withdrawn for clean restart. Check: EarthScope backprojection first.
-  Compressive sensing — Withdrawn for clean restart. Check: EarthScope backprojection first.
-  Multi-CMT — Withdrawn for clean restart. Check: EarthScope backprojection first.
+2. Methods and authorization
+Only backprojection reference work is active. The other methods and the 392-event production run are on hold. Every project AI turn requires xhigh or higher.
 
 3. Detailed status
-Catalog and validation
-  Planning inventory: 401 events through 2026-12-01. Nine development cases leave 392 other attempts.
-  References: Sumatra (2004 and 2012), Wenchuan, Tohoku, Maule, Myanmar, Türkiye, Palu and Illapel.
-  Record event ID, stations, time windows, method settings, quality, outcome and output paths.
-  Log insufficient coverage and failed attempts. Keep each method's eligible-event denominator.
-  Serialize all requests. Wait 0.05 s before each, including metadata. Limit each metadata/waveform bulk POST to 200 rows.
-  On suspected silent blocking, probe a known one-minute waveform first. Only an empty control starts the 330 s cooldown.
-  Assess F-net with full and thinned North American array results, then test the Japanese array on Chignik.
-  Match map bounds and x/y limits across methods. Record the origin, units, bands and station differences.
-  Apply SNR and MCCC quality cuts before thinning. Test larger arrays through all eligible stations;
-  50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
-
-Local resources
-  Host RAM at snapshot: 810.2 GB total, 712.3 GB available; 550.3 GB of additional headroom to 80%.
-  Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
-  Reserve memory for each command and its children. Current free RAM is shared by every job.
-  Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
-  Typical disk estimate: 265 GiB peak on one volume, 318 GiB with margin; the heavy case can exceed the cap.
-
-Compute and spending
-  Astra 6.2, xhigh minimum at every step.
-  CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
-  AI dollars use local Astra token records and estimated cache pricing. Elapsed AI excludes logged tool waits.
-  Local CPU-hours are kernel CPU time; peak busy CPUs are sampled. The peak RAM counter covers all instrumented workers.
-  Tillicum jobs have separate Slurm accounting and UW charges. No cluster usage is inferred from local counters.
-
-Evidence and handoff
-  metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
-  TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: off.
+Palu, Australia: original upstream code processed raw waveforms, accepted 36 stations and wrote a coarse diagnostic peak table. Scientific acceptance remains open.
 
 4. Very detailed status
-Snapshot: 2026-12-01 18:30:16 PST
-Operator notes last revised: not recorded
-
-Products present at this snapshot
-  Development event IDs with a summary and rupture figure: Backprojection 9, MUSIC 9, Compressive sensing 9, Multi-CMT 9.
-  Development method results with a station map, waveforms and roster: 40/40.
-  Catalog event IDs with a summary and rupture figure: Backprojection 1, MUSIC 1, Compressive sensing 1, Multi-CMT 0.
-  Catalog method results with a station map, waveforms and roster: 3/3.
-  Long-period observation sets prepared for CMT fitting: 9.
-
-Reference and catalog attempts on this host
-  Latest recorded method outcomes
-    2026-12-01 23:12 UTC  2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30 / Compressive sensing — finished
-    2026-12-01 23:11 UTC  2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30 / MUSIC — finished
-    2026-12-01 23:11 UTC  2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30 / Backprojection — finished
-    2026-12-01 23:07 UTC  2008_05_12_M7.9_Wenchuan_usp000g650 / Compressive sensing — finished
-
-Current work and next checkpoints
-  - Fresh EarthScope baseline in progress. No catalog runs or other methods authorized during BP qualification.
-
-Ambiguities resolved and why
-
-Working assumptions and limitations
-  - Baseline qualification is open.
-
-Operator decisions and triggers
-  - Use EarthScope as the first reference, with a minimum of xhigh reasoning for every project task.
-
-  DECISIONS.md records decision options and working defaults.
-  validation/ contains measured checks. An image or an attempted run alone does not establish validation.
+- The former project code was withdrawn at the investigator’s request. The original prompt is local only. Project_iteration.md records prior criticisms.
+- Input waveforms and full instrument responses were requested in bulk. The new cache records content checksums. The earlier prepared waveforms and inversion products are excluded from the baseline.
+- EarthScope revision f435643bb1be3387d273dae7b6e7ba22bca16eb2 is pinned. Exact archived event origin, 30–90 degree direct P, BHZ and HHZ, and the Australian reference array are used.
+- The first coarse run completed the numeric stage. Matplotlib rejected duplicate line-width aliases when drawing a map. The adapter now resolves this plotting argument. Quantitative and visual verification are pending.

@@ -1,12 +1,13 @@
 /.status
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+/.env
+/.env.*
 /logs/
 /data/
 /results/
 /scratch/
-.env
-.env.*
 *.pem
 *.key
 *.p12
@@ -15,8 +16,7 @@ __pycache__/
 .ssh/
 .netrc
 *.swp
-
-# Local copies of the prompt and verbatim original
 /metaprompt.txt
 /metaprompt_original.*
+/pdfs/metaprompt_original.*
 /pdf/metaprompt_original.*

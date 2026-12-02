@@ -1,53 +1,22 @@
-RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 18:30:16 PST
+Earthquake rupture imaging handoff
+RUPTURE IMAGING   2026-12-02 02:40:00 UTC
+AI dollars, estimated  $70.37 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 2.93 h
+Local CPU              1.8463 core-h | peak 12.5 busy CPUs | cap 80
+Local memory peak      1.95 GB | cap 500 GB
+Project disk           1.31 GB | cap 500 GB
+AI estimate through    2026-12-02 02:39:55 UTC | unpriced or missing 0
+Active reference jobs  1 | within limits | reasoning floor xhigh
 
-Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Restart authorized. Previous scientific implementation withdrawn.
-Fresh EarthScope baseline in progress. No catalog runs or other methods authorized during BP qualification.
-AI cost (est.)       $67.31 used  |  $932.69 budget left of $1,000
-AI usage             last record 2026-12-01 18:30:16 PST  |  1 new response (+$0.15) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.8 h
-AI time remaining    xhigh/standard 39.0 h  (39 h total)
-Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
-Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         1.11 GB allocated  |  cap 500 GB
-Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$967 total
-Cap check            within current guidance
+Clean restart. EarthScope full-resolution reference run in progress.
+Palu, Australia: original upstream code processed raw waveforms, accepted 36 stations and wrote a coarse diagnostic peak table. Scientific acceptance remains open.
+Next milestone         Compare the complete upstream full-resolution peak track and point-source response against the archived Palu Australian product.
+Forecast               First matched-case benchmark, roughly 0.5–1.5 active AI h at xhigh/standard and $10–40 additional (planning estimate). Whole-catalog forecast pending rebenchmark.
 
-Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
-metaprompt.md first. Check live status against this timestamp. Continue from verified outputs.
-Last milestone: The investigator withdrew the previous implementations. Historical results carry no acceptance into this restart.
-Next milestone: Run the stock EarthScope program and compare with a published regional event product.
-Scientific work authorization: Use EarthScope as the first reference, with a minimum of xhigh reasoning for every project task.
-Tillicum status: CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
+Read AGENTS.md, metaprompt.md and Project_iteration.md. Verify xhigh or higher in the current turn before development. Use the pinned EarthScope checkout and its published event products. Record your inputs, comparisons and unresolved discrepancies. The retired results are historical.
 
-Check local read/write access and retrieve a known waveform through the guarded acquisition path.
-Use EarthScope FedCatalog and EIDA routing for station metadata and waveforms at multiple data centers.
-Before every request wait 0.05 s. Bulk metadata and waveform POSTs take at most 200 rows; serialize across jobs.
-On unexpected empty data, probe a known one-minute waveform first. Only an empty control starts the 330 s cooldown.
-Read the measured Chignik and Tohoku subset results in guides/backprojection.md before interpreting Japanese array locations.
-For BP cull on SNR and MCCC before selection. Test adaptive counts including all usable sites.
-Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution or stability improves.
-Save stations.png, waveforms.png and stations.csv in each method’s figures directory.
-Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.
-Develop in this order and compare to the source papers before expanding to the catalog:
-  Backprojection — Withdrawn for clean restart. Check: EarthScope backprojection first.
-  MUSIC — Withdrawn for clean restart. Check: EarthScope backprojection first.
-  Compressive sensing — Withdrawn for clean restart. Check: EarthScope backprojection first.
-  Multi-CMT — Withdrawn for clean restart. Check: EarthScope backprojection first.
-
-Benchmark 1 vs 4 CPUs on a few references only. Include linear and default square-root stacks,
-array response functions, record sections, shared-scale maps, rupture-speed plots and final animations.
-Retain diagnostics, quality flags and a reason for each failed attempt. Package code, docs, figures,
-movies and the result index as specified in metaprompt.md. Keep scientific Python readable for a Fortran-trained seismologist.
-
-Live resource rules: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. Reserve aggregate job RAM, including children and concurrent
-arrays. Keep 20% of host RAM and CPU available after accounting for other users. Consult AGENTS.md
-and TILLICUM.md for local admission and Slurm array limits. Ask before exceeding the AI budget.
-Astra 6.2, xhigh minimum at every step.
-Estimated remaining calendar time: Reference validation in progress. A catalog completion forecast depends on reference acceptance.
-
-Write work to this repository. Update the milestone state and evidence paths as you go.
-Read section 4 of STATUS_detailed.txt for current steps, assumptions and evidence. Read DECISIONS.md for operator choices.
-This prompt refreshes every ten minutes without model calls. GitHub shows the most recently pushed snapshot.
+Only backprojection reference work is active. The other methods and the 392-event production run are on hold. Every project AI turn requires xhigh or higher.
+The former project code was withdrawn at the investigator’s request. The original prompt is local only. Project_iteration.md records prior criticisms.
+Input waveforms and full instrument responses were requested in bulk. The new cache records content checksums. The earlier prepared waveforms and inversion products are excluded from the baseline.
+EarthScope revision f435643bb1be3387d273dae7b6e7ba22bca16eb2 is pinned. Exact archived event origin, 30–90 degree direct P, BHZ and HHZ, and the Australian reference array are used.
+The first coarse run completed the numeric stage. Matplotlib rejected duplicate line-width aliases when drawing a map. The adapter now resolves this plotting argument. Quantitative and visual verification are pending.
