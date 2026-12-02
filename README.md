@@ -8,24 +8,24 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Paused at the operator’s request. Existing results are saved for review. The 392-event production run has not started.
+Backprojection reference audit in progress. Scientific acceptance is open. Prototype products are available for inspection. Other methods and the production catalog are on hold.
 
-Snapshot at 2026-12-01 16:06:30 PST.
+Snapshot at 2026-12-01 17:00:03 PST.
 
 ```text
-AI cost (est.)       $49.83 used  |  $950.17 budget left of $1,000
-AI usage             last record 2026-12-01 16:06:30 PST  |  2 new responses (+$0.16) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
+AI cost (est.)       $58.93 used  |  $941.07 budget left of $1,000
+AI usage             last record 2026-12-01 17:00:03 PST  |  82 new responses (+$9.10) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.4 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.6352 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         951 MB allocated  |  cap 500 GB
+Project disk         974 MB allocated  |  cap 500 GB
 Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$950 total
+AI cost forecast     ~$900 additional  |  ~$959 total
 Cap check            within current guidance
 ```
 
-Next milestone: Await the operator’s feedback and direction to resume.
+Next milestone: Test the documented BP scan against an independent calculation and compare real earthquake images with archived EarthScope products.
 
 <!-- status:end -->
 

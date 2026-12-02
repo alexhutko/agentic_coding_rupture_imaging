@@ -1,26 +1,26 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 16:06:30 PST
-Paused at the operator’s request.
-Existing results are saved for review. The 392-event production run has not started.
-AI cost (est.)       $49.83 used  |  $950.17 budget left of $1,000
-AI usage             last record 2026-12-01 16:06:30 PST  |  2 new responses (+$0.16) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
+RUPTURE IMAGING   2026-12-01 17:00:03 PST
+Backprojection reference audit in progress.
+Scientific acceptance is open. Prototype products are available for inspection. Other methods and the production catalog are on hold.
+AI cost (est.)       $58.93 used  |  $941.07 budget left of $1,000
+AI usage             last record 2026-12-01 17:00:03 PST  |  82 new responses (+$9.10) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.4 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.6352 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         951 MB allocated  |  cap 500 GB
+Project disk         974 MB allocated  |  cap 500 GB
 Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$950 total
+AI cost forecast     ~$900 additional  |  ~$959 total
 Cap check            within current guidance
 
 2. Medium-level status
 Goal: Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Completed: Named all 401 frozen origins. Added station maps, waveforms and rosters to all 74 existing method results, including reference, pilot, benchmark and sensitivity runs.
-Next: Await the operator’s feedback and direction to resume.
-Elapsed forecast: Paused pending review.
+Completed: Published Project_iteration.md and its print copy with the investigator’s criticisms and follow-up criteria.
+Next: Test the documented BP scan against an independent calculation and compare real earthquake images with archived EarthScope products.
+Elapsed forecast: Reference validation in progress. A catalog completion forecast depends on reference acceptance.
 
 Methods, in development order
-  Backprojection — Images available for all nine references. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
+  Backprojection — Reference images under scientific review. Check: Measure peak tracks and resolution against archived regional arrays. Check calculation independently.
   MUSIC — All reference images and two rank sweeps complete. Check: Compare subspace images with Palu and Tohoku reference outputs.
   Compressive sensing — All reference images and three penalty sweeps complete. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
   Multi-CMT — Global-waveform fits available for all nine references. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
@@ -39,7 +39,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 711.2 GB available; 549.2 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 712.8 GB available; 550.7 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
@@ -55,11 +55,11 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: off.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 17:10:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 16:06:30 PST
-Operator notes last revised: 2026-12-02T00:06:30+00:00
+Snapshot: 2026-12-01 17:00:03 PST
+Operator notes last revised: 2026-12-02T00:46+00:00
 
 Products present at this snapshot
   Development event IDs with a summary and rupture figure: Backprojection 9, MUSIC 9, Compressive sensing 9, Multi-CMT 9.
@@ -76,7 +76,7 @@ Reference and catalog attempts on this host
     2026-12-01 23:07 UTC  2008_05_12_M7.9_Wenchuan_usp000g650 / Compressive sensing — finished
 
 Current work and next checkpoints
-  - Work stopped pending operator feedback on the results. The remaining checkpoints below are on hold.
+  - Reviewed geometry, waveform figures, phase selection, code, peak tracks and print legibility. The dedicated Project_iteration page records findings. Separate 1- and 4-CPU timings for Palu and Tohoku are available for the original BP calculation.
   - Acquisition and products: all nine references have staged observations and four method results. Each figures directory contains its station map, observed waveforms and CSV roster. Existing inversions and movies were retained.
   - Backprojection: all nine reference events have products. Türkiye’s alternative Alaska array supplied 211 independent stations. The original seven-station result is retained for comparison.
   - MUSIC ranks 1–3 shared three bright frames on Palu and 20 on Tohoku. Tohoku peak time shifted from 0 to 8 s across ranks. Sparse held-out scores ranged from −4% to 11% at Palu, 22–24% at Tohoku and 25–31% at Illapel. The low-penalty Illapel fit had weak convergence. See validation/spectral-sensitivity.csv. In 27 Illapel solver checks, increasing the inner iteration limit left the strongest grid point unchanged in all three sampled windows. The weak-penalty 60 s window retained a 0.15 relative gap.
@@ -105,6 +105,7 @@ Working assumptions and limitations
 Operator decisions and triggers
   - Continue CPU work under the shared caps. A forecast above the AI budget or an actual GPU run requires an operator decision.
   - Use the 17 public Japanese sites surviving Chignik QC for main-burst timing. Cross-check finer locations with an independent array. Adding 73 F-net coordinates yielded no narrower epicentral point-source footprint. A direct waveform comparison remains conditional on access.
+  - For future direct-P runs, use both BHZ and HHZ through both federators across all azimuths at 30–90 degrees. Build coherent swaths, test the lower-frequency GSN separately, and document and test any P-onset polarity corrections. The historical BHZ-only regional examples do not meet this specification.
 
   DECISIONS.md records decision options and working defaults.
   validation/ contains measured checks. An image or an attempted run alone does not establish validation.

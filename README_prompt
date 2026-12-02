@@ -1,25 +1,25 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 16:06:30 PST
+Snapshot: 2026-12-01 17:00:03 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Paused at the operator’s request.
-Existing results are saved for review. The 392-event production run has not started.
-AI cost (est.)       $49.83 used  |  $950.17 budget left of $1,000
-AI usage             last record 2026-12-01 16:06:30 PST  |  2 new responses (+$0.16) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
+Backprojection reference audit in progress.
+Scientific acceptance is open. Prototype products are available for inspection. Other methods and the production catalog are on hold.
+AI cost (est.)       $58.93 used  |  $941.07 budget left of $1,000
+AI usage             last record 2026-12-01 17:00:03 PST  |  82 new responses (+$9.10) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.4 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.6352 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         951 MB allocated  |  cap 500 GB
+Project disk         974 MB allocated  |  cap 500 GB
 Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$950 total
+AI cost forecast     ~$900 additional  |  ~$959 total
 Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
 metaprompt.md first. Check live status against this timestamp. Continue from verified outputs.
-Last milestone: Named all 401 frozen origins. Added station maps, waveforms and rosters to all 74 existing method results, including reference, pilot, benchmark and sensitivity runs.
-Next milestone: Await the operator’s feedback and direction to resume.
-Scientific work authorization: Scientific execution is paused at the operator’s request.
+Last milestone: Published Project_iteration.md and its print copy with the investigator’s criticisms and follow-up criteria.
+Next milestone: Test the documented BP scan against an independent calculation and compare real earthquake images with archived EarthScope products.
+Scientific work authorization: Backprojection reassessment and reference validation only. The production catalog and other methods remain on hold.
 Tillicum status: CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
 
 Check local read/write access and retrieve a known waveform through the guarded acquisition path.
@@ -32,7 +32,7 @@ Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution
 Save stations.png, waveforms.png and stations.csv in each method’s figures directory.
 Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.
 Develop in this order and compare to the source papers before expanding to the catalog:
-  Backprojection — Images available for all nine references. Check: Compare EarthScope stacks and ARFs, then test MCCC/SNR-screened station counts up to all eligible sites on M7.5+ events.
+  Backprojection — Reference images under scientific review. Check: Measure peak tracks and resolution against archived regional arrays. Check calculation independently.
   MUSIC — All reference images and two rank sweeps complete. Check: Compare subspace images with Palu and Tohoku reference outputs.
   Compressive sensing — All reference images and three penalty sweeps complete. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
   Multi-CMT — Global-waveform fits available for all nine references. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
@@ -46,7 +46,7 @@ Live resource rules: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. Reserve aggr
 arrays. Keep 20% of host RAM and CPU available after accounting for other users. Consult AGENTS.md
 and TILLICUM.md for local admission and Slurm array limits. Ask before exceeding the AI budget.
 Astra 6.2 Standard speed. Medium for routine work, High for methods and validation, targeted Xhigh for unresolved discrepancies.
-Estimated remaining calendar time: Paused pending review.
+Estimated remaining calendar time: Reference validation in progress. A catalog completion forecast depends on reference acceptance.
 
 Write work to this repository. Update the milestone state and evidence paths as you go.
 Read section 4 of STATUS_detailed.txt for current steps, assumptions and evidence. Read DECISIONS.md for operator choices.
