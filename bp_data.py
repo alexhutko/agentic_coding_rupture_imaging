@@ -585,11 +585,11 @@ def snr_ratio(x, t0, dt):
     q2 = int(round((bp_params.SNR_NOISE_WIN[1] - t0) / dt))
     noise = np.abs(x[q1:q2]).max()
     if noise <= 0.0:
-        return 9999.0
+        return 0.0
     return float(np.abs(x[s1:s2]).max() / noise)
 
 
-def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min):
+def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min, first_band=None):
     """
     Read the cached waveforms of the stations idx and turn them into
     filtered traces on a common time axis.
@@ -622,6 +622,7 @@ def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min):
     """
     import obspy
 
+    first_band = first_band or bp_params.BAND_LOW
     dt = 1.0 / bp_params.SAMPLE_RATE
     t0 = T_AXIS_START
     n_samp = int(round((t_end + T_AXIS_AFTER_END - t0) / dt)) + 1
@@ -730,9 +731,7 @@ def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min):
         # --- 4. the three bands
         x_bp = bp_stack.bandpass(x, dt, fmin, fmax)
         tr_bp[k] = x_bp
-        tr_lo[k] = bp_stack.bandpass(
-            x, dt, bp_params.BAND_LOW[0], bp_params.BAND_LOW[1]
-        )
+        tr_lo[k] = bp_stack.bandpass(x, dt, first_band[0], first_band[1])
         tr_bb[k] = bp_stack.bandpass(
             x, dt, bp_params.BAND_BROAD[0], bp_params.BAND_BROAD[1]
         )

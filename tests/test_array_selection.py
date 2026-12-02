@@ -6,6 +6,7 @@ import unittest
 
 import numpy as np
 from obspy import UTCDateTime
+import bp_align
 import bp_data
 import bp_metrics
 import bp_plots
@@ -52,6 +53,41 @@ class ArrayTests(unittest.TestCase):
         self.assertEqual(measure[3][-1], "separate half-power lobes")
         stricter, _ = bp_metrics.isolated_power_peaks(cube, arf, shape, 0.1)
         self.assertFalse(stricter[1])
+
+    def test_first_arrival_window_has_a_fixed_amplitude_reference(self):
+        # A later, larger pulse must not define the static correction.
+        dt = 0.04
+        t = np.arange(-40, 100, dt)
+        pulse = (
+            0.12 * np.exp(-(((t - 4) / 2) ** 2))
+            - 0.4 * np.exp(-(((t - 17) / 2.0) ** 2))
+            + np.exp(-(((t - 62) / 3) ** 2))
+        )
+        waves = np.tile(pulse, (5, 1))
+        opts = dict(
+            xc_win_lo=15.0,
+            xc_win_hi=8.0,
+            xc_maxlag=5.0,
+            ccmin=0.55,
+            fmin=0.25,
+            fmax=1.0,
+        )
+        for target, qualifies in ((0.25, True), (0.50, False)):
+            _, w = bp_align.coarse_alignment(
+                waves,
+                waves,
+                -40.0,
+                dt,
+                np.ones(5, bool),
+                opts,
+                refine=False,
+                fraction=target,
+                signal_end=80.0,
+            )
+            self.assertEqual(w["passed"], qualifies)
+            self.assertAlmostEqual(w["fraction_achieved"], 0.4, places=3)
+            self.assertLessEqual(w["end_s"], 25.0)
+            self.assertGreater(w["end_s"], 16.0)
 
     def test_event_filenames(self):
         self.assertEqual(

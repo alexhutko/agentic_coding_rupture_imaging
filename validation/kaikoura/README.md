@@ -15,3 +15,23 @@ The original Antarctic-array calculation combined stations in Antarctica and sou
 **Figure 3.** Relative beam power from the fixed station set. Circles indicate isolated half-power lobes above 5% of the event peak. The arrow points toward the array. The red contour shows the point-source response. The apparent motion must be interpreted in light of the elongated response and the concentration of stations in Antarctica. [Vector figure](Kaikoura_fig2_summary_ANT_az160.pdf)
 
 **Movie.** Observed and point-source beam power with one image per second. The first and last frames show the time-integrated maps. The movie contains 183 frames, including both integrated maps. This check uses a fixed station set. The event-wide search uses the federated inventory. [Kaikōura movie](Kaikoura_anim_ANT_az160.mp4)
+
+## A longer-period first pass
+
+We repeated the first alignment on the same 53 original stations from Antarctica and southern South America. Each seismogram was normalized by peak amplitude over predicted P to +150 s. We formed a signed linear stack and measured the largest absolute amplitude inside the MCCC window as a fraction of the largest absolute amplitude of that stack from 0 to +150 s. We repeated MCCC whenever the window was extended and measured the fraction again. The early window could end as late as +25 s. Beyond this time later rupture can dominate the correlation.
+
+| First-pass band (Hz) | Maximum lag (s) | End of window (s) | Fraction of stack peak | Median residual (s) | 90th percentile (s) |
+|---|---:|---:|---:|---:|---:|
+| 0.05–0.25 | ±5 | 10.04 | 0.096 | 0.394 | 1.635 |
+| 0.025–0.25 | ±5 | 10.04 | 0.107 | 0.389 | 1.657 |
+| 0.025–0.25 | ±7.5 | 10.04 | 0.107 | 0.411 | 1.657 |
+| 0.025–0.25, 25% target | ±7.5 | 17.12 | 0.437 | 0.367 | 1.523 |
+| 0.025–0.25, 50% target | ±7.5 | 25.00 | 0.438 | 0.410 | 1.573 |
+
+All windows begin at −5 s relative to predicted P. The residual is the absolute interstation lag measured in a separate 1.05–1.7 Hz band before the regional 0.25–1 Hz refinement. All rows use the same 167 station pairs with peak correlation ≥0.65 in every run and interstation distance ≤8°. Pairs share stations. A reduction of 0.027 s in the median is modest, and residuals above a second persist. The two-window broadband onset check accepted 50 of 53 stations with the original first pass and 51 of 53 with the 25% criterion. The 48-station comparison above also includes the regional-band refinement and uses a different sequence of corrections.
+
+For this Antarctic array the adopted first pass uses 0.025–0.25 Hz, ±7.5 s and a 25% threshold. In the 50% test the first crossing on the resulting stack was +68.56 s, well into the rupture. That setting failed the onset criterion. The broadband first-arrival check remains in the full calculation. [Settings and residuals](first-pass-settings.tsv) · [Per-station lags](first-pass-stations.tsv) · [Pair measurements](first-pass-pairs.tsv)
+
+![Kaikōura first-pass windows and broadband P arrivals](Kaikoura_first_pass_windows.png)
+
+**Figure 4.** Kaikōura, New Zealand. Upper panels show the signed low-frequency stack and the portion sampled by MCCC. Dashed lines mark the required fraction of peak amplitude. Lower panels show broadband P at C1.LL01 in Chile and IU.QSPA at the South Pole after each set of low-frequency corrections. Traces are normalized by peak amplitude. [Vector figure](Kaikoura_first_pass_windows.pdf)

@@ -23,7 +23,7 @@ import bp_stack
 
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT.parent / "data" / "backprojection"
-EXTRA = {"us1000778i", "usp000bjmg"}
+EXTRA = {"us1000778i", "ak002e435qpj"}
 
 
 def event(row):
@@ -260,7 +260,7 @@ def main():
     )
     p.add_argument("--event", help="substring of catalog event name or identifier")
     p.add_argument("--workers", type=int, default=1)
-    p.add_argument("--cpus-per-event", type=int, default=4)
+    p.add_argument("--cpus-per-event", type=int, default=1)
     p.add_argument(
         "--wait",
         action="store_true",
@@ -274,13 +274,7 @@ def main():
         p.error("Choose a positive reservation within the 50 CPU project limit")
     with (ROOT / "catalog/events.csv").open() as src:
         rows = list(csv.DictReader(src))
-    refs = [
-        r
-        for r in rows
-        if r["reference"]
-        or r["id"] in EXTRA
-        or r["utc"].startswith(("2016-11-13T11:02", "2002-11-03T22:12"))
-    ]
+    refs = [r for r in rows if r["reference"] or r["id"] in EXTRA]
     priority = (
         "2016-11-13T11:02",
         "2018-09-28T10:02",

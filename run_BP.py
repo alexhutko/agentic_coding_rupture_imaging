@@ -203,9 +203,19 @@ def read_command_line():
         help="length of the low-band alignment window (s)",
     )
     p.add_argument(
+        "-firsthighpass",
+        type=float,
+        help="first-pass high-pass corner (Hz); 0.025 for the Kaikōura Antarctic test",
+    )
+    p.add_argument(
+        "-firstfraction",
+        type=float,
+        help="require this fraction of peak signed low-frequency stack amplitude in the P window",
+    )
+    p.add_argument(
         "-xcmaxlag",
         type=float,
-        default=bp_params.XC_MAX_LAG,
+        default=None,
         help="largest alignment shift (s)",
     )
     p.add_argument(
@@ -239,7 +249,7 @@ def read_command_line():
         "-ncpu",
         type=int,
         default=None,
-        help="worker processes (default: number of arrays, at most 4)",
+        help="total CPU budget across arrays and grid calculations (default 1)",
     )
     p.add_argument(
         "-outdir",
@@ -327,6 +337,22 @@ def process_array(job):
     idx = job["idx"]
     fmin, fmax = job["fmin"], job["fmax"]
     is_global = job["kind"] == "global"
+    # The mixed Antarctic/South American Kaikōura paths need a longer
+    # period first pass. Keep this reference-specific setting explicit.
+    antarctic = (
+        str(ev["time"]).startswith("2016-11-13T11:02")
+        and not is_global
+        and np.count_nonzero(sta_all["lat"][idx] < -60) >= 3
+    )
+    lower = par.get("first_highpass") or (0.025 if antarctic else 0.05)
+    fraction = par.get("first_fraction")
+    if fraction is None and antarctic:
+        fraction = 0.25
+    lag = par.get("first_lag_override") or (7.5 if antarctic else par["xc_maxlag"])
+    if not 0.018 <= lower < 0.25:
+        raise ValueError(
+            "The first-pass high-pass corner must be between 0.018 and 0.25 Hz"
+        )
     timing = {}
     res = {
         "name": name,
@@ -363,6 +389,7 @@ def process_array(job):
                 fmin,
                 fmax,
                 par["snrmin"],
+                first_band=(lower, 0.25),
             )
         )
     finally:
@@ -388,15 +415,46 @@ def process_array(job):
         "fmin": fmin,
         "fmax": fmax,
     }
-    ali = bp_align.align_array(
-        tr_lo,
-        tr_bp,
-        t0,
-        dt,
-        keep,
-        apar,
-        allow_flip=is_global,
-        refine=(not par["norefine"]),
+    apar["xc_maxlag"] = lag
+    if fraction is None:
+        ali = bp_align.align_array(
+            tr_lo,
+            tr_bp,
+            t0,
+            dt,
+            keep,
+            apar,
+            allow_flip=is_global,
+            refine=not par["norefine"],
+        )
+        first_window_end = apar["xc_win_lo"] - bp_align.WIN_LEAD_LO
+    else:
+        ali, window = bp_align.coarse_alignment(
+            tr_lo,
+            tr_bp,
+            t0,
+            dt,
+            keep,
+            apar,
+            is_global,
+            not par["norefine"],
+            fraction,
+            par["t_end"],
+        )
+        first_window_end = window["end_s"]
+        res["first_fraction_target"], res["first_fraction_achieved"] = (
+            fraction,
+            window["fraction_achieved"],
+        )
+        if not window["passed"]:
+            ali["reason"][ali["keep"]] = (
+                "first P window below requested stack amplitude"
+            )
+            ali["keep"][:] = False
+    res["first_highpass_Hz"], res["first_max_lag_s"], res["first_window_end_s"] = (
+        lower,
+        lag,
+        first_window_end,
     )
     timing["align"] = time.time() - t1
     for k in range(n_sta):
@@ -799,7 +857,14 @@ def main():
     par["nroot"] = args.nroot
     par["fmin"], par["fmax"] = args.fmin, args.fmax
     par["lfmin"], par["lfmax"] = args.lfmin, args.lfmax
-    par["xc_maxlag"] = args.xcmaxlag
+    par["xc_maxlag"] = (
+        args.xcmaxlag if args.xcmaxlag is not None else bp_params.XC_MAX_LAG
+    )
+    par["first_lag_override"] = args.xcmaxlag
+    par["first_highpass"], par["first_fraction"] = (
+        args.firsthighpass,
+        args.firstfraction,
+    )
     par["ccmin"] = args.ccmin if args.ccmin is not None else bp_params.CC_MIN_REGIONAL
     par["ccmin_global"] = (
         args.ccmin if args.ccmin is not None else bp_params.CC_MIN_GLOBAL
@@ -1023,7 +1088,7 @@ def main():
                 "phase_delay": phase_delay,
             }
         )
-    budget = max(1, args.ncpu or 4)
+    budget = max(1, args.ncpu or 1)
     # Split CPUs between independent arrays and independent grid points.
     n_cpu = min(len(jobs), budget, 2 if ev["mag"] >= 8.5 else 4)
     for job in jobs:

@@ -379,3 +379,83 @@ def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=Fal
     if good.any():
         updated[good] -= np.median(updated[good])
     return updated, good, result, onset
+
+
+def stack_for_first_pass(records, t0, dt, selected, shifts, signs, end):
+    """Mean low-frequency P stack normalized by its largest absolute amplitude.
+
+    Scale each station by its peak on the same fixed signal interval before
+    stacking. The reference maximum is measured from 0 s to end, independently
+    of the MCCC window length. The pre-P trace is retained for plotting.
+    """
+    t = np.arange(round(-12 / dt), round(end / dt) + 1) * dt
+    original = t0 + np.arange(records.shape[1]) * dt
+    acc = np.zeros(len(t))
+    for i in selected:
+        y = np.interp(t + shifts[i], original, records[i]) * signs[i]
+        scale = abs(y[t >= 0]).max()
+        if scale:
+            acc += y / scale
+    ref = abs(acc[t >= 0]).max() if len(selected) else 0.0
+    return t, acc / ref if ref else acc
+
+
+def coarse_alignment(
+    records,
+    tr_bp,
+    t0,
+    dt,
+    keep,
+    par,
+    allow_flip=False,
+    refine=True,
+    fraction=None,
+    signal_end=150.0,
+    onset_limit=25.0,
+):
+    """Extend the first MCCC window until it includes a specified P-stack amplitude.
+
+    Use the earliest crossing of the requested fraction of the absolute peak
+    of the whole earthquake stack. Re-estimate the static corrections after
+    extending the window and test the achieved fraction on the resulting stack.
+    End the search at onset_limit seconds after predicted P so that an isolated
+    late subevent cannot stand in for the first arrival.
+    """
+    if fraction is not None and not 0 < fraction <= 1:
+        raise ValueError("Fraction must lie in (0,1]")
+    params = par.copy()
+    start = -WIN_LEAD_LO
+    end = start + params["xc_win_lo"]
+    for iteration in range(4):
+        params["xc_win_lo"] = end - start
+        ali = align_array(records, tr_bp, t0, dt, keep, params, allow_flip, False)
+        ids = np.flatnonzero(ali["keep"])
+        t, stack = stack_for_first_pass(
+            records, t0, dt, ids, ali["shift"], ali["pol"], signal_end
+        )
+        inside = (t >= start) & (t <= end + dt / 4)
+        achieved = float(np.max(abs(stack[inside]))) if ids.size else 0.0
+        passed = fraction is None or achieved >= fraction
+        if passed or iteration == 3 or end >= onset_limit - dt / 2:
+            break
+        possible = np.flatnonzero(
+            (t > end) & (t <= onset_limit) & (abs(stack) >= fraction)
+        )
+        # Add half a period at the 0.25 Hz upper corner so a threshold
+        # crossing does not fall at the edge of the correlation taper.
+        end = (
+            min(onset_limit, float(t[possible[0]]) + 2.0)
+            if possible.size
+            else onset_limit
+        )
+    if refine and passed:
+        ali = align_array(records, tr_bp, t0, dt, keep, params, allow_flip, True)
+    return ali, {
+        "end_s": float(end),
+        "start_s": start,
+        "fraction_achieved": achieved,
+        "passed": bool(passed),
+        "iterations": iteration + 1,
+        "time": t,
+        "stack": stack,
+    }

@@ -6,7 +6,7 @@ Backprojection locates coherent P-wave radiation as a function of time. The same
 
 Search all azimuths at epicentral distances of 30°–90° through the EarthScope federation. Request vertical broadband channels from all listed networks. Prefer HHZ when both HHZ and BHZ are available at one station. Remove the instrument response and filter the seismograms. Regional arrays use 0.25–1 Hz. A global array uses 0.05–0.25 Hz and requires particular care where the polarity of P changes across the focal sphere.
 
-The initial travel times follow iasp91. Cross-correlating the beginnings of the P waves gives a static correction at each station. Inspect the broadband seismograms along with the filtered traces. At Kaikōura a coherent later pulse can mask disagreement over the first arrival.
+The initial travel times follow iasp91. Cross-correlating the beginnings of the P waves gives a static correction at each station. Inspect the broadband seismograms along with the filtered traces. At Kaikōura a coherent later pulse can mask disagreement over the first arrival. The Antarctic array uses a 0.025–0.25 Hz first pass with a ±7.5 s lag search. Its correlation window must contain at least 25% of the peak absolute low-frequency stack amplitude. A 50% criterion first reached the later rupture at +68.56 s. [Window comparison](../validation/kaikoura/README.md)
 
 ## Time sampling
 
@@ -20,7 +20,7 @@ The horizontal grid has a target interval of 2 km at the epicenter. The search a
 
 ## Runtime and inspection
 
-The [Kaikōura first-arrival comparison](../validation/kaikoura/README.md) illustrates a poorly aligned group of stations and the effect of checking their first P motions. The fixed-input run took 86 s with six CPUs reserved, including 10 s for the figures and 19 s for the movie. Its stored products occupied 188 MiB when measured before final bookkeeping. On a shorter identical calculation, four CPUs reduced beam calculation time from 2.107 to 1.097 s. Larger maps, longer ruptures and more stations increase the work. The network transfer time depends on the responding data centers. [Detailed timing](../validation/timing/README.md)
+The [Kaikōura first-arrival comparison](../validation/kaikoura/README.md) illustrates a poorly aligned group of stations and the effect of checking their first P motions. The fixed-input run took 86 s with six CPUs reserved, including 10 s for the figures and 19 s for the movie. Its stored products occupied 188 MiB when measured before final bookkeeping. On a shorter calculation, four CPUs saved 1.01 s per call. The default is one CPU per earthquake. Distribute independent events among the available CPUs. Additional CPUs for one earthquake require a meaningful saving across its repeated stacks or arrays. Larger maps, longer ruptures and more stations increase the work. The network transfer time depends on the responding data centers. [Detailed timing](../validation/timing/README.md)
 
 Beam-power colors follow the time-integrated maps in Figure 3 of Lay et al. (2016). The marker fill indicates time and the marker outline separates it from the power field. Only single half-power lobes whose footprint agrees with the measured array response receive time symbols above the configured power threshold (default 5%). [Lay et al. (2016), Figure 3](https://doi.org/10.1002/2016GL069931)
 
@@ -29,9 +29,9 @@ Beam-power colors follow the time-integrated maps in Figure 3 of Lay et al. (201
 From the checkout, the following command processes the catalog origin for Wenchuan. The resource wrapper accounts for the entire process tree and leaves headroom for other users. Provide Python with ObsPy, NumPy, SciPy, Numba, Matplotlib, Pillow and Requests. FFmpeg writes the MP4 movies.
 
 ```sh
-python3 operations/resources.py --cpus 4 --ram-gb 12 -- python3 run_BP.py \
+python3 operations/resources.py --cpus 1 --ram-gb 8 -- python3 run_BP.py \
   -lat 31.002 -lon 103.322 -depth 19 -time 2008-05-12T06:28:01.57 \
-  -mag 7.9 -id 2008_05_12_M7.9_Wenchuan_usp000g650 -ncpu 4
+  -mag 7.9 -id 2008_05_12_M7.9_Wenchuan_usp000g650 -ncpu 1
 ```
 
 The event directory contains the station maps and seismograms, both stacks, point-source tests, time histories and per-station quality decisions. Use `-peakfraction 0.05` to set the minimum power for a time symbol. The half-power footprint test still applies. `plot_event.py EVENT_DIRECTORY` redraws completed results. Coastlines are from Natural Earth. The plate boundaries are those distributed with the EarthScope code. [Natural Earth coastline data](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/) · [EarthScope backprojection](https://github.com/iris-edu/backprojection)

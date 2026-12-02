@@ -1,0 +1,6 @@
+setting	highpass_Hz	lowpass_Hz	max_lag_s	target	target_met	first_50pct_crossing_s	window_start_s	window_end_s	achieved_fraction	station_count_low_band	station_count_after_broadband	common_pairs	median_independent_pair_residual_s	p90_independent_pair_residual_s
+original	0.05	0.25	5.0	fixed	1	15.48	-5.0	10.04	0.0964	53	50	167	0.3939	1.6353
+lower corner	0.025	0.25	5.0	fixed	1	53.48	-5.0	10.04	0.1072	53	49	167	0.3888	1.6572
+wider lag	0.025	0.25	7.5	fixed	1	53.48	-5.0	10.04	0.1072	53	49	167	0.4108	1.6572
+25% window	0.025	0.25	7.5	0.25	1	68.56	-5.0	17.12	0.4374	53	51	167	0.3672	1.5225
+50% window	0.025	0.25	7.5	0.5	0	68.56	-5.0	25.0	0.4379	53	51	167	0.4098	1.5728

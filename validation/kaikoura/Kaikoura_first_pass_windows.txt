@@ -1,0 +1,5 @@
+Kaikōura, New Zealand. Upper panels show the signed low-frequency stack after MCCC, normalized by
+its largest absolute amplitude from predicted P to +150 s. Shading marks the correlation window.
+Dashed lines mark the required fraction. The first 50% crossing is at +68.56 s. Lower panels show
+broadband P at LL01 in Chile and QSPA at the South Pole after each correction. Traces are normalized
+by peak amplitude. The regional imaging band is 0.25–1 Hz.
