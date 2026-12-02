@@ -405,60 +405,176 @@ def beam_axis(t_start, t_end, dt_beam, t_win, t_avg):
 from numba import njit, prange
 
 
+@njit(inline="always")
+def add_station_times(linear, signed, trace, root_trace, offset, weight, step):
+    """Add one station to successive times at one trial source.
+
+    The fractional delay is fixed for this station and source. Here step is
+    the number of trace samples per beam sample. The normal 25 Hz record and
+    0.08 s beam interval give step = 2. Trim the work to times for which the
+    two neighboring trace samples exist. Interpolate between them to obtain one
+    amplitude per station and beam time. Beginning each view at its first valid
+    sample allows the compiler to update adjacent beam times together.
+    """
+    start = int(np.floor(offset))
+    fraction = np.float32(offset - start)
+    w0 = weight * (1 - fraction)
+    w1 = weight * fraction
+    first = max(0, (-start + step - 1) // step)
+    end = min(len(linear), (len(trace) - 2 - start) // step + 1)
+    if first >= end:
+        return
+    first_sample = start + first * step
+    data = trace[first_sample:]
+    root = root_trace[first_sample:]
+    linear = linear[first:end]
+    signed = signed[first:end]
+    for i in range(end - first):
+        j = i * step
+        linear[i] += w0 * data[j] + w1 * data[j + 1]
+        signed[i] += w0 * root[j] + w1 * root[j + 1]
+
+
 @njit(parallel=True, cache=True)
 def add_shifted_seismograms(traces, roots, offsets, weights, step, n_time):
-    """Form both beams. Independent grid points can run on separate CPUs.
+    """Sum stations in their original order at each independent source location.
 
-    offsets[g,s] is the sample coordinate at the first source time.
-    The fractional part gives the interpolation weight for every time
-    on that trace. step is the number of trace samples per beam sample.
-    Numba compiles these loops to machine code and reuses the compiled
-    code on disk. prange assigns different grid points to different threads.
+    Numba compiles the time loop for the common one- and two-sample strides.
+    With a known stride the CPU can load several adjacent times in one vector
+    instruction. Other integer strides use the same interpolation formula.
+    prange distributes source grid points among the CPU threads assigned here.
     """
     n_grid, n_station = offsets.shape
     linear = np.zeros((n_grid, n_time), np.float32)
     signed = np.zeros((n_grid, n_time), np.float32)
     for g in prange(n_grid):
         for station in range(n_station):
-            start = int(np.floor(offsets[g, station]))
-            fraction = np.float32(offsets[g, station] - start)
-            w0 = weights[station] * (1 - fraction)
-            w1 = weights[station] * fraction
-            first = max(0, (-start + step - 1) // step)
-            end = min(n_time, (traces.shape[1] - 2 - start) // step + 1)
-            for t in range(first, end):
-                j = start + t * step
-                linear[g, t] += w0 * traces[station, j] + w1 * traces[station, j + 1]
-                signed[g, t] += w0 * roots[station, j] + w1 * roots[station, j + 1]
+            if step == 2:
+                add_station_times(linear[g], signed[g], traces[station], roots[station],
+                                  offsets[g, station], weights[station], 2)
+            elif step == 1:
+                add_station_times(linear[g], signed[g], traces[station], roots[station],
+                                  offsets[g, station], weights[station], 1)
+            else:
+                add_station_times(linear[g], signed[g], traces[station], roots[station],
+                                  offsets[g, station], weights[station], step)
     return linear, signed
 
 
-def stack_beams(tr, t0, dt, dT, shift, weight, tau, nroot):
-    """Shift each station by its static P correction and its grid-dependent delay.
+def trace_phases(traces, step):
+    """Group samples by their position within one beam interval for sequential reads."""
+    padded = np.pad(traces, ((0, 0), (0, -traces.shape[1] % step)))
+    phases = padded.reshape(len(traces), -1, step).transpose(0, 2, 1)
+    return np.ascontiguousarray(phases)
 
-    At source time t the sample comes from t + shift + dT on the station
-    record. Sum the normalized velocities for a linear beam. For the
-    Nth-root beam transform each sample by its signed root, form the same
-    weighted sum, and raise its magnitude to N while retaining polarity.
+
+@njit(parallel=True, cache=True)
+def nearest_beams(traces, roots, offsets, weights, step, n_time):
+    """Sum one observed amplitude per station at each trial location and beam time.
+
+    Round the MCCC-corrected arrival time to the closest trace sample. Exact
+    half-sample ties take the later sample. At 50 Hz, successive 0.08 s beam
+    times read every fourth sample. Each set of fourth samples lies together
+    in memory. Different trial source locations run on separate CPU threads.
     """
+    linear = np.zeros((len(offsets), n_time), np.float32)
+    signed = np.zeros((len(offsets), n_time), np.float32)
+    n_samples = traces.shape[2] * step
+    for g in prange(len(offsets)):
+        for s in range(traces.shape[0]):
+            start = int(np.floor(offsets[g, s] + 0.5))
+            first = max(0, (-start + step - 1) // step)
+            end = min(n_time, (n_samples - 1 - start) // step + 1)
+            if first >= end:
+                continue
+            sample = start + first * step
+            phase = sample % step
+            j = sample // step
+            data = traces[s, phase, j:]
+            root = roots[s, phase, j:]
+            lin = linear[g, first:end]
+            sig = signed[g, first:end]
+            weight = np.float64(weights[s])
+            for k in range(end - first):
+                lin[k] += weight * data[k]
+                sig[k] += weight * root[k]
+    return linear, signed
+
+
+@njit(parallel=True, cache=True)
+def point_source_beams(pulse, root_pulse, offsets, weights, step, n_time, first, last):
+    """Form a nearest-sample array response from one filtered point-source pulse.
+
+    At a trial source, stations with the same rounded P delay read exactly
+    the same synthetic sample at every beam time. Sum their original station
+    weights, then add one shifted pulse with that total weight. Keep both the
+    linear pulse and its signed root. Leading and trailing zeros contribute
+    no power. Each grid point has its own distribution of station delays.
+    """
+    linear = np.zeros((len(offsets), n_time), np.float32)
+    signed = np.zeros((len(offsets), n_time), np.float32)
+    for g in prange(len(offsets)):
+        starts = np.floor(offsets[g] + 0.5).astype(np.int64)
+        earliest = starts.min()
+        total_weight = np.zeros(starts.max() - earliest + 1, np.float64)
+        for station in range(len(starts)):
+            total_weight[starts[station] - earliest] += weights[station]
+        for delay_bin in range(len(total_weight)):
+            weight = total_weight[delay_bin]
+            if weight == 0.:
+                continue
+            start = earliest + delay_bin
+            begin = max(0, (first - start + step - 1) // step)
+            end = min(n_time, (last - start) // step + 1)
+            if begin >= end:
+                continue
+            sample = start + begin * step
+            phase, j = sample % step, sample // step
+            data, root = pulse[phase, j:], root_pulse[phase, j:]
+            lin, sig = linear[g, begin:end], signed[g, begin:end]
+            for k in range(end - begin):
+                lin[k] += weight * data[k]
+                sig[k] += weight * root[k]
+    return linear, signed
+
+
+def prepare_stack_traces(tr, dt, weight, tau, nroot, sampling="interpolated"):
+    """Prepare the station weights and signed-root samples once for the source grid."""
     stride = (tau[1] - tau[0]) / dt
     if not np.isclose(stride, round(stride)) or stride < 0.9999:
-        raise ValueError(
-            "Choose a beam interval equal to an integer number of trace samples"
-        )
-    data = np.ascontiguousarray(tr, dtype=np.float32)
-    # A zero after the last real sample preserves its exact value for
-    # an integer delay and the same zero extension as the first sample.
-    data = np.pad(data, ((0, 0), (0, 1)))
-    root = np.ascontiguousarray(
-        np.sign(data) * abs(data) ** (1.0 / nroot), dtype=np.float32
-    )
+        raise ValueError("Choose a beam interval equal to an integer number of trace samples")
+    # One trailing zero preserves an exact observation at the final sample.
+    data = np.pad(np.ascontiguousarray(tr, dtype=np.float32), ((0, 0), (0, 1)))
+    roots = np.ascontiguousarray(np.sign(data) * abs(data) ** (1.0 / nroot), dtype=np.float32)
     weights = np.asarray(weight / np.sum(weight), dtype=np.float32)
+    step = int(round(stride))
+    if sampling == "nearest":
+        return trace_phases(data, step), trace_phases(roots, step), weights, step
+    if sampling != "interpolated":
+        raise ValueError("Choose nearest or interpolated trace samples")
+    return data, roots, weights, step
+
+
+def beams_on_grid(prepared, t0, dt, dT, shift, tau, nroot, sampling="interpolated", pulse_extent=None):
+    """Read each trace at source time + MCCC correction + differential P time.
+
+    Add the normalized amplitudes for the linear beam. For the Nth-root beam
+    sum the signed roots and then restore the Nth power and the original sign.
+    """
+    data, roots, weights, step = prepared
     offsets = (dT.astype(np.float64) + shift + tau[0] - t0) / dt
-    linear, signed = add_shifted_seismograms(
-        data, root, offsets, weights, int(round(stride)), len(tau)
-    )
+    if pulse_extent is not None:
+        linear, signed = point_source_beams(data[0], roots[0], offsets, weights, step, len(tau), *pulse_extent)
+    else:
+        kernel = nearest_beams if sampling == "nearest" else add_shifted_seismograms
+        linear, signed = kernel(data, roots, offsets, weights, step, len(tau))
     return linear, np.sign(signed) * abs(signed) ** nroot
+
+
+def stack_beams(tr, t0, dt, dT, shift, weight, tau, nroot):
+    """Return the linear and signed Nth-root beams at each source time and grid point."""
+    prepared = prepare_stack_traces(tr, dt, weight, tau, nroot)
+    return beams_on_grid(prepared, t0, dt, dT, shift, tau, nroot)
 
 
 def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg):
@@ -486,8 +602,7 @@ def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg):
         p_avg = p
     n_out = int(round((t_end - t_start) / dt_out)) + 1
     tau_out = t_start + dt_out * np.arange(n_out)
-    # At 25 samples/s an 0.08 s beam interval spans two original samples.
-    # A 1 s output interval spans 12.5 beam samples. Interpolate the smooth
+    # A 1 s output interval spans 12.5 of the 0.08 s beam samples. Interpolate the smooth
     # power to the labelled source time so the result is independent of
     # whether the calculation began at -30 s or at 0 s.
     sample = (tau_out - tau[0]) / dt_beam
@@ -516,6 +631,8 @@ def stack(
     t_win,
     t_avg,
     save_unsmoothed=False,
+    sampling="interpolated",
+    point_source=False,
 ):
     """
     Complete stacking for one array: beams, then beam power, for both the
@@ -540,13 +657,20 @@ def stack(
     # with the same array. Keep a coverage mask and zero power there.
     valid = np.isfinite(dT).all(axis=1)
     out["direct_p"] = valid
+    pulse_extent = None
+    if point_source:
+        if sampling != "nearest" or len(tr) != 1 or len(weight) != dT.shape[1]:
+            raise ValueError("A point-source scan needs one pulse and one observed weight per station")
+        nonzero = np.flatnonzero(tr[0])
+        pulse_extent = (int(nonzero[0]), int(nonzero[-1])) if len(nonzero) else (0, -1)
+    prepared = prepare_stack_traces(tr, dt, weight, tau, nroot, sampling)
     for first in range(0, len(dT), 256):
         block = slice(first, first + 256)
         delays = dT[block]
         if not valid[block].all():
             delays = delays.copy()
             delays[~valid[block]] = 0
-        beams = stack_beams(tr, t0, dt, delays, shift, weight, tau, nroot)
+        beams = beams_on_grid(prepared, t0, dt, delays, shift, tau, nroot, sampling, pulse_extent)
         for key, beam in zip(("lin", "root"), beams):
             beam[~valid[block]] = 0
             out["tau"], out[key][block], raw = beam_power(

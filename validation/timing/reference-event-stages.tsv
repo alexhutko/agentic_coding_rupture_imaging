@@ -1,0 +1,11 @@
+event	event_id	event_wall_s	reserved_cpus	arrays	longest_array	stations	preprocess_s	mccc_s	grid_observed_and_point_source_s	longest_array_wall_s	parallel_array_stage_s	figures_s	movies_s
+Denali, Alaska	2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj	681.4	4	6	EU_az020	168	56.0	1.5	438.8	512.8	513.8	93.0	44.7
+Sumatra–Andaman	2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30	5129.1	4	4	EU_az325	213	110.8	2.7	4043.4	4325.1	4326.1	393.6	187.5
+Wenchuan, China	2008_05_12_M7.9_Wenchuan_usp000g650	1741.7	4	6	EU_az320	574	79.6	15.9	1468.3	1584.0	1585.0	88.3	39.2
+Maule, Chile	2010_02_27_M8.8_Maule_official20100227063411530_30	7958.9	4	6	NA_az345	705	286.0	32.2	7031.2	7439.0	7440.1	286.9	131.0
+Wharton Basin	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	6147.1	4	6	EU_az325	681	256.2	38.5	5363.3	5728.0	5729.1	210.8	118.6
+Illapel, Chile	2015_09_16_M8.3_Illapel_us20003k7a	3010.1	4	5	NA_az345	596	160.5	54.4	2565.5	2814.1	2815.2	104.7	51.1
+Kaikōura, New Zealand	2016_11_13_M7.8_Amberley_New_Zealand_us1000778i	380.9	4	7	AU_az300	80	36.2	0.5	171.0	220.3	233.1	85.9	41.1
+Palu, Indonesia	2018_09_28_M7.5_Palu_us1000h3p4	329.7	4	6	AS_az320	167	81.8	2.5	136.9	227.3	228.4	50.2	37.6
+Elbistan, Türkiye	2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa	526.5	4	7	NA_az340	374	93.7	12.9	298.5	413.6	414.6	59.0	38.9
+Mandalay, Myanmar	2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s	3135.2	4	6	EU_az320	1336	782.5	159.5	2040.3	3004.8	3005.9	72.9	39.2

@@ -29,8 +29,8 @@ except ImportError:
         os.execv(venv_python, [venv_python] + sys.argv)
     raise SystemExit("STOP: ObsPy is not installed (see README.md for the setup).")
 
-# One thread per process for the numerical libraries: the parallel part of
-# this code is one process per array, and extra threads only get in the way.
+# Process arrays independently. Numba uses the assigned thread count for the
+# source grid. Restrict unrelated library threads to preserve the CPU budget.
 for name in ["OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"]:
     os.environ.setdefault(name, "1")
 
@@ -144,6 +144,10 @@ def read_command_line():
         default=bp_params.BAND_HIGH[1],
         help="BP band, high corner (Hz)",
     )
+    p.add_argument("-samplerate", type=float, default=50.,
+                   help="waveform sampling rate in Hz (default 50)")
+    p.add_argument("-delay", choices=("nearest", "interpolated"), default="nearest",
+                   help="read the closest sample or interpolate between adjacent samples")
     p.add_argument(
         "-nolf", action="store_true", help="skip the global low-frequency run"
     )
@@ -580,6 +584,8 @@ def process_array(job):
         job["tab_time"],
     )
     res["grid_sta_dist"] = [float(d_near), float(d_far)]
+    observed_start = time.time()
+    timing["grid_delays"] = observed_start - t1
 
     # ------------------------------------------------------------------
     # Step 10. Stack: linear and Nth-root beams, beam power, frame averaging.
@@ -599,6 +605,7 @@ def process_array(job):
         par["nroot"],
         t_win,
         par["t_avg"],
+        sampling=par["sampling"],
     )
     tau = cube["tau"]
     res["grid_without_direct_p"] = int((~cube["direct_p"]).sum())
@@ -607,8 +614,11 @@ def process_array(job):
     # Step 11. Array response: the same stack with a synthetic pulse on
     #          every station (no alignment shifts).
     # ------------------------------------------------------------------
+    response_start = time.time()
+    timing["observed_beams"] = response_start - observed_start
+    shared_pulse = par["sampling"] == "nearest"
     arf_tr = bp_stack.arf_traces(
-        n_used, tr_norm.shape[1], t0, dt, par["tri_width"], fmin, fmax
+        1 if shared_pulse else n_used, tr_norm.shape[1], t0, dt, par["tri_width"], fmin, fmax
     )
     arf = bp_stack.stack(
         arf_tr,
@@ -624,7 +634,10 @@ def process_array(job):
         par["nroot"],
         t_win,
         par["t_avg"],
+        sampling=par["sampling"],
+        point_source=shared_pulse,
     )
+    timing["point_source_beams"] = time.time() - response_start
     timing["stack"] = time.time() - t1
 
     # ------------------------------------------------------------------
@@ -849,9 +862,17 @@ def main():
         raise ValueError(
             "Passbands above 1 Hz require a narrow array (half-width ≤15 degrees, high corner ≤2 Hz)"
         )
-    bp_params.SAMPLE_RATE = 25 * max(1.0, args.fmax)
-    par["sample_rate"] = bp_params.SAMPLE_RATE
-    par["dt_beam"] = 2.0 / bp_params.SAMPLE_RATE
+    # Set the source-time sampling from the passband independently of the
+    # waveform sampling rate so that changing the rate keeps comparable maps.
+    par["dt_beam"] = 2.0 / (25 * max(1.0, args.fmax))
+    if not np.isfinite(args.samplerate) or args.samplerate < 25 * max(1., args.fmax):
+        raise ValueError("Use at least 25 waveform samples per shortest period")
+    # For intermediate high corners choose the nearest whole number of trace
+    # samples. The standard 1 and 2 Hz bands retain their original beam times.
+    samples_per_beam = round(par["dt_beam"] * args.samplerate)
+    par["dt_beam"] = samples_per_beam / args.samplerate
+    bp_params.SAMPLE_RATE = par["sample_rate"] = args.samplerate
+    par["sampling"] = args.delay
     par["peak_fraction"] = args.peakfraction
     if args.gridhw is not None:
         par["grid_bounds_km"] = None
@@ -1209,6 +1230,8 @@ def main():
         "clients": clients,
         "chans": chans,
         "messages": messages,
+        "cpu_budget": budget,
+        "stack_threads_per_array": max(1, budget // n_cpu),
         "n_cpu_used": n_cpu,
         "n_cpu_available": os.cpu_count(),
         "stage_time": stage_time,

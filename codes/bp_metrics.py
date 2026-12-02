@@ -932,6 +932,8 @@ def write_summary(filename, ev, par, run, results):
             par["dt_beam"],
         )
     )
+    if "sampling" in par:
+        add("  waveform sample rate %.1f Hz, %s sample delays" % (par["sample_rate"], par["sampling"]))
     add(
         "  bands: regional arrays %.2f-%.2f Hz; global array %.2f-%.2f Hz; frame averaging %.0f s"
         % (par["fmin"], par["fmax"], par["lfmin"], par["lfmax"], par["t_avg"])
@@ -1133,7 +1135,11 @@ def write_summary(filename, ev, par, run, results):
             add("  WARNING: %s" % b["warning"])
         add("")
     add("RESOURCES")
-    add("  CPUs used %d of %d available" % (run["n_cpu_used"], run["n_cpu_available"]))
+    if "cpu_budget" in run:
+        add("  CPU budget %d; up to %d simultaneous arrays with %d stacking threads per array"
+            % (run["cpu_budget"], run["n_cpu_used"], run["stack_threads_per_array"]))
+    else:
+        add("  up to %d simultaneous arrays" % run["n_cpu_used"])
     add(
         "  peak RAM: main process %.0f MB, largest worker process %.0f MB"
         % (run["ram_parent_mb"], run["ram_child_mb"])

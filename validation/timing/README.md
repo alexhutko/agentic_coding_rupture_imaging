@@ -1,4 +1,56 @@
-# Kaikōura beam calculation on one and four CPUs
+# Backprojection wall time
+
+## Complete Palu processing
+
+Five regional arrays and one global array were processed from the same cached Palu waveforms on four CPUs. Each run includes instrument correction, filtering, MCCC, station selection, both observed beams, point-source tests, figures and movies. The stopwatch enclosed the entire event process. Fetching the waveforms preceded these measurements. There was one complete run per setting on a shared host.
+
+| Waveform and beam calculation | Elapsed time | Change from the preceding comparable run |
+|---|---:|---|
+| 25 Hz, original fractional interpolation | 316.7 s | Initial control |
+| 25 Hz, vectorized fractional interpolation | 179.5 s | 43% less elapsed time, all 28 power fields bit-identical |
+| 50 Hz, nearest sample | 175.5 s | 2.2% less than vectorized 25 Hz interpolation |
+| 100 Hz, nearest sample | 217.0 s | 21% longer than vectorized 25 Hz interpolation |
+| 50 Hz, nearest sample, shared point-source pulse | 172.1 s | 2.0% less than repeating the pulse for every station at 50 Hz |
+
+The source-time spacing and smoothing windows were identical across runs. Reprocessing the waveforms at 50 Hz changed the retained station counts from 129 to 131 in Alaska and from 167 to 168 in Asia. The 50 Hz catalog setting is an investigator decision. At that rate the peak timing error due to rounding is 0.010 s. [Complete-event measurements](Palu-complete-sampling.tsv) · [Peak-location sensitivity](../sampling/README.md)
+
+## Where the original event runtime went
+
+Arrays overlap in time. The column for beam calculation is the time spent on the longest array computing differential P times and both observed and point-source scans. Figures and movies start after the parallel array stage. Other work includes preprocessing, MCCC, checking peak shapes, writing the grids and combining the arrays.
+
+| Earthquake | Whole event | Longest array, station count | Beam calculation | Static figures | Movies |
+|---|---:|---|---:|---:|---:|
+| Denali | 681 s | Europe, 168 | 439 s | 93 s | 45 s |
+| Sumatra–Andaman | 5,129 s | Europe, 213 | 4,043 s | 394 s | 188 s |
+| Wenchuan | 1,742 s | Europe, 574 | 1,468 s | 88 s | 39 s |
+| Illapel | 3,010 s | North America, 596 | 2,566 s | 105 s | 51 s |
+| Kaikōura | 381 s | Australia, 80 | 171 s | 86 s | 41 s |
+| Palu | 330 s | Asia, 167 | 137 s | 50 s | 38 s |
+| Elbistan | 527 s | North America, 374 | 299 s | 59 s | 39 s |
+| Mandalay | 3,135 s | Europe, 1,336 | 2,040 s | 73 s | 39 s |
+
+The original program compiled the station loops, but read successive source times with a stride known only at run time. Specifying the common stride let the processor handle eight times in a vector instruction. The revised code also computes each signed-root seismogram once per array. The same fixed-input Sumatra scan went from 25.2 to 8.5 s. In Mandalay it went from 66.8 to 26.4 s. Both comparisons include the linear and signed-root beams from observations and synthetic P pulses. Both retain all original stations and source times on a sample of grid points across the original search area. [Event records](reference-event-stages.tsv) · [Repeats and scientific field checksums](compiled-beam-replays.tsv)
+
+## Point-source calculation
+
+At each station the array-response test starts with the same filtered P pulse. The nearest-sample solver adds the original observed station weights within each group of identical sample delays. Summing one pulse per occupied delay then gives the linear beam and the signed-root beam. On the complete six-array Palu replay all observed fields remained identical. The largest absolute difference in array-response power was below one millionth of its maximum. Across the six arrays and combined image, none of the 421 peak grid cells at times above 5% of maximum changed. All station files and per-array observed peak classifications matched. [Complete Palu field comparison](Palu-point-source-comparison.tsv) · [Array-response timings on larger events](point-source-grid-times.tsv)
+
+## Whole-event estimates for the approved 50 Hz settings
+
+The following estimates replace just the computation on the array that determines event completion. The 50 Hz station-by-station and shared-pulse columns use the same waveforms, MCCC shifts and station weights. Both include the original figures and movies.
+
+| Event | N stations in critical array at 50 Hz | 50 Hz with one pulse per station | 50 Hz with one shared pulse | Estimated whole-event saving |
+|---|---:|---:|---:|---:|
+| Wenchuan, Europe | 574 | 10.1 min | 8.2 min | 1.9 min (18.6%) |
+| Mandalay, Europe | 1,339 | 29.9 min | 26.6 min | 3.3 min (11.1%) |
+
+The original 25 Hz implementation took 29.0 min for Wenchuan and 52.3 min for Mandalay. Higher-rate preprocessing was appreciable for the dense Mandalay array. Preparing and aligning that array took 493 s at 25 Hz and 745 s at 50 Hz, timed before the source scan. Mandalay's estimate lies close to the 10% criterion, and variation in host load can affect it. Palu, above, is a complete-event stopwatch measurement.
+
+The forecast starts with the original event elapsed time. It replaces the longest array's historical travel-time and scanning block and adds the measured difference in waveform preparation at 25 and 50 Hz. We measured both beams on a distributed sample of the original 2 km grid with every retained station and the entire source-time axis, including the overlapping smoothing windows. Trace preparation occurs once. The remaining scanning time scales with the number of grid points. An independent timing sample supplies the cost of differential travel times. Figure and movie times, writing the results and the other event work stay in the total. The forecast assumes the same array controls completion, four CPUs per event, cached waveforms and comparable host load. It does not multiply the time for one smoothed snapshot by the number of output times, which would count overlapping windows repeatedly. [Whole-event estimates and inputs](whole-event-estimates.tsv) · [50 Hz repeated scan measurements](50Hz-grid-repeats.tsv)
+
+When acquisition is part of the wall-clock interval, add its elapsed time to both alternatives. The resulting percentage saving depends on the responding providers and cache coverage.
+
+## Kaikōura beam calculation on one and four CPUs
 
 The same 48 observed station seismograms were stacked at 10,201 locations, 2 km apart, for 46 one-second output times. Trial positions were distributed among the available CPU threads. The median of three warmed runs was 2.107 s with one CPU and 1.097 s with four, a speedup of 1.92. Both complete power fields matched bit for bit in all six runs. These measurements exclude waveform acquisition, response removal, drawing and movie encoding. The separate fixed-input run took 86 s end to end with six CPUs reserved. [Measurements and checksums](Kaikoura_stack.tsv)
 

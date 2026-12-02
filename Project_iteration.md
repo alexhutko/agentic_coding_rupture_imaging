@@ -2,6 +2,12 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 2, 2026 UTC · sampling, array response and elapsed time
+
+The investigator asked whether rounding each station's P delay changes the position of a well-resolved radiating source. A broad or split maximum from a small array cannot settle that question. We compared the European arrays for Wenchuan and Mandalay at adjacent times near half their maximum observed power. An independent 2 Hz comparison used Palu stations as close as 30.19°. The investigator selected 50 Hz waveforms with nearest-sample delays after the complete 50 Hz Palu run took 176 s versus 179 s with optimized 25 Hz interpolation. The 100 Hz run took 217 s. All include figures and movies. [Paired source maps](validation/sampling/README.md) · [Event timings](validation/timing/README.md)
+
+Every station receives the same filtered pulse in the point-source test and keeps its observed weight. Adding the weights of stations with the same sampled delay reduces repeated summation. The same observations, passband, grid and windows were used in the comparison. The investigator requested that savings be assessed against elapsed time for the entire event.
+
 ## Palu validation and publication review · December 2, 2026 UTC
 
 The investigator directed max effort for verification and iteration in this thread. The application recorded the active turn at max before this review began. We tested the replacement on the 36-station Palu Australian array. Its 181 observed square-root frames match a separate native EarthScope run. The independent 2018 product and new run place the strongest burst at 9 s and one cell apart. The later earthquake peaks differ by 4 s and 35.2 km. Changing the MCCC window changes the apparent path between bursts. Removing one close receiver and recomputing the alignment and weights preserves the two principal peak times and cells. [Measurements and interpretation](guides/backprojection.md)

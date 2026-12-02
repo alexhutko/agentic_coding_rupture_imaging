@@ -126,6 +126,24 @@ def constrain_slice(cpu, ram):
     )
 
 
+class CapacityUnavailable(Exception):
+    """The next event can retry after another job releases CPU or RAM."""
+
+
+def periodic_disk_usage():
+    """Share the minute-by-minute disk measurement among contemporaneous guards."""
+    report = STATE / "accounted-disk.json"
+    with lock(STATE / "accounted-disk.lock"):
+        now = time.time()
+        if report.exists():
+            previous = json.loads(report.read_text())
+            if 0 <= now - previous["timestamp"] < 10:
+                return previous["bytes"]
+        used = disk_usage()
+        store(report, {"timestamp": now, "bytes": used})
+        return used
+
+
 def run(args):
     if not args.command or args.cpus <= 0 or args.ram_gb <= 0:
         raise ValueError("Supply a command and positive resources")
@@ -149,7 +167,7 @@ def run(args):
             cpu - sum(j["cpus"] for j in booked) < args.cpus
             or ram - sum(j["reserved_memory"] for j in booked) < reserve
         ):
-            raise ValueError("Insufficient shared host headroom for the requested reservation")
+            raise CapacityUnavailable("Insufficient shared host headroom for the requested reservation")
         constrain_slice(cpu, ram)
         child = subprocess.Popen(
             [
@@ -187,9 +205,14 @@ def run(args):
                     raise RuntimeError(
                         "Stopping reference job because host memory headroom fell below reservations"
                     )
-                constrain_slice(cpu, ram)
+                # Every scope shares the same parent. Update its quota once per
+                # second across the whole catalog as other users start or finish.
+                stamp = STATE / "slice-checked"
+                if not stamp.exists() or time.time() - stamp.stat().st_mtime >= 0.9:
+                    constrain_slice(cpu, ram)
+                    stamp.touch()
             if time.monotonic() >= next_check:
-                if check_totals(limits, usage, json.loads(usage_file.read_text()), disk_usage()):
+                if check_totals(limits, usage, json.loads(usage_file.read_text()), periodic_disk_usage()):
                     raise RuntimeError("Project budget reached")
                 next_check = time.monotonic() + 60
         return child.wait()
@@ -206,4 +229,8 @@ if __name__ == "__main__":
     parser.add_argument("--cpus", type=int, required=True)
     parser.add_argument("--ram-gb", type=float, required=True)
     parser.add_argument("command", nargs=argparse.REMAINDER)
-    sys.exit(run(parser.parse_args()))
+    try:
+        sys.exit(run(parser.parse_args()))
+    except CapacityUnavailable as error:
+        print(error, file=sys.stderr)
+        sys.exit(os.EX_TEMPFAIL)

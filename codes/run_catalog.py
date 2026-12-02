@@ -9,16 +9,11 @@ import sys
 import time
 import shutil
 import hashlib
+import json
 import tempfile
 import traceback
 import os
 from datetime import datetime, timezone
-from federated import atomic, exclusive
-
-from obspy import UTCDateTime
-import bp_data
-import bp_params
-import bp_stack
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT.parent / "data" / "backprojection"
@@ -26,6 +21,8 @@ EXTRA = {"us1000778i", "ak002e435qpj"}
 
 
 def event(row):
+    from obspy import UTCDateTime
+
     return dict(
         id=row["event_name"],
         time=UTCDateTime(row["utc"]),
@@ -37,6 +34,11 @@ def event(row):
 
 
 def prepare(job):
+    import bp_data
+    import bp_params
+    import bp_stack
+    from federated import exclusive
+
     row, stage, attempt = job
     ev = event(row)
     directory = CACHE / ev["id"]
@@ -99,6 +101,8 @@ def prepare(job):
 
 
 def status(path, **values):
+    from federated import atomic
+
     atomic(
         path,
         ("field\tvalue\n" + "".join(f"{k}\t{v}\n" for k, v in values.items())).encode(),
@@ -106,6 +110,8 @@ def status(path, **values):
 
 
 def image(job):
+    from federated import exclusive
+
     row, cpus, mode = job
     case = row["event_name"]
     results = (
@@ -265,11 +271,18 @@ def image(job):
                 event_dir.rename(final)
                 if prior.exists():
                     shutil.rmtree(prior)
+            settings = {}
+            if state == "imaged":
+                products = json.loads((results / case / "render-state.json").read_text())
+                params = products["par"]
+                settings = {"waveform_sample_hz": params["sample_rate"],
+                            "trace_delay_method": params.get("sampling", "interpolated")}
             status(
                 report,
                 event=case,
                 state=state,
                 elapsed_s=round(time.time() - start, 1),
+                **settings,
                 cpus=cpus,
                 signature=digest,
                 reason=description,
@@ -297,7 +310,11 @@ def main():
         action="store_true",
         help="start event imaging when its federated acquisition finishes",
     )
+    p.add_argument("--guard-events", action="store_true",
+                   help="on the shared reporting host, reserve CPU and RAM for each ready event")
     args = p.parse_args()
+    if args.guard_events and args.stage != "backprojection":
+        p.error("--guard-events applies to local backprojection")
     if min(args.workers, args.cpus_per_event) < 1 or (
         args.stage in ("backprojection", "snapshot")
         and args.workers * args.cpus_per_event > 50
@@ -331,6 +348,15 @@ def main():
         ]
     if not rows:
         p.error("No matching event")
+    if args.guard_events:
+        sys.path.insert(0, str(ROOT))
+        from resource_monitoring.catalog_queue import run_ready_events
+
+        success = run_ready_events(rows, CACHE, args.workers, args.cpus_per_event, args.wait)
+        raise SystemExit(0 if success else 1)
+    if (args.stage == "backprojection" and len(rows) == 1 and not args.wait
+            and (CACHE / rows[0]["event_name"] / "acquisition.tsv").exists()):
+        raise SystemExit(0 if image((rows[0], args.cpus_per_event, args.stage)) else 1)
     if args.stage in ("backprojection", "snapshot"):
         ok = []
         pending = rows[:]

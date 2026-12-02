@@ -17,7 +17,7 @@ BAND_LOW = (0.05, 0.25)  # global low-frequency array; also the check band
 BAND_BROAD = (0.02, 2.0)  # only for showing waveforms in figure 1
 FILTER_POLES = 4  # Butterworth, run forward and backward (zero phase)
 
-SAMPLE_RATE = 25.0  # all traces are resampled to this (Hz)
+SAMPLE_RATE = 50.0  # waveform samples per second in a standard catalog run
 
 # Signal-to-noise windows, seconds relative to predicted P.  EarthScope values.
 SNR_SIGNAL_WIN = (-5.0, 35.0)

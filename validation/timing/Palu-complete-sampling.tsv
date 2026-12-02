@@ -1,0 +1,7 @@
+event	method	cpus	total_wall_s	preprocess_align_both_scans_s	figures_s	movies_s	arrays	associations
+Palu	original_interpolation	4	316.7043	219.2	47.7	38.9	6	428
+Palu	vectorized_interpolation	4	179.4938	82.6	47.8	39.4	6	428
+Palu	nearest_25_Hz	4	172.4700	72.4	49.5	40.4	6	428
+Palu	nearest_50_Hz	4	175.5121	76.8	48.7	39.8	6	431
+Palu	nearest_100_Hz	4	217.0421	112.5	51.7	42.0	6	431
+Palu	nearest_50_Hz_shared_point_source	4	172.0593	72.2	49.5	40.3	6	431

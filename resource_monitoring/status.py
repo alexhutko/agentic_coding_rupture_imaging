@@ -35,7 +35,7 @@ from resource_monitoring.common import (
     write,
 )
 from resource_monitoring.print_docs import print_docs, wrap_lines, TEXT_TITLES
-from resource_monitoring.resources import account, active_reservations
+from resource_monitoring.resources import account, active_reservations, headroom, reading
 
 LIVE = ("STATUS.txt", "STATUS_detailed.txt", "README_prompt", "README.md")
 LIVE_PATHS = list(LIVE) + [str(Path(n).with_suffix(".md")) for n in TEXT_TITLES] + ["pdfs/" + str(Path(n).with_suffix(".pdf")) for n in (*LIVE, "USAGE_CAP.txt")]
@@ -264,7 +264,14 @@ def refresh():
     split = " | ".join(
         f"{k.replace('.', '/')} {v:.2f} h" for k, v in sorted(usage["hours"].items())
     )
-    active = len(active_reservations())
+    before = reading()
+    time.sleep(1)
+    after = reading()
+    busy = (after[2] - before[2]) / 1e6 / (after[3] - before[3])
+    allowed, _ = headroom(before, after, limits)
+    reservations = active_reservations()
+    reserved = sum(r["cpus"] for r in reservations)
+    active = len(reservations)
     with (REPO / "catalog/events.csv").open() as stream:
         catalog = list(csv.DictReader(stream))
     extra_dates = ("2016-11-13T11:02", "2002-11-03T22:12")
@@ -277,6 +284,7 @@ def refresh():
     development = len(dev)
     production = len(catalog) - development
     records = {}
+    current_sampling = set()
     for path in (root / "results/backprojection/progress").glob("*.tsv"):
         with path.open() as stream:
             item = dict(
@@ -284,6 +292,8 @@ def refresh():
             )
         if "event" in item:
             records[item["event"]] = item.get("state", "unknown")
+            if item.get("waveform_sample_hz") in ("50", "50.0") and item.get("trace_delay_method") == "nearest":
+                current_sampling.add(item["event"])
     done = lambda names: sum(records.get(n) == "imaged" for n in names)
     rest = {r["event_name"] for r in catalog} - dev
     acquired = list((root / "data/backprojection").glob("*/acquisition.tsv"))
@@ -300,15 +310,20 @@ def refresh():
             }
         snapshots[item.get("event", path.stem)] = item.get("state")
     phase = info.get("phase", "Backprojection development")
+    constraint = info["hold_reason"]
     if any(n in rest for n in records):
         phase = "Backprojection catalog execution"
+        constraint = "Ready events share available CPU and RAM. Other events await federated input."
+    elif current_sampling:
+        phase = "Backprojection reference comparisons at 50 Hz"
     elif done(dev):
         phase = "Backprojection reference comparisons and validation"
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
         f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g}",
         f"AI time, estimated     {split}",
-        f"Local CPU              {local['cpu_usec'] / 3.6e9:.4f} core-h | peak {local['peak_cpus']:.1f} busy CPUs | cap {limits.get('CPUS', 0):g}",
+        f"Local CPU              {local['cpu_usec'] / 3.6e9:.4f} core-h | now {busy:.1f} busy | peak {local['peak_cpus']:.1f} | cap {limits.get('CPUS', 0):g}",
+        f"CPU allocation         {reserved:g} reserved | {max(0, allowed):.1f} available to project incl. reservations",
         f"Local memory peak      {local['peak_memory_bytes'] / 1e9:.2f} GB | cap {limits.get('RAM_GB', 0):g} GB",
         f"Project disk           {disk / 1e9:.2f} GB | cap {limits.get('DISK_GB', 0):g} GB",
         f"AI estimate through    {iso(usage['last'])} | unpriced or missing {usage['unpriced_or_unavailable']}",
@@ -317,10 +332,11 @@ def refresh():
         "Phase                  " + phase,
         f"Catalog                {len(catalog)} events = 9 original references + 2 additional comparisons + {production} catalog-only",
         f"Backprojection         {done(dev)}/{development} reference images complete | {done(rest)}/{production} catalog-only imaged",
+        f"50 Hz nearest sample   {len(dev & current_sampling)}/{development} reference events | {len(rest & current_sampling)}/{production} catalog-only",
         f"Development subsets    {sum(v == 'imaged' for v in snapshots.values())} frozen event images | {sum(v == 'imaging' for v in snapshots.values())} imaging | separate from final event-wide searches",
         f"Acquisition            {len(searched)} federated inventories | {len(acquired)} event requests finished",
         f"Other event outcomes   {counts['imaging']} imaging | {counts['no usable array']} insufficient data | {counts['failed']} execution errors",
-        "Current constraint     " + info["hold_reason"],
+        "Current constraint     " + constraint,
         "Questions for operator  "
         + info["operator_questions"]
         + " | Current_sticking_points.md",

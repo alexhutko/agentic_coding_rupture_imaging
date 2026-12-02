@@ -37,7 +37,7 @@ def main():
     model = TauPyModel("iasp91")
     table = []
     for depth in (10, 30):
-        for delta in (89.9, 90.0):
+        for delta in (75.0, 89.9, 90.0):
             arr = model.get_travel_times(depth, delta, phase_list=["P"])[0]
             table.append(
                 (

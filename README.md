@@ -5,15 +5,15 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 15:50:00 UTC
-AI dollars, estimated  $165.41 cumulative | cap $1000
-AI time, estimated     max/standard 3.73 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              66.6087 core-h | now 5.2 busy | peak 47.3 | cap 50
-CPU allocation         16 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 15:57:51 UTC
+AI dollars, estimated  $167.93 cumulative | cap $1000
+AI time, estimated     max/standard 3.86 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              67.0178 core-h | now 2.0 busy | peak 47.3 | cap 50
+CPU allocation         11 reserved | 50.0 available to project incl. reservations
 Local memory peak      78.18 GB | cap 500 GB
-Project disk           84.32 GB | cap 500 GB
-AI estimate through    2026-12-02 15:49:57 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           88.18 GB | cap 500 GB
+AI estimate through    2026-12-02 15:57:49 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Backprojection reference comparisons and validation
@@ -23,21 +23,22 @@ Backprojection         10/11 reference images complete | 0/390 catalog-only imag
 50 Hz nearest sample   0/11 reference events | 0/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
-Acquisition            85 federated inventories | 13 event requests finished
+Acquisition            87 federated inventories | 13 event requests finished
 Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
-Current constraint     Reference validation is in progress. The catalog follows the
-                       reference comparisons.
+Current constraint     The shared queue starts the 50 Hz series after the last original
+                       reference calculation. Each subsequent event starts when its
+                       federated acquisition and host resources are ready.
 Questions for operator  None pending | Current_sticking_points.md
-Validating backprojection for the reference events. Federated waveform acquisition and
-                       reference imaging are running.
-Reference results include Wenchuan, Palu and the seven-array Kaikōura run. Each array has a
-                       six-column peak file, with station lists where EarthScope published
-                       them.
-Next milestone         Complete event-wide reference comparisons and then image the rest of
-                       the frozen catalog.
-Forecast               Complete revised Kaikōura Antarctic run (51 stations, cached data,
-                       figures and movie): 157 s on one CPU, 88 s on four; a separate
-                       one-CPU run took 150 s.
+The 50 Hz nearest-sample catalog solver is ready. Reference and catalog imaging share the
+                       local CPU and RAM allowance.
+Palu took 317 s with the original solver and 172 s with 50 Hz sampling and the shared
+                       point-source pulse on four CPUs, including the figures and movies.
+Next milestone         Preserve the original reference runs, process the references and the
+                       remaining events at 50 Hz, and compare reviewed reference products
+                       with EarthScope.
+Forecast               For a compact M7.5 case, the measured four-CPU processing time is
+                       about three minutes with prepared waveforms. Larger events have
+                       separate estimates in validation/timing/README.md.
 ```
 
 <!-- /live -->
@@ -47,6 +48,8 @@ Forecast               Complete revised Kaikōura Antarctic run (51 stations, ca
 [Reference earthquakes](reference_results/README.md) · [Backprojection guide](guides/backprojection.md) · [EarthScope station lists](validation/earthscope-stations/README.md)
 
 The programs and their tests are in [codes](codes/). [run_BP.py](codes/run_BP.py) processes one earthquake. [bp_align.py](codes/bp_align.py) measures station corrections and [bp_stack.py](codes/bp_stack.py) forms the beams. [run_catalog.py](codes/run_catalog.py) runs the frozen event list. Coastlines and plate boundaries are in [map_data](map_data/). Shared-host resource controls, status publication and print generation are in [resource_monitoring](resource_monitoring/).
+
+The catalog uses 50 Hz waveforms and nearest-sample P delays. Each point-source test uses the observed station weights. The European Wenchuan and Mandalay arrays provide the compact-peak sampling comparisons. [Paired source maps](validation/sampling/README.md) · [Event runtimes](validation/timing/README.md)
 
 ## Project documents
 
