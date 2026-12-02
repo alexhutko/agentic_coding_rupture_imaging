@@ -1,4 +1,4 @@
-RUPTURE IMAGING   2026-12-01 17:50:00 PST
+RUPTURE IMAGING   2026-12-01 18:00:00 PST
 AI cost (est.)       $64.86 used  |  $935.14 budget left of $1,000
 AI usage             last record 2026-12-01 17:21:44 PST  |  0 new responses (+$0.00) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.7 h
@@ -14,11 +14,11 @@ Backprojection reference validation.
 Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
 Next: Check Tohoku burst locations against independent regional waveforms and event-specific array resolution before clearing BP for catalog execution.
 Elapsed forecast: Reference validation in progress. A catalog completion forecast depends on reference acceptance.
-Elapsed since implementation started: 3.6 h
+Elapsed since implementation started: 3.8 h
 Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
 
 AI spending is estimated from logged model responses and includes planning and setup.
 The ten-minute report refresh and local seismic jobs run without AI calls.
 Local CPU/RAM cover seismic jobs and their workers. Disk is allocated space; GB is decimal.
 Host CPU/RAM ceiling: 80% including other users.
-Next regular report: 2026-12-01 18:00:00 PST  |  cap changes checked every minute.
+Next regular report: 2026-12-01 18:10:00 PST  |  cap changes checked every minute.
