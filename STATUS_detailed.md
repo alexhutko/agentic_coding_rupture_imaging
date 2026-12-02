@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 17:50:00 UTC
-AI dollars, estimated  $175.01 cumulative | cap $1000
-AI time, estimated     max/standard 4.18 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              74.0159 core-h | now 5.7 busy | peak 47.3 | cap 50
+RUPTURE IMAGING   2026-12-02 18:00:00 UTC
+AI dollars, estimated  $177.50 cumulative | cap $1000
+AI time, estimated     max/standard 4.35 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              74.7318 core-h | now 7.8 busy | peak 47.3 | cap 50
 CPU allocation         20 reserved | 50.0 available to project incl. reservations
 Local memory peak      85.98 GB | cap 500 GB
-Project disk           127.13 GB | cap 500 GB
-AI estimate through    2026-12-02 17:49:38 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           128.13 GB | cap 500 GB
+AI estimate through    2026-12-02 17:59:43 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -26,7 +26,7 @@ Backprojection         11/11 reference images complete | 3/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            103 federated inventories | 14 event requests finished
+Acquisition            106 federated inventories | 14 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
@@ -48,15 +48,15 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-02 17:50:00 UTC
-AI dollars, estimated  $175.01 cumulative | cap $1000
-AI time, estimated     max/standard 4.18 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              74.0159 core-h | now 5.7 busy | peak 47.3 | cap 50
+RUPTURE IMAGING   2026-12-02 18:00:00 UTC
+AI dollars, estimated  $177.50 cumulative | cap $1000
+AI time, estimated     max/standard 4.35 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              74.7318 core-h | now 7.8 busy | peak 47.3 | cap 50
 CPU allocation         20 reserved | 50.0 available to project incl. reservations
 Local memory peak      85.98 GB | cap 500 GB
-Project disk           127.13 GB | cap 500 GB
-AI estimate through    2026-12-02 17:49:38 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           128.13 GB | cap 500 GB
+AI estimate through    2026-12-02 17:59:43 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -69,7 +69,7 @@ Backprojection         11/11 reference images complete | 3/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            103 federated inventories | 14 event requests finished
+Acquisition            106 federated inventories | 14 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
@@ -108,15 +108,15 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-02 17:50:00 UTC
-AI dollars, estimated  $175.01 cumulative | cap $1000
-AI time, estimated     max/standard 4.18 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              74.0159 core-h | now 5.7 busy | peak 47.3 | cap 50
+RUPTURE IMAGING   2026-12-02 18:00:00 UTC
+AI dollars, estimated  $177.50 cumulative | cap $1000
+AI time, estimated     max/standard 4.35 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              74.7318 core-h | now 7.8 busy | peak 47.3 | cap 50
 CPU allocation         20 reserved | 50.0 available to project incl. reservations
 Local memory peak      85.98 GB | cap 500 GB
-Project disk           127.13 GB | cap 500 GB
-AI estimate through    2026-12-02 17:49:38 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           128.13 GB | cap 500 GB
+AI estimate through    2026-12-02 17:59:43 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -129,7 +129,7 @@ Backprojection         11/11 reference images complete | 3/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            103 federated inventories | 14 event requests finished
+Acquisition            106 federated inventories | 14 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
@@ -194,15 +194,15 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-02 17:50:00 UTC
-AI dollars, estimated  $175.01 cumulative | cap $1000
-AI time, estimated     max/standard 4.18 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              74.0159 core-h | now 5.7 busy | peak 47.3 | cap 50
+RUPTURE IMAGING   2026-12-02 18:00:00 UTC
+AI dollars, estimated  $177.50 cumulative | cap $1000
+AI time, estimated     max/standard 4.35 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              74.7318 core-h | now 7.8 busy | peak 47.3 | cap 50
 CPU allocation         20 reserved | 50.0 available to project incl. reservations
 Local memory peak      85.98 GB | cap 500 GB
-Project disk           127.13 GB | cap 500 GB
-AI estimate through    2026-12-02 17:49:38 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           128.13 GB | cap 500 GB
+AI estimate through    2026-12-02 17:59:43 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -215,7 +215,7 @@ Backprojection         11/11 reference images complete | 3/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            103 federated inventories | 14 event requests finished
+Acquisition            106 federated inventories | 14 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
