@@ -5,13 +5,13 @@ The goal is to image where and when large earthquakes radiate seismic waves and 
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 05:10:00 UTC
-AI dollars, estimated  $97.34 cumulative | cap $1000
-AI time, estimated     max/standard 0.55 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+RUPTURE IMAGING   2026-12-02 05:20:00 UTC
+AI dollars, estimated  $100.24 cumulative | cap $1000
+AI time, estimated     max/standard 0.60 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
 Local CPU              5.1874 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
 Project disk           1.47 GB | cap 500 GB
-AI estimate through    2026-12-02 04:36:19 UTC | unpriced or missing 0
+AI estimate through    2026-12-02 05:19:57 UTC | unpriced or missing 0
 Active reference jobs  0 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection validation | first development case complete | catalog production on hold
