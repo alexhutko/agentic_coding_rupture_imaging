@@ -20,3 +20,7 @@ __pycache__/
 /metaprompt_original.*
 /pdfs/metaprompt_original.*
 /pdf/metaprompt_original.*
+
+/data_cache/
+*.nbc
+*.nbi

@@ -75,3 +75,5 @@ The investigator asked for a readable scientific kernel and demonstrated why a f
 ## 2 December 2026 — replacement of the backprojection
 
 The investigator withdrew the previous results and chose the simpler Backprojection implementation as the basis for this run. Inspect broadband P arrivals for cycle skipping at Kaikōura. Test the time sampling against the slowness near 90°. Keep source-grid spacing fixed, vary the extent with magnitude, and choose HHZ first at a station with both vertical channels. Show the station sets and counts for our images and EarthScope wherever the archive identifies them. Use geographic array names, common map bounds, explicit beam-power units and stand-alone figure captions. The full catalog and later methods are authorized after the reference comparisons.
+
+Figures, animations, captions and filenames must identify the earthquake by name. The Kaikōura comparison was checked on decoded frames, including the opening, middle and closing views.
