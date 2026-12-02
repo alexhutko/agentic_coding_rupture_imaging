@@ -1,0 +1,18 @@
+measurement	value
+event	Tohoku, Japan
+array	EU
+stations	92
+source grid interval (km)	2
+trial source positions	51145
+source output interval (s)	0.5
+beam sample interval (s)	0.25
+centered Hann widths (s)	2.0,4.0
+workers	6
+P delay calculation wall seconds	1.113
+scan wall seconds	1.976
+scan CPU seconds	10.666
+elapsed including controls and writes (s)	5.524
+peak memory (bytes)	461893632
+time of maximum power (s)	70.0
+east of epicenter at maximum (km)	-58.0
+north of epicenter at maximum (km)	84.0

@@ -1,0 +1,8 @@
+channel	reason
+AU.WB0..BHZ	insufficient continuous P/noise/source window
+GE.UGM..BHZ	duplicate site; alternate vertical has higher SNR
+GE.LUWI..BHZ	duplicate site; alternate vertical has higher SNR
+GE.MMRI..BHZ	duplicate site; alternate vertical has higher SNR
+GE.SMRI..BHZ	duplicate site; alternate vertical has higher SNR
+GE.TNTI..BHZ	duplicate site; alternate vertical has higher SNR
+GE.SMRI..BHZ	fewer than two consistent onset correlations in main component

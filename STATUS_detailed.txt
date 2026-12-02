@@ -1,212 +1,197 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 05:40:41 UTC
-AI dollars, estimated  $105.93 cumulative | cap $1000
-AI time, estimated     max/standard 0.94 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              5.9695 core-h | peak 47.3 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 05:54:58 UTC
+AI dollars, estimated  $110.63 cumulative | cap $1000
+AI time, estimated     max/standard 1.17 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.2134 core-h | peak 47.3 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           4.34 GB | cap 500 GB
-AI estimate through    2026-12-02 05:40:40 UTC | unpriced or missing 0
-Active reference jobs  1 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           4.83 GB | cap 500 GB
+AI estimate through    2026-12-02 05:54:58 UTC | unpriced or missing 0
+Active reference jobs  0 | within limits | reasoning floor xhigh; validation and iteration max
 
-Phase                  Developing and validating backprojection | catalog production on hold
+Phase                  Backprojection reference validation | nine events imaged | catalog on hold
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
-Reason for hold        Source tracking, spatial resolution and array dependence are unqualified. Other methods await backprojection validation.
+Reason for hold        Tohoku’s strongest subevent remains processing-dependent. At Wenchuan, two almost equal maxima are 197 km apart. Other methods await BP qualification.
 Questions for operator  None pending | Current_sticking_points.md
-Reference testing       All nine have observed images. Comparing arrays, reference products, source-grid spacing and station counts.
-The independent Wenchuan EU scan took 15.65 s on one CPU and 3.82 s on four. Its European and North American arrays recover northeastward migration.
-Next milestone         Finish the array and station-count comparisons, review the printed figures and decoded movies, and publish the reference series.
-Forecast               Measured scan-only timings are available. Whole-catalog costs depend on acquisition, array count and output rendering.
+Reference results       9 earthquakes, 22 event–array images, 9 comparison movies. See reference_results/README.md.
+Maule and Wenchuan reproduce published migration features. Tohoku’s European peak is 70 s versus 112 s in the archive.
+Next milestone         Qualify when position, multiple candidate locations or timing alone can be reported across arrays and passbands.
+Forecast               Measured scan medians (1/4 CPUs): Palu 0.472/0.201 s, Wenchuan EU 15.65/3.82 s. Acquisition, QC and rendering have separate costs.
 
 2. Project progress
 
-The rewrite now backprojects observations from all nine development earthquakes.
-Maule, Wenchuan and Tohoku are the main tests of source motion. Palu is retained for
-an identical-input comparison with the public EarthScope program. None of the 392
-production events has been run.
+The current phase is development and validation of teleseismic P-wave backprojection.
+All nine reference earthquakes now have observed images. There are 22 event and
+receiver-array combinations, including five for Maule, four for Tohoku and four for
+Wenchuan. The catalog has 392 further earthquakes. None has entered post-restart
+production. The original investigator’s remarks and the reasons for the hold are
+accessible from the project homepage.
 
-The present work is development and validation. The catalog is paused because
-reproducing the Palu peak table did not show that an array can locate a source as it
-moves. The investigator has already specified the next experiments. No decision is
-blocking them.
+Palu remains the comparison with a known EarthScope calculation. On the new 2 km grid
+its Australian array and the archive both place the strongest radiation at 9 s. The
+larger reference earthquakes test a different question: whether changes in the source
+position are reproducible. Wenchuan’s European and North American records support
+northeast progression. Maule’s North American array finds a late northern pulse, while
+the lower-frequency worldwide array emphasizes the early near-epicentral source.
 
-Project phase. The replacement backprojection code has finished its first full
-development case, the Mw 7.5 Palu earthquake. The scientific work is still in
-reference-event validation. The other eight development earthquakes and the remaining
-392 production earthquakes have separate roles. Palu has one tested Australian-sector
-configuration. A completed case on one array is insufficient to establish performance
-across the catalog.
+Tohoku is the unresolved case among the three primary examples. Its short-window
+European image peaks 42 s earlier than the archived product. At one Wenchuan time,
+increasing the spatial sampling reveals a competition between two nearly equal peaks,
+separated by about 197 km. The catalog remains paused because a single preferred
+location could turn these ambiguities into apparent rupture motion. Every reference
+now gives competing locations and full power maps. There is no decision awaiting the
+investigator.
 
-Implementation. The new driver runs the pinned EarthScope program on public waveforms
-and instrument responses. It records the contributing channels and shows their
-seismograms before and after alignment. We compared a same-input native run, the
-original 2018 observational product and two beam estimators. A controlled stationary
-source was passed through each estimator to check timing and location recovery.
-
-Scientific result. The early burst is stable, and both the archive and replay put a
-weaker burst farther south. The intermediate positions and the relative strength of
-the later signal change with the alignment window and estimator. The movies show that
-a single stationary source can itself make a moving image in this geometry. Rupture
-speed and duration remain unresolved.
-
-Deliverables and next work. The method guide includes seven captioned figure plates,
-two full-grid movies, measurements, the failed control and runtime information. The 1-
-and 4-CPU comparison found essentially the same elapsed time for a numeric scan. The
-next scientific decision is whether the observed features survive an independent array
-and station selection performed after waveform QC.
+The public event directories include waveform figures, receiver maps, half-second peak
+tables, synthetic recovery, movies and input receipts. The independent Wenchuan
+numerical scan took 15.65 s with one worker and 3.82 s with four. EarthScope’s earlier
+522 s timing measured a serial program. Current_sticking_points.md gives the
+scientific questions being tested, and STATUS.txt gives cumulative cost and resource
+use.
 
 3. Detailed status and measurements
 
-The Palu and Wenchuan one- and four-CPU scans produced byte-identical power fields. In
-the Wenchuan European array, moving from a 2 km grid to 1 km switched the strongest
-position at 51 s by 196.7 km. The alternate maximum has 99.26% of the power at the
-preferred point. Both are plausible on this measurement.
+The source scan reads the aligned station records at the source time plus each
+receiver’s differential first-P travel time. It interpolates neighboring samples, sums
+their signed square roots, squares that sum, applies two centered Hann averages and
+squares the averaged value. It evaluates independent source positions concurrently. On
+the same aligned Palu seismograms and EarthScope grid, 28 jointly strong source times
+had a median inter-program location difference of zero and a median map correlation of
+0.9985. Both programs recovered the same main cell. Their envelope maxima were 1 s
+apart.
 
-The native source loop runs serially. Its one- and four-CPU comparison used nearly
-identical CPU seconds. On the factor-one Palu grid the spacing was 0.1 degree. A
-separate, withdrawn Sumatra experiment used a 36 km source grid. Neither measurement
-supports kilometre-scale migration.
+Source maps for Palu, Maule, Tohoku and Wenchuan have 2 km intervals. A 40 km rupture
+spans 20 intervals. The longer Sumatra and Wharton Basin searches use 4 km. Regional
+source time is evaluated every 0.25 s with 0.5 s published output. Centered averaging
+uses 2 and 4 s for the regional large-event runs and 5 and 10 s for the Palu
+reproduction comparison. Low-frequency GSN runs use 5 and 15 s. Wenchuan and Palu also
+have a 1 km convergence test. Physical resolution is measured separately by pulse
+width and receiver geometry.
 
-Data and aperture. The Australian-sector virtual network retained 27 BHZ and nine HHZ
-channels at 30.49°–81.40° epicentral distance. The 0.25–1.0 Hz waveforms, response
-metadata, travel-time corrections and weights were frozen for the estimator
-comparison. The roster includes stations in Australia, New Zealand and Antarctica. All
-three observational runs had the same 23 acquisition outcomes, including empty
-replies. The 2018 archive gives a separate observation with an unknown historical
-roster.
+The European Wenchuan image puts two strong pulses at 23 and 56.5 s. The positions
+progress from 34 km east, 30 km north to 100 km east, 94 km north. The North American
+array gives corresponding maxima at 21 and 53 s. At 51 s the European 2 km grid has
+two interior peaks separated by 197 km with a power ratio of 0.9967. Both are listed
+in the competing-peak file. Closer grid sampling alone cannot distinguish them.
 
-Native reproduction. On 3,782 trial source positions, an independent square-root
-calculation matched every printed time, peak latitude, peak longitude, peak power and
-median power at 181 seconds. The final station-request text was identical. The full
-observed cube also matched a repeat used to generate the publication waveforms. The
-consistency checks include pre-origin frames and weak frames.
+For Tohoku the short-window European maximum occurs at 70 s rather than the archived
+112 s. With identical records and 5 and 20 s averaging it occurs at 31 s. Using
+EarthScope’s waveform preparation and those longer windows puts it at 67 s. The North
+American maximum likewise changes across preparations, although a late source
+southwest of the hypocenter appears in both. These controls justify reporting the
+broad late feature while retaining the timing discrepancy.
 
-Agreement with the archive. Both square-root runs reach maximum power at 9 s, 11.1 km
-apart. The historical later peak is at 30 s with relative power 0.301. The replay
-peaks at 34 s with 0.203, 35.2 km away. Peak-power histories correlate at 0.964 over
-151 post-origin seconds. Among the 28 frames where both series exceed 15% of peak, the
-median separation is 22.1 km and the 90th percentile is 77.7 km.
+Nested subsets preserve aperture and transfer the weights of omitted receivers. For
+Maule, at 100 stations 90 percent of the selected source positions are within 8.25 km
+of the result with 594 stations, yet the largest difference is 114 km. The 150-station
+subset preserves the full-array main source and reduces the largest difference to 44
+km. Individual ambiguous times can remain sensitive as more stations are added.
 
-Calibration. A synthetic pulse inserted at the epicenter and 0 s recovers in the same
-grid cell at 0 s for both estimators. The station-weighted half-power widths along
-east–west and north–south are 40.9 by 44.8 km for square-root and 58.3 by 61.4 km for
-linear power. The linear calculation has stronger secondary spatial peaks and an
-observed maximum at 8 s, one second earlier and one cell west of the square-root
-maximum.
-
-Sensitivity. Shortening the selected MCCC window from 30 to 20 s gives a northern peak
-at 19 s stronger than the southern one at 32 s. Dropping the almost colocated IU.CTAO
-before MCCC preserves the primary 9 s and 34 s locations. Recomputed delays on the
-other 35 receivers change by at most 0.05 s. The same-input single- and four-CPU tests
-agree at all grid cells and frame times.
-
-Observed cost and quality checks. The native square-root data and movies took 31.74
-min with three CPUs reserved. Each corrected linear calculation took about nine
-minutes at one CPU. Preparing the final paired visualizations took 47 s. Every decoded
-movie frame was compared with the numerical power field. The published guide gives
-measured memory and disk where available. The headline dollars and AI hours cover the
-entire project, including the withdrawn work.
+The three-run CPU measurements use separately constrained jobs. The Palu one/four-
+worker medians are 0.472 and 0.201 s; Wenchuan medians are 15.65 and 3.82 s. Every
+floating-point cube byte matched for the two worker counts. The measured imaging jobs
+peaked at 0.19–1.56 GB. Raw input checksums, exact recorded intervals, actual accepted
+and rejected stations where available, and stage-level resources accompany the
+reference outputs.
 
 4. Very detailed status, decisions and assumptions
 
-Current measured state. Source positions are evaluated on a 2 km horizontal grid for
-the three primary earthquakes at 0.25 s internal steps, with output every 0.5 s. Two
-separate off-grid synthetic pulses and nested grids test sampling and resolving power.
-Regional Wenchuan arrays image northeast motion, but choose different strongest times.
-The Tohoku regional maxima do not reproduce the published archive timings. Separate
-changes to temporal smoothing and station alignment have already been run to isolate
-these differences.
+01. Authorization and phase. The investigator asked for professor-level scientific
+evaluation, xhigh as the project minimum, and max for validation and iteration. The
+active turn was confirmed at gpt-6.2-astra max before this work. No agent was
+delegated the scientific decisions. Current_sticking_points.md is the single place for
+questions requiring an investigator answer. None is outstanding. The 392 production
+earthquakes and the other three imaging methods remain deferred while the reference
+observations are being qualified.
 
-Current turn. The active turn was verified at max before scientific work. The
-immediate task is a documented delay-and-sum calculation, real parallel work over
-trial sources, and comparison to large events and known moving sources. Public
-operating status now states the scientific reason for the hold and where an
-investigator can find every question.
+02. Which earthquakes test what. The Palu Australian archive supplies a fixed-input
+numerical witness. It was an inadequate sole development event for source motion. We
+therefore used Maule, Tohoku and Wenchuan as primary migration tests, and produced
+images for the other five reference cases. Direct comparisons with the published
+studies and archive are on the event pages. The two source clocks used for EarthScope
+archive comparison are listed separately from the frozen USGS IDs and preferred
+catalog origins.
 
-01. Authorization and current scope. The investigator withdrew the previous
-implementation and required a clean restart, xhigh or higher for project development,
-and max for validation and iteration. The new active validation turn recorded
-gpt-6.2-astra at max at 03:28:49 UTC on December 2. The earlier xhigh turn launched
-the deterministic linear jobs. AI accounting attributes effort to the active turn and
-keeps the project totals across the restart.
+03. Station access. The event-epoch inventory search covers the entire 30–90 degree
+annulus for BHZ and HHZ. Eight source azimuth sectors are counted for all nine events.
+Some initial regional waveforms came from existing public batch requests that offered
+only BHZ. New sectors requested both bands before screening. Three named regional or
+global native attempts ended early on empty traces. The independent workflow processed
+their receipts, retained the station counts, and identifies those partial inputs.
+Sumatra’s Japanese set returned only three sites with sufficient high-SNR coverage and
+is recorded as an unsuccessful array.
 
-02. Event identity and origin. Use the archive origin at 10:02:43 UTC on 2018-09-28,
-0.1781 degrees south and 119.8401 degrees east, depth 10 km. Both observed series use
-this clock and the same Australian 0.25–1.0 Hz band. The local event directory
-includes the full USGS ID us1000h3p4. The 2018 attachment lacks a machine-readable
-station roster, so the cause of differences with that historical product remains
-unresolved.
+04. Waveform processing. Read the public MiniSEED and epoch-matched StationXML, check
+continuity through the P wave, remove response to velocity, apply the selected band
+and measure a noise-window RMS ratio. Estimate delays from pairwise onset correlation.
+Reject incoherent or inconsistent pairs, choose a connected set of receivers, and fit
+the relative corrections with the median set to zero. The worldwide attempt allows
+relative polarity reversal when supported in two windows. Every accepted receiver has
+a recorded weight, timing correction and polarity.
 
-03. Data and station choice. EarthScope FedCatalog and routed providers supplied the
-public BHZ/HHZ records and station responses. The driver enforces direct P at 30–90
-degrees and records successful and empty replies with input hashes. The native program
-thins dense geometry before fetching some records. We preserved that behavior for
-reproduction. Determining whether waveform QC followed by local thinning improves
-imaging is a further controlled experiment. Fifty and 100 stations are illustrative,
-not quotas.
+05. Station selection. Estimate station density after waveform quality checks. Use the
+fourth-neighbor distance to choose a radius appropriate to the array. Only very dense
+patches are thinned; their weights are transferred locally. The new Sumatra European
+set had 135 stations pass the SNR screen, 134 pass the MCCC screen, and 95 retained
+for imaging. The earlier 137 versus 114 station test used another selection and a 36
+km search grid. Its historical meaning and the switch in time of largest power from 74
+to 122 s are explained in DECISIONS.md.
 
-04. Native numerical witness. The pinned EarthScope revision is
-f435643bb1be3387d273dae7b6e7ba22bca16eb2. The independent observed-data run uses its
-scientific routines untouched. All 181 rows, five shared printed columns and the
-accepted-station file agree with the instrumented run. The full grids were checked
-against native table peaks, tie locations and medians. A separate figure replay
-reproduced the observed cube and the 36 identifiers, MCCC delays and station weights.
+06. Calculating a beam. The first P travel time at the hypocenter is subtracted from
+that at each trial source for every station. A pulse coming sooner from a trial point
+is read earlier on the aligned station clock. Each local trial uses the same stations,
+or the time is left unavailable if a complete window cannot be measured. Upstream and
+rewritten solvers differ in fractional-sample shifts, edge handling and smoothing
+normalization. The Palu fixed-input comparison puts the strongest main pulse in the
+same cell. The prior native witness and the rewrite comparison are distinct
+experiments.
 
-05. Historical comparison. The early 0–18 s and late 20–40 s windows were chosen from
-the archive before the rerun was inspected. At the historical 30 s burst, fresh power
-is only 0.090. When a window starts on the tail of an earlier peak, we report the
-local maximum separately. Requiring both products to exceed 50% leaves nine frames
-with median separation 11.1 km. The one-second rows overlap through 5 s and 10 s Hann
-averaging and are correlated.
+07. Grid and physical resolution. Published source grids use 2 km sampling except for
+the much longer 4 km Sumatra and Wharton Basin runs. The two-pulse test uses an
+independent TauP query at each receiver for off-grid sources 43.5 km and 28 s apart.
+For Palu the measured regional half-power widths for the first pulse are 27.1 km
+east–west and 29.7 km north–south, with a 4.2 s fixed-cell duration. The earlier 5 s
+triangular pulse is broader. Noiseless reference recovery measures a response under
+the adopted Earth model; it gives no direct observational location confidence
+interval.
 
-06. Synthetic weighting and resolution. The native synthetic arm reuses the last
-receiver’s prepared pulse. A control passed each station’s own weighted, filtered
-pulse through the observed-data calculation. The two square-root responses differ by
-at most 0.0101 in normalized power at 0 s. The weighted half-power diameter varies
-from 36.5 to 49.9 km with orientation. The 77.7 km upper-tail discrepancy between
-observed products exceeds the largest diameter. The static calibration does not cover
-unknown Earth structure.
+08. Earthquake evidence. Wenchuan shows independently located northeast radiation in
+the European and North American arrays near the published 23 and 57 s pulses. Maule’s
+594-station North American maximum is 98 km east and 210 km north at 91 s. Its lower-
+frequency worldwide maximum is 36 km east and 12 km south at 23.5 s. Tohoku’s North
+American array locates strong late energy southwest, but neither reproducing current
+native preparation nor changing the averaging independently restores the archived
+strongest time in both regions.
 
-07. Rejected estimator and correction. Changing only the native root to one averages a
-signed oscillatory beam before squaring. The observed maximum occurred at the final
-+150 s frame. The stationary synthetic maximum occurred at the first −30 s frame,
-about 390 km from the injection. The native plotting code can emit a generic
-insufficient-data placeholder. We preserved the failed numerical trials. Squaring the
-coherent linear sum first and then applying the same Hann windows restored recovery
-within one cell diagonal and one output time step.
+09. Competing source locations and sensitivity. Wenchuan has two strong separated
+European maxima at 51 s. Their relative ranking reverses between the 1 km and 2 km
+grids. The separation is about 197 km. The 1 km map gives the other sampled position
+99.26 percent of the strongest power. On the 2 km grid the two local maxima have a
+ratio of 0.9967. The new tables search at each source time for local maxima at least
+one measured half-power width apart, retain boundary flags and give their power
+ratios. An apparent jump between them cannot determine a rupture velocity.
 
-08. What a moving maximum can mean. At +19 s a single stationary injection makes a
-southeast maximum in both movies. It reaches 7.2% in square-root and 20% in linear
-power. The corrected linear observational peaks at 24 s and 34 s occupy the same cells
-as the square-root peaks but their relative amplitudes differ. The distant linear
-feature at +103 s is excluded from the rupture interpretation. Bounds on a continuous
-front, duration or supershear speed require independent constraints.
+10. Runtime. The old upstream calculation performed its station and source loops
+serially. Four allocated CPUs did not divide that work. In the rewrite independent
+geographic positions run on separate workers. Three runs per worker count gave
+identical full numeric fields and median speedups of 2.35 for Palu and 4.09 for
+Wenchuan. The reported benchmark isolates the scan. Calculating Wenchuan delays took a
+further 13.24 or 3.47 s. Acquiring waveforms, solving onsets, plotting and encoding
+movies require additional wall time.
 
-09. Local density and clock controls. AU.CTA and IU.CTAO are separated by about 0.5
-km. We removed only IU.CTAO after waveform quality screening and before solving
-alignment and weights. AU.CTA and S1.AUAYR both changed from half to full weight.
-Among 27 jointly bright frames, the median peak displacement was zero, and the maximum
-was one grid interval (11.1 km). In a different test the MCCC cap selected 20 s,
-giving a stronger northern peak at 19 s than the southern peak at 32 s.
+11. Release and verification. The reference series has 22 sets of figures, complete
+waveform atlases, input digests and full spatial power fields. The 99 compressed
+plain-text time blocks preserve 513,083,934 observed or injected grid/time entries
+including the missing-data masks. The largest round-trip power error is 0.00005 of the
+array maximum. The nine comparison movies were decoded and sampled frames compared to
+their numeric renderings. Print review led to adding inland river and boundary
+geometry and restoring numbered map axes. The USGS event list and original
+investigator prompt remain in their authorized locations.
 
-10. Runtime accounting. For an identical 35-station numeric job, one allocated CPU
-took 522.5 s and four took 522.1 s, with about 0.146 core-hours and 0.78 GB peak RAM
-each. Native output movies add considerable wall time. The native square-root movie
-run used 2.98 GB peak memory and its working directory reached 44.51 MB in samples.
-The frozen replies totaled 7.31 MB. Historic stages with missing counters are marked
-unmeasured. The local admission guard accounts for overlapping jobs and other users.
-
-11. Artifact checks. Seven numbered captions identify the event, passband, receivers,
-symbols and normalization. We reviewed 300 dpi previews, scalable masters, and printed
-figures with their captions. The station map initially bled coastlines into the PDF
-margin. We clipped its geometry at export and reviewed the result again. Both paired
-movies have 181 distinct frames. We compared decoded colors at all 3,782 cell centers
-in both panels and inspected frames at −30, 0, 9, 19, 34 and 150 s.
-
-12. Handoff. The canonical event is under
-results/restart/2018_09_28_M7.5_Palu_us1000h3p4/bp/AU/. Primary observations,
-injection controls, comparisons, movies and audit failures occupy separate named
-directories. The public guide, source and numeric products accompany the review. The
-original investigator prompt stays local. The next development test concerns
-independent receiving geometry and waveform-QC-first selection. None of the 392
-production earthquakes has entered the replacement pipeline.
+12. Handoff. Start with the main page, Current_sticking_points.md, the source-tracking
+guide, and the validation directory. The full-field releases let an investigator
+inspect both lobes of any disputed frame independently. Current resource policy still
+reserves shared-host headroom, accounts for concurrent jobs and honors the numeric cap
+file. The reporting timer makes no model calls. Further work concerns which source
+features survive receiver selection and which should be listed as alternatives before
+applying this method to the frozen catalog.

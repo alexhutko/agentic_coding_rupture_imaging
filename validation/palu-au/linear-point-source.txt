@@ -1,0 +1,23 @@
+# Palu, Australian array. A stationary pulse with the observed station weights was imaged with the linear stack. Half-power widths are full diameters at the listed source time.
+# Relative power is divided by the strongest cell in this image.
+field	value
+Time of maximum power (s)	0.0
+Time of measured map (s)	0.0
+Peak latitude (deg)	-0.178
+Peak longitude (deg)	119.84
+East–west half-power width (km)	58.3
+North–south half-power width (km)	61.39
+Reference strike (deg)	174
+Along-strike half-power width (km)	61.4
+Across-strike half-power width (km)	56.41
+Number of complete diameters (of 180)	180
+Widest diameter (km)	65.41
+Azimuth of widest diameter (deg)	133
+Narrowest diameter (km)	53.11
+Azimuth of narrowest diameter (deg)	56
+Secondary maximum / main peak	0.03840000359162677
+Secondary maximum latitude (deg)	0.422
+Secondary maximum longitude (deg)	121.64
+Distance to secondary maximum (km)	211.07
+Secondary maximum on map boundary	False
+Beam power calculation	Square the coherent linear sum, then average in time.

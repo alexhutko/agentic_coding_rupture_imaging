@@ -1,0 +1,33 @@
+channel	reason
+AU.FITZ..BHZ	insufficient continuous P/noise/source window
+AU.FITZ..BHZ	insufficient continuous P/noise/source window
+II.TAU.00.BHZ	duplicate site; alternate vertical has higher SNR
+II.WRAB.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.CTAO.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.MBWA.00.BHZ	duplicate site; alternate vertical has higher SNR
+IU.NWAO.00.BHZ	duplicate site; alternate vertical has higher SNR
+AU.WC4..BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WB2..BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WR1..BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WB4..BHZ	dense cluster; weight transferred to AU.WB5..BHZ
+II.WRAB.00.BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WR2..BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WB3..BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WC1..BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WB6..BHZ	dense cluster; weight transferred to AU.WB5..BHZ
+AU.WR3..BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WC2..BHZ	dense cluster; weight transferred to AU.WB1..BHZ
+AU.WB8..BHZ	dense cluster; weight transferred to AU.WB9..BHZ
+AU.WB7..BHZ	dense cluster; weight transferred to AU.WB5..BHZ
+AU.PSAA1.00.BHZ	dense cluster; weight transferred to AU.PSAB1.00.BHZ
+AU.PSAA2.00.BHZ	dense cluster; weight transferred to AU.PSAB1.00.BHZ
+AU.PSA00.00.BHZ	dense cluster; weight transferred to AU.PSAB1.00.BHZ
+AU.PSAB2.00.BHZ	dense cluster; weight transferred to AU.PSAC2.00.BHZ
+AU.PSAA3.00.BHZ	dense cluster; weight transferred to AU.PSAB1.00.BHZ
+AU.PSAC1.00.BHZ	dense cluster; weight transferred to AU.PSAB1.00.BHZ
+AU.PSAB3.00.BHZ	dense cluster; weight transferred to AU.PSAC3.00.BHZ
+AU.WR7..BHZ	dense cluster; weight transferred to AU.WR0..BHZ
+AU.WR6..BHZ	dense cluster; weight transferred to AU.WR5..BHZ
+AU.WR9..BHZ	dense cluster; weight transferred to AU.WR0..BHZ
+AU.WR4..BHZ	dense cluster; weight transferred to AU.WR5..BHZ
+AU.WR8..BHZ	dense cluster; weight transferred to AU.WR0..BHZ

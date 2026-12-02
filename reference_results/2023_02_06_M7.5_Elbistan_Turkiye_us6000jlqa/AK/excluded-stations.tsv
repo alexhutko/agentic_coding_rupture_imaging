@@ -1,0 +1,107 @@
+channel	reason
+AK.BERG..BHZ	insufficient continuous P/noise/source window
+AK.BGLC..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.C26K..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.D20K..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.FALS..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.HOM..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.KAI..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.NICH..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.P23K..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.POKR..BHZ	duplicate site; alternate vertical has higher SNR
+AK.PS07..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.PS09..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.R16K..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.UNV..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.AKMO..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.ANNW..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.ANVM..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.AUCH..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.AUJA..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.AUJK..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.AUL..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.AUNO..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.AUSB..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.AUWS..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.BLDW..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.BPPC..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.CAHL..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.DTN..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.ILCB..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.KAB2..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.KAHG..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.KAPH..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.KARR..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.MCIR..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.MGLS..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.P19K..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.PLK1..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.PLK2..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.PLK3..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.PN7A..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.PS1A..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.SSLN..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.VNBL..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.VNCG..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AV.ZRO..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+II.KDAK.00.BHZ	duplicate site; alternate vertical has higher SNR
+IU.COLA.00.BHZ	duplicate site; alternate vertical has higher SNR
+IU.COLA.10.BHZ	dense cluster; weight transferred to AK.CCB..BHZ
+AK.WRH..BHZ	dense cluster; weight transferred to AK.CCB..BHZ
+AK.HDA..BHZ	dense cluster; weight transferred to AK.PS08..BHZ
+AK.TGL..BHZ	dense cluster; weight transferred to AK.BAL..BHZ
+AK.MDM..BHZ	dense cluster; weight transferred to AK.CCB..BHZ
+AK.BARN..BHZ	dense cluster; weight transferred to AK.BAL..BHZ
+AK.PTPK..BHZ	dense cluster; weight transferred to AK.BAL..BHZ
+AK.GRNC..BHZ	dense cluster; weight transferred to AK.LOGN..BHZ
+AK.BAT..BHZ	dense cluster; weight transferred to AK.KNK..BHZ
+AK.GLB..BHZ	dense cluster; weight transferred to AK.VRDI..BHZ
+AK.SAW..BHZ	dense cluster; weight transferred to AK.GHO..BHZ
+AK.KIAG..BHZ	dense cluster; weight transferred to AK.BAL..BHZ
+AK.DIV..BHZ	dense cluster; weight transferred to AK.KLU..BHZ
+AT.PMR..BHZ	dense cluster; weight transferred to AK.GHO..BHZ
+AV.OKNC..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AV.OKWE..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AV.OKFG..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AV.OKSO..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AK.MCAR..BHZ	dense cluster; weight transferred to AK.VRDI..BHZ
+AV.OKNO..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AV.NCT..BHZ	dense cluster; weight transferred to AV.RDSO..BHZ
+AV.OKBR..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AV.OKCE..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AV.ILSW..BHZ	dense cluster; weight transferred to AV.ILLG..BHZ
+AV.OKAK..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AV.SPCN..BHZ	dense cluster; weight transferred to AV.SPNN..BHZ
+AV.OKCF..BHZ	dense cluster; weight transferred to AV.OKTU..BHZ
+AV.ACH..BHZ	dense cluster; weight transferred to AV.KBM..BHZ
+IM.IL31..BHZ	dense cluster; weight transferred to AK.PS08..BHZ
+AV.KEL..BHZ	dense cluster; weight transferred to AV.KBM..BHZ
+AV.KAKN..BHZ	dense cluster; weight transferred to AV.KBM..BHZ
+AV.MGOD..BHZ	dense cluster; weight transferred to AV.MTBL..BHZ
+AV.ANCK..BHZ	dense cluster; weight transferred to AV.KBM..BHZ
+AV.LVA..BHZ	dense cluster; weight transferred to AV.AKV..BHZ
+AV.MNAT..BHZ	dense cluster; weight transferred to AV.MTBL..BHZ
+AV.RED..BHZ	dense cluster; weight transferred to AV.RDSO..BHZ
+AV.AKS..BHZ	dense cluster; weight transferred to AV.AKV..BHZ
+AK.CRQ..BHZ	dense cluster; weight transferred to AK.KHIT..BHZ
+AV.KABU..BHZ	dense cluster; weight transferred to AV.KBM..BHZ
+AV.RDWB..BHZ	dense cluster; weight transferred to AV.RDSO..BHZ
+AV.ILNE..BHZ	dense cluster; weight transferred to AV.ILLG..BHZ
+AV.AKRB..BHZ	dense cluster; weight transferred to AV.AKV..BHZ
+AK.PS12..BHZ	dense cluster; weight transferred to AV.N25K..BHZ
+AV.KVT..BHZ	dense cluster; weight transferred to AV.KBM..BHZ
+AV.MAPS..BHZ	dense cluster; weight transferred to AV.MTBL..BHZ
+AV.AHB..BHZ	dense cluster; weight transferred to AV.AKV..BHZ
+AV.SPBL..BHZ	dense cluster; weight transferred to AV.STLK..BHZ
+AV.MSW..BHZ	dense cluster; weight transferred to AV.MTBL..BHZ
+AV.AKBB..BHZ	dense cluster; weight transferred to AV.AKV..BHZ
+AV.MREP..BHZ	dense cluster; weight transferred to AV.MTBL..BHZ
+AK.PS11..BHZ	dense cluster; weight transferred to AK.HARP..BHZ
+AV.WESP..BHZ	dense cluster; weight transferred to AV.WESE..BHZ
+AV.SPBG..BHZ	dense cluster; weight transferred to AV.SPNN..BHZ
+AV.AKGG..BHZ	dense cluster; weight transferred to AV.AKV..BHZ
+AV.KAWH..BHZ	dense cluster; weight transferred to AV.KBM..BHZ
+AV.AKLV..BHZ	dense cluster; weight transferred to AV.AKV..BHZ
+AV.ILS..BHZ	dense cluster; weight transferred to AV.ILLG..BHZ
+AV.AKHS..BHZ	dense cluster; weight transferred to AV.AKV..BHZ
+AT.AKUT..BHZ	dense cluster; weight transferred to AV.AKV..BHZ

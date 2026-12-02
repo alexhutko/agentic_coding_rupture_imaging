@@ -5,6 +5,8 @@ import base64
 from pathlib import Path
 import re
 import sys
+import subprocess
+import tempfile
 from urllib.parse import unquote, urlsplit
 
 from common import REPO, STATE, write
@@ -18,10 +20,19 @@ DOCS = (
     "Project_iteration.md",
     "TILLICUM.md",
     "guides/backprojection.md",
+    "guides/source-tracking.md",
     "USAGE_CAP.txt",
     "STATUS.txt",
     "STATUS_detailed.txt",
     "README_prompt",
+)
+# Only reviewed public subtrees can extend the print set. Private inputs and
+# the verbatim original prompt never become eligible through discovery.
+DOCS += tuple(
+    str(p.relative_to(REPO))
+    for root in ("reference_results", "validation")
+    for p in sorted((REPO / root).rglob("*"))
+    if p.is_file() and not p.is_symlink() and (p.name == "README.md" or p.suffix == ".txt")
 )
 WEB = "https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/main/"
 STYLE = """
@@ -124,6 +135,32 @@ def print_docs(names):
             ).write_pdf()
             write(REPO / "pdfs/guides/palu-figures.pdf", packet, 0o644)
             body += plates
+        vector_plates = (REPO / name).parent / "figures.pdf"
+        array_readme = (
+            name.startswith("reference_results/")
+            and name.endswith("/README.md")
+            and vector_plates.is_file()
+        )
+        if array_readme:
+            # Append the original vector pages, whose captions are physically
+            # attached to each figure. Avoid printing a second raster copy.
+            body = (
+                body.split("<h2>", 1)[0]
+                + "<p>The following four plates show the receiver geometry, waveforms, source positions and moving-source recovery.</p>"
+                + body[body.index("<h3>") :]
+                if "<h3>" in body
+                else body.split("<h2>", 1)[0]
+            )
+        if name.startswith("validation/") and name.endswith(".txt"):
+            extra += "pre{font:8pt/1.45 monospace;overflow-wrap:anywhere;white-space:pre-wrap}"
+        if name == "guides/source-tracking.md":
+            body = re.sub(
+                r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>",
+                r"<figure>\1<figcaption>\2</figcaption></figure>",
+                body,
+                flags=re.S,
+            )
+            extra += "figure{margin:.15in 0;break-inside:avoid}figure img{max-height:5.9in;object-fit:contain}figcaption{font-size:9pt}"
         if name == "STATUS_detailed.txt":
             sections = re.split(r"(?m)^([1-4]\. [^\n]+)\n\n", text)
             pieces = []
@@ -147,6 +184,15 @@ def print_docs(names):
         )
         result = HTML(string=html, base_url=WEB + name, url_fetcher=asset).write_pdf()
         dest = REPO / "pdfs" / Path(name).with_suffix(".pdf")
+        if array_readme:
+            with tempfile.TemporaryDirectory() as tmp:
+                cover = Path(tmp) / "cover.pdf"
+                merged = Path(tmp) / "merged.pdf"
+                cover.write_bytes(result)
+                subprocess.run(
+                    ["pdfunite", str(cover), str(vector_plates), str(merged)], check=True
+                )
+                result = merged.read_bytes()
         if not dest.exists() or dest.read_bytes() != result:
             write(dest, result, 0o644)
 

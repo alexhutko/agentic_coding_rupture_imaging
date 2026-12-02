@@ -1,0 +1,13 @@
+Earthquake	Maule
+Origin UTC	2010-02-27T06:34:11.530Z
+Latitude (deg)	-36.122
+Longitude (deg)	-72.898
+Depth (km)	22.9
+Array	GSN
+Passband (Hz)	0.05–0.25
+Stations	28
+Sample interval (s)	0.0500
+QC-first station selection. 28 sites passed SNR, 28 passed MCCC.
+Density radius (km)	120.00
+Measured input range (s)	-126.75 to 297.75
+Station weights multiply unit-peak P waveforms before taking their signed roots.

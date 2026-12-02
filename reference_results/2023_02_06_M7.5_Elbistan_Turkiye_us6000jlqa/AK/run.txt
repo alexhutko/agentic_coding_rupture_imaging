@@ -1,0 +1,18 @@
+measurement	value
+event	Elbistan, Türkiye
+array	AK
+stations	154
+source grid interval (km)	2
+trial source positions	17557
+source output interval (s)	0.5
+beam sample interval (s)	0.25
+centered Hann widths (s)	2.0,4.0
+workers	4
+P delay calculation wall seconds	0.965
+scan wall seconds	1.001
+scan CPU seconds	3.614
+elapsed including controls and writes (s)	5.947
+peak memory (bytes)	249647104
+time of maximum power (s)	30.5
+east of epicenter at maximum (km)	30.0
+north of epicenter at maximum (km)	36.0

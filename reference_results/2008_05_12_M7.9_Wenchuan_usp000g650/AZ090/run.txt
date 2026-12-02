@@ -1,0 +1,18 @@
+measurement	value
+event	Wenchuan, China
+array	AZ090
+stations	22
+source grid interval (km)	2
+trial source positions	46225
+source output interval (s)	0.5
+beam sample interval (s)	0.25
+centered Hann widths (s)	2.0,4.0
+workers	4
+P delay calculation wall seconds	0.39
+scan wall seconds	0.7
+scan CPU seconds	2.117
+elapsed including controls and writes (s)	2.106
+peak memory (bytes)	331603968
+time of maximum power (s)	52.5
+east of epicenter at maximum (km)	92.0
+north of epicenter at maximum (km)	98.0

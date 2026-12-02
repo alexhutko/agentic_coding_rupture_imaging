@@ -1,0 +1,13 @@
+Earthquake	Illapel
+Origin UTC	2015-09-16T22:54:32.860Z
+Latitude (deg)	-31.5729
+Longitude (deg)	-71.6744
+Depth (km)	22.44
+Array	NA
+Passband (Hz)	0.25–1.0
+Stations	440
+Sample interval (s)	0.0500
+QC-first station selection. 620 sites passed SNR, 618 passed MCCC.
+Density radius (km)	89.19
+Measured input range (s)	-58.05 to 243.8
+Station weights multiply unit-peak P waveforms before taking their signed roots.

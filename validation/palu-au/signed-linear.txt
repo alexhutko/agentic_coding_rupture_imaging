@@ -1,0 +1,22 @@
+# Palu Australian array. Results from the failed signed-linear control and its independent observed repeat.
+field	value
+observed.estimator	average_signed_linear_beam_then_square
+observed.native_exit_status	failed
+observed.global_peak_s	150.0
+observed.peak_lat_lon[0]	-2.778
+observed.peak_lat_lon[1]	120.54
+observed.distance_from_epicenter_km	297.84666346506833
+observed.epicentral_cell_at_zero_relative_to_global	0.0011471811438016038
+observed.table_sha256	7c0a303faf8b4a734704e3908d403abc1d56790bb616beb7ba6a8ad39c40f019
+observed.numeric_frames	181
+point_source.estimator	average_signed_linear_beam_then_square
+point_source.native_exit_status	failed
+point_source.global_peak_s	-30.0
+point_source.peak_lat_lon[0]	2.722
+point_source.peak_lat_lon[1]	117.84
+point_source.distance_from_epicenter_km	390.3500109353557
+point_source.epicentral_cell_at_zero_relative_to_global	0.009975997255033014
+point_source.table_sha256	73724340e94ac7510d8ef043251b43320921e9b6e9f6b80e8f48ad20bb471da5
+point_source.numeric_frames	181
+observational_repeat.independent_table_common_columns_identical	True
+observational_repeat.frames	181

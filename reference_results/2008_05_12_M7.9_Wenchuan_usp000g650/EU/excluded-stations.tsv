@@ -1,0 +1,107 @@
+channel	reason
+1M.P07.00.BHZ	insufficient continuous P/noise/source window
+SK.CRVS..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+SK.ZST..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+G.ECH.00.BHZ	duplicate site; alternate vertical has higher SNR
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.CMPR..BHZ	insufficient continuous P/noise/source window
+IV.SGG..BHZ	insufficient continuous P/noise/source window
+IV.SGG..BHZ	insufficient continuous P/noise/source window
+IV.SGG..BHZ	insufficient continuous P/noise/source window
+IV.SGG..BHZ	insufficient continuous P/noise/source window
+IU.KONO.00.BHZ	duplicate site; alternate vertical has higher SNR
+SX.TRIB..BHZ	dense cluster; weight transferred to CZ.NKC..BHZ
+TH.PLN..BHZ	dense cluster; weight transferred to CZ.NKC..BHZ
+SX.TANN..BHZ	dense cluster; weight transferred to CZ.NKC..BHZ
+GR.GRC3..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+SX.MULD..BHZ	dense cluster; weight transferred to CZ.NKC..BHZ
+SX.GUNZ..BHZ	dense cluster; weight transferred to CZ.NKC..BHZ
+GR.GRC4..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+GR.GRC1..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+7E.PC26..BHZ	dense cluster; weight transferred to CZ.NKC..BHZ
+SX.ROHR..BHZ	dense cluster; weight transferred to CZ.NKC..BHZ
+GR.GRA2..BHZ	dense cluster; weight transferred to GR.GRB4..BHZ
+GR.GRB1..BHZ	dense cluster; weight transferred to GR.GRB4..BHZ
+GR.GRB2..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+GR.GRA4..BHZ	dense cluster; weight transferred to GR.GRB4..BHZ
+IV.CAMP..BHZ	dense cluster; weight transferred to IV.TERO..BHZ
+IV.MTCE..BHZ	dense cluster; weight transferred to IV.CERT..BHZ
+GR.GRB3..BHZ	dense cluster; weight transferred to GR.GRB4..BHZ
+IV.FSSB..BHZ	dense cluster; weight transferred to IV.ARVD..BHZ
+IV.PSB1..BHZ	dense cluster; weight transferred to IV.MOCO..BHZ
+XS.N031.01.BHZ	dense cluster; weight transferred to XS.N029.01.BHZ
+IV.TRTR..BHZ	dense cluster; weight transferred to IV.TERO..BHZ
+XS.N038.01.BHZ	dense cluster; weight transferred to XS.N034.01.BHZ
+XS.N028.01.BHZ	dense cluster; weight transferred to XS.N023.01.BHZ
+XS.N024.01.BHZ	dense cluster; weight transferred to XS.N023.01.BHZ
+GR.GRA1..BHZ	dense cluster; weight transferred to GR.GRA3..BHZ
+XS.N017.01.BHZ	dense cluster; weight transferred to XS.N014.01.BHZ
+IU.GRFO..BHZ	dense cluster; weight transferred to GR.GRA3..BHZ
+XS.N013.01.BHZ	dense cluster; weight transferred to XS.N014.01.BHZ
+MN.AQU..BHZ	dense cluster; weight transferred to IV.FIAM..BHZ
+IV.BSSO..BHZ	dense cluster; weight transferred to IV.CIGN..BHZ
+XS.N037.01.BHZ	dense cluster; weight transferred to XS.N036.01.BHZ
+XS.N040.01.BHZ	dense cluster; weight transferred to XS.N039.01.BHZ
+IV.MRLC..BHZ	dense cluster; weight transferred to IV.VULT..BHZ
+IV.SNAL..BHZ	dense cluster; weight transferred to IV.VULT..BHZ
+IV.IVPL..BHZ	dense cluster; weight transferred to IV.MILZ..BHZ
+IV.MCEL..BHZ	dense cluster; weight transferred to IV.SIRI..BHZ
+IV.MTSN..BHZ	dense cluster; weight transferred to IV.SIRI..BHZ
+XS.N111.01.BHZ	dense cluster; weight transferred to XS.N014.01.BHZ
+IV.SACR..BHZ	dense cluster; weight transferred to IV.CIGN..BHZ
+IV.SGTA..BHZ	dense cluster; weight transferred to IV.VULT..BHZ
+XW.W05.00.BHZ	dense cluster; weight transferred to XW.W04.00.BHZ
+IV.MSCL..BHZ	dense cluster; weight transferred to IV.MTTG..BHZ
+IV.MRB1..BHZ	dense cluster; weight transferred to IV.MOCO..BHZ
+XS.N010.01.BHZ	dense cluster; weight transferred to XS.N007.01.BHZ
+XS.N016.01.BHZ	dense cluster; weight transferred to XS.N018.01.BHZ
+IV.CAFE..BHZ	dense cluster; weight transferred to IV.MCRV..BHZ
+MN.CEL..BHZ	dense cluster; weight transferred to IV.MTTG..BHZ
+IV.TRIV..BHZ	dense cluster; weight transferred to IV.CIGN..BHZ
+IV.CERA..BHZ	dense cluster; weight transferred to IV.POFI..BHZ
+XS.N003.01.BHZ	dense cluster; weight transferred to XS.N007.01.BHZ
+IV.ILOS..BHZ	dense cluster; weight transferred to IV.MILZ..BHZ
+XW.W07.00.BHZ	dense cluster; weight transferred to XW.W06.00.BHZ
+IV.PIEI..BHZ	dense cluster; weight transferred to IV.ARVD..BHZ
+XS.N030.01.BHZ	dense cluster; weight transferred to XS.N029.01.BHZ
+NO.NB201.00.BHZ	dense cluster; weight transferred to NO.NC405.00.BHZ
+IV.AMUR..BHZ	dense cluster; weight transferred to GE.MATE..BHZ
+XS.N006.01.BHZ	dense cluster; weight transferred to XS.N007.01.BHZ
+SX.WERN..BHZ	dense cluster; weight transferred to CZ.NKC..BHZ
+IV.CDRU..BHZ	dense cluster; weight transferred to IV.MCRV..BHZ
+XS.N015.01.BHZ	dense cluster; weight transferred to XS.N021.01.BHZ
+XW.W14.00.BHZ	dense cluster; weight transferred to XW.W12.00.BHZ
+IV.MSRU..BHZ	dense cluster; weight transferred to IV.MILZ..BHZ
+XS.N004.01.BHZ	dense cluster; weight transferred to XS.N007.01.BHZ
+XW.W16.00.BHZ	dense cluster; weight transferred to XW.W15.00.BHZ
+XS.N008.01.BHZ	dense cluster; weight transferred to XS.N007.01.BHZ
+NO.NBO00.00.BHZ	dense cluster; weight transferred to NO.NAO01.00.BHZ
+IV.CING..BHZ	dense cluster; weight transferred to IV.ARVD..BHZ
+IV.VAGA..BHZ	dense cluster; weight transferred to IV.RNI2..BHZ
+IV.MIGL..BHZ	dense cluster; weight transferred to GE.MATE..BHZ
+XW.W19.00.BHZ	dense cluster; weight transferred to XW.W18.00.BHZ
+NO.NC303.00.BHZ	dense cluster; weight transferred to NO.NC405.00.BHZ
+XS.N012.01.BHZ	dense cluster; weight transferred to XS.N014.01.BHZ
+XS.N009.01.BHZ	dense cluster; weight transferred to XS.N007.01.BHZ
+XW.W17.00.BHZ	dense cluster; weight transferred to XW.W18.00.BHZ
+XW.W11.00.BHZ	dense cluster; weight transferred to XW.W12.00.BHZ
+XW.W20.00.BHZ	dense cluster; weight transferred to XW.W21.00.BHZ
+IV.MGR..BHZ	dense cluster; weight transferred to IV.BULG..BHZ
+IV.RDP..BHZ	dense cluster; weight transferred to IV.ROM9..BHZ
+IV.PALZ..BHZ	dense cluster; weight transferred to IV.MRVN..BHZ
+XS.N002.01.BHZ	dense cluster; weight transferred to XS.N001.01.BHZ
+XW.W13.00.BHZ	dense cluster; weight transferred to XW.W12.00.BHZ
+XW.W08.00.BHZ	dense cluster; weight transferred to XW.W09.00.BHZ

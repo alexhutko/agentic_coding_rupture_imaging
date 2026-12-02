@@ -1,0 +1,16 @@
+channel	reason
+IU.DAV.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.GUMO.00.BHZ	duplicate site; alternate vertical has higher SNR
+IU.GUMO.10.HHZ	duplicate site; alternate vertical has higher SNR
+IU.TARA.10.BHZ	duplicate site; alternate vertical has higher SNR
+3A.VTAMB.00.HHZ	dense cluster; weight transferred to 3A.VEBEN.00.HHZ
+3A.VBUTM.00.HHZ	dense cluster; weight transferred to 3A.VANGO.00.HHZ
+3A.VTURT.00.HHZ	dense cluster; weight transferred to 3A.VKOLH.00.HHZ
+3A.VAVUN.00.HHZ	dense cluster; weight transferred to 3A.VEBEN.00.HHZ
+3A.VNARW.00.HHZ	dense cluster; weight transferred to 3A.VLAKA.00.HHZ
+3A.VSARA.00.HHZ	dense cluster; weight transferred to 3A.VANGO.00.HHZ
+3A.VESPI.00.HHZ	dense cluster; weight transferred to 3A.VLEVI.00.HHZ
+3A.VPOTO.00.HHZ	dense cluster; weight transferred to 3A.VKOLH.00.HHZ
+3A.VLEBE.00.HHZ	dense cluster; weight transferred to 3A.VANGO.00.HHZ
+3A.VSALE.00.HHZ	dense cluster; weight transferred to 3A.VEBEN.00.HHZ
+3A.VBOKI.00.HHZ	dense cluster; weight transferred to 3A.VASAV.00.HHZ

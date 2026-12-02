@@ -1,0 +1,28 @@
+channel	reason
+AU.CTA..BHZ	insufficient continuous P/noise/source window
+II.TAU.00.BHZ	duplicate site; alternate vertical has higher SNR
+GE.PMG.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.FUNA.00.BHZ	duplicate site; alternate vertical has higher SNR
+IU.HNR.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.PMG.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.RAO.00.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+IU.SNZO.00.BHZ	duplicate site; alternate vertical has higher SNR
+IU.TARA.10.BHZ	duplicate site; alternate vertical has higher SNR
+ZN.BAYA..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+9G.LE4..HHZ	dense cluster; weight transferred to 9G.T020..HHZ
+9G.T004..HHZ	dense cluster; weight transferred to 9G.T020..HHZ
+9G.T016..HHZ	dense cluster; weight transferred to 9G.T020..HHZ
+ZN.BASI..BHZ	dense cluster; weight transferred to ZN.KAPU..BHZ
+ZN.GUMA..BHZ	dense cluster; weight transferred to ZN.KAPU..BHZ
+ZN.SIRI..BHZ	dense cluster; weight transferred to ZN.MENA..BHZ
+ZN.MAYA..BHZ	dense cluster; weight transferred to ZN.KEIA..BHZ
+ZN.DIOD..BHZ	dense cluster; weight transferred to ZN.WAIB..BHZ
+ZN.SINA..BHZ	dense cluster; weight transferred to ZN.VAKU..BHZ
+ZN.PEMM..BHZ	dense cluster; weight transferred to ZN.MENA..BHZ
+ZN.PMNI..BHZ	dense cluster; weight transferred to ZN.MENA..BHZ
+ZN.KIR..BHZ	dense cluster; weight transferred to ZN.VAKU..BHZ
+ZN.TAWA..BHZ	dense cluster; weight transferred to ZN.KEIA..BHZ
+ZN.SAGI..BHZ	dense cluster; weight transferred to ZN.KEIA..BHZ
+ZN.MAPM..BHZ	dense cluster; weight transferred to ZN.WAIB..BHZ
+ZN.BBU..BHZ	dense cluster; weight transferred to ZN.WAIB..BHZ
+ZN.MOKI..BHZ	dense cluster; weight transferred to ZN.KAPU..BHZ

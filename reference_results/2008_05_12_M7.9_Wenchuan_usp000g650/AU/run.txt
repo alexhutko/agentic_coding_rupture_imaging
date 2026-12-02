@@ -1,0 +1,18 @@
+measurement	value
+event	Wenchuan, China
+array	AU
+stations	33
+source grid interval (km)	2
+trial source positions	46225
+source output interval (s)	0.5
+beam sample interval (s)	0.25
+centered Hann widths (s)	2.0,4.0
+workers	3
+P delay calculation wall seconds	0.803
+scan wall seconds	1.165
+scan CPU seconds	3.27
+elapsed including controls and writes (s)	4.711
+peak memory (bytes)	358060032
+time of maximum power (s)	51.5
+east of epicenter at maximum (km)	84.0
+north of epicenter at maximum (km)	104.0

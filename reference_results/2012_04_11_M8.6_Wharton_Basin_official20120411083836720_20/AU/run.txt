@@ -1,0 +1,18 @@
+measurement	value
+event	Wharton Basin, Indian Ocean
+array	AU
+stations	42
+source grid interval (km)	4
+trial source positions	22701
+source output interval (s)	0.5
+beam sample interval (s)	0.25
+centered Hann widths (s)	2.0,4.0
+workers	4
+P delay calculation wall seconds	0.431
+scan wall seconds	0.825
+scan CPU seconds	3.002
+elapsed including controls and writes (s)	3.177
+peak memory (bytes)	283873280
+time of maximum power (s)	27.5
+east of epicenter at maximum (km)	28.0
+north of epicenter at maximum (km)	-20.0

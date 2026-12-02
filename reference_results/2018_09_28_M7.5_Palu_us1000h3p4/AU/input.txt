@@ -1,0 +1,10 @@
+Earthquake	MINAHASSA PENINSULA, SULAWESI
+Origin UTC	2018-09-28T10:02:43
+Latitude (deg)	-0.1781
+Longitude (deg)	119.8401
+Depth (km)	10.0
+Array	AU
+Passband (Hz)	0.25–1.0
+Stations	36
+Sample interval (s)	0.0500
+Prepared by pinned EarthScope code. Weights are already applied to the samples.

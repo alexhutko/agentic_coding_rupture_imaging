@@ -1,0 +1,13 @@
+Earthquake	Wharton Basin
+Origin UTC	2012-04-11T08:38:36.720Z
+Latitude (deg)	2.327
+Longitude (deg)	93.063
+Depth (km)	20
+Array	AU
+Passband (Hz)	0.25–1.0
+Stations	42
+Sample interval (s)	0.0500
+QC-first station selection. 67 sites passed SNR, 67 passed MCCC.
+Density radius (km)	10.00
+Measured input range (s)	-60.45 to 313.55
+Station weights multiply unit-peak P waveforms before taking their signed roots.

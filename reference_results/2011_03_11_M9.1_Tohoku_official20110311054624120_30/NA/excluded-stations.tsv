@@ -1,0 +1,13 @@
+channel	reason
+2D.OBS09..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+7A.W02..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+AK.UNV..BHZ	insufficient continuous P/noise/source window
+AT.TTA..BHZ	insufficient continuous P/noise/source window
+CN.BMBC..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+NM.OLIL..BHZ	outside 30–90 degrees
+PO.PLIO..HHZ	outside 30–90 degrees
+PO.TYNO..HHZ	outside 30–90 degrees
+US.JCT..BHZ	outside 30–90 degrees
+X5.CRLN..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+Y5.CLA..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+Y5.RW1..BHZ	check_channel: Illegal RESP format

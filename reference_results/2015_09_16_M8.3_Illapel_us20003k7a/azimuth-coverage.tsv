@@ -1,0 +1,9 @@
+start_deg	end_deg_exclusive	vertical_channel_ids_in_inventory	network_station_ids_in_inventory	distinct_stations_in_any_published_array	separate_sector_image
+0	45	333	245	17	no
+45	90	91	78	0	no
+90	135	95	64	0	no
+135	180	37	23	0	no
+180	225	180	111	0	no
+225	270	20	12	0	no
+270	315	4	2	0	no
+315	360	2350	1696	423	no

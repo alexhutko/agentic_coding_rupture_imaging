@@ -1,0 +1,18 @@
+measurement	value
+event	Maule, Chile
+array	GSN
+stations	28
+source grid interval (km)	2
+trial source positions	69345
+source output interval (s)	0.5
+beam sample interval (s)	0.25
+centered Hann widths (s)	5.0,15.0
+workers	3
+P delay calculation wall seconds	1.213
+scan wall seconds	2.88
+scan CPU seconds	8.338
+elapsed including controls and writes (s)	5.954
+peak memory (bytes)	510283776
+time of maximum power (s)	23.5
+east of epicenter at maximum (km)	36.0
+north of epicenter at maximum (km)	-12.0

@@ -1,0 +1,18 @@
+measurement	value
+event	Palu, Indonesia
+array	AU
+stations	36
+source grid interval (km)	2
+trial source positions	11817
+source output interval (s)	0.5
+beam sample interval (s)	0.25
+centered Hann widths (s)	5.0,10.0
+workers	4
+P delay calculation wall seconds	0.219
+scan wall seconds	0.219
+scan CPU seconds	0.768
+elapsed including controls and writes (s)	2.984
+peak memory (bytes)	207433728
+time of maximum power (s)	9.0
+east of epicenter at maximum (km)	2.0
+north of epicenter at maximum (km)	-16.0

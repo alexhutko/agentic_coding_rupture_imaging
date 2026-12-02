@@ -1,0 +1,2 @@
+batch	FDSN_provider	mseed_bytes	mseed_sha256	stationxml_bytes	stationxml_sha256
+1	https://service.earthscope.org	569856	0b2ff5c2f7bab35fd9d3803c37d2a98df722acf71d907027fa1085ae5fef9780	478994	d74a6260cf6e9bd8053d8f16d58a749681151d76af59563c39744f52369cffef

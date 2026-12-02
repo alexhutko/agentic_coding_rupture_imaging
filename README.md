@@ -5,26 +5,32 @@ The goal is to image where and when large earthquakes radiate seismic waves and 
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 05:40:41 UTC
-AI dollars, estimated  $105.93 cumulative | cap $1000
-AI time, estimated     max/standard 0.94 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              5.9695 core-h | peak 47.3 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 05:54:58 UTC
+AI dollars, estimated  $110.63 cumulative | cap $1000
+AI time, estimated     max/standard 1.17 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.2134 core-h | peak 47.3 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           4.34 GB | cap 500 GB
-AI estimate through    2026-12-02 05:40:40 UTC | unpriced or missing 0
-Active reference jobs  1 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           4.83 GB | cap 500 GB
+AI estimate through    2026-12-02 05:54:58 UTC | unpriced or missing 0
+Active reference jobs  0 | within limits | reasoning floor xhigh; validation and iteration max
 
-Phase                  Developing and validating backprojection | catalog production on hold
+Phase                  Backprojection reference validation | nine events imaged | catalog on hold
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
-Reason for hold        Source tracking, spatial resolution and array dependence are unqualified. Other methods await backprojection validation.
+Reason for hold        Tohoku’s strongest subevent remains processing-dependent. At Wenchuan, two almost equal maxima are 197 km apart. Other methods await BP qualification.
 Questions for operator  None pending | Current_sticking_points.md
-Reference testing       All nine have observed images. Comparing arrays, reference products, source-grid spacing and station counts.
-The independent Wenchuan EU scan took 15.65 s on one CPU and 3.82 s on four. Its European and North American arrays recover northeastward migration.
-Next milestone         Finish the array and station-count comparisons, review the printed figures and decoded movies, and publish the reference series.
-Forecast               Measured scan-only timings are available. Whole-catalog costs depend on acquisition, array count and output rendering.
+Reference results       9 earthquakes, 22 event–array images, 9 comparison movies. See reference_results/README.md.
+Maule and Wenchuan reproduce published migration features. Tohoku’s European peak is 70 s versus 112 s in the archive.
+Next milestone         Qualify when position, multiple candidate locations or timing alone can be reported across arrays and passbands.
+Forecast               Measured scan medians (1/4 CPUs): Palu 0.472/0.201 s, Wenchuan EU 15.65/3.82 s. Acquisition, QC and rendering have separate costs.
 ```
 
 <!-- /live -->
+
+## Backprojection source and results
+
+The numerical beamformer is the function named `backproject`. It shifts each P-wave record by the travel-time difference from a trial source, sums the signed square roots of the station samples and measures the power of that sum through time. Independent trial sources run simultaneously on the requested CPUs. [Read the beamformer](rupture_imaging/backprojection.py) · [Step-by-step method](guides/source-tracking.md)
+
+The release includes 22 array images for nine reference earthquakes. Each earthquake has observed waveforms, receiver maps, a source-time table, injected-source tests and a movie. Maule, Tohoku and Wenchuan test source migration. Palu tests reproduction of EarthScope’s calculation on fixed inputs. [Open the reference results](reference_results/README.md) · [Validation and timings](validation/fine-grid/README.md) · [Current sticking points](Current_sticking_points.md)
 
 ## EarthScope reference
 

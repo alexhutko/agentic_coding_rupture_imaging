@@ -1,0 +1,18 @@
+measurement	value
+event	Sumatra–Andaman
+array	AU
+stations	12
+source grid interval (km)	4
+trial source positions	102157
+source output interval (s)	0.5
+beam sample interval (s)	0.25
+centered Hann widths (s)	2.0,4.0
+workers	3
+P delay calculation wall seconds	0.761
+scan wall seconds	4.423
+scan CPU seconds	12.458
+elapsed including controls and writes (s)	8.61
+peak memory (bytes)	1478160384
+time of maximum power (s)	406.0
+east of epicenter at maximum (km)	-292.0
+north of epicenter at maximum (km)	812.0

@@ -1,0 +1,257 @@
+channel	reason
+BK.HUMO..BHZ	outside 30–90 degrees
+CC.STD..BHZ	outside 30–90 degrees
+CC.TCBU..BHZ	outside 30–90 degrees
+CC.VALT..BHZ	outside 30–90 degrees
+CC.WIFE..BHZ	outside 30–90 degrees
+CI.MPM..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+CI.PASC.00.BHZ	duplicate site; alternate vertical has higher SNR
+CN.SCHQ..BHZ	outside 30–90 degrees
+CN.WALA..BHZ	outside 30–90 degrees
+HW.CCRK..BHZ	outside 30–90 degrees
+HW.DDRF..BHZ	outside 30–90 degrees
+HW.PHIN..BHZ	outside 30–90 degrees
+II.PFO.00.BHZ	duplicate site; alternate vertical has higher SNR
+IU.ANMO.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.COR.00.BHZ	outside 30–90 degrees
+IU.COR.10.BHZ	outside 30–90 degrees
+IU.DWPF.00.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+IU.HKT.00.BHZ	insufficient continuous P/noise/source window
+IU.HRV.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.RSSD.10.BHZ	duplicate site; alternate vertical has higher SNR
+IU.SSPA.00.BHZ	duplicate site; alternate vertical has higher SNR
+IU.TUC.10.BHZ	duplicate site; alternate vertical has higher SNR
+IW.PLID..BHZ	outside 30–90 degrees
+IW.RWWY..BHZ	insufficient continuous P/noise/source window
+LD.CUNY..BHZ	insufficient continuous P/noise/source window
+LD.CUNY..BHZ	insufficient continuous P/noise/source window
+LD.FOR..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+LD.FRNY..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+LI.LTH..BHZ	outside 30–90 degrees
+NN.WCN..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+PN.PPUHS..BHZ	outside 30–90 degrees
+TA.034A..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+TA.035A..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+TA.035Z..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+TA.738A..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+TA.835A..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+TA.934A..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+TA.936A..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+TA.A19A..BHZ	outside 30–90 degrees
+TA.A20A..BHZ	outside 30–90 degrees
+TA.A21A..BHZ	outside 30–90 degrees
+TA.A22A..BHZ	outside 30–90 degrees
+TA.B19A..BHZ	outside 30–90 degrees
+TA.B20A..BHZ	outside 30–90 degrees
+TA.F04D..BHZ	outside 30–90 degrees
+TA.G03D..BHZ	outside 30–90 degrees
+TA.G05D..BHZ	outside 30–90 degrees
+TA.I03D..BHZ	outside 30–90 degrees
+TA.I04A..BHZ	outside 30–90 degrees
+TA.I05D..BHZ	outside 30–90 degrees
+TA.J04D..BHZ	outside 30–90 degrees
+TA.J05D..BHZ	outside 30–90 degrees
+TA.K04D..BHZ	outside 30–90 degrees
+TA.L02D..BHZ	outside 30–90 degrees
+UO.DBO..BHZ	outside 30–90 degrees
+UO.EUO..BHZ	outside 30–90 degrees
+UO.PIN..BHZ	outside 30–90 degrees
+US.BMO.00.BHZ	outside 30–90 degrees
+US.DGMT..BHZ	duplicate site; alternate vertical has higher SNR
+US.ECSD.HR.BHZ	duplicate site; alternate vertical has higher SNR
+US.EGMT..BHZ	outside 30–90 degrees
+US.EYMN..BHZ	duplicate site; alternate vertical has higher SNR
+US.GOGA.HR.BHZ	duplicate site; alternate vertical has higher SNR
+US.HAWA..BHZ	outside 30–90 degrees
+US.JFWS..BHZ	duplicate site; alternate vertical has higher SNR
+US.KSU1.HR.BHZ	duplicate site; alternate vertical has higher SNR
+US.KVTX..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+US.MSO..BHZ	outside 30–90 degrees
+US.NEW..BHZ	outside 30–90 degrees
+US.NEW.HR.BHZ	outside 30–90 degrees
+US.PKME..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+UW.BLOW..BHZ	outside 30–90 degrees
+UW.BRAN..BHZ	outside 30–90 degrees
+UW.DAVN..BHZ	outside 30–90 degrees
+UW.FISH..BHZ	outside 30–90 degrees
+UW.HEBO..BHZ	outside 30–90 degrees
+UW.HOOD..BHZ	outside 30–90 degrees
+UW.IZEE..BHZ	outside 30–90 degrees
+UW.KENT..BHZ	outside 30–90 degrees
+UW.LCCR..BHZ	outside 30–90 degrees
+UW.LON..BHZ	outside 30–90 degrees
+UW.LTY..BHZ	outside 30–90 degrees
+UW.TAKO..BHZ	outside 30–90 degrees
+UW.TOLO..BHZ	outside 30–90 degrees
+UW.TREE..BHZ	outside 30–90 degrees
+UW.TUCA..BHZ	outside 30–90 degrees
+UW.UMAT..BHZ	outside 30–90 degrees
+UW.WOLL..BHZ	outside 30–90 degrees
+UW.YACT..BHZ	outside 30–90 degrees
+XN.TOL0..BHZ	outside 30–90 degrees
+Y5.MHB..BHZ	outside 30–90 degrees
+YW.FAC1..BHZ	outside 30–90 degrees
+YW.FACF..BHZ	outside 30–90 degrees
+YW.FACG..BHZ	outside 30–90 degrees
+YW.FACH..BHZ	outside 30–90 degrees
+YW.FACI..BHZ	outside 30–90 degrees
+YW.FACJ..BHZ	outside 30–90 degrees
+YW.FACK..BHZ	outside 30–90 degrees
+YW.FACL..BHZ	outside 30–90 degrees
+YW.FACM..BHZ	outside 30–90 degrees
+YW.FACO..BHZ	outside 30–90 degrees
+YW.FACP..BHZ	outside 30–90 degrees
+YW.FACQ..BHZ	outside 30–90 degrees
+YW.FACR..BHZ	outside 30–90 degrees
+YW.FACS..BHZ	outside 30–90 degrees
+YW.FACT..BHZ	outside 30–90 degrees
+YW.FACU..BHZ	outside 30–90 degrees
+YW.FACV..BHZ	outside 30–90 degrees
+BK.FARB..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+BK.JCC..BHZ	outside 30–90 degrees
+BK.YBH..BHZ	outside 30–90 degrees
+CI.BCW..BHZ	insufficient continuous P/noise/source window
+CI.CAR..BHZ	insufficient continuous P/noise/source window
+CI.DRE..BHZ	insufficient continuous P/noise/source window
+CI.FIG..BHZ	insufficient continuous P/noise/source window
+CI.GATR..BHZ	insufficient continuous P/noise/source window
+CI.LCP..BHZ	insufficient continuous P/noise/source window
+CI.NJQ..BHZ	insufficient continuous P/noise/source window
+CI.SMW..BHZ	insufficient continuous P/noise/source window
+CI.TFT..BHZ	insufficient continuous P/noise/source window
+Z4.WWH..BHZ	fewer than two consistent onset correlations in main component
+X9.CLELK..BHZ	dense cluster; weight transferred to X9.CLEF2..BHZ
+TA.WHTX..BHZ	dense cluster; weight transferred to X9.CLEF2..BHZ
+X9.CLEF1..BHZ	dense cluster; weight transferred to X9.CLEF2..BHZ
+XR.SC08..BHZ	dense cluster; weight transferred to XR.SC14..BHZ
+X9.EULF1..BHZ	dense cluster; weight transferred to X9.OBC01..BHZ
+AZ.SMER..BHZ	dense cluster; weight transferred to CI.MUR..BHZ
+X9.AFDAD..BHZ	dense cluster; weight transferred to X9.OBC01..BHZ
+XR.SC58..BHZ	dense cluster; weight transferred to TA.128A..BHZ
+XR.SC30..BHZ	dense cluster; weight transferred to TA.Z24A..BHZ
+XR.SC55..BHZ	dense cluster; weight transferred to XR.SC61..BHZ
+XR.SC29..BHZ	dense cluster; weight transferred to TA.Z24A..BHZ
+AZ.FRD..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+CI.DPP..BHZ	dense cluster; weight transferred to AZ.CPE..BHZ
+X9.NLKCG..BHZ	dense cluster; weight transferred to X9.OBC01..BHZ
+CI.BFS..BHZ	dense cluster; weight transferred to CI.RVR..BHZ
+XR.SC53..BHZ	dense cluster; weight transferred to XR.SC54..BHZ
+TA.109C..BHZ	dense cluster; weight transferred to AZ.CPE..BHZ
+XR.SC37..BHZ	dense cluster; weight transferred to TA.Z25A..BHZ
+XR.SC11..BHZ	dense cluster; weight transferred to XR.SC10..BHZ
+TA.Y25A..BHZ	dense cluster; weight transferred to XR.SC10..BHZ
+XR.SC56..BHZ	dense cluster; weight transferred to TA.127A..BHZ
+TA.Z26A..BHZ	dense cluster; weight transferred to XR.SC32..BHZ
+AZ.KNW..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+AZ.HWB..BHZ	dense cluster; weight transferred to AZ.CPE..BHZ
+TA.X24A..BHZ	dense cluster; weight transferred to XR.SC05..BHZ
+XR.SC31..BHZ	dense cluster; weight transferred to TA.Z25A..BHZ
+XR.SC45..BHZ	dense cluster; weight transferred to XR.SC51..BHZ
+XR.SC68..BHZ	dense cluster; weight transferred to XR.SC69..BHZ
+XR.SC20..BHZ	dense cluster; weight transferred to XR.SC19..BHZ
+AZ.RDM..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+AZ.CRY..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+CI.VCS..BHZ	dense cluster; weight transferred to CI.PASC.10.BHZ
+TA.Y24A..BHZ	dense cluster; weight transferred to XR.SC14..BHZ
+XR.SC22..BHZ	dense cluster; weight transferred to TA.Z25A..BHZ
+CI.DEC..BHZ	dense cluster; weight transferred to CI.PASC.10.BHZ
+TA.Y23A..BHZ	dense cluster; weight transferred to XR.SC14..BHZ
+XR.SC36..BHZ	dense cluster; weight transferred to XR.SC35..BHZ
+AZ.SND..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+AZ.MONP2..BHZ	dense cluster; weight transferred to CI.BAR..BHZ
+CI.DJJ..BHZ	dense cluster; weight transferred to CI.PASC.10.BHZ
+IW.REDW..BHZ	dense cluster; weight transferred to IW.LOHW..BHZ
+AZ.TRO..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+II.PFO.10.BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+TA.Y26A..BHZ	dense cluster; weight transferred to XR.SC12..BHZ
+CI.MWC..BHZ	dense cluster; weight transferred to CI.PASC.10.BHZ
+AZ.WMC..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+XR.SC47..BHZ	dense cluster; weight transferred to TA.127A..BHZ
+TA.228A..BHZ	dense cluster; weight transferred to XR.SC62..BHZ
+XV.BH2E..BHZ	dense cluster; weight transferred to XV.BH3E..BHZ
+AZ.LVA2..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+TA.X25A..BHZ	dense cluster; weight transferred to XR.SC05..BHZ
+XR.SC64..BHZ	dense cluster; weight transferred to XR.SC65..BHZ
+CI.RPV..BHZ	dense cluster; weight transferred to CI.FMP..BHZ
+AZ.PFO..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+XR.SC21..BHZ	dense cluster; weight transferred to XR.SC15..BHZ
+XR.SC09..BHZ	dense cluster; weight transferred to XR.SC10..BHZ
+TA.G22A..BHZ	dense cluster; weight transferred to XV.BH1F..BHZ
+XV.BB3..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+YG.STA09..BHZ	dense cluster; weight transferred to YG.STA10..BHZ
+US.LAO.00.BHZ	dense cluster; weight transferred to TA.E22A..BHZ
+TA.MSTX..BHZ	dense cluster; weight transferred to XR.SC18..BHZ
+XR.SC07..BHZ	dense cluster; weight transferred to XR.SC14..BHZ
+YG.STA07..BHZ	dense cluster; weight transferred to YG.STA10..BHZ
+XV.BH2F..BHZ	dense cluster; weight transferred to XV.BH1F..BHZ
+XR.SC40..BHZ	dense cluster; weight transferred to XR.SC32..BHZ
+CI.CIA..BHZ	dense cluster; weight transferred to CI.FMP..BHZ
+XV.BH3C..BHZ	dense cluster; weight transferred to XV.BH1B..BHZ
+XR.SC52..BHZ	dense cluster; weight transferred to XR.SC51..BHZ
+XV.BHM3..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+XV.BH1H..BHZ	dense cluster; weight transferred to TA.G23A..BHZ
+XV.BH4G..BHZ	dense cluster; weight transferred to TA.I23A..BHZ
+XV.BH1C..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+TA.G20A..BHZ	dense cluster; weight transferred to XV.BH2B..BHZ
+TA.M23A..BHZ	dense cluster; weight transferred to IW.PHWY..BHZ
+TA.X26A..BHZ	dense cluster; weight transferred to XR.SC12..BHZ
+XR.SC48..BHZ	dense cluster; weight transferred to XR.SC42..BHZ
+CI.DGR..BHZ	dense cluster; weight transferred to CI.MUR..BHZ
+YG.STA05..BHZ	dense cluster; weight transferred to YG.STA10..BHZ
+CI.PLM..BHZ	dense cluster; weight transferred to AZ.BZN..BHZ
+YG.STA04..BHZ	dense cluster; weight transferred to YG.STA10..BHZ
+XR.SC17..BHZ	dense cluster; weight transferred to XR.SC25..BHZ
+XV.BH3D..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+TA.135A..BHZ	dense cluster; weight transferred to X9.CLEF2..BHZ
+XV.BHM4..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+XV.BB2..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+XR.SC41..BHZ	dense cluster; weight transferred to XR.SC42..BHZ
+XV.BH4D..BHZ	dense cluster; weight transferred to TA.I21A..BHZ
+TA.J20A..BHZ	dense cluster; weight transferred to XV.BH4C..BHZ
+XR.SC43..BHZ	dense cluster; weight transferred to XR.SC42..BHZ
+XV.BH3A..BHZ	dense cluster; weight transferred to TA.I19A..BHZ
+XV.BH2C..BHZ	dense cluster; weight transferred to TA.I20A..BHZ
+IW.FLWY..BHZ	dense cluster; weight transferred to IW.IMW..BHZ
+XV.BH3G..BHZ	dense cluster; weight transferred to TA.H22A..BHZ
+TA.Z27A..BHZ	dense cluster; weight transferred to XR.SC33..BHZ
+XV.BH1D..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+XV.BH2G..BHZ	dense cluster; weight transferred to TA.H22A..BHZ
+XR.SC39..BHZ	dense cluster; weight transferred to XR.SC32..BHZ
+IW.TPAW..BHZ	dense cluster; weight transferred to IW.LOHW..BHZ
+TA.J21A..BHZ	dense cluster; weight transferred to XV.BH4C..BHZ
+IW.FXWY..BHZ	dense cluster; weight transferred to IW.IMW..BHZ
+XV.BH2A..BHZ	dense cluster; weight transferred to TA.H19A..BHZ
+AZ.SOL..BHZ	dense cluster; weight transferred to AZ.CPE..BHZ
+XV.BHN1..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+TA.S24A..BHZ	dense cluster; weight transferred to US.SDCO.00.BHZ
+YG.STA12..BHZ	dense cluster; weight transferred to YG.STA10..BHZ
+XV.BHM6..BHZ	dense cluster; weight transferred to TA.H20A..BHZ
+CI.BEL..BHZ	dense cluster; weight transferred to YG.STA10..BHZ
+CI.SVD..BHZ	dense cluster; weight transferred to CI.BBR..BHZ
+XV.BH3F..BHZ	dense cluster; weight transferred to XV.BHM1..BHZ
+TA.Y27A..BHZ	dense cluster; weight transferred to XR.SC18..BHZ
+XV.BH1E..BHZ	dense cluster; weight transferred to XV.BH4F..BHZ
+XR.SC28..BHZ	dense cluster; weight transferred to TA.Z28A..BHZ
+TA.I25A..BHZ	dense cluster; weight transferred to IU.RSSD.00.BHZ
+CI.USC..BHZ	dense cluster; weight transferred to CI.PASC.10.BHZ
+XR.SC16..BHZ	dense cluster; weight transferred to XR.SC23..BHZ
+XV.BB1..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ
+XR.SC46..BHZ	dense cluster; weight transferred to XR.SC38..BHZ
+YG.STA06..BHZ	dense cluster; weight transferred to YG.STA03..BHZ
+XV.BH1A..BHZ	dense cluster; weight transferred to XV.BH1B..BHZ
+TA.J22A..BHZ	dense cluster; weight transferred to XV.BH3E..BHZ
+TA.H21A..BHZ	dense cluster; weight transferred to XV.BHM1..BHZ
+BK.BRK..BHZ	dense cluster; weight transferred to BK.BRIB..BHZ
+BK.BDM..BHZ	dense cluster; weight transferred to BK.BRIB..BHZ
+CI.ADO..BHZ	dense cluster; weight transferred to CI.VTV..BHZ
+XR.SC27..BHZ	dense cluster; weight transferred to XR.SC26..BHZ
+TA.I17A..BHZ	dense cluster; weight transferred to IW.IMW..BHZ
+YG.STA08..BHZ	dense cluster; weight transferred to YG.STA10..BHZ
+IW.SNOW..BHZ	dense cluster; weight transferred to IW.LOHW..BHZ
+XV.BHM2..BHZ	dense cluster; weight transferred to XV.BHM1..BHZ
+YG.STA11..BHZ	dense cluster; weight transferred to YG.STA10..BHZ
+XR.SC71..BHZ	dense cluster; weight transferred to XR.SC67..BHZ
+BK.BKS..BHZ	dense cluster; weight transferred to BK.BRIB..BHZ
+XR.SC13..BHZ	dense cluster; weight transferred to XR.SC12..BHZ
+TA.H17A..BHZ	dense cluster; weight transferred to US.LKWY.00.BHZ
+XV.BHM5..BHZ	dense cluster; weight transferred to XV.BH2D..BHZ

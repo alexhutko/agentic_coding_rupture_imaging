@@ -1,0 +1,84 @@
+channel	reason
+CZ.KHC..BHZ	insufficient continuous P/noise/source window
+CZ.NKC..BHZ	insufficient continuous P/noise/source window
+GE.CART..BHZ	outside 30–90 degrees
+GE.MAHO..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+WM.CART..BHZ	outside 30–90 degrees
+WM.MAHO..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+MN.TIR..BHZ	insufficient continuous P/noise/source window
+MN.TIR..BHZ	insufficient continuous P/noise/source window
+MN.TIR..BHZ	insufficient continuous P/noise/source window
+MN.TIR..BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+FR.ANTF.00.BHZ	insufficient continuous P/noise/source window
+II.ESK.00.BHZ	outside 30–90 degrees
+IU.KONO.00.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+IU.KONO.10.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YD.CIVI.01.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YD.OBS10..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YD.OBS14..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YI.MASR..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YI.PDCR.01.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YI.PIIR..BHZ	insufficient continuous P/noise/source window
+YI.PIIR..BHZ	insufficient continuous P/noise/source window
+YI.PRUR.01.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YI.RSMR..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YI.SCUR..BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YI.VRGR.01.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
+YI.USOR.01.BHZ	fewer than two consistent onset correlations in main component
+GR.GRA2..BHZ	dense cluster; weight transferred to GR.GRA4..BHZ
+GR.GRA3..BHZ	dense cluster; weight transferred to GR.GRA4..BHZ
+GR.GRA1..BHZ	dense cluster; weight transferred to GR.GRA4..BHZ
+IU.GRFO..BHZ	dense cluster; weight transferred to GR.GRA4..BHZ
+NO.NC405.00.BHZ	dense cluster; weight transferred to NO.NC303.00.BHZ
+NO.NC204.00.BHZ	dense cluster; weight transferred to NO.NC303.00.BHZ
+GR.GRB2..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+GR.GRC2..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+NO.NB201.00.BHZ	dense cluster; weight transferred to NO.NC303.00.BHZ
+NO.NBO00.00.BHZ	dense cluster; weight transferred to NO.NC303.00.BHZ
+GR.GRC3..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+NO.NAO01.00.BHZ	dense cluster; weight transferred to NO.NC602.00.BHZ
+GR.GRB3..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+GR.GRC4..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+GR.GRC1..BHZ	dense cluster; weight transferred to GR.GRB5..BHZ
+GR.GRB1..BHZ	dense cluster; weight transferred to GR.GRA4..BHZ
+GR.GRB4..BHZ	dense cluster; weight transferred to GR.GRA4..BHZ
+Y4.FIR.00.BHZ	dense cluster; weight transferred to Y4.GUA.00.BHZ
+YD.TRIC.01.BHZ	dense cluster; weight transferred to YD.VENO.01.BHZ
+Y4.NON.00.BHZ	dense cluster; weight transferred to Y4.GUA.00.BHZ
+MN.BNI..BHZ	dense cluster; weight transferred to Y4.ABR.00.BHZ
+Y4.VAT.00.BHZ	dense cluster; weight transferred to Y4.GUA.00.BHZ
+Y4.VIN.00.BHZ	dense cluster; weight transferred to Y4.GUA.00.BHZ
+YI.MTVR.01.BHZ	dense cluster; weight transferred to YI.RAVR..BHZ
+YI.MNGR.01.BHZ	dense cluster; weight transferred to YI.RAVR..BHZ
+YI.CSTR.01.BHZ	dense cluster; weight transferred to YI.RAVR..BHZ
+YI.SFIR..BHZ	dense cluster; weight transferred to YI.CRER.01.BHZ
+YI.SASR.01.BHZ	dense cluster; weight transferred to YI.POPR.01.BHZ
+YI.VOLR..BHZ	dense cluster; weight transferred to YI.CSNR..BHZ
+YI.PTCR.01.BHZ	dense cluster; weight transferred to YI.FIRR.01.BHZ
+YD.PIAG.01.BHZ	dense cluster; weight transferred to YD.CAVE.01.BHZ
+YI.PIZR.01.BHZ	dense cluster; weight transferred to MN.VLC..BHZ
+YI.CUTR.01.BHZ	dense cluster; weight transferred to MN.VLC..BHZ
+YD.SX17.01.BHZ	dense cluster; weight transferred to YD.VENO.01.BHZ
+Y4.LAU.00.BHZ	dense cluster; weight transferred to Y4.ABR.00.BHZ
+YI.CLLR.01.BHZ	dense cluster; weight transferred to YI.CSNR..BHZ
+YI.ZOCR..BHZ	dense cluster; weight transferred to YI.FIRR.01.BHZ
+YI.FOSR.01.BHZ	dense cluster; weight transferred to MN.VLC..BHZ
+YI.MSTR.01.BHZ	dense cluster; weight transferred to MN.VLC..BHZ

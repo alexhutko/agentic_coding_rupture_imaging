@@ -5,19 +5,19 @@ Store successful HTTP replies verbatim. A repeat can run offline against the
 same bytes. Federated discovery replies give channel epochs and provider routes.
 """
 
-from contextlib import contextmanager
 import fcntl
 import hashlib
-from io import BytesIO
 import json
 import os
-from pathlib import Path
 import tempfile
 import time
+from contextlib import contextmanager
+from io import BytesIO
+from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
-from obspy import read, read_inventory, Stream, UTCDateTime
 import requests
+from obspy import Stream, UTCDateTime, read, read_inventory
 
 FED = "https://service.earthscope.org/irisws/fedcatalog/1/query"
 EIDA = "https://www.orfeus-eu.org/eidaws/routing/1/query"
@@ -265,6 +265,29 @@ def channel_key(row):
     return tuple(row[:2]) + ((row[2] or "--"), row[3])
 
 
+def read_fixed_inputs(path):
+    """Read the public tab-separated HTTP ledger or a private run manifest.
+
+    Only the provider, reply digest, byte count, service kind and recorded
+    errors control replay. The public station and event fields are descriptive.
+    """
+    if path.suffix == ".json":
+        return json.loads(path.read_text())["inputs"]
+    import csv
+
+    result = {}
+    with path.open() as source:
+        rows = csv.DictReader((line for line in source if not line.startswith("#")), delimiter="\t")
+        for row in rows:
+            key = row["field"].split(".")
+            if len(key) == 3 and key[0] == "inputs":
+                value = int(row["value"]) if key[2] == "bytes" else row["value"]
+                result.setdefault(key[1], {})[key[2]] = value
+    if not result:
+        raise ValueError("No input receipts in requested replay ledger")
+    return result
+
+
 class Federation:
     def __init__(self, cache):
         self.cache = cache
@@ -325,7 +348,16 @@ class Federation:
         return catalog
 
     def service(self, start, end, net, sta, loc, chan, dc, **unused):
-        return self.providers[dc]
+        if dc in self.providers:
+            return self.providers[dc]
+        from fnmatch import fnmatchcase
+
+        key = (net, sta, loc or "--", chan)
+        for host, pattern in self.eida_routes:
+            if all(fnmatchcase(v, p) for v, p in zip(key, pattern)):
+                return host + "/fdsnws/dataselect/1"
+        self.failures.append(f"{dc}: no waveform service routed for {net}.{sta}.{loc}.{chan}")
+        return None
 
     def client(self, address):
         return BulkProvider(self, address)
@@ -379,6 +411,11 @@ class BulkProvider:
                     if not raw:
                         continue
                     for tr in read(BytesIO(raw), format="MSEED"):
+                        if tr.stats.npts < 2:
+                            self.federation.failures.append(
+                                f"{tr.id}: empty or single-sample waveform record"
+                            )
+                            continue
                         key = (
                             tr.stats.network,
                             tr.stats.station,

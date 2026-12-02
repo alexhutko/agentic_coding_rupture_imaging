@@ -1,0 +1,3 @@
+fine_km	coarse_km	source_times_above_15pct_full_coverage	median_peak_shift_km	p90_peak_shift_km	max_peak_shift_km	coarse_peak_time_s	coarse_peak_east_km	coarse_peak_north_km
+2	4	57	2.83	4.47	6.0	9.0	0.0	-16.0
+2	8	57	4.0	6.32	8.49	9.0	0.0	-16.0
