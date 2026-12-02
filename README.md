@@ -5,19 +5,21 @@ The goal is to image where and when large earthquakes radiate seismic waves and 
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 03:30:00 UTC
-AI dollars, estimated  $85.80 cumulative | cap $1000
-AI time, estimated     max/standard 0.03 h | xhigh/fast 0.10 h | xhigh/standard 3.57 h
-Local CPU              4.6953 core-h | peak 12.5 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 03:38:13 UTC
+AI dollars, estimated  $87.47 cumulative | cap $1000
+AI time, estimated     max/standard 0.16 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              4.8784 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           1.41 GB | cap 500 GB
-AI estimate through    2026-12-02 03:29:07 UTC | unpriced or missing 0
-Active reference jobs  2 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           1.42 GB | cap 500 GB
+AI estimate through    2026-12-02 03:38:13 UTC | unpriced or missing 0
+Active reference jobs  3 | within limits | reasoning floor xhigh; validation and iteration max
 
-Square-root backprojection matches native output. Linear point-source control failed.
-All 181 square-root observed rows match the independent native run. The signed linear recipe puts a known point source at -30 s, about 390 km from the injection. Its observed maximum is also on a time boundary.
-Next milestone         At max effort, verify the two linear beam-power runs and both source injections, inspect the paired movies and publish measured results.
-Forecast               Remaining Palu qualification estimated at 0.1–0.4 active AI hours at max/standard, about $3–$15. Catalog forecast pending qualification.
+Phase                  Validating Palu backprojection and preparing publication figures
+Catalog                401 events = 9 development + 392 production | post-restart production 0/392
+Palu, Indonesia | Australian array | 36 stations | 0.25–1.0 Hz
+The native square-root calculation matches all 181 witness frames. The corrected linear and square-root stacks both recover the controlled pulse at the epicentral grid cell at 0 s.
+Next milestone         Finish receiver sensitivity, inspect final captioned figures and encoded movies, then publish the Palu comparison.
+Forecast               Palu validation is in progress. The catalog forecast awaits other reference events.
 ```
 
 <!-- /live -->
