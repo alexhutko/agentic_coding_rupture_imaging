@@ -1,7 +1,7 @@
 """Read local accounting records and publish the agreed public status every ten minutes.
 
-The once-a-minute system timer makes no AI or seismic service requests. A cap
-edit triggers an early refresh. Only the four fixed reports and their PDFs may
+The once-a-minute system timer checks for cap edits locally. Automatic reports
+are published at :00, :10, :20, :30, :40 and :50. Only the four fixed reports and their PDFs may
 be included in an automatic commit. Repository content changes are reviewed separately.
 """
 
@@ -415,6 +415,12 @@ def refresh():
     publish()
 
 
+def scheduled_report_due(now, previous):
+    """Use the wall clock so a manual refresh leaves the next ten-minute mark intact."""
+    minute = int(now) // 60
+    return minute % 10 == 0 and int(previous) // 60 != minute
+
+
 def schedule():
     # Only this timer's own job ID is recognized. An old or duplicate invocation exits.
     now = time.time()
@@ -451,15 +457,12 @@ if __name__ == "__main__":
             ):
                 sys.exit()
             schedule()
-            prior = (
-                json.loads((STATE / "reference-report.json").read_text())
-                if (STATE / "reference-report.json").exists()
-                else {}
-            )
-            if (
-                int(time.time()) // 600 == int(prior.get("stamp", 0)) // 600
-                and prior.get("caps") == hashlib.sha256(LIMITS.read_bytes()).hexdigest()
-            ):
+            record = STATE / "reference-report.json"
+            prior = json.loads(record.read_text()) if record.exists() else {}
+            digest = hashlib.sha256(LIMITS.read_bytes()).hexdigest()
+            if digest != prior.get("last_seen_caps", prior.get("caps")):
+                store(record, {**prior, "last_seen_caps": digest})
+            if not scheduled_report_due(time.time(), prior.get("stamp", 0)):
                 sys.exit()
         elif action == "start":
             if SCHEDULE.exists():
@@ -468,6 +471,8 @@ if __name__ == "__main__":
                     capture_output=True,
                 )
             schedule()
+            if not scheduled_report_due(time.time(), 0):
+                sys.exit()
         elif action != "refresh":
             raise SystemExit("Use start or refresh")
         refresh()

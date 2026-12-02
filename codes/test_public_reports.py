@@ -32,6 +32,16 @@ class ReportTests(unittest.TestCase):
             self.assertTrue((repo / pdf).is_file(), pdf)
             self.assertEqual(Path(pdf).stem, Path(md).stem)
 
+    def test_automatic_reports_follow_the_clock_after_a_manual_refresh(self):
+        from resource_monitoring.status import scheduled_report_due
+
+        hour = 1_800_000
+        manual = hour + 111  # 01:51 past the hour
+        marks = [minute for minute in range(2, 61)
+                 if scheduled_report_due(hour + 60 * minute, manual)]
+        self.assertEqual(marks, [10, 20, 30, 40, 50, 60])
+        self.assertFalse(scheduled_report_due(hour + 601, hour + 600))
+
     def test_wrapped_copy_preserves_long_station_rows_in_raw_table(self):
         from tempfile import TemporaryDirectory
         from unittest.mock import patch
