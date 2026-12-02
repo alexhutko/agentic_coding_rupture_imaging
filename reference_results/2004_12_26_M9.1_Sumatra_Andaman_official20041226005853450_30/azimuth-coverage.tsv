@@ -1,9 +1,0 @@
-start_deg	end_deg_exclusive	vertical_channel_ids_in_inventory	network_station_ids_in_inventory	distinct_stations_in_any_published_array	separate_sector_image
-0	45	99	68	0	no
-45	90	79	55	0	no
-90	135	61	48	6	no
-135	180	55	45	6	no
-180	225	9	9	0	no
-225	270	30	15	0	no
-270	315	305	219	32	no
-315	360	570	374	63	no

@@ -1,6 +1,0 @@
-stations	full_array_source_times_above_15pct	power_history_correlation	strongest_time_s	strongest_east_km	strongest_north_km	median_peak_shift_km	p90_peak_shift_km	max_peak_shift_km
-25	189	0.8057	87.0	-60.0	28.0	24.74	111.09	260.42
-50	189	0.93178	116.5	-88.0	-110.0	10.77	105.9	235.78
-75	189	0.98417	87.5	-58.0	30.0	6.0	47.29	168.44
-100	189	0.9932	87.5	-58.0	30.0	2.83	9.2	172.63
-131	189	1.0	87.5	-56.0	30.0	0.0	0.0	0.0

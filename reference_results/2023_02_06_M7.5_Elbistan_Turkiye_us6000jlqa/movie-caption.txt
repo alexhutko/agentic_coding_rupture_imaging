@@ -1,3 +1,0 @@
-Elbistan, Türkiye. Alaskan sector, Japanese sector, African sector. Observed beam power at 2 s intervals plus the final time, normalized to each array's own event peak. All panels use the same map extent and source clock. The tables give half-second measurements.
-Frames decoded	41
-Playback	8 frames/s

@@ -1,49 +1,31 @@
 # Earthquake rupture imaging
 
-The goal is to image where and when large earthquakes radiate seismic waves and test each inference against observations and published studies. **This project is developed by AI using publicly available data.** The project is validating a new backprojection implementation based on the IRIS/EarthScope program. Palu tests reproducibility against the archived Australian-array product. The larger Maule, Tohoku and Wenchuan ruptures are the primary tests of source motion. Catalog production is awaiting those tests. [Current sticking points and questions](Current_sticking_points.md)
+This AI-developed project images teleseismic P waves from large earthquakes using publicly available observations. The frozen catalog contains 401 earthquakes. Regional backprojection and a lower-frequency global stack are compared with EarthScope and published source histories before catalog interpretation.
 
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 08:40:00 UTC
-AI dollars, estimated  $115.26 cumulative | cap $1000
-AI time, estimated     max/standard 1.25 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.2373 core-h | peak 47.3 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 08:43:47 UTC
+AI dollars, estimated  $116.72 cumulative | cap $1000
+AI time, estimated     max/standard 1.32 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.2373 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           5.27 GB | cap 500 GB
-AI estimate through    2026-12-02 08:39:46 UTC | unpriced or missing 0
+Project disk           1.62 GB | cap 500 GB
+AI estimate through    2026-12-02 08:43:47 UTC | unpriced or missing 0
 Active reference jobs  0 | within limits | reasoning floor xhigh; validation and iteration max
 
-Phase                  Backprojection reference validation | nine events imaged | catalog on hold
+Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
-Reason for hold        Tohoku’s strongest subevent remains processing-dependent. At Wenchuan, two almost equal maxima are 197 km apart. Other methods await BP qualification.
+Current constraint     Reference validation is in progress. The catalog follows the reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
-Reference results       9 earthquakes, 22 event–array images, 9 comparison movies. See reference_results/README.md.
-Maule and Wenchuan reproduce published migration features. Tohoku’s European peak is 70 s versus 112 s in the archive.
-Next milestone         Qualify when position, multiple candidate locations or timing alone can be reported across arrays and passbands.
-Forecast               Measured scan medians (1/4 CPUs): Palu 0.472/0.201 s, Wenchuan EU 15.65/3.82 s. Acquisition, QC and rendering have separate costs.
+Replacing the backprojection implementation and testing station alignment
+The investigator withdrew the previous images. No result from the replacement has yet passed review.
+Next milestone         Check Kaikōura P alignment, compare reference earthquakes with EarthScope, then image the full catalog and proceed to MUSIC.
+Forecast               New end-to-end runtime and disk estimates await measurements.
 ```
 
 <!-- /live -->
 
-## Backprojection source and results
+[Reference earthquakes](reference_results/README.md) · [Scientific specification](metaprompt.md) · [Iteration history](Project_iteration.md) · [Investigator decisions](Current_sticking_points.md) · [Detailed status](STATUS_detailed.txt) · [Handoff](README_prompt) · [Resource limits](USAGE_CAP.txt) · [Tillicum](TILLICUM.md)
 
-The numerical beamformer is the function named `backproject`. It shifts each P-wave record by the travel-time difference from a trial source, sums the signed square roots of the station samples and measures the power of that sum through time. Independent trial sources run simultaneously on the requested CPUs. [Read the beamformer](rupture_imaging/backprojection.py) · [Step-by-step method](guides/source-tracking.md)
-
-The release includes 22 array images for nine reference earthquakes. Each earthquake has observed waveforms, receiver maps, a source-time table, injected-source tests and a movie. Maule, Tohoku and Wenchuan test source migration. Palu tests reproduction of EarthScope’s calculation on fixed inputs. [Open the reference results](reference_results/README.md) · [Validation and timings](validation/fine-grid/README.md) · [Current sticking points](Current_sticking_points.md)
-
-## EarthScope reference
-
-On identical inputs, all 181 square-root frames match an independent invocation of the pinned EarthScope program. The 2018 archive and the current run both place the strongest burst at 9 s, 11.1 km apart. The later burst shifts from 30 to 34 s and by 35.2 km. Both calibrated stacks recover a stationary injection, yet its apparent location migrates in later frames. The single array supports early and later southern radiation. It leaves rupture speed unresolved. [Palu comparison, waveforms and movies](guides/backprojection.md) · [Captioned figure plates](pdfs/guides/palu-figures.pdf) · [Numerical evidence](validation/palu-au) · [2018 archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2018/es-dp-bp_eseid-10953070/)
-
-| Project document | Print |
-|---|---|
-| [Scientific specification](metaprompt.md) | [PDF](pdfs/metaprompt.pdf) |
-| [Investigator’s criticisms and iteration history](Project_iteration.md) | [PDF](pdfs/Project_iteration.pdf) |
-| [Backprojection reference guide](guides/backprojection.md) | [PDF](pdfs/guides/backprojection.pdf) |
-| [System status](STATUS.txt) and [detailed status](STATUS_detailed.txt) | [Status PDF](pdfs/STATUS.pdf) · [Detailed PDF](pdfs/STATUS_detailed.pdf) |
-| [Handoff](README_prompt) and [operator decisions](DECISIONS.md) | [Handoff PDF](pdfs/README_prompt.pdf) · [Decisions PDF](pdfs/DECISIONS.pdf) |
-| [Resource limits](USAGE_CAP.txt) and [operating instructions](AGENTS.md) | [Limits PDF](pdfs/USAGE_CAP.pdf) · [Instructions PDF](pdfs/AGENTS.pdf) |
-| [Tillicum guide](TILLICUM.md) | [PDF](pdfs/TILLICUM.pdf) |
-
-The limits apply to the entire project. Shared hosts must leave at least 20% of CPU and RAM available after accounting for other users. The status timer checks limits every minute and publishes every ten minutes without an AI call. Raw data, private credentials and the verbatim original prompt stay outside Git.
+The program starts in run_BP.py. bp_data.py selects vertical seismograms, bp_align.py measures P arrival corrections, and bp_stack.py calculates linear and signed Nth-root beams. The working basis is the investigator-supplied Backprojection implementation.

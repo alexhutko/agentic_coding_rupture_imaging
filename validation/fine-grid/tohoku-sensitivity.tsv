@@ -1,7 +1,0 @@
-array	waveform_preparation	centered_windows_s	stations	peak_time_s	east_km	north_km	archive_peak_s	distance_between_strongest_positions_km	common_integer_time_envelope_correlation
-EU	QC-first	2 and 4	92	70.0	-58.0	84.0	112.0	134.61	0.3869
-EU	QC-first	5 and 20	92	31.0	-54.0	12.0	112.0	72.52	0.4032
-EU	EarthScope	5 and 20	95	67.0	-4.0	66.0	112.0	146.06	0.4951
-NA	QC-first	2 and 4	131	87.5	-56.0	30.0	106.0	153.64	0.4647
-NA	QC-first	5 and 20	131	119.0	-92.0	-106.0	106.0	289.68	0.4847
-NA	EarthScope	5 and 20	128	88.5	-42.0	10.0	106.0	163.52	0.6483

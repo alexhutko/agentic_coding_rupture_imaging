@@ -267,7 +267,7 @@ def refresh():
         "",
         "Phase                  " + phase,
         f"Catalog                {len(catalog)} events = {development} development + {production} production | post-restart production {info.get('production_done', 0)}/{production}",
-        "Reason for hold        " + info["hold_reason"],
+        "Current constraint     " + info["hold_reason"],
         "Questions for operator  " + info["operator_questions"] + " | Current_sticking_points.md",
         info["stage"],
         info["result"],
@@ -283,6 +283,7 @@ def refresh():
     # Level one is the complete sysadmin report. Subsequent levels have their
     # own authored accounts, from workflow status through reproducible decisions.
     detailed = "1. High-level status\n\n" + simple
+    expanded = simple
     for heading, items in [
         (
             "2. Project progress",
@@ -291,7 +292,8 @@ def refresh():
         ("3. Detailed status and measurements", info.get("technical", explain[:5])),
         ("4. Very detailed status, decisions and assumptions", explain),
     ]:
-        detailed += "\n" + heading + "\n\n" + paragraphs(items) + "\n"
+        expanded = expanded.rstrip() + "\n\n" + paragraphs(items) + "\n"
+        detailed += "\n" + heading + "\n\n" + expanded
     handoff = (
         "Earthquake rupture imaging handoff\n"
         + simple

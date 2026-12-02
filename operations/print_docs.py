@@ -20,7 +20,6 @@ DOCS = (
     "Project_iteration.md",
     "TILLICUM.md",
     "guides/backprojection.md",
-    "guides/source-tracking.md",
     "USAGE_CAP.txt",
     "STATUS.txt",
     "STATUS_detailed.txt",
@@ -85,82 +84,9 @@ def print_docs(names):
             if name in {"Project_iteration.md", "DECISIONS.md"}
             else ""
         )
-        if name == "guides/backprojection.md":
-            # One Markdown caption supplies the inline guide and the standalone
-            # figure plates. Keep the printable caption on the artwork's page.
-            figures = []
-
-            def plate(match):
-                graphic, caption = match.groups()
-                graphic = graphic.replace('.png"', '.svg"')
-                figures.append(f"<figure>{graphic}<figcaption>{caption}</figcaption></figure>")
-                label = re.search(r"<strong>(.*?)</strong>", caption).group(1)
-                return f'<p class="plate-ref"><a href="#plate-{len(figures)}">{label}</a></p>'
-
-            body = re.sub(
-                r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>", plate, body, flags=re.S
-            )
-            if not figures or len(figures) != text.count("!["):
-                raise ValueError("Each guide figure needs a numbered caption directly below it")
-            widths = {
-                "Feature": (20, 31, 33, 16),
-                "Station-weighted injection, at 0 s": (50, 25, 25),
-                "Measured Palu stage": (46, 20, 18, 16),
-            }
-
-            def table_columns(match):
-                columns = "".join(f'<col style="width:{w}%">' for w in widths.get(match[2], ()))
-                return "<table><colgroup>" + columns + "</colgroup>" + match[1]
-
-            body = re.sub(r"<table>(\s*<thead>\s*<tr>\s*<th>([^<]+)</th>)", table_columns, body)
-            extra += "table{table-layout:fixed;break-inside:avoid}th:first-child{min-width:0}h2.run-guide{break-before:page}"
-            body = body.replace(
-                "<h2>Reproduction and measured resources</h2>",
-                '<h2 class="run-guide">Reproduction and measured resources</h2>',
-            )
-            extra += 'figure{margin:0;break-inside:avoid}figure img{display:block;width:100%;max-height:7.45in;object-fit:contain}figcaption{font:9.5pt/1.4 "DejaVu Sans",sans-serif;margin-top:10pt}.plate{break-before:page}.plate-ref{margin:.4em 0;font-size:9pt}'
-            plates = "".join(
-                f'<section class="plate" id="plate-{i}">{fig}</section>'
-                for i, fig in enumerate(figures, 1)
-            )
-            packet = HTML(
-                string="<html lang='en'><meta charset='utf-8'><title>Palu backprojection figure plates</title><style>"
-                + STYLE
-                + extra
-                + "</style><body>"
-                + plates
-                + "</body></html>",
-                base_url=WEB + name,
-                url_fetcher=asset,
-            ).write_pdf()
-            write(REPO / "pdfs/guides/palu-figures.pdf", packet, 0o644)
-            body += plates
-        vector_plates = (REPO / name).parent / "figures.pdf"
-        array_readme = (
-            name.startswith("reference_results/")
-            and name.endswith("/README.md")
-            and vector_plates.is_file()
-        )
-        if array_readme:
-            # Append the original vector pages, whose captions are physically
-            # attached to each figure. Avoid printing a second raster copy.
-            body = (
-                body.split("<h2>", 1)[0]
-                + "<p>The following four plates show the receiver geometry, waveforms, source positions and moving-source recovery.</p>"
-                + body[body.index("<h3>") :]
-                if "<h3>" in body
-                else body.split("<h2>", 1)[0]
-            )
-        if name.startswith("validation/") and name.endswith(".txt"):
-            extra += "pre{font:8pt/1.45 monospace;overflow-wrap:anywhere;white-space:pre-wrap}"
-        if name == "guides/source-tracking.md":
-            body = re.sub(
-                r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>",
-                r"<figure>\1<figcaption>\2</figcaption></figure>",
-                body,
-                flags=re.S,
-            )
-            extra += "figure{margin:.15in 0;break-inside:avoid}figure img{max-height:5.9in;object-fit:contain}figcaption{font-size:9pt}"
+        body = re.sub(r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>",
+                      r"<figure>\1<figcaption>\2</figcaption></figure>", body, flags=re.S)
+        extra += "figure{margin:.15in 0;break-inside:avoid}figure img{max-height:5.9in;object-fit:contain}figcaption{font-size:9pt}"
         if name == "STATUS_detailed.txt":
             sections = re.split(r"(?m)^([1-4]\. [^\n]+)\n\n", text)
             pieces = []
@@ -184,15 +110,6 @@ def print_docs(names):
         )
         result = HTML(string=html, base_url=WEB + name, url_fetcher=asset).write_pdf()
         dest = REPO / "pdfs" / Path(name).with_suffix(".pdf")
-        if array_readme:
-            with tempfile.TemporaryDirectory() as tmp:
-                cover = Path(tmp) / "cover.pdf"
-                merged = Path(tmp) / "merged.pdf"
-                cover.write_bytes(result)
-                subprocess.run(
-                    ["pdfunite", str(cover), str(vector_plates), str(merged)], check=True
-                )
-                result = merged.read_bytes()
         if not dest.exists() or dest.read_bytes() != result:
             write(dest, result, 0o644)
 

@@ -1,4 +1,0 @@
-file	first_source_s	last_source_s	east_columns	north_rows	source_times	max_abs_normalized_error	gzip_bytes	sha256
-earthquake-0000-0172.txt.gz	-5.0	81.0	215	215	173	5e-05	7937781	579aa568c712fd872813ddbf0718852d0e55562ad94013038d60d36a392f8d1c
-earthquake-0173-0260.txt.gz	81.5	125.0	215	215	88	5e-05	4077677	5680f3d911e29fbf8d42550516677193880d5c4fb5dd226c1721116a47856fa3
-injection-0000-0102.txt.gz	-1.0	50.0	81	81	103	5e-05	225499	65a1fe0879ba7d955f29f9ed84413cb36ae03fbd32ed30e88fad64b3de9ee993

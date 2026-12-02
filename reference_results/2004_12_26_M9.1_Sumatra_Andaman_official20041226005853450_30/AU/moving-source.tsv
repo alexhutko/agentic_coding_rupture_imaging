@@ -1,3 +1,0 @@
-true_east_km	true_north_km	true_time_s	recovered_east_km	recovered_north_km	recovered_time_s	position_error_km	east_west_half_power_width_km	north_south_half_power_width_km	fixed_cell_half_power_duration_s
--13.3	9.1	10.0	-12.0	8.0	10.0	1.703	26.681	21.059	2.003
-23.1	-14.7	38.0	24.0	-14.0	38.0	1.14	26.625	21.152	1.958

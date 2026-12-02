@@ -1,4 +1,0 @@
-channel	reason
-II.WRAB.00.BHZ	duplicate site; alternate vertical has higher SNR
-IU.MBWA.00.BHZ	filtered P/noise RMS ratio below 2 or invalid samples
-II.TAU.00.BHZ	fewer than two consistent onset correlations in main component
