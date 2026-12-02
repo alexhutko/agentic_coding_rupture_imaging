@@ -4,14 +4,14 @@
 
 ```text
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 20:20:00 UTC
-AI dollars, estimated  $209.03 cumulative | cap $1000
-AI time, estimated     max/standard 5.77 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              87.3597 core-h | now 1.0 busy | peak 47.3 | cap 50
+RUPTURE IMAGING   2026-12-02 20:30:00 UTC
+AI dollars, estimated  $210.62 cumulative | cap $1000
+AI time, estimated     max/standard 5.87 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              87.5406 core-h | now 1.0 busy | peak 47.3 | cap 50
 CPU allocation         7 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           224.03 GB | cap 500 GB
-AI estimate through    2026-12-02 20:19:58 UTC | unpriced or missing 0
+Project disk           225.89 GB | cap 500 GB
+AI estimate through    2026-12-02 20:26:05 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -27,7 +27,7 @@ Backprojection         10/11 reference images complete | 3/390 catalog-only imag
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            122 federated inventories | 14 event requests finished
+Acquisition            124 federated inventories | 14 event requests finished
 Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
