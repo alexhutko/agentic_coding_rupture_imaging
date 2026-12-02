@@ -82,8 +82,15 @@ def render(name, source):
             raise ValueError("Unexpected PDF resource")
         return {"string": path.read_bytes(), "mime_type": "image/png"}
 
+    styles = CSS
+    if name == "DECISIONS.md":
+        styles += """
+table { table-layout: fixed; overflow-wrap: normal }
+th:first-child { width: 22% }
+th:nth-child(2) { width: 39% }
+"""
     markup = ('<!doctype html><html lang="en"><meta charset="utf-8"><title>' + escape(title) +
-              '</title><style>' + CSS + '</style><body>' + body + '</body></html>')
+              '</title><style>' + styles + '</style><body>' + body + '</body></html>')
     return html(string=markup, base_url=WEB + name, url_fetcher=load_image).write_pdf()
 
 
