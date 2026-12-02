@@ -7,28 +7,28 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-02 21:00:00 UTC
+RUPTURE IMAGING   2026-12-02 21:10:00 UTC
 AI dollars, estimated  $210.62 cumulative | cap $1000
 AI time, estimated     max/standard 5.87 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              88.0680 core-h | now 1.0 busy | peak 47.3 | cap 50
-CPU allocation         7 reserved | 50.0 available to project incl. reservations
+Local CPU              88.1845 core-h | now 0.0 busy | peak 47.3 | cap 50
+CPU allocation         6 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           237.49 GB | cap 500 GB
+Project disk           237.73 GB | cap 500 GB
 AI estimate through    2026-12-02 20:26:05 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and iteration
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
-Backprojection         10/11 reference images complete | 3/390 catalog-only imaged
-50 Hz nearest sample   10/11 reference events | 3/390 catalog-only
-10 km station spacing  10/11 reference events | 3/390 catalog-only
-0.26 of shortest period 10/11 reference events | 3/390 catalog-only
+Backprojection         11/11 reference images complete | 3/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 3/390 catalog-only
+10 km station spacing  11/11 reference events | 3/390 catalog-only
+0.26 of shortest period 11/11 reference events | 3/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
-Acquisition            125 federated inventories | 14 event requests finished
-Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
+Acquisition            127 federated inventories | 14 event requests finished
+Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
