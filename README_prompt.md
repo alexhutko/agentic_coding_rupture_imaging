@@ -4,15 +4,15 @@
 
 ```text
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 20:10:00 UTC
-AI dollars, estimated  $206.64 cumulative | cap $1000
-AI time, estimated     max/standard 5.68 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              87.1537 core-h | now 3.0 busy | peak 47.3 | cap 50
-CPU allocation         9 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 20:20:00 UTC
+AI dollars, estimated  $209.03 cumulative | cap $1000
+AI time, estimated     max/standard 5.77 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              87.3597 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         7 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           223.91 GB | cap 500 GB
-AI estimate through    2026-12-02 20:07:37 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Project disk           224.03 GB | cap 500 GB
+AI estimate through    2026-12-02 20:19:58 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -20,15 +20,15 @@ Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         8/11 reference images complete | 3/390 catalog-only imaged
-50 Hz nearest sample   8/11 reference events | 3/390 catalog-only
-10 km station spacing  8/11 reference events | 3/390 catalog-only
-0.26 of shortest period 7/11 reference events | 3/390 catalog-only
+Backprojection         10/11 reference images complete | 3/390 catalog-only imaged
+50 Hz nearest sample   10/11 reference events | 3/390 catalog-only
+10 km station spacing  10/11 reference events | 3/390 catalog-only
+0.26 of shortest period 10/11 reference events | 3/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            119 federated inventories | 14 event requests finished
-Other event outcomes   3 imaging | 0 insufficient data | 0 execution errors
+Acquisition            122 federated inventories | 14 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
