@@ -5,18 +5,18 @@ The goal is to image where and when large earthquakes radiate seismic waves and 
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 03:20:00 UTC
-AI dollars, estimated  $81.57 cumulative | cap $1000
-AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.46 h
-Local CPU              4.1454 core-h | peak 12.5 busy CPUs | cap 80
-Local memory peak      5.73 GB | cap 500 GB
-Project disk           1.41 GB | cap 500 GB
-AI estimate through    2026-12-02 03:19:44 UTC | unpriced or missing 0
-Active reference jobs  3 | within limits | reasoning floor xhigh
+RUPTURE IMAGING   2026-12-02 03:21:56 UTC
+AI dollars, estimated  $82.21 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.50 h
+Local CPU              4.2820 core-h | peak 12.5 busy CPUs | cap 80
+Local memory peak      8.35 GB | cap 500 GB
+Project disk           1.43 GB | cap 500 GB
+AI estimate through    2026-12-02 03:21:55 UTC | unpriced or missing 0
+Active reference jobs  5 | within limits | reasoning floor xhigh
 
-Palu full-resolution comparison against the archived Australian product.
-Both products peak at 9 s, 11.1 km apart. In the 20–40 s window the rerun peaks at 34 s versus 30 s in the archive, 35.2 km apart. The 151-frame power correlation is 0.964.
-Next milestone         Verify the duplicate observed calculation, both stack roots, matched point-source control movies and the early-alignment sensitivity.
+Square-root backprojection matches native output. Linear point-source control failed.
+All 181 square-root observed rows match the independent native run. The signed linear recipe puts a known point source at -30 s, about 390 km from the injection. Its observed maximum is also on a time boundary.
+Next milestone         Test instantaneous linear beam power before averaging, require recovery of the injected source, then measure and inspect the final paired movies.
 Forecast               First matched-case benchmark, roughly 0.5–1.5 active AI h at xhigh/standard and $10–40 additional (planning estimate). Whole-catalog forecast pending rebenchmark.
 ```
 
