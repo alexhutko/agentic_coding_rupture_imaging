@@ -1,16 +1,16 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 17:10:00 PST
+RUPTURE IMAGING   2026-12-01 17:20:00 PST
 Backprojection reference audit in progress.
 Scientific acceptance is open. Prototype products are available for inspection. Other methods and the production catalog are on hold.
-AI cost (est.)       $61.40 used  |  $938.60 budget left of $1,000
-AI usage             last record 2026-12-01 17:09:55 PST  |  27 new responses (+$2.48) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.5 h
+AI cost (est.)       $64.07 used  |  $935.93 budget left of $1,000
+AI usage             last record 2026-12-01 17:19:56 PST  |  26 new responses (+$2.66) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.7 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
-Local CPU            1.7137 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
+Local CPU            1.7592 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
-Project disk         1.06 GB allocated  |  cap 500 GB
-Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$961 total
+Project disk         1.11 GB allocated  |  cap 500 GB
+Local seismic jobs   1 running
+AI cost forecast     ~$900 additional  |  ~$964 total
 Cap check            within current guidance
 
 2. Medium-level status
@@ -39,7 +39,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 712.7 GB available; 550.7 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 712.4 GB available; 550.3 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
@@ -55,10 +55,10 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 17:20:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 17:30:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 17:10:00 PST
+Snapshot: 2026-12-01 17:20:00 PST
 Operator notes last revised: 2026-12-02T00:46+00:00
 
 Products present at this snapshot
