@@ -1,0 +1,68 @@
+{
+  "native_peak_s": 0.0,
+  "weighted_peak_s": 0.0,
+  "comparison_source_time_s": 0.0,
+  "native": {
+    "peak_lat_lon": [
+      -0.178,
+      119.84
+    ],
+    "strongest_secondary_spatial_maximum": {
+      "relative_power": 0.006087493433444388,
+      "peak_lat_lon": [
+        0.622,
+        120.54
+      ],
+      "distance_from_main_peak_km": 117.89,
+      "on_grid_edge": false
+    },
+    "diameters_measured_of_180": 180,
+    "widest_half_power_cut_deg_km": [
+      153,
+      50.03
+    ],
+    "narrowest_half_power_cut_deg_km": [
+      57,
+      36.71
+    ],
+    "east_west_half_power_width_km": 41.56,
+    "north_south_half_power_width_km": 44.94,
+    "reference_strike_deg": 174,
+    "along_strike_half_power_width_km": 45.2,
+    "across_strike_half_power_width_km": 39.85
+  },
+  "weighted": {
+    "peak_lat_lon": [
+      -0.178,
+      119.84
+    ],
+    "strongest_secondary_spatial_maximum": {
+      "relative_power": 0.004650671478719394,
+      "peak_lat_lon": [
+        0.622,
+        120.54
+      ],
+      "distance_from_main_peak_km": 117.89,
+      "on_grid_edge": false
+    },
+    "diameters_measured_of_180": 180,
+    "widest_half_power_cut_deg_km": [
+      153,
+      49.87
+    ],
+    "narrowest_half_power_cut_deg_km": [
+      57,
+      36.5
+    ],
+    "east_west_half_power_width_km": 40.94,
+    "north_south_half_power_width_km": 44.83,
+    "reference_strike_deg": 174,
+    "along_strike_half_power_width_km": 45.07,
+    "across_strike_half_power_width_km": 39.33
+  },
+  "grid_increment_lon_lat_deg": [
+    0.09999999999999432,
+    0.10000000000000003
+  ],
+  "normalized_map_max_abs_difference": 0.010125306285958091
+}

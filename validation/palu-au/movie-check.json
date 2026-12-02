@@ -1,0 +1,61 @@
+{
+  "method": "Decoded RGB at every native cell center. Compare to the magma palette computed from each independent full-cube maximum, floored at -20 dB. Errors are mean absolute 8-bit RGB differences per cell. Coastline and epicenter overlays, subsampling and H.264 compression affect some pixels.",
+  "visual_review_source_times_s": [
+    -30,
+    0,
+    9,
+    19,
+    34,
+    150
+  ],
+  "movies": {
+    "root2": {
+      "width": 1134,
+      "height": 824,
+      "avg_frame_rate": "6/1",
+      "frames": 181,
+      "distinct_frames": 181,
+      "decoded_map_panels": [
+        {
+          "cells_compared": 684542,
+          "above_three_percent": 4766,
+          "median_rgb_error_bright": 2.67,
+          "p90_rgb_error_bright": 25.33,
+          "median_rgb_error_all": 0.33
+        },
+        {
+          "cells_compared": 684542,
+          "above_three_percent": 2316,
+          "median_rgb_error_bright": 2.33,
+          "p90_rgb_error_bright": 26.17,
+          "median_rgb_error_all": 0.33
+        }
+      ],
+      "mp4_sha256": "dd2a8b2dfec4bbbf7d59074a31ddf1c57321cc2fcc52604869d7811d714d55e1"
+    },
+    "linear": {
+      "width": 1134,
+      "height": 824,
+      "avg_frame_rate": "6/1",
+      "frames": 181,
+      "distinct_frames": 181,
+      "decoded_map_panels": [
+        {
+          "cells_compared": 684542,
+          "above_three_percent": 170548,
+          "median_rgb_error_bright": 2.0,
+          "p90_rgb_error_bright": 4.33,
+          "median_rgb_error_all": 1.33
+        },
+        {
+          "cells_compared": 684542,
+          "above_three_percent": 9944,
+          "median_rgb_error_bright": 2.0,
+          "p90_rgb_error_bright": 7.0,
+          "median_rgb_error_all": 0.33
+        }
+      ],
+      "mp4_sha256": "3e249d26babb418e9819aedab6f45b5b26f4fe950d4d83ffc6b50f603ade6889"
+    }
+  }
+}

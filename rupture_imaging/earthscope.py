@@ -33,7 +33,10 @@ def main():
     parser.add_argument("--cache", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path, help="a new directory for this run")
     parser.add_argument(
-        "--event-metadata", required=True, type=Path, help="EarthScope product meta_data.json"
+        "--event-metadata",
+        required=True,
+        type=Path,
+        help="EarthScope product meta_data.json",
     )
     parser.add_argument("--array", choices=["AU", "EU", "NA", "GSN"], required=True)
     parser.add_argument(
@@ -52,7 +55,9 @@ def main():
         "--offline", action="store_true", help="use only cached native FDSN responses"
     )
     parser.add_argument(
-        "--replay", type=Path, help="replay the exact HTTP outcomes recorded by an earlier run"
+        "--replay",
+        type=Path,
+        help="replay the exact HTTP outcomes recorded by an earlier run",
     )
     parser.add_argument(
         "--weighted-point-source-control",
@@ -69,10 +74,35 @@ def main():
         type=float,
         help="controlled onset test: cap the native candidate window lengths at this duration",
     )
+    parser.add_argument(
+        "--exclude-receiver",
+        metavar="NET.STA.LOC.CHA",
+        help="withhold this one receiver after waveform QC, before solving MCCC and station weights",
+    )
+    parser.add_argument(
+        "--linear-power-before-averaging",
+        action="store_true",
+        help="linear control: square the coherent sum before Hann averaging, retaining beam power",
+    )
+    parser.add_argument(
+        "--numeric-only",
+        action="store_true",
+        help="finish after the native peak table and cube, before upstream graphics",
+    )
     args = parser.parse_args()
+    if args.linear_power_before_averaging and args.root != 1:
+        parser.error("Linear beam power requires root 1")
+    if args.numeric_only and (args.movies or args.native_witness):
+        parser.error("Numeric-only runs produce diagnostic grids without native movies")
     if args.max_mccc_seconds is not None and not 0 < args.max_mccc_seconds:
         parser.error("The maximum MCCC window must be positive")
-    if args.native_witness and (args.movies or args.weighted_point_source_control):
+    if args.native_witness and (
+        args.movies
+        or args.weighted_point_source_control
+        or args.exclude_receiver
+        or args.max_mccc_seconds
+        or args.linear_power_before_averaging
+    ):
         parser.error("Run the independent native witness on observed data without synthetics")
     if args.weighted_point_source_control and args.movies:
         parser.error("The weighted point-source control is a numeric sensitivity test")
@@ -83,7 +113,8 @@ def main():
         ["git", "-C", str(upstream), "rev-parse", "HEAD"], text=True
     ).strip()
     dirty = subprocess.check_output(
-        ["git", "-C", str(upstream), "status", "--porcelain", "--untracked-files=no"], text=True
+        ["git", "-C", str(upstream), "status", "--porcelain", "--untracked-files=no"],
+        text=True,
     )
     if rev != REVISION or dirty:
         raise ValueError("Use a clean upstream checkout at " + REVISION)
@@ -139,12 +170,19 @@ def main():
     started = time.monotonic()
     manifest = dict(
         upstream=rev,
+        driver_files_sha256={
+            name: hashlib.sha256((Path(__file__).parent / name).read_bytes()).hexdigest()
+            for name in ("earthscope.py", "fdsn.py", "observations.py", "products.py", "figures.py")
+        },
         event=event,
         array=args.array,
         root=args.root,
         grid_factor=args.grid_factor,
         mccc_candidates_s=parameters.xcorr_window,
+        excluded_receiver_before_mccc=args.exclude_receiver,
         movies=args.movies,
+        numeric_only=args.numeric_only,
+        power_order="square_then_average" if args.linear_power_before_averaging else "native",
         native_witness=args.native_witness,
         input_type="weighted_point_source" if args.weighted_point_source_control else "observed",
         channels=["BHZ", "HHZ"],
@@ -156,7 +194,14 @@ def main():
     # bulk data and epoch-matched responses. Keep the scientific source unmodified.
     manifest["packages"] = {
         name: version(name)
-        for name in ("obspy", "numpy", "scipy", "matplotlib", "basemap", "basemap-data-hires")
+        for name in (
+            "obspy",
+            "numpy",
+            "scipy",
+            "matplotlib",
+            "basemap",
+            "basemap-data-hires",
+        )
     }
     import matplotlib as mpl
     from matplotlib.axes import Axes
@@ -180,13 +225,29 @@ def main():
         last_smoothing_finished = "resamp" in kwargs
         return result
 
-    def observed_root(*args, **kwargs):
-        result = native_root(*args, **kwargs)
+    def observed_root(data, synthetic, exponent, **kwargs):
+        # In the optional linear-power control, form b(t)^2 from the signed
+        # coherent sum b(t) before averaging. The second call is identity:
+        # the two native Hann averages already return power. Do not square it again.
+        if args.linear_power_before_averaging:
+            exponent = 1 if last_smoothing_finished else 2
+        result = native_root(data, synthetic, exponent, **kwargs)
         if last_smoothing_finished:
             save_power(output, *result)
         return result
 
     native_stack = science.stacker
+
+    native_mccc = science.find_optimal_mccc_window
+
+    def mccc_without_receiver(origin, traces, *values, **options):
+        # Replay the same raw inputs and preceding QC. Remove one specified
+        # channel, then let EarthScope solve the alignment and density weights
+        # again. The upstream final roster therefore records the actual subset.
+        kept = {key: r for key, r in traces.items() if r["tr_filter"].id != args.exclude_receiver}
+        if len(kept) != len(traces) - 1:
+            raise ValueError(f"Expected exactly one QC-passing receiver {args.exclude_receiver}")
+        return native_mccc(origin, kept, *values, **options)
 
     def observed_stack(traces, network, offset, average, origin, *values, **options):
         # The upstream supplies response-corrected, aligned traces with final
@@ -199,6 +260,23 @@ def main():
             pulses = science.gen_synthetics(traces, origin, network, create_synthetics=True)
             traces = {k: {**row, "tr_filter": pulses[k]} for k, row in traces.items()}
         return native_stack(traces, network, offset, average, origin, *values, **options)
+
+    class NumericProductsReady(Exception):
+        pass
+
+    import matplotlib.pyplot as plt
+
+    native_figure = plt.figure
+
+    def stop_at_native_graphics(*values, **options):
+        # The pinned main program closes its peak table before plotting. Stop
+        # at its figure boundary only for an explicitly numeric calibration run.
+        # This avoids running an observed-event graphic QC on a synthetic pulse.
+        if (output / "data" / "beam-power.npz").is_file() and any(
+            (output / "data").glob("*PeakAmps*.txt")
+        ):
+            raise NumericProductsReady
+        return native_figure(*values, **options)
 
     native_scatter = Axes.scatter
 
@@ -221,6 +299,12 @@ def main():
             patch.object(Axes, "scatter", scatter),
             patch.object(sys, "argv", argv),
         ):
+            if args.numeric_only:
+                observers.enter_context(patch.object(plt, "figure", stop_at_native_graphics))
+            if args.exclude_receiver:
+                observers.enter_context(
+                    patch.object(science, "find_optimal_mccc_window", mccc_without_receiver)
+                )
             if not args.native_witness:
                 for name, observer in (
                     ("stacker", observed_stack),
@@ -231,6 +315,8 @@ def main():
                     observers.enter_context(patch.object(science, name, observer))
             try:
                 runpy.run_path(str(script), run_name="__main__")
+            except NumericProductsReady:
+                pass
             except SystemExit as exc:
                 if exc.code not in (None, 0):
                     raise RuntimeError(f"EarthScope exited {exc.code}; see upstream.log") from exc
@@ -245,7 +331,9 @@ def main():
                 "witness": "native data table and native final station file",
             }
         else:
-            manifest["products"] = validate_products(output, args.movies)
+            manifest["products"] = validate_products(
+                output, args.movies, native_image=not args.numeric_only
+            )
         manifest["status"] = "completed"
     except BaseException as exc:
         manifest["status"] = "failed"

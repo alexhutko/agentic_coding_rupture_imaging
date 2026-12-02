@@ -23,6 +23,7 @@ from obspy.geodetics import gps2dist_azimuth
 from scipy.signal import find_peaks
 
 from .fdsn import atomic
+from .figures import save_figure
 
 
 def load_table(path):
@@ -60,7 +61,7 @@ def match(reference, local):
 
 
 def draw(reference, local, event, array, output):
-    fig = plt.figure(figsize=(10.4, 7.6), layout="constrained")
+    fig = plt.figure(figsize=(7.1, 5.6), layout="constrained")
     grid = fig.add_gridspec(2, 2, height_ratios=[1.6, 1])
     selections = [t[(t[:, 0] >= 0) & (t[:, 3] >= 0.15)] for t in (reference, local)]
     points = np.vstack([rows[:, :4] for rows in selections])
@@ -73,7 +74,10 @@ def draw(reference, local, event, array, output):
         min(points[:, 1].min(), float(event["Latitude"])),
         max(points[:, 1].max(), float(event["Latitude"])),
     )
-    lon0, lon1 = min(unwrap(points[:, 2]).min(), center), max(unwrap(points[:, 2]).max(), center)
+    lon0, lon1 = (
+        min(unwrap(points[:, 2]).min(), center),
+        max(unwrap(points[:, 2]).max(), center),
+    )
     pad = max(0.20, 0.15 * max(lat1 - lat0, lon1 - lon0))
     bounds = dict(
         llcrnrlat=max(-89.0, lat0 - pad),
@@ -84,7 +88,7 @@ def draw(reference, local, event, array, output):
     norm = Normalize(0, max(1, points[:, 0].max()))
     axes = []
     for i, (selected, name) in enumerate(
-        zip(selections, ["Archived EarthScope product", "Fresh EarthScope run"])
+        zip(selections, ["(a) 2018 archive", "(b) Frozen-input rerun"])
     ):
         ax = fig.add_subplot(grid[0, i])
         axes.append(ax)
@@ -113,8 +117,8 @@ def draw(reference, local, event, array, output):
             xlim=(lon0 - pad, lon1 + pad),
             ylim=(bounds["llcrnrlat"], bounds["urcrnrlat"]),
             title=name,
-            xlabel="Longitude (°)",
-            ylabel="Latitude (°)",
+            xlabel="Longitude (°E)",
+            ylabel="Latitude (°N)" if i == 0 else "",
         )
         ax.xaxis.set_major_locator(MaxNLocator(nbins=4))
         ax.yaxis.set_major_locator(MaxNLocator(nbins=5))
@@ -135,12 +139,13 @@ def draw(reference, local, event, array, output):
         xlabel="Seconds since the archived origin",
         ylabel="Relative peak beam power",
     )
-    ax.legend(frameon=False)
+    ax.set_title("(c) Peak power across the search grid", fontsize=10, loc="left")
+    ax.legend(frameon=False, fontsize=8)
     fig.suptitle(
         f"{'Palu, Indonesia' if event['ForeignId'] == '10953070' else event['Region']}  ·  {event['Time'][:10]}  ·  {array}",
         fontsize=15,
     )
-    fig.savefig(output, dpi=155)
+    save_figure(fig, output)
     plt.close(fig)
 
 
@@ -151,7 +156,7 @@ def palu_migration(reference, local, event, output):
     would imply continuity across weak or missing signal. Guide slopes describe
     hypothetical steady motion beginning at the archived hypocenter and origin.
     """
-    f, axes = plt.subplots(1, 2, figsize=(10, 4), sharex=True, layout="constrained")
+    f, axes = plt.subplots(1, 2, figsize=(7.1, 3.3), sharex=True, layout="constrained")
     strong = [t[(t[:, 0] >= 0) & (t[:, 3] >= 0.15)] for t in (reference, local)]
     for selected, label, col, mark in zip(
         strong, ("Archive", "Fresh run"), ("#444b50", "#ae4927"), ("o", "x")
@@ -178,25 +183,34 @@ def palu_migration(reference, local, event, output):
                 zorder=3,
             )
     end = max(t[:, 0].max() for t in strong) + 2
-    for ax, title in zip(
-        axes, ("Along strike (positive toward 174°)", "Across strike (positive toward 264°)")
-    ):
+    for ax, title in zip(axes, ("(a) Along strike (174°)", "(b) Across strike (264°)")):
         ax.set(
             xlim=(0, end),
             title=title,
-            xlabel="Seconds since archived origin",
-            ylabel="Projected displacement (km)",
+            xlabel="Source time (s)",
+            ylabel="Displacement (km)",
         )
         ax.axhline(0, lw=0.65, color=".55")
         lo, hi = ax.get_ylim()
         ax.set_ylim(lo - 2, hi + 2)
     for speed, ls in ((2, ":"), (3, "--"), (4, "-.")):
-        axes[0].plot([0, end], [0, speed * end], ls=ls, lw=0.8, color=".48", label=f"{speed} km/s")
+        axes[0].plot(
+            [0, end],
+            [0, speed * end],
+            ls=ls,
+            lw=0.8,
+            color=".48",
+            label=f"{speed} km/s",
+        )
     axes[0].legend(
-        fontsize=8, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.18), frameon=False
+        fontsize=8,
+        ncol=3,
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.18),
+        frameon=False,
     )
-    f.suptitle("Palu, Indonesia  ·  AU  ·  peak beam power ≥15% of each run’s maximum")
-    f.savefig(output, dpi=155)
+    f.suptitle("Palu, Indonesia  ·  AU  ·  migration of peak beam power")
+    save_figure(f, output)
     plt.close(f)
 
 
@@ -319,7 +333,18 @@ def compare(run, metadata, reference_path, dest):
             ]
         )
         for a, b, km in zip(ref, now, distance):
-            w.writerow([a[0], a[1], a[2], b[1], b[2], round(a[3], 6), round(b[3], 6), round(km, 2)])
+            w.writerow(
+                [
+                    a[0],
+                    a[1],
+                    a[2],
+                    b[1],
+                    b[2],
+                    round(a[3], 6),
+                    round(b[3], 6),
+                    round(km, 2),
+                ]
+            )
     draw(reference, local, event, array, dest / "earthscope-comparison.png")
     return outcome
 

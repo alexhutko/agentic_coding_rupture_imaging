@@ -49,7 +49,8 @@ class ReferenceTests(unittest.TestCase):
         with patch("rupture_imaging.fdsn.exchange", return_value=response(200, b"product")):
             cache.fetch(FED, kind="product")
         with patch(
-            "rupture_imaging.fdsn.exchange", side_effect=AssertionError("Replay used the network")
+            "rupture_imaging.fdsn.exchange",
+            side_effect=AssertionError("Replay used the network"),
         ):
             replay = Cache(self.root, True, cache.inputs)
             self.assertEqual(replay.fetch(FED, kind="product"), b"product")
@@ -64,7 +65,8 @@ class ReferenceTests(unittest.TestCase):
     def test_empty_request_with_healthy_control(self):
         cache = Cache(self.root)
         with patch(
-            "rupture_imaging.fdsn.exchange", side_effect=[response(204), response(200, waveform())]
+            "rupture_imaging.fdsn.exchange",
+            side_effect=[response(204), response(200, waveform())],
         ) as send:
             self.assertEqual(cache.fetch(FED, kind="routes"), b"")
             self.assertEqual(send.call_args_list[-1].kwargs["payload"].decode().strip(), CONTROL)
@@ -121,7 +123,10 @@ class ReferenceTests(unittest.TestCase):
         self.assertEqual(a[:, 3].tolist(), [2.5, 0.5, 1, 0.75])
 
     def test_captured_power_preserves_grid_and_time_order(self):
-        stack = {"1.0_2.0": {"0.0": 3.0, "1.0": 8.0}, "1.1_2.0": {"0.0": 7.0, "1.0": 8.0}}
+        stack = {
+            "1.0_2.0": {"0.0": 3.0, "1.0": 8.0},
+            "1.1_2.0": {"0.0": 7.0, "1.0": 8.0},
+        }
         (self.root / "data").mkdir()
         save_power(self.root, stack, {})
         with np.load(self.root / "data" / "beam-power.npz", allow_pickle=False) as cube:
@@ -135,7 +140,8 @@ class ResponseTests(unittest.TestCase):
         from rupture_imaging.resolution import crossings
 
         self.assertEqual(
-            crossings(np.arange(5.0), np.array([0.0, 0.25, 1.0, 0.5, 0.0])), (1 + 1 / 3, 3.0)
+            crossings(np.arange(5.0), np.array([0.0, 0.25, 1.0, 0.5, 0.0])),
+            (1 + 1 / 3, 3.0),
         )
         self.assertEqual(crossings(np.arange(3.0), np.array([0.7, 1.0, 0.0])), (None, 1.5))
 
@@ -148,6 +154,19 @@ class ResponseTests(unittest.TestCase):
         self.assertEqual(result["peak_lat_lon"], [0.0, 0.0])
         self.assertGreater(result["north_south_half_power_width_km"], 11.0)
         self.assertLess(result["east_west_half_power_width_km"], 17.0)
+        self.assertIsNone(result["strongest_secondary_spatial_maximum"])
+
+    def test_secondary_spatial_maximum_can_lie_on_grid_edge(self):
+        from rupture_imaging.resolution import measure
+
+        geo = np.array([(y, x) for y in range(5) for x in range(5)])
+        field = np.zeros((5, 5))
+        field[0, 0], field[2, 2], field[2, 3] = 0.32, 1.0, 0.6
+        _, _, _, result = measure(geo, field.ravel())
+        lobe = result["strongest_secondary_spatial_maximum"]
+        self.assertEqual(lobe["peak_lat_lon"], [0, 0])
+        self.assertEqual(lobe["relative_power"], 0.32)
+        self.assertTrue(lobe["on_grid_edge"])
 
 
 class PairedMovieTests(unittest.TestCase):
@@ -202,6 +221,7 @@ class PairedMovieTests(unittest.TestCase):
                             upstream="fixed",
                             event=event,
                             root=n,
+                            power_order="native" if n == 2 else "square_then_average",
                             grid_factor=1,
                             inputs={},
                         )
@@ -210,9 +230,9 @@ class PairedMovieTests(unittest.TestCase):
                 np.savez(
                     folder / "data/beam-power.npz",
                     data_power=beam,
-                    point_source_power=beam,
                     locations_deg=geo,
                     time_s=[-1, 0, 1],
+                    **({"point_source_power": beam} if n == 2 and kind == "observed" else {}),
                 )
             render_pair(*paths, file, root / "paired")
             result = json.loads((root / "paired/paired-images.json").read_text())
@@ -220,3 +240,6 @@ class PairedMovieTests(unittest.TestCase):
             self.assertEqual(set(result["roots"]), {"root2", "linear"})
             for name in result["roots"]:
                 self.assertTrue((root / "paired" / name / "data-and-point-source.mp4").is_file())
+                self.assertTrue(result["roots"][name]["point_source_recovery"]["recovered"])
+            linear = json.loads((root / "paired/linear/point-source.json").read_text())
+            self.assertEqual(linear["power_order"], "square_then_average")

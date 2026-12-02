@@ -6,6 +6,7 @@ be included in an automatic commit. Repository content changes are reviewed sepa
 """
 
 from collections import defaultdict
+import csv
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -17,8 +18,20 @@ import sqlite3
 import subprocess
 import sys
 import time
+import textwrap
 
-from common import REPO, PROJECT, STATE, LIMITS, caps, check_totals, disk_usage, lock, store, write
+from common import (
+    REPO,
+    PROJECT,
+    STATE,
+    LIMITS,
+    caps,
+    check_totals,
+    disk_usage,
+    lock,
+    store,
+    write,
+)
 from print_docs import print_docs
 from resources import account, active_reservations
 
@@ -54,7 +67,7 @@ def ai_usage(info):
             missing += 1
             continue
         pending = set()
-        effort, tier, model = "unknown", "standard", ""
+        effort, tier, model = defaults = ("unknown", "standard", "")
         running = False
         elapsed = 0.0
         last = 0.0
@@ -86,12 +99,20 @@ def ai_usage(info):
                     effort = payload.get("effort") or effort
                 elif kind == "thread_settings_applied":
                     cfg = payload["thread_settings"]
-                    tier = {"priority": "fast", "default": "standard"}.get(
+                    default_tier = {"priority": "fast", "default": "standard"}.get(
                         cfg.get("service_tier"), cfg.get("service_tier") or "standard"
                     )
-                    effort = cfg.get("reasoning_effort") or effort
-                    model = cfg.get("model", model)
+                    # A mid-turn settings update applies to the next turn. The
+                    # active turn retains the model and effort in its turn_context.
+                    defaults = (
+                        cfg.get("reasoning_effort") or defaults[0],
+                        default_tier,
+                        cfg.get("model") or defaults[2],
+                    )
+                    if not running:
+                        effort, tier, model = defaults
                 elif kind == "task_started":
+                    effort, tier, model = defaults
                     running = True
                     elapsed = 0.0
                     pending.clear()
@@ -106,7 +127,11 @@ def ai_usage(info):
                     if rid not in seen:
                         seen.add(rid)
                         hours[effort + "." + tier] += elapsed / 3600
-                        if model == "gpt-6.2-astra" and tier in ("standard", "fast", "ultrafast"):
+                        if model == "gpt-6.2-astra" and tier in (
+                            "standard",
+                            "fast",
+                            "ultrafast",
+                        ):
                             tokens = payload["usage"]
                             read = tokens["cached_input_tokens"]
                             write_cache = tokens.get("cache_write_input_tokens", 0)
@@ -195,7 +220,14 @@ def publish():
         ):
             raise ValueError("Unsafe report content")
     if git("diff", "--name-only", "--", *LIVE_PATHS):
-        git("commit", "--only", "-m", "Refresh project operating status", "--", *LIVE_PATHS)
+        git(
+            "commit",
+            "--only",
+            "-m",
+            "Refresh project operating status",
+            "--",
+            *LIVE_PATHS,
+        )
         head = git("rev-parse", "HEAD")
         write(STATE / "restart-pending-tip", head)
         push(head)
@@ -218,6 +250,11 @@ def refresh():
         f"{k.replace('.', '/')} {v:.2f} h" for k, v in sorted(usage["hours"].items())
     )
     active = len(active_reservations())
+    with (REPO / "catalog/events.csv").open() as stream:
+        catalog = list(csv.DictReader(stream))
+    development = sum(bool(row["reference"]) for row in catalog)
+    production = len(catalog) - development
+    phase = info.get("phase", "Validating backprojection on a development earthquake")
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
         f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g}",
@@ -228,6 +265,8 @@ def refresh():
         f"AI estimate through    {iso(usage['last'])} | unpriced or missing {usage['unpriced_or_unavailable']}",
         f"Active reference jobs  {int(active)} | {check} | reasoning floor xhigh; validation and iteration max",
         "",
+        "Phase                  " + phase,
+        f"Catalog                {len(catalog)} events = {development} development + {production} production | post-restart production {info.get('production_done', 0)}/{production}",
         info["stage"],
         info["result"],
         "Next milestone         " + info["next"],
@@ -235,18 +274,22 @@ def refresh():
     ]
     simple = "\n".join(lines) + "\n"
     explain = info["detail"]
-    detailed = (
-        simple
-        + "\n1. High-level status\n"
-        + info["stage"]
-        + "\n\n2. Methods and authorization\n"
-        + info["scope"]
-        + "\n\n3. Detailed status\n"
-        + info["result"]
-        + "\n\n4. Very detailed status\n"
-        + "\n".join("- " + x for x in explain)
-        + "\n"
-    )
+
+    def paragraphs(items):
+        return "\n\n".join(textwrap.fill(x, width=86) for x in items)
+
+    # Level one is the complete sysadmin report. Subsequent levels have their
+    # own authored accounts, from workflow status through reproducible decisions.
+    detailed = "1. High-level status\n\n" + simple
+    for heading, items in [
+        (
+            "2. Project progress",
+            info.get("medium", [info["scope"], info["result"], info["next"]]),
+        ),
+        ("3. Detailed status and measurements", info.get("technical", explain[:5])),
+        ("4. Very detailed status, decisions and assumptions", explain),
+    ]:
+        detailed += "\n" + heading + "\n\n" + paragraphs(items) + "\n"
     handoff = (
         "Earthquake rupture imaging handoff\n"
         + simple
@@ -318,7 +361,8 @@ if __name__ == "__main__":
         elif action == "start":
             if SCHEDULE.exists():
                 subprocess.run(
-                    ["atrm", str(json.loads(SCHEDULE.read_text())["id"])], capture_output=True
+                    ["atrm", str(json.loads(SCHEDULE.read_text())["id"])],
+                    capture_output=True,
                 )
             schedule()
         elif action != "refresh":

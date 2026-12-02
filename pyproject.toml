@@ -7,7 +7,7 @@ name = "rupture-imaging"
 version = "0.2.0"
 description = "Reproducible EarthScope backprojection reference runs"
 requires-python = ">=3.11"
-dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "basemap", "basemap-data-hires", "requests", "Pillow"]
+dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "basemap", "basemap-data-hires", "pyproj", "requests", "Pillow"]
 
 [tool.setuptools]
 packages = ["rupture_imaging"]

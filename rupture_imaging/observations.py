@@ -13,9 +13,11 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from mpl_toolkits.basemap import Basemap
+from mpl_toolkits.basemap import Basemap, _geoslib
 import numpy as np
 from obspy.geodetics import locations2degrees, gps2dist_azimuth
+
+from .figures import save_figure
 
 
 def station_map(roster, event, network, path):
@@ -25,7 +27,7 @@ def station_map(roster, event, network, path):
     lat, lon = float(event["Latitude"]), float(event["Longitude"])
     name = "Palu, Indonesia" if event.get("ForeignId") == "10953070" else event["Region"]
     title = f"{name}  ·  {event['Time'][:10]}  ·  {network}  ·  N stations = {len(rows)}"
-    geo, ax = plt.subplots(figsize=(7, 5.1), layout="constrained")
+    geo, ax = plt.subplots(figsize=(5.6, 5.1), layout="constrained")
     # In this spherical, epicenter-centered projection, distance from the map
     # origin is proportional to the angular distance used for station selection.
     globe = Basemap(projection="aeqd", lat_0=lat, lon_0=lon, resolution="l", ax=ax)
@@ -36,13 +38,34 @@ def station_map(roster, event, network, path):
     margin = max(300000, 0.10 * max(np.ptp(gx), np.ptp(gy)))
     xlim = min(gx) - margin, max(gx) + margin
     ylim = min(gy) - margin, max(gy) + margin
-    globe.drawcoastlines(linewidth=0.55, color=".30")
+    # The azimuthal globe is larger than the receiver viewport. Intersect
+    # coastlines with that viewport before exporting. This keeps polar
+    # coastlines out of the title and legend even in print engines that
+    # interpret Basemap's nested SVG clip paths differently from Matplotlib.
+    xmin, xmax = xlim
+    ymin, ymax = ylim
+    box = _geoslib.Polygon(
+        np.array([(xmin, ymin), (xmax, ymin), (xmax, ymax), (xmin, ymax), (xmin, ymin)])
+    )
+
+    def clipped_segments(lines):
+        return [
+            part.get_coords()
+            for line in lines
+            if len(line) > 1
+            for part in _geoslib.LineString(line).intersection(box)
+            if part.geom_type() == b"LineString"
+        ]
+
+    coast = globe.drawcoastlines(linewidth=0.55, color=".30")
+    coast.set_segments(clipped_segments(coast.get_segments()))
     bearings = np.radians(np.arange(361))
     for distance in (30, 60, 90):
         radius = globe.rmajor * np.deg2rad(distance)
         x = gx[0] + radius * np.sin(bearings)
         y = gy[0] + radius * np.cos(bearings)
-        ax.plot(x, y, ls="--", lw=0.65, color=".62", zorder=0)
+        for arc in clipped_segments([np.column_stack((x, y))]):
+            ax.plot(*arc.T, ls="--", lw=0.65, color=".62", zorder=0)
         # Label a visible arc inside this regional crop, usually towards its left margin.
         visible = np.flatnonzero(
             (x > xlim[0] + 0.07 * np.ptp(xlim))
@@ -62,16 +85,18 @@ def station_map(roster, event, network, path):
                 va="center",
                 bbox=dict(facecolor="white", edgecolor="none", pad=1),
             )
-    ax.scatter(
-        gx[1:],
-        gy[1:],
-        marker="^",
-        s=35,
-        color="#33738c",
-        edgecolor="white",
-        linewidth=0.45,
-        label="Accepted station",
-    )
+    for channel, marker, color in [("BHZ", "^", "#185775"), ("HHZ", "o", "#c76917")]:
+        subset = [i + 1 for i, r in enumerate(rows) if r["nslc"].endswith("." + channel)]
+        ax.scatter(
+            np.asarray(gx)[subset],
+            np.asarray(gy)[subset],
+            marker=marker,
+            s=31,
+            color=color,
+            edgecolor="white",
+            linewidth=0.5,
+            label=f"{channel} ({len(subset)})",
+        )
     ax.scatter(
         gx[0],
         gy[0],
@@ -83,8 +108,14 @@ def station_map(roster, event, network, path):
         label="Epicenter",
     )
     ax.set(xlim=xlim, ylim=ylim, title=title)
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.015), ncol=2, frameon=False, fontsize=9)
-    geo.savefig(path, dpi=150)
+    ax.legend(
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.015),
+        ncol=3,
+        frameon=False,
+        fontsize=9,
+    )
+    save_figure(geo, path)
     plt.close(geo)
 
 
@@ -135,11 +166,16 @@ def save_receivers(output, traces, origin, event, network, originals):
                     r["dc"],
                 ]
             )
-    station_map(destination / "accepted-stations.csv", event, network, destination / "stations.png")
+    station_map(
+        destination / "accepted-stations.csv",
+        event,
+        network,
+        destination / "stations.png",
+    )
     fig, axes = plt.subplots(
         1,
         2,
-        figsize=(11, max(6, len(rows) * 0.17 + 1.35)),
+        figsize=(7.1, max(5.5, len(rows) * 0.154 + 1.15)),
         sharey=True,
         sharex=True,
         layout="constrained",
@@ -153,10 +189,16 @@ def save_receivers(output, traces, origin, event, network, originals):
         scale = max(float(np.max(np.abs(a), initial=0)) for _, a in segments) or 1.0
         for ax, (t, v) in zip(axes, segments):
             ax.plot(t, k + 0.42 * v / scale, lw=0.5, color="#20323b")
-    for ax, label in zip(axes, ("Relative to predicted P", "After EarthScope MCCC alignment")):
+    for ax, label in zip(axes, ("(a) Predicted P alignment", "(b) After MCCC alignment")):
         ax.axvline(0, color="#b34b2a", lw=0.7, zorder=0)
-        ax.set(xlim=(-5, 30), ylim=(-0.7, len(rows) - 0.3), xlabel="Time (s)", title=label)
-    axes[0].set_yticks(range(len(rows)), [row[1] for row in rows], fontsize=6.6)
-    axes[0].set_ylabel("NSLC, increasing epicentral distance")
-    fig.savefig(destination / "waveforms.png", dpi=150)
+        ax.set(
+            xlim=(-5, 30),
+            ylim=(-0.7, len(rows) - 0.3),
+            xlabel="Time relative to P (s)",
+            title=label,
+        )
+    axes[0].set_yticks(range(len(rows)), [row[1] for row in rows], fontsize=7.3)
+    axes[0].set_ylabel("Channel by increasing epicentral distance")
+    axes[0].set_xticks([-5, 0, 5, 10, 15, 20, 25, 30])
+    save_figure(fig, destination / "waveforms.png")
     plt.close(fig)

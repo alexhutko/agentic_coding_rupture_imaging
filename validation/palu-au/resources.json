@@ -1,0 +1,74 @@
+{
+  "earthquake": "2018 Palu AU, Mw 7.5",
+  "stations": 36,
+  "grid_cells": 3782,
+  "frames": 181,
+  "shared_input_reply_bytes": 7312015,
+  "unique_input_content_bytes": 7312015,
+  "stages": {
+    "square_root_and_native_movies": {
+      "wall_seconds": 1904.412,
+      "allocated_cpus": 3,
+      "cpu_seconds": 1943.540093,
+      "peak_memory_bytes": 2980077568,
+      "retained_run_bytes": 13368829,
+      "peak_working_directory_bytes_sampled": 44511232
+    },
+    "square_root_weighted_injection": {
+      "wall_seconds": 572.3,
+      "allocated_cpus": null,
+      "cpu_seconds": null,
+      "peak_memory_bytes": null,
+      "retained_run_bytes": 6516597
+    },
+    "linear_power_observed": {
+      "wall_seconds": 531.757,
+      "allocated_cpus": 1.0,
+      "cpu_seconds": 533.2633119999999,
+      "peak_memory_bytes": 781586432,
+      "retained_run_bytes": 6230364
+    },
+    "linear_power_weighted_injection": {
+      "wall_seconds": 530.514,
+      "allocated_cpus": 1.0,
+      "cpu_seconds": 532.04256,
+      "peak_memory_bytes": 778772480,
+      "retained_run_bytes": 5970713
+    },
+    "native_observed_witness": {
+      "wall_seconds": 568.496,
+      "allocated_cpus": null,
+      "cpu_seconds": null,
+      "peak_memory_bytes": null,
+      "retained_run_bytes": 510827
+    },
+    "receiver_omission_one_cpu": {
+      "wall_seconds": 522.461,
+      "allocated_cpus": 1.0,
+      "cpu_seconds": 523.8521209999999,
+      "peak_memory_bytes": 776536064,
+      "retained_run_bytes": 6280380
+    },
+    "receiver_omission_four_cpus": {
+      "wall_seconds": 522.132,
+      "allocated_cpus": 4.0,
+      "cpu_seconds": 523.437855,
+      "peak_memory_bytes": 775450624,
+      "retained_run_bytes": 6280373
+    },
+    "reference_figure_replay": {
+      "wall_seconds": 525.518,
+      "allocated_cpus": 1.0,
+      "cpu_seconds": 526.810802,
+      "peak_memory_bytes": 777203712,
+      "retained_run_bytes": 7544927
+    },
+    "paired_figures_and_movies": {
+      "wall_seconds": 47.1,
+      "allocated_cpus": 2,
+      "retained_run_bytes": 2518192
+    }
+  },
+  "serial_primary_work_plus_final_render_seconds": 3586.083,
+  "remarks": "Decimal bytes. Unknown historical counters are null. Disk values are logical bytes of each completed run before grouping into the event directory. Primary sum excludes auxiliary validation, staging, scheduling, AI work and archive figure rendering. No model API calls inside these numerical jobs."
+}

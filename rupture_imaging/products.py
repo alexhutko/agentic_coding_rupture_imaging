@@ -24,11 +24,12 @@ def validate_table(run, movies):
     return table
 
 
-def validate_products(run, movies):
+def validate_products(run, movies, native_image=True):
     table = validate_table(run, movies)
-    (image,) = (run / "image").glob("*.png")
-    with Image.open(image) as im:
-        im.verify()
+    if native_image:
+        (image,) = (run / "image").glob("*.png")
+        with Image.open(image) as im:
+            im.verify()
     with (run / "figures" / "accepted-stations.csv").open() as handle:
         roster = list(csv.DictReader(handle))
     if not roster or len({r["nslc"] for r in roster}) != len(roster):

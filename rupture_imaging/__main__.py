@@ -15,6 +15,7 @@ from .archive import stage
 from .compare import compare
 from .earthscope import REVISION
 from .fdsn import Cache
+from .figures import collect_figures
 from .paired_images import render_pair
 
 ARCHIVE = "https://data.earthscope.org/archive/seismology/products/back_projections/events/"
@@ -84,7 +85,6 @@ def main():
             "rupture_imaging.earthscope",
             "--root",
             str(root),
-            "--movies",
             "--output",
             str(output / name),
             "--cache",
@@ -98,13 +98,20 @@ def main():
             "--upstream",
             str(args.upstream),
         ]
+        if root == 2:
+            command.append("--movies")
+        else:
+            command.extend(("--linear-power-before-averaging", "--numeric-only"))
         if replay:
             command.extend(("--replay", str(replay)))
         subprocess.run(command, check=True)
         # Treat each native filtered, station-weighted synthetic as data to
         # verify the point-source response through the observed signal path.
         control = command.copy()
-        control.remove("--movies")
+        if "--movies" in control:
+            control.remove("--movies")
+        if "--numeric-only" not in control:
+            control.append("--numeric-only")
         control[control.index("--output") + 1] = str(output / (name + "-point-source"))
         if "--replay" in control:
             control[control.index("--replay") + 1] = str(output / "root2" / "manifest.json")
@@ -112,6 +119,7 @@ def main():
             control.extend(("--replay", str(output / "root2" / "manifest.json")))
         control.append("--weighted-point-source-control")
         subprocess.run(control, check=True)
+    compare(output / "root2", metadata, reference, output / "comparison")
     render_pair(
         output / "root2",
         output / "linear",
@@ -120,7 +128,7 @@ def main():
         reference,
         output / "paired",
     )
-    compare(output / "root2", metadata, reference, output / "comparison")
+    collect_figures(output, args.case + "-" + array.lower(), reference)
 
 
 if __name__ == "__main__":

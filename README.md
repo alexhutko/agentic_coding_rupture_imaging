@@ -1,32 +1,32 @@
 # Earthquake rupture imaging
 
-The goal is to image where and when large earthquakes radiate seismic waves and to test each inference against observations and published studies. **This project is developed by AI using publicly available data.** The investigator withdrew the first implementation. Backprojection is being restarted from the published IRIS/EarthScope program. Conventional BP must pass reference-event review before work on MUSIC, compressive sensing, multiple centroid moment tensors or catalog production resumes.
+The goal is to image where and when large earthquakes radiate seismic waves and test each inference against observations and published studies. **This project is developed by AI using publicly available data.** The project is validating a new backprojection implementation based on the IRIS/EarthScope program. Its first full case is the 2018 Mw 7.5 Palu, Indonesia earthquake recorded by the Australian-sector array. The catalog contains 401 events, including nine development references. Work on the 392 production events and the other imaging methods is on hold.
 
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 03:40:00 UTC
-AI dollars, estimated  $87.70 cumulative | cap $1000
-AI time, estimated     max/standard 0.18 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              4.9670 core-h | peak 12.5 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 03:58:56 UTC
+AI dollars, estimated  $94.16 cumulative | cap $1000
+AI time, estimated     max/standard 0.49 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              5.1871 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           1.42 GB | cap 500 GB
-AI estimate through    2026-12-02 03:39:45 UTC | unpriced or missing 0
-Active reference jobs  3 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           1.46 GB | cap 500 GB
+AI estimate through    2026-12-02 03:58:56 UTC | unpriced or missing 0
+Active reference jobs  0 | within limits | reasoning floor xhigh; validation and iteration max
 
-Phase                  Validating Palu backprojection and preparing publication figures
+Phase                  Backprojection validation | first development case complete | catalog production on hold
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
-Palu, Indonesia | Australian array | 36 stations | 0.25–1.0 Hz
-The native square-root calculation matches all 181 witness frames. The corrected linear and square-root stacks both recover the controlled pulse at the epicentral grid cell at 0 s.
-Next milestone         Finish receiver sensitivity, inspect final captioned figures and encoded movies, then publish the Palu comparison.
-Forecast               Palu validation is in progress. The catalog forecast awaits other reference events.
+Palu, Indonesia | Australian-sector array | 36 stations | 0.25–1.0 Hz
+All 181 native square-root frames match. Both calibrated estimators recover the injection at 0 s. The historical and current earthquake images agree on two bursts and differ on the intervening path.
+Next milestone         Evaluate independent array geometry and QC-first station selection before extending the method to the other development earthquakes.
+Forecast               The Palu reference workflow took about 60 serial CPU-job minutes. Production runtime and AI cost forecasts await additional reference measurements.
 ```
 
 <!-- /live -->
 
 ## EarthScope reference
 
-The first case is the 2018 Palu, Indonesia earthquake recorded towards Australia. The driver invokes the upstream main program on raw MiniSEED and epoch-matched StationXML. The source, package versions, settings, receiver list, input checksums and comparison with the historical EarthScope product belong with each result. [Reference guide](guides/backprojection.md) · [EarthScope implementation](https://github.com/iris-edu/backprojection) · [Palu archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2018/es-dp-bp_eseid-10953070/)
+On identical inputs, all 181 square-root frames match an independent invocation of the pinned EarthScope program. The 2018 archive and the current run both place the strongest burst at 9 s, 11.1 km apart. The later burst shifts from 30 to 34 s and by 35.2 km. Both calibrated stacks recover a stationary injection, yet its apparent location migrates in later frames. The single array supports early and later southern radiation. It leaves rupture speed unresolved. [Palu comparison, waveforms and movies](guides/backprojection.md) · [Captioned figure plates](pdfs/guides/palu-figures.pdf) · [Numerical evidence](validation/palu-au) · [2018 archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2018/es-dp-bp_eseid-10953070/)
 
 | Project document | Print |
 |---|---|
