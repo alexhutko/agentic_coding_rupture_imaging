@@ -15,11 +15,16 @@ from .archive import stage
 from .compare import compare
 from .earthscope import REVISION
 from .fdsn import Cache
+from .paired_images import render_pair
 
 ARCHIVE = "https://data.earthscope.org/archive/seismology/products/back_projections/events/"
 CASES = {
-    "palu": ("2018/es-dp-bp_eseid-10953070", "AU"),
-    "tohoku": ("2011/es-dp-bp_eseid-3279407", "NA"),
+    "palu": ("2018/es-dp-bp_eseid-10953070", "AU", "2018_09_28_M7.5_Palu_us1000h3p4"),
+    "tohoku": (
+        "2011/es-dp-bp_eseid-3279407",
+        "NA",
+        "2011_03_11_M9.1_Tohoku_official20110311054624120_30",
+    ),
 }
 SOURCE = "https://github.com/iris-edu/backprojection.git"
 
@@ -60,9 +65,9 @@ def main():
     args = p.parse_args()
     if args.grid_factor < 1:
         p.error("Grid factor must be positive")
-    event_path, default_array = CASES[args.case]
+    event_path, default_array, event_directory = CASES[args.case]
     array = args.array or default_array
-    output = args.output or Path("../results/restart") / f"{args.case}-{array.lower()}-paired"
+    output = args.output or Path("../results/restart") / event_directory / "bp" / array
     if output.exists():
         p.error(f"Output already exists: {output}")
     checkout(args.upstream)
@@ -96,6 +101,25 @@ def main():
         if replay:
             command.extend(("--replay", str(replay)))
         subprocess.run(command, check=True)
+        # Treat each native filtered, station-weighted synthetic as data to
+        # verify the point-source response through the observed signal path.
+        control = command.copy()
+        control.remove("--movies")
+        control[control.index("--output") + 1] = str(output / (name + "-point-source"))
+        if "--replay" in control:
+            control[control.index("--replay") + 1] = str(output / "root2" / "manifest.json")
+        else:
+            control.extend(("--replay", str(output / "root2" / "manifest.json")))
+        control.append("--weighted-point-source-control")
+        subprocess.run(control, check=True)
+    render_pair(
+        output / "root2",
+        output / "linear",
+        output / "root2-point-source",
+        output / "linear-point-source",
+        reference,
+        output / "paired",
+    )
     compare(output / "root2", metadata, reference, output / "comparison")
 
 

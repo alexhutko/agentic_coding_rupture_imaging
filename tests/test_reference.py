@@ -79,15 +79,21 @@ class ReferenceTests(unittest.TestCase):
                 cache.fetch(FED, kind="routes")
         self.assertFalse(list(self.root.glob("cooldown-*")))
         with (
-            patch("rupture_imaging.fdsn.time.time", return_value=100),
+            patch("rupture_imaging.fdsn.time.time", side_effect=[100, 100, 431]),
+            patch("rupture_imaging.fdsn.time.sleep") as sleep,
             patch(
                 "rupture_imaging.fdsn.exchange",
-                side_effect=[response(204), response(204), response(200, b"#header\nrecord")],
+                side_effect=[
+                    response(204),
+                    response(204),
+                    response(200, b"#header\nrecord"),
+                    response(200, b"recovered"),
+                ],
             ) as send,
         ):
-            with self.assertRaisesRegex(RuntimeError, "330 s"):
-                cache.fetch(FED, kind="routes")
+            self.assertEqual(cache.fetch(FED, kind="product"), b"recovered")
             self.assertIn("availability", send.call_args_list[2].args[0])
+            sleep.assert_called_once_with(330)
         (item,) = self.root.glob("cooldown-*")
         self.assertEqual(float(item.read_text()), 430)
         self.assertEqual(cache.probes[-1]["availability_rows"], 1)
@@ -142,3 +148,75 @@ class ResponseTests(unittest.TestCase):
         self.assertEqual(result["peak_lat_lon"], [0.0, 0.0])
         self.assertGreater(result["north_south_half_power_width_km"], 11.0)
         self.assertLess(result["east_west_half_power_width_km"], 17.0)
+
+
+class PairedMovieTests(unittest.TestCase):
+    def test_uses_private_input_cubes_and_preserves_three_frames_per_panel(self):
+        import json
+        import shutil
+        from rupture_imaging.paired_images import render_pair
+
+        if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
+            self.skipTest("FFmpeg and ffprobe are required by the reference application")
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            geo = np.array(
+                [
+                    (y, x)
+                    for y in (-0.4, -0.3, -0.2, -0.1, 0)
+                    for x in (119.6, 119.7, 119.8, 119.9, 120.0)
+                ]
+            )
+            beam = np.exp(-np.sum(((geo - [-0.2, 119.8]) / 0.14) ** 2, axis=1))[:, None] * np.array(
+                [[0.3, 1.0, 0.4]]
+            )
+            file = root / "peak.txt"
+            file.write_text(
+                "Time Lat Lon DataPeak DataMedian\n-1 -.2 119.8 .3 .1\n0 -.2 119.8 1 .1\n1 -.2 119.8 .4 .1\n"
+            )
+            paths = []
+            for name, n, kind in (
+                ("r2", 2, "observed"),
+                ("r1", 1, "observed"),
+                ("w2", 2, "weighted_point_source"),
+                ("w1", 1, "weighted_point_source"),
+            ):
+                folder = root / name
+                paths.append(folder)
+                (folder / "data").mkdir(parents=True)
+                (folder / "figures").mkdir()
+                (folder / "figures/accepted-stations.csv").write_text("nslc\nTEST.R1..BHZ\n")
+                shutil.copyfile(file, folder / "data/BP_PeakAmps.txt")
+                event = {
+                    "Latitude": "-.2",
+                    "Longitude": "119.8",
+                    "Region": "Fixture",
+                    "ForeignId": "fixture",
+                }
+                (folder / "manifest.json").write_text(
+                    json.dumps(
+                        dict(
+                            status="completed",
+                            input_type=kind,
+                            array="AU",
+                            upstream="fixed",
+                            event=event,
+                            root=n,
+                            grid_factor=1,
+                            inputs={},
+                        )
+                    )
+                )
+                np.savez(
+                    folder / "data/beam-power.npz",
+                    data_power=beam,
+                    point_source_power=beam,
+                    locations_deg=geo,
+                    time_s=[-1, 0, 1],
+                )
+            render_pair(*paths, file, root / "paired")
+            result = json.loads((root / "paired/paired-images.json").read_text())
+            self.assertEqual(result["frames"], 3)
+            self.assertEqual(set(result["roots"]), {"root2", "linear"})
+            for name in result["roots"]:
+                self.assertTrue((root / "paired" / name / "data-and-point-source.mp4").is_file())

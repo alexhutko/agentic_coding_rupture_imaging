@@ -22,6 +22,7 @@ from unittest.mock import patch
 from .fdsn import Cache, Federation, atomic
 from .observations import save_receivers
 from .products import save_power, validate_products, validate_table
+from .run_summary import process_usage, summary
 
 REVISION = "f435643bb1be3387d273dae7b6e7ba22bca16eb2"
 
@@ -63,7 +64,14 @@ def main():
         action="store_true",
         help="independent observed-data check: execute upstream with no scientific-function wrappers",
     )
+    parser.add_argument(
+        "--max-mccc-seconds",
+        type=float,
+        help="controlled onset test: cap the native candidate window lengths at this duration",
+    )
     args = parser.parse_args()
+    if args.max_mccc_seconds is not None and not 0 < args.max_mccc_seconds:
+        parser.error("The maximum MCCC window must be positive")
     if args.native_witness and (args.movies or args.weighted_point_source_control):
         parser.error("Run the independent native witness on observed data without synthetics")
     if args.weighted_point_source_control and args.movies:
@@ -95,6 +103,10 @@ def main():
     parameters.eq_max_radius = 90.0
     parameters.eq_min_radius = 30.0
     parameters.stacking_root = float(args.root)
+    if args.max_mccc_seconds is not None:
+        parameters.xcorr_window = sorted(
+            {min(x, args.max_mccc_seconds) for x in parameters.xcorr_window}
+        )
     parameters.channel_order = {"BHZ": 1, "HHZ": 2}
     parameters.request_channel = "BHZ,HHZ"
     # The library imports this dictionary by reference at module initialization.
@@ -131,6 +143,7 @@ def main():
         array=args.array,
         root=args.root,
         grid_factor=args.grid_factor,
+        mccc_candidates_s=parameters.xcorr_window,
         movies=args.movies,
         native_witness=args.native_witness,
         input_type="weighted_point_source" if args.weighted_point_source_control else "observed",
@@ -245,7 +258,9 @@ def main():
             acquisition_notes=federation.failures,
             control_checks=cache.probes,
         )
+        manifest["local_usage"] = process_usage()
         atomic(output / "manifest.json", (json.dumps(manifest, indent=2) + "\n").encode())
+        summary(output, manifest, manifest["local_usage"])
     print(output)
 
 

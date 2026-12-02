@@ -157,9 +157,9 @@ def compare_response(native, weighted, destination):
     figure.savefig(destination / "point-source.png", dpi=155)
     plt.close(figure)
     out = dict(
-        native_peak_s=t[k],
-        weighted_peak_s=t[kw],
-        comparison_source_time_s=t[k],
+        native_peak_s=float(t[k]),
+        weighted_peak_s=float(t[kw]),
+        comparison_source_time_s=float(t[k]),
         native=d1,
         weighted=d2,
         grid_increment_lon_lat_deg=[dx, dy],

@@ -85,6 +85,14 @@ def empty(response, kind):
     return False
 
 
+class ConfirmedCooldown(RuntimeError):
+    """A one-minute waveform known to exist was empty at this provider."""
+
+    def __init__(self, provider, deadline):
+        self.deadline = deadline
+        super().__init__(f"Confirmed empty control at {provider}; retry after 330 s")
+
+
 class Cache:
     def __init__(self, root, offline=False, snapshot=None):
         self.root = Path(root)
@@ -94,11 +102,32 @@ class Cache:
         self.snapshot = snapshot
         self.missing = set()
         self.probes = []
+        self.suspended = set()
 
     def fetch(self, url, *, params=None, body=None, kind, optional=False):
-        payload = None if body is None else body.encode()
+        """Allow one retry after a confirmed waveform outage, releasing the shared request lock while idle."""
         signature = json.dumps([url, params, body], sort_keys=True).encode()
         key = hashlib.sha256(signature).hexdigest()
+        provider = urlsplit(url).hostname
+        try:
+            if provider in self.suspended and not self.offline:
+                raise requests.RequestException(f"Provider suspended for this run: {provider}")
+            for attempt in (1, 2):
+                try:
+                    return self._fetch_once(key, url, params, body, kind, optional)
+                except ConfirmedCooldown as exc:
+                    if attempt == 2:
+                        self.suspended.add(provider)
+                        raise requests.RequestException(str(exc)) from exc
+                    time.sleep(max(0, exc.deadline - time.time()))
+        except Exception as exc:
+            # Some upstream waveform batch failures are recoverable. Preserve
+            # their outcomes so a fixed-input replay can repeat that decision.
+            self.inputs.setdefault(key, dict(url=url, kind=kind, error=str(exc)))
+            raise
+
+    def _fetch_once(self, key, url, params, body, kind, optional):
+        payload = None if body is None else body.encode()
         path = self.root / (key + ".bin")
         provider = urlsplit(url).hostname
         with exclusive(self.root / "request.lock"):
@@ -120,8 +149,8 @@ class Cache:
                     raise FileNotFoundError(f"Missing cached {kind} from {provider}: {key}")
                 control_file = self.root / ("control-" + provider + ".json")
                 cooldown = self.root / ("cooldown-" + provider)
-                if cooldown.exists() and float(cooldown.read_text()) > time.time():
-                    raise RuntimeError(f"Confirmed no-data cooldown active for {provider}")
+                if cooldown.exists() and (deadline := float(cooldown.read_text())) > time.time():
+                    raise ConfirmedCooldown(provider, deadline)
                 try:
                     response = exchange(url, params, payload)
                 except requests.RequestException as exc:
@@ -148,7 +177,8 @@ class Cache:
                         if empty(probe, "waveform"):
                             # Availability is an independent diagnostic. Only the
                             # known-data waveform probe above authorizes cooldown.
-                            atomic(cooldown, str(time.time() + 330).encode())
+                            deadline = time.time() + 330
+                            atomic(cooldown, str(deadline).encode())
                             if provider == "service.earthscope.org":
                                 n, s, l, c, start, end = control[1].split()
                                 try:
@@ -174,9 +204,7 @@ class Cache:
                                     )
                                 except requests.RequestException as exc:
                                     report["availability_error"] = str(exc)
-                            raise RuntimeError(
-                                f"Known one-minute waveform returned no data at {provider}; retry after 330 s"
-                            )
+                            raise ConfirmedCooldown(provider, deadline)
                         probe.raise_for_status()
                         traces = read(BytesIO(probe.content), format="MSEED", headonly=True)
                         n, s, l, c, start, end = control[1].split()
@@ -190,7 +218,10 @@ class Cache:
                         ):
                             raise RuntimeError(f"Indeterminate control waveform at {provider}")
                     if response.status_code == 429:
-                        raise RuntimeError(f"Rate-limited by {provider}; data acquisition stopped")
+                        self.suspended.add(provider)
+                        raise requests.RequestException(
+                            f"Rate-limited by {provider}; data acquisition stopped"
+                        )
                 if not missing:
                     try:
                         response.raise_for_status()

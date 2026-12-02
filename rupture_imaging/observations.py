@@ -18,6 +18,76 @@ import numpy as np
 from obspy.geodetics import locations2degrees, gps2dist_azimuth
 
 
+def station_map(roster, event, network, path):
+    """Plot actual receivers and epicentral-distance arcs from the accepted NSLC file."""
+    with roster.open() as handle:
+        rows = list(csv.DictReader(handle))
+    lat, lon = float(event["Latitude"]), float(event["Longitude"])
+    name = "Palu, Indonesia" if event.get("ForeignId") == "10953070" else event["Region"]
+    title = f"{name}  ·  {event['Time'][:10]}  ·  {network}  ·  N stations = {len(rows)}"
+    geo, ax = plt.subplots(figsize=(7, 5.1), layout="constrained")
+    # In this spherical, epicenter-centered projection, distance from the map
+    # origin is proportional to the angular distance used for station selection.
+    globe = Basemap(projection="aeqd", lat_0=lat, lon_0=lon, resolution="l", ax=ax)
+    gx, gy = globe(
+        [lon] + [float(r["longitude_deg"]) for r in rows],
+        [lat] + [float(r["latitude_deg"]) for r in rows],
+    )
+    margin = max(300000, 0.10 * max(np.ptp(gx), np.ptp(gy)))
+    xlim = min(gx) - margin, max(gx) + margin
+    ylim = min(gy) - margin, max(gy) + margin
+    globe.drawcoastlines(linewidth=0.55, color=".30")
+    bearings = np.radians(np.arange(361))
+    for distance in (30, 60, 90):
+        radius = globe.rmajor * np.deg2rad(distance)
+        x = gx[0] + radius * np.sin(bearings)
+        y = gy[0] + radius * np.cos(bearings)
+        ax.plot(x, y, ls="--", lw=0.65, color=".62", zorder=0)
+        # Label a visible arc inside this regional crop, usually towards its left margin.
+        visible = np.flatnonzero(
+            (x > xlim[0] + 0.07 * np.ptp(xlim))
+            & (x < xlim[1] - 0.07 * np.ptp(xlim))
+            & (y > ylim[0] + 0.05 * np.ptp(ylim))
+            & (y < ylim[1] - 0.05 * np.ptp(ylim))
+        )
+        if len(visible):
+            k = visible[np.argmin(x[visible])]
+            ax.text(
+                x[k],
+                y[k],
+                f"{distance}°",
+                fontsize=8,
+                color=".28",
+                ha="center",
+                va="center",
+                bbox=dict(facecolor="white", edgecolor="none", pad=1),
+            )
+    ax.scatter(
+        gx[1:],
+        gy[1:],
+        marker="^",
+        s=35,
+        color="#33738c",
+        edgecolor="white",
+        linewidth=0.45,
+        label="Accepted station",
+    )
+    ax.scatter(
+        gx[0],
+        gy[0],
+        marker="*",
+        s=125,
+        color="#a84021",
+        edgecolor="black",
+        linewidth=0.5,
+        label="Epicenter",
+    )
+    ax.set(xlim=xlim, ylim=ylim, title=title)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.015), ncol=2, frameon=False, fontsize=9)
+    geo.savefig(path, dpi=150)
+    plt.close(geo)
+
+
 def save_receivers(output, traces, origin, event, network, originals):
     destination = Path(output) / "figures"
     destination.mkdir(exist_ok=True)
@@ -65,49 +135,7 @@ def save_receivers(output, traces, origin, event, network, originals):
                     r["dc"],
                 ]
             )
-    geo = plt.figure(figsize=(7, 5.1), layout="constrained")
-    ax = geo.add_subplot()
-    # Center on the spherical midpoint of the epicenter and the accepted receivers.
-    loc = np.radians([(lat, lon), *((r["lat"], r["lon"]) for _, _, r, _, _, _ in rows)])
-    a, b = loc.T
-    x, y, z = np.mean(
-        np.column_stack((np.cos(a) * np.cos(b), np.cos(a) * np.sin(b), np.sin(a))), axis=0
-    )
-    midlat = np.degrees(np.arctan2(z, np.hypot(x, y)))
-    midlon = np.degrees(np.arctan2(y, x))
-    # An azimuthal equidistant map can show far-side receivers in a global array.
-    globe = Basemap(projection="aeqd", lat_0=midlat, lon_0=midlon, resolution="c", ax=ax)
-    gx, gy = globe(loc[:, 1] * 180 / np.pi, loc[:, 0] * 180 / np.pi)
-    margin = max(300000, 0.09 * max(np.ptp(gx), np.ptp(gy)))
-    globe.drawcoastlines(linewidth=0.55, color=".30")
-    ax.scatter(
-        gx[1:],
-        gy[1:],
-        marker="^",
-        s=35,
-        color="#33738c",
-        edgecolor="white",
-        linewidth=0.45,
-        label="Accepted station",
-    )
-    ax.scatter(
-        gx[0],
-        gy[0],
-        marker="*",
-        s=125,
-        color="#a84021",
-        edgecolor="black",
-        linewidth=0.5,
-        label="Epicenter",
-    )
-    ax.set(
-        xlim=(min(gx) - margin, max(gx) + margin),
-        ylim=(min(gy) - margin, max(gy) + margin),
-        title=title,
-    )
-    ax.legend(loc="best", frameon=True, fontsize=9)
-    geo.savefig(destination / "stations.png", dpi=150)
-    plt.close(geo)
+    station_map(destination / "accepted-stations.csv", event, network, destination / "stations.png")
     fig, axes = plt.subplots(
         1,
         2,

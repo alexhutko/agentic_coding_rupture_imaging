@@ -16,6 +16,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import Normalize
+from matplotlib.ticker import MaxNLocator
 from mpl_toolkits.basemap import Basemap
 import numpy as np
 from obspy.geodetics import gps2dist_azimuth
@@ -115,8 +116,8 @@ def draw(reference, local, event, array, output):
             xlabel="Longitude (°)",
             ylabel="Latitude (°)",
         )
-        ax.set_xticks(np.linspace(lon0 - pad, lon1 + pad, 5).round(2)[1:-1])
-        ax.set_yticks(np.linspace(bounds["llcrnrlat"], bounds["urcrnrlat"], 5).round(2)[1:-1])
+        ax.xaxis.set_major_locator(MaxNLocator(nbins=4))
+        ax.yaxis.set_major_locator(MaxNLocator(nbins=5))
         ax.ticklabel_format(useOffset=False)
     fig.colorbar(data, ax=axes, label="Source time (s)", shrink=0.85)
     ax = fig.add_subplot(grid[1, :])
@@ -141,6 +142,62 @@ def draw(reference, local, event, array, output):
     )
     fig.savefig(output, dpi=155)
     plt.close(fig)
+
+
+def palu_migration(reference, local, event, output):
+    """Resolve WGS84 peak displacements along and across the published 174° strike.
+
+    Keep above-threshold frames as individual observations. Connecting them
+    would imply continuity across weak or missing signal. Guide slopes describe
+    hypothetical steady motion beginning at the archived hypocenter and origin.
+    """
+    f, axes = plt.subplots(1, 2, figsize=(10, 4), sharex=True, layout="constrained")
+    strong = [t[(t[:, 0] >= 0) & (t[:, 3] >= 0.15)] for t in (reference, local)]
+    for selected, label, col, mark in zip(
+        strong, ("Archive", "Fresh run"), ("#444b50", "#ae4927"), ("o", "x")
+    ):
+        along = []
+        across = []
+        for _, lat, lon, *_ in selected:
+            meters, az, _ = gps2dist_azimuth(
+                float(event["Latitude"]), float(event["Longitude"]), lat, lon
+            )
+            angle = np.deg2rad(az - 174.0)
+            along.append(meters / 1000 * np.cos(angle))
+            across.append(meters / 1000 * np.sin(angle))
+        for ax, distance in zip(axes, (along, across)):
+            ax.scatter(
+                selected[:, 0],
+                distance,
+                s=26,
+                marker=mark,
+                color=col,
+                label=label,
+                linewidths=0.9,
+                alpha=0.83,
+                zorder=3,
+            )
+    end = max(t[:, 0].max() for t in strong) + 2
+    for ax, title in zip(
+        axes, ("Along strike (positive toward 174°)", "Across strike (positive toward 264°)")
+    ):
+        ax.set(
+            xlim=(0, end),
+            title=title,
+            xlabel="Seconds since archived origin",
+            ylabel="Projected displacement (km)",
+        )
+        ax.axhline(0, lw=0.65, color=".55")
+        lo, hi = ax.get_ylim()
+        ax.set_ylim(lo - 2, hi + 2)
+    for speed, ls in ((2, ":"), (3, "--"), (4, "-.")):
+        axes[0].plot([0, end], [0, speed * end], ls=ls, lw=0.8, color=".48", label=f"{speed} km/s")
+    axes[0].legend(
+        fontsize=8, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.18), frameon=False
+    )
+    f.suptitle("Palu, Indonesia  ·  AU  ·  peak beam power ≥15% of each run’s maximum")
+    f.savefig(output, dpi=155)
+    plt.close(f)
 
 
 def compare(run, metadata, reference_path, dest):
@@ -245,6 +302,7 @@ def compare(run, metadata, reference_path, dest):
                 )
             )
         outcome["palu_burst_windows"] = windows
+        palu_migration(reference, local, event, dest / "migration.png")
     atomic(dest / "comparison.json", (json.dumps(outcome, indent=2) + "\n").encode())
     with (dest / "matched-frames.csv").open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
