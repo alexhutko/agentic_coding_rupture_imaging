@@ -35,3 +35,5 @@ For this Antarctic array the adopted first pass uses 0.025–0.25 Hz, ±7.5 s an
 ![Kaikōura first-pass windows and broadband P arrivals](Kaikoura_first_pass_windows.png)
 
 **Figure 4.** Kaikōura, New Zealand. Upper panels show the signed low-frequency stack and the portion sampled by MCCC. Dashed lines mark the required fraction of peak amplitude. Lower panels show broadband P at C1.LL01 in Chile and IU.QSPA at the South Pole after each set of low-frequency corrections. Traces are normalized by peak amplitude. [Vector figure](Kaikoura_first_pass_windows.pdf)
+
+The full regional calculation with the adopted settings retained 51 of the original 57 candidates. The largest 0.25–1 Hz beam occurred at 66 s. [Revised figures, station decisions and movie](lower-frequency/README.md) · [Whole-event CPU timings](../timing/README.md)
