@@ -5,12 +5,12 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 12:00:00 UTC
+RUPTURE IMAGING   2026-12-02 12:10:00 UTC
 AI dollars, estimated  $151.69 cumulative | cap $1000
 AI time, estimated     max/standard 2.95 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              34.3918 core-h | peak 47.3 busy CPUs | cap 50
+Local CPU              35.5536 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      63.96 GB | cap 500 GB
-Project disk           49.33 GB | cap 500 GB
+Project disk           53.66 GB | cap 500 GB
 AI estimate through    2026-12-02 10:23:16 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and iteration
                        max
