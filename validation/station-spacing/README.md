@@ -1,6 +1,6 @@
 # Interstation spacing and P-wave source locations
 
-The catalog uses **10 km minimum interstation spacing** after waveform quality control. On three continental arrays, this was the largest tested spacing for which the two source positions remained within 3 km of the unthinned control and within one second at every finer spacing. A 100 km spacing passed at that particular setting, but intermediate spacings displaced a Mandalay source by more than 3 km. The experiment measures the repeatability of a beam maximum. The point-source responses are tens to more than 100 km wide.
+The catalog uses **10 km minimum interstation spacing** after waveform quality control. On three continental arrays, this was the largest tested spacing for which the two source positions remained within 3 km of the unthinned control and within one second at every finer spacing. When each station set is compared directly with the next denser set, all six locations stayed within 3 km starting at 5 km spacing. The experiment measures the repeatability of a beam maximum. The point-source responses are tens to more than 100 km wide.
 
 ## Observed sources
 
@@ -15,6 +15,37 @@ Times are seconds after origin. The percentages are relative to the maximum unth
 ![Station maps, retained counts and displacement of two sources for Elbistan, Illapel and Mandalay](Elbistan_Illapel_Mandalay_station_spacing.png)
 
 **Figure 1.** Station selection and P-wave source sensitivity for the M7.5 Elbistan, M8.3 Illapel and M7.7 Mandalay earthquakes. The top maps show stations retained at 10 km in red and omitted stations in gray. The middle panels give the number retained at each tested spacing. The lower panels show the distance between the unthinned source and the source at the local power maximum after thinning, using a 0.5 km refinement. The legend identifies each pulse by its time after origin and percentage of peak unthinned power. The dotted line marks 3 km. The vertical line marks the 10 km catalog setting. Spacings are shown at equal horizontal intervals for legibility. [Vector figure](Elbistan_Illapel_Mandalay_station_spacing.pdf) · [Caption](Elbistan_Illapel_Mandalay_station_spacing.txt) · [Printable report](../../pdfs/validation/station-spacing/README.pdf)
+
+## Comparison between successive station spacings
+
+Changing minimum station spacing from 20 to 10 km gave the following epicentral separations between the two estimates of each source. We measured distances directly between peak coordinates on the 0.25 km refinement. All six pulse times agreed to the 1 s output interval.
+
+| Earthquake and array | Stations at 20 → 10 km | Strongest pulse | Position change | Weaker pulse | Position change |
+|---|---:|---:|---:|---:|---:|
+| Elbistan, Europe | 109 → 116 | 16 s | 1.41 km | 3 s | 0.00 km |
+| Illapel, North America | 464 → 524 | 28 s | 0.00 km | 14 s | 1.58 km |
+| Mandalay, Europe | 537 → 663 | 30 s | 2.50 km | 18 s | 5.27 km |
+
+Mandalay’s 18 s pulse moved another 4.07 km when spacing decreased from 10 to 5 km. At 5, 2 and 1 km it occupied the same refined grid cell. Using all 834 quality-passed stations moved it 1.58 km from the 1 km result. Across all six pulses, the largest change in any of the last three steps (5 → 2 → 1 → 0 km) was 2.50 km. These distances describe the maximum within a much broader beam. Mandalay’s half-power point-source response was approximately 109 by 77 km. [Successive peak coordinates compared at both grid refinements](successive-peak-shifts.tsv)
+
+### Number of stations retained
+
+The first three columns of counts give the arrays used for the source-location comparison. The two archive columns apply the same spacing rule to the wider 30°–90° European arrays used for timing. Those earlier runs had already thinned dense clusters. Of their original 574 Wenchuan and 1,339 Mandalay stations, 567 and 1,295 passed the additional P-stack correlation check. Zero spacing keeps every station that passed the checks for that experiment.
+
+| Minimum spacing (km) | Elbistan, Europe | Illapel, North America | Mandalay, Europe | Wenchuan archive | Mandalay archive |
+|---:|---:|---:|---:|---:|---:|
+| 200 | 22 | 79 | 47 | 91 | 131 |
+| 100 | 50 | 182 | 129 | 209 | 323 |
+| 50 | 86 | 311 | 275 | 391 | 665 |
+| 30 | 99 | 405 | 419 | 487 | 960 |
+| 20 | 109 | 464 | 537 | 519 | 1,138 |
+| 10 | 116 | 524 | 663 | 539 | 1,233 |
+| 5 | 136 | 572 | 725 | 542 | 1,256 |
+| 2 | 148 | 584 | 760 | 544 | 1,266 |
+| 1 | 158 | 590 | 775 | 544 | 1,269 |
+| 0 | 176 | 635 | 834 | 567 | 1,295 |
+
+The 20 → 10 km changes were net gains of 7, 60 and 126 stations for Elbistan, Illapel and the distant Mandalay array. The corresponding gains for the two timing arrays were 20 and 95 stations. [Station counts for all five arrays](station-counts.tsv)
 
 ## Station selection and controls
 
