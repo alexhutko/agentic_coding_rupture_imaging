@@ -1,17 +1,18 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 09:30:00 UTC
-AI dollars, estimated  $132.19 cumulative | cap $1000
-AI time, estimated     max/standard 2.07 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.9799 core-h | peak 47.3 busy CPUs | cap 50
-Local memory peak      8.78 GB | cap 500 GB
-Project disk           5.43 GB | cap 500 GB
-AI estimate through    2026-12-02 09:29:46 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration max
+RUPTURE IMAGING   2026-12-02 09:40:00 UTC
+AI dollars, estimated  $136.74 cumulative | cap $1000
+AI time, estimated     max/standard 2.24 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              7.4706 core-h | peak 47.3 busy CPUs | cap 50
+Local memory peak      9.39 GB | cap 500 GB
+Project disk           6.32 GB | cap 500 GB
+AI estimate through    2026-12-02 09:39:47 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 original references + 2 additional comparisons + 390 catalog-only
 Backprojection         0/11 reference images complete | 0/390 catalog-only imaged
+Development subsets    1 frozen event images | 2 imaging | separate from final event-wide searches
 Acquisition            9 federated inventories | 0 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the reference comparisons.
@@ -19,22 +20,23 @@ Questions for operator  None pending | Current_sticking_points.md
 Checking reference earthquakes; federated data acquisition is active.
 Kaikōura ANT: the 25% first-pass window reached +17.12 s; 50% was first reached at +68.56 s. Wenchuan has six arrays in a frozen validation subset.
 Next milestone         Complete event-wide reference comparisons and then image the rest of the frozen catalog.
-Forecast               Kaikōura fixed-input run: 86 s end to end on a six-CPU reservation. It used a single array of 48 stations and cached observations. Large-event costs are being measured.
+Forecast               Complete revised Kaikōura Antarctic run (51 stations, cached data, figures and movie): 157 s on one CPU, 88 s on four; a separate one-CPU run took 150 s.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-02 09:30:00 UTC
-AI dollars, estimated  $132.19 cumulative | cap $1000
-AI time, estimated     max/standard 2.07 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.9799 core-h | peak 47.3 busy CPUs | cap 50
-Local memory peak      8.78 GB | cap 500 GB
-Project disk           5.43 GB | cap 500 GB
-AI estimate through    2026-12-02 09:29:46 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration max
+RUPTURE IMAGING   2026-12-02 09:40:00 UTC
+AI dollars, estimated  $136.74 cumulative | cap $1000
+AI time, estimated     max/standard 2.24 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              7.4706 core-h | peak 47.3 busy CPUs | cap 50
+Local memory peak      9.39 GB | cap 500 GB
+Project disk           6.32 GB | cap 500 GB
+AI estimate through    2026-12-02 09:39:47 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 original references + 2 additional comparisons + 390 catalog-only
 Backprojection         0/11 reference images complete | 0/390 catalog-only imaged
+Development subsets    1 frozen event images | 2 imaging | separate from final event-wide searches
 Acquisition            9 federated inventories | 0 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the reference comparisons.
@@ -42,7 +44,7 @@ Questions for operator  None pending | Current_sticking_points.md
 Checking reference earthquakes; federated data acquisition is active.
 Kaikōura ANT: the 25% first-pass window reached +17.12 s; 50% was first reached at +68.56 s. Wenchuan has six arrays in a frozen validation subset.
 Next milestone         Complete event-wide reference comparisons and then image the rest of the frozen catalog.
-Forecast               Kaikōura fixed-input run: 86 s end to end on a six-CPU reservation. It used a single array of 48 stations and cached observations. Large-event costs are being measured.
+Forecast               Complete revised Kaikōura Antarctic run (51 stations, cached data, figures and movie): 157 s on one CPU, 88 s on four; a separate one-CPU run took 150 s.
 
 The Kaikōura fixed-input comparison includes a station map, broadband and filtered P
 seismograms, a source map and a decoded movie. The Antarctic group originally included
@@ -53,18 +55,19 @@ The 0.025–0.25 Hz Antarctic first pass reduced median pair residuals from 0.39
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-02 09:30:00 UTC
-AI dollars, estimated  $132.19 cumulative | cap $1000
-AI time, estimated     max/standard 2.07 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.9799 core-h | peak 47.3 busy CPUs | cap 50
-Local memory peak      8.78 GB | cap 500 GB
-Project disk           5.43 GB | cap 500 GB
-AI estimate through    2026-12-02 09:29:46 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration max
+RUPTURE IMAGING   2026-12-02 09:40:00 UTC
+AI dollars, estimated  $136.74 cumulative | cap $1000
+AI time, estimated     max/standard 2.24 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              7.4706 core-h | peak 47.3 busy CPUs | cap 50
+Local memory peak      9.39 GB | cap 500 GB
+Project disk           6.32 GB | cap 500 GB
+AI estimate through    2026-12-02 09:39:47 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 original references + 2 additional comparisons + 390 catalog-only
 Backprojection         0/11 reference images complete | 0/390 catalog-only imaged
+Development subsets    1 frozen event images | 2 imaging | separate from final event-wide searches
 Acquisition            9 federated inventories | 0 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the reference comparisons.
@@ -72,7 +75,7 @@ Questions for operator  None pending | Current_sticking_points.md
 Checking reference earthquakes; federated data acquisition is active.
 Kaikōura ANT: the 25% first-pass window reached +17.12 s; 50% was first reached at +68.56 s. Wenchuan has six arrays in a frozen validation subset.
 Next milestone         Complete event-wide reference comparisons and then image the rest of the frozen catalog.
-Forecast               Kaikōura fixed-input run: 86 s end to end on a six-CPU reservation. It used a single array of 48 stations and cached observations. Large-event costs are being measured.
+Forecast               Complete revised Kaikōura Antarctic run (51 stations, cached data, figures and movie): 157 s on one CPU, 88 s on four; a separate one-CPU run took 150 s.
 
 The Kaikōura fixed-input comparison includes a station map, broadband and filtered P
 seismograms, a source map and a decoded movie. The Antarctic group originally included
@@ -89,21 +92,26 @@ direction. Each accepted relative delay is refined between samples.
 In the frozen station-set alignment, five original traces failed the first-arrival
 checks; accepted adjustments reached 2.35 s. Validation and catalog outputs have
 separate counts.
+
+The one- and four-CPU runs using the same cached travel times have identical observed
+and point-source linear and Nth-root power fields. Both retained 36 one-second
+positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-02 09:30:00 UTC
-AI dollars, estimated  $132.19 cumulative | cap $1000
-AI time, estimated     max/standard 2.07 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.9799 core-h | peak 47.3 busy CPUs | cap 50
-Local memory peak      8.78 GB | cap 500 GB
-Project disk           5.43 GB | cap 500 GB
-AI estimate through    2026-12-02 09:29:46 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration max
+RUPTURE IMAGING   2026-12-02 09:40:00 UTC
+AI dollars, estimated  $136.74 cumulative | cap $1000
+AI time, estimated     max/standard 2.24 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              7.4706 core-h | peak 47.3 busy CPUs | cap 50
+Local memory peak      9.39 GB | cap 500 GB
+Project disk           6.32 GB | cap 500 GB
+AI estimate through    2026-12-02 09:39:47 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
 Catalog                401 events = 9 original references + 2 additional comparisons + 390 catalog-only
 Backprojection         0/11 reference images complete | 0/390 catalog-only imaged
+Development subsets    1 frozen event images | 2 imaging | separate from final event-wide searches
 Acquisition            9 federated inventories | 0 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the reference comparisons.
@@ -111,7 +119,7 @@ Questions for operator  None pending | Current_sticking_points.md
 Checking reference earthquakes; federated data acquisition is active.
 Kaikōura ANT: the 25% first-pass window reached +17.12 s; 50% was first reached at +68.56 s. Wenchuan has six arrays in a frozen validation subset.
 Next milestone         Complete event-wide reference comparisons and then image the rest of the frozen catalog.
-Forecast               Kaikōura fixed-input run: 86 s end to end on a six-CPU reservation. It used a single array of 48 stations and cached observations. Large-event costs are being measured.
+Forecast               Complete revised Kaikōura Antarctic run (51 stations, cached data, figures and movie): 157 s on one CPU, 88 s on four; a separate one-CPU run took 150 s.
 
 The Kaikōura fixed-input comparison includes a station map, broadband and filtered P
 seismograms, a source map and a decoded movie. The Antarctic group originally included
@@ -128,6 +136,10 @@ direction. Each accepted relative delay is refined between samples.
 In the frozen station-set alignment, five original traces failed the first-arrival
 checks; accepted adjustments reached 2.35 s. Validation and catalog outputs have
 separate counts.
+
+The one- and four-CPU runs using the same cached travel times have identical observed
+and point-source linear and Nth-root power fields. Both retained 36 one-second
+positions and peaked at +66 s.
 
 The supplied example selected 53 of 57 candidate stations. A leave-one-out median of
 the corrected P motions provides a check on the original delays. The first detectable
