@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 15:30:00 UTC
-AI dollars, estimated  $160.37 cumulative | cap $1000
-AI time, estimated     max/standard 3.40 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              63.8780 core-h | now 13.5 busy | peak 47.3 | cap 50
-CPU allocation         26 reserved | 50.0 available to project incl. reservations
-Local memory peak      76.60 GB | cap 500 GB
-Project disk           83.12 GB | cap 500 GB
-AI estimate through    2026-12-02 15:29:56 UTC | unpriced or missing 0
-Active worker groups   7 | within limits | reasoning floor xhigh; validation and
+RUPTURE IMAGING   2026-12-02 15:40:00 UTC
+AI dollars, estimated  $162.73 cumulative | cap $1000
+AI time, estimated     max/standard 3.55 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              65.6579 core-h | now 8.8 busy | peak 47.3 | cap 50
+CPU allocation         22 reserved | 50.0 available to project incl. reservations
+Local memory peak      78.18 GB | cap 500 GB
+Project disk           80.43 GB | cap 500 GB
+AI estimate through    2026-12-02 15:38:52 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -21,12 +21,12 @@ Phase                  Backprojection reference comparisons and validation
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         9/11 reference images complete | 0/390 catalog-only imaged
+Backprojection         10/11 reference images complete | 0/390 catalog-only imaged
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            79 federated inventories | 13 event requests finished
-Other event outcomes   2 imaging | 0 insufficient data | 0 execution errors
+Acquisition            84 federated inventories | 13 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the
                        reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
@@ -47,15 +47,15 @@ Forecast               Complete revised Kaikōura Antarctic run (51 stations, ca
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-02 15:30:00 UTC
-AI dollars, estimated  $160.37 cumulative | cap $1000
-AI time, estimated     max/standard 3.40 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              63.8780 core-h | now 13.5 busy | peak 47.3 | cap 50
-CPU allocation         26 reserved | 50.0 available to project incl. reservations
-Local memory peak      76.60 GB | cap 500 GB
-Project disk           83.12 GB | cap 500 GB
-AI estimate through    2026-12-02 15:29:56 UTC | unpriced or missing 0
-Active worker groups   7 | within limits | reasoning floor xhigh; validation and
+RUPTURE IMAGING   2026-12-02 15:40:00 UTC
+AI dollars, estimated  $162.73 cumulative | cap $1000
+AI time, estimated     max/standard 3.55 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              65.6579 core-h | now 8.8 busy | peak 47.3 | cap 50
+CPU allocation         22 reserved | 50.0 available to project incl. reservations
+Local memory peak      78.18 GB | cap 500 GB
+Project disk           80.43 GB | cap 500 GB
+AI estimate through    2026-12-02 15:38:52 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -63,12 +63,12 @@ Phase                  Backprojection reference comparisons and validation
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         9/11 reference images complete | 0/390 catalog-only imaged
+Backprojection         10/11 reference images complete | 0/390 catalog-only imaged
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            79 federated inventories | 13 event requests finished
-Other event outcomes   2 imaging | 0 insufficient data | 0 execution errors
+Acquisition            84 federated inventories | 13 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the
                        reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
@@ -106,15 +106,15 @@ The 0.025–0.25 Hz Antarctic first pass reduced median pair residuals from 0.39
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-02 15:30:00 UTC
-AI dollars, estimated  $160.37 cumulative | cap $1000
-AI time, estimated     max/standard 3.40 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              63.8780 core-h | now 13.5 busy | peak 47.3 | cap 50
-CPU allocation         26 reserved | 50.0 available to project incl. reservations
-Local memory peak      76.60 GB | cap 500 GB
-Project disk           83.12 GB | cap 500 GB
-AI estimate through    2026-12-02 15:29:56 UTC | unpriced or missing 0
-Active worker groups   7 | within limits | reasoning floor xhigh; validation and
+RUPTURE IMAGING   2026-12-02 15:40:00 UTC
+AI dollars, estimated  $162.73 cumulative | cap $1000
+AI time, estimated     max/standard 3.55 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              65.6579 core-h | now 8.8 busy | peak 47.3 | cap 50
+CPU allocation         22 reserved | 50.0 available to project incl. reservations
+Local memory peak      78.18 GB | cap 500 GB
+Project disk           80.43 GB | cap 500 GB
+AI estimate through    2026-12-02 15:38:52 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -122,12 +122,12 @@ Phase                  Backprojection reference comparisons and validation
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         9/11 reference images complete | 0/390 catalog-only imaged
+Backprojection         10/11 reference images complete | 0/390 catalog-only imaged
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            79 federated inventories | 13 event requests finished
-Other event outcomes   2 imaging | 0 insufficient data | 0 execution errors
+Acquisition            84 federated inventories | 13 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the
                        reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
@@ -178,15 +178,15 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-02 15:30:00 UTC
-AI dollars, estimated  $160.37 cumulative | cap $1000
-AI time, estimated     max/standard 3.40 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              63.8780 core-h | now 13.5 busy | peak 47.3 | cap 50
-CPU allocation         26 reserved | 50.0 available to project incl. reservations
-Local memory peak      76.60 GB | cap 500 GB
-Project disk           83.12 GB | cap 500 GB
-AI estimate through    2026-12-02 15:29:56 UTC | unpriced or missing 0
-Active worker groups   7 | within limits | reasoning floor xhigh; validation and
+RUPTURE IMAGING   2026-12-02 15:40:00 UTC
+AI dollars, estimated  $162.73 cumulative | cap $1000
+AI time, estimated     max/standard 3.55 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              65.6579 core-h | now 8.8 busy | peak 47.3 | cap 50
+CPU allocation         22 reserved | 50.0 available to project incl. reservations
+Local memory peak      78.18 GB | cap 500 GB
+Project disk           80.43 GB | cap 500 GB
+AI estimate through    2026-12-02 15:38:52 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -194,12 +194,12 @@ Phase                  Backprojection reference comparisons and validation
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         9/11 reference images complete | 0/390 catalog-only imaged
+Backprojection         10/11 reference images complete | 0/390 catalog-only imaged
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            79 federated inventories | 13 event requests finished
-Other event outcomes   2 imaging | 0 insufficient data | 0 execution errors
+Acquisition            84 federated inventories | 13 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the
                        reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
