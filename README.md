@@ -8,13 +8,13 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Validating the nine reference earthquakes. All four methods produced results for nine reference earthquakes. Fifteen sensitivity runs are complete. Checking reference agreement before the 392-event production run.
+Paused at the operator’s request. Existing results are saved for review. The 392-event production run has not started.
 
-Snapshot at 2026-12-01 16:00:00 PST.
+Snapshot at 2026-12-01 16:06:30 PST.
 
 ```text
-AI cost (est.)       $49.67 used  |  $950.33 budget left of $1,000
-AI usage             last record 2026-12-01 15:57:06 PST  |  2 new responses (+$0.13) since previous report
+AI cost (est.)       $49.83 used  |  $950.17 budget left of $1,000
+AI usage             last record 2026-12-01 16:06:30 PST  |  2 new responses (+$0.16) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
@@ -25,7 +25,7 @@ AI cost forecast     ~$900 additional  |  ~$950 total
 Cap check            within current guidance
 ```
 
-Next milestone: Check sparse convergence in the weakest Illapel windows and compare computed long-period Sumatra subevents with the published results.
+Next milestone: Await the operator’s feedback and direction to resume.
 
 <!-- status:end -->
 

@@ -1,11 +1,11 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 16:00:00 PST
+Snapshot: 2026-12-01 16:06:30 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Validating the nine reference earthquakes.
-All four methods produced results for nine reference earthquakes. Fifteen sensitivity runs are complete. Checking reference agreement before the 392-event production run.
-AI cost (est.)       $49.67 used  |  $950.33 budget left of $1,000
-AI usage             last record 2026-12-01 15:57:06 PST  |  2 new responses (+$0.13) since previous report
+Paused at the operator’s request.
+Existing results are saved for review. The 392-event production run has not started.
+AI cost (est.)       $49.83 used  |  $950.17 budget left of $1,000
+AI usage             last record 2026-12-01 16:06:30 PST  |  2 new responses (+$0.16) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
@@ -18,8 +18,8 @@ Cap check            within current guidance
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
 metaprompt.md first. Check live status against this timestamp. Continue from verified outputs.
 Last milestone: Named all 401 frozen origins. Added station maps, waveforms and rosters to all 74 existing method results, including reference, pilot, benchmark and sensitivity runs.
-Next milestone: Check sparse convergence in the weakest Illapel windows and compare computed long-period Sumatra subevents with the published results.
-Scientific work authorization: Local CPU implementation, reference validation and catalog execution authorized. GPU execution requires separate authorization.
+Next milestone: Await the operator’s feedback and direction to resume.
+Scientific work authorization: Scientific execution is paused at the operator’s request.
 Tillicum status: CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
 
 Check local read/write access and retrieve a known waveform through the guarded acquisition path.
@@ -46,7 +46,7 @@ Live resource rules: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. Reserve aggr
 arrays. Keep 20% of host RAM and CPU available after accounting for other users. Consult AGENTS.md
 and TILLICUM.md for local admission and Slurm array limits. Ask before exceeding the AI budget.
 Astra 6.2 Standard speed. Medium for routine work, High for methods and validation, targeted Xhigh for unresolved discrepancies.
-Estimated remaining calendar time: about 5–14 days from project start, subject to shared-host availability
+Estimated remaining calendar time: Paused pending review.
 
 Write work to this repository. Update the milestone state and evidence paths as you go.
 Read section 4 of STATUS_detailed.txt for current steps, assumptions and evidence. Read DECISIONS.md for operator choices.

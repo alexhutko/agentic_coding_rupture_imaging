@@ -1,6 +1,6 @@
-RUPTURE IMAGING   2026-12-01 16:00:00 PST
-AI cost (est.)       $49.67 used  |  $950.33 budget left of $1,000
-AI usage             last record 2026-12-01 15:57:06 PST  |  2 new responses (+$0.13) since previous report
+RUPTURE IMAGING   2026-12-01 16:06:30 PST
+AI cost (est.)       $49.83 used  |  $950.17 budget left of $1,000
+AI usage             last record 2026-12-01 16:06:30 PST  |  2 new responses (+$0.16) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.0 h
 AI time remaining    high/standard 19.5 h  |  medium/standard 19.5 h  (39 h total)
 Local CPU            1.6131 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
@@ -10,15 +10,15 @@ Local seismic jobs   0 running
 AI cost forecast     ~$900 additional  |  ~$950 total
 Cap check            within current guidance
 
-Validating the nine reference earthquakes.
-All four methods produced results for nine reference earthquakes. Fifteen sensitivity runs are complete. Checking reference agreement before the 392-event production run.
-Next: Check sparse convergence in the weakest Illapel windows and compare computed long-period Sumatra subevents with the published results.
-Elapsed forecast: about 5–14 days from project start, subject to shared-host availability
-Elapsed since implementation started: 1.8 h
+Paused at the operator’s request.
+Existing results are saved for review. The 392-event production run has not started.
+Next: Await the operator’s feedback and direction to resume.
+Elapsed forecast: Paused pending review.
+Elapsed since implementation started: 1.9 h
 Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
 
 AI spending is estimated from logged model responses and includes planning and setup.
 The ten-minute report refresh and local seismic jobs run without AI calls.
 Local CPU/RAM cover seismic jobs and their workers. Disk is allocated space; GB is decimal.
 Host CPU/RAM ceiling: 80% including other users.
-Next regular report: 2026-12-01 16:10:00 PST  |  cap changes checked every minute.
+Scheduled updates are off.
