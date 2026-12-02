@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 19:10:00 UTC
-AI dollars, estimated  $193.04 cumulative | cap $1000
-AI time, estimated     max/standard 5.03 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              83.0580 core-h | now 3.0 busy | peak 47.3 | cap 50
-CPU allocation         9 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 19:20:00 UTC
+AI dollars, estimated  $196.06 cumulative | cap $1000
+AI time, estimated     max/standard 5.14 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              83.3761 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         7 reserved | 50.0 available to project incl. reservations
 Local memory peak      100.88 GB | cap 500 GB
-Project disk           170.27 GB | cap 500 GB
-AI estimate through    2026-12-02 19:09:56 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Project disk           173.39 GB | cap 500 GB
+AI estimate through    2026-12-02 19:17:00 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -21,44 +21,43 @@ Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         8/11 reference images complete | 3/390 catalog-only imaged
-50 Hz nearest sample   8/11 reference events | 3/390 catalog-only
-10 km station spacing  8/11 reference events | 3/390 catalog-only
+Backprojection         10/11 reference images complete | 3/390 catalog-only imaged
+50 Hz nearest sample   10/11 reference events | 3/390 catalog-only
+10 km station spacing  10/11 reference events | 3/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            112 federated inventories | 14 event requests finished
-Other event outcomes   3 imaging | 0 insufficient data | 0 execution errors
+Acquisition            115 federated inventories | 14 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Backprojection catalog execution continues during the Wenchuan beam-time sampling
-    experiment
-                       on Europe and Alaska.
-The regional Wenchuan images combine a 5 s Hann average of squared beam amplitude with a
-    10
-                       s Hann average. The experiment changes only the interval between
-    beam
-                       samples and keeps the 1 s output and 2 km grid.
-Next milestone         Measure peak time, position, background power, migration speed on
-                       common source locations and complete-event timing before
-    recommending
-                       a beam interval.
+Backprojection catalog execution continues. The Wenchuan European and Alaskan
+    beam-interval
+                       experiment is complete.
+At 0.26 s, all 54 signed second-root pulses stayed within 1 s and 49 stayed within 3 km
+    on
+                       the catalog grid. The projected whole-event saving is 17.8%. The
+                       catalog retains 0.08 s for peak locations.
+Next milestone         Continue the federated catalog at the reviewed settings. See
+                       validation/beam-interval for Wenchuan common-track speeds,
+    individual
+                       pulse shifts, background power and complete-event timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-02 19:10:00 UTC
-AI dollars, estimated  $193.04 cumulative | cap $1000
-AI time, estimated     max/standard 5.03 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              83.0580 core-h | now 3.0 busy | peak 47.3 | cap 50
-CPU allocation         9 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 19:20:00 UTC
+AI dollars, estimated  $196.06 cumulative | cap $1000
+AI time, estimated     max/standard 5.14 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              83.3761 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         7 reserved | 50.0 available to project incl. reservations
 Local memory peak      100.88 GB | cap 500 GB
-Project disk           170.27 GB | cap 500 GB
-AI estimate through    2026-12-02 19:09:56 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Project disk           173.39 GB | cap 500 GB
+AI estimate through    2026-12-02 19:17:00 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -66,32 +65,35 @@ Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         8/11 reference images complete | 3/390 catalog-only imaged
-50 Hz nearest sample   8/11 reference events | 3/390 catalog-only
-10 km station spacing  8/11 reference events | 3/390 catalog-only
+Backprojection         10/11 reference images complete | 3/390 catalog-only imaged
+50 Hz nearest sample   10/11 reference events | 3/390 catalog-only
+10 km station spacing  10/11 reference events | 3/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            112 federated inventories | 14 event requests finished
-Other event outcomes   3 imaging | 0 insufficient data | 0 execution errors
+Acquisition            115 federated inventories | 14 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Backprojection catalog execution continues during the Wenchuan beam-time sampling
-    experiment
-                       on Europe and Alaska.
-The regional Wenchuan images combine a 5 s Hann average of squared beam amplitude with a
-    10
-                       s Hann average. The experiment changes only the interval between
-    beam
-                       samples and keeps the 1 s output and 2 km grid.
-Next milestone         Measure peak time, position, background power, migration speed on
-                       common source locations and complete-event timing before
-    recommending
-                       a beam interval.
+Backprojection catalog execution continues. The Wenchuan European and Alaskan
+    beam-interval
+                       experiment is complete.
+At 0.26 s, all 54 signed second-root pulses stayed within 1 s and 49 stayed within 3 km
+    on
+                       the catalog grid. The projected whole-event saving is 17.8%. The
+                       catalog retains 0.08 s for peak locations.
+Next milestone         Continue the federated catalog at the reviewed settings. See
+                       validation/beam-interval for Wenchuan common-track speeds,
+    individual
+                       pulse shifts, background power and complete-event timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+Wenchuan was tested at seven station densities, with 399 to 25 stations in Europe and
+100 to 25 in Alaska. The 5 s and 10 s Hann windows, 2 km grid, 50 Hz traces and one-
+second images were fixed at every beam interval.
 
 Palu took 317 s with the original solver and 172 s with 50 Hz sampling and the shared
 point-source pulse on four CPUs, including the figures and movies.
@@ -112,15 +114,15 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-02 19:10:00 UTC
-AI dollars, estimated  $193.04 cumulative | cap $1000
-AI time, estimated     max/standard 5.03 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              83.0580 core-h | now 3.0 busy | peak 47.3 | cap 50
-CPU allocation         9 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 19:20:00 UTC
+AI dollars, estimated  $196.06 cumulative | cap $1000
+AI time, estimated     max/standard 5.14 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              83.3761 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         7 reserved | 50.0 available to project incl. reservations
 Local memory peak      100.88 GB | cap 500 GB
-Project disk           170.27 GB | cap 500 GB
-AI estimate through    2026-12-02 19:09:56 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Project disk           173.39 GB | cap 500 GB
+AI estimate through    2026-12-02 19:17:00 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -128,32 +130,35 @@ Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         8/11 reference images complete | 3/390 catalog-only imaged
-50 Hz nearest sample   8/11 reference events | 3/390 catalog-only
-10 km station spacing  8/11 reference events | 3/390 catalog-only
+Backprojection         10/11 reference images complete | 3/390 catalog-only imaged
+50 Hz nearest sample   10/11 reference events | 3/390 catalog-only
+10 km station spacing  10/11 reference events | 3/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            112 federated inventories | 14 event requests finished
-Other event outcomes   3 imaging | 0 insufficient data | 0 execution errors
+Acquisition            115 federated inventories | 14 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Backprojection catalog execution continues during the Wenchuan beam-time sampling
-    experiment
-                       on Europe and Alaska.
-The regional Wenchuan images combine a 5 s Hann average of squared beam amplitude with a
-    10
-                       s Hann average. The experiment changes only the interval between
-    beam
-                       samples and keeps the 1 s output and 2 km grid.
-Next milestone         Measure peak time, position, background power, migration speed on
-                       common source locations and complete-event timing before
-    recommending
-                       a beam interval.
+Backprojection catalog execution continues. The Wenchuan European and Alaskan
+    beam-interval
+                       experiment is complete.
+At 0.26 s, all 54 signed second-root pulses stayed within 1 s and 49 stayed within 3 km
+    on
+                       the catalog grid. The projected whole-event saving is 17.8%. The
+                       catalog retains 0.08 s for peak locations.
+Next milestone         Continue the federated catalog at the reviewed settings. See
+                       validation/beam-interval for Wenchuan common-track speeds,
+    individual
+                       pulse shifts, background power and complete-event timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+Wenchuan was tested at seven station densities, with 399 to 25 stations in Europe and
+100 to 25 in Alaska. The 5 s and 10 s Hann windows, 2 km grid, 50 Hz traces and one-
+second images were fixed at every beam interval.
 
 Palu took 317 s with the original solver and 172 s with 50 Hz sampling and the shared
 point-source pulse on four CPUs, including the figures and movies.
@@ -171,6 +176,11 @@ has a six-column peak file, with station lists where EarthScope published them.
 
 The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
 observed local maxima, with the same times for the point-source tests.
+
+The Wenchuan study measured 23 beam intervals on the full grid and repeated ten with a
+shifted clock. At 0.26 s all selected pulse times agreed within 1 s, but some
+locations shifted by 5–7 km. The largest increase in pre-origin peak power on either
+clock was 9.8%.
 
 The 50 Hz setting retains the 0.08 s beam interval for the 1 Hz passband and the 1 s
 map interval. Each station contributes the closest sample to its predicted P delay.
@@ -200,15 +210,15 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-02 19:10:00 UTC
-AI dollars, estimated  $193.04 cumulative | cap $1000
-AI time, estimated     max/standard 5.03 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              83.0580 core-h | now 3.0 busy | peak 47.3 | cap 50
-CPU allocation         9 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-02 19:20:00 UTC
+AI dollars, estimated  $196.06 cumulative | cap $1000
+AI time, estimated     max/standard 5.14 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              83.3761 core-h | now 1.0 busy | peak 47.3 | cap 50
+CPU allocation         7 reserved | 50.0 available to project incl. reservations
 Local memory peak      100.88 GB | cap 500 GB
-Project disk           170.27 GB | cap 500 GB
-AI estimate through    2026-12-02 19:09:56 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Project disk           173.39 GB | cap 500 GB
+AI estimate through    2026-12-02 19:17:00 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -216,32 +226,35 @@ Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         8/11 reference images complete | 3/390 catalog-only imaged
-50 Hz nearest sample   8/11 reference events | 3/390 catalog-only
-10 km station spacing  8/11 reference events | 3/390 catalog-only
+Backprojection         10/11 reference images complete | 3/390 catalog-only imaged
+50 Hz nearest sample   10/11 reference events | 3/390 catalog-only
+10 km station spacing  10/11 reference events | 3/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            112 federated inventories | 14 event requests finished
-Other event outcomes   3 imaging | 0 insufficient data | 0 execution errors
+Acquisition            115 federated inventories | 14 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Backprojection catalog execution continues during the Wenchuan beam-time sampling
-    experiment
-                       on Europe and Alaska.
-The regional Wenchuan images combine a 5 s Hann average of squared beam amplitude with a
-    10
-                       s Hann average. The experiment changes only the interval between
-    beam
-                       samples and keeps the 1 s output and 2 km grid.
-Next milestone         Measure peak time, position, background power, migration speed on
-                       common source locations and complete-event timing before
-    recommending
-                       a beam interval.
+Backprojection catalog execution continues. The Wenchuan European and Alaskan
+    beam-interval
+                       experiment is complete.
+At 0.26 s, all 54 signed second-root pulses stayed within 1 s and 49 stayed within 3 km
+    on
+                       the catalog grid. The projected whole-event saving is 17.8%. The
+                       catalog retains 0.08 s for peak locations.
+Next milestone         Continue the federated catalog at the reviewed settings. See
+                       validation/beam-interval for Wenchuan common-track speeds,
+    individual
+                       pulse shifts, background power and complete-event timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+Wenchuan was tested at seven station densities, with 399 to 25 stations in Europe and
+100 to 25 in Alaska. The 5 s and 10 s Hann windows, 2 km grid, 50 Hz traces and one-
+second images were fixed at every beam interval.
 
 Palu took 317 s with the original solver and 172 s with 50 Hz sampling and the shared
 point-source pulse on four CPUs, including the figures and movies.
@@ -259,6 +272,11 @@ has a six-column peak file, with station lists where EarthScope published them.
 
 The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
 observed local maxima, with the same times for the point-source tests.
+
+The Wenchuan study measured 23 beam intervals on the full grid and repeated ten with a
+shifted clock. At 0.26 s all selected pulse times agreed within 1 s, but some
+locations shifted by 5–7 km. The largest increase in pre-origin peak power on either
+clock was 9.8%.
 
 The 50 Hz setting retains the 0.08 s beam interval for the 1 Hz passband and the 1 s
 map interval. Each station contributes the closest sample to its predicted P delay.
@@ -285,6 +303,12 @@ separate counts.
 The one- and four-CPU runs using the same cached travel times have identical observed
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
+
+At 0.26 s, velocities on the 14 seconds shared by all seven station sets from 21 to 84
+s changed by at most 0.41% on the standard clock. The paired one-CPU timing replays
+project 1,070 s for the entire event compared with the measured 1,302 s control. No
+coarser tested interval preserved every peak within 3 km. See validation/beam-
+interval/README.md.
 
 Wenchuan has 677 European and 109 Alaskan stations after waveform quality checks. Each
 time-step comparison uses full-length 50 Hz seismograms with identical MCCC
