@@ -10,18 +10,18 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Backprojection reference validation. Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
 
-Snapshot at 2026-12-01 18:20:00 PST.
+Snapshot at 2026-12-01 18:30:00 PST.
 
 ```text
-AI cost (est.)       $64.86 used  |  $935.14 budget left of $1,000
-AI usage             last record 2026-12-01 17:21:44 PST  |  0 new responses (+$0.00) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.7 h
+AI cost (est.)       $67.17 used  |  $932.83 budget left of $1,000
+AI usage             last record 2026-12-01 18:29:49 PST  |  5 new responses (+$2.30) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.8 h
 AI time remaining    high/standard 29.0 h  |  xhigh/standard 10.0 h  (39 h total)
 Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
 Project disk         1.11 GB allocated  |  cap 500 GB
 Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$965 total
+AI cost forecast     ~$900 additional  |  ~$967 total
 Cap check            within current guidance
 ```
 

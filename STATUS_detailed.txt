@@ -1,16 +1,16 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 18:20:00 PST
+RUPTURE IMAGING   2026-12-01 18:30:00 PST
 Backprojection reference validation.
 Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
-AI cost (est.)       $64.86 used  |  $935.14 budget left of $1,000
-AI usage             last record 2026-12-01 17:21:44 PST  |  0 new responses (+$0.00) since previous report
-AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.7 h
+AI cost (est.)       $67.17 used  |  $932.83 budget left of $1,000
+AI usage             last record 2026-12-01 18:29:49 PST  |  5 new responses (+$2.30) since previous report
+AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.8 h
 AI time remaining    high/standard 29.0 h  |  xhigh/standard 10.0 h  (39 h total)
 Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
 Project disk         1.11 GB allocated  |  cap 500 GB
 Local seismic jobs   0 running
-AI cost forecast     ~$900 additional  |  ~$965 total
+AI cost forecast     ~$900 additional  |  ~$967 total
 Cap check            within current guidance
 
 2. Medium-level status
@@ -55,10 +55,10 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 18:30:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 18:40:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 18:20:00 PST
+Snapshot: 2026-12-01 18:30:00 PST
 Operator notes last revised: 2026-12-02T00:46+00:00
 
 Products present at this snapshot
