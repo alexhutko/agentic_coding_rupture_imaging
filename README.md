@@ -37,6 +37,8 @@ Event folders use the UTC origin date, magnitude to one decimal place, locality 
 
 Open `figures/stations.png` and `figures/waveforms.png` inside a method result to see the receivers and observations behind that image. The adjacent `stations.csv` lists each receiver, coordinates, epicentral distance and role. For an example, see the [Palu station map](guides/figures/backprojection-palu-stations.png) and [Palu waveforms](guides/figures/backprojection-palu-waveforms.png).
 
+The investigator’s review of the Tohoku and Palu backprojections records the problems found in the data selection, figures, code and scientific interpretation, with the evidence required to resolve them. [Project iteration](Project_iteration.md) · [PDF](pdf/Project_iteration.pdf)
+
 ## Method guides
 
 | Method | What to look for | Print |

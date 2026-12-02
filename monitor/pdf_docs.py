@@ -11,7 +11,7 @@ from limits import HERE, REPO
 WEB = "https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/main/"
 LIVE = ("STATUS.txt", "STATUS_detailed.txt", "README_prompt", "README.md")
 GUIDES = ("backprojection", "music", "compressive-sensing", "multi-cmt")
-STATIC = ("AGENTS.md", "DECISIONS.md", "TILLICUM.md", "USAGE_CAP.txt", "metaprompt.md",
+STATIC = ("AGENTS.md", "DECISIONS.md", "Project_iteration.md", "TILLICUM.md", "USAGE_CAP.txt", "metaprompt.md",
           "guides/comparisons.md", *(f"guides/{name}.md" for name in GUIDES))
 CSS = """
 @page { size: Letter; margin: 0.68in 0.72in 0.65in;
@@ -83,6 +83,13 @@ def render(name, source):
         return {"string": path.read_bytes(), "mime_type": "image/png"}
 
     styles = CSS
+    if name == "Project_iteration.md":
+        styles += """
+table { table-layout: fixed }
+th:first-child { width: 26% }
+li { break-inside: avoid }
+h3:nth-of-type(2), h3:nth-of-type(3) { break-before: page }
+"""
     if name == "DECISIONS.md":
         styles += """
 table { table-layout: fixed; overflow-wrap: normal }
