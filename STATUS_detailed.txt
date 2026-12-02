@@ -1,24 +1,29 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 05:21:15 UTC
-AI dollars, estimated  $100.80 cumulative | cap $1000
-AI time, estimated     max/standard 0.62 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              5.1874 core-h | peak 12.5 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 05:40:41 UTC
+AI dollars, estimated  $105.93 cumulative | cap $1000
+AI time, estimated     max/standard 0.94 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              5.9695 core-h | peak 47.3 busy CPUs | cap 80
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           1.47 GB | cap 500 GB
-AI estimate through    2026-12-02 05:21:14 UTC | unpriced or missing 0
-Active reference jobs  0 | within limits | reasoning floor xhigh; validation and iteration max
+Project disk           4.34 GB | cap 500 GB
+AI estimate through    2026-12-02 05:40:40 UTC | unpriced or missing 0
+Active reference jobs  1 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Developing and validating backprojection | catalog production on hold
 Catalog                401 events = 9 development + 392 production | post-restart production 0/392
 Reason for hold        Source tracking, spatial resolution and array dependence are unqualified. Other methods await backprojection validation.
 Questions for operator  None pending | Current_sticking_points.md
-Reference events        Maule, Tohoku and Wenchuan for source migration; Palu for archive reproduction.
-All 181 native square-root frames match. Both calibrated estimators recover the injection at 0 s. The historical and current earthquake images agree on two bursts and differ on the intervening path.
-Next milestone         Measure fine-grid sampling, moving-source recovery and actual parallel scan time on the reference earthquakes.
-Forecast               Existing upstream Palu scan: 522 s on one or four allocated CPUs. Parallel rewrite timings are being measured.
+Reference testing       All nine have observed images. Comparing arrays, reference products, source-grid spacing and station counts.
+The independent Wenchuan EU scan took 15.65 s on one CPU and 3.82 s on four. Its European and North American arrays recover northeastward migration.
+Next milestone         Finish the array and station-count comparisons, review the printed figures and decoded movies, and publish the reference series.
+Forecast               Measured scan-only timings are available. Whole-catalog costs depend on acquisition, array count and output rendering.
 
 2. Project progress
+
+The rewrite now backprojects observations from all nine development earthquakes.
+Maule, Wenchuan and Tohoku are the main tests of source motion. Palu is retained for
+an identical-input comparison with the public EarthScope program. None of the 392
+production events has been run.
 
 The present work is development and validation. The catalog is paused because
 reproducing the Palu peak table did not show that an array can locate a source as it
@@ -51,6 +56,11 @@ next scientific decision is whether the observed features survive an independent
 and station selection performed after waveform QC.
 
 3. Detailed status and measurements
+
+The Palu and Wenchuan one- and four-CPU scans produced byte-identical power fields. In
+the Wenchuan European array, moving from a 2 km grid to 1 km switched the strongest
+position at 51 s by 196.7 km. The alternate maximum has 99.26% of the power at the
+preferred point. Both are plausible on this measurement.
 
 The native source loop runs serially. Its one- and four-CPU comparison used nearly
 identical CPU seconds. On the factor-one Palu grid the spacing was 0.1 degree. A
@@ -98,6 +108,14 @@ measured memory and disk where available. The headline dollars and AI hours cove
 entire project, including the withdrawn work.
 
 4. Very detailed status, decisions and assumptions
+
+Current measured state. Source positions are evaluated on a 2 km horizontal grid for
+the three primary earthquakes at 0.25 s internal steps, with output every 0.5 s. Two
+separate off-grid synthetic pulses and nested grids test sampling and resolving power.
+Regional Wenchuan arrays image northeast motion, but choose different strongest times.
+The Tohoku regional maxima do not reproduce the published archive timings. Separate
+changes to temporal smoothing and station alignment have already been run to isolate
+these differences.
 
 Current turn. The active turn was verified at max before scientific work. The
 immediate task is a documented delay-and-sum calculation, real parallel work over
