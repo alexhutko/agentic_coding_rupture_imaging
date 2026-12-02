@@ -26,9 +26,27 @@ At an epicentral distance of 90°, iasp91 gives 4.639 s/degree for direct P at 1
 
 For Kaikōura, 13 vertical seismograms in the supplied archive had native sampling rates of at least 50 Hz and sufficient P coverage. Nine pairs within 15° of each other had peak correlation ≥0.65 in the 0.25–1 Hz band. Each pair was measured at 25, 40 and 50 Hz after antialias filtering, using a three-point parabolic fit to the correlation maximum. The median and largest absolute lag changes from 50 to 25 Hz were 0.000125 and 0.000198 s. At 40 Hz they were 0.000013 and 0.000024 s. The sample-rate comparison uses the same observations and passband at all three rates. Timing errors from picking different arrivals can be orders of magnitude larger. [Per-pair measurements](../validation/sampling/station-pair-lags.tsv)
 
+## Source grid
+
+All arrays for an earthquake use the same horizontal source grid at the catalog depth. Grid points are 2 km apart north–south (0.01799° latitude). The longitude interval is 0.01799° divided by the cosine of the epicentral latitude, giving 2 km east–west at that latitude. The spacing in degrees stays constant across the grid, so the east–west spacing in km varies with latitude. The point-source array response gives the spatial resolution. For example, its half-power footprint for the Mandalay European array at 70°–90° was about 109 × 77 km. [Grid coordinates](../codes/bp_stack.py#L135-L165) · [Mandalay point-source result](../validation/station-spacing/README.md)
+
+The default search extends equally north, south, east and west of the epicenter. Magnitude sets the half-width by linear interpolation between the values below. Magnitudes below 6.5 and above 9.2 use the respective end values. Each boundary rounds outward to the next 2 km grid point when necessary. The width in the last column is the distance from one edge to the other, measured through the epicenter. [Magnitude scaling](../codes/bp_params.py#L162-L192)
+
+| Magnitude | Nominal half-width (km) | Full width on the grid (km) |
+|---:|---:|---:|
+| 6.5 | 75 | 152 |
+| 7.0 | 105 | 212 |
+| 7.5 | 175 | 352 |
+| 7.9 | 315 | 632 |
+| 8.3 | 375 | 752 |
+| 8.8 | 525 | 1,052 |
+| 9.2 | 675 | 1,352 |
+
+The stored M7.5 Palu grid spans 352 × 352 km (177 × 177 points). The M9.1 Tohoku grid spans 1,276 × 1,276 km (639 × 639 points). The M9.1 Sumatra–Andaman grid accommodates the long northward rupture. It extends 480 km west, 280 km east, 240 km south and 1,320 km north of the epicenter, for a total of 760 × 1,560 km (381 × 781 points). [Sumatra–Andaman bounds](../codes/bp_params.py#L249-L265)
+
 ## Image sampling and beam power
 
-The horizontal grid has a target interval of 2 km at the epicenter. The search area grows with magnitude. The linear beam is the weighted sum of the shifted, peak-normalized seismograms. The signed Nth-root beam gives progressively less weight to signals that differ in polarity across the array. Squaring and averaging each beam in time gives beam power. For the array response, each station receives the same bandpassed triangular P pulse at its predicted hypocentral P arrival. Its weight is exactly the weight used in the observed beam. At a trial source, stations with the same rounded delay contribute the same shifted pulse. Their weights can therefore be summed. The earthquake and the point-source calculation use the same time windows. Each output image is one second apart. The 2004 Sumatra–Andaman search extends 1,320 km north of its epicenter. The Tohoku record extends to 240 s after origin to include the late radiation. The array response supplies an empirical measure of its resolution.
+The linear beam is the weighted sum of the shifted, peak-normalized seismograms. The signed Nth-root beam gives progressively less weight to signals that differ in polarity across the array. Squaring and averaging each beam in time gives beam power. For the array response, each station receives the same bandpassed triangular P pulse at its predicted hypocentral P arrival. Its weight is exactly the weight used in the observed beam. At a trial source, stations with the same rounded delay contribute the same shifted pulse. Their weights can therefore be summed. The earthquake and the point-source calculation use the same time windows. Each output image is one second apart. The Tohoku record extends to 240 s after origin to include the late radiation.
 
 ## Runtime and inspection
 
