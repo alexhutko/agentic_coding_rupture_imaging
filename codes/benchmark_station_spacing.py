@@ -75,7 +75,7 @@ def measure(directory, array, spacing, output):
     opt = (
         par["t_start"],
         par["t_end"],
-        par["dt_beam"],
+        info.get("dt_beam", par["dt_beam"]),
         1.0,
         par["nroot"],
         info["t_win"],

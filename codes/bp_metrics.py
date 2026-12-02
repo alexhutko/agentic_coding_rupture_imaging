@@ -923,7 +923,7 @@ def write_summary(filename, ev, par, run, results):
         % par["t_rup"]
     )
     add(
-        "  grid: half-width %.2f deg, step %.3f deg of latitude; BP time %.0f to %.0f s; beam step %.2f s"
+        "  grid: half-width %.2f deg, step %.3f deg of latitude; BP time %.0f to %.0f s; regional beam step %g s"
         % (
             par["grid_hw"],
             par["grid_step"],
@@ -1052,7 +1052,8 @@ def write_summary(filename, ev, par, run, results):
                 res["n_flipped"],
             )
         )
-        add("  beam power window %.1f s" % res["t_win"])
+        add("  beam interval %g s, beam power window %.1f s, frame averaging %g s"
+            % (res.get("dt_beam", par["dt_beam"]), res["t_win"], par["t_avg"]))
         if res["norm_win_auto"]:
             add(
                 "  normalization window P-5 to P+%.1f s: first large peak of the P-wave stack at P+%.1f s; "

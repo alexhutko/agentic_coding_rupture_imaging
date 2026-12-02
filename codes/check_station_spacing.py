@@ -125,6 +125,7 @@ def compare(directory, label, destination, spacings, divisions):
     state = json.loads((directory / "render-state.json").read_text())
     ev, par = state["ev"], state["par"]
     (info,) = [a for a in state["arrays"] if not a.get("dropped")]
+    par["dt_beam"] = info.get("dt_beam", par["dt_beam"])
     array, win = info["name"], info["t_win"]
     if info["density_radius_km"] != 0 or par["sampling"] != "nearest":
         raise ValueError("Use a nearest-sample control with spacing disabled")

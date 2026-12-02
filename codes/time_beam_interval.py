@@ -156,14 +156,15 @@ if __name__ == "__main__":
     args = p.parse_args()
     event = args.event
     s = json.loads((event / "render-state.json").read_text())
+    receipt_path = event / "original-run.tsv"
+    if not receipt_path.exists():
+        receipt_path = event.parent / "progress" / (s["ev"]["id"] + ".tsv")
     receipt = dict(
         line.split("\t", 1)
-        for line in (event.parent / "progress" / (s["ev"]["id"] + ".tsv"))
-        .read_text()
-        .splitlines()[1:]
+        for line in receipt_path.read_text().splitlines()[1:]
     )
-    if int(receipt["cpus"]) != 1 or s["par"]["sampling"] != "nearest":
-        raise ValueError("Use the one-CPU nearest-sample catalog event")
+    if int(receipt["cpus"]) != 1 or s["par"]["sampling"] != "nearest" or s["par"]["dt_beam"] != 0.08:
+        raise ValueError("Use the one-CPU nearest-sample event with the 0.08 s control beam interval")
     arrays = [
         a["name"]
         for a in s["arrays"]

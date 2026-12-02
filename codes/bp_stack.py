@@ -410,8 +410,8 @@ def add_station_times(linear, signed, trace, root_trace, offset, weight, step):
     """Add one station to successive times at one trial source.
 
     The fractional delay is fixed for this station and source. Here step is
-    the number of trace samples per beam sample. The normal 25 Hz record and
-    0.08 s beam interval give step = 2. Trim the work to times for which the
+    the number of trace samples per beam sample. A 50 Hz record and
+    0.26 s beam interval give step = 13. Trim the work to times for which the
     two neighboring trace samples exist. Interpolate between them to obtain one
     amplitude per station and beam time. Beginning each view at its first valid
     sample allows the compiler to update adjacent beam times together.
@@ -473,8 +473,8 @@ def nearest_beams(traces, roots, offsets, weights, step, n_time):
     """Sum one observed amplitude per station at each trial location and beam time.
 
     Round the MCCC-corrected arrival time to the closest trace sample. Exact
-    half-sample ties take the later sample. At 50 Hz, successive 0.08 s beam
-    times read every fourth sample. Each set of fourth samples lies together
+    half-sample ties take the later sample. At 50 Hz, successive 0.26 s
+    regional beams read every thirteenth sample. Those samples are contiguous
     in memory. Different trial source locations run on separate CPU threads.
     """
     linear = np.zeros((len(offsets), n_time), np.float32)
@@ -604,9 +604,8 @@ def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg, *, beam_interval
         p_avg = p
     n_out = int(round((t_end - t_start) / dt_out)) + 1
     tau_out = t_start + dt_out * np.arange(n_out)
-    # A 1 s output interval spans 12.5 of the 0.08 s beam samples. Interpolate the smooth
-    # power to the labelled source time so the result is independent of
-    # whether the calculation began at -30 s or at 0 s.
+    # A labelled output second can fall between beam times. Interpolate the
+    # smoothed power so every array reports at the same origin-relative times.
     sample = (tau_out - tau[0]) / dt_beam
     left = np.clip(np.floor(sample).astype(int), 0, len(tau) - 1)
     right = np.minimum(left + 1, len(tau) - 1)

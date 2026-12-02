@@ -105,7 +105,8 @@ def compare(
     cache = Path(__file__).resolve().parents[2] / "data" / "backprojection" / ev["id"]
     tt = bp.tt_table(ev["depth"], par["ttmodel"], cache)
     weights = bp.station_weights(st_lat, st_lon, bp_params.WEIGHT_DIST_KM)
-    win, avg, dt_beam = info["t_win"], par["t_avg"], par["dt_beam"]
+    win, avg = info["t_win"], par["t_avg"]
+    dt_beam = info.get("dt_beam", par["dt_beam"])
     # Keep the original phase of the beam time axis and all samples in both
     # centered Hann windows. The one-second power interpolation is common to both scans.
     full_tau = bp.beam_axis(par["t_start"], par["t_end"], dt_beam, win, avg)

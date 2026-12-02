@@ -146,6 +146,8 @@ def read_command_line():
     )
     p.add_argument("-samplerate", type=float, default=50.,
                    help="waveform sampling rate in Hz (default 50)")
+    p.add_argument("-beamfraction", type=float, default=bp_params.BEAM_PERIOD_FRACTION,
+                   help="beam interval as a fraction of the shortest period in each array's band (default %(default)g)")
     p.add_argument("-delay", choices=("nearest", "interpolated"), default="nearest",
                    help="read the closest sample or interpolate between adjacent samples")
     p.add_argument(
@@ -347,6 +349,7 @@ def process_array(job):
     idx = job["idx"]
     fmin, fmax = job["fmin"], job["fmax"]
     is_global = job["kind"] == "global"
+    dt_beam = par.get("dt_beam_global", par["dt_beam"]) if is_global else par["dt_beam"]
     # The mixed Antarctic/South American Kaikōura paths need a longer
     # period first pass. Keep this reference-specific setting explicit.
     antarctic = (
@@ -370,6 +373,7 @@ def process_array(job):
         "az_center": job["az_center"],
         "fmin": fmin,
         "fmax": fmax,
+        "dt_beam": dt_beam,
         "nroot": par["nroot"],
         "dropped": False,
         "n_assigned": len(idx),
@@ -637,7 +641,7 @@ def process_array(job):
         weight,
         par["t_start"],
         par["t_end"],
-        par["dt_beam"],
+        dt_beam,
         bp_params.DT_OUT,
         par["nroot"],
         t_win,
@@ -666,7 +670,7 @@ def process_array(job):
         weight,
         par["t_start"],
         par["t_end"],
-        par["dt_beam"],
+        dt_beam,
         bp_params.DT_OUT,
         par["nroot"],
         t_win,
@@ -902,15 +906,13 @@ def main():
         raise ValueError(
             "Passbands above 1 Hz require a narrow array (half-width ≤15 degrees, high corner ≤2 Hz)"
         )
-    # Set the source-time sampling from the passband independently of the
-    # waveform sampling rate so that changing the rate keeps comparable maps.
-    par["dt_beam"] = 2.0 / (25 * max(1.0, args.fmax))
-    if not np.isfinite(args.samplerate) or args.samplerate < 25 * max(1., args.fmax):
+    high_corner = args.fmax if args.nolf or args.fast else max(args.fmax, args.lfmax)
+    if not np.isfinite(args.samplerate) or args.samplerate < 25 * max(1., high_corner):
         raise ValueError("Use at least 25 waveform samples per shortest period")
-    # For intermediate high corners choose the nearest whole number of trace
-    # samples. The standard 1 and 2 Hz bands retain their original beam times.
-    samples_per_beam = round(par["dt_beam"] * args.samplerate)
-    par["dt_beam"] = samples_per_beam / args.samplerate
+    par["beam_period_fraction"] = args.beamfraction
+    par["dt_beam"] = bp_params.beam_interval(args.fmax, args.samplerate, args.beamfraction)
+    if not (args.nolf or args.fast):
+        par["dt_beam_global"] = bp_params.beam_interval(args.lfmax, args.samplerate, args.beamfraction)
     bp_params.SAMPLE_RATE = par["sample_rate"] = args.samplerate
     par["sampling"] = args.delay
     par["peak_fraction"] = args.peakfraction

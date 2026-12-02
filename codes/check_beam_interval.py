@@ -233,7 +233,7 @@ def verify_control(inputs, production, results, region):
                 w,
                 p["t_start"],
                 p["t_end"],
-                p["dt_beam"],
+                info.get("dt_beam", p["dt_beam"]),
                 1.0,
                 p["nroot"],
                 info["t_win"],

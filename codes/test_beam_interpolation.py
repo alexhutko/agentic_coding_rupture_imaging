@@ -2,12 +2,33 @@
 
 import unittest
 
+import bp_params
 import bp_stack as bp
 import numpy as np
 from check_fractional_delays import lookup_traces, nearest_beams
 
 
 class BeamInterpolationTests(unittest.TestCase):
+    def test_beam_sampling_follows_each_high_corner(self):
+        for fmax, rate, expected in ((1.0, 50, 0.26), (0.25, 50, 1.04),
+                                     (2.0, 50, 0.12), (2.0, 100, 0.13)):
+            with self.subTest(fmax=fmax, rate=rate):
+                step = bp_params.beam_interval(fmax, rate)
+                self.assertEqual(step, expected)
+                self.assertAlmostEqual(step * rate, round(step * rate))
+        self.assertEqual(bp_params.beam_interval(0.25, 50, fraction=0.02), 0.08)
+
+    def test_one_second_maps_when_gsn_beam_step_exceeds_a_second(self):
+        step = bp_params.beam_interval(0.25, 50)
+        win = bp_params.power_window(0.05, 0.25)
+        times = bp.beam_axis(-30, 150, step, win, 10)
+        # A constant beam stays at unit power, including both ends of the event.
+        beam = np.ones((1, len(times)), dtype=np.float32)
+        out, averaged, power = bp.beam_power(beam, times, -30, 150, 1, win, 10)
+        np.testing.assert_array_equal(out, np.arange(-30, 151))
+        for field in (averaged, power):
+            np.testing.assert_allclose(field, 1.0, atol=1e-6)
+
     def test_fraction_and_final_sample_at_multiple_beam_intervals(self):
         data = np.array([[2, -4, 8, -1, 4, 10, 0, -3, 7]], dtype=np.float32)
         # Put the first beam time before, inside or beyond the record.

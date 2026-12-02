@@ -280,6 +280,11 @@ def image(job):
                             "trace_delay_method": params.get("sampling", "interpolated")}
                 if "station_min_spacing_km" in params:
                     settings["station_min_spacing_km"] = params["station_min_spacing_km"]
+                if "beam_period_fraction" in params:
+                    settings["beam_period_fraction"] = params["beam_period_fraction"]
+                    settings["regional_beam_interval_s"] = params["dt_beam"]
+                    if "dt_beam_global" in params:
+                        settings["global_beam_interval_s"] = params["dt_beam_global"]
             status(
                 report,
                 event=case,

@@ -88,7 +88,7 @@ def main():
     opt = (
         par["t_start"],
         par["t_end"],
-        par["dt_beam"],
+        info.get("dt_beam", par["dt_beam"]),
         bp_params.DT_OUT,
         par["nroot"],
         info["t_win"],

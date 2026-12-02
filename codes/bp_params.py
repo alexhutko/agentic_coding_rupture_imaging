@@ -18,6 +18,7 @@ BAND_BROAD = (0.02, 2.0)  # only for showing waveforms in figure 1
 FILTER_POLES = 4  # Butterworth, run forward and backward (zero phase)
 
 SAMPLE_RATE = 50.0  # waveform samples per second in a standard catalog run
+BEAM_PERIOD_FRACTION = 0.26  # beam interval as a fraction of the shortest period
 
 # Signal-to-noise windows, seconds relative to predicted P.  EarthScope values.
 SNR_SIGNAL_WIN = (-5.0, 35.0)
@@ -159,6 +160,22 @@ def power_window(fmin, fmax):
     return 2.5 / math.sqrt(fmin * fmax)
 
 
+def beam_interval(fmax, sample_rate, fraction=BEAM_PERIOD_FRACTION):
+    """Return the beam interval (s) for this array's high-frequency corner (Hz).
+
+    Successive stacks read an integer number of waveform samples apart.
+    Use the largest such interval at or below fraction / fmax. At 50 Hz
+    this gives 0.26 s for a 1 Hz corner and 1.04 s for a 0.25 Hz corner.
+    """
+    if not all(math.isfinite(v) and v > 0 for v in (fmax, sample_rate, fraction)):
+        raise ValueError("High corner, waveform sample rate and beam fraction must be positive and finite")
+    samples = fraction * sample_rate / fmax
+    stride = math.floor(math.nextafter(samples, math.inf))
+    if stride < 1:
+        raise ValueError("The requested beam interval is shorter than one waveform sample")
+    return stride / sample_rate
+
+
 def scale_by_magnitude(mag, depth, fast=False):
     """
     Return a dictionary with every processing value that depends on
@@ -205,8 +222,8 @@ def scale_by_magnitude(mag, depth, fast=False):
     else:
         par["t_end"] = 60.0
 
-    # Compute both beams at 12.5 Hz with fractionally shifted 25 Hz traces.
-    par["dt_beam"] = 0.08
+    # Regional default. Each array records its own interval from its passband.
+    par["dt_beam"] = beam_interval(BAND_HIGH[1], SAMPLE_RATE)
 
     # --- Frame averaging length (s) (EarthScope ladder; Koper used 20 s).
     #     Averaging damps the artifact that makes energy drift ("swim")

@@ -2,13 +2,17 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 2, 2026 UTC · beam sampling and time averaging
+
+The investigator selected 0.26 s for the 1 Hz regional high corner and requested that the interval scale with the high corner of each array’s filter. This gives 1.04 s for the 0.25 Hz global high corner. Wenchuan’s strongest global signed second-root peak retained its time and position on the 49-station array. A weaker pulse moved one second and 4.0 km. For each array the event summary records the interval between beams, the window used to estimate power, and the subsequent smoothing window. Maps are written every second. [Measurements and peak tables](validation/beam-interval/README.md)
+
 ## December 2, 2026 UTC · interstation spacing and waveform sampling
 
 The investigator requested a direct test of station spacing after SNR and MCCC checks. The 30°–50° Elbistan and 70°–90° Illapel controls each had two isolated observed P-wave sources. An additional 70°–90° Mandalay test showed why the single largest spacing that happened to pass could be misleading. At 100 km all six peak positions passed. Three intermediate spacings moved one Mandalay peak by 4.7 km on the 0.5 km refinement. Ten kilometers was the largest spacing that passed at every finer setting, including repeat measurements at 0.25 km. The resulting whole-event savings project to about 1% for the already-thinned Wenchuan and Mandalay European arrays. [Station geometry, peak locations and timings](validation/station-spacing/README.md)
 
 The investigator asked where the source positions stabilized as stations were added. Comparing 20 km directly with 10 km spacing, Mandalay gained 126 stations and its weaker 18 s source moved 5.27 km. It moved another 4.07 km from 10 to 5 km. From 5 km through the unthinned control, each successive change was within 3 km for all six pulses. [Direct peak comparisons and station counts](validation/station-spacing/README.md#comparison-between-successive-station-spacings)
 
-The investigator also distinguished preprocessing from the beam calculation. Each record is resampled once in preprocessing. At either 50 or 100 Hz the observed regional beam reads one sample per station every 0.08 s. With 168 Palu stations, fixed MCCC corrections and identical grid and source times, four repeats gave median scan times of 2.35 and 2.98 s. Nearly all the difference arose while summing stations. [Matched timings](validation/timing/README.md)
+The investigator also distinguished preprocessing from the beam calculation. Each record is resampled once in preprocessing. In that paired test, the observed regional beam read one sample per station every 0.08 s at both 50 and 100 Hz. With 168 Palu stations, fixed MCCC corrections and identical grid and source times, four repeats gave median scan times of 2.35 and 2.98 s. Nearly all the difference arose while summing stations. [Matched timings](validation/timing/README.md)
 
 ## December 2, 2026 UTC · sampling, array response and elapsed time
 
