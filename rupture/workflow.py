@@ -74,7 +74,7 @@ def load_array(event,region=None,local=None):
         selection_file=event_dir(data_root()/"prepared",event)/"selected.json"
         if selection_file.exists():
             selection=json.loads(selection_file.read_text())
-            if selection.get("qc_version")==2:
+            if selection.get("qc_version")==3:
                 try:return load_array(event,selection["selected"])
                 except (ArrayQualityError,MissingStage,RetryLater,RuntimeError):pass
         trials=[];best=None
@@ -91,7 +91,7 @@ def load_array(event,region=None,local=None):
             # Keep every available site in the selected array; this is no upper bound.
             if sites>=50:break
         if best is not None:
-            if not offline():save_json(selection_file,dict(selected=best[2],trials=trials,qc_version=2))
+            if not offline():save_json(selection_file,dict(selected=best[2],trials=trials,qc_version=3))
             return best
         message="No eligible prepared array for "+event["id"]+". "+str(trials)
         if offline():raise MissingStage(message)
@@ -112,23 +112,23 @@ def load_array(event,region=None,local=None):
         # An offline clone may still run an older prepared cache, marked in its summary.
         fresh=False
         if file.is_file():
-            with np.load(file) as saved:fresh="qc_version" in saved and int(saved["qc_version"])>=2
+            with np.load(file) as saved:fresh="qc_version" in saved and int(saved["qc_version"])>=3
         if not fresh:
             if local:
                 vals=local_records(local)
             elif fixture:
                 vals=sac_records(example_dir(event["reference"]))
             else:
-                store=event_dir(data_root()/"fdsn",event)/name
+                store=event_dir(data_root()/"fdsn",event)/name/"vertical-30-90"
                 if not (store/"manifest.json").is_file() or not json.loads((store/"manifest.json").read_text()).get("files"):
                     store=stage(event,name)
-                vals=records(store)
+                vals=records(store,low_frequency=(name=="GSN"))
             try:
-                data,audit=prepare(event,vals)
+                data,audit=prepare(event,vals,imaging_band=(.05,.25),alignment_band=(.05,.25)) if name=="GSN" else prepare(event,vals)
             except ArrayQualityError as exc:
                 save_json(cache/"qc.json",exc.audit)
                 raise
-            data["qc_version"]=2
+            data["qc_version"]=3
             save_json(cache/"qc.json",audit)
             with tempfile.NamedTemporaryFile(dir=cache,delete=False) as tmp:
                 np.savez_compressed(tmp,**data);tmp.flush();os.replace(tmp.name,file)
@@ -145,7 +145,10 @@ def parser(method):
         p.add_argument("--max-subevents",type=int,choices=range(1,6),default=3)
         p.add_argument("--cmt-depth",type=int,help="trial centroid depth in km")
         p.add_argument("--full-tensor",action="store_true",help="allow an isotropic component")
-    p.add_argument("--array",help="virtual array: NA, EU, AU, JP, AK, SA or AF")
+    if method == "bp":
+        p.add_argument("--keep-dense-clusters", action="store_true",
+                       help="Retain all eligible stations for a full-array BP control")
+    p.add_argument("--array",help="regional array, GSN, or a 30-degree azimuthal swath AZ000, AZ030, ..., AZ330")
     p.add_argument("--local-data",type=Path,help="local SAC or miniSEED + StationXML directory for short periods, or an observed.npz file for CMT")
     p.add_argument("--cpus",type=int,default=1);p.add_argument("--stations",type=int)
     p.add_argument("--spacing",type=float,help="source grid spacing in km")
@@ -181,7 +184,10 @@ def run(method,args):
             work=Path(tmp)
             tic=monotonic()
             if method=="bp":
-                result=bp(event,data,cpus=args.cpus,stations=args.stations,root=args.root,spacing=args.spacing)
+                # The median spacing of a worldwide array is an inappropriate
+                # scale for a local patch. Keep the entire QC-passed GSN control.
+                result=bp(event,data,cpus=args.cpus,stations=args.stations,root=args.root,spacing=args.spacing,
+                          thin_clusters=(region != "GSN" and not args.keep_dense_clusters))
             else:
                 from .spectral import spectral_image
                 result=spectral_image(method,event,data,cpus=args.cpus,stations=args.stations,spacing=args.spacing,
@@ -215,11 +221,21 @@ def run(method,args):
                            acquisition_qc_s=round(acquisition_s,3),compute_s=round(calc,3),
                            render_s=round(monotonic()-tic,3),elapsed_s=round(monotonic()-started,3),
                            cpus_requested=args.cpus,process_peak_rss_mib=round(usage.ru_maxrss/1024,1),
-                           process_cpu_s=round(usage.ru_utime+usage.ru_stime,3),band_hz=[.5,1.5],
+                           process_cpu_s=round(usage.ru_utime+usage.ru_stime,3),band_hz=list(data.get("imaging_band", (.5,1.5))),
                            sites_qc=len(data["ids"]),qc_version=int(data.get("qc_version",1)),qc_counts=dict(Counter(x["reason"] for x in json.loads((cache/"qc.json").read_text()))),
                            fitted_magnitude=None,catalog_magnitude=event["mag"],
                            array_bytes=sum(p.stat().st_size for p in cache.iterdir() if p.is_file()))
-            summary["data_figures"]=DATA_FIGURES
+            summary["data_figures"]=list(DATA_FIGURES)
+            if method == "bp":
+                owners = result["cluster_owner"]
+                summary["out_of_aperture"] = int((owners < 0).sum())
+                summary["dense_patch_omissions"] = int(((owners >= 0) & (owners != np.arange(len(owners)))).sum())
+                summary["dense_patch_radius_km"] = round(float(result["cluster_radius_km"]), 2)
+                summary["data_figures"].append("figures/station_selection.csv")
+                with np.load(work/"array_response_detail.npz") as detail:
+                    from .diagnostics import footprint
+                    summary["arf_detail"] = footprint(detail["relative_power"], detail["east_north_km"])
+
             summary["retained_product_bytes"]=product_bytes(work)
             save_json(work/"summary.json",summary)
             (work/"summary.txt").write_text(name+"\n"+"\n".join(f"{k} = {v}" for k,v in summary.items())+"\n")

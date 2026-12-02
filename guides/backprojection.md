@@ -2,6 +2,8 @@
 
 **Question:** Where and when did the rupture radiate coherent short-period P waves toward an array? Start with the IRIS/EarthScope backprojection workflow. For each trial source position, shift the traces by the predicted relative travel times, align the initial arrivals and stack. A moving maximum describes coherent radiation in that passband. Express its location in km and source time in seconds. Relative beam power is a proxy for the radiated signal in the chosen band. [EarthScope implementation](https://github.com/iris-edu/backprojection) · [Koper et al., Maule](https://doi.org/10.1029/2011JB008576) · [Yin & Denolle, interpretation](https://doi.org/10.1093/gji/ggz048)
 
+The current reference audit gives the before/after Sumatra receiver maps, the measured scan times, and time-matched comparisons with the EarthScope Palu and Tohoku products. The Tohoku absolute peak location remains unresolved. [Reference audit](backprojection-audit.md) · [Print copy](../pdf/guides/backprojection-audit.pdf)
+
 ## Inspect and select the array
 
 1. Identify distinct physical sites. Multiple channels, locations or file segments at one site do not add aperture. Check response epoch, clipping, gaps, orientation and phase identity. Start with a physically coherent virtual array and frequency band.
@@ -11,7 +13,7 @@
 
 ## Station search for the next reference run
 
-The published local Palu and Tohoku examples used fixed station lists supplied with the source data. The worldwide swath search and the local GSN trial are outstanding.
+The published local Palu and Tohoku examples used fixed station lists supplied with the source data. The first Tohoku worldwide BHZ/HHZ inventory and observed GSN trial are recorded in the reference audit. Independent regional waveform comparisons and polarity review remain open.
 
 Search all azimuths within 30°–90° of the epicenter for both BHZ and HHZ. Tie every channel to its station epoch. Where both channels are available, compare coverage, noise and onset coherence, then count the physical station once. Form groups by azimuth from source to receiver. Stations on opposite sides of north can be neighbors. An isolated country boundary or a coastline has no bearing on whether a station's P waveform aligns with its neighbors. Evaluate the available swaths separately, including Alaska and western North America where the distance and coherence permit.
 
@@ -45,7 +47,7 @@ Check transfer to Japan on the 2021 Mw8.2 Chignik, Alaska, earthquake as a held-
 
 ![Palu short-period radiation peaks and point-source response](figures/backprojection-palu.png)
 
-The 2018 Palu example used 61 independent Australian sites after noise, timing and duplicate-site checks. The strongest energy moves predominantly south. The point-source half-power footprint at origin time spans about 25 km east–west and 35 km north–south on a 5 km grid. On four CPUs, reading the archived SACs and QC took 3.0 s, computing two stacks and their point-source responses took 1.9 s, and rendering figures and both movies took 6.4 s. The run took 11.4 s including output. The Python worker peaked at 301 MiB RSS; the products occupied about 1.7 MiB. The public SAC archive was already local. These measurements describe this short reference case.
+The 2018 Palu example used 61 independent Australian sites after noise, timing and duplicate-site checks. The strong beam-power peaks move predominantly south. The point-source half-power footprint at origin time spans about 25 km east–west and 35 km north–south on a 5 km grid. On four CPUs, reading the archived SACs and QC took 3.0 s, computing two stacks and their point-source responses took 1.9 s, and rendering figures and both movies took 6.4 s. The run took 11.4 s including output. The Python worker peaked at 301 MiB RSS; the products occupied about 1.7 MiB. The public SAC archive was already local. These measurements describe this short reference case.
 
 For the Tohoku North American array, coverage-first subsets of 25, 50 and 100 sites displaced bright-frame locations by 594, 36 and 0 km respectively at the 90th percentile relative to all 105 QC-passed sites. The grid spacing was 36 km. All retained the strongest burst time. A single nested subset can exaggerate a competing lobe. The Japan-specific test below examines how this uncertainty affects an operational decision. Full-array timing in these initial sweeps includes per-process travel-table startup. [Tohoku four-core sweep](../validation/2011_03_11_M9.1_Tohoku_official20110311054624120_30-4cpu.csv) · [Palu four-core sweep](../validation/2018_09_28_M7.5_Palu_us1000h3p4-4cpu.csv)
 

@@ -12,7 +12,7 @@ WEB = "https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/main/"
 LIVE = ("STATUS.txt", "STATUS_detailed.txt", "README_prompt", "README.md")
 GUIDES = ("backprojection", "music", "compressive-sensing", "multi-cmt")
 STATIC = ("AGENTS.md", "DECISIONS.md", "Project_iteration.md", "TILLICUM.md", "USAGE_CAP.txt", "metaprompt.md",
-          "guides/comparisons.md", *(f"guides/{name}.md" for name in GUIDES))
+          "guides/comparisons.md", "guides/backprojection-audit.md", *(f"guides/{name}.md" for name in GUIDES))
 CSS = """
 @page { size: Letter; margin: 0.68in 0.72in 0.65in;
   @bottom-left { content: 'Earthquake rupture imaging'; font: 8pt sans-serif; color: #4b5b61 }
@@ -61,6 +61,15 @@ def render(name, source):
             observed = f"guides/figures/{Path(name).stem}-palu-{kind}.png"
             images[WEB + observed] = REPO / observed
 
+    if name == "Project_iteration.md":
+        path = "guides/figures/sumatra-eu-clusters.png"
+        images[WEB + path] = REPO / path
+
+    if name == "guides/backprojection-audit.md":
+        for filename in ("sumatra-eu-clusters.png", "tohoku-bp-review.png"):
+            path = "guides/figures/" + filename
+            images[WEB + path] = REPO / path
+
     if name == "guides/backprojection.md":
         observed = "guides/figures/backprojection-palu.png"
         images[WEB + observed] = REPO / observed
@@ -83,6 +92,13 @@ def render(name, source):
         return {"string": path.read_bytes(), "mime_type": "image/png"}
 
     styles = CSS
+    if name == "guides/backprojection-audit.md":
+        styles += """
+table { break-inside: avoid; overflow-wrap: normal }
+th, td { overflow-wrap: normal }
+table:first-of-type th:first-child, table:first-of-type td:first-child,
+table:first-of-type th:nth-child(2) { white-space: nowrap }
+"""
     if name == "Project_iteration.md":
         styles += """
 table { table-layout: fixed }

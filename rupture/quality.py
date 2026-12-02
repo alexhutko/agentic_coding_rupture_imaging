@@ -106,7 +106,13 @@ def multichannel_lags(snippets, rate=RATE):
     return correction,median_cc,scatter,good
 
 
-def prepare(event, records):
+def prepare(event, records, *, imaging_band=BP_BAND, alignment_band=ALIGN_BAND):
+    """Select direct-P stations, normalize by their early-P RMS and align onsets.
+
+    imaging_band sets the signal and noise band in Hz. alignment_band controls
+    the MCCC filter independently for comparisons at fixed onset timing.
+    Return both the unshifted and aligned traces plus station-by-station QC.
+    """
     origin=UTCDateTime(event["utc"])
     duration=dimensions(event["mag"])[1]
     time=np.arange(-55.,duration+45.,1/RATE)
@@ -121,7 +127,7 @@ def prepare(event, records):
         if tr.stats.get('rupture_clipped',False) or clipped(tr):
             row['reason']='sustained clipping at a signal rail';continue
         dist=float(distance_deg(event["lat"],event["lon"],lat,lon))
-        if not 25 <= dist <= 94:
+        if not 30 <= dist <= 90:
             row["reason"]="outside direct-P distance interval";continue
         predicted=float(p_time(event["depth_km"],dist))
         if not np.isfinite(predicted):row["reason"]="no direct P";continue
@@ -131,7 +137,7 @@ def prepare(event, records):
             row["reason"]="incomplete noise or onset window";continue
         try:
             # The public reference SACs contain a single component per file.
-            low=filtered(tr,ALIGN_BAND); high=filtered(tr,BP_BAND)
+            low=filtered(tr,alignment_band); high=filtered(tr,imaging_band)
         except (ValueError,FloatingPointError) as err:
             row["reason"]=str(err);continue
         original=start+np.arange(len(low))/tr.stats.sampling_rate
@@ -167,6 +173,6 @@ def prepare(event, records):
     i=np.array(accepted); ids=np.array([vals[j][-1]["id"] for j in i])
     raw=np.array([vals[j][3] for j in i],np.float32)
     aligned=np.array([np.interp(time+lag[j],time,vals[j][3],left=np.nan,right=np.nan) for j in i],np.float32)
-    return dict(time=time,raw=raw,aligned=aligned,ids=ids,lat=np.array([vals[j][1] for j in i]),
+    return dict(time=time,raw=raw,aligned=aligned,ids=ids,imaging_band=np.asarray(imaging_band),lat=np.array([vals[j][1] for j in i]),
                 lon=np.array([vals[j][2] for j in i]),snr=np.array([vals[j][0] for j in i]),
                 lag=lag[i],cc=cc[i]),audit

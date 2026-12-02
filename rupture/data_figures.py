@@ -43,10 +43,12 @@ def receiver_center(lons):
 def title(event, method):
     name = event_name(event)
     prefix = name.split("_", 4)[-1].removesuffix("_" + event["id"]).replace("_", " ")
+    if event.get("reference") == "tohoku":
+        prefix = "Tohoku, Japan"
     return f"{prefix}  ·  {event['utc'][:10]} UTC  ·  M{float(event['mag']):.1f}  ·  {LABELS[method]}"
 
 
-def station_map(event, method, ids, lats, lons, roles, dest, *, frame=None):
+def station_map(event, method, ids, lats, lons, roles, dest, *, frame=None, omitted=None):
     dist = distance_deg(event["lat"], event["lon"], lats, lons)
     with (dest / "stations.csv").open("w", newline="") as output:
         table = csv.writer(output, lineterminator="\n")
@@ -57,7 +59,7 @@ def station_map(event, method, ids, lats, lons, roles, dest, *, frame=None):
     regional = method != "cmt"
     fig, axes = plt.subplots(1, 2 if regional else 1, figsize=(11.5 if regional else 9, 5.1),
                              squeeze=False, layout="constrained")
-    fig.suptitle(f"{title(event, method)}\n{len(ids)} contributing stations", fontsize=13)
+    fig.suptitle(f"{title(event, method)}\nN stations = {len(ids)}", fontsize=13)
     for i, ax in enumerate(axes[0]):
         center = receiver_center(frame[1]) if i else event["lon"]
         x = wrap(lons, center)
@@ -66,8 +68,11 @@ def station_map(event, method, ids, lats, lons, roles, dest, *, frame=None):
             xy = np.column_stack((wrap(line[:, 0], center), line[:, 1]))
             cuts = np.flatnonzero(abs(np.diff(xy[:, 0])) > 180) + 1
             segments.extend(part for part in np.split(xy, cuts) if len(part) > 1)
-        ax.set_facecolor("#f5f8f9")
+        ax.set_facecolor("white")
         ax.add_collection(LineCollection(segments, colors="#87969a", linewidths=.65, zorder=1))
+        if omitted is not None and len(omitted[0]):
+            ax.scatter(wrap(omitted[1], center), omitted[0], marker="x", color=".47", s=22,
+                       linewidths=.8, zorder=4, label=f"Omitted in dense patches ({len(omitted[0])})")
         for role, (color, marker) in STYLES.items():
             pick = roles == role
             if np.any(pick):
@@ -107,12 +112,37 @@ def short_period(event, method, data, image, dest):
     ids = data["ids"][ix]
     roles = np.full(len(ix), "Imaged", dtype="U40")
     roles[np.isin(ix, image.get("heldout_station_indices", []))] = "Also withheld for prediction check"
+    omitted = None
+    if method == "bp" and "cluster_owner" in image:
+        owners = image["cluster_owner"]
+        dropped = (owners >= 0) & (owners != np.arange(len(owners)))
+        omitted = data["lat"][dropped], data["lon"][dropped]
+        imaged = set(ix.tolist())
+        with (dest / "station_selection.csv").open("w", newline="") as handle:
+            table = csv.writer(handle, lineterminator="\n")
+            table.writerow(("station", "latitude", "longitude", "epicentral_distance_deg", "selection",
+                            "cluster_representative", "representative_separation_km", "mccc", "snr"))
+            degrees = distance_deg(event["lat"], event["lon"], data["lat"], data["lon"])
+            for j, rep in enumerate(owners):
+                if rep < 0:
+                    reason = "outside 30-90 degrees"
+                elif rep != j:
+                    reason = "omitted in dense patch"
+                else:
+                    reason = "imaged" if j in imaged else "outside requested station subset"
+                km = (np.deg2rad(distance_deg(data["lat"][j], data["lon"][j],
+                                              data["lat"][rep], data["lon"][rep])) * 6371 if rep >= 0 else None)
+                table.writerow((data["ids"][j], data["lat"][j], data["lon"][j], round(degrees[j], 5), reason,
+                                data["ids"][rep] if rep >= 0 else "", round(km, 2) if km is not None else "",
+                                round(float(data["cc"][j]), 3), round(float(data["snr"][j]), 2) if "snr" in data else ""))
     station_map(event, method, ids, data["lat"][ix], data["lon"][ix], roles, dest,
-                frame=(data["lat"], data["lon"]))
+                frame=(data["lat"], data["lon"]), omitted=omitted)
     dist = distance_deg(event["lat"], event["lon"], data["lat"][ix], data["lon"][ix])
     order = np.argsort(dist)
     t = data["time"]
-    keep = (t >= -20) & (t <= dimensions(event["mag"])[1])
+    coverage = np.isfinite(data["raw"][ix]).any(axis=0) | np.isfinite(data["aligned"][ix]).any(axis=0)
+    last_record = t[np.flatnonzero(coverage)[-1]]
+    keep = (t >= -20) & (t <= min(dimensions(event["mag"])[1], last_record))
     t = t[keep]
     raw, aligned = (data[key][ix[order]][:,keep] for key in ("raw", "aligned"))
     # Keep a separately rendered raster row for every receiver, including dense arrays.
@@ -131,7 +161,7 @@ def short_period(event, method, data, image, dest):
         ax.set_yticks(ticks, tick_labels if ax is top[0] else [], fontsize=7)
     fig.colorbar(img, cax=fig.add_subplot(grid[0, 2]), label="Trace amplitude / P-window RMS")
 
-    onset_limits = (-5., 30.)
+    onset_limits = (-5., 60. if event.get("reference") == "tohoku" else 30.)
     first, last = (np.argmin(np.abs(t - bound)) for bound in onset_limits)
     onset = slice(first, last + 1)
     pairs = np.stack((raw[ticks, onset], aligned[ticks, onset]))
@@ -145,10 +175,11 @@ def short_period(event, method, data, image, dest):
         for row, trace in enumerate(traces):
             ax.plot(t[onset], row - gains[row] * trace, color="#25313a", lw=.7)
         ax.set(title=heading, xlabel="Time relative to predicted P (s)")
-    before.set(xlim=onset_limits, ylim=(len(ticks)-.5, -.5), xticks=np.arange(-5, 31, 5))
+    before.set(xlim=onset_limits, ylim=(len(ticks)-.5, -.5), xticks=np.unique(np.r_[-5, np.arange(0, onset_limits[1]+1, 10)]))
     before.set_yticks(np.arange(len(ticks)), tick_labels, fontsize=8)
     after.tick_params(axis="y", left=False, labelleft=False)
-    subtitle = f"0.5–1.5 Hz observed P waveforms · N stations = {len(ix)}"
+    low, high = data.get("imaging_band", (.5, 1.5))
+    subtitle = f"{low:g}–{high:g} Hz observed P waveforms · N stations = {len(ix)}"
     if np.isnan(raw).any() or np.isnan(aligned).any():
         subtitle += " · Gray cells mark gaps"
     fig.suptitle(f"{title(event,method)}\n{subtitle}", fontsize=13)

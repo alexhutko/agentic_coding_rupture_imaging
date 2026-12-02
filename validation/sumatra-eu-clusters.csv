@@ -1,0 +1,7 @@
+selection,density_fraction,min_onset_correlation,stations,northern_italy,peak_s,peak_east_km,peak_north_km,control_bright_frames,same_grid_peak,median_separation_km,p90_separation_km,max_separation_km,envelope_correlation,arf_east_width_km,arf_north_width_km,max_arf_beyond_80km
+full,0,,137,23,74.0,-36.0,36.0,105,105,0.0,0.0,0.0,1.0,65.0,75.0,0.044
+selected,0.35,,114,13,74.0,-36.0,36.0,105,102,0.0,0.0,36.0,0.9986,65.0,75.0,0.044
+strict,0.35,0.8,124,20,74.0,-36.0,36.0,105,104,0.0,0.0,36.0,0.9994,65.0,75.0,0.044
+intermediate,0.35,0.65,119,18,74.0,-36.0,36.0,105,103,0.0,0.0,36.0,0.9994,65.0,75.0,0.044
+looser,0.35,0.5,117,16,74.0,-36.0,36.0,105,102,0.0,0.0,113.8,0.9993,65.0,75.0,0.044
+wider,0.45,0.65,114,16,74.0,-36.0,36.0,105,97,0.0,0.0,101.8,0.9981,65.0,75.0,0.045

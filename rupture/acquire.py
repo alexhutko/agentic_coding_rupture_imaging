@@ -68,10 +68,13 @@ def parse_routes(text,eida=False):
 
 
 def cached_routes(client,store,event,region):
+    if region=="GSN" or region.startswith("AZ"):
+        from .bp_inventory import survey_routes
+        return survey_routes(client,event,region,store)
     lat1,lat2,lon1,lon2=REGIONS[region]
     origin=UTCDateTime(event["utc"]); stop=origin+1300+dimensions(event["mag"])[1]
     p=dict(starttime=str(origin).split(".")[0],endtime=str(stop).split(".")[0],net="*",sta="*",
-           loc="*",cha="BHZ",minlat=lat1,maxlat=lat2,minlon=lon1,maxlon=lon2)
+           loc="*",cha="BHZ,HHZ",minlat=lat1,maxlat=lat2,minlon=lon1,maxlon=lon2)
     routes=[]; errors=[]
     for name,url,extra in [("fed",FED,dict(format="request",includeoverlaps="true")),
                            ("eida",EIDA,dict(format="post",service="dataselect"))]:
@@ -101,7 +104,7 @@ def selection_key(url,rows):
 def stage(event,region,client=None):
     """Cache successful responses; mirrors can supply channels absent from the primary."""
     client=client or Downloader()
-    store=event_dir(data_root()/"fdsn",event)/region
+    store=event_dir(data_root()/"fdsn",event)/region/"vertical-30-90"
     store.mkdir(parents=True,exist_ok=True)
     routes=cached_routes(client,store,event,region)
     providers=defaultdict(set)
@@ -118,8 +121,9 @@ def stage(event,region,client=None):
                     options=["level=response","format=xml"]
                     # A routing service can advertise wildcard locations or stations.
                     # Resolve these in a bounded directory request before fetching traces.
-                    a,b,c,d=REGIONS[region]
-                    options.extend([f"minlatitude={a}",f"maxlatitude={b}",f"minlongitude={c}",f"maxlongitude={d}"])
+                    if region in REGIONS:
+                        a,b,c,d=REGIONS[region]
+                        options.extend([f"minlatitude={a}",f"maxlatitude={b}",f"minlongitude={c}",f"maxlongitude={d}"])
                     payload="\n".join(options+[" ".join(r) for r in selection])+"\n"
                     response=client.request(st,body=payload.encode(),kind="stationxml",expect_data=True)
                     if is_empty(response,"stationxml"):continue
@@ -133,11 +137,11 @@ def stage(event,region,client=None):
                             if network.code not in ("JP","BO") and "japan" not in site_description.lower():
                                 continue
                         for channel in site:
-                            if channel.code!="BHZ" or channel.sample_rate<4:continue
+                            if channel.code not in ("BHZ","HHZ") or channel.sample_rate<4:continue
                             ident=(network.code,site.code,channel.location_code or "--",channel.code)
                             if ident in acquired:continue
                             deg=float(distance_deg(event["lat"],event["lon"],channel.latitude,channel.longitude))
-                            if not 25.<=deg<=94.:continue
+                            if not 30.<=deg<=90.:continue
                             pt=float(p_time(event["depth_km"],deg))
                             if not np.isfinite(pt):continue
                             start=origin+pt-65;end=origin+pt+duration+52
@@ -167,16 +171,16 @@ def stage(event,region,client=None):
     return store
 
 
-def records(store):
+def records(store, *, low_frequency=False):
     """Any time gap that splits a P/noise window must survive to the QC log."""
     manifest=json.loads((store/"manifest.json").read_text())
     for obj in manifest["files"]:
         inv=read_inventory(str(store/obj["xml"]),format="STATIONXML")
         streams=read(str(store/obj["wave"]),format="MSEED")
-        yield from corrected_records(streams,inv)
+        yield from corrected_records(streams,inv,low_frequency=low_frequency)
 
 
-def corrected_records(streams,inv):
+def corrected_records(streams,inv,*,low_frequency=False):
     """Preserve physical gaps and check instrument rails before deconvolution."""
     streams.merge(method=0,fill_value=None)
     for tr in streams.split():
@@ -185,7 +189,8 @@ def corrected_records(streams,inv):
             if tr.stats.npts<tr.stats.sampling_rate*25:continue
             tr.stats.rupture_clipped=clipped(tr)
             nyq=tr.stats.sampling_rate/2.
-            tr.remove_response(inventory=inv,output="VEL",pre_filt=(.04,.08,min(2.,.75*nyq),min(3.,.95*nyq)),
+            low1,low2=(.012,.032) if low_frequency else (.04,.08)
+            tr.remove_response(inventory=inv,output="VEL",pre_filt=(low1,low2,min(2.,.75*nyq),min(3.,.95*nyq)),
                                water_level=60,zero_mean=True,taper=True)
         except (ValueError,LookupError,KeyError):
             continue

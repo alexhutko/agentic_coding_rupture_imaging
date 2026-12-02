@@ -17,13 +17,13 @@ def compare(event, data, counts, cpus, output):
     n=len(data["ids"])
     results=[]
     start=monotonic()
-    full=bp(event,data,cpus=cpus)
+    full=bp(event,data,cpus=cpus,thin_clusters=False)
     wall=monotonic()-start
     t,x,y,power=tracks(full)
     useful=power>=.15*max(power)
     for k in sorted({min(size,n) for size in [*counts,n]}):
         tic=monotonic()
-        trial=full if k==n else bp(event,data,stations=k,cpus=cpus)
+        trial=full if k==n else bp(event,data,stations=k,cpus=cpus,thin_clusters=False)
         elapsed=wall if k==n else monotonic()-tic
         tt,xt,yt,pt=tracks(trial)
         _,full_idx,sub_idx=np.intersect1d(t,tt,return_indices=True)

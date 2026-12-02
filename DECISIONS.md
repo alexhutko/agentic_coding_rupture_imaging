@@ -51,3 +51,7 @@ On December 1, 2026, the operator authorized removal of the verbatim prompt and 
 - Keep raw observations, private state and the verbatim original prompt outside public artifacts. Publish the cleaned Markdown specification and the reviewed project reports.
 
 Add an entry when a choice changes the event set, measurements, cost, interpretation, or publication permissions. Record the chosen option, the reason, and what observation would warrant revisiting it.
+
+## Local station clusters in regional backprojection
+
+For the 2004 Sumatra European array, apply the 30°–90° cut, identify unusually dense patches after SNR/MCCC QC, and retain high-quality local representatives. Give each representative the sum of the original neighborhood weights. In 105 bright frames, 102 locations agreed with the 137-station control and three shifted 36 km on the sampled grid. The alternative of re-estimating density across the thinned continent sometimes changed which burst ranked first. Reconsider the radius, correlation condition and retained count for another geometry if important bursts change relative to the full-array control. Use all QC-passed stations for the worldwide GSN comparison. [Station selection and measurements](guides/backprojection-audit.md)

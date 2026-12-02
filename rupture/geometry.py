@@ -42,6 +42,11 @@ def source_grid(event, spacing=None):
     spacing = spacing or max(5., round(half_width/30))
     extent = np.ceil(half_width / spacing)*spacing
     axis = np.arange(-extent,extent + .5*spacing,spacing)
+    return local_grid(event, axis)
+
+
+def local_grid(event, axis):
+    """Map east/north offsets in km onto a sphere centered at the epicenter."""
     east,north = np.meshgrid(axis,axis)
     az = np.degrees(np.arctan2(east,north))
     lon,lat,_ = SPHERE.fwd(np.full(east.shape,event["lon"]),np.full(east.shape,event["lat"]),
