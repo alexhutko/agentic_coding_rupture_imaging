@@ -1,0 +1,14 @@
+earthquake	catalog_event	quoted_elapsed_s	old_008_s	current_s	current_basis	change_s	percent_shorter	regional_observed_s	regional_point_source_s	static_figures_s	movies_s	if_media_twice_as_fast_s_saved	estimated_10pct_taper_s_saved	estimated_20pct_taper_s_saved
+Gisborne	2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn	36.7	35.5	36.7	measured	-1.2	-3.4	0.75	0.52	6.3	17.5	11.9	0.0	0.03
+South_of_Australia	2001_12_12_M7.1_South_of_Australia_usp000aufx	99.6	133.7	99.6	measured	34.1	25.5	2.08	1.65	21.5	49.2	35.4	0.01	0.09
+Denali	2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj	516.4	821.2	516.4	measured	304.8	37.1	50.07	35.15	90.4	143.9	117.1	0.2	2.02
+Big_Lagoon	2005_06_15_M7.2_Big_Lagoon_California_usp000dt25	231.2	241.8	231.2	measured	10.6	4.4	6.87	3.55	41.0	94.2	67.6	0.02	0.25
+Wenchuan	2008_05_12_M7.9_Wenchuan_usp000g650	749.0	1301.8	749.0	measured	552.8	42.5	97.48	39.17	103.9	163.6	133.7	0.33	3.42
+Maule	2010_02_27_M8.8_Maule_official20100227063411530_30	1917.2	3555.6	1917.2	measured	1638.4	46.1	450.13	157.34	258.2	280.0	269.1	1.68	15.41
+Tohoku	2011_03_11_M9.1_Tohoku_official20110311054624120_30	5615.7	5615.7	3583.5	estimated from Maule and Wharton Basin	2032.2	36.2	762.48	294.18	396.3	389.1	392.7	2.68	26.57
+Wharton	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	1889.9	3274.6	1889.9	measured	1384.7	42.3	334.48	135.08	249.3	305.8	277.5	1.14	11.76
+Illapel	2015_09_16_M8.3_Illapel_us20003k7a	904.8	1467.6	904.8	measured	562.8	38.3	148.25	55.35	104.2	151.3	127.8	0.53	5.13
+Amberley	2016_11_13_M7.8_Amberley_New_Zealand_us1000778i	460.1	708.2	460.1	measured	248.1	35.0	27.7	24.22	87.1	163.9	125.5	0.11	1.2
+Palu	2018_09_28_M7.5_Palu_us1000h3p4	382.6	455.9	382.6	measured	73.3	16.1	13.96	8.49	50.3	130.1	90.2	0.05	0.54
+Elbistan	2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa	550.1	936.8	550.1	measured	386.7	41.3	23.7	11.23	61.0	158.6	109.8	0.07	0.86
+Mandalay	2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s	1360.8	1689.6	1360.8	measured	328.8	19.5	107.81	23.09	77.1	131.4	104.3	0.5	3.44

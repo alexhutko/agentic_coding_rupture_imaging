@@ -1,5 +1,7 @@
 # Backprojection wall time
 
+The current catalog timing audit follows Maule from federated waveform acquisition to the six finished MP4s and compares the elapsed times of thirteen earthquakes. [Maule and catalog efficiency](catalog-efficiency.md)
+
 ## Complete Palu processing
 
 Five regional arrays and one global array were processed from the same cached Palu waveforms on four CPUs. Each run includes instrument correction, filtering, MCCC, station selection, both observed beams, point-source tests, figures and movies. The stopwatch enclosed the entire event process. Fetching the waveforms preceded these measurements. There was one complete run per setting on a shared host.
