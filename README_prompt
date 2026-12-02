@@ -1,11 +1,11 @@
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 03:00:00 UTC
-AI dollars, estimated  $75.93 cumulative | cap $1000
-AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.25 h
-Local CPU              2.6837 core-h | peak 12.5 busy CPUs | cap 80
-Local memory peak      2.73 GB | cap 500 GB
-Project disk           1.34 GB | cap 500 GB
-AI estimate through    2026-12-02 02:59:45 UTC | unpriced or missing 0
+RUPTURE IMAGING   2026-12-02 03:10:00 UTC
+AI dollars, estimated  $78.79 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.36 h
+Local CPU              3.5871 core-h | peak 12.5 busy CPUs | cap 80
+Local memory peak      5.36 GB | cap 500 GB
+Project disk           1.35 GB | cap 500 GB
+AI estimate through    2026-12-02 03:09:53 UTC | unpriced or missing 0
 Active reference jobs  5 | within limits | reasoning floor xhigh
 
 Palu backprojection reference qualification in progress.
