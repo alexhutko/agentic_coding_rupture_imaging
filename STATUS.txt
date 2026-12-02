@@ -1,13 +1,13 @@
-RUPTURE IMAGING   2026-12-02 03:10:00 UTC
-AI dollars, estimated  $78.79 cumulative | cap $1000
-AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.36 h
-Local CPU              3.5871 core-h | peak 12.5 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 03:11:28 UTC
+AI dollars, estimated  $79.39 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.39 h
+Local CPU              3.7029 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      5.36 GB | cap 500 GB
-Project disk           1.35 GB | cap 500 GB
-AI estimate through    2026-12-02 03:09:53 UTC | unpriced or missing 0
-Active reference jobs  5 | within limits | reasoning floor xhigh
+Project disk           1.36 GB | cap 500 GB
+AI estimate through    2026-12-02 03:11:28 UTC | unpriced or missing 0
+Active reference jobs  4 | within limits | reasoning floor xhigh
 
-Palu backprojection reference qualification in progress.
-A frozen-input 169-point run reproduced the original EarthScope peak table and station file byte for byte. Its 36 final records include 27 BHZ and 9 HHZ channels. Full-resolution comparison pending.
-Next milestone         Compare square-root and linear results on 3,782 points, verify both movies, and test the point-source weights against station-specific synthetics.
+Palu full-resolution comparison against the archived Australian product.
+Both products peak at 9 s, 11.1 km apart. In the 20–40 s window the rerun peaks at 34 s versus 30 s in the archive, 35.2 km apart. The 151-frame power correlation is 0.964.
+Next milestone         Verify the duplicate observed calculation, both stack roots, matched point-source control movies and the early-alignment sensitivity.
 Forecast               First matched-case benchmark, roughly 0.5–1.5 active AI h at xhigh/standard and $10–40 additional (planning estimate). Whole-catalog forecast pending rebenchmark.

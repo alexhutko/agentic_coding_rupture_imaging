@@ -1,16 +1,16 @@
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 03:10:00 UTC
-AI dollars, estimated  $78.79 cumulative | cap $1000
-AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.36 h
-Local CPU              3.5871 core-h | peak 12.5 busy CPUs | cap 80
+RUPTURE IMAGING   2026-12-02 03:11:28 UTC
+AI dollars, estimated  $79.39 cumulative | cap $1000
+AI time, estimated     xhigh/fast 0.10 h | xhigh/standard 3.39 h
+Local CPU              3.7029 core-h | peak 12.5 busy CPUs | cap 80
 Local memory peak      5.36 GB | cap 500 GB
-Project disk           1.35 GB | cap 500 GB
-AI estimate through    2026-12-02 03:09:53 UTC | unpriced or missing 0
-Active reference jobs  5 | within limits | reasoning floor xhigh
+Project disk           1.36 GB | cap 500 GB
+AI estimate through    2026-12-02 03:11:28 UTC | unpriced or missing 0
+Active reference jobs  4 | within limits | reasoning floor xhigh
 
-Palu backprojection reference qualification in progress.
-A frozen-input 169-point run reproduced the original EarthScope peak table and station file byte for byte. Its 36 final records include 27 BHZ and 9 HHZ channels. Full-resolution comparison pending.
-Next milestone         Compare square-root and linear results on 3,782 points, verify both movies, and test the point-source weights against station-specific synthetics.
+Palu full-resolution comparison against the archived Australian product.
+Both products peak at 9 s, 11.1 km apart. In the 20–40 s window the rerun peaks at 34 s versus 30 s in the archive, 35.2 km apart. The 151-frame power correlation is 0.964.
+Next milestone         Verify the duplicate observed calculation, both stack roots, matched point-source control movies and the early-alignment sensitivity.
 Forecast               First matched-case benchmark, roughly 0.5–1.5 active AI h at xhigh/standard and $10–40 additional (planning estimate). Whole-catalog forecast pending rebenchmark.
 
 Read AGENTS.md, metaprompt.md and Project_iteration.md. Verify xhigh or higher in the current turn before development. Use the pinned EarthScope checkout and its published event products. Record your inputs, comparisons and unresolved discrepancies. The retired results are historical.
@@ -21,3 +21,5 @@ Input waveforms and full instrument responses were requested in bulk. The new ca
 EarthScope revision f435643bb1be3387d273dae7b6e7ba22bca16eb2 is pinned. Exact archived event origin, 30–90 degree direct P, BHZ and HHZ, and the Australian reference array are used.
 Two Matplotlib rendering incompatibilities were isolated. An offline coarse rerun reproduced every numeric peak and the selected receiver file. The full-resolution reference and control calculations use the same saved responses.
 The upstream synthetic arm reuses the last prepared station pulse. Native Palu weights range from one third to one. A separate station-specific control measures the effect on the point-source footprint. No rupture speed or catalog readiness has been inferred.
+The full-grid native observed-data witness completed without wrappers on the scientific functions. Both archived burst windows were defined in advance. The rerun recovers the broad southward movement but the later burst is weaker and displaced. The archived directory has no machine-readable station roster for reconstructing the 2018 input set.
+The station-weighted square-root point source peaks at the injected epicenter at 0 s. Its full half-power widths through the peak are 40.9 km east–west and 44.8 km north–south. These diagnostics are resolution measures, not statistical location errors.
