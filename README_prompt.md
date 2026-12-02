@@ -4,15 +4,15 @@
 
 ```text
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 16:20:00 UTC
+RUPTURE IMAGING   2026-12-02 16:30:00 UTC
 AI dollars, estimated  $168.71 cumulative | cap $1000
 AI time, estimated     max/standard 3.89 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              69.2418 core-h | now 8.4 busy | peak 47.3 | cap 50
-CPU allocation         14 reserved | 50.0 available to project incl. reservations
+Local CPU              70.3162 core-h | now 5.6 busy | peak 47.3 | cap 50
+CPU allocation         12 reserved | 50.0 available to project incl. reservations
 Local memory peak      78.74 GB | cap 500 GB
-Project disk           82.11 GB | cap 500 GB
+Project disk           88.29 GB | cap 500 GB
 AI estimate through    2026-12-02 15:59:38 UTC | unpriced or missing 0
-Active worker groups   9 | within limits | reasoning floor xhigh; validation and
+Active worker groups   7 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -20,13 +20,13 @@ Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         3/11 reference images complete | 2/390 catalog-only imaged
-50 Hz nearest sample   3/11 reference events | 2/390 catalog-only
+Backprojection         5/11 reference images complete | 2/390 catalog-only imaged
+50 Hz nearest sample   5/11 reference events | 2/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            90 federated inventories | 13 event requests finished
-Other event outcomes   8 imaging | 0 insufficient data | 0 execution errors
+Acquisition            91 federated inventories | 13 event requests finished
+Other event outcomes   6 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
