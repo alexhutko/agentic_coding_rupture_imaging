@@ -1,5 +1,5 @@
 1. High-level status
-RUPTURE IMAGING   2026-12-01 17:40:00 PST
+RUPTURE IMAGING   2026-12-01 17:50:00 PST
 Backprojection reference validation.
 Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
 AI cost (est.)       $64.86 used  |  $935.14 budget left of $1,000
@@ -39,7 +39,7 @@ Catalog and validation
   50 and 100 are comparison points. Prioritize M7.5+ cases. Record resolution gains and wall time.
 
 Local resources
-  Host RAM at snapshot: 810.2 GB total, 712.6 GB available; 550.6 GB of additional headroom to 80%.
+  Host RAM at snapshot: 810.2 GB total, 712.5 GB available; 550.5 GB of additional headroom to 80%.
   Active limits: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. GB is decimal.
   Reserve memory for each command and its children. Current free RAM is shared by every job.
   Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
@@ -55,10 +55,10 @@ Compute and spending
 Evidence and handoff
   metaprompt.md contains the scientific specification and literature. rupture-imaging-estimate.xlsx contains the budget assumptions.
   TILLICUM.md contains the Slurm commands, resource calculations and one-versus-ten GPU comparison.
-  Live reports share this snapshot. Next regular refresh: 2026-12-01 17:50:00 PST.
+  Live reports share this snapshot. Next regular refresh: 2026-12-01 18:00:00 PST.
 
 4. Very detailed status
-Snapshot: 2026-12-01 17:40:00 PST
+Snapshot: 2026-12-01 17:50:00 PST
 Operator notes last revised: 2026-12-02T00:46+00:00
 
 Products present at this snapshot
