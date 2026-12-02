@@ -1,11 +1,11 @@
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 09:20:00 UTC
-AI dollars, estimated  $128.79 cumulative | cap $1000
-AI time, estimated     max/standard 1.90 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              6.8054 core-h | peak 47.3 busy CPUs | cap 50
+RUPTURE IMAGING   2026-12-02 09:30:00 UTC
+AI dollars, estimated  $132.19 cumulative | cap $1000
+AI time, estimated     max/standard 2.07 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              6.9799 core-h | peak 47.3 busy CPUs | cap 50
 Local memory peak      8.78 GB | cap 500 GB
-Project disk           4.56 GB | cap 500 GB
-AI estimate through    2026-12-02 09:19:35 UTC | unpriced or missing 0
+Project disk           5.43 GB | cap 500 GB
+AI estimate through    2026-12-02 09:29:46 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration max
 
 Phase                  Backprojection development and reference validation
@@ -16,7 +16,7 @@ Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
 Checking reference earthquakes; federated data acquisition is active.
-Kaikōura fixed-input check: 48/53 original stations passed; 25 versus 50 Hz changed pair lags by at most 0.00020 s.
+Kaikōura ANT: the 25% first-pass window reached +17.12 s; 50% was first reached at +68.56 s. Wenchuan has six arrays in a frozen validation subset.
 Next milestone         Complete event-wide reference comparisons and then image the rest of the frozen catalog.
 Forecast               Kaikōura fixed-input run: 86 s end to end on a six-CPU reservation. It used a single array of 48 stations and cached observations. Large-event costs are being measured.
 
@@ -25,3 +25,4 @@ Read AGENTS.md, metaprompt.md and Project_iteration.md. Verify max for validatio
 401 frozen earthquakes. References and catalog execution are authorized. No investigator decision is pending.
 The supplied example selected 53 of 57 candidate stations. A leave-one-out median of the corrected P motions provides a check on the original delays. The first detectable array onset was 4.8 s after predicted P. C1.LL01 needed a −2.35 s correction; AI.JUBA was rejected because its two estimated residuals differed by 0.37 s.
 Every figure and animation must name the event on the artwork and in its filename. Kaikōura was inspected at the beginning and during the movie. The 183 frames contain 181 one-second maps and a time-integrated map at each end. All 13 synthetic tests of the basis program passed after correcting an end-sample interpolation error. Reference and production comparisons remain in progress.
+The 25% test captured 43.7% of the signed low-frequency stack peak. Residuals at the 90th percentile were 1.52 s on 167 common station pairs. The 50% target was missed by the +25 s limit on the first-arrival window. The independent two-window broadband check remains in the complete calculation.
