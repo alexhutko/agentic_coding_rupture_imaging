@@ -3,6 +3,8 @@
 [Plain text](USAGE_CAP.txt) · [PDF](pdfs/USAGE_CAP.pdf)
 
 ```text
+# Local file to edit on sermeq:
+    /home/ahutko/RUPTURE_IMAGING/agentic_coding_rupture_imaging/USAGE_CAP.txt
 # Project-wide limits shared by every event, method, worker and overlapping run.
 # CPUs and RAM also share each host with all users. Leave 20% of the host free.
 # If others consume 60 of 96 CPUs, at most about 16.8 CPUs remain for this project.
