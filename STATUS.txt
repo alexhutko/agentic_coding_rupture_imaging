@@ -1,8 +1,8 @@
-RUPTURE IMAGING   2026-12-01 18:30:00 PST
-AI cost (est.)       $67.17 used  |  $932.83 budget left of $1,000
-AI usage             last record 2026-12-01 18:29:49 PST  |  5 new responses (+$2.30) since previous report
+RUPTURE IMAGING   2026-12-01 18:30:16 PST
+AI cost (est.)       $67.31 used  |  $932.69 budget left of $1,000
+AI usage             last record 2026-12-01 18:30:16 PST  |  1 new response (+$0.15) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.8 h
-AI time remaining    high/standard 29.0 h  |  xhigh/standard 10.0 h  (39 h total)
+AI time remaining    xhigh/standard 39.0 h  (39 h total)
 Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
 Project disk         1.11 GB allocated  |  cap 500 GB
@@ -10,9 +10,9 @@ Local seismic jobs   0 running
 AI cost forecast     ~$900 additional  |  ~$967 total
 Cap check            within current guidance
 
-Backprojection reference validation.
-Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
-Next: Check Tohoku burst locations against independent regional waveforms and event-specific array resolution before clearing BP for catalog execution.
+Restart authorized. Previous scientific implementation withdrawn.
+Fresh EarthScope baseline in progress. No catalog runs or other methods authorized during BP qualification.
+Next: Run the stock EarthScope program and compare with a published regional event product.
 Elapsed forecast: Reference validation in progress. A catalog completion forecast depends on reference acceptance.
 Elapsed since implementation started: 4.3 h
 Original four-CPU cached benchmarks, including the then-current figures and movies, took 53 s for Palu and 94 s for Tohoku across four methods. They predate the standalone data figures. Maule acquisition and QC alone took 505 s.
@@ -21,4 +21,4 @@ AI spending is estimated from logged model responses and includes planning and s
 The ten-minute report refresh and local seismic jobs run without AI calls.
 Local CPU/RAM cover seismic jobs and their workers. Disk is allocated space; GB is decimal.
 Host CPU/RAM ceiling: 80% including other users.
-Next regular report: 2026-12-01 18:40:00 PST  |  cap changes checked every minute.
+Scheduled updates are off.

@@ -1,13 +1,13 @@
 RUPTURE IMAGING — HANDOFF PROMPT
-Snapshot: 2026-12-01 18:30:00 PST
+Snapshot: 2026-12-01 18:30:16 PST
 
 Compare four methods for imaging earthquake ruptures against published events, then attempt all methods on every global M7.0+ earthquake since 2000.
-Backprojection reference validation.
-Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
-AI cost (est.)       $67.17 used  |  $932.83 budget left of $1,000
-AI usage             last record 2026-12-01 18:29:49 PST  |  5 new responses (+$2.30) since previous report
+Restart authorized. Previous scientific implementation withdrawn.
+Fresh EarthScope baseline in progress. No catalog runs or other methods authorized during BP qualification.
+AI cost (est.)       $67.31 used  |  $932.69 budget left of $1,000
+AI usage             last record 2026-12-01 18:30:16 PST  |  1 new response (+$0.15) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.8 h
-AI time remaining    high/standard 29.0 h  |  xhigh/standard 10.0 h  (39 h total)
+AI time remaining    xhigh/standard 39.0 h  (39 h total)
 Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
 Project disk         1.11 GB allocated  |  cap 500 GB
@@ -17,9 +17,9 @@ Cap check            within current guidance
 
 Resume in the agentic_coding_rupture_imaging checkout. Read AGENTS.md, USAGE_CAP.txt and
 metaprompt.md first. Check live status against this timestamp. Continue from verified outputs.
-Last milestone: Recomputed the Sumatra European and Tohoku North American BP figures, tested localized station thinning, profiled the documented scan, and compared two regional arrays and the observed GSN trial to EarthScope.
-Next milestone: Check Tohoku burst locations against independent regional waveforms and event-specific array resolution before clearing BP for catalog execution.
-Scientific work authorization: Backprojection reassessment and reference validation only. The production catalog and other methods remain on hold.
+Last milestone: The investigator withdrew the previous implementations. Historical results carry no acceptance into this restart.
+Next milestone: Run the stock EarthScope program and compare with a published regional event product.
+Scientific work authorization: Use EarthScope as the first reference, with a minimum of xhigh reasoning for every project task.
 Tillicum status: CPU-first development is planned. GPU execution awaits authorization and a validated GPU backend.
 
 Check local read/write access and retrieve a known waveform through the guarded acquisition path.
@@ -32,10 +32,10 @@ Treat 50 and 100 as comparison points. Extend dense M7.5+ arrays when resolution
 Save stations.png, waveforms.png and stations.csv in each method’s figures directory.
 Reuse event map bounds, time/distance axes and compatible stations. Read the four illustrated guides in guides/.
 Develop in this order and compare to the source papers before expanding to the catalog:
-  Backprojection — Sumatra thinning verified against the full eligible array. Scientific acceptance remains open.. Check: Palu peak UTC within 0.75 s under matched band. Tohoku North America strongest peaks remain 135 km apart in the 30 s smoothing comparison.
-  MUSIC — All reference images and two rank sweeps complete. Check: Compare subspace images with Palu and Tohoku reference outputs.
-  Compressive sensing — All reference images and three penalty sweeps complete. Check: Check synthetic source recovery, damping sensitivity and the Illapel/Tohoku results.
-  Multi-CMT — Global-waveform fits available for all nine references. Check: The initial 2012 Sumatra fit misses the published late subevent. Test depth, bands, waveform window and search resolution.
+  Backprojection — Withdrawn for clean restart. Check: EarthScope backprojection first.
+  MUSIC — Withdrawn for clean restart. Check: EarthScope backprojection first.
+  Compressive sensing — Withdrawn for clean restart. Check: EarthScope backprojection first.
+  Multi-CMT — Withdrawn for clean restart. Check: EarthScope backprojection first.
 
 Benchmark 1 vs 4 CPUs on a few references only. Include linear and default square-root stacks,
 array response functions, record sections, shared-scale maps, rupture-speed plots and final animations.
@@ -45,7 +45,7 @@ movies and the result index as specified in metaprompt.md. Keep scientific Pytho
 Live resource rules: AI_USD=1000, CPUS=80, DISK_GB=500, RAM_GB=500. Reserve aggregate job RAM, including children and concurrent
 arrays. Keep 20% of host RAM and CPU available after accounting for other users. Consult AGENTS.md
 and TILLICUM.md for local admission and Slurm array limits. Ask before exceeding the AI budget.
-Planned effort for this review: High for coding and validation, Xhigh for method choices and conflicting observations. The usage lines show the settings actually recorded by the client.
+Astra 6.2, xhigh minimum at every step.
 Estimated remaining calendar time: Reference validation in progress. A catalog completion forecast depends on reference acceptance.
 
 Write work to this repository. Update the milestone state and evidence paths as you go.

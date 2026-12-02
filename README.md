@@ -8,15 +8,15 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 ## Current status
 
-Backprojection reference validation. Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
+Restart authorized. Previous scientific implementation withdrawn. Fresh EarthScope baseline in progress. No catalog runs or other methods authorized during BP qualification.
 
-Snapshot at 2026-12-01 18:30:00 PST.
+Snapshot at 2026-12-01 18:30:16 PST.
 
 ```text
-AI cost (est.)       $67.17 used  |  $932.83 budget left of $1,000
-AI usage             last record 2026-12-01 18:29:49 PST  |  5 new responses (+$2.30) since previous report
+AI cost (est.)       $67.31 used  |  $932.69 budget left of $1,000
+AI usage             last record 2026-12-01 18:30:16 PST  |  1 new response (+$0.15) since previous report
 AI time used (est.)  xhigh/fast 5.9 min  |  xhigh/standard 2.8 h
-AI time remaining    high/standard 29.0 h  |  xhigh/standard 10.0 h  (39 h total)
+AI time remaining    xhigh/standard 39.0 h  (39 h total)
 Local CPU            1.7601 core-h total  |  12.5 busy CPUs peak (sampled)  |  cap 80 CPUs
 Local memory         1.95 GB peak  |  cap 500 GB
 Project disk         1.11 GB allocated  |  cap 500 GB
@@ -25,7 +25,7 @@ AI cost forecast     ~$900 additional  |  ~$967 total
 Cap check            within current guidance
 ```
 
-Next milestone: Check Tohoku burst locations against independent regional waveforms and event-specific array resolution before clearing BP for catalog execution.
+Next milestone: Run the stock EarthScope program and compare with a published regional event product.
 
 <!-- status:end -->
 
