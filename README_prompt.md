@@ -4,12 +4,12 @@
 
 ```text
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 11:30:00 UTC
+RUPTURE IMAGING   2026-12-02 11:40:00 UTC
 AI dollars, estimated  $151.69 cumulative | cap $1000
 AI time, estimated     max/standard 2.95 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              29.5225 core-h | peak 47.3 busy CPUs | cap 50
-Local memory peak      57.21 GB | cap 500 GB
-Project disk           45.62 GB | cap 500 GB
+Local CPU              31.6000 core-h | peak 47.3 busy CPUs | cap 50
+Local memory peak      63.96 GB | cap 500 GB
+Project disk           48.45 GB | cap 500 GB
 AI estimate through    2026-12-02 10:23:16 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -19,12 +19,12 @@ Phase                  Backprojection reference comparisons and validation
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         5/11 reference images complete | 0/390 catalog-only imaged
+Backprojection         7/11 reference images complete | 0/390 catalog-only imaged
 Development subsets    2 frozen event images | 1 imaging | separate from final
     event-wide
                        searches
-Acquisition            23 federated inventories | 11 event requests finished
-Other event outcomes   6 imaging | 0 insufficient data | 0 execution errors
+Acquisition            29 federated inventories | 11 event requests finished
+Other event outcomes   4 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Reference validation is in progress. The catalog follows the
                        reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
