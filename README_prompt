@@ -1,36 +1,36 @@
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-02 19:30:00 UTC
-AI dollars, estimated  $197.05 cumulative | cap $1000
-AI time, estimated     max/standard 5.18 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              83.5512 core-h | now 1.0 busy | peak 47.3 | cap 50
-CPU allocation         7 reserved | 50.0 available to project incl. reservations
-Local memory peak      100.88 GB | cap 500 GB
-Project disk           178.69 GB | cap 500 GB
-AI estimate through    2026-12-02 19:29:13 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and iteration
+RUPTURE IMAGING   2026-12-02 19:40:02 UTC
+AI dollars, estimated  $199.64 cumulative | cap $1000
+AI time, estimated     max/standard 5.35 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              83.9537 core-h | now 14.6 busy | peak 47.3 | cap 50
+CPU allocation         21 reserved | 50.0 available to project incl. reservations
+Local memory peak      103.30 GB | cap 500 GB
+Project disk           181.48 GB | cap 500 GB
+AI estimate through    2026-12-02 19:39:59 UTC | unpriced or missing 0
+Active worker groups   15 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Backprojection catalog execution
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
-Backprojection         10/11 reference images complete | 3/390 catalog-only imaged
-50 Hz nearest sample   10/11 reference events | 3/390 catalog-only
-10 km station spacing  10/11 reference events | 3/390 catalog-only
+Backprojection         0/11 reference images complete | 1/390 catalog-only imaged
+50 Hz nearest sample   0/11 reference events | 1/390 catalog-only
+10 km station spacing  0/11 reference events | 1/390 catalog-only
+0.26 of shortest period 0/11 reference events | 1/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
-Acquisition            115 federated inventories | 14 event requests finished
-Other event outcomes   1 imaging | 0 insufficient data | 0 execution errors
+Acquisition            117 federated inventories | 14 event requests finished
+Other event outcomes   13 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Backprojection catalog execution continues. The Wenchuan European and Alaskan beam-interval
-                       experiment is complete.
-At 0.26 s, all 54 signed second-root pulses stayed within 1 s and 49 stayed within 3 km on
-                       the catalog grid. The projected whole-event saving is 17.8%. The
-                       catalog retains 0.08 s for peak locations.
-Next milestone         Continue the federated catalog at the reviewed settings. See
-                       validation/beam-interval for Wenchuan common-track speeds, individual
-                       pulse shifts, background power and complete-event timing.
+Backprojection catalog execution. Reference checks of the frequency-scaled beam interval are
+                       complete.
+The catalog now forms regional beams every 0.26 s at 1 Hz and global beams every 1.04 s at
+                       0.25 Hz. Maps are reported every second.
+Next milestone         Use the new interval for each prepared event and reimage earlier
+                       catalog events under the shared host limits. Track their counts
+                       above.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -42,6 +42,12 @@ Read AGENTS.md, metaprompt.md and Project_iteration.md. Verify max for validatio
 
 401 frozen earthquakes. References and catalog execution are authorized. No investigator
     decision is pending.
+At 50 Hz the regional 1 Hz high corner gives 13 waveform samples between beams. The 0.25 Hz
+    global high corner gives 52. The earthquake and its array response use the same interval
+    and weights. A first Hann average estimates power over 2.5 center-frequency periods. A
+    second Hann average smooths the power history (10 s at Wenchuan), with no further
+    station summation. The two windows can blend closely separated pulses. The catalog guard
+    admits earlier events for recomputation alongside newly acquired ones.
 At 0.26 s, velocities on the 14 seconds shared by all seven station sets from 21 to 84 s
     changed by at most 0.41% on the standard clock. The paired one-CPU timing replays
     project 1,070 s for the entire event compared with the measured 1,302 s control. No
@@ -62,7 +68,7 @@ Full event-driver replays recovered the expected station identities and peak tim
     Elbistan at 10 and 100 km and Illapel at 100 km. Twenty-one regression tests and
     thirteen synthetic tests passed.
 The 17:31 UTC turn was verified at max. Preprocessing resamples each P record once. The
-    standard observed beam uses one nearest sample per station every 0.08 s at both 50 and
+    earlier sample-rate comparison used a fixed 0.08 s regional beam interval at both 50 and
     100 Hz.
 Elbistan used 176 European stations at 30–50 degrees. Illapel used 635 North American
     stations at 70–90 degrees. Mandalay used 834 European stations at 70–90 degrees after
