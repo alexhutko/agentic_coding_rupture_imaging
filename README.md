@@ -10,7 +10,7 @@ This project compares four ways of imaging a large earthquake as its rupture unf
 
 Backprojection reference validation. Sumatra EU cluster thinning reproduced the 74 s main burst. Palu and Tohoku comparisons are published. The Tohoku absolute peak discrepancy remains open.
 
-Snapshot at 2026-12-01 18:00:00 PST.
+Snapshot at 2026-12-01 18:10:00 PST.
 
 ```text
 AI cost (est.)       $64.86 used  |  $935.14 budget left of $1,000
