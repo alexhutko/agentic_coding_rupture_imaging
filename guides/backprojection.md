@@ -29,7 +29,7 @@ Beam-power colors follow the time-integrated maps in Figure 3 of Lay et al. (201
 From the checkout, the following command processes the catalog origin for Wenchuan. The resource wrapper accounts for the entire process tree and leaves headroom for other users. Provide Python with ObsPy, NumPy, SciPy, Numba, Matplotlib, Pillow and Requests. FFmpeg writes the MP4 movies.
 
 ```sh
-python3 operations/resources.py --cpus 1 --ram-gb 8 -- python3 run_BP.py \
+python3 resource_monitoring/resources.py --cpus 1 --ram-gb 8 -- python3 codes/run_BP.py \
   -lat 31.002 -lon 103.322 -depth 19 -time 2008-05-12T06:28:01.57 \
   -mag 7.9 -id 2008_05_12_M7.9_Wenchuan_usp000g650 -ncpu 1
 ```
@@ -39,3 +39,11 @@ The event directory contains the station maps and seismograms, both stacks, poin
 ## Resolution of the source extent
 
 Each array has its own point-source test. For a rupture with a measurable track, project the spatial half-power widths of the point source onto that track's axis. We report the spatial extent as resolved when the measured length exceeds 1.5 times this width, the half-power response lies inside the grid, and isolated locations span at least the 25%-power duration of the point source. The factor of 1.5 is an empirical screening convention. The duration of the observed beam can exceed the point-source duration even when the stations do not resolve a rupture length or speed. At trial locations outside the direct-P branch for one or more stations the field is masked.
+
+## Peak tables and plotted times
+
+Each array has two EarthScope-style text files. The default file gives the signed Nth-root beam and the file with `_linear_` gives the linear beam. Each line is one source time in seconds from the catalog origin. Latitude and longitude give the position of the strongest observed grid cell. DataPeak and DataMedian give the maximum and spatial median over the grid with direct P coverage. ARFPeak gives the peak for the point-source calculation at the same time. The values retain their calculated scale from peak-normalized traces. The observations and point-source response have separate denominators in the relative-power figures. The files retain weak and pre-origin times. Consult the array’s half-power footprint table before interpreting a position as rupture migration. [EarthScope Wenchuan example](https://data.earthscope.org/archive/seismology/products/back_projections/events/2008/es-dp-bp_eseid-2695921/2008.05.12.06.27.BP.N.2.0.25to1.0Hz.EU.PeakAmps.txt)
+
+Figure 4 uses up to six observed local maxima. It always includes the largest observed power. Secondary pulses must reach the plotting threshold and be separated by at least half the averaging window. The observed and synthetic maps show the same times. Figures 2 and 6 label the local power peaks in each continuous series of isolated positions, including the strongest retained sample of every series. The movie provides every one-second location, with a filled dot for a weak or poorly resolved maximum. [Station-roster comparison](../validation/earthscope-stations/README.md)
+
+The [Wenchuan station-density test](../validation/station-density/README.md) compares matched subsets of 23, 50 and 100 stations with all 215 European stations. The point-source footprint constrains how much station thinning is appropriate for that particular aperture.

@@ -1,0 +1,209 @@
+"""Run one reference job in an accounted Linux cgroup with live host headroom.
+
+Usage: python3 resource_monitoring/resources.py --cpus 1 --ram-gb 3 -- COMMAND ...
+All workers reserve resources under the same admission lock. The parent slice
+limits their combined CPU and memory, including child processes such as FFmpeg.
+"""
+
+import argparse
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from resource_monitoring.common import STATE, caps, check_totals, disk_usage, lock, store
+
+SLICE = "ruptureimaging.slice"
+GROUP = (
+    Path(f"/sys/fs/cgroup/user.slice/user-{os.getuid()}.slice/user@{os.getuid()}.service") / SLICE
+)
+LEDGER = STATE / "local_usage.json"
+
+
+def stat_value(path, name):
+    return int(dict(line.split() for line in path.read_text().splitlines())[name])
+
+
+def account():
+    """Continue the project totals across restarts of the Linux cgroup or host."""
+    with lock(STATE / "local_usage.lock"):
+        history = (
+            json.loads(LEDGER.read_text())
+            if LEDGER.exists()
+            else dict(cpu_usec=0, peak_cpus=0.0, peak_memory_bytes=0)
+        )
+        try:
+            cpu = stat_value(GROUP / "cpu.stat", "usage_usec")
+            memory = int((GROUP / "memory.peak").read_text())
+            generation = (
+                Path("/proc/sys/kernel/random/boot_id").read_text().strip()
+                + ":"
+                + str(GROUP.stat().st_ino)
+            )
+        except FileNotFoundError:
+            return history
+        now = time.monotonic()
+        same = history.get("generation") == generation and cpu >= history.get("last_cpu", 0)
+        history["cpu_usec"] += cpu - history.get("last_cpu", 0) if same else cpu
+        dt = now - history.get("sample_time", now)
+        if same and dt >= 0.10:
+            history["peak_cpus"] = max(
+                history["peak_cpus"], (cpu - history["sample_cpu"]) / 1.0e6 / dt
+            )
+        if dt >= 0.10 or not same:
+            history.update(sample_time=now, sample_cpu=cpu)
+        history.update(
+            last_cpu=cpu,
+            generation=generation,
+            peak_memory_bytes=max(memory, history["peak_memory_bytes"]),
+        )
+        store(LEDGER, history)
+        return history
+
+
+def reading():
+    ticks = list(map(int, Path("/proc/stat").read_text().splitlines()[0].split()[1:9]))
+    own = stat_value(GROUP / "cpu.stat", "usage_usec") if GROUP.exists() else 0
+    return sum(ticks), ticks[3] + ticks[4], own, time.monotonic()
+
+
+def headroom(before, after, limits):
+    total, idle, own, seconds = [b - a for a, b in zip(before, after)]
+    busy = (os.cpu_count() or 1) * (1 - idle / max(1, total))
+    other = max(0.0, busy - own / (max(0.001, seconds) * 1.0e6))
+    cpu = min(limits.get("CPUS", float("inf")), 0.78 * (os.cpu_count() or 1) - other)
+    mem = {
+        k: int(v.split()[0]) * 1024
+        for k, v in [line.split(":", 1) for line in Path("/proc/meminfo").read_text().splitlines()]
+    }
+    own_mem = stat_value(GROUP / "memory.stat", "anon") if GROUP.exists() else 0
+    ram = min(
+        limits.get("RAM_GB", float("inf")) * 1e9,
+        mem["MemAvailable"] - 0.22 * mem["MemTotal"] + own_mem,
+    )
+    return cpu, ram
+
+
+def active_reservations():
+    paths = list((STATE / "reference-jobs").glob("*.json"))
+    # A single-job record from the initial baseline may still be active while
+    # the new admissions use per-job records. Both share the same Linux slice.
+    legacy = STATE / "reference-job.json"
+    if legacy.exists():
+        paths.append(legacy)
+    reservations = []
+    for path in paths:
+        try:
+            info = json.loads(path.read_text())
+            if (GROUP / info["unit"]).exists() or time.time() - info["started"] < 5:
+                reservations.append(info)
+        except FileNotFoundError:
+            pass
+    return reservations
+
+
+def constrain_slice(cpu, ram):
+    """Bound all reference process trees together, leaving 22% for other users."""
+    if cpu < 0.01 or ram <= 0:
+        raise RuntimeError("No shared reference capacity")
+    subprocess.run(
+        [
+            "systemctl",
+            "--user",
+            "set-property",
+            "--runtime",
+            SLICE,
+            f"CPUQuota={max(1, int(cpu * 100))}%",
+            f"MemoryMax={int(ram)}",
+            "MemorySwapMax=0",
+        ],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+
+
+def run(args):
+    if not args.command or args.cpus <= 0 or args.ram_gb <= 0:
+        raise ValueError("Supply a command and positive resources")
+    usage_file = STATE / "ai-account.json"
+    if not usage_file.exists():
+        raise ValueError("Refresh project status before starting a reference job")
+    reserve = int(args.ram_gb * 1e9)
+    unit = f"rupture-reference-{os.getpid()}.scope"
+    active = STATE / "reference-jobs" / (unit + ".json")
+    command = args.command[1:] if args.command[0] == "--" else args.command
+    with lock(STATE / "reference-admission.lock"):
+        limits = caps()
+        if check_totals(limits, account(), json.loads(usage_file.read_text()), disk_usage()):
+            raise ValueError("Project budget reached")
+        before = reading()
+        time.sleep(0.3)
+        after = reading()
+        cpu, ram = headroom(before, after, limits)
+        booked = active_reservations()
+        if (
+            cpu - sum(j["cpus"] for j in booked) < args.cpus
+            or ram - sum(j["reserved_memory"] for j in booked) < reserve
+        ):
+            raise ValueError("Insufficient shared host headroom for the requested reservation")
+        constrain_slice(cpu, ram)
+        child = subprocess.Popen(
+            [
+                "systemd-run",
+                "--user",
+                "--quiet",
+                "--scope",
+                "--unit",
+                unit,
+                "--slice",
+                SLICE,
+                "-p",
+                f"CPUQuota={100 * args.cpus}%",
+                "-p",
+                f"MemoryMax={reserve}",
+                "-p",
+                "MemorySwapMax=0",
+                "--",
+                *command,
+            ]
+        )
+        store(active, dict(unit=unit, cpus=args.cpus, reserved_memory=reserve, started=time.time()))
+    try:
+        next_check = 0
+        while child.poll() is None:
+            time.sleep(1)
+            if child.poll() is not None:
+                break
+            before, after = after, reading()
+            usage = account()
+            with lock(STATE / "reference-admission.lock"):
+                limits = caps()
+                cpu, ram = headroom(before, after, limits)
+                if ram < sum(j["reserved_memory"] for j in active_reservations()):
+                    raise RuntimeError(
+                        "Stopping reference job because host memory headroom fell below reservations"
+                    )
+                constrain_slice(cpu, ram)
+            if time.monotonic() >= next_check:
+                if check_totals(limits, usage, json.loads(usage_file.read_text()), disk_usage()):
+                    raise RuntimeError("Project budget reached")
+                next_check = time.monotonic() + 60
+        return child.wait()
+    finally:
+        if child.poll() is None:
+            subprocess.run(["systemctl", "--user", "stop", unit], check=False)
+            child.wait()
+        active.unlink(missing_ok=True)
+        account()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--cpus", type=int, required=True)
+    parser.add_argument("--ram-gb", type=float, required=True)
+    parser.add_argument("command", nargs=argparse.REMAINDER)
+    sys.exit(run(parser.parse_args()))

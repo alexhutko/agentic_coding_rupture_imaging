@@ -1,0 +1,51 @@
+"""Preserve the four reading levels requested for the published operating report."""
+
+from pathlib import Path
+import re
+import unittest
+
+
+class ReportTests(unittest.TestCase):
+    def test_first_level_is_operating_summary_and_each_level_expands(self):
+        repo = Path(__file__).resolve().parents[1]
+        simple = (repo / "STATUS.txt").read_text().strip()
+        report = (repo / "STATUS_detailed.txt").read_text()
+        parts = re.split(r"(?m)^([1-4]\. [^\n]+)\n\n", report)
+        levels = [s.strip() for s in parts[2::2]]
+        self.assertEqual(len(levels), 4)
+        self.assertEqual(levels[0], simple)
+        self.assertIn("Phase ", simple)
+        self.assertIn("Catalog ", simple)
+        for first, second in zip(levels, levels[1:]):
+            self.assertGreater(len(second.split()), len(first.split()))
+            self.assertGreater(len(second.splitlines()), len(first.splitlines()))
+
+    def test_project_document_index_pairs_markdown_with_existing_pdfs(self):
+        repo = Path(__file__).resolve().parents[1]
+        index = (repo / "README.md").read_text().split("## Project documents", 1)[1]
+        pairs = re.findall(r"\[Markdown\]\(([^)]+)\) \| \[PDF\]\(([^)]+)\)", index)
+        expected = {"README", "STATUS", "STATUS_detailed", "README_prompt", "USAGE_CAP", "metaprompt",
+                    "AGENTS", "Current_sticking_points", "DECISIONS", "Project_iteration", "TILLICUM"}
+        self.assertEqual({Path(md).stem for md, _ in pairs}, expected)
+        for md, pdf in pairs:
+            self.assertTrue((repo / md).is_file(), md)
+            self.assertTrue((repo / pdf).is_file(), pdf)
+            self.assertEqual(Path(pdf).stem, Path(md).stem)
+
+    def test_wrapped_copy_preserves_long_station_rows_in_raw_table(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from resource_monitoring import print_docs
+
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            source = root / "stations_EU.txt"
+            line = "EU TEST -- HHZ " + " ".join(str(n) for n in range(100))
+            source.write_text(line + "\n")
+            with patch.object(print_docs, "REPO", root):
+                print_docs.wrapped_markdown(source)
+            copy = source.with_suffix(".md").read_text()
+            display = copy.split("```text\n", 1)[1].split("```")[0]
+            self.assertLessEqual(max(map(len, display.splitlines())), 88)
+            self.assertEqual(display.split(), line.split())
+            self.assertEqual(source.read_text(), line + "\n")

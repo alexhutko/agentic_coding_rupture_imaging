@@ -6,7 +6,7 @@ The catalog origin is 06:28:01.570 UTC at 31.002°, 103.322°, depth 19.0 km. Th
 
 ![Stations used by each array](Wenchuan_station_arrays.png)
 
-Station coverage for Wenchuan, China. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Vector figure](Wenchuan_station_arrays.pdf)
+Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Vector figure](Wenchuan_station_arrays.pdf)
 
 ## Regional arrays and the global stack
 
@@ -23,17 +23,31 @@ Station coverage for Wenchuan, China. Colors identify the regional arrays. Open 
 
 Wenchuan, China. Figure 5. All arrays for the event of 2008-05-12T06:28:01 (M 7.9). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [Vector figure](Wenchuan_fig5_arrays.pdf)
 
+## Peak amplitudes
+
+One row per source time, in the six-column EarthScope format. Individual array files retain the calculated beam power. The combined image gives equal weight to the normalized regional images.
+
+| Array | Signed Nth-root stack | Linear stack |
+|---|---|---|
+| Europe (azimuth 315°) | [Peak amplitudes](EU_az315/Wenchuan_EU_az315_PeakAmps.txt) | [Peak amplitudes](EU_az315/Wenchuan_EU_az315_linear_PeakAmps.txt) |
+| Alaska (azimuth 20°) | [Peak amplitudes](AK_az020/Wenchuan_AK_az020_PeakAmps.txt) | [Peak amplitudes](AK_az020/Wenchuan_AK_az020_linear_PeakAmps.txt) |
+| Australia (azimuth 165°) | [Peak amplitudes](AU_az165/Wenchuan_AU_az165_PeakAmps.txt) | [Peak amplitudes](AU_az165/Wenchuan_AU_az165_linear_PeakAmps.txt) |
+| Africa (azimuth 245°) | [Peak amplitudes](AF_az245/Wenchuan_AF_az245_PeakAmps.txt) | [Peak amplitudes](AF_az245/Wenchuan_AF_az245_linear_PeakAmps.txt) |
+| Australia (azimuth 115°) | [Peak amplitudes](AU_az115/Wenchuan_AU_az115_PeakAmps.txt) | [Peak amplitudes](AU_az115/Wenchuan_AU_az115_linear_PeakAmps.txt) |
+| Global (GSN) | [Peak amplitudes](GLOBAL_LF/Wenchuan_GLOBAL_LF_PeakAmps.txt) | [Peak amplitudes](GLOBAL_LF/Wenchuan_GLOBAL_LF_linear_PeakAmps.txt) |
+| Combined regional image | [Peak amplitudes](Wenchuan_COMBINED_PeakAmps.txt) | [Peak amplitudes](Wenchuan_COMBINED_linear_PeakAmps.txt) |
+
 ## Comparison with EarthScope
 
-Each pair uses a common catalog time origin. The separation below is between the strongest locations in the two calculations. These locations can belong to different pulses. The correlation uses the full common peak-power time interval. Overlapping station symbols limit counts from archived raster maps.
+Each pair uses a common catalog time origin. The separation below is between the strongest locations in the two calculations. These locations can belong to different pulses. The correlation uses the full common peak-power time interval. EarthScope station counts come from published final trace lists. An unreported count means the release omits a roster.
 
 | Array used here | EarthScope array | N here | N EarthScope | Peak here (s) | Peak at EarthScope (s) | Separation (km) | Correlation |
 |---|---|---:|---:|---:|---:|---:|---:|
-| [Europe (azimuth 315°)](EU_az315/README.md) | EU | 215 | ≥ 29 | 57.0 | 26.4 | 86 | 0.79 |
-| [Alaska (azimuth 20°)](AK_az020/README.md) | NA | 37 | ≥ 23 | 53.0 | 32.4 | 61 | 0.78 |
-| [Australia (azimuth 165°)](AU_az165/README.md) | AU | 31 | ≥ 34 | 53.0 | 51.4 | 21 | 0.86 |
-| [Australia (azimuth 115°)](AU_az115/README.md) | AU | 15 | ≥ 34 | 54.0 | 51.4 | 22 | 0.65 |
-| [Global (GSN)](GLOBAL_LF/README.md) | GSN | 39 | ≥ 77 | 30.0 | 27.4 | 22 | 0.92 |
+| [Australia (azimuth 165°)](AU_az165/README.md) | AU | 31 | unreported | 53.0 | 51.4 | 21 | 0.86 |
+| [Australia (azimuth 115°)](AU_az115/README.md) | AU | 15 | unreported | 54.0 | 51.4 | 22 | 0.65 |
+| [Europe (azimuth 315°)](EU_az315/README.md) | EU | 215 | unreported | 57.0 | 26.4 | 86 | 0.79 |
+| [Global (GSN)](GLOBAL_LF/README.md) | GSN | 39 | unreported | 30.0 | 27.4 | 22 | 0.92 |
+| [Alaska (azimuth 20°)](AK_az020/README.md) | NA | 37 | unreported | 53.0 | 32.4 | 61 | 0.78 |
 
 [Numerical comparison](EarthScope-comparison.tsv) · [EarthScope archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2008/es-dp-bp_eseid-2695921/)
 
@@ -44,5 +58,3 @@ Each pair uses a common catalog time origin. The separation below is between the
 Xu et al. found northeastward rupture over about 300 km and 110 s, with strong pulses at 0, 23 and 57 s. Their 23 s pulse was strongest. Their regional arrays comprised 44 stations in Alaska, 30 in Australia and 46 in Europe. Their Australian stations spanned azimuths 105°–189°. Here that broad aperture is represented by two distinct azimuth ranges. The paper also used a spatially thinned global array of 70 stations. Those numbers refer to the published experiment. The archived EarthScope station maps are treated separately. [Xu et al. (2009), Table 1 and source histories](https://doi.org/10.1029/2008GC002335)
 
 Several independent arrays recover northeastward source motion. The European array gives an azimuth of 44° for the fitted rupture axis and a late maximum at 57 s. EarthScope's European maximum falls at 26.4 s on the same clock. Their strongest positions are 86 km apart. Those maxima correspond to different parts of the rupture. The global low-frequency array and the 165° Australian array agree more closely with EarthScope on the time of the strongest pulse. Thus the direction of rupture is better established than its ranking of individual pulses. The 15-station Australian group should carry less weight in that ranking. Its independent peak-power correlation with EarthScope is 0.65. [Array measurements](array-results.csv) · [EarthScope comparison](EarthScope-comparison.tsv)
-
-All six movies were decoded at their first, middle and last frames. They contain 181 one-second images plus the two integrated maps. [Frame checks](movie-check.tsv)

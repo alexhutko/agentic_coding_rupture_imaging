@@ -1,10 +1,7 @@
-Wenchuan, China. Figure 6. Linear stack (left) and Nth-root stack (right) for the event of
-2008-05-12T06:28:01, array EU_az315, from the same aligned traces, grid and windows. Shading: beam
-power summed over time (left color bar). Circles: location of the largest beam power at each second
-with an isolated half-power lobe above the plotting threshold relative to the maximum; their color
-is the time after origin (right color bar; times beyond the end of the bar keep the last color),
-their area is proportional to power; thick outlines with labels are bursts. Bottom: largest beam
-power against time for both stacks and for the array response; the circles on the two curves are the
-same peaks as on the maps, with the same colors. The linear stack keeps true relative amplitudes but
-has a higher background; the Nth-root stack is sharper but distorts amplitudes. Europe (azimuth
-315°). N stations = 215. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Wenchuan, China. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same
+stations and time windows. Shading gives time-integrated power, normalized separately for each map.
+Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in
+seconds after origin and marks a local power maximum or the strongest retained sample in a
+continuous interval. Circle area scales with beam power. The lower panel shows peak power across the
+grid for both stacks and the point-source response. Europe (azimuth 315°). N stations = 215.
+Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

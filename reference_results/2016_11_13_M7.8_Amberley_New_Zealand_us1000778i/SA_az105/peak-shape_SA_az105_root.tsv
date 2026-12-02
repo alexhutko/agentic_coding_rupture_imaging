@@ -1,0 +1,182 @@
+time_s	n_half_power_lobes	main_lobe_cells	fraction_inside_array_response	assessment
+-30	0	0	nan	below threshold
+-29	0	0	nan	below threshold
+-28	0	0	nan	below threshold
+-27	0	0	nan	below threshold
+-26	0	0	nan	below threshold
+-25	0	0	nan	below threshold
+-24	0	0	nan	below threshold
+-23	0	0	nan	below threshold
+-22	0	0	nan	below threshold
+-21	0	0	nan	below threshold
+-20	0	0	nan	below threshold
+-19	0	0	nan	below threshold
+-18	0	0	nan	below threshold
+-17	0	0	nan	below threshold
+-16	0	0	nan	below threshold
+-15	0	0	nan	below threshold
+-14	0	0	nan	below threshold
+-13	0	0	nan	below threshold
+-12	0	0	nan	below threshold
+-11	0	0	nan	below threshold
+-10	0	0	nan	below threshold
+-9	0	0	nan	below threshold
+-8	0	0	nan	below threshold
+-7	0	0	nan	below threshold
+-6	0	0	nan	below threshold
+-5	0	0	nan	below threshold
+-4	0	0	nan	below threshold
+-3	0	0	nan	below threshold
+-2	0	0	nan	below threshold
+-1	0	0	nan	below threshold
+0	0	0	nan	below threshold
+1	0	0	nan	below threshold
+2	2	303	0.9934	half-power contour reaches boundary
+3	2	362	1.0000	half-power contour reaches boundary
+4	3	452	1.0000	half-power contour reaches boundary
+5	5	626	0.9617	half-power contour reaches boundary
+6	5	1117	1.0000	half-power contour reaches boundary
+7	3	1160	0.9862	half-power contour reaches boundary
+8	3	1200	0.9917	half-power contour reaches boundary
+9	3	1258	0.9889	half-power contour reaches boundary
+10	3	1307	0.9893	half-power contour reaches boundary
+11	4	1346	0.9829	separate half-power lobes
+12	4	1396	0.9749	separate half-power lobes
+13	4	1445	0.9702	separate half-power lobes
+14	4	1489	0.9590	separate half-power lobes
+15	4	1527	0.9587	separate half-power lobes
+16	4	1572	0.9402	separate half-power lobes
+17	4	1612	0.9293	separate half-power lobes
+18	4	1637	0.9224	separate half-power lobes
+19	4	1679	0.9095	separate half-power lobes
+20	4	1702	0.8878	half-power contour reaches boundary
+21	4	1732	0.8764	half-power contour reaches boundary
+22	4	1743	0.8709	half-power contour reaches boundary
+23	5	1760	0.8591	half-power contour reaches boundary
+24	6	1713	0.8634	half-power contour reaches boundary
+25	7	1669	0.8928	half-power contour reaches boundary
+26	9	1638	0.8822	half-power contour reaches boundary
+27	9	2293	0.6686	half-power contour reaches boundary
+28	9	2245	0.6824	half-power contour reaches boundary
+29	6	2240	0.6866	half-power contour reaches boundary
+30	6	2254	0.6823	half-power contour reaches boundary
+31	6	2264	0.6793	half-power contour reaches boundary
+32	6	2268	0.6781	half-power contour reaches boundary
+33	6	2278	0.6752	half-power contour reaches boundary
+34	6	2321	0.6626	half-power contour reaches boundary
+35	6	2529	0.6081	half-power contour reaches boundary
+36	6	2444	0.6211	half-power contour reaches boundary
+37	6	2585	0.5876	half-power contour reaches boundary
+38	5	2763	0.5476	half-power contour reaches boundary
+39	5	2919	0.5187	half-power contour reaches boundary
+40	5	3377	0.4554	half-power contour reaches boundary
+41	5	2991	0.5132	half-power contour reaches boundary
+42	5	2640	0.5792	half-power contour reaches boundary
+43	5	2275	0.6730	half-power contour reaches boundary
+44	5	2028	0.7204	half-power contour reaches boundary
+45	5	1856	0.7802	half-power contour reaches boundary
+46	5	1754	0.8181	half-power contour reaches boundary
+47	6	1747	0.8122	half-power contour reaches boundary
+48	7	1978	0.7361	half-power contour reaches boundary
+49	6	1766	0.7928	half-power contour reaches boundary
+50	6	1610	0.8714	half-power contour reaches boundary
+51	7	1512	0.9173	half-power contour reaches boundary
+52	8	1482	0.9069	half-power contour reaches boundary
+53	6	1135	1.0000	half-power contour reaches boundary
+54	6	1195	0.9983	half-power contour reaches boundary
+55	3	1242	0.9936	half-power contour reaches boundary
+56	3	1276	0.9922	half-power contour reaches boundary
+57	3	1323	0.9758	half-power contour reaches boundary
+58	3	1358	0.9860	half-power contour reaches boundary
+59	3	1394	0.9878	half-power contour reaches boundary
+60	3	1417	0.9809	half-power contour reaches boundary
+61	3	1438	0.9743	separate half-power lobes
+62	3	1447	0.9696	separate half-power lobes
+63	3	1451	0.9635	separate half-power lobes
+64	3	1460	0.9630	separate half-power lobes
+65	4	1461	0.9500	separate half-power lobes
+66	4	1456	0.9492	half-power contour reaches boundary
+67	7	1468	0.9339	half-power contour reaches boundary
+68	7	3405	0.3965	half-power contour reaches boundary
+69	10	2393	0.4304	half-power contour reaches boundary
+70	3	2296	0.5235	half-power contour reaches boundary
+71	4	2194	0.6308	half-power contour reaches boundary
+72	4	2050	0.6980	half-power contour reaches boundary
+73	3	1894	0.7608	half-power contour reaches boundary
+74	3	1789	0.8072	half-power contour reaches boundary
+75	3	1685	0.8540	half-power contour reaches boundary
+76	3	1612	0.8877	half-power contour reaches boundary
+77	3	1562	0.9104	half-power contour reaches boundary
+78	3	1523	0.9383	separate half-power lobes
+79	3	1477	0.9431	separate half-power lobes
+80	3	1446	0.9772	separate half-power lobes
+81	4	1409	0.9659	half-power contour reaches boundary
+82	4	1382	0.9653	half-power contour reaches boundary
+83	6	1350	0.9837	half-power contour reaches boundary
+84	4	1070	0.9636	half-power contour reaches boundary
+85	4	1278	0.9828	half-power contour reaches boundary
+86	4	1419	0.9859	half-power contour reaches boundary
+87	3	1437	0.9840	half-power contour reaches boundary
+88	5	1420	0.9768	half-power contour reaches boundary
+89	5	1391	0.9863	half-power contour reaches boundary
+90	5	1369	0.9825	half-power contour reaches boundary
+91	5	1316	0.9856	half-power contour reaches boundary
+92	6	1278	0.9851	half-power contour reaches boundary
+93	9	1237	0.9968	half-power contour reaches boundary
+94	13	964	1.0000	half-power contour reaches boundary
+95	12	817	0.9547	half-power contour reaches boundary
+96	7	656	0.9954	half-power contour reaches boundary
+97	5	558	1.0000	half-power contour reaches boundary
+98	4	545	1.0000	half-power contour reaches boundary
+99	4	603	1.0000	half-power contour reaches boundary
+100	3	648	0.9784	half-power contour reaches boundary
+101	3	1379	0.8267	half-power contour reaches boundary
+102	3	1366	0.7782	half-power contour reaches boundary
+103	3	1317	0.7434	half-power contour reaches boundary
+104	3	1239	0.7022	half-power contour reaches boundary
+105	3	1138	0.6450	half-power contour reaches boundary
+106	3	1021	0.6445	half-power contour reaches boundary
+107	2	887	0.7159	half-power contour reaches boundary
+108	2	748	0.8449	half-power contour reaches boundary
+109	2	601	0.9717	half-power contour reaches boundary
+110	2	476	1.0000	half-power contour reaches boundary
+111	4	380	1.0000	half-power contour reaches boundary
+112	4	820	0.8061	half-power contour reaches boundary
+113	7	623	0.8925	half-power contour reaches boundary
+114	11	477	0.9958	half-power contour reaches boundary
+115	12	1163	1.0000	half-power contour reaches boundary
+116	14	1147	0.9991	half-power contour reaches boundary
+117	10	630	0.9095	half-power contour reaches boundary
+118	6	803	0.9514	half-power contour reaches boundary
+119	5	981	0.9796	half-power contour reaches boundary
+120	4	1104	0.9828	half-power contour reaches boundary
+121	4	1168	0.9769	half-power contour reaches boundary
+122	4	1144	0.9878	half-power contour reaches boundary
+123	5	1112	0.9901	half-power contour reaches boundary
+124	7	1087	0.9982	half-power contour reaches boundary
+125	8	1055	0.9981	half-power contour reaches boundary
+126	9	1037	1.0000	half-power contour reaches boundary
+127	9	639	0.8607	half-power contour reaches boundary
+128	7	511	0.9706	half-power contour reaches boundary
+129	5	415	1.0000	half-power contour reaches boundary
+130	5	354	1.0000	half-power contour reaches boundary
+131	14	1086	0.3582	half-power contour reaches boundary
+132	0	0	nan	below threshold
+133	10	944	1.0000	half-power contour reaches boundary
+134	5	972	1.0000	half-power contour reaches boundary
+135	4	1010	1.0000	half-power contour reaches boundary
+136	3	1044	0.9885	half-power contour reaches boundary
+137	3	1076	0.9870	half-power contour reaches boundary
+138	3	1108	0.9865	half-power contour reaches boundary
+139	3	1091	0.9615	half-power contour reaches boundary
+140	6	1007	0.9752	half-power contour reaches boundary
+141	6	883	0.9581	half-power contour reaches boundary
+142	7	748	0.9158	half-power contour reaches boundary
+143	7	618	0.9903	half-power contour reaches boundary
+144	7	517	0.9961	half-power contour reaches boundary
+145	6	571	1.0000	half-power contour reaches boundary
+146	4	586	1.0000	half-power contour reaches boundary
+147	3	563	1.0000	half-power contour reaches boundary
+148	2	491	1.0000	half-power contour reaches boundary
+149	4	383	1.0000	half-power contour reaches boundary
+150	7	322	1.0000	half-power contour reaches boundary

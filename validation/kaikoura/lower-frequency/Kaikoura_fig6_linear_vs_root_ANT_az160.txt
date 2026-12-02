@@ -1,10 +1,7 @@
-Kaikōura, New Zealand. Figure 6. Linear stack (left) and Nth-root stack (right) for the event of
-2016-11-13T11:02:56, array ANT_az160, from the same aligned traces, grid and windows. Shading: beam
-power summed over time (left color bar). Circles: location of the largest beam power at each second
-with an isolated half-power lobe above the plotting threshold relative to the maximum; their color
-is the time after origin (right color bar; times beyond the end of the bar keep the last color),
-their area is proportional to power; thick outlines with labels are bursts. Bottom: largest beam
-power against time for both stacks and for the array response; the circles on the two curves are the
-same peaks as on the maps, with the same colors. The linear stack keeps true relative amplitudes but
-has a higher background; the Nth-root stack is sharper but distorts amplitudes. Antarctica and
-southern South America. N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Kaikōura, New Zealand. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same
+stations and time windows. Shading gives time-integrated power, normalized separately for each map.
+Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in
+seconds after origin and marks a local power maximum or the strongest retained sample in a
+continuous interval. Circle area scales with beam power. The lower panel shows peak power across the
+grid for both stacks and the point-source response. Antarctica and southern South America. N
+stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

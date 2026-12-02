@@ -1,0 +1,11 @@
+Kaikōura, New Zealand. Figure 3. Rupture speed estimate for the event of 2016-11-13T11:02:56, array
+JP_az315. Position of the largest beam power (Nth-root stack) at each second, projected on the
+rupture axis through the epicenter (positive toward the side with more power), against time. Gray
+lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line
+through the origin (the hypocenter at the origin time) for the points on the positive side up to the
+time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with
+a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of
+the summed power of the points lies. None of these is drawn if the source is not resolved. Red
+dashes: the same projection for the array response, i.e. the apparent motion that a stationary point
+source would show. The slope measures apparent migration along this axis. East Asia (azimuth 315°).
+N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

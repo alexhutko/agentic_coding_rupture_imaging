@@ -1,10 +1,8 @@
-Wenchuan, China. Figure 4. Data (left) and array response function (right) for the event of
-2008-05-12T06:28:01, array AK_az020, Nth-root stack, with identical map extent, color scale and
-processing. The array response is obtained by replacing every seismogram by a triangle of 5.0 s base
-width at the predicted P time (a point source at the hypocenter at the origin time), filtered and
-stacked like the data. Top: beam power summed over time. Middle: six snapshots between the first and
-last time the peak power exceeds 10% of its maximum (dotted lines in the bottom panels); each
-snapshot is scaled to its own maximum, given in the title as a percentage of the largest value of
-the sequence. Bottom: largest beam power on the grid against time. Features of the data image that
-are no larger and no longer-lasting than the array response carry no information about the rupture.
-Alaska (azimuth 20°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Wenchuan, China. Figure 4. Observed beam power (left) and the response to a point source at the
+hypocenter (right). The synthetic P pulse is a triangle 5 s wide, filtered and stacked with the
+observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both
+snapshot series use the observed local maxima marked on the lower left curve, including its 100%
+maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after
+origin. Snapshot color and printed percentages are relative to the maximum over all times in that
+column. The final snapshot in each series carries a distance scale. Alaska (azimuth 20°). N stations
+= 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

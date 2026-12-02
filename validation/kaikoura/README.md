@@ -37,3 +37,13 @@ For this Antarctic array the adopted first pass uses 0.025–0.25 Hz, ±7.5 s an
 **Figure 4.** Kaikōura, New Zealand. Upper panels show the signed low-frequency stack and the portion sampled by MCCC. Dashed lines mark the required fraction of peak amplitude. Lower panels show broadband P at C1.LL01 in Chile and IU.QSPA at the South Pole after each set of low-frequency corrections. Traces are normalized by peak amplitude. [Vector figure](Kaikoura_first_pass_windows.pdf)
 
 The full regional calculation with the adopted settings retained 51 of the original 57 candidates. The largest 0.25–1 Hz beam occurred at 66 s. [Revised figures, station decisions and movie](lower-frequency/README.md) · [Whole-event CPU timings](../timing/README.md)
+
+## Peak amplitudes by source time
+
+The files contain time from origin, peak latitude and longitude, observed maximum and median power, and maximum point-source power at every second. [Signed second-root stack](Kaikoura_ANT_az160_PeakAmps.txt) · [Linear stack](Kaikoura_ANT_az160_linear_PeakAmps.txt) · [Figure 4 snapshot times](Kaikoura_fig4_snapshot_times_ANT_az160.tsv)
+
+## Early and late radiation across the full station search
+
+![Time histories for seven Kaikōura arrays](Kaikoura_early_late_pulses.png)
+
+Relative peak power is scaled separately for each array. The 64-station Antarctic group gives its largest peak at 67 s. The 21-station Antarctic group gives its largest peak at 18 s. Each records both pulses. [Vector figure](Kaikoura_early_late_pulses.pdf) · [Array measurements](Kaikoura_array_pulses.tsv) · [All seven arrays](../../reference_results/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)

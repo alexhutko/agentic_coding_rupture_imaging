@@ -13,3 +13,7 @@ The fixed input comprises 57 stations in Antarctica and southern South America. 
 **Movie.** Kaikōura, New Zealand. Observed and point-source power are sampled every second and displayed at six frames per second. The time-integrated maps appear at the beginning and end. [View movie](Kaikoura_anim_ANT_az160.mp4) · [Frame checks](movie-check.tsv)
 
 [First-pass sensitivity](../README.md) · [Whole-event timings](../../timing/README.md)
+
+## Peak amplitudes by source time
+
+The files contain time from origin, peak latitude and longitude, observed maximum and median power, and maximum point-source power at every second. [Signed second-root stack](Kaikoura_ANT_az160_PeakAmps.txt) · [Linear stack](Kaikoura_ANT_az160_linear_PeakAmps.txt) · [Figure 4 snapshot times](Kaikoura_fig4_snapshot_times_ANT_az160.tsv)

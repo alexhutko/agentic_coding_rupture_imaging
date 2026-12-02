@@ -1,0 +1,1365 @@
+#!/usr/bin/env python3
+"""Backproject teleseismic P seismograms for one earthquake.
+
+The catalog hypocenter and origin time define the travel-time reference.
+Query the federated inventory, read a vertical seismogram and instrument
+response at each station, and group stations by source-to-station azimuth.
+Within each array measure static corrections from the first P arrivals,
+thin unusually dense clusters, then form linear and signed Nth-root beams.
+Compute the response of the same array to a point source at the hypocenter.
+Save station lists, corrections, time-dependent images and illustrated results.
+See guides/backprojection.md for units and interpretation.
+"""
+
+import os
+import sys
+
+HERE = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+
+# If this script is started with a Python that has no ObsPy, and the
+# project's own environment exists, start again with that Python.  This is
+# what makes "./run_BP.py ..." work without activating anything.
+try:
+    import obspy  # noqa: F401
+except ImportError:
+    venv_python = os.path.join(HERE, ".venv", "bin", "python")
+    if os.path.exists(venv_python) and not sys.prefix.startswith(
+        os.path.join(HERE, ".venv")
+    ):
+        os.execv(venv_python, [venv_python] + sys.argv)
+    raise SystemExit("STOP: ObsPy is not installed (see README.md for the setup).")
+
+# One thread per process for the numerical libraries: the parallel part of
+# this code is one process per array, and extra threads only get in the way.
+for name in ["OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"]:
+    os.environ.setdefault(name, "1")
+
+import argparse  # noqa: E402
+import glob  # noqa: E402
+import multiprocessing  # noqa: E402
+import resource  # noqa: E402
+import subprocess  # noqa: E402
+import time  # noqa: E402
+
+import numpy as np  # noqa: E402
+from obspy import UTCDateTime  # noqa: E402
+
+import bp_align  # noqa: E402
+import bp_data  # noqa: E402
+import bp_metrics  # noqa: E402
+import bp_params  # noqa: E402
+import bp_stack  # noqa: E402
+
+
+def read_command_line():
+    """Define and read the command-line options."""
+    p = argparse.ArgumentParser(
+        description="Teleseismic P-wave backprojection (linear and Nth-root beam stacking).",
+        epilog="Example: ./run_BP.py -lat -36.122 -lon -72.898 -depth 22.9 "
+        "-time 2010-02-27T06:34:11.53 -mag 8.8",
+    )
+    p.add_argument("-lat", type=float, required=True, help="hypocenter latitude (deg)")
+    p.add_argument("-lon", type=float, required=True, help="hypocenter longitude (deg)")
+    p.add_argument("-depth", type=float, required=True, help="hypocenter depth (km)")
+    p.add_argument(
+        "-time",
+        type=str,
+        required=True,
+        help="origin time, UTC, e.g. 2010-02-27T06:34:11.53",
+    )
+    p.add_argument(
+        "-mag",
+        type=float,
+        default=None,
+        help="magnitude used for scaling (default: looked up at USGS ComCat, else 7.5)",
+    )
+    p.add_argument(
+        "-id", type=str, default=None, help="label for output directory and files"
+    )
+    p.add_argument(
+        "-fast",
+        action="store_true",
+        help="quick look: one regional array, no global "
+        "low-frequency run, fewer figures, PNG only",
+    )
+    p.add_argument(
+        "-arrays",
+        type=str,
+        default="auto",
+        help="auto (default), or a list from NA,EU,AU (fixed EarthScope centers), or none",
+    )
+    p.add_argument(
+        "-narrays",
+        type=int,
+        default=None,
+        help="maximum number of azimuthal arrays (8 by default)",
+    )
+    p.add_argument(
+        "-azwidth",
+        type=float,
+        default=bp_params.AZ_HALFWIDTH,
+        help="half-width of the azimuth window of an array (deg)",
+    )
+    p.add_argument(
+        "-minarr",
+        type=int,
+        default=bp_params.MIN_ARRAY_STA,
+        help="fewest stations to form an array",
+    )
+    p.add_argument(
+        "-dmin", type=float, default=None, help="smallest station distance (deg)"
+    )
+    p.add_argument(
+        "-dmax", type=float, default=None, help="largest station distance (deg)"
+    )
+    p.add_argument(
+        "-peakfraction",
+        type=float,
+        default=0.05,
+        help="minimum fraction of the event peak for an isolated source dot",
+    )
+    p.add_argument(
+        "-prepared",
+        action="store_true",
+        help="use the previously acquired federated inputs for this event",
+    )
+    p.add_argument(
+        "-localdir",
+        type=str,
+        default=None,
+        help="directory with extra waveform and StationXML files",
+    )
+    p.add_argument(
+        "-nofdsn", action="store_true", help="use only the files in -localdir"
+    )
+    p.add_argument(
+        "-fmin",
+        type=float,
+        default=bp_params.BAND_HIGH[0],
+        help="BP band, low corner (Hz)",
+    )
+    p.add_argument(
+        "-fmax",
+        type=float,
+        default=bp_params.BAND_HIGH[1],
+        help="BP band, high corner (Hz)",
+    )
+    p.add_argument(
+        "-nolf", action="store_true", help="skip the global low-frequency run"
+    )
+    p.add_argument(
+        "-lfmin",
+        type=float,
+        default=bp_params.BAND_LOW[0],
+        help="global run, low corner (Hz)",
+    )
+    p.add_argument(
+        "-lfmax",
+        type=float,
+        default=bp_params.BAND_LOW[1],
+        help="global run, high corner (Hz)",
+    )
+    p.add_argument(
+        "-nroot",
+        type=int,
+        default=bp_params.NROOT,
+        help="stacking root N of the main result (1 = linear)",
+    )
+    p.add_argument(
+        "-twin",
+        type=float,
+        default=None,
+        help="beam power window (s); default 2.5 periods",
+    )
+    p.add_argument(
+        "-tavg", type=float, default=None, help="frame averaging (s); 0 turns it off"
+    )
+    p.add_argument(
+        "-tstart",
+        type=float,
+        default=None,
+        help="BP start time (s after origin; default -30)",
+    )
+    p.add_argument(
+        "-tend", type=float, default=None, help="BP end time (s after origin)"
+    )
+    p.add_argument(
+        "-gridhw", type=float, default=None, help="grid half-width (deg of latitude)"
+    )
+    p.add_argument(
+        "-gridstep", type=float, default=None, help="grid step (deg of latitude)"
+    )
+    p.add_argument(
+        "-ttmodel",
+        type=str,
+        default=bp_params.TT_MODEL,
+        help="TauP model for travel times",
+    )
+    p.add_argument(
+        "-xcwin",
+        type=float,
+        default=None,
+        help="length of the low-band alignment window (s)",
+    )
+    p.add_argument(
+        "-firsthighpass",
+        type=float,
+        help="first-pass high-pass corner (Hz); 0.025 for the Kaikōura Antarctic test",
+    )
+    p.add_argument(
+        "-firstfraction",
+        type=float,
+        help="require this fraction of peak signed low-frequency stack amplitude in the P window",
+    )
+    p.add_argument(
+        "-xcmaxlag",
+        type=float,
+        default=None,
+        help="largest alignment shift (s)",
+    )
+    p.add_argument(
+        "-ccmin",
+        type=float,
+        default=None,
+        help="correlation threshold (default 0.55; 0.45 global)",
+    )
+    p.add_argument(
+        "-snrmin",
+        type=float,
+        default=bp_params.SNR_MIN,
+        help="signal-to-noise threshold",
+    )
+    p.add_argument(
+        "-norefine",
+        action="store_true",
+        help="skip the second (BP band) alignment pass",
+    )
+    p.add_argument(
+        "-tri", type=float, default=None, help="ARF triangle base width (s); 0 = spike"
+    )
+    p.add_argument(
+        "-normwin",
+        type=float,
+        default=None,
+        help="end of the trace normalization window (s after P). Default: chosen for each "
+        "array from a stack of its aligned P waves",
+    )
+    p.add_argument(
+        "-ncpu",
+        type=int,
+        default=None,
+        help="total CPU budget across arrays and grid calculations (default 1)",
+    )
+    p.add_argument(
+        "-outdir",
+        type=str,
+        default=os.path.join(HERE, "..", "results", "backprojection"),
+        help="results directory",
+    )
+    p.add_argument(
+        "-cachedir",
+        type=str,
+        default=os.path.join(HERE, "..", "data", "backprojection"),
+        help="data cache directory",
+    )
+    p.add_argument("-noanim", action="store_true", help="skip the animation")
+    return p.parse_args()
+
+
+def lookup_magnitude(ev):
+    """
+    Largest magnitude in the USGS ComCat catalog within 60 s and 100 km of
+    the given hypocenter.  Returns (magnitude, text describing the source),
+    or (None, reason) if the lookup fails.
+    """
+    from federated import Cache
+    from pathlib import Path
+
+    url = "https://earthquake.usgs.gov/fdsnws/event/1/query"
+    try:
+        cache = Cache(Path(__file__).resolve().parents[2] / "data/restart/fdsn")
+        payload = cache.fetch(
+            url,
+            params=dict(
+                format="text",
+                starttime=str(ev["time"] - 60),
+                endtime=str(ev["time"] + 60),
+                latitude=ev["lat"],
+                longitude=ev["lon"],
+                maxradiuskm=100,
+                orderby="magnitude",
+                limit=1,
+            ),
+            kind="event",
+        )
+        lines = payload.decode().strip().splitlines()
+        cells = lines[-1].split("|")
+        return float(cells[10]), "USGS ComCat %s %s" % (cells[0], cells[9])
+    except Exception as err:
+        return None, "ComCat lookup failed (earthquake.usgs.gov): %s" % str(err).split(
+            "\n"
+        )[0]
+
+
+def dir_size_mb(path):
+    """Total size of all files under path, in MB."""
+    total = 0
+    for root, dirs, files in os.walk(path):
+        for name in files:
+            try:
+                total += os.path.getsize(os.path.join(root, name))
+            except OSError:
+                pass
+    return total / 1.0e6
+
+
+def process_array(job):
+    """
+    Steps 6 to 12 for one virtual array.  Runs in its own process.
+
+    Input:  job, a dictionary with: name, kind ('regional' or 'global'),
+            az_center, idx (rows of the station table), fmin, fmax, sta
+            (station table), ev, par, cache_dir, out_dir, tab_dist,
+            tab_time (travel-time table), phase_dist, phase_delay (later phases)
+    Output: res, a dictionary of small items (counts, metrics, grade, file
+            names).  The images themselves are written to cube_<name>.npz.
+    """
+    from numba import set_num_threads
+
+    set_num_threads(job.get("threads", 1))
+    bp_params.SAMPLE_RATE = job["par"].get("sample_rate", 25.0)
+    t_begin = time.time()
+    name = job["name"]
+    ev = job["ev"]
+    par = job["par"]
+    sta_all = job["sta"]
+    idx = job["idx"]
+    fmin, fmax = job["fmin"], job["fmax"]
+    is_global = job["kind"] == "global"
+    # The mixed Antarctic/South American Kaikōura paths need a longer
+    # period first pass. Keep this reference-specific setting explicit.
+    antarctic = (
+        str(ev["time"]).startswith("2016-11-13T11:02")
+        and not is_global
+        and np.count_nonzero(sta_all["lat"][idx] < -60) >= 3
+    )
+    lower = par.get("first_highpass") or (0.025 if antarctic else 0.05)
+    fraction = par.get("first_fraction")
+    if fraction is None and antarctic:
+        fraction = 0.25
+    lag = par.get("first_lag_override") or (7.5 if antarctic else par["xc_maxlag"])
+    if not 0.018 <= lower < 0.25:
+        raise ValueError(
+            "The first-pass high-pass corner must be between 0.018 and 0.25 Hz"
+        )
+    timing = {}
+    res = {
+        "name": name,
+        "kind": job["kind"],
+        "az_center": job["az_center"],
+        "fmin": fmin,
+        "fmax": fmax,
+        "nroot": par["nroot"],
+        "dropped": False,
+        "n_assigned": len(idx),
+        "min_sep": job["min_sep"],
+    }
+
+    # ------------------------------------------------------------------
+    # Step 6. Pre-processing: gaps, response, the common time sampling, bands, SNR.
+    # ------------------------------------------------------------------
+    t1 = time.time()
+    # The response code inside ObsPy (the C library evalresp) prints many
+    # harmless lines such as "WARNING: FIR normalized" straight to the
+    # terminal.  While pre-processing runs, the error output of this
+    # process is sent to a log file so that the terminal stays readable.
+    log = open(os.path.join(job["out_dir"], "preprocess_%s.log" % name), "w")
+    sys.stderr.flush()
+    saved_stderr = os.dup(2)
+    os.dup2(log.fileno(), 2)
+    try:
+        tr_lo, tr_bp, tr_bb, t0, dt, keep, reason, snr, n_no_response = (
+            bp_data.preprocess(
+                sta_all,
+                idx,
+                ev,
+                job["cache_dir"],
+                par["t_end"],
+                fmin,
+                fmax,
+                par["snrmin"],
+                first_band=(lower, 0.25),
+            )
+        )
+    finally:
+        sys.stderr.flush()
+        os.dup2(saved_stderr, 2)
+        os.close(saved_stderr)
+        log.close()
+    timing["preprocess"] = time.time() - t1
+    sta = bp_data.subset(sta_all, idx)  # station table of this array only
+    n_sta = len(idx)
+    sta["snr"] = snr
+    res["n_after_preprocess"] = int(keep.sum())
+
+    # ------------------------------------------------------------------
+    # Step 7. Alignment by cross-correlation (bp_align.py).
+    # ------------------------------------------------------------------
+    t1 = time.time()
+    apar = {
+        "xc_win_lo": par["xc_win_lo"],
+        "xc_win_hi": par["xc_win_hi"],
+        "xc_maxlag": par["xc_maxlag"],
+        "ccmin": par["ccmin_global"] if is_global else par["ccmin"],
+        "fmin": fmin,
+        "fmax": fmax,
+    }
+    apar["xc_maxlag"] = lag
+    if fraction is None:
+        ali = bp_align.align_array(
+            tr_lo,
+            tr_bp,
+            t0,
+            dt,
+            keep,
+            apar,
+            allow_flip=is_global,
+            refine=not par["norefine"],
+        )
+        first_window_end = apar["xc_win_lo"] - bp_align.WIN_LEAD_LO
+    else:
+        ali, window = bp_align.coarse_alignment(
+            tr_lo,
+            tr_bp,
+            t0,
+            dt,
+            keep,
+            apar,
+            is_global,
+            not par["norefine"],
+            fraction,
+            par["t_end"],
+        )
+        first_window_end = window["end_s"]
+        res["first_fraction_target"], res["first_fraction_achieved"] = (
+            fraction,
+            window["fraction_achieved"],
+        )
+        if not window["passed"]:
+            ali["reason"][ali["keep"]] = (
+                "first P window below requested stack amplitude"
+            )
+            ali["keep"][:] = False
+    res["first_highpass_Hz"], res["first_max_lag_s"], res["first_window_end_s"] = (
+        lower,
+        lag,
+        first_window_end,
+    )
+    timing["align"] = time.time() - t1
+    for k in range(n_sta):
+        if reason[k] == "" and ali["reason"][k] != "":
+            reason[k] = ali["reason"][k]
+    # Check the initial P motion independently in two broadband windows.
+    initial = ali["keep"].copy()
+    ali["shift"], keep, checks, onset = bp_align.check_first_arrivals(
+        tr_bb, t0, dt, ali["shift"], ali["pol"], initial, is_global
+    )
+    reason[initial & ~keep] = "ambiguous first P arrival"
+    sta["onset_cc"] = checks[:, 2]
+    retained, radius = bp_data.thin_dense_patches(sta, keep, checks[:, 2], snr)
+    reason[keep & ~retained] = "redundant in dense station cluster"
+    keep = retained
+    res["density_radius_km"] = radius
+    res["first_P_s"] = float(onset)
+    with open(os.path.join(job["out_dir"], "onsets_" + name + ".tsv"), "w") as log:
+        print(
+            "station\tearly_lag_s\textended_lag_s\tearly_cc\textended_cc\tcc_margin\taccepted",
+            file=log,
+        )
+        for i in np.flatnonzero(initial):
+            print(
+                bp_data.station_id(sta, i),
+                *["%.4f" % v for v in checks[i]],
+                int(keep[i]),
+                sep="\t",
+                file=log,
+            )
+    sta["shift"], sta["pol"] = ali["shift"], ali["pol"]
+    sta["cc_lo"], sta["cc_hi"] = ali["cc_lo"], ali["cc_hi"]
+    sta["keep"], sta["reason"] = keep, reason
+    used = np.where(keep)[0]
+    n_used = len(used)
+    res["n_used"] = n_used
+    if (
+        not is_global
+        and n_used
+        and (sta["lat"][used] < -60).sum() >= 3
+        and (
+            (sta["lat"][used] > -60)
+            & (sta["lat"][used] < -25)
+            & (sta["lon"][used] < -40)
+            & (sta["lon"][used] > -85)
+        ).sum()
+        >= 3
+    ):
+        res["region"] = "Antarctica and southern South America"
+    # How many stations were lost for each reason.
+    res["culls"] = {}
+    for k in range(n_sta):
+        if reason[k] != "":
+            res["culls"][reason[k]] = res["culls"].get(reason[k], 0) + 1
+    res["pass2"] = ali["pass2"]
+    res["n_pass2_ok"] = ali["n_pass2_ok"]
+    res["n_flipped"] = ali["n_flipped"]
+
+    # ------------------------------------------------------------------
+    # Step 8. Normalize the traces and weight the stations.
+    # ------------------------------------------------------------------
+    sta["weight"] = np.zeros(n_sta)
+    station_file = os.path.join(job["out_dir"], "stations_%s.txt" % name)
+    if n_used < bp_params.MIN_ARRAY_STA_AFTER_CULL:
+        bp_metrics.write_stations(station_file, sta)
+        res["dropped"] = True
+        res["message"] = "only %d usable stations (fewer than %d): array dropped" % (
+            n_used,
+            bp_params.MIN_ARRAY_STA_AFTER_CULL,
+        )
+        return res
+    shift = sta["shift"][used]
+    tr_use = (
+        tr_bp[used] * sta["pol"][used][:, None]
+    )  # polarity flips (global array only)
+    # Normalization window: from 5 s before P to an end chosen from a stack
+    # of the aligned P waves, just after the first large arrival and at a
+    # place where the scale factors do not depend on the exact end.
+    t_win = (
+        par["twin"] if par["twin"] is not None else bp_params.power_window(fmin, fmax)
+    )
+    if par["normwin"] is None:
+        norm_end, ninfo = bp_stack.normalization_window(
+            tr_use, t0, dt, shift, -5.0, par["norm_win_end"], t_win
+        )
+        res["norm_win_auto"] = True
+        res["norm_t_peak"], res["norm_frac_unstable"] = (
+            ninfo["t_peak"],
+            ninfo["frac_unstable"],
+        )
+        norm_t, norm_stack = ninfo["t"], ninfo["stack"]
+    else:
+        norm_end = par["normwin"]
+        res["norm_win_auto"] = False
+        res["norm_t_peak"], res["norm_frac_unstable"] = float("nan"), float("nan")
+        norm_t, norm_stack = np.zeros(0), np.zeros(0)
+    res["norm_win_end"] = norm_end
+    tr_norm = bp_stack.normalize_traces(tr_use, t0, dt, shift, -5.0, norm_end)
+    weight = bp_stack.station_weights(
+        sta["lat"][used], sta["lon"][used], bp_params.WEIGHT_DIST_KM
+    )
+    sta["weight"][used] = weight
+    bp_metrics.write_stations(station_file, sta)
+
+    # ------------------------------------------------------------------
+    # Step 9. Grid and differential travel times.
+    # ------------------------------------------------------------------
+    t1 = time.time()
+    glat, glon, lat_vec, lon_vec = bp_stack.make_grid(
+        ev["lat"],
+        ev["lon"],
+        par["grid_hw"],
+        par["grid_step"],
+        par.get("grid_bounds_km"),
+    )
+    dT, d_near, d_far = bp_stack.time_shifts(
+        glat,
+        glon,
+        sta["lat"][used],
+        sta["lon"][used],
+        ev["lat"],
+        ev["lon"],
+        job["tab_dist"],
+        job["tab_time"],
+    )
+    res["grid_sta_dist"] = [float(d_near), float(d_far)]
+
+    # ------------------------------------------------------------------
+    # Step 10. Stack: linear and Nth-root beams, beam power, frame averaging.
+    # ------------------------------------------------------------------
+    res["t_win"] = t_win
+    cube = bp_stack.stack(
+        tr_norm,
+        t0,
+        dt,
+        dT,
+        shift,
+        weight,
+        par["t_start"],
+        par["t_end"],
+        par["dt_beam"],
+        bp_params.DT_OUT,
+        par["nroot"],
+        t_win,
+        par["t_avg"],
+    )
+    tau = cube["tau"]
+    res["grid_without_direct_p"] = int((~cube["direct_p"]).sum())
+
+    # ------------------------------------------------------------------
+    # Step 11. Array response: the same stack with a synthetic pulse on
+    #          every station (no alignment shifts).
+    # ------------------------------------------------------------------
+    arf_tr = bp_stack.arf_traces(
+        n_used, tr_norm.shape[1], t0, dt, par["tri_width"], fmin, fmax
+    )
+    arf = bp_stack.stack(
+        arf_tr,
+        t0,
+        dt,
+        dT,
+        np.zeros(n_used),
+        weight,
+        par["t_start"],
+        par["t_end"],
+        par["dt_beam"],
+        bp_params.DT_OUT,
+        par["nroot"],
+        t_win,
+        par["t_avg"],
+    )
+    timing["stack"] = time.time() - t1
+
+    # ------------------------------------------------------------------
+    # Step 12. Peaks, rupture metrics, quality grade.
+    # ------------------------------------------------------------------
+    n_lat, n_lon = len(lat_vec), len(lon_vec)
+    pk, pk_arf = {}, {}
+    for key in ["lin", "root"]:
+        pk[key] = bp_metrics.peaks(cube[key], tau, glat, glon, cube["direct_p"])
+        clean, shape = bp_metrics.isolated_power_peaks(
+            cube[key], arf[key], (n_lat, n_lon), par["peak_fraction"], cube["direct_p"]
+        )
+        pk[key]["clean"], pk[key]["threshold"] = clean, par["peak_fraction"]
+        with open(
+            os.path.join(job["out_dir"], "peak-shape_" + name + "_" + key + ".tsv"), "w"
+        ) as log:
+            print(
+                "time_s\tn_half_power_lobes\tmain_lobe_cells\tfraction_inside_array_response\tassessment",
+                file=log,
+            )
+            for t, vals in zip(tau, shape):
+                print(
+                    "%g" % t,
+                    vals[0],
+                    vals[1],
+                    "%.4f" % vals[2],
+                    vals[3],
+                    sep="\t",
+                    file=log,
+                )
+        pk_arf[key] = bp_metrics.peaks(arf[key], tau, glat, glon, cube["direct_p"])
+        bp_metrics.write_peak_history(job["out_dir"], ev, name, key, pk[key], pk_arf[key])
+        res["arf_" + key] = bp_metrics.arf_metrics(
+            arf[key], tau, glat, glon, lat_vec, lon_vec, ev["lat"], ev["lon"]
+        )
+        res["m_" + key] = bp_metrics.rupture_metrics(
+            pk[key], ev["lat"], ev["lon"], n_lat, n_lon, res["arf_" + key]
+        )
+    bp_metrics.write_peaks(
+        os.path.join(job["out_dir"], "peaks_%s.txt" % name),
+        tau,
+        pk["lin"],
+        pk["root"],
+        pk_arf["lin"],
+        pk_arf["root"],
+        par["nroot"],
+    )
+
+    m = res["m_root"]
+    res["phase_delay"], res["frac_contaminated"] = {}, {}
+
+    # Array geometry for the quality grade.
+    rel_az = (sta["az"][used] - job["az_center"] + 180.0) % 360.0 - 180.0
+    if is_global:
+        az_sorted = np.sort(sta["az"][used])
+        gaps = np.diff(np.concatenate([az_sorted, [az_sorted[0] + 360.0]]))
+        az_spread = 360.0 - gaps.max()
+    else:
+        az_spread = rel_az.max() - rel_az.min()
+    if is_global:
+        res["az_range"] = [0.0, 360.0]
+    else:
+        # from the most counterclockwise to the most clockwise station
+        res["az_range"] = [
+            float((job["az_center"] + rel_az.min()) % 360.0),
+            float((job["az_center"] + rel_az.max()) % 360.0),
+        ]
+    res["az_spread"] = float(az_spread)
+    res["dist_range"] = [float(sta["dist"][used].min()), float(sta["dist"][used].max())]
+    res["mean_cc_lo"] = float(np.mean(sta["cc_lo"][used]))
+    res["mean_cc_hi"] = (
+        float(np.nanmean(sta["cc_hi"][used]))
+        if np.any(np.isfinite(sta["cc_hi"][used]))
+        else float("nan")
+    )
+    res["rms_shift"] = float(np.sqrt(np.mean(shift**2)))
+    res["n_no_response"] = n_no_response
+    sta_info = {
+        "n_used": n_used,
+        "mean_cc_lo": res["mean_cc_lo"],
+        "az_spread": res["az_spread"],
+        "dist_spread": res["dist_range"][1] - res["dist_range"][0],
+        "pass2": res["pass2"],
+        "frac_contaminated": res["frac_contaminated"],
+        "n_no_response": n_no_response,
+    }
+    res["grade"], res["reasons"], res["warnings"] = bp_metrics.quality(m, sta_info, par)
+
+    # ------------------------------------------------------------------
+    # Save the images and the traces needed for the figures.
+    # ------------------------------------------------------------------
+    j1 = int(round((-30.0 - t0) / dt))
+    j2 = int(round((min(par["t_end"], 200.0) + 20.0 - t0) / dt))
+    res["npz"] = os.path.join(job["out_dir"], "cube_%s.npz" % name)
+    np.savez_compressed(
+        res["npz"],
+        tau=tau,
+        glat=glat,
+        glon=glon,
+        direct_p=cube["direct_p"],
+        lat_vec=lat_vec,
+        lon_vec=lon_vec,
+        lin=cube["lin"],
+        root=cube["root"],
+        arf_lin=arf["lin"],
+        arf_root=arf["root"],
+        tr_t0=t0 + j1 * dt,
+        tr_dt=dt,
+        tr_bp=tr_use[:, j1:j2],
+        tr_bb=tr_bb[used][:, j1:j2] * sta["pol"][used][:, None],
+        used_shift=shift,
+        used_dist=sta["dist"][used],
+        used_az=sta["az"][used],
+        used_cc=sta["cc_lo"][used],
+        used_lat=sta["lat"][used],
+        used_lon=sta["lon"][used],
+        norm_t=norm_t,
+        norm_stack=norm_stack,
+        all_lat=sta["lat"],
+        all_lon=sta["lon"],
+        all_dist=sta["dist"],
+        all_az=sta["az"],
+        all_keep=keep,
+    )
+    timing["total"] = time.time() - t_begin
+    res["timing"] = timing
+    return res
+
+
+def main():
+    t_wall = time.time()
+    stage_time = {}
+    args = read_command_line()
+    # Print every line at once, also when the output goes to a file or a pipe.
+    sys.stdout.reconfigure(line_buffering=True)
+
+    # ==================================================================
+    # Step 1. Event and magnitude.
+    # ==================================================================
+    ev = {
+        "lat": args.lat,
+        "lon": args.lon,
+        "depth": args.depth,
+        "time": UTCDateTime(args.time),
+    }
+    if args.mag is not None:
+        mag, mag_source = args.mag, "given"
+    else:
+        mag, mag_source = lookup_magnitude(ev)
+        if mag is None:
+            print("WARNING: %s" % mag_source)
+            mag, mag_source = 7.5, "not known; M 7.5 assumed for scaling"
+    ev["mag"] = mag
+    ev_id = (
+        args.id if args.id else "%s_M%.1f" % (ev["time"].strftime("%Y%m%dT%H%M%S"), mag)
+    )
+    ev["id"] = ev_id
+    import csv
+    from pathlib import Path
+
+    with (Path(__file__).resolve().parents[1] / "catalog/events.csv").open() as cat:
+        row = next((r for r in csv.DictReader(cat) if r["event_name"] == ev_id), None)
+    ev["place"] = ev_id.replace("_", " ")
+    if row:
+        ev["place"] = " ".join(ev_id.removesuffix("_" + row["id"]).split("_")[4:])
+    # Familiar earthquake names can differ from the closest town in ComCat.
+    names = {
+        "2016-11-13T11:02": "Kaikōura, New Zealand",
+        "2011-03-11T05:46": "Tohoku, Japan",
+        "2010-02-27T06:34": "Maule, Chile",
+        "2008-05-12T06:28": "Wenchuan, China",
+        "2002-11-03T22:12": "Denali, Alaska",
+        "2018-09-28T10:02": "Palu, Indonesia",
+        "2004-12-26T00:58": "Sumatra–Andaman",
+        "2015-09-16T22:54": "Illapel, Chile",
+        "2012-04-11T08:38": "Wharton Basin",
+        "2025-03-28T06:20": "Mandalay, Myanmar",
+        "2023-02-06T10:24": "Elbistan, Türkiye",
+    }
+    ev["place"] = names.get(str(ev["time"])[:16], ev["place"])
+    out_dir = os.path.join(args.outdir, ev_id)
+    cache_dir = os.path.join(args.cachedir, ev_id)
+    os.makedirs(out_dir, exist_ok=True)
+    os.makedirs(cache_dir, exist_ok=True)
+    # matplotlib keeps a font cache; keep it inside the project too.
+    os.environ.setdefault("MPLCONFIGDIR", os.path.join(args.cachedir, "mpl"))
+    os.makedirs(os.environ["MPLCONFIGDIR"], exist_ok=True)
+    import bp_plots  # imported here, after MPLCONFIGDIR is set
+
+    print("Backprojection of event %s" % ev_id)
+    print(
+        "  hypocenter %.4f %.4f, depth %.1f km, origin %s, M %.1f (%s)"
+        % (ev["lat"], ev["lon"], ev["depth"], ev["time"], mag, mag_source)
+    )
+
+    # ==================================================================
+    # Step 2. Processing values from magnitude and depth; command-line
+    #         values replace the defaults.
+    # ==================================================================
+    par = bp_params.event_parameters(ev, args.fast)
+    par["mag"], par["mag_source"], par["fast"] = mag, mag_source, args.fast
+    for key, value in [
+        ("grid_hw", args.gridhw),
+        ("grid_step", args.gridstep),
+        ("t_start", args.tstart),
+        ("t_end", args.tend),
+        ("t_avg", args.tavg),
+        ("dmin", args.dmin),
+        ("dmax", args.dmax),
+        ("xc_win_lo", args.xcwin),
+        ("tri_width", args.tri),
+    ]:
+        if value is not None:
+            par[key] = value
+    if not 30 <= par["dmin"] <= par["dmax"] <= 90:
+        raise ValueError(
+            "Station distances are restricted to the 30–90 degree direct-P aperture"
+        )
+    if not 0 < args.peakfraction <= 1:
+        raise ValueError("Peak fraction must lie in (0,1]")
+    if args.fmax > 1 and (args.fmax > 2 or args.azwidth > 15):
+        raise ValueError(
+            "Passbands above 1 Hz require a narrow array (half-width ≤15 degrees, high corner ≤2 Hz)"
+        )
+    bp_params.SAMPLE_RATE = 25 * max(1.0, args.fmax)
+    par["sample_rate"] = bp_params.SAMPLE_RATE
+    par["dt_beam"] = 2.0 / bp_params.SAMPLE_RATE
+    par["peak_fraction"] = args.peakfraction
+    if args.gridhw is not None:
+        par["grid_bounds_km"] = None
+    par["twin"] = args.twin
+    par["nroot"] = args.nroot
+    par["fmin"], par["fmax"] = args.fmin, args.fmax
+    par["lfmin"], par["lfmax"] = args.lfmin, args.lfmax
+    par["xc_maxlag"] = (
+        args.xcmaxlag if args.xcmaxlag is not None else bp_params.XC_MAX_LAG
+    )
+    par["first_lag_override"] = args.xcmaxlag
+    par["first_highpass"], par["first_fraction"] = (
+        args.firsthighpass,
+        args.firstfraction,
+    )
+    par["ccmin"] = args.ccmin if args.ccmin is not None else bp_params.CC_MIN_REGIONAL
+    par["ccmin_global"] = (
+        args.ccmin if args.ccmin is not None else bp_params.CC_MIN_GLOBAL
+    )
+    par["snrmin"] = args.snrmin
+    par["norefine"] = args.norefine
+    par["normwin"] = args.normwin
+    par["ttmodel"] = args.ttmodel
+    par["azwidth"] = args.azwidth
+    par["narrays"] = (
+        args.narrays
+        if args.narrays is not None
+        else (1 if args.fast else bp_params.N_ARRAYS)
+    )
+    chans = ("HHZ", "BHZ")
+    clients = [] if args.nofdsn else ["EarthScope federation and EIDA routing"]
+    do_global = not (args.nolf or args.fast)
+    make_pdf = not args.fast
+    print(
+        "  rough rupture duration %.0f s; trial-source interval %.2f km; latitude half-width %.1f deg; BP time %.0f to %.0f s; "
+        "frame averaging %.0f s; stations %.0f-%.0f deg"
+        % (
+            par["t_rup"],
+            par["grid_step"] * bp_stack.KM_PER_DEG,
+            par["grid_hw"],
+            par["t_start"],
+            par["t_end"],
+            par["t_avg"],
+            par["dmin"],
+            par["dmax"],
+        )
+    )
+    if mag < bp_params.MAG_DESIGN_MIN:
+        print(
+            "  NOTE: M %.1f is below the M %.1f design range; expect an unresolved source."
+            % (mag, bp_params.MAG_DESIGN_MIN)
+        )
+
+    # ==================================================================
+    # Step 3. Station search.
+    # ==================================================================
+    t1 = time.time()
+    if (
+        args.prepared
+        and clients
+        and not (Path(cache_dir) / "federated_channels.tsv").is_file()
+    ):
+        raise FileNotFoundError(
+            "Prepared event is missing its federated channel inventory"
+        )
+    sta, messages = bp_data.find_stations(
+        ev, par["dmin"], par["dmax"], clients, chans, cache_dir
+    )
+    for text in messages:
+        print("  WARNING: %s" % text)
+    n_found_fdsn = len(sta["net"])
+    sta_local = None
+    if args.localdir:
+        sta_local = bp_data.read_local(args.localdir, cache_dir)
+        if sta_local is not None:
+            sta_local = bp_data.add_dist_az(sta_local, ev)
+            # Local stations must also lie in the distance range for direct P.
+            inside = (sta_local["dist"] >= par["dmin"]) & (
+                sta_local["dist"] <= par["dmax"]
+            )
+            sta_local = bp_data.subset(sta_local, np.where(inside)[0])
+            sta = bp_data.merge_tables(sta_local, sta)
+            print(
+                "  %d stations from local directory %s (%d outside %.0f-%.0f deg dropped)"
+                % (
+                    len(sta_local["net"]),
+                    args.localdir,
+                    int((~inside).sum()),
+                    par["dmin"],
+                    par["dmax"],
+                )
+            )
+    n_found = len(sta["net"])
+    stage_time["station search"] = time.time() - t1
+    print("  stations found: %d (%.0f s)" % (n_found, stage_time["station search"]))
+    if n_found < bp_params.MIN_ARRAY_STA_AFTER_CULL:
+        raise SystemExit("STOP: too few stations found.")
+
+    # Predicted P travel time to every station (also used for the download windows).
+    t1 = time.time()
+    tab_dist, tab_time = bp_stack.tt_table(ev["depth"], par["ttmodel"], cache_dir)
+    sta["tt_p"] = np.interp(sta["dist"], tab_dist, tab_time)
+    phase_dist = np.arange(par["dmin"], par["dmax"] + 2.5, 2.5)
+    phase_delay = {}
+    stage_time["travel-time tables"] = time.time() - t1
+
+    # ==================================================================
+    # All routed channels are considered before waveform quality checks.
+    # An unavailable HHZ channel permits a second request for BHZ.
+    t1 = time.time()
+    counts = dict(wanted=0, in_cache=0, requested=0, received=0, nodata=0, errors=0)
+    n_rounds = 0
+    if not args.prepared and clients:
+        counts, n_rounds = bp_data.acquire_observations(
+            ev,
+            par["dmin"],
+            par["dmax"],
+            chans,
+            cache_dir,
+            (tab_dist, tab_time),
+            par["t_end"],
+        )
+    if clients:
+        sta, _ = bp_data.find_stations(
+            ev, par["dmin"], par["dmax"], clients, chans, cache_dir, available_only=True
+        )
+        if sta_local is not None:
+            sta = bp_data.merge_tables(sta_local, sta)
+        sta["tt_p"] = np.interp(sta["dist"], tab_dist, tab_time)
+    has_data = np.array(
+        [
+            os.path.isfile(
+                os.path.join(
+                    cache_dir,
+                    "local" if provider == "LOCAL" else "waveforms",
+                    bp_data.station_id(sta, i) + ".mseed",
+                )
+            )
+            for i, provider in enumerate(sta["client"])
+        ],
+        dtype=bool,
+    )
+    n_thinned = int(has_data.sum())
+    if args.arrays == "auto":
+        arrays = bp_data.choose_arrays(
+            sta, has_data, par["azwidth"], par["narrays"], args.minarr
+        )
+    elif args.arrays == "none":
+        arrays = []
+    else:
+        arrays = bp_data.fixed_arrays(
+            sta, has_data, ev, args.arrays.split(","), par["azwidth"], args.minarr
+        )
+    jobs = []
+    listing = []
+    for arr in arrays:
+        groups = [(arr["name"], arr["idx"])]
+        south = sta["lat"][arr["idx"]] < -60
+        if south.sum() >= args.minarr and (~south).sum() >= args.minarr:
+            groups = [
+                ("Antarctica_" + arr["name"].split("_")[-1], arr["idx"][south]),
+                (
+                    bp_data.region_name(
+                        sta["lat"][arr["idx"][~south]], sta["lon"][arr["idx"][~south]]
+                    )
+                    + "_"
+                    + arr["name"].split("_")[-1],
+                    arr["idx"][~south],
+                ),
+            ]
+        for name, idx in groups:
+            az = float(
+                np.degrees(np.angle(np.mean(np.exp(1j * np.radians(sta["az"][idx])))))
+                % 360.0
+            )
+            jobs.append(
+                dict(
+                    name=name,
+                    kind="regional",
+                    az_center=az,
+                    idx=idx,
+                    fmin=par["fmin"],
+                    fmax=par["fmax"],
+                    min_sep=0.0,
+                )
+            )
+    if do_global:
+        gsn = np.flatnonzero(has_data & np.isin(sta["net"], ["II", "IU", "IC"]))
+        if len(gsn) >= args.minarr:
+            jobs.append(
+                dict(
+                    name="GLOBAL_LF",
+                    kind="global",
+                    az_center=0.0,
+                    idx=gsn,
+                    fmin=par["lfmin"],
+                    fmax=par["lfmax"],
+                    min_sep=0.0,
+                )
+            )
+    if not jobs:
+        raise SystemExit("No array has sufficient archived waveforms for an image.")
+    for job in jobs:
+        listing.append(
+            "    %s: %d stations with seismograms before SNR and onset checks"
+            % (job["name"], len(job["idx"]))
+        )
+    counts["rounds"] = n_rounds
+    stage_time["selection and download"] = time.time() - t1
+    for line in listing:
+        print(line)
+    print(
+        "  waveforms: %d wanted, %d already in cache at the start, %d requested in %d round(s), %d received, "
+        "%d no data, %d request errors (%.0f s)"
+        % (
+            counts["wanted"],
+            counts["in_cache"],
+            counts["requested"],
+            n_rounds,
+            counts["received"],
+            counts["nodata"],
+            counts["errors"],
+            stage_time["selection and download"],
+        )
+    )
+    # ==================================================================
+    # Steps 6-13. Process every array, one process per array.
+    # ==================================================================
+    t1 = time.time()
+    for job in jobs:
+        job.update(
+            {
+                "sta": sta,
+                "ev": ev,
+                "par": par,
+                "cache_dir": cache_dir,
+                "out_dir": out_dir,
+                "tab_dist": tab_dist,
+                "tab_time": tab_time,
+                "phase_dist": phase_dist,
+                "phase_delay": phase_delay,
+            }
+        )
+    budget = max(1, args.ncpu or 1)
+    # Split CPUs between independent arrays and independent grid points.
+    n_cpu = min(len(jobs), budget, 2 if ev["mag"] >= 8.5 else 4)
+    for job in jobs:
+        job["threads"] = max(1, budget // n_cpu)
+    if n_cpu > 1:
+        with multiprocessing.get_context("spawn").Pool(n_cpu) as pool:
+            results = pool.map(process_array, jobs)
+    else:
+        results = [process_array(job) for job in jobs]
+    stage_time["pre-process, align, stack"] = time.time() - t1
+    for res in results:
+        if res["dropped"]:
+            print("  array %s: %s" % (res["name"], res["message"]))
+        else:
+            print(
+                "  array %-10s %3d of %3d stations used, grade %s, %s (%.0f s)"
+                % (
+                    res["name"],
+                    res["n_used"],
+                    res["n_assigned"],
+                    res["grade"],
+                    "resolved" if res["m_root"]["resolved"] else "NOT RESOLVED",
+                    res["timing"]["total"],
+                )
+            )
+    # Files of arrays that are not part of this run: left by an earlier run
+    # with the same -id whose station selection gave other arrays.  They
+    # are not touched, only reported.
+    names_now = [res["name"] for res in results] + ["COMBINED"]
+    stale = sorted(
+        set(
+            [
+                os.path.basename(f)[6:-4]
+                for f in glob.glob(os.path.join(out_dir, "peaks_*.txt"))
+            ]
+        )
+        - set(names_now)
+    )
+    if len(stale) > 0:
+        print(
+            "  NOTE: %s also holds files of an earlier run for arrays that are not part of this run: %s"
+            % (out_dir, ", ".join(stale))
+        )
+    good = [res for res in results if not res["dropped"]]
+    if len(good) == 0:
+        raise SystemExit(
+            "STOP: no array had enough usable stations. See stations_*.txt in %s"
+            % out_dir
+        )
+    par["migration_axes"] = bp_plots.migration_limits(good)
+    regional = [res for res in good if res["kind"] == "regional"]
+
+    # Combined image of two or more regional arrays: the sum of the
+    # normalized power cubes.  Each array was aligned on its own, so this is
+    # an incoherent sum of images, not a joint stack.  Arrays with quality
+    # grade C or D are left out: every array has the same say in the sum,
+    # and one noisy image would spoil it.
+    combined = None
+    members = [res for res in regional if res["grade"] in ("A", "B")]
+    left_out = [res["name"] for res in regional if res["grade"] not in ("A", "B")]
+    if len(members) >= 2:
+        combined = bp_metrics.combine_cubes(members, ev, out_dir, par["peak_fraction"])
+        combined["left_out"] = left_out
+        print(
+            "  combined image: %s%s"
+            % (
+                ", ".join(combined["members"]),
+                ("; left out (grade C or D): " + ", ".join(left_out))
+                if left_out
+                else "",
+            )
+        )
+
+    # Differences between arrays.
+    between = {}
+    if len(regional) >= 2:
+        d25 = [res["m_root"]["dur25"] for res in regional]
+        between["dur25_min"], between["dur25_max"] = (
+            float(np.nanmin(d25)),
+            float(np.nanmax(d25)),
+        )
+        az = [
+            res["m_root"]["axis_az"]
+            for res in regional
+            if res["m_root"]["resolved"]
+            and res["m_root"]["axis_az"] == res["m_root"]["axis_az"]
+        ]
+        between["axis_az"] = az
+        between["warning"] = ""
+        for a in range(len(az)):
+            for b in range(a + 1, len(az)):
+                # A rupture axis has no direction sign problem here: the
+                # positive side is defined by power, so compare full azimuths.
+                if bp_data.az_difference(az[a], az[b]) > 45.0:
+                    between["warning"] = (
+                        "rupture azimuths of two arrays differ by more than 45 deg"
+                    )
+
+    # ==================================================================
+    # Step 14. Text files, figures, animation.
+    # ==================================================================
+    run = {
+        "command": " ".join(sys.argv),
+        "ev_id": ev_id,
+        "out_dir": out_dir,
+        "cache_dir": cache_dir,
+        "n_found": n_found,
+        "n_found_fdsn": n_found_fdsn,
+        "n_thinned": n_thinned,
+        "download": counts,
+        "clients": clients,
+        "chans": chans,
+        "messages": messages,
+        "n_cpu_used": n_cpu,
+        "n_cpu_available": os.cpu_count(),
+        "stage_time": stage_time,
+        "between": between,
+        "combined": combined,
+        "do_global": do_global,
+        "stale_arrays": stale,
+    }
+    try:
+        run["git_commit"] = subprocess.run(
+            ["git", "-C", HERE, "rev-parse", "--short", "HEAD"],
+            capture_output=True,
+            text=True,
+            timeout=10,
+        ).stdout.strip()
+    except Exception:
+        run["git_commit"] = "unknown"
+
+    def write_text_outputs():
+        # Peak memory: this process, and the largest of the worker processes.
+        run["ram_parent_mb"] = (
+            resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024.0
+        )
+        run["ram_child_mb"] = (
+            resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss / 1024.0
+        )
+        run["storage_cache_mb"] = dir_size_mb(cache_dir)
+        run["storage_results_mb"] = dir_size_mb(out_dir)
+        run["wall_s"] = time.time() - t_wall
+        # CPU time (user + system) of this process and of all finished
+        # child processes (array workers, animation workers, ffmpeg).
+        use_self = resource.getrusage(resource.RUSAGE_SELF)
+        use_kids = resource.getrusage(resource.RUSAGE_CHILDREN)
+        run["cpu_s"] = (
+            use_self.ru_utime
+            + use_self.ru_stime
+            + use_kids.ru_utime
+            + use_kids.ru_stime
+        )
+        bp_metrics.write_summary(
+            os.path.join(out_dir, "summary_%s.txt" % ev_id), ev, par, run, results
+        )
+        bp_plots.summary_pdf(
+            os.path.join(out_dir, "summary_%s.txt" % ev_id),
+            os.path.join(out_dir, "summary_%s.pdf" % ev_id),
+        )
+        bp_metrics.write_json(
+            os.path.join(out_dir, "event_%s.json" % ev_id),
+            {
+                "event": {k: str(v) if k == "time" else v for k, v in ev.items()},
+                "parameters": par,
+                "run": run,
+                "arrays": [
+                    dict(
+                        res,
+                        m_root=bp_metrics.hide_unresolved(res["m_root"]),
+                        m_lin=bp_metrics.hide_unresolved(res["m_lin"]),
+                    )
+                    if not res["dropped"]
+                    else res
+                    for res in results
+                ],
+            },
+        )
+
+    # A plotting change can reuse the complete numerical results. This
+    # private record retains pre-rounding metric values and input paths.
+    import json
+
+    with open(os.path.join(out_dir, "render-state.json"), "w") as file:
+        json.dump(
+            dict(
+                ev={**ev, "time": str(ev["time"])},
+                par=par,
+                arrays=good,
+                combined=combined,
+            ),
+            file,
+            default=lambda x: x.tolist() if hasattr(x, "tolist") else str(x),
+        )
+    write_text_outputs()
+    print(
+        "Text files written: %s (and .pdf)"
+        % os.path.join(out_dir, "summary_%s.txt" % ev_id)
+    )
+
+    t1 = time.time()
+    for res in good:
+        bp_plots.fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf)
+        bp_plots.fig_summary(res, ev, par, out_dir, make_pdf)
+        bp_plots.fig_velocity(res, ev, par, out_dir, make_pdf)
+        bp_plots.fig_arf(res, ev, par, out_dir, make_pdf)
+        if not args.fast:
+            bp_plots.fig_lin_vs_root(res, ev, par, out_dir, make_pdf)
+    bp_plots.station_map(good, ev, out_dir, make_pdf)
+    if len(good) >= 2:
+        bp_plots.fig_arrays(good, combined, ev, par, out_dir, make_pdf)
+    stage_time["figures"] = time.time() - t1
+
+    # The animation comes last.
+    if not args.noanim:
+        t1 = time.time()
+        if n_cpu > 1:
+            with multiprocessing.Pool(n_cpu) as pool:
+                names = pool.starmap(
+                    bp_plots.animation, [(res, ev, par, out_dir) for res in good]
+                )
+        else:
+            names = [bp_plots.animation(res, ev, par, out_dir) for res in good]
+        for name in names:
+            print("Animation written: %s" % name)
+        stage_time["animation"] = time.time() - t1
+
+    # Final bookkeeping: summary again (now with figure and animation
+    # times and the final wall clock) and the cross-event catalog.
+    write_text_outputs()
+    rows = []
+    for res in good:
+        for key in ["root", "lin"]:
+            m = bp_metrics.hide_unresolved(res["m_" + key])
+            arf = res["arf_" + key]
+            rows.append(
+                {
+                    "id": ev_id,
+                    "time": str(ev["time"]),
+                    "lat": ev["lat"],
+                    "lon": ev["lon"],
+                    "depth": ev["depth"],
+                    "mag": mag,
+                    "array": res["name"],
+                    "n_sta": res["n_used"],
+                    "band": "%g-%g" % (res["fmin"], res["fmax"]),
+                    "nroot": res["nroot"] if key == "root" else 1,
+                    "duration_10": m["dur10"],
+                    "duration_25": m["dur25"],
+                    "t_max": m["t_max"],
+                    "length": m["length"],
+                    "az": m["axis_az"],
+                    "unilateral_pct": m["unilateral_pct"],
+                    "speed": m["speed"],
+                    "speed_err": m["speed_err"],
+                    "arf_major": arf["major_km"],
+                    "arf_minor": arf["minor_km"],
+                    "grade": res["grade"],
+                    "resolved": 1 if m["resolved"] else 0,
+                    "wall_s": run["wall_s"],
+                }
+            )
+    bp_metrics.append_catalog(os.path.join(args.outdir, "bp_catalog.csv"), rows)
+    print("Done in %.0f s. Results are in %s" % (time.time() - t_wall, out_dir))
+
+
+if __name__ == "__main__":
+    main()

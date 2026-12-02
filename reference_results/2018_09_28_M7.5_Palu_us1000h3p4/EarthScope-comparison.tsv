@@ -1,5 +1,5 @@
-earthscope_array	array	stations_this_study	stations_earthscope	membership	this_peak_s	earthscope_peak_s	separation_of_strongest_peaks_km	curve_cc	earthscope_minus_catalog_origin_s
-EU	AS_az325	86	≥ 15	EarthScope omits station IDs. Overlapping symbols may conceal stations.	17.0	14.75	22.8596	0.7181	-2.25
-NA	AK_az050	23	unreported	EarthScope omits station IDs. Overlapping symbols may conceal stations.	9.0	15.75	12.8793	0.7277	-2.25
-AU	AU_az150	27	≥ 11	EarthScope omits station IDs. Overlapping symbols may conceal stations.	22.0	6.75	57.0238	0.7185	-2.25
-GSN	GLOBAL_LF	12	≥ 52	EarthScope omits station IDs. Overlapping symbols may conceal stations.	18.0	15.75	23.3675	0.78	-2.25
+earthscope_array	array	stations_this_study	stations_earthscope	membership	this_peak_s	earthscope_peak_s	separation_of_strongest_peaks_km	curve_cc	earthscope_minus_catalog_origin_s	aperture_comparison	earthscope_peak_file	station_membership_file
+AU	AU_az150	27	unreported	EarthScope did not publish a station list for this release. Station count and overlap are unknown.	22.0	6.75	57.0238	0.7185	-2.25	regional bearing from the archived station map; membership unavailable	2018.09.28.10.02.BP.N.2.0.25to1.0Hz.AU.PeakAmps.txt	Palu_station_membership_AU_AU_az150.tsv
+EU	AS_az325	86	unreported	EarthScope did not publish a station list for this release. Station count and overlap are unknown.	17.0	14.75	22.8596	0.7181	-2.25	regional bearing from the archived station map; membership unavailable	2018.09.28.10.02.BP.N.2.0.25to1.0Hz.EU.PeakAmps.txt	Palu_station_membership_EU_AS_az325.tsv
+GSN	GLOBAL_LF	12	unreported	EarthScope did not publish a station list for this release. Station count and overlap are unknown.	18.0	15.75	23.3675	0.78	-2.25	global low-frequency stacks	2018.09.28.10.02.BP.N.2.0.05to0.25Hz.GSN.PeakAmps.txt	Palu_station_membership_GSN_GLOBAL_LF.tsv
+NA	AK_az050	23	unreported	EarthScope did not publish a station list for this release. Station count and overlap are unknown.	9.0	15.75	12.8793	0.7277	-2.25	regional bearing from the archived station map; membership unavailable	2018.09.28.10.02.BP.N.2.0.25to1.0Hz.NA.PeakAmps.txt	Palu_station_membership_NA_AK_az050.tsv

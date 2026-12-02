@@ -1,0 +1,584 @@
+"""
+bp_stack.py - source grid, travel times, delay-and-sum stacking, beam power,
+and the synthetic traces for the array response function (ARF).
+
+What backprojection does (the whole method in five lines)
+    1. Lay a horizontal grid of trial source points around the hypocenter.
+    2. For each grid point g and station i compute how much later (or
+       earlier) a P wave from g arrives than one from the hypocenter:
+           dT(g,i) = tt(g -> i) - tt(hypocenter -> i)
+    3. Shift every seismogram by dT and sum over stations: the "beam".
+       P energy that really came from g adds up; energy from elsewhere
+       does not.
+    4. Square the beam and average over a short time window: "beam power".
+    5. Repeat for every grid point and every source time tau.
+
+Time convention
+    Every trace is stored on a time axis with t = 0 at the predicted P
+    arrival from the hypocenter (t = t0 + j*dt for sample j).  After the
+    alignment shift is applied, t = 0 is where P energy radiated at the
+    origin time from the hypocenter arrives.  So energy radiated at source
+    time tau from grid point g is found at  t = tau + dT(g,i).
+
+Inputs / outputs: see each function.
+Assumptions: all grid points are at the hypocentral depth; a 1-D Earth
+model (TauP) gives the travel times; depth phases are not modeled.
+"""
+
+import numpy as np
+from scipy import signal
+
+KM_PER_DEG = 111.19  # km per degree of arc on a 6371 km sphere
+FLATTENING = 1.0 / 298.257223563  # WGS84 flattening of the Earth
+GRID_BLOCK = 2000  # grid points handled in one array operation
+
+
+# ----------------------------------------------------------------------
+# Small signal tools
+# ----------------------------------------------------------------------
+def bandpass(x, dt, fmin, fmax, poles=4):
+    """
+    Zero-phase Butterworth band-pass filter along the last axis.
+
+    Inputs:  x     array, time along the last axis
+             dt    sample interval (s)
+             fmin, fmax  corner frequencies (Hz)
+             poles number of poles of one pass (the filter is run forward
+                   and backward, so there is no phase shift)
+    Output:  filtered array, same shape
+    """
+    sos = signal.butter(
+        poles, [fmin, fmax], btype="bandpass", fs=1.0 / dt, output="sos"
+    )
+    return signal.sosfiltfilt(sos, x, axis=-1)
+
+
+def hann_weights(length_s, dt):
+    """
+    Hann (cosine bell) weights for a running mean of about length_s seconds.
+    The weights sum to 1.  The two zero end points of the textbook Hann
+    window are left out, so every weight counts.  Returns [1.0] if the
+    window is shorter than two samples (no smoothing).
+    """
+    n = int(round(length_s / dt)) + 1
+    if n < 3:
+        return np.array([1.0])
+    if n % 2 == 0:
+        n = n + 1  # odd length: the window is centered
+    h = np.hanning(n + 2)[1:-1]
+    return h / h.sum()
+
+
+# ----------------------------------------------------------------------
+# Geometry
+# ----------------------------------------------------------------------
+def geocentric_lat(lat_deg):
+    """
+    Convert geographic latitude (what maps and catalogs use) to geocentric
+    latitude. Use geocentric latitude to calculate epicentral distance in degrees.
+    """
+    return np.degrees(np.arctan((1.0 - FLATTENING) ** 2 * np.tan(np.radians(lat_deg))))
+
+
+def dist_az(lat1, lon1, lat2, lon2):
+    """
+    Great-circle distance (deg) and azimuth (deg clockwise from north) from
+    point 1 to point 2.  Inputs are geographic degrees and may be arrays
+    (NumPy broadcasting applies).  Uses geocentric latitudes on a sphere.
+    """
+    p1 = np.radians(geocentric_lat(lat1))
+    p2 = np.radians(geocentric_lat(lat2))
+    dlon = np.radians(np.asarray(lon2) - np.asarray(lon1))
+    # Haversine formula: accurate also for very short distances.
+    a = np.sin((p2 - p1) / 2.0) ** 2 + np.cos(p1) * np.cos(p2) * np.sin(dlon / 2.0) ** 2
+    dist = 2.0 * np.arcsin(np.sqrt(np.clip(a, 0.0, 1.0)))
+    az = np.arctan2(
+        np.sin(dlon) * np.cos(p2),
+        np.cos(p1) * np.sin(p2) - np.sin(p1) * np.cos(p2) * np.cos(dlon),
+    )
+    return np.degrees(dist), np.degrees(az) % 360.0
+
+
+def point_at(lat0, lon0, dist_deg, az_deg):
+    """
+    The inverse of dist_az: geographic latitude and longitude of the point
+    at distance dist_deg and azimuth az_deg from (lat0, lon0).
+    """
+    p0 = np.radians(geocentric_lat(lat0))
+    d = np.radians(dist_deg)
+    az = np.radians(az_deg)
+    p = np.arcsin(
+        np.clip(np.sin(p0) * np.cos(d) + np.cos(p0) * np.sin(d) * np.cos(az), -1.0, 1.0)
+    )
+    dlon = np.arctan2(
+        np.sin(az) * np.sin(d) * np.cos(p0), np.cos(d) - np.sin(p0) * np.sin(p)
+    )
+    lat = np.degrees(
+        np.arctan(np.tan(p) / (1.0 - FLATTENING) ** 2)
+    )  # back to geographic
+    lon = lon0 + np.degrees(dlon)
+    return lat, lon
+
+
+def local_km(lat0, lon0, lat, lon):
+    """
+    Position of points (lat, lon) in km east (x) and north (y) of the
+    reference point (lat0, lon0).  Good to a fraction of a percent over a
+    few hundred km, which is enough for rupture length and speed.
+    """
+    d, az = dist_az(lat0, lon0, lat, lon)
+    x = d * KM_PER_DEG * np.sin(np.radians(az))
+    y = d * KM_PER_DEG * np.cos(np.radians(az))
+    return x, y
+
+
+def make_grid(ev_lat, ev_lon, half_width, step, bounds_km=None):
+    """
+    Grid of trial source points centered on the epicenter.
+
+    Inputs:  ev_lat, ev_lon  epicenter (deg)
+             half_width      half-width in degrees of latitude
+             step            spacing in degrees of latitude
+    Outputs: glat[n_g], glon[n_g]  coordinates of all grid points; point
+                             number g = i_lat*n_lon + i_lon
+             lat_vec[n_lat], lon_vec[n_lon]  the two axes
+
+    The longitude step is step/cos(latitude) so that cells are square in km
+    (as in the EarthScope code).  Longitudes are not wrapped at +-180, so
+    they stay continuous for a grid that crosses the date line.
+    """
+    if abs(ev_lat) > 80.0:
+        raise SystemExit(
+            "STOP: epicenters poleward of 80 deg are not supported "
+            "(the longitude spacing of the grid breaks down)."
+        )
+    extent = half_width * 111.195
+    west, east, south, north = bounds_km or (-extent, extent, -extent, extent)
+    dx = step * 111.195
+    lat_vec = ev_lat + step * np.arange(np.floor(south / dx), np.ceil(north / dx) + 1)
+    lon_step = step / np.cos(np.radians(ev_lat))
+    lon_vec = ev_lon + lon_step * np.arange(np.floor(west / dx), np.ceil(east / dx) + 1)
+    n_lat = len(lat_vec)
+    n_lon = len(lon_vec)
+    glat = np.repeat(lat_vec, n_lon)
+    glon = np.tile(lon_vec, n_lat)
+    return glat, glon, lat_vec, lon_vec
+
+
+# ----------------------------------------------------------------------
+# Travel times
+# ----------------------------------------------------------------------
+def tt_table(depth, model_name="iasp91", cache_dir=None):
+    """Tabulate direct P at the hypocentral depth, every 0.25°.
+
+    Stations span 30°–90° from the epicenter. The wider distance interval
+    covers paths from trial sources away from the hypocenter. Where the
+    model predicts no direct P, leave the travel time undefined. The array
+    has no image at a trial source without direct P to every station.
+    """
+    import os
+    from io import StringIO
+    from pathlib import Path
+    from federated import atomic
+
+    if cache_dir is not None:
+        fname = os.path.join(
+            cache_dir, "tt_direct_P_%s_depth%.4fkm.txt" % (model_name, depth)
+        )
+        if os.path.exists(fname):
+            table = np.loadtxt(fname)
+            return table[:, 0], table[:, 1]
+    from obspy.taup import TauPyModel
+
+    model = TauPyModel(model=model_name)
+    tab_dist = np.arange(12.0, 100.0 + 0.125, 0.25)
+    tab_time = np.zeros(len(tab_dist))
+    for j in range(len(tab_dist)):
+        arrivals = model.get_travel_times(
+            source_depth_in_km=depth,
+            distance_in_degree=tab_dist[j],
+            phase_list=["P"],
+        )
+        tab_time[j] = min((a.time for a in arrivals), default=np.nan)
+    if cache_dir is not None:
+        os.makedirs(cache_dir, exist_ok=True)
+        output = StringIO()
+        np.savetxt(
+            output,
+            np.column_stack([tab_dist, tab_time]),
+            fmt=["%.2f", "%.17g"],
+            header="distance(deg) first P time(s); model %s, depth %.2f km"
+            % (model_name, depth),
+        )
+        atomic(Path(fname), output.getvalue().encode())
+    return tab_dist, tab_time
+
+
+def time_shifts(glat, glon, sta_lat, sta_lon, ev_lat, ev_lon, tab_dist, tab_time):
+    """
+    Differential travel times dT(g,i) = tt(grid point g, station i)
+                                      - tt(hypocenter,   station i).
+
+    dT is zero for the grid point on the epicenter.  Only these differences
+    are used, so errors of the Earth model largely cancel.
+
+    Outputs: dT[n_g, n_sta] (s, float32),
+             dmin, dmax: smallest and largest grid-to-station distance (deg),
+             so the caller can warn if they fall outside the table.
+    """
+    d_hypo, _ = dist_az(ev_lat, ev_lon, sta_lat, sta_lon)
+    tt_hypo = np.interp(d_hypo, tab_dist, tab_time)
+    delays = np.empty((len(glat), len(sta_lat)), dtype=np.float32)
+    near, far = np.inf, 0.0
+    for first in range(0, len(glat), 512):
+        block = slice(first, first + 512)
+        dist, _ = dist_az(
+            glat[block, None], glon[block, None], sta_lat[None, :], sta_lon[None, :]
+        )
+        near, far = min(near, float(dist.min())), max(far, float(dist.max()))
+        delays[block] = (
+            np.interp(dist, tab_dist, tab_time, left=np.nan, right=np.nan) - tt_hypo
+        )
+    return delays, near, far
+
+
+# ----------------------------------------------------------------------
+# Station weights and trace normalization
+# ----------------------------------------------------------------------
+def station_weights(sta_lat, sta_lon, radius_km):
+    """
+    Weight of each station = 1 / (1 + number of OTHER stations within
+    radius_km).  A tight cluster of n stations then counts about as much
+    as one isolated station.  (EarthScope idea; their version gave a
+    station with one neighbor the same weight as one with none.)
+    """
+    d, az = dist_az(
+        sta_lat[:, None], sta_lon[:, None], sta_lat[None, :], sta_lon[None, :]
+    )
+    n_others = (d * KM_PER_DEG <= radius_km).sum(axis=1) - 1  # minus itself
+    return 1.0 / (1.0 + n_others)
+
+
+def normalize_traces(tr, t0, dt, shift, win_start, win_end):
+    """
+    Divide each trace by its largest absolute amplitude between win_start
+    and win_end seconds after its aligned P time, so that every station
+    has the same say in the stack regardless of site amplification.
+
+    Inputs:  tr[n_sta, n_samp], t0, dt   traces and their time axis
+             shift[n_sta]   alignment shift (s); aligned P is at t = shift
+    Output:  normalized copy of tr (float32)
+    """
+    out = np.zeros(tr.shape, dtype=np.float32)
+    n_samp = tr.shape[1]
+    for i in range(tr.shape[0]):
+        j1 = int(round((win_start + shift[i] - t0) / dt))
+        j2 = int(round((win_end + shift[i] - t0) / dt))
+        j1 = max(0, j1)
+        j2 = min(n_samp, j2)
+        amp = np.abs(tr[i, j1:j2]).max()
+        if amp > 0.0:
+            out[i] = tr[i] / amp
+    return out
+
+
+def normalization_window(
+    tr,
+    t0,
+    dt,
+    shift,
+    win_start,
+    t_max,
+    t_smooth,
+    peak_level=0.5,
+    change=0.10,
+    max_unstable=0.05,
+):
+    """
+    Choose where the trace normalization window ends, from the data.
+
+    Idea: every trace should be scaled by its amplitude of the first large
+    arrival that all stations have in common, not by whatever is largest
+    during the whole rupture.  That arrival is found in a stack of the
+    aligned P waves.  The window must not end on the rising flank of a later
+    arrival: there the largest amplitude of some traces, and with it their
+    scale factor, would change a lot for a small change of the window length.
+
+    Steps
+      1. Cut every trace from win_start to t_max (s after its aligned P) and
+         take absolute values.  Scale each by its largest value so that no
+         station dominates, average over the stations, and smooth with a
+         Hann window of t_smooth seconds: the "P-wave stack".
+      2. Early large peak: the first local maximum of that stack after P
+         that reaches peak_level (half) of the largest value of the stack.
+      3. For every possible window end T after that peak (steps of 0.5 s):
+         a trace counts as "unstable" if its largest amplitude in the window
+         grows by more than `change` (10%) when the end moves from
+         T - t_smooth/2 to T + t_smooth/2.
+      4. Take the earliest T at which no more than max_unstable (5%) of the
+         traces are unstable.  If there is no such T, take the T with the
+         fewest unstable traces.
+
+    peak_level, change and max_unstable are empirical tolerances.
+
+    Inputs:  tr[n_sta, n_samp], t0, dt   traces and their time axis
+             shift[n_sta]   alignment shift (s); aligned P is at t = shift
+             win_start      start of the window (s after P, e.g. -5)
+             t_max          latest allowed window end (s after P)
+             t_smooth       smoothing length (s); the beam power window
+    Outputs: win_end (s after aligned P), and a dictionary with
+             t_peak        time of the early large peak (s after P)
+             frac_unstable fraction of unstable traces at win_end
+             t, stack      the P-wave stack, for plotting
+             t_cand, frac  window ends tried and their unstable fraction
+    """
+    n_sta, n_samp = tr.shape
+    half = 0.5 * t_smooth
+    # Samples of the common window; it must fit into every shifted trace.
+    j_start = np.rint((win_start + shift - t0) / dt).astype(int)
+    n_w = int(round((t_max + half - win_start) / dt)) + 1
+    n_w = min(n_w, n_samp - int(j_start.max()))
+    t = win_start + dt * np.arange(n_w)
+    a = np.zeros((n_sta, n_w))
+    for i in range(n_sta):
+        a[i] = np.abs(tr[i, j_start[i] : j_start[i] + n_w])
+    # Largest amplitude so far, for every window end.
+    run_max = np.maximum.accumulate(a, axis=1)
+    run_max = np.maximum(run_max, 1.0e-30)
+
+    # 1. P-wave stack.
+    stack = (a / run_max[:, -1:]).mean(axis=0)
+    h = hann_weights(t_smooth, dt)
+    stack = np.convolve(stack, h, mode="same")
+
+    # 2. First local maximum after P that reaches peak_level of the largest.
+    j0 = int(round((0.0 - win_start) / dt))
+    j_last = int(round((t_max - win_start) / dt))
+    j_last = min(j_last, n_w - 1 - int(round(half / dt)))
+    s = stack[j0 : j_last + 1]
+    level = peak_level * s.max()
+    j_peak = j0 + int(np.argmax(s))
+    for j in range(1, len(s) - 1):
+        if s[j] >= level and s[j] >= s[j - 1] and s[j] > s[j + 1]:
+            j_peak = j0 + j
+            break
+    t_peak = t[j_peak]
+
+    # 3. Unstable fraction for every candidate window end.
+    n_half = int(round(half / dt))
+    step = max(1, int(round(0.5 / dt)))
+    j_cand = np.arange(j_peak + n_half, j_last + 1, step)
+    if len(j_cand) == 0:
+        j_cand = np.array([j_last])
+    growth = run_max[:, j_cand + n_half] / run_max[:, j_cand - n_half]
+    frac = (growth > 1.0 + change).mean(axis=0)
+
+    # 4. Earliest stable end, else the most stable one.
+    ok = np.where(frac <= max_unstable)[0]
+    k = ok[0] if len(ok) > 0 else int(np.argmin(frac))
+    info = {
+        "t_peak": float(t_peak),
+        "frac_unstable": float(frac[k]),
+        "t": t,
+        "stack": stack / stack.max(),
+        "t_cand": t[j_cand],
+        "frac": frac,
+    }
+    return float(t[j_cand[k]]), info
+
+
+# ----------------------------------------------------------------------
+# Stacking
+# ----------------------------------------------------------------------
+def beam_axis(t_start, t_end, dt_beam, t_win, t_avg):
+    """
+    Time axis (s) on which the beam is computed.  It is longer than the
+    requested span by half of the two smoothing windows at each end, so
+    that the smoothed result is complete between t_start and t_end.
+    """
+    pad = 0.5 * (t_win + t_avg) + dt_beam
+    n_pad = int(np.ceil(pad / dt_beam))
+    n = int(round((t_end - t_start) / dt_beam)) + 1
+    return t_start + dt_beam * np.arange(-n_pad, n + n_pad)
+
+
+from numba import njit, prange
+
+
+@njit(parallel=True, cache=True)
+def add_shifted_seismograms(traces, roots, offsets, weights, step, n_time):
+    """Form both beams. Independent grid points can run on separate CPUs.
+
+    offsets[g,s] is the sample coordinate at the first source time.
+    The fractional part gives the interpolation weight for every time
+    on that trace. step is the number of trace samples per beam sample.
+    Numba compiles these loops to machine code and reuses the compiled
+    code on disk. prange assigns different grid points to different threads.
+    """
+    n_grid, n_station = offsets.shape
+    linear = np.zeros((n_grid, n_time), np.float32)
+    signed = np.zeros((n_grid, n_time), np.float32)
+    for g in prange(n_grid):
+        for station in range(n_station):
+            start = int(np.floor(offsets[g, station]))
+            fraction = np.float32(offsets[g, station] - start)
+            w0 = weights[station] * (1 - fraction)
+            w1 = weights[station] * fraction
+            first = max(0, (-start + step - 1) // step)
+            end = min(n_time, (traces.shape[1] - 2 - start) // step + 1)
+            for t in range(first, end):
+                j = start + t * step
+                linear[g, t] += w0 * traces[station, j] + w1 * traces[station, j + 1]
+                signed[g, t] += w0 * roots[station, j] + w1 * roots[station, j + 1]
+    return linear, signed
+
+
+def stack_beams(tr, t0, dt, dT, shift, weight, tau, nroot):
+    """Shift each station by its static P correction and its grid-dependent delay.
+
+    At source time t the sample comes from t + shift + dT on the station
+    record. Sum the normalized velocities for a linear beam. For the
+    Nth-root beam transform each sample by its signed root, form the same
+    weighted sum, and raise its magnitude to N while retaining polarity.
+    """
+    stride = (tau[1] - tau[0]) / dt
+    if not np.isclose(stride, round(stride)) or stride < 0.9999:
+        raise ValueError(
+            "Choose a beam interval equal to an integer number of trace samples"
+        )
+    data = np.ascontiguousarray(tr, dtype=np.float32)
+    # A zero after the last real sample preserves its exact value for
+    # an integer delay and the same zero extension as the first sample.
+    data = np.pad(data, ((0, 0), (0, 1)))
+    root = np.ascontiguousarray(
+        np.sign(data) * abs(data) ** (1.0 / nroot), dtype=np.float32
+    )
+    weights = np.asarray(weight / np.sum(weight), dtype=np.float32)
+    offsets = (dT.astype(np.float64) + shift + tau[0] - t0) / dt
+    linear, signed = add_shifted_seismograms(
+        data, root, offsets, weights, int(round(stride)), len(tau)
+    )
+    return linear, np.sign(signed) * abs(signed) ** nroot
+
+
+def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg):
+    """
+    Turn beams into beam power and sample it every dt_out seconds.
+
+    Steps:  1. square the beam (once; the EarthScope code squares twice);
+            2. running Hann-weighted mean over t_win seconds: beam power;
+            3. running Hann-weighted mean over t_avg seconds ("frame
+               averaging", skipped if t_avg = 0);
+            4. keep the samples at t_start, t_start+dt_out, ..., t_end.
+
+    Inputs:  beam[n_g, n_tau], tau[n_tau] (from beam_axis)
+    Outputs: tau_out[n_out], power[n_g, n_out] after step 3,
+             power_raw[n_g, n_out] after step 2 only
+    """
+    dt_beam = tau[1] - tau[0]
+    p = beam * beam
+    h_win = hann_weights(t_win, dt_beam).astype(np.float32)
+    p = signal.fftconvolve(p, h_win[None, :], mode="same", axes=1).clip(min=0)
+    if t_avg > 0.0:
+        h_avg = hann_weights(t_avg, dt_beam).astype(np.float32)
+        p_avg = signal.fftconvolve(p, h_avg[None, :], mode="same", axes=1).clip(min=0)
+    else:
+        p_avg = p
+    n_out = int(round((t_end - t_start) / dt_out)) + 1
+    tau_out = t_start + dt_out * np.arange(n_out)
+    # At 25 samples/s an 0.08 s beam interval spans two original samples.
+    # A 1 s output interval spans 12.5 beam samples. Interpolate the smooth
+    # power to the labelled source time so the result is independent of
+    # whether the calculation began at -30 s or at 0 s.
+    sample = (tau_out - tau[0]) / dt_beam
+    left = np.clip(np.floor(sample).astype(int), 0, len(tau) - 1)
+    right = np.minimum(left + 1, len(tau) - 1)
+    frac = (sample - left).astype(np.float32)
+
+    def at_source_times(field):
+        return field[:, left] + frac * (field[:, right] - field[:, left])
+
+    return tau_out, at_source_times(p_avg), at_source_times(p)
+
+
+def stack(
+    tr,
+    t0,
+    dt,
+    dT,
+    shift,
+    weight,
+    t_start,
+    t_end,
+    dt_beam,
+    dt_out,
+    nroot,
+    t_win,
+    t_avg,
+    save_unsmoothed=False,
+):
+    """
+    Complete stacking for one array: beams, then beam power, for both the
+    linear and the Nth-root stack.
+
+    Output: dictionary with
+        tau[n_out]               output source times (s)
+        lin[n_g, n_out]          frame-averaged beam power, linear stack
+        root[n_g, n_out]         frame-averaged beam power, Nth-root stack
+        lin_raw, root_raw        the same before frame averaging
+    The values are raw (not normalized); divide by the maximum for display.
+    """
+    tau = beam_axis(t_start, t_end, dt_beam, t_win, t_avg)
+    n_out = int(round((t_end - t_start) / dt_out)) + 1
+    # Allocate only the reported times for the entire grid. Each block of
+    # full-rate beams is discarded once its power has been averaged in time.
+    out = {k: np.empty((len(dT), n_out), np.float32) for k in ("lin", "root")}
+    if save_unsmoothed:
+        for key in ("lin_raw", "root_raw"):
+            out[key] = np.empty((len(dT), n_out), np.float32)
+    # A point outside the direct-P branch for any station cannot be compared
+    # with the same array. Keep a coverage mask and zero power there.
+    valid = np.isfinite(dT).all(axis=1)
+    out["direct_p"] = valid
+    for first in range(0, len(dT), 256):
+        block = slice(first, first + 256)
+        delays = dT[block]
+        if not valid[block].all():
+            delays = delays.copy()
+            delays[~valid[block]] = 0
+        beams = stack_beams(tr, t0, dt, delays, shift, weight, tau, nroot)
+        for key, beam in zip(("lin", "root"), beams):
+            beam[~valid[block]] = 0
+            out["tau"], out[key][block], raw = beam_power(
+                beam, tau, t_start, t_end, dt_out, t_win, t_avg
+            )
+            if save_unsmoothed:
+                out[key + "_raw"][block] = raw
+    return out
+
+
+# ----------------------------------------------------------------------
+# Array response function (ARF)
+# ----------------------------------------------------------------------
+def arf_traces(n_sta, n_samp, t0, dt, tri_width, fmin, fmax):
+    """
+    Synthetic traces for the array response function: what the array would
+    record from a point source at the hypocenter at the origin time.
+
+    Every station gets the same pulse, a triangle of unit height and base
+    width tri_width seconds centered on t = 0 (a single-sample spike if
+    tri_width = 0), filtered with the same band-pass as the data.  The
+    traces are then stacked exactly like data (same stations, weights,
+    grid and windows), with zero alignment shifts.  The image that comes
+    out shows the smearing caused by the array geometry alone.
+
+    Output: traces[n_sta, n_samp] (float32)
+    """
+    t = t0 + dt * np.arange(n_samp)
+    if tri_width > 0.0:
+        pulse = np.maximum(0.0, 1.0 - np.abs(t) / (0.5 * tri_width))
+    else:
+        pulse = np.zeros(n_samp)
+        pulse[int(round(-t0 / dt))] = 1.0
+    pulse = bandpass(pulse, dt, fmin, fmax)
+    return np.tile(pulse.astype(np.float32), (n_sta, 1))

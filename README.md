@@ -5,31 +5,61 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 <!-- live -->
 
 ```text
-RUPTURE IMAGING   2026-12-02 10:00:00 UTC
-AI dollars, estimated  $144.31 cumulative | cap $1000
-AI time, estimated     max/standard 2.56 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
-Local CPU              9.4491 core-h | peak 47.3 busy CPUs | cap 50
-Local memory peak      16.36 GB | cap 500 GB
-Project disk           12.05 GB | cap 500 GB
-AI estimate through    2026-12-02 09:59:50 UTC | unpriced or missing 0
-Active worker groups   9 | within limits | reasoning floor xhigh; validation and iteration max
+RUPTURE IMAGING   2026-12-02 10:13:49 UTC
+AI dollars, estimated  $148.43 cumulative | cap $1000
+AI time, estimated     max/standard 2.79 h | xhigh/fast 0.08 h | xhigh/standard 3.61 h
+Local CPU              10.9780 core-h | peak 47.3 busy CPUs | cap 50
+Local memory peak      18.41 GB | cap 500 GB
+Project disk           14.09 GB | cap 500 GB
+AI estimate through    2026-12-02 10:13:49 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and iteration
+                       max
 
 Phase                  Backprojection reference comparisons and validation
-Catalog                401 events = 9 original references + 2 additional comparisons + 390 catalog-only
+Catalog                401 events = 9 original references + 2 additional comparisons + 390
+                       catalog-only
 Backprojection         1/11 reference images complete | 0/390 catalog-only imaged
-Development subsets    2 frozen event images | 1 imaging | separate from final event-wide searches
-Acquisition            10 federated inventories | 1 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
-Current constraint     Reference validation is in progress. The catalog follows the reference comparisons.
+Development subsets    2 frozen event images | 1 imaging | separate from final event-wide
+                       searches
+Acquisition            11 federated inventories | 3 event requests finished
+Other event outcomes   2 imaging | 0 insufficient data | 0 execution errors
+Current constraint     Reference validation is in progress. The catalog follows the
+                       reference comparisons.
 Questions for operator  None pending | Current_sticking_points.md
-Comparing reference earthquakes. Final event-wide processing has started as waveform searches finish.
-Kaikōura, 51-station ANT control: 157 s on one CPU and 88 s on four with identical power fields. Wenchuan and Palu frozen sets are imaged.
-Next milestone         Complete event-wide reference comparisons and then image the rest of the frozen catalog.
-Forecast               Complete revised Kaikōura Antarctic run (51 stations, cached data, figures and movie): 157 s on one CPU, 88 s on four; a separate one-CPU run took 150 s.
+Validating backprojection for the reference events. Federated waveform acquisition and
+                       reference imaging are running.
+Reference results include Wenchuan, Palu and the seven-array Kaikōura run. Each array has a
+                       six-column peak file, with station lists where EarthScope published
+                       them.
+Next milestone         Complete event-wide reference comparisons and then image the rest of
+                       the frozen catalog.
+Forecast               Complete revised Kaikōura Antarctic run (51 stations, cached data,
+                       figures and movie): 157 s on one CPU, 88 s on four; a separate
+                       one-CPU run took 150 s.
 ```
 
 <!-- /live -->
 
-[Backprojection guide](guides/backprojection.md) · [Reference earthquakes](reference_results/README.md) · [Scientific specification](metaprompt.md) · [Iteration history](Project_iteration.md) · [Investigator decisions](Current_sticking_points.md) · [Detailed status](STATUS_detailed.txt) · [Handoff](README_prompt) · [Resource limits](USAGE_CAP.txt) · [Tillicum](TILLICUM.md)
+## Results and programs
 
-The program starts in run_BP.py. bp_data.py selects vertical seismograms, bp_align.py measures P arrival corrections, and bp_stack.py calculates linear and signed Nth-root beams. The working basis is the investigator-supplied Backprojection implementation.
+[Reference earthquakes](reference_results/README.md) · [Backprojection guide](guides/backprojection.md) · [EarthScope station lists](validation/earthscope-stations/README.md)
+
+The programs and their tests are in [codes](codes/). [run_BP.py](codes/run_BP.py) processes one earthquake. [bp_align.py](codes/bp_align.py) measures station corrections and [bp_stack.py](codes/bp_stack.py) forms the beams. [run_catalog.py](codes/run_catalog.py) runs the frozen event list. Coastlines and plate boundaries are in [map_data](map_data/). Shared-host resource controls, status publication and print generation are in [resource_monitoring](resource_monitoring/).
+
+## Project documents
+
+| Document | Contents | Read online | Print |
+|---|---|---|---|
+| Project overview | Scientific goal, current phase, resource use and links to results | [Markdown](README.md) | [PDF](pdfs/README.pdf) |
+| Current status | Timestamp, estimated AI usage, CPU, RAM, disk and completed events | [Markdown](STATUS.md) | [PDF](pdfs/STATUS.pdf) |
+| Detailed status | Four levels of detail, from the operating summary to current measurements and decisions | [Markdown](STATUS_detailed.md) | [PDF](pdfs/STATUS_detailed.pdf) |
+| Handoff prompt | Current work, supporting files and instructions for resuming | [Markdown](README_prompt.md) | [PDF](pdfs/README_prompt.pdf) |
+| Shared resource limits | Editable project caps and available capacity on a shared host | [Markdown](USAGE_CAP.md) | [PDF](pdfs/USAGE_CAP.pdf) |
+| Scientific specification | Scope, catalog, methods and required outputs | [Markdown](metaprompt.md) | [PDF](pdfs/metaprompt.pdf) |
+| Project instructions | Working directory, resource guard and validation requirements | [Markdown](AGENTS.md) | [PDF](pdfs/AGENTS.pdf) |
+| Investigator questions | Open questions, dependencies and decisions awaiting input | [Markdown](Current_sticking_points.md) | [PDF](pdfs/Current_sticking_points.pdf) |
+| Decisions | Scientific and implementation choices and their consequences | [Markdown](DECISIONS.md) | [PDF](pdfs/DECISIONS.pdf) |
+| Iteration history | Investigator criticisms, corrections and validation checks | [Markdown](Project_iteration.md) | [PDF](pdfs/Project_iteration.pdf) |
+| Tillicum guide | Preparing data and submitting a Slurm catalog job | [Markdown](TILLICUM.md) | [PDF](pdfs/TILLICUM.pdf) |
+
+The Markdown copies of text reports wrap for reading. The status reports, handoff and [editable limits](USAGE_CAP.txt) are also available as plain text.

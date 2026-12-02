@@ -1,0 +1,8 @@
+array	stations	band_Hz	first_highpass_Hz	first_window_end_s	first_stack_fraction	strongest_time_s	early_time_s	early_relative_power	late_time_s	late_relative_power
+AU_az300	80	0.25-1	0.05	10.04	--	14.0	14	1.0	65	0.2477
+Antarctica_az155	64	0.25-1	0.025	17.4	0.412	67.0	18	0.7389	67	1.0
+SA_az155	38	0.25-1	0.05	10.04	--	63.0	18	0.5062	63	1.0
+JP_az315	22	0.25-1	0.05	10.04	--	13.0	13	1.0	65	0.4411
+ANT_az200	21	0.25-1	0.025	17.36	0.328	18.0	18	1.0	64	0.5417
+SA_az105	14	0.25-1	0.05	10.04	--	78.0	17	0.5562	78	1.0
+GLOBAL_LF	12	0.05-0.25	0.05	10.04	--	68.0	16	0.1521	68	1.0

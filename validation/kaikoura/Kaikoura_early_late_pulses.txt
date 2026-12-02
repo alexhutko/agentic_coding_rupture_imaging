@@ -1,0 +1,5 @@
+Kaikōura, New Zealand. Peak power of the signed second-root beam at each second, normalized by the
+maximum for that array. Regional P waves are filtered at 0.25–1 Hz and the global stack at 0.05–0.25
+Hz. The shaded intervals, 10–20 and 60–80 s, bracket the early pulse and the pulse near 70 s
+reported by Hollingsworth et al. (2017). Regional arrays use disjoint station sets. GSN stations may
+also occur in the regional arrays.

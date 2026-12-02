@@ -1,3 +1,3 @@
-Station coverage for Wenchuan, China. Colors identify the regional arrays. Open black circles
-identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give
-epicentral distance at 30°, 60° and 90°.
+Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the regional arrays. Open
+black circles identify GSN stations included in the low-frequency stack. The star is the epicenter.
+Circles give epicentral distance at 30°, 60° and 90°.

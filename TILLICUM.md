@@ -14,12 +14,12 @@ git clone https://github.com/alexhutko/agentic_coding_rupture_imaging.git
 cd agentic_coding_rupture_imaging
 module load conda
 conda create -y -n rupture-bp -c conda-forge python=3.12 obspy numpy scipy numba matplotlib pillow pyproj requests ffmpeg
-conda run -n rupture-bp python run_BP.py -h
+conda run -n rupture-bp python codes/run_BP.py -h
 ```
 
 ## 2. Copy the prepared observations
 
-Issue the following command from the local machine containing the project, from inside its checkout. This preserves one shared, paced path to the public archives. The catalog runner expects the observation directory beside the checkout and looks for an acquisition receipt for each event. Start with one completed reference. The example uses Wenchuan. [Acquisition and imaging program](run_catalog.py)
+Issue the following command from the local machine containing the project, from inside its checkout. This preserves one shared, paced path to the public archives. The catalog runner expects the observation directory beside the checkout and looks for an acquisition receipt for each event. Start with one completed reference. The example uses Wenchuan. [Acquisition and imaging program](codes/run_catalog.py)
 
 ```sh
 event=2008_05_12_M7.9_Wenchuan_usp000g650
@@ -48,7 +48,7 @@ module load conda
 export OPENBLAS_NUM_THREADS=1
 export NUMBA_NUM_THREADS="$SLURM_CPUS_PER_TASK"
 export OMP_NUM_THREADS="$SLURM_CPUS_PER_TASK"
-conda run --no-capture-output -n rupture-bp python -u run_catalog.py \
+conda run --no-capture-output -n rupture-bp python -u codes/run_catalog.py \
   --stage backprojection --set reference --event Wenchuan --workers 1 \
   --cpus-per-event "$SLURM_CPUS_PER_TASK"
 ```
@@ -73,7 +73,7 @@ After the reference comparisons, change the job name and give the job adequate t
 ```sh
 export NUMBA_NUM_THREADS=1
 export OMP_NUM_THREADS=1
-conda run --no-capture-output -n rupture-bp python -u run_catalog.py \
+conda run --no-capture-output -n rupture-bp python -u codes/run_catalog.py \
   --stage backprojection --set production --workers "$SLURM_CPUS_PER_TASK" --cpus-per-event 1
 ```
 
