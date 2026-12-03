@@ -1,17 +1,18 @@
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-03 20:30:00 UTC
-AI dollars, estimated  $355.70 cumulative | cap $1000
-AI time, estimated     max/standard 10.29 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              124.9295 core-h | now 6.8 busy | peak 48.9 | cap 50
-CPU allocation         15 reserved (15 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 20:37:41 UTC
+AI dollars, estimated  $359.14 cumulative | cap $1000
+AI time, estimated     max/standard 10.42 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              125.0911 core-h | now 0.5 busy | peak 48.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           232.20 GB | cap 500 GB
-AI estimate through    2026-12-03 20:29:53 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           232.26 GB | cap 500 GB
+AI estimate through    2026-12-03 20:37:41 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Conventional catalog complete. Four-event BP and MUSIC comparison
-                       complete. Paper draft and user guide prepared.
+Phase                  BP catalog complete. Signed second-root BP and MUSIC comparison and
+                       first-run user guide complete. Compressive sensing and multiple CMT
+                       are planned.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -24,31 +25,33 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     All eight requested array comparisons are complete. No operator
-                       action is required.
+Current constraint     No investigator decision is pending. The guide and the eight
+                       reference-array comparisons are complete.
 Questions for operator  No decision pending. For the ambiguous first P arrivals see
                        validation/mccc-review/README.md. | Current_sticking_points.md
-Four estimators, five station treatments and eight arrays are tabulated in
-                       paper/comparisons. Gorkha and Noto have separate paired SEBP transfer
-                       tests.
-On the same spectra, array medians of peak separation between the conventional beam and
-                       MUSIC are 8–86 km. Raising broadband first-P CCC to 0.85 moves MUSIC
-                       0–19 km within the original arrays.
-Next milestone         For scientific review, start at paper/README.md. Inspect the Gorkha
-                       European pulses at 40 and 50 s and the before/after peak-threshold
-                       maps. A waveform-derived aftershock calibration on the same stations
-                       would test residual spatial bias.
+Released four reference earthquakes with signed second-root BP (N = 2) and MUSIC, five
+                       station treatments and two independent arrays per earthquake. The
+                       guide starts with one installed imaging command.
+Wenchuan on ten times common to both arrays: along-strike BP/MUSIC spans 144/145 km in
+                       Europe and 146/131 km in Alaska. Gorkha lacks a defensible common
+                       speed.
+Next milestone         Use guides/README.md for a first earthquake and
+                       paper/comparisons/README.md for the eight paired array images. The
+                       European Gorkha tutorial includes a controlled aftershock-slowness
+                       example. A waveform-derived aftershock calibration on independent
+                       stations remains a separate research question.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 Resume here
-For scientific review, start at paper/README.md. Inspect the Gorkha European pulses at 40
-    and 50 s and the before/after peak-threshold maps. A waveform-derived aftershock
-    calibration on the same stations would test residual spatial bias.
-Conventional backprojection has outcomes for 401 catalog earthquakes, including 364 imaged.
-    The four-event paper contains eight independent array runs and eight comparison movies.
-    The Maduo, Gorkha and Noto aftershock checks are separate.
+Use guides/README.md for a first earthquake and paper/comparisons/README.md for the eight
+    paired array images. The European Gorkha tutorial includes a controlled
+    aftershock-slowness example. A waveform-derived aftershock calibration on independent
+    stations remains a separate research question.
+Conventional BP has outcomes for 401 earthquakes, 364 imaged. The paper compares N=2 BP and
+    MUSIC on eight arrays. Five station treatments per array give 80 results. No
+    catalog-wide reprocessing was needed for the comparison.
 Current_sticking_points.md records open investigator decisions and the evidence needed to
     release a result. STATUS_detailed.txt gives the measurements and previous decisions.
 
