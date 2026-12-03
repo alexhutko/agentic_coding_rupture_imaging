@@ -1,0 +1,12 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+AU	1	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	7	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	18	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+TW	13	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+XJ	8	Seismic Experiment in the Aisen Region of Chile		https://www.fdsn.org/networks/detail/XJ_2004/
+YJ	9	Studies of crust and upper mantle structure, mantle flow and geodynamics of the Chile Ridge subduction zone	10.7914/SN/YJ_2004	https://www.fdsn.org/networks/detail/YJ_2004/
+ZW	1	TIPTEQ North	10.14470/MJ7559637482	https://www.fdsn.org/networks/detail/ZW_2004/
