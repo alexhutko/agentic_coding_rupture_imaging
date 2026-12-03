@@ -120,7 +120,7 @@ def load_records(path):
         }
 
 
-def catalog_records(directory, array, event, par):
+def catalog_records(directory, array, event, par, *, full_record=False):
     """Rebuild accepted vertical P records locally after the catalog releases its plot files.
 
     The published station table fixes identity, polarity and correction. Use
@@ -176,7 +176,7 @@ def catalog_records(directory, array, event, par):
     ).T
     distance, az = bp_stack.dist_az(event["lat"], event["lon"], lat, lon)
     sta["tt_p"] = np.interp(
-        distance, *bp_stack.tt_table(event["depth"], cache_dir=str(cache))
+        distance, *bp_stack.tt_table(event["depth"], par.get("ttmodel", "iasp91"), cache_dir=str(cache))
     )
     _, band, broad, t0, dt, passed, reason, _, _ = bp_data.preprocess(
         sta,
@@ -215,6 +215,8 @@ def catalog_records(directory, array, event, par):
     # Match the stored trace interval used by the original figure and MUSIC.
     i = round((-30.0 - t0) / dt)
     j = round((min(par["t_end"], 200.0) + 20.0 - t0) / dt)
+    if full_record:
+        i, j = 0, band.shape[1]
     return dict(
         tr_bb=broad[:, i:j] * pol,
         tr_bp=band[:, i:j] * pol,

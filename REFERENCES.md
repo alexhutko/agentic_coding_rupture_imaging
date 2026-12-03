@@ -35,3 +35,13 @@ Koper, K. D., Hutko, A. R. and Lay, T. (2011). Along-dip variation of teleseismi
 - Meng, L., Zhang, A. and Yagi, Y. (2016). Improving back projection imaging with a novel physics-based aftershock calibration approach. A case study of the 2015 Gorkha earthquake. *Geophysical Research Letters*. [Article](https://doi.org/10.1002/2015GL067034)
 - Zhang and colleagues (2016). Multiarray rupture imaging of the devastating 2015 Gorkha, Nepal, earthquake sequence. *Geophysical Research Letters*. [Article](https://doi.org/10.1002/2015GL066657)
 - Meng, L., Inbal, A. and Ampuero, J.-P. (2011). A window into the complexity of the dynamic rupture of the 2011 Mw 9 Tohoku-Oki earthquake. *Geophysical Research Letters*. [Article](https://doi.org/10.1029/2011GL048118)
+
+## Common-station rupture images and aftershock calibration
+
+- Xu, Y., K. D. Koper, O. Sufri, L. Zhu and A. R. Hutko (2009) imaged Wenchuan with multiple teleseismic arrays and examined the relation between P coherence and aperture. [Article](https://doi.org/10.1029/2008GC002335)
+- Meng, L., J.-P. Ampuero, J. Stock, Z. Duputel, Y. Luo and V. C. Tsai (2012) imaged branching during the M8.6 Wharton Basin mainshock with European and Japanese stations. [Science paper](https://doi.org/10.1126/science.1224030)
+- Meng, L., J.-P. Ampuero, Y. Luo, W. Wu and S. Ni (2012) described the reference-window approach to apparent source migration during BP. [Article](https://doi.org/10.5047/eps.2012.05.010)
+- Xu, L. and colleagues (2024) provide Noto apparent and catalog positions in supplementary Table S2. Meng, Zhang and Yagi (2016) provide the Gorkha pairs in supplementary Table S1. The UCLA SEBP branch maintained by Xu, Bao and Meng supplies the Maduo waveform examples and calibration routines. [Noto paper](https://doi.org/10.1126/science.adp0493) · [Noto dataset](https://doi.org/10.5281/zenodo.12786109) · [Gorkha paper](https://doi.org/10.1002/2015GL067034) · [SEBP workshop](https://github.com/lsmeng/MUSICBP/tree/26ca07aa73cc9602a7f7b90737ecee8ca2b1ea5c)
+- Fan, W. and P. M. Shearer (2017) examined spatial uncertainties using independently located M6 earthquakes. [Article](https://doi.org/10.1002/2017JB014495)
+
+The four comparison pages link directly to the recording-network citations for each event. Station tables list the channels used in each reduction. [Four-event comparisons](paper/comparisons/README.md)

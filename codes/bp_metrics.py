@@ -1007,7 +1007,19 @@ def write_summary(filename, ev, par, run, results):
         "  ARF triangle width %.1f s; travel-time model %s"
         % (par["tri_width"], par["ttmodel"])
     )
-    if par["normwin"] is None:
+    scheme = par.get("station_weights", "density")
+    if scheme == "density":
+        add("  inverse station density within %g km" % par.get("weight_radius_km", 250))
+    else:
+        add(
+            "  station weights from supplied table"
+            if scheme == "file"
+            else "  equal station weights"
+        )
+    if par.get("normalization") == "std":
+        end = 30 if par["normwin"] is None else par["normwin"]
+        add("  each seismogram is divided by its standard deviation from aligned P to P+%g s" % end)
+    elif par["normwin"] is None:
         add(
             "  trace normalization window: starts at P-5 s; the end is chosen for each array from a stack of"
         )
@@ -1102,7 +1114,9 @@ def write_summary(filename, ev, par, run, results):
         )
         add("  beam interval %g s, beam power window %.1f s, frame averaging %g s"
             % (res.get("dt_beam", par["dt_beam"]), res["t_win"], par["t_avg"]))
-        if res["norm_win_auto"]:
+        if res.get("normalization") == "std":
+            add("  standard-deviation window from aligned P to P+%g s" % res["norm_win_end"])
+        elif res["norm_win_auto"]:
             add(
                 "  normalization window P-5 to P+%.1f s: first large peak of the P-wave stack at P+%.1f s; "
                 "%.0f%% of the traces"
@@ -1118,6 +1132,7 @@ def write_summary(filename, ev, par, run, results):
             )
         else:
             add("  normalization window P-5 to P+%.1f s (given)" % res["norm_win_end"])
+        add("  grid travel times " + res.get("travel_times", "1-D"))
         for key, label in [
             ("root", "Nth-root stack, N = %d (main result)" % res["nroot"]),
             ("lin", "linear stack (baseline)"),

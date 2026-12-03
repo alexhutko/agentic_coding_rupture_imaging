@@ -1,0 +1,18 @@
+quantity	value
+event	2015_04_25_M7.8_Bharatpur_Nepal_us20002926
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	1.06
+clock	catalog origin and full-array mean differential P time
+depth_km	8.22
+spacing_km	2
+bounds_lon_lat	83.60854022583294 86.67088506447037 27.33113854663189 29.21979759870492
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	5.0
+reference_window_step_s	1.0
+source_end_s	70.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none

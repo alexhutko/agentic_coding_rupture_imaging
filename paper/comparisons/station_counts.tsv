@@ -1,0 +1,9 @@
+event	array	accepted	CCC_ge_0.85	source_times	eligible_common_times
+Gorkha	EU_az315	362	326	15	4
+Gorkha	AK_az035	36	33	15	6
+Wenchuan	EU_az320	634	632	25	15
+Wenchuan	AK_az020	102	98	25	20
+Tohoku	NA_az040	395	322	41	14
+Tohoku	EU_az330	620	617	41	28
+Wharton	EU_az325	747	689	37	15
+Wharton	AU_az120	64	53	37	9

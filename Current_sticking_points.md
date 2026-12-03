@@ -1,6 +1,6 @@
 # Current sticking points
 
-**No investigator decision is pending.** The Palu MUSIC timing split is resolved. The later Australian-array maximum is too sensitive to station choice to support a rupture-speed estimate. MUSIC remains in reference validation. All 401 backprojection outcomes are recorded and the revised catalog figures are published. [Palu measurements](validation/music-reference/palu-mccc/README.md) · [Catalog archive](catalog_results/README.md) · [Operating status](STATUS.txt)
+**No investigator decision is pending.** The matched comparison covers Tohoku, Gorkha, Wenchuan and the M8.6 Wharton Basin mainshock. The Gorkha European median rests on four common times, and the shared point-source compactness rule removes all above-threshold linear-BP locations across the eight arrays. Both limitations are shown in the paper. The separately tested SEBP tables transfer published aftershock locations onto these recording geometries. An independent waveform calibration would require aftershocks on the same station set. [Paper](paper/README.md) · [Event figures](paper/comparisons/README.md) · [Calibration tests](validation/sebp/README.md)
 
 The two MUSIC solvers select the same grid point in all 23 tested windows when they sum the same Fourier frequencies. Tohoku’s 0.25 Hz lower corner exposed a difference in default bin selection. [Direct solver comparison](validation/music-solver/README.md)
 

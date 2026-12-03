@@ -146,7 +146,7 @@ The investigator requested a visible peak in every movie frame, centered panel t
 
 ## Disk output and rendering time
 
-The investigator asked to stop writing beam power at every grid point at every second. On Maule, six array files and the regional combination occupied 7.76 GB and took about 5 min 36 s to write. A new run retains the per-second peak tables, the maps used in the figures and the station seismograms needed for a later calculation. It makes each movie while the full field is in memory. The Wenchuan redraw reproduced the six peak tables, twelve figures and both movies. [Output changes and measured graphics times](validation/timing/compact-output.md)
+The investigator asked to stop writing beam power at every grid point at every second. On Maule, six array files and the regional combination occupied 7.76 GB and took about 5 min 36 s to write. A new run retains the per-second peak tables, the maps used in the figures and the station seismograms needed for a later calculation. It makes each movie while the full field is in memory. The Wenchuan redraw reproduced the six peak tables, twelve figures and both movies. [Output contents and redraw checks](validation/timing/compact-output.md)
 
 ## EarthScope preflight, shared downloads and catalog admission
 
@@ -159,3 +159,7 @@ The investigator identified two apparent P-arrival groups separated by about 5�
 ## Catalog figures, movies and next-session handoff · 3 December 2026 UTC
 
 The investigator requested publication of the figures and animations for every earthquake. Each completed event now has the original vector figures, MP4s, station-channel roster, network credits and captions. Seven interrupted acquisitions still held 182–900 continuous P records with responses. Processing those local records completed seven further earthquakes. Of the 401 catalog events, 27 lost data access during the waveform control or routing, and ten had too few usable stations for a backprojection. The catalog keeps an outcome for each. The public handoff reports the number of events confirmed on GitHub and identifies the unresolved Palu MUSIC alignment. [Catalog](catalog_results/README.md) · [Next-session handoff](README_prompt.md)
+
+## Comparing station influence across methods
+
+The investigator asked whether picking different stations, weighting dense networks, or setting the plotting threshold accounts for disagreements among BP results. The four-event study freezes the station identities, polarities and time corrections. One trial changes the estimator, another its station weights, another the trace divisor, and another the accepted first-P correlations. A companion spectral beam and MUSIC share the same Fourier coefficients. The event pages show every peak before thresholds and the locations surviving a common compactness test. The paper, user guide and two subject indexes provide a short path through the original studies. [Paper draft](paper/README.md) · [Data selection and BP parameter tuning](validation/README.md)

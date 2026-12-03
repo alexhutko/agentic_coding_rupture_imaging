@@ -266,7 +266,20 @@ def landing_status(summary, limits):
                 value += " GB"
             values.append(f"{labels.get(key, key)} **{value}**")
     amounts = " · ".join(values) or "See the editable limits file for the current settings."
-    return ("## Status\n\n```text\n" + summary.rstrip() + "\n```\n\n"
+    lines = summary.splitlines()
+    # Leave the full four-level operating report one click from the scientific index.
+    selected = lines[:7]
+    for label in ("Phase ", "Published BP media ", "Current constraint "):
+        for i, line in enumerate(lines):
+            if line.startswith(label):
+                selected.append(line)
+                for continuation in lines[i+1:]:
+                    if not continuation.startswith("    "):
+                        break
+                    selected.append(continuation)
+                break
+    return ("## Status\n\n```text\n" + "\n".join(selected) + "\n```\n\n"
+            "[Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)\n\n"
             "## Usage/resource caps\n\n" + amounts + "\n\n"
             "**[USAGE_CAP.txt](USAGE_CAP.txt)** sets the limits for all project jobs combined. "
             "CPU and RAM allocations account for other users and leave at least 20% of the host free. "
@@ -424,8 +437,10 @@ def refresh():
           "or iteration. Other project work requires xhigh or higher.\n"
           "catalog/events.csv is the frozen event list. catalog_results/README.md locates the "
           "production figures, movies and data credits. reference_results/README.md contains the "
-          "separate development comparisons. validation/music-reference/palu-mccc/README.md gives the "
-          "original and revised Palu record sections and all 20 time-matched source comparisons.\n"
+          "separate development comparisons. guides/README.md gives worked commands and all shared "
+          "station controls. paper/README.md, paper/supporting-information.md and "
+          "paper/comparisons/README.md give the interpretation, four-event measurements and movies. "
+          "validation/README.md indexes data selection and BP parameter tuning.\n"
           "\nRunning operations\n"
           "The host stores final BP outcomes under results/backprojection/progress in the project "
           "directory. Check existing workers and receipts before launching a job. Use the shared "

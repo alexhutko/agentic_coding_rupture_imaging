@@ -256,6 +256,7 @@ def station_weights(sta_lat, sta_lon, radius_km):
     as one isolated station.  (EarthScope idea; their version gave a
     station with one neighbor the same weight as one with none.)
     """
+    sta_lat, sta_lon = np.asarray(sta_lat), np.asarray(sta_lon)
     d, az = dist_az(
         sta_lat[:, None], sta_lon[:, None], sta_lat[None, :], sta_lon[None, :]
     )
@@ -263,7 +264,17 @@ def station_weights(sta_lat, sta_lon, radius_km):
     return 1.0 / (1.0 + n_others)
 
 
-def normalize_traces(tr, t0, dt, shift, win_start, win_end):
+def weight_fractions(weight):
+    """Fraction of total station weight, invariant to the units of user-supplied weights."""
+    w = np.asarray(weight, dtype=float)
+    if not np.isfinite(w).all() or np.any(w < 0) or not np.any(w > 0):
+        raise ValueError("Station weights must be finite and have a positive total")
+    if w.max() > np.finfo(float).max / len(w):
+        w = w / w.max()
+    return w / w.sum()
+
+
+def normalize_traces(tr, t0, dt, shift, win_start, win_end, *, return_divisors=False):
     """
     Divide each trace by its largest absolute amplitude between win_start
     and win_end seconds after its aligned P time, so that every station
@@ -274,6 +285,7 @@ def normalize_traces(tr, t0, dt, shift, win_start, win_end):
     Output:  normalized copy of tr (float32)
     """
     out = np.zeros(tr.shape, dtype=np.float32)
+    divisors = np.zeros(len(tr))
     n_samp = tr.shape[1]
     for i in range(tr.shape[0]):
         j1 = int(round((win_start + shift[i] - t0) / dt))
@@ -281,9 +293,10 @@ def normalize_traces(tr, t0, dt, shift, win_start, win_end):
         j1 = max(0, j1)
         j2 = min(n_samp, j2)
         amp = np.abs(tr[i, j1:j2]).max()
+        divisors[i] = amp
         if amp > 0.0:
             out[i] = tr[i] / amp
-    return out
+    return (out, divisors) if return_divisors else out
 
 
 def normalization_window(
@@ -543,14 +556,19 @@ def point_source_beams(pulse, root_pulse, offsets, weights, step, n_time, first,
 
 
 def prepare_stack_traces(tr, dt, weight, tau, nroot, sampling="interpolated"):
-    """Prepare the station weights and signed-root samples once for the source grid."""
+    """Take signed Nth roots of the normalized amplitudes before applying station weights.
+
+    A station's coefficient in the root sum is w/sum(w), just as in the linear
+    sum. Restoring the Nth power is nonlinear. A lone station with normalized
+    weight p and amplitude x contributes p*x linearly and p**N*x in isolation.
+    """
     stride = (tau[1] - tau[0]) / dt
     if not np.isclose(stride, round(stride)) or stride < 0.9999:
         raise ValueError("Choose a beam interval equal to an integer number of trace samples")
     # One trailing zero preserves an exact observation at the final sample.
     data = np.pad(np.ascontiguousarray(tr, dtype=np.float32), ((0, 0), (0, 1)))
     roots = np.ascontiguousarray(np.sign(data) * abs(data) ** (1.0 / nroot), dtype=np.float32)
-    weights = np.asarray(weight / np.sum(weight), dtype=np.float32)
+    weights = np.asarray(weight_fractions(weight), dtype=np.float32)
     step = int(round(stride))
     if sampling == "nearest":
         return trace_phases(data, step), trace_phases(roots, step), weights, step
@@ -794,7 +812,19 @@ def array_products(directory, name, power=None):
                 res["fmin"],
                 res["fmax"],
             )
-            inputs = [("arf_", pulse, np.zeros_like(shift))]
+            synthetic_shift = np.zeros_like(shift)
+            if "calibration_coefficients" in archive:
+                from sebp import apply_coefficients
+
+                synthetic_shift = -apply_coefficients(
+                    delay,
+                    grid["glat"],
+                    grid["glon"],
+                    ev,
+                    archive["calibration_center"],
+                    archive["calibration_coefficients"],
+                )
+            inputs = [("arf_", pulse, synthetic_shift)]
             if power != "arf_root":
                 inputs.insert(0, ("", tr, shift))
             for prefix, samples, statics in inputs:

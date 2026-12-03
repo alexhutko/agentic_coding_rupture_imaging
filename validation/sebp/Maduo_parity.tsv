@@ -1,0 +1,11 @@
+quantity	value
+stations	141
+calibrators	3
+reference_station	AU.KORDA..BHZ
+depth_km	7.607
+tested_source_points	1891
+max_offset_error_s	2.7622348852673895e-13
+max_north_error_s_per_km	1.5602872726477868e-13
+max_east_error_s_per_km	3.497626721669228e-14
+max_differential_delay_error_s	1.1664114119014357e-11
+independent_withheld_events	0

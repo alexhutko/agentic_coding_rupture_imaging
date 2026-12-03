@@ -1,0 +1,27 @@
+# Data selection and BP parameter tuning
+
+## Data selection
+
+| Question | Evidence |
+|---|---|
+| Do the accepted stations align on the same first P pulse? | [Catalog record sections, ambiguous cases first](mccc-review/README.md) · [Mandalay before and after](mandalay-selection/README.md) · [Palu window lengths and cycle skipping](music-reference/palu-mccc/README.md) |
+| How should an emergent first P be aligned? | [Kaikōura, Antarctica and the low-frequency first pass](kaikoura/README.md) |
+| How many neighboring stations can be removed? | [Interstation spacing on three arrays](station-spacing/README.md) · [Sparse Japanese station geometries](station-density/README.md) |
+| Does the instrument response affect the location? | [Wenchuan Europe and Maule GSN, fixed and reselected stations](instrument-response/README.md) |
+| Does the array support a higher frequency? | [Tohoku from Alaska in three passbands](tohoku-alaska/README.md) |
+| Did EarthScope use the same stations? | [Published station lists and their provenance](earthscope-stations/README.md) |
+
+## BP parameter tuning
+
+| Question | Evidence |
+|---|---|
+| Do 25, 50 and 100 Hz samples give the same peak? | [Delay interpolation and subgrid checks](sampling/README.md) |
+| How often should the beam be formed? | [Wenchuan pulse positions, times and migration](beam-interval/README.md) |
+| Can the tails of the Hann windows be dropped? | [Hann thresholds on 25 and 100 stations](hann-trimming/README.md) |
+| What are the memory, storage and CPU requirements? | [Complete-event measurements](timing/README.md) · [Catalog estimates](timing/catalog-efficiency.md) |
+
+## Comparisons between methods
+
+[Four earthquakes with common station weights and source times](../paper/comparisons/README.md) · [Direct comparison with the authors’ MUSICBP solver](music-solver/README.md) · [Published example data](music-reference/README.md) · [Array aperture and migration](music-arrays/README.md) · [SEBP aftershock calibration](sebp/README.md)
+
+[Recording network citations](network_citations.tsv) · [Print this index](../pdfs/validation/README.pdf)

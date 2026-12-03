@@ -11,6 +11,7 @@ Save station lists, corrections, peak histories, selected maps and illustrated r
 See guides/backprojection.md for units and interpretation.
 """
 
+import csv
 import os
 import sys
 
@@ -49,6 +50,8 @@ import bp_data  # noqa: E402
 import bp_metrics  # noqa: E402
 import bp_params  # noqa: E402
 import bp_stack  # noqa: E402
+import imaging_options
+import sebp
 
 
 def read_command_line():
@@ -281,6 +284,7 @@ def read_command_line():
         help="data cache directory",
     )
     p.add_argument("-noanim", action="store_true", help="skip the animation")
+    imaging_options.add_options(p, "bp")
     return p.parse_args()
 
 
@@ -599,7 +603,8 @@ def prepare_array(job):
     t_win = (
         par["twin"] if par["twin"] is not None else bp_params.power_window(fmin, fmax)
     )
-    if par["normwin"] is None:
+    method = par.get("normalization", "peak")
+    if method == "peak" and par["normwin"] is None:
         norm_end, ninfo = bp_stack.normalization_window(
             tr_use, t0, dt, shift, -5.0, par["norm_win_end"], t_win
         )
@@ -610,15 +615,46 @@ def prepare_array(job):
         )
         norm_t, norm_stack = ninfo["t"], ninfo["stack"]
     else:
-        norm_end = par["normwin"]
+        norm_end = par["normwin"] if par["normwin"] is not None else 30.0
         res["norm_win_auto"] = False
         res["norm_t_peak"], res["norm_frac_unstable"] = float("nan"), float("nan")
         norm_t, norm_stack = np.zeros(0), np.zeros(0)
     res["norm_win_end"] = norm_end
-    tr_norm = bp_stack.normalize_traces(tr_use, t0, dt, shift, -5.0, norm_end)
-    weight = bp_stack.station_weights(
-        sta["lat"][used], sta["lon"][used], bp_params.WEIGHT_DIST_KM
+    start = -5.0 if method == "peak" else 0.0
+    if method == "peak":
+        tr_norm, divisors = bp_stack.normalize_traces(
+            tr_use, t0, dt, shift, start, norm_end, return_divisors=True
+        )
+    else:
+        divisors = imaging_options.scales(tr_use, t0, dt, shift, start, norm_end, method)
+        tr_norm = np.asarray(tr_use / divisors[:, None], dtype=np.float32)
+    scheme = par.get("station_weights", "density")
+    weight = imaging_options.weights_for(
+        station_ids[used],
+        sta["lat"][used],
+        sta["lon"][used],
+        scheme,
+        par.get("weight_radius_km", bp_params.WEIGHT_DIST_KM),
+        par.get("weight_file"),
     )
+    res.update(normalization=method, norm_win_start=start, station_weights=scheme)
+    with open(os.path.join(job["out_dir"], f"trace_weights_{name}.tsv"), "w") as f:
+        writer = csv.writer(f, delimiter="\t", lineterminator="\n")
+        writer.writerow(
+            (
+                "station",
+                "normalization",
+                "start_s",
+                "end_s",
+                "amplitude_divisor",
+                "weighting",
+                "weight",
+                "fraction_of_array_weight",
+            )
+        )
+        fractions = bp_stack.weight_fractions(weight)
+        for sid, scale, w, p in zip(station_ids[used], divisors, weight, fractions, strict=True):
+            writer.writerow((sid, method, start, norm_end, scale, scheme, w, p))
     sta["weight"][used] = weight
     bp_metrics.write_stations(station_file, sta)
 
@@ -725,6 +761,14 @@ def image_array(job, res, wave, sta_info):
         job["tab_dist"],
         job["tab_time"],
     )
+    hypocenter_delays = np.zeros(len(shift))
+    if par.get("sebp_table"):
+        # Store the small station table with the plotting inputs so another
+        # workstation can rebuild the corrected travel times and point source.
+        center, coeff = sebp.coefficients(par["sebp_table"], ev["id"], name, wave["used_id"])
+        wave.update(calibration_center=center, calibration_coefficients=coeff)
+        hypocenter_delays = sebp.apply_coefficients(dT, glat, glon, ev, center, coeff)
+    res["travel_times"] = "SEBP" if par.get("sebp_table") else "1-D"
     res["grid_sta_dist"] = [float(d_near), float(d_far)]
     observed_start = time.time()
     timing["grid_delays"] = observed_start - t1
@@ -767,7 +811,7 @@ def image_array(job, res, wave, sta_info):
         t0,
         dt,
         dT,
-        np.zeros(len(shift)),
+        -hypocenter_delays,
         weight,
         par["t_start"],
         par["t_end"],
@@ -906,7 +950,6 @@ def main():
         args.id if args.id else "%s_M%.1f" % (ev["time"].strftime("%Y%m%dT%H%M%S"), mag)
     )
     ev["id"] = ev_id
-    import csv
     from pathlib import Path
 
     with (Path(__file__).resolve().parents[1] / "catalog/events.csv").open() as cat:
@@ -951,6 +994,7 @@ def main():
     par = bp_params.event_parameters(ev, args.fast)
     # Only event/array pairs with a published station-selection comparison
     # have additional settings. Other arrays use the magnitude-scaled windows.
+    par.update(imaging_options.settings(args))
     par["array_alignment"] = bp_params.array_alignment_settings(ev_id)
     par["mag"], par["mag_source"], par["fast"] = mag, mag_source, args.fast
     for key, value in [

@@ -1,0 +1,37 @@
+# Aftershock calibration of P travel times
+
+A biased travel-time surface can displace a coherent P source. Slowness-enhanced BP (SEBP) uses earthquakes with independent locations to estimate that bias across the source region. A fitted table can be supplied to the linear beam, signed Nth-root beam, conventional spectral beam and MUSIC. Each row specifies one event, array and vertical channel. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034) · [UCLA workshop and original software](https://github.com/lsmeng/MUSICBP/tree/26ca07aa73cc9602a7f7b90737ecee8ca2b1ea5c) · [Run the option](../../guides/README.md#apply-aftershock-slowness-corrections)
+
+## Reproducing the Maduo calculation
+
+We used the authors' apparent and catalog positions for three Maduo aftershocks, their P travel-time table and 141 stations present in all four records. The reference station was AU.KORDA..BHZ and the source depth was 7.607 km. The offset, north gradient and east gradient from the Python fit agree with the original GNU Octave run to within 2.8 × 10⁻¹³ in their respective units. Across 1,891 trial locations the largest discrepancy in relative steering delay was 1.2 × 10⁻¹¹ s. Three aftershocks determine exactly three coefficients per station. None is available as an independent check once the three are fitted. [Fit inputs](Maduo_calibrators.tsv) · [Station coordinates](Maduo_stations.tsv) · [Recording networks](Maduo_networks.tsv) · [Usable correction table](Maduo_SEBP.tsv) · [Numerical check](Maduo_parity.tsv) · [Authors’ waveform archives](https://github.com/lsmeng/MUSICBP/tree/26ca07aa73cc9602a7f7b90737ecee8ca2b1ea5c)
+
+To repeat the numerical comparison, put the two pinned ZIP archives in one directory and run
+
+```sh
+python codes/check_sebp_workshop.py /path/to/workshop-archives work/Maduo-check
+```
+
+This executes the original calibration routine in GNU Octave and compares it with the Python result. In the tab-separated correction file, the offset is in seconds and north/east gradients in s/km. At each grid point measure north and east offsets **toward the calibration center**, multiply by the gradients and add the intercept. Subtract that residual from the 1-D travel time and restore the original array mean. The relative phases carry the location correction. The one-dimensional mean sets the source clock. [Fitting program](../../codes/fit_sebp.py) · [Application to a source grid](../../codes/sebp.py)
+
+## Withholding published locations
+
+For Gorkha and Noto we withheld one published European-array apparent location at a time. The remaining location pairs determined the slowness correction. We converted the withheld apparent location into relative model P times on the project's European mainshock geometry, searched for the corrected position, then measured its distance from the catalog epicenter. This tests the spatial extrapolation of published BP picks. Aftershock seismograms were not remeasured. The Noto sequence includes a May 2023 foreshock. Both trials use the mainshock depth throughout. The four mainshock comparisons use uncalibrated travel times. [Gorkha supplementary Table S1](https://doi.org/10.1002/2015GL067034) · [Noto supplementary Table S2C](https://yunjunz.github.io/files/Xu-2024-NotoEQ-supp.pdf#page=39) · [Noto data archive](https://doi.org/10.5281/zenodo.12786109)
+
+| Array geometry | Withheld locations | Median offset before | Median offset after | Locations improved |
+|---|---:|---:|---:|---:|
+| Gorkha, Europe | 4 | 21.75 km | 11.78 km | 3 of 4 |
+| Noto, Europe | 7 | 2.84 km | 2.14 km | 4 of 7 |
+
+The Gorkha M5.5 location moved from 25.2 to 33.4 km from its catalog epicenter when withheld. One Noto location improved from 20.9 to 10.3 km. A reduction in median error alone gives little assurance about a single extrapolated mainshock pulse. [Gorkha predictions](Gorkha_Europe_withheld.tsv) · [Noto predictions](Noto_Europe_withheld.tsv) · [Fan and Shearer (2017)](https://doi.org/10.1002/2017JB014495)
+
+```sh
+python codes/check_sebp_holdouts.py validation/sebp/Gorkha_Europe_calibrators.tsv \
+  validation/sebp/Gorkha_Europe_stations.tsv work/Gorkha_withheld.tsv --depth-km 8.22
+```
+
+## Applying a transferred correction to mainshock waveforms
+
+We applied these fitted tables to our recorded European-array mainshock seismograms for Gorkha (362 stations) and Noto (524). Every estimator was run twice, with identical records and either ordinary iasp91 times or the transferred corrections. At interior times above 5% in both runs, median MUSIC peak displacements were 19.3 km at Gorkha (10 times) and 8.2 km at Noto (9 times). The corresponding linear-BP displacements were 16.1 and 20.0 km. These shifts measure sensitivity to the supplied correction. Without independent mainshock pulse locations they cannot establish which image is more accurate. The Noto response archive includes multiple matching response entries for some channels. Both runs use the same corrected waveforms. [Paired locations for all four methods](mainshock_calibration_transfer.tsv) · [Gorkha correction table](Gorkha_Europe_transfer_SEBP.tsv) · [Noto correction table](Noto_Europe_transfer_SEBP.tsv)
+
+[Gorkha location pairs](Gorkha_Europe_calibrators.tsv) · [Noto location pairs](Noto_Europe_calibrators.tsv) · [Noto European geometry](Noto_Europe_stations.tsv) · [Gorkha network credits](../../catalog_results/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) · [Noto network credits](../../catalog_results/2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) · [Print](../../pdfs/validation/sebp/README.pdf)

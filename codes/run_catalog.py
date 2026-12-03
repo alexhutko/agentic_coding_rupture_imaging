@@ -243,6 +243,8 @@ def image(job):
             "p_wave_sections.py",
             "movie_frames.py",
             "bp_stack.py",
+            "imaging_options.py",
+            "sebp.py",
             "run_BP.py",
         ):
             stamp.update((ROOT / "codes" / name).read_bytes())

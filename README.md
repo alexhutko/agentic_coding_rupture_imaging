@@ -1,53 +1,27 @@
 # Earthquake rupture imaging
 
-This AI-developed project images teleseismic P waves from large earthquakes using publicly available observations. The frozen catalog contains 401 earthquakes. Regional backprojection and a lower-frequency global stack are compared with EarthScope and published source histories before catalog interpretation.
+We compare where teleseismic P waves place high-frequency radiation during large earthquakes. This project was developed by AI using publicly available seismic data. The catalog contains 401 earthquakes.
 
 <!-- live -->
 
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 19:10:00 UTC
-AI dollars, estimated  $331.51 cumulative | cap $1000
-AI time, estimated     max/standard 9.34 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              122.1300 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 19:40:00 UTC
+AI dollars, estimated  $343.21 cumulative | cap $1000
+AI time, estimated     max/standard 9.84 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              123.8304 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           231.25 GB | cap 500 GB
-AI estimate through    2026-12-03 19:09:33 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
-                       max
-
-Phase                  Conventional catalog complete. Testing common-station imaging on
-                       Tohoku, Gorkha, Wenchuan and the 2012 Wharton Basin mainshock.
-Catalog                401 events = 9 original references + 2 additional comparisons + 390
-                       catalog-only
-Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
-10 km station spacing  11/11 reference events | 353/390 catalog-only
-0.26 of shortest period 11/11 reference events | 353/390 catalog-only
+Project disk           231.36 GB | cap 500 GB
+Phase                  Conventional catalog complete. Four-event BP and MUSIC comparison
+                       complete. Paper draft and user guide prepared.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
-Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
-                       searches
-Acquisition            374 federated inventories | 401 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
-                       acquisition | 0 execution errors
-Current constraint     Work is active; no investigator decision is pending.
-Questions for operator  No decision pending. For the ambiguous first P arrivals see
-                       validation/mccc-review/README.md. | Current_sticking_points.md
-Reconstructing the accepted vertical P records for eight arrays. Implementing shared trace
-                       normalization, station weights and supplied SEBP travel-time
-                       corrections.
-At Tohoku, default frequency selection moved the 60–70 s MUSIC maximum 17.9 km. Matching the
-                       Fourier bins removed the displacement. The largest MUSIC field
-                       discrepancy was 1.32e-11 of a reference peak.
-Next milestone         Compare four estimators on the same source grid, measure the effects
-                       of station selection and plotting thresholds, and publish the paper
-                       draft and user guide.
-Forecast               For a compact M7.5 case, the measured four-CPU processing time is
-                       about three minutes with prepared waveforms. Larger events have
-                       separate estimates in validation/timing/README.md.
+Current constraint     All eight requested array comparisons are complete. No operator
+                       action is required.
 ```
+
+[Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
 
 ## Usage/resource caps
 
@@ -57,29 +31,24 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 <!-- /live -->
 
-## Results and programs
+## Where to start
 
-**[Catalog figures and animations](catalog_results/README.md)** covers all 401 earthquakes. Open an event for the station map, captioned figures, original movies and network credits.
+| I want to… | Open |
+|---|---|
+| Run a backprojection or MUSIC, or compare them on the same stations | [User guide and worked examples](guides/README.md) |
+| Read what changes a rupture image | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
+| Compare the four reference earthquakes | [Tohoku, Gorkha, Wenchuan and Wharton Basin](paper/comparisons/README.md) |
+| Find the figures, movies and station lists for an earthquake | [Catalog results](catalog_results/README.md) · [Reference events](reference_results/README.md) |
+| Check station selection or a BP parameter | [Data selection and BP parameter tuning](validation/README.md) |
+| Find the implementation | [Time-domain stacking](codes/bp_stack.py) · [Spectral beam and MUSIC](codes/music.py) · [Calibration](codes/sebp.py) |
+| Resume work or administer the project | [Session handoff](README_prompt.md) · [Questions for the investigator](Current_sticking_points.md) · [Project documents and PDFs](#project-documents) |
 
-**[Review the first P arrivals](validation/mccc-review/README.md)** shows the accepted seismograms from 1,553 arrays, with the ambiguous first arrivals first. Mandalay has a paired European record section. Gorkha and Tohoku have independent-array MUSIC comparisons. [Mandalay before and after](validation/mandalay-selection/README.md) · [MUSIC comparisons](validation/music-arrays/README.md)
-
-**[Tohoku from Alaska](validation/tohoku-alaska/README.md)** compares three passbands on 75–82 stations. On the same 72 stations an early pulse agrees within 6 km across frequency. At 101 s the higher bands split into several lobes and their maxima move 119 km.
-
-**[Next-session handoff](README_prompt.md)** records the current phase, publication counts, running services, files to read and the next scientific check. It updates on the UTC ten-minute marks.
-
-The catalog origins are from the USGS. The reference observations come from the seismic networks listed for each earthquake. EarthScope supplied the archived backprojections used for comparison. Meng, Bao and Feng supplied the MUSICBP tutorial data and saved Palu solution. [Data, software and scientific references](REFERENCES.md) · [USGS ComCat](https://doi.org/10.5066/F7MS3QZH) · [IRIS DMC BackProjection](https://doi.org/10.17611/dp/bp.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5)
-
-[Reference earthquakes](reference_results/README.md) · [Backprojection guide](guides/backprojection.md) · [EarthScope station lists](validation/earthscope-stations/README.md)
-
-During acquisition, up to six earthquakes share one local request queue. Every earthquake that needs network data first verifies a known EarthScope waveform minute. MUSIC is in reference development on Palu and Tohoku. At Palu, extending the first MCCC window from 10.6 to 30 s removed a 4.35 s split on the original 26 stations. On 44 reselected stations, the MUSIC maximum lies a median of 10 km from the archived conventional maximum over 20 matched window starts. [Download limits and live queue](guides/data-acquisition.md) · [MUSIC guide](guides/music.md) · [Palu alignment and timing comparison](validation/music-reference/palu-mccc/README.md) · [MUSIC reference maps and seismograms](validation/music-reference/README.md)
-
-The programs and their tests are in [codes](codes/). [run_BP.py](codes/run_BP.py) processes one earthquake. [bp_align.py](codes/bp_align.py) measures station corrections and [bp_stack.py](codes/bp_stack.py) forms the beams. [run_catalog.py](codes/run_catalog.py) runs the frozen event list. Coastlines and plate boundaries are in [map_data](map_data/). Shared-host resource controls, status publication and print generation are in [resource_monitoring](resource_monitoring/).
-
-The catalog saves station seismograms, peak histories and selected maps and encodes movies directly from memory. [Compact output and measured graphics times](validation/timing/compact-output.md) · [Wenchuan and Maule instrument-response tests](validation/instrument-response/README.md)
-
-The catalog uses 50 Hz waveforms and nearest-sample P delays. Each point-source test uses the observed station weights. The Wenchuan beam-interval experiment tracks individual pulse locations and rupture velocity across European and Alaskan station sets. [Wenchuan beam sampling and measured peak shifts](validation/beam-interval/README.md) · [Hann taper tests and comparison movies](validation/hann-trimming/README.md) · [Paired source maps](validation/sampling/README.md) · [Event runtimes](validation/timing/README.md)
+The recording networks are credited on each event page. EarthScope supplied the comparison backprojections. Meng, Bao and Feng supplied the MUSICBP examples. [Sources and acknowledgments](REFERENCES.md) · [EarthScope data product](https://doi.org/10.17611/dp/bp.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP)
 
 ## Project documents
+
+<details>
+<summary>Operating reports, specifications and print copies</summary>
 
 | Document | Contents | Read online | Print |
 |---|---|---|---|
@@ -96,4 +65,4 @@ The catalog uses 50 Hz waveforms and nearest-sample P delays. Each point-source 
 | Iteration history | Investigator criticisms, corrections and validation checks | [Markdown](Project_iteration.md) | [PDF](pdfs/Project_iteration.pdf) |
 | Tillicum guide | Preparing data and submitting a Slurm catalog job | [Markdown](TILLICUM.md) | [PDF](pdfs/TILLICUM.pdf) |
 
-The Markdown copies of text reports wrap for reading. The status reports, handoff and [editable limits](USAGE_CAP.txt) are also available as plain text.
+</details>

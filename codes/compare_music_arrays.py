@@ -21,6 +21,8 @@ from obspy import UTCDateTime
 
 import bp_plots
 import bp_stack
+import imaging_options
+import sebp
 from music import spectral_windows, source_maps
 from p_wave_sections import (
     catalog_records,
@@ -82,9 +84,10 @@ def raw_observations(event, array, ev, par):
 
 
 def summarize_maps(
-    out, ev, region, prefix, glat, glon, lat, lon, delays, centers, music, beam
+    out, ev, region, prefix, glat, glon, lat, lon, delays, centers, music, beam, weights=None
 ):
     """Tabulate peak coordinates and correct each window for mean differential P time."""
+    fractions = None if weights is None else bp_stack.weight_fractions(weights)
     spectra = (music, beam)
     rows = []
     y0, x0 = ev["lat"], ev["lon"]
@@ -99,7 +102,7 @@ def summarize_maps(
                 [
                     method,
                     centers[j],
-                    centers[j] - delays[i].mean(),
+                    centers[j] - np.average(delays[i], weights=fractions),
                     glat[i],
                     glon[i],
                     float(east[0]),
@@ -214,11 +217,12 @@ def movie(out, prefix, ev, region, n, lat, lon, az, centers, maps, rows):
     plt.close(fig)
 
 
-def run(name, code, root, out):
+def run(name, code, root, out, options=None):
     key, arrays, bounds, last, step = CASES[name]
     event = root / "results/backprojection" / key
     state = json.loads((event / "render-state.json").read_text())
     ev = dict(state["ev"])
+    ev["id"] = key
     ev["time"] = UTCDateTime(ev["time"])
     ev["place"] = "Gorkha, Nepal" if name == "Gorkha" else "Tohoku, Japan"
     a = next(v for v in state["arrays"] if v["name"] == code)
@@ -234,7 +238,28 @@ def run(name, code, root, out):
     ):
         raise ValueError("Incomplete common time interval")
     aligned = shifted_records(tr, t0, dt, shift, secs)
-    aligned /= aligned[:, (secs >= 0) & (secs < 30)].std(axis=1)[:, None]
+    options = options or {
+        "normalization": "std",
+        "station_weights": "equal",
+        "weight_radius_km": 250,
+    }
+    norm = options["normalization"]
+    bounds_norm = (0.0, 30.0) if norm == "std" else (-5.0, a["norm_win_end"])
+    if norm == "std":
+        divisor = aligned[:, (secs >= 0) & (secs < 30)].std(axis=1)
+    else:
+        divisor = imaging_options.scales(tr, t0, dt, shift, *bounds_norm, norm)
+    if np.any(divisor <= 0) or not np.isfinite(divisor).all():
+        raise ValueError("Invalid amplitude for trace normalization")
+    aligned /= divisor[:, None]
+    weights = imaging_options.weights_for(
+        station,
+        slat,
+        slon,
+        options["station_weights"],
+        options["weight_radius_km"],
+        options.get("weight_file"),
+    )
     cc = stack_cc(tr, t0, dt, shift, 0)
     dist, sta_az = bp_stack.dist_az(ev["lat"], ev["lon"], slat, slon)
     write_table(
@@ -247,8 +272,10 @@ def run(name, code, root, out):
             "azimuth_deg",
             "shift_from_predicted_P_s",
             "first_P_CCC",
+            "amplitude_divisor",
+            "station_weight",
         ],
-        zip(station, slat, slon, dist, sta_az, shift, cc, strict=True),
+        zip(station, slat, slon, dist, sta_az, shift, cc, divisor, weights, strict=True),
     )
     glat, glon, lat, lon = bp_stack.make_grid(
         ev["lat"], ev["lon"], 3.0, 2.0 / bp_stack.KM_PER_DEG, bounds
@@ -257,15 +284,16 @@ def run(name, code, root, out):
     delays = bp_stack.time_shifts(glat, glon, slat, slon, ev["lat"], ev["lon"], *table)[
         0
     ]
+    sebp.apply_table(delays, glat, glon, ev, code, station, options.get("sebp_table"))
     centers = np.arange(0, last + 0.1, step)
     specs = []
     for center in centers:
         i = round((center - 5 - secs[0]) * rate)
         freq, x = spectral_windows(aligned[:, i : i + 100], rate, (0.5, 1.0))
         specs.append(x)
-    music, beam = source_maps(specs, freq, delays)
+    music, beam = source_maps(specs, freq, delays, station_weights=weights)
     rows = summarize_maps(
-        out, ev, region, prefix, glat, glon, lat, lon, delays, centers, music, beam
+        out, ev, region, prefix, glat, glon, lat, lon, delays, centers, music, beam, weights
     )
     # A delayed copy of one pulse at every station should return to its injection
     # cell. The conventional half-power area describes the geometrical focusing.
@@ -276,7 +304,7 @@ def run(name, code, root, out):
             + ((glon - ev["lon"]) * np.cos(np.radians(ev["lat"])) - east / 111.195) ** 2
         )
         synthetic = np.exp(-2j * np.pi * freq[:, None] * delays[j][None, :])[:, :, None]
-        mm, bb = source_maps([synthetic], freq, delays)
+        mm, bb = source_maps([synthetic], freq, delays, station_weights=weights)
         i = np.nanargmax(mm[0])
         de, dn = bp_stack.local_km(glat[j], glon[j], glat[i], glon[i])
         arf.append(
@@ -363,5 +391,6 @@ if __name__ == "__main__":
     p.add_argument("array")
     p.add_argument("project", type=Path)
     p.add_argument("out", type=Path)
+    imaging_options.add_options(p, "music")
     a = p.parse_args()
-    run(a.event, a.array, a.project, a.out)
+    run(a.event, a.array, a.project, a.out, imaging_options.settings(a))

@@ -1,0 +1,17 @@
+event	first_array	second_array	method	common_times	median_peak_separation_km
+Gorkha	EU_az315	AK_az035	linear_BP	5	80.90350323080888
+Gorkha	EU_az315	AK_az035	second_root_BP	7	56.103384955777024
+Gorkha	EU_az315	AK_az035	reference_beam	5	44.414679068820135
+Gorkha	EU_az315	AK_az035	MUSIC	10	44.70592784323587
+Wenchuan	EU_az320	AK_az020	linear_BP	22	65.35277393008904
+Wenchuan	EU_az320	AK_az020	second_root_BP	18	58.806085981264246
+Wenchuan	EU_az320	AK_az020	reference_beam	23	85.09537924907234
+Wenchuan	EU_az320	AK_az020	MUSIC	16	28.56421159808167
+Tohoku	NA_az040	EU_az330	linear_BP	30	96.22085696108977
+Tohoku	NA_az040	EU_az330	second_root_BP	29	92.0446754634869
+Tohoku	NA_az040	EU_az330	reference_beam	30	104.11479449366018
+Tohoku	NA_az040	EU_az330	MUSIC	20	58.79463442281667
+Wharton	EU_az325	AU_az120	linear_BP	24	105.83693365485107
+Wharton	EU_az325	AU_az120	second_root_BP	9	61.67875325517954
+Wharton	EU_az325	AU_az120	reference_beam	22	127.97000117628328
+Wharton	EU_az325	AU_az120	MUSIC	14	39.70597549178361

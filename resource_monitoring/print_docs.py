@@ -65,7 +65,7 @@ DOCS = (
 # the verbatim original prompt never become eligible through discovery.
 DOCS += tuple(
     str(p.relative_to(REPO))
-    for root in ("reference_results", "validation", "guides")
+    for root in ("reference_results", "validation", "guides", "paper")
     for p in sorted((REPO / root).rglob("*"))
     if p.is_file()
     and not p.is_symlink()
@@ -131,6 +131,8 @@ def print_docs(names):
             .replace("<!-- live -->", "")
             .replace("<!-- /live -->", "")
         )
+        if name == "README.md":
+            text = re.sub(r"(?m)^</?details>|^<summary>.*?</summary>$", "", text)
         if name == "validation/mccc-review/README.md":
             from resource_monitoring.print_record_sections import print_sections
             # Print the introduction and the outcomes table, then the complete

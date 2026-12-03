@@ -17,6 +17,8 @@ import bp_align
 import bp_params
 import bp_plots
 import bp_stack
+import imaging_options
+import sebp
 import numpy as np
 from bp_data import spaced_stations
 from check_music_reference import archive_time_reference, distance
@@ -42,7 +44,9 @@ def write_table(path, names, rows):
         out.writerows(rows)
 
 
-def station_windows(directory, ev, travel, intervals, band, first_window_s=None, stations=None):
+def station_windows(
+    directory, ev, travel, intervals, band, first_window_s=None, stations=None, normalization="std"
+):
     """Put each SAC vertical on time from predicted P, then check SNR and P coherence."""
     rows = []
     for p in sorted(directory.iterdir()):
@@ -167,15 +171,34 @@ def station_windows(directory, ev, travel, intervals, band, first_window_s=None,
             reason = "within 10 km of a better-correlated station"
         else:
             reason = "accepted"
-        r.update(shift=shift[i], cc=cc[i], reason=reason)
+        r.update(shift=shift[i], cc=cc[i], polarity=int(align["pol"][i]), reason=reason)
     kept = [r for i, r in enumerate(selected) if passed[i]]
     if len(kept) < 4:
         raise ValueError(f"Only {len(kept)} stations passed the first-P checks")
     aligned = np.array(
-        [np.interp(seconds + r["shift"], seconds, r["band"]) for r in kept]
+        [r["polarity"] * np.interp(seconds + r["shift"], seconds, r["band"]) for r in kept]
     )
-    scales = aligned[:, (seconds >= 0) & (seconds < 30)].std(axis=1)
-    return rows, kept, seconds, aligned / scales[:, None], rate
+    if normalization == "std":
+        # Keep the tutorial's specified samples at 0–30 s.
+        divisors = aligned[:, (seconds >= 0) & (seconds < 30)].std(axis=1)
+        norm_start, norm_end = 0.0, 30.0
+    else:
+        norm_start = -5.0
+        norm_end, _ = bp_stack.normalization_window(
+            aligned,
+            seconds[0],
+            dt,
+            np.zeros(len(kept)),
+            norm_start,
+            min(seconds[-1], par["norm_win_end"]),
+            bp_params.power_window(*band),
+        )
+        divisors = imaging_options.scales(
+            aligned, seconds[0], dt, np.zeros(len(kept)), norm_start, norm_end, "peak"
+        )
+    for r, divisor in zip(kept, divisors, strict=True):
+        r.update(divisor=float(divisor), norm_start_s=norm_start, norm_end_s=norm_end)
+    return rows, kept, seconds, aligned / divisors[:, None], rate
 
 
 def figures(
@@ -345,6 +368,7 @@ def reference_event(name):
         )
     ev = dict(
         time=UTCDateTime(row["utc"]),
+        id=row["event_name"],
         lat=float(row["lat"]),
         lon=float(row["lon"]),
         mag=float(row["mag"]),
@@ -379,17 +403,17 @@ def source_grid(name, ev, tab, kept):
     return glat, glon, lat, lon, delays
 
 
-def image_windows(aligned, t, rate, intervals, width, band, delays):
+def image_windows(aligned, t, rate, intervals, width, band, delays, station_weights=None):
     """Image the same station records with MUSIC and conventional spectral beamforming."""
     windows = []
     for begin in intervals:
         i = int(round((begin - t[0]) * rate))
         freq, x = spectral_windows(aligned[:, i : i + int(width * rate)], rate, band)
         windows.append(x)
-    return freq, source_maps(windows, freq, delays)
+    return freq, source_maps(windows, freq, delays, station_weights=station_weights)
 
 
-def run(name, base, out, first_window_s=None, stations=None):
+def run(name, base, out, first_window_s=None, stations=None, options=None, array_id=None):
     """Image the reference windows. Retain the same stations for both estimators."""
     clock = time.monotonic()
     src, region, intervals = CASES[name]
@@ -398,11 +422,53 @@ def run(name, base, out, first_window_s=None, stations=None):
         first_window_s = PALU_FIRST_WINDOW_S
     out.mkdir(parents=True, exist_ok=True)
     band = (0.25, 1.0)
-    rows, kept, t, aligned, rate = station_windows(base / src, ev, tab, intervals, band, first_window_s, stations)
+    options = options or {"normalization": "std", "station_weights": "equal"}
+    rows, kept, t, aligned, rate = station_windows(
+        base / src, ev, tab, intervals, band, first_window_s, stations, options["normalization"]
+    )
+    ids = [r["sid"] for r in kept]
+    weights = imaging_options.weights_for(
+        ids,
+        [r["lat"] for r in kept],
+        [r["lon"] for r in kept],
+        options["station_weights"],
+        options.get("weight_radius_km", bp_params.WEIGHT_DIST_KM),
+        options.get("weight_file"),
+    )
+    for r, w in zip(kept, weights, strict=True):
+        r["weight"] = float(w)
+    write_table(
+        out / (name + "_MUSIC_processing.tsv"),
+        ["normalization", "station_weights", "neighbor_radius_km", "travel_times"],
+        [
+            [
+                options["normalization"],
+                options["station_weights"],
+                options.get("weight_radius_km", bp_params.WEIGHT_DIST_KM),
+                "SEBP" if options.get("sebp_table") else "1-D",
+            ]
+        ],
+    )
     if name == "Palu" and any(r["tr"].stats.network == "ND" for r in kept):
         region = "Australia and New Caledonia"
     print(name, "accepted", len(kept), "of", len(rows), "SAC files", flush=True)
-    names = ["sid", "lat", "lon", "dist", "az", "snr", "cc", "shift", "reason", "file"]
+    names = [
+        "sid",
+        "lat",
+        "lon",
+        "dist",
+        "az",
+        "snr",
+        "cc",
+        "shift",
+        "reason",
+        "file",
+        "polarity",
+        "weight",
+        "divisor",
+        "norm_start_s",
+        "norm_end_s",
+    ]
     write_table(
         out / (name + "_MUSIC_stations.tsv"),
         names,
@@ -410,6 +476,7 @@ def run(name, base, out, first_window_s=None, stations=None):
     )
     width = 10.0
     glat, glon, lat, lon, delays = source_grid(name, ev, tab, kept)
+    sebp.apply_table(delays, glat, glon, ev, array_id or region, ids, options.get("sebp_table"))
     archived_peak = None
     if name == "Palu":
         # The distributed workspace saves the conventional time-domain beam.
@@ -440,12 +507,13 @@ def run(name, base, out, first_window_s=None, stations=None):
             raise ValueError(
                 "Unexpected Palu reference workspace; check the archived beam definition"
             )
-    freq, maps = image_windows(aligned, t, rate, intervals, width, band, delays)
+    freq, maps = image_windows(aligned, t, rate, intervals, width, band, delays, weights)
+    fractions = bp_stack.weight_fractions(weights)
     results = []
     for method, field in zip(("MUSIC", "conventional"), maps):
         for start, values in zip(intervals, field):
             peak = np.nanargmax(values)
-            mean_delay = delays[peak].mean(dtype=float)
+            mean_delay = np.average(delays[peak], weights=fractions)
             iy, ix = np.unravel_index(peak, (len(lat), len(lon)))
             boundary = iy in (0, len(lat) - 1) or ix in (0, len(lon) - 1)
             results.append(
@@ -558,6 +626,17 @@ if __name__ == "__main__":
     )
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--first-window", type=float, help="Length in seconds of the first, 0.05–0.25 Hz MCCC window")
+    imaging_options.add_options(p, "music")
+    p.add_argument(
+        "--array-id", help="Array identifier in the calibration table (default: geographic region)"
+    )
     args = p.parse_args()
     base = args.source or next((ROOT.parent / "data/sources/musicbp").glob("*/code"))
-    run(args.event, base, args.out, args.first_window)
+    run(
+        args.event,
+        base,
+        args.out,
+        args.first_window,
+        options=imaging_options.settings(args),
+        array_id=args.array_id,
+    )

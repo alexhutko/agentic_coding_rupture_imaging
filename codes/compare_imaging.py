@@ -1,0 +1,590 @@
+#!/usr/bin/env python3
+"""Compare linear BP, signed second-root BP, a fixed-window beam and MUSIC on one array.
+
+Use the accepted station list and polarity corrections from a catalog BP event.
+Every estimator sees the same samples, delays, station amplitudes and weights
+for a particular trial. Source coordinates and times are shared by all maps.
+"""
+
+import argparse
+import csv
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy.stats import rankdata
+from scipy.ndimage import binary_erosion
+
+import bp_metrics
+import bp_stack
+import imaging_options
+import sebp
+from music import source_maps, spectral_windows
+from p_wave_sections import catalog_records
+
+# West, east, south and north extents in km. These cover the published ruptures
+# and are identical for every array, station treatment and estimator of an event.
+REFERENCES = {
+    "Gorkha": ("2015_04_25_M7.8_Bharatpur_Nepal_us20002926", (-110, 190, -100, 110), 70),
+    "Wenchuan": ("2008_05_12_M7.9_Wenchuan_usp000g650", (-110, 340, -110, 340), 120),
+    "Tohoku": ("2011_03_11_M9.1_Tohoku_official20110311054624120_30", (-240, 240, -340, 300), 200),
+    "Wharton": (
+        "2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20",
+        (-300, 300, -260, 260),
+        180,
+    ),
+}
+METHODS = ("linear_BP", "second_root_BP", "reference_beam", "MUSIC")
+LABELS = ("Linear BP", "Second-root BP", "Reference-window beam", "MUSIC")
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def write_table(path, header, rows):
+    with path.open("w") as f:
+        writer = csv.writer(f, delimiter="\t", lineterminator="\n")
+        writer.writerow(header)
+        writer.writerows(rows)
+
+
+def observations(project, directory, array, state, cache):
+    """Use archived channel identities, signed polarities and fractional station shifts."""
+    path = project / "results/backprojection" / directory
+    if cache:
+        path_in = cache / directory / array["name"]
+        with (path_in / "stations.tsv").open() as f:
+            rows = list(csv.DictReader(f, delimiter="\t"))
+        sid = np.array([r["station"] for r in rows])
+        slat, slon, shift = np.array(
+            [[float(r[k]) for k in ("latitude", "longitude", "shift_s")] for r in rows]
+        ).T
+        tr = np.load(path_in / "band.npy", mmap_mode="r")
+        t0, dt = map(float, (path_in / "time.tsv").read_text().split())
+    else:
+        d = catalog_records(path, array, state["ev"], state["par"], full_record=True)
+        sid, slat, slon, shift = [d[k] for k in ("used_id", "used_lat", "used_lon", "used_shift")]
+        tr, t0, dt = d["tr_bp"], d["tr_t0"], d["tr_dt"]
+    review = ROOT / "validation/mccc-review/stations" / (directory + ".tsv")
+    ccc = {}
+    if review.is_file():
+        with review.open() as f:
+            ccc = {
+                r["station"]: (float(r["production_CCC"]), float(r["production_shift_s"]))
+                for r in csv.DictReader(f, delimiter="\t")
+                if r["array"] == array["name"]
+            }
+    with (path / ("stations_" + array["name"] + ".txt")).open() as f:
+        h = f.readline().lstrip("#").split()
+        pol = {}
+        for line in f:
+            r = dict(zip(h, line.split()))
+            if r.get("USED") == "1":
+                code = ".".join((r["NET"], r["STA"], r["LOC"].replace("--", ""), r["CHA"]))
+                pol[code] = int(r["POL"])
+    if set(sid) != set(pol) or len(sid) != len(set(sid)) or len(tr) != len(sid):
+        raise ValueError("Prepared records and the frozen station roster differ")
+    if set(ccc) == set(sid) and np.allclose(shift, [ccc[s][1] for s in sid], atol=0.00001, rtol=0):
+        cc = np.array([ccc[s][0] for s in sid])
+    else:
+        # A fresh acquisition can have a different roster. Recompute the same
+        # broadband, leave-one-out first-P correlations on its accepted traces.
+        from p_wave_sections import display_bands, stack_cc
+
+        if cache:
+            raise ValueError("Cached seismograms require their matching first-P review")
+        broad, _, display_dt = display_bands(d["tr_bb"], d["tr_bp"], dt)
+        cc = stack_cc(broad, t0, display_dt, shift, array["first_P_s"], array["kind"] == "global")
+    return tr, t0, dt, sid, slat, slon, shift, cc, [pol[s] for s in sid]
+
+
+def spectral_fields(tr, t0, dt, shifts, weight, delay, times, band, width, ref_step, mean, valid):
+    """Scan fixed P windows, then interpolate each grid point to its physical source time.
+
+    At each grid point, a window centered at aligned-P time u has source
+    time u - mean(dT). Use the unweighted mean over the original roster for
+    every trial, so changing weights or culling stations cannot reset the clock.
+    """
+    lo = np.floor((times[0] + mean[valid].min()) / ref_step) * ref_step
+    hi = np.ceil((times[-1] + mean[valid].max()) / ref_step) * ref_step + ref_step
+    clock = np.arange(lo, hi + ref_step / 2, ref_step)
+    rate = 1 / dt
+    samples = round(width * rate)
+    offsets = (np.arange(samples) - (samples - 1) / 2) * dt
+    tmin, tmax = clock[0] + offsets[0], clock[-1] + offsets[-1]
+    if tmin + min(shifts) < t0 or tmax + max(shifts) > t0 + (tr.shape[1] - 1) * dt:
+        raise ValueError("Seismograms do not span all requested windows across the source grid")
+    # Interpolate the MCCC shifts once. All later windows are slices of the same records.
+    aligned_t = tmin + dt * np.arange(round((tmax - tmin) / dt) + 1)
+    original = t0 + np.arange(tr.shape[1]) * dt
+    aligned = np.array(
+        [np.interp(aligned_t + s, original, row) for row, s in zip(tr, shifts, strict=True)]
+    )
+    spectra = []
+    for u in clock:
+        a = round((u - clock[0]) / dt)
+        freq, x = spectral_windows(aligned[:, a : a + samples], rate, band)
+        spectra.append(x)
+    result = [np.zeros((len(times), len(delay)), np.float32) for _ in range(2)]
+    # Stream blocks so that high-cadence spectra need no permanent grid files.
+    for i in range(0, len(delay), 4096):
+        which = np.flatnonzero(valid[i : i + 4096]) + i
+        if not len(which):
+            continue
+        music, beam = source_maps(spectra, freq, delay[which], station_weights=weight)
+        pos = (times[:, None] + mean[which] - clock[0]) / ref_step
+        left = np.floor(pos).astype(int)
+        frac = pos - left
+        g = np.arange(len(which))
+        for out, maps in zip(result, (beam, music)):
+            out[:, which] = (1 - frac) * maps[left, g] + frac * maps[left + 1, g]
+    return result, freq
+
+
+def measure(fields, geometry, times, footprint, valid, floors):
+    """Measure peaks before display, then apply the identical compact-lobe test to all methods."""
+    glat, glon, lat, lon = geometry
+    rows = []
+    summaries = []
+    peaks = {}
+    for name, raw, floor in zip(METHODS, fields, floors, strict=True):
+        values = np.maximum(raw - floor, 0)
+        values[:, ~valid] = 0
+        high = values.max(axis=1)
+        rel = high / max(high.max(), np.finfo(float).tiny)
+        raw_peak = raw[:, valid].max(axis=1)
+        raw_rel = raw_peak / raw_peak.max()
+        clean, details = bp_metrics.isolated_power_peaks(
+            values.T, footprint[:, None], (len(lat), len(lon)), 0.0, valid
+        )
+        ii = np.argmax(values, axis=1)
+        ys, xs = np.unravel_index(ii, (len(lat), len(lon)))
+        interior = binary_erosion(
+            valid.reshape(len(lat), len(lon)), structure=np.ones((3, 3), bool)
+        )
+        edge = ~interior[ys, xs]
+        for j, t in enumerate(times):
+            rows.append(
+                (
+                    name,
+                    t,
+                    glat[ii[j]],
+                    glon[ii[j]],
+                    raw_peak[j],
+                    high[j],
+                    rel[j],
+                    raw_rel[j],
+                    int(edge[j]),
+                    int(clean[j]),
+                    *details[j],
+                )
+            )
+        for threshold in (0.05, 0.10, 0.20):
+            summaries.append(
+                (
+                    name,
+                    threshold,
+                    int((raw_rel >= threshold).sum()),
+                    int((rel >= threshold).sum()),
+                    int(((rel >= threshold) & clean).sum()),
+                    len(times),
+                )
+            )
+        peaks[name] = (ii, rel, clean, edge)
+    return rows, summaries, peaks
+
+
+def compare_pair(f1, f2, p1, p2, geometry, times, valid):
+    """Full-resolution peak offsets and spatial ranks on a fixed 6 km subgrid."""
+    glat, glon, lat, lon = geometry
+    stencil = np.arange(len(glat)).reshape(len(lat), len(lon))[::3, ::3].ravel()
+    stencil = stencil[valid[stencil]]
+    dist, _ = bp_stack.dist_az(glat[p1[0]], glon[p1[0]], glat[p2[0]], glon[p2[0]])
+    rows = []
+    for j, t in enumerate(times):
+        a = rankdata(f1[j, stencil])
+        b = rankdata(f2[j, stencil])
+        a -= a.mean()
+        b -= b.mean()
+        denom = np.linalg.norm(a) * np.linalg.norm(b)
+        q1 = a >= np.quantile(a, 0.9)
+        q2 = b >= np.quantile(b, 0.9)
+        rows.append(
+            (
+                t,
+                dist[j] * bp_stack.KM_PER_DEG,
+                float(a @ b / denom) if denom > 0 else np.nan,
+                (q1 & q2).sum() / max(1, (q1 | q2).sum()),
+                p1[1][j],
+                p2[1][j],
+                int(not (p1[3][j] or p2[3][j])),
+                int(p1[2][j] and p2[2][j]),
+            )
+        )
+    return rows
+
+
+def run(args):
+    directory, bounds, end = REFERENCES.get(args.event, (args.event, None, None))
+    project = args.project.resolve()
+    event = project / "results/backprojection" / directory
+    state = json.loads((event / "render-state.json").read_text())
+    ev = state["ev"]
+    ev["id"] = directory
+    par = state["par"]
+    array = next((a for a in state["arrays"] if a["name"] == args.array), None)
+    if not array:
+        raise ValueError("Choose a published array from the event station map")
+    band = (array["fmin"], array["fmax"])
+    end = args.end if args.end is not None else (end or par["t_end"])
+    if (
+        end <= 0
+        or args.step <= 0
+        or args.ref_step <= 0
+        or args.window <= 0
+        or not 0 <= args.min_ccc <= 1
+    ):
+        raise ValueError("Invalid time sampling, duration, window or station cutoff")
+    times = np.arange(0, end + 1e-6, args.step)
+    glat, glon, lat, lon = geometry = bp_stack.make_grid(
+        ev["lat"],
+        ev["lon"],
+        par["grid_hw"],
+        2 / bp_stack.KM_PER_DEG,
+        args.bounds or bounds or par["grid_bounds_km"],
+    )
+    tr, t0, dt, ids, slat, slon, shift, cc, pol = observations(
+        project, directory, array, state, args.input_cache
+    )
+    table = bp_stack.tt_table(
+        ev["depth"],
+        par.get("ttmodel", "iasp91"),
+        cache_dir=project / "data/backprojection" / directory,
+    )
+    opt = imaging_options.settings(args)
+    out = args.out
+    out.mkdir(parents=True, exist_ok=True)
+    prefix = f"{args.event}_{args.array}"
+    prekeep = np.ones(len(ids), bool)
+    if args.station_list:
+        with args.station_list.open() as f:
+            station_rows = list(csv.DictReader(f, delimiter="\t"))
+        requested = {r["station"] for r in station_rows}
+        if not requested.issubset(ids):
+            raise ValueError("Station list contains unaccepted or unknown channels")
+        prekeep = np.isin(ids, list(requested))
+    if args.min_ccc > 0:
+        prekeep &= cc >= args.min_ccc
+    standard = (
+        "common",
+        opt["normalization"],
+        opt["station_weights"],
+        prekeep,
+        None if args.matrix else opt["sebp_table"],
+    )
+    trials = [standard]
+    if args.matrix:
+        for label, norm, wt, mask in [
+            ("std_equal", "std", "equal", prekeep),
+            ("std_density", "std", "density", prekeep),
+            ("peak_equal", "peak", "equal", prekeep),
+            ("peak_density", "peak", "density", prekeep),
+            ("high_CCC", "std", "equal", prekeep & (cc >= 0.85)),
+        ]:
+            if (
+                label == "high_CCC"
+                or (norm, wt) != standard[1:3]
+                or not np.array_equal(mask, prekeep)
+            ):
+                trials.append((label, norm, wt, mask, None))
+        if opt["sebp_table"]:
+            trials.append(("calibrated", standard[1], standard[2], prekeep, opt["sebp_table"]))
+    peaks_rows = []
+    counts = []
+    differences = []
+    stations = []
+    base_fields = None
+    all_delays = bp_stack.time_shifts(glat, glon, slat, slon, ev["lat"], ev["lon"], *table)[0]
+    valid = np.isfinite(all_delays).all(axis=1)
+    if not valid.any():
+        raise ValueError("No source grid point has direct P at every station")
+    mean_delay = np.mean(all_delays, axis=1, dtype=float)
+    skipped = []
+    for trial, norm, wt, keep, correction in trials:
+        if keep.sum() < 4:
+            if trial == "common":
+                raise ValueError(f"{trial} retains fewer than four stations")
+            skipped.append(f"{trial}: only {keep.sum()} retained stations")
+            continue
+        trace = tr[keep]
+        sh = shift[keep]
+        sid = ids[keep]
+        weight = imaging_options.weights_for(
+            sid, slat[keep], slon[keep], wt, opt["weight_radius_km"], opt["weight_file"]
+        )
+        a, b = (-5.0, array["norm_win_end"]) if norm == "peak" else (0.0, 30.0)
+        fractions = bp_stack.weight_fractions(weight)
+        divisor = imaging_options.scales(trace, t0, dt, sh, a, b, norm)
+        trace = np.asarray(trace / divisor[:, None], dtype=np.float32)
+        stations.extend(
+            (
+                trial,
+                sid[j],
+                slat[k],
+                slon[k],
+                sh[j],
+                pol[k],
+                cc[k],
+                norm,
+                a,
+                b,
+                divisor[j],
+                wt,
+                weight[j],
+                fractions[j],
+            )
+            for j, k in enumerate(np.flatnonzero(keep))
+        )
+        delay = np.ascontiguousarray(all_delays[:, keep])
+        injection = sebp.apply_table(delay, glat, glon, ev, args.array, sid, correction)
+        # One common ten-second aperture. Time BP averages squared beams with
+        # a Hann taper. The spectral estimators use one Tukey taper before FFT.
+        cube = bp_stack.stack(
+            trace,
+            t0,
+            dt,
+            delay,
+            sh,
+            weight,
+            0,
+            times[-1],
+            array["dt_beam"],
+            args.step,
+            2,
+            args.window,
+            0,
+            sampling="nearest",
+        )
+        fixed, freq = spectral_fields(
+            trace,
+            t0,
+            dt,
+            sh,
+            weight,
+            delay,
+            times,
+            band,
+            args.window,
+            args.ref_step,
+            mean_delay,
+            valid,
+        )
+        fields = [cube["lin"].T, cube["root"].T, *fixed]
+        # A noiseless MUSIC point source has a singular pseudospectrum. Use the
+        # finite conventional point-source footprint as a common resolution criterion.
+        arf = np.zeros(len(delay))
+        for i in range(0, len(delay), 1024):
+            block = delay[i : i + 1024] - injection
+            for f in freq:
+                arf[i : i + 1024] += abs(np.exp(-2j * np.pi * f * block) @ fractions) ** 2
+        arf[~valid] = 0
+        peakrows, dots, peaks = measure(fields, geometry, times, arf, valid, (0, 0, 0, len(freq)))
+        peaks_rows.extend((trial, *r) for r in peakrows)
+        counts.extend((trial, *r) for r in dots)
+        for ia, ib in ((0, 1), (0, 2), (2, 3), (0, 3)):
+            pairs = compare_pair(
+                fields[ia],
+                fields[ib],
+                peaks[METHODS[ia]],
+                peaks[METHODS[ib]],
+                geometry,
+                times,
+                valid,
+            )
+            differences.extend((trial, METHODS[ia], trial, METHODS[ib], *r) for r in pairs)
+        if trial == "common":
+            base_fields, base_peaks, base_valid = fields, peaks, valid
+            if not args.no_media:
+                from plot_paired_imaging import products
+
+                products(
+                    out,
+                    prefix,
+                    ev,
+                    args.array,
+                    geometry,
+                    times,
+                    fields,
+                    peaks,
+                    valid,
+                    len(freq),
+                    sid,
+                    slat[keep],
+                    slon[keep],
+                    trace,
+                    t0,
+                    dt,
+                    sh,
+                    cc[keep],
+                    band,
+                    correction,
+                )
+        else:
+            for i, name in enumerate(METHODS):
+                pairs = compare_pair(
+                    base_fields[i],
+                    fields[i],
+                    base_peaks[name],
+                    peaks[name],
+                    geometry,
+                    times,
+                    valid & base_valid,
+                )
+                differences.extend(("common", name, trial, name, *r) for r in pairs)
+        print(
+            args.event,
+            args.array,
+            trial,
+            len(sid),
+            "stations",
+            len(times),
+            "source times",
+            flush=True,
+        )
+    write_table(
+        out / (prefix + "_stations.tsv"),
+        (
+            "trial",
+            "station",
+            "latitude",
+            "longitude",
+            "aligned_P_shift_s",
+            "polarity",
+            "first_P_CCC",
+            "normalization",
+            "start_s",
+            "end_s",
+            "amplitude_divisor",
+            "weighting",
+            "weight",
+            "fraction_of_array_weight",
+        ),
+        stations,
+    )
+    write_table(
+        out / (prefix + "_peaks.tsv"),
+        (
+            "trial",
+            "method",
+            "source_time_s",
+            "latitude",
+            "longitude",
+            "raw_max",
+            "height",
+            "relative_height",
+            "relative_raw_max",
+            "edge",
+            "isolated",
+            "half_height_lobes",
+            "main_lobe_cells",
+            "arf_overlap",
+            "assessment",
+        ),
+        peaks_rows,
+    )
+    write_table(
+        out / (prefix + "_thresholds.tsv"),
+        ("trial", "method", "threshold", "raw_above", "above", "isolated_above", "source_times"),
+        counts,
+    )
+    write_table(
+        out / (prefix + "_comparisons.tsv"),
+        (
+            "first_trial",
+            "first_method",
+            "second_trial",
+            "second_method",
+            "source_time_s",
+            "separation_km",
+            "spatial_spearman",
+            "top_decile_jaccard",
+            "first_relative_height",
+            "second_relative_height",
+            "both_interior",
+            "both_isolated",
+        ),
+        differences,
+    )
+    write_table(
+        out / (prefix + "_settings.tsv"),
+        ("quantity", "value"),
+        [
+            ("event", directory),
+            ("band_Hz", str(band)),
+            ("fourier_bins_Hz", ",".join(f"{v:g}" for v in freq)),
+            ("observed_first_P_from_aligned_prediction_s", array["first_P_s"]),
+            ("clock", "catalog origin and full-array mean differential P time"),
+            ("depth_km", ev["depth"]),
+            ("spacing_km", 2),
+            ("bounds_lon_lat", f"{lon[0]} {lon[-1]} {lat[0]} {lat[-1]}"),
+            ("waveform_dt_s", dt),
+            ("absolute_beam_dt_s", array["dt_beam"]),
+            ("window_s", args.window),
+            ("source_step_s", args.step),
+            ("reference_window_step_s", args.ref_step),
+            ("source_end_s", times[-1]),
+            ("neighbor_radius_km", opt["weight_radius_km"]),
+            ("skipped_trials", " | ".join(skipped) or "none"),
+            ("sebp_input", Path(opt["sebp_table"]).name if opt["sebp_table"] else "none"),
+        ],
+    )
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument(
+        "event", help="Gorkha, Tohoku, Wenchuan, Wharton or a catalog event directory name"
+    )
+    p.add_argument("array", help="Array code printed on the event page")
+    p.add_argument(
+        "--project", type=Path, default=ROOT.parent, help="Directory containing data/ and results/"
+    )
+    p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--input-cache", type=Path, help=argparse.SUPPRESS)
+    p.add_argument(
+        "--station-list",
+        type=Path,
+        help="Tab-separated accept list with a station column (full channel ID)",
+    )
+    p.add_argument(
+        "--min-ccc",
+        type=float,
+        default=0.0,
+        help="Optional minimum signed broadband first-P CCC after original selection",
+    )
+    p.add_argument(
+        "--matrix",
+        action="store_true",
+        help="Compare all four weighting/normalization combinations, CCC >= 0.85 and supplied calibration",
+    )
+    p.add_argument(
+        "--step", type=float, default=5.0, help="Spacing of reported source times in seconds"
+    )
+    p.add_argument(
+        "--ref-step",
+        type=float,
+        default=1.0,
+        help="Spacing of spectral windows before conversion to source time",
+    )
+    p.add_argument(
+        "--window", type=float, default=10.0, help="Length of the analysis window in seconds"
+    )
+    p.add_argument(
+        "--bounds",
+        nargs=4,
+        type=float,
+        metavar=("WEST", "EAST", "SOUTH", "NORTH"),
+        help="Signed extents from hypocenter in km",
+    )
+    p.add_argument("--end", type=float, help="Last source time in seconds")
+    p.add_argument("--no-media", action="store_true", help="Write numerical results only")
+    imaging_options.add_options(p, "music")
+    run(p.parse_args())

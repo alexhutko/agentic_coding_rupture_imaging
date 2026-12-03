@@ -1,6 +1,6 @@
 # Backprojection wall time
 
-The catalog now saves selected maps, station seismograms and peak histories. Four Maule publication figures took 4.6 s with compact inputs compared with 43.2 s using the earlier grid archives. [Compact output and movie timing](compact-output.md)
+The catalog retains selected maps, station seismograms and peak histories. [Output and retention](compact-output.md)
 
 The earlier catalog timing audit follows Maule from federated waveform acquisition to the six finished MP4s and compares the elapsed times of thirteen earthquakes. [Maule and catalog efficiency](catalog-efficiency.md)
 
