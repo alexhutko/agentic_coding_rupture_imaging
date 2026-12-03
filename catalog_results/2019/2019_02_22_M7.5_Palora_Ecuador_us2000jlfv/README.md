@@ -16,7 +16,7 @@ N stations = 363. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palora_Ecuador_fig1_data_EU_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Palora Ecuador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 35°). N stations = 363. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Palora Ecuador. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 363 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 35°). N stations = 363. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palora_Ecuador_fig2_summary_EU_az035.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 79. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palora_Ecuador_fig1_data_AK_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Palora Ecuador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 340°). N stations = 79. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Palora Ecuador. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 79 peak-normalized traces (black). All four panels span −5 to +60 s. Alaska (azimuth 340°). N stations = 79. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palora_Ecuador_fig2_summary_AK_az340.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 23. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palora_Ecuador_fig1_data_Antarctica_az155.pdf)**
 
-Figure 1. Vertical P seismograms for Palora Ecuador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Antarctica (azimuth 155°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Palora Ecuador. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 155°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palora_Ecuador_fig2_summary_Antarctica_az155.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 69. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palora_Ecuador_fig1_data_SA_az155.pdf)**
 
-Figure 1. Vertical P seismograms for Palora Ecuador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 155°). N stations = 69. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Palora Ecuador. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 69 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 155°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palora_Ecuador_fig2_summary_SA_az155.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 21. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palora_Ecuador_fig1_data_NA_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Palora Ecuador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 0°). N stations = 21. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Palora Ecuador. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 0°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palora_Ecuador_fig2_summary_NA_az000.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palora_Ecuador_fig1_data_SA_az105.pdf)**
 
-Figure 1. Vertical P seismograms for Palora Ecuador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 105°). N stations = 12. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Palora Ecuador. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 105°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palora_Ecuador_fig2_summary_SA_az105.pdf)**
 
