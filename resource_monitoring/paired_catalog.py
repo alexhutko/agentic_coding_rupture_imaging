@@ -470,4 +470,7 @@ if __name__ == "__main__":
     if args.action == "run":
         run()
     else:
-        render_event(events()[args.name], args.preset)
+        locks = RUN / "events"
+        locks.mkdir(exist_ok=True)
+        with lock(locks / (args.name+"-"+args.preset+".lock")):
+            render_event(events()[args.name], args.preset)

@@ -363,6 +363,16 @@ def refresh():
         phase = "Backprojection reference comparisons at 50 Hz"
     elif done(dev):
         phase = "Backprojection reference comparisons and validation"
+    paired_file = STATE / "paired-catalog/progress.json"
+    paired = json.loads(paired_file.read_text()) if paired_file.is_file() else None
+    if paired:
+        if paired["fast"] < len(catalog):
+            phase = "Fast paired BP and MUSIC catalog execution, ordinary P times for every array."
+        elif paired["full"] < len(catalog):
+            phase = "Full paired BP and MUSIC catalog execution, including array-specific aftershock calibration."
+        else:
+            phase = "Fast and full paired BP and MUSIC catalog imaging complete."
+            constraint = "Inspect the paired catalog index for event outcomes, figures and aftershock assessments."
     if (STATE/"downloads/queue.sqlite3").is_file():
         from codes.download_queue import RequestQueue
         if RequestQueue().control_failures() >= 3:
@@ -398,9 +408,7 @@ def refresh():
         "Forecast               " + info["forecast"],
     ]
     gallery = STATE / "catalog-media-published.json"
-    paired_progress = STATE / "paired-catalog/progress.json"
-    if paired_progress.is_file():
-        paired = json.loads(paired_progress.read_text())
+    if paired:
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"Paired BP and MUSIC     Fast {paired['fast']}/{len(catalog)} event outcomes | "
                      f"full {paired['full']}/{len(catalog)} | aftershock calibration only in full")
