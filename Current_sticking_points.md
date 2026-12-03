@@ -1,6 +1,6 @@
 # Current sticking points
 
-The independent 26-station Palu MUSIC result is withdrawn from interpretation. The current turn reports xhigh. Select max in this thread and send “continue at max” to resume scientific validation under the project instructions. Backprojection is running on the 401-event catalog. MUSIC is in reference development on Palu and Tohoku. The timed status lists current counts. [Live catalog status](STATUS.txt)
+The independent 26-station Palu MUSIC result is withdrawn from interpretation. The current turn reports xhigh. Select max in this thread and send “continue at max” to resume scientific validation under the project instructions. The backprojection run has a final outcome for all 401 earthquakes. The catalog index identifies the 364 events with figures and the reason each remaining event produced none. [Catalog archive](catalog_results/README.md) MUSIC is in reference development on Palu and Tohoku. The timed status lists current counts. [Live catalog status](STATUS.txt)
 
 | Issue | Measured effect and action |
 |---|---|

@@ -407,9 +407,8 @@ def refresh():
         + simple
         + "\nResume here\n"
         + info["next"] + "\n" + info["scope"] + "\n"
-        + "Read Current_sticking_points.md before interpreting Palu. It records the open first-P "
-          "alignment issue and the evidence required to release the independent source positions. "
-          "The 50-station MUSICBP comparison uses the authors’ own corrections.\n"
+        + "Current_sticking_points.md records open investigator decisions and the evidence "
+          "needed to release a result. STATUS_detailed.txt gives the measurements and previous decisions.\n"
         + "\nWorking files\n"
           "On sermeq use the canonical agentic_coding_rupture_imaging checkout. Read AGENTS.md, "
           "USAGE_CAP.txt, metaprompt.md, the private original prompt, Project_iteration.md, and "
@@ -426,7 +425,7 @@ def refresh():
           "The host reporting job checks for completed event media every ten minutes. "
           "To reconcile a figure-only redraw, run python3 resource_monitoring/publish_catalog.py "
           "sync --force from the canonical checkout.\n"
-          "The separate status timer refreshes and pushes this handoff on the UTC :00, :10, :20, "
+          "The host reporting job refreshes and pushes this handoff on the UTC :00, :10, :20, "
           ":30, :40 and :50 marks. STATUS_detailed.txt contains the full operating history.\n"
     )
     for n, v in [(LIVE[0], simple), (LIVE[1], detailed), (LIVE[2], handoff)]:

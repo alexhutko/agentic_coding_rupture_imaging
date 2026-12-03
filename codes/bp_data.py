@@ -568,6 +568,8 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
     or to BHZ. A provider's empty response applies only to that channel, time
     window and provider. A network error remains retryable. Preserve both the
     full attempt history and the actual selection for replay without the network.
+    With cache_only=True, rebuild that selection from the existing inventory,
+    continuous MiniSEED and response files. No new HTTP requests are made.
     """
     from obspy import UTCDateTime
 

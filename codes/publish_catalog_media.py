@@ -313,6 +313,10 @@ def catalog_index(rows):
         date, mag = row["utc"][:10], row["mag"]
         place = name.split("_", 4)[4].removesuffix("_" + row["id"]).replace("_", " ")
         if (dst / "README.md").exists() and (dst / "media.tsv").exists():
+            # Use the name on the figures, including Kaikōura rather than the
+            # nearest town embedded in the frozen catalog directory name.
+            with (dst / "README.md").open() as page:
+                place = page.readline().strip().split(" ", 2)[2].rsplit(" · ", 1)[0]
             with (dst / "media.tsv").open() as f:
                 files = [r["filename"] for r in csv.DictReader(f, delimiter="\t")]
             nf = sum(s.endswith(".pdf") for s in files)

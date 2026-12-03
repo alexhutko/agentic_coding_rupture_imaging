@@ -5,19 +5,20 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 05:43:02 UTC
-AI dollars, estimated  $259.88 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
-Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         2 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:45:38 UTC
+AI dollars, estimated  $261.13 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.24 h
+Local CPU              114.4687 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.77 GB | cap 500 GB
-AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           310.80 GB | cap 500 GB
+AI estimate through    2026-12-03 05:45:38 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog publication and MUSIC first-arrival review
+Phase                  Backprojection catalog published; MUSIC first-arrival validation
+                       pending
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -25,47 +26,49 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
+Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
-                       acquisition uses its separate EarthScope preflight.
+Current constraint     The BP run is complete. Scientific validation of Palu MUSIC
+    requires
+                       a max-effort turn.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection has a final processing outcome for all 401 earthquakes.
-    Publishing
-                       the 364 imageable events. Palu MUSIC alignment remains under
-    review.
-The final BP inventory contains 7,981 figures and 1,456 animations. Acquisition failed
-    for
-                       27 events; ten further events had too few usable stations for any
-                       array.
-Next milestone         Reconcile the published catalog against the 364 completed BPs. At
-                       verified max effort, measure the Palu first arrivals before
-                       re-imaging its two MUSIC windows.
+Catalog backprojection publication is complete. MUSIC is in reference development. Both
+                       independent 26-station Palu windows are withdrawn from
+                       interpretation.
+7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
+    other
+                       37 catalog rows give their acquisition or station-coverage
+    outcome.
+Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
+                       arrivals by station, check polarities and the authors’
+    common-station
+                       timing, and re-image only after the alignment is defensible.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 05:43:02 UTC
-AI dollars, estimated  $259.88 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
-Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         2 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:45:38 UTC
+AI dollars, estimated  $261.13 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.24 h
+Local CPU              114.4687 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.77 GB | cap 500 GB
-AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           310.80 GB | cap 500 GB
+AI estimate through    2026-12-03 05:45:38 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog publication and MUSIC first-arrival review
+Phase                  Backprojection catalog published; MUSIC first-arrival validation
+                       pending
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -73,31 +76,37 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
+Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
-                       acquisition uses its separate EarthScope preflight.
+Current constraint     The BP run is complete. Scientific validation of Palu MUSIC
+    requires
+                       a max-effort turn.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection has a final processing outcome for all 401 earthquakes.
-    Publishing
-                       the 364 imageable events. Palu MUSIC alignment remains under
-    review.
-The final BP inventory contains 7,981 figures and 1,456 animations. Acquisition failed
-    for
-                       27 events; ten further events had too few usable stations for any
-                       array.
-Next milestone         Reconcile the published catalog against the 364 completed BPs. At
-                       verified max effort, measure the Palu first arrivals before
-                       re-imaging its two MUSIC windows.
+Catalog backprojection publication is complete. MUSIC is in reference development. Both
+                       independent 26-station Palu windows are withdrawn from
+                       interpretation.
+7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
+    other
+                       37 catalog rows give their acquisition or station-coverage
+    outcome.
+Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
+                       arrivals by station, check polarities and the authors’
+    common-station
+                       timing, and re-image only after the alignment is defensible.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+GitHub contains 364 production event pages and 364 print pages. The independent
+verification matched every public figure and MP4 to the source by SHA-256 and checked
+the video stream and frame count for every movie. The main catalog lists 27
+acquisition failures and ten events with no usable array.
 
 Each production event page carries a station map and every rendered vector figure and
 MP4 with its original caption. Separate station and network tables identify the
@@ -171,19 +180,20 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 05:43:02 UTC
-AI dollars, estimated  $259.88 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
-Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         2 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:45:38 UTC
+AI dollars, estimated  $261.13 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.24 h
+Local CPU              114.4687 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.77 GB | cap 500 GB
-AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           310.80 GB | cap 500 GB
+AI estimate through    2026-12-03 05:45:38 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog publication and MUSIC first-arrival review
+Phase                  Backprojection catalog published; MUSIC first-arrival validation
+                       pending
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -191,31 +201,37 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
+Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
-                       acquisition uses its separate EarthScope preflight.
+Current constraint     The BP run is complete. Scientific validation of Palu MUSIC
+    requires
+                       a max-effort turn.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection has a final processing outcome for all 401 earthquakes.
-    Publishing
-                       the 364 imageable events. Palu MUSIC alignment remains under
-    review.
-The final BP inventory contains 7,981 figures and 1,456 animations. Acquisition failed
-    for
-                       27 events; ten further events had too few usable stations for any
-                       array.
-Next milestone         Reconcile the published catalog against the 364 completed BPs. At
-                       verified max effort, measure the Palu first arrivals before
-                       re-imaging its two MUSIC windows.
+Catalog backprojection publication is complete. MUSIC is in reference development. Both
+                       independent 26-station Palu windows are withdrawn from
+                       interpretation.
+7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
+    other
+                       37 catalog rows give their acquisition or station-coverage
+    outcome.
+Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
+                       arrivals by station, check polarities and the authors’
+    common-station
+                       timing, and re-image only after the alignment is defensible.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+GitHub contains 364 production event pages and 364 print pages. The independent
+verification matched every public figure and MP4 to the source by SHA-256 and checked
+the video stream and frame count for every movie. The main catalog lists 27
+acquisition failures and ten events with no usable array.
 
 Each production event page carries a station map and every rendered vector figure and
 MP4 with its original caption. Separate station and network tables identify the
@@ -286,6 +302,11 @@ has a six-column peak file, with station lists where EarthScope published them.
 
 The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
 observed local maxima, with the same times for the point-source tests.
+
+The complete catalog archive contains 7,981 original vector figures and 1,456 original
+MP4s, as well as the event station maps, captions, channel rosters and event-epoch
+network credits. Local and remote media were inventoried separately. The handoff and
+the media check run from the host atd clock, which is independent of a terminal login.
 
 All seven local recoveries produced backprojections. Among the 27 acquisition
 failures, 12 EarthScope controls returned HTTP 503, five timed out, six reached the 60
@@ -387,19 +408,20 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 05:43:02 UTC
-AI dollars, estimated  $259.88 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
-Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         2 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:45:38 UTC
+AI dollars, estimated  $261.13 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.24 h
+Local CPU              114.4687 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.77 GB | cap 500 GB
-AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           310.80 GB | cap 500 GB
+AI estimate through    2026-12-03 05:45:38 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog publication and MUSIC first-arrival review
+Phase                  Backprojection catalog published; MUSIC first-arrival validation
+                       pending
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -407,31 +429,37 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
+Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
-                       acquisition uses its separate EarthScope preflight.
+Current constraint     The BP run is complete. Scientific validation of Palu MUSIC
+    requires
+                       a max-effort turn.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection has a final processing outcome for all 401 earthquakes.
-    Publishing
-                       the 364 imageable events. Palu MUSIC alignment remains under
-    review.
-The final BP inventory contains 7,981 figures and 1,456 animations. Acquisition failed
-    for
-                       27 events; ten further events had too few usable stations for any
-                       array.
-Next milestone         Reconcile the published catalog against the 364 completed BPs. At
-                       verified max effort, measure the Palu first arrivals before
-                       re-imaging its two MUSIC windows.
+Catalog backprojection publication is complete. MUSIC is in reference development. Both
+                       independent 26-station Palu windows are withdrawn from
+                       interpretation.
+7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
+    other
+                       37 catalog rows give their acquisition or station-coverage
+    outcome.
+Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
+                       arrivals by station, check polarities and the authors’
+    common-station
+                       timing, and re-image only after the alignment is defensible.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+GitHub contains 364 production event pages and 364 print pages. The independent
+verification matched every public figure and MP4 to the source by SHA-256 and checked
+the video stream and frame count for every movie. The main catalog lists 27
+acquisition failures and ten events with no usable array.
 
 Each production event page carries a station map and every rendered vector figure and
 MP4 with its original caption. Separate station and network tables identify the
@@ -502,6 +530,11 @@ has a six-column peak file, with station lists where EarthScope published them.
 
 The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
 observed local maxima, with the same times for the point-source tests.
+
+The complete catalog archive contains 7,981 original vector figures and 1,456 original
+MP4s, as well as the event station maps, captions, channel rosters and event-epoch
+network credits. Local and remote media were inventoried separately. The handoff and
+the media check run from the host atd clock, which is independent of a terminal login.
 
 All seven local recoveries produced backprojections. Among the 27 acquisition
 failures, 12 EarthScope controls returned HTTP 503, five timed out, six reached the 60
@@ -600,6 +633,13 @@ separate counts.
 The one- and four-CPU runs using the same cached travel times have identical observed
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
+
+The independent publication check read both the original and published bytes for all
+9,437 media files and matched their SHA-256 values to the event manifests. All 1,456
+MP4 streams had positive dimensions and multiple frames. Every event page linked to
+existing media, channel tables and its print copy. These checks establish publication
+integrity; the scientific reference pages give the waveform and rupture-interpretation
+limits.
 
 The 1,435-array initial inventory contained 357 event-wide station maps, 330 all-array
 comparisons and five per-array figures plus one movie for every array. Only the
