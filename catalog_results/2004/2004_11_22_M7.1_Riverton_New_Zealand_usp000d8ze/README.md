@@ -10,7 +10,7 @@ Riverton New Zealand. Figure 5. All arrays for the event of 2004-11-22T20:26:23 
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Japan (azimuth 325°)
+## East Asia (azimuth 325°)
 
 N stations = 18. P-wave passband 0.25–1 Hz.
 

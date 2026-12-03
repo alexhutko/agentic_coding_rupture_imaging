@@ -10,7 +10,7 @@ Tadine New Caledonia. Figure 5. All arrays for the event of 2004-01-03T16:23:21 
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Japan (azimuth 320°)
+## East Asia (azimuth 320°)
 
 N stations = 131. P-wave passband 0.25–1 Hz.
 
