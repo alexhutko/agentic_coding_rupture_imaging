@@ -5,13 +5,13 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 03:10:00 UTC
+RUPTURE IMAGING   2026-12-03 03:20:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              109.4223 core-h | now 5.4 busy | peak 48.9 | cap 50
+Local CPU              109.9832 core-h | now 3.6 busy | peak 48.9 | cap 50
 CPU allocation         18 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           291.27 GB | cap 500 GB
+Project disk           293.06 GB | cap 500 GB
 AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
 Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -21,14 +21,14 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 288/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 288/390 catalog-only
-10 km station spacing  11/11 reference events | 288/390 catalog-only
-0.26 of shortest period 11/11 reference events | 288/390 catalog-only
+Backprojection         11/11 reference images complete | 303/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 303/390 catalog-only
+10 km station spacing  11/11 reference events | 303/390 catalog-only
+0.26 of shortest period 11/11 reference events | 303/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            322 federated inventories | 338 event requests finished
+Acquisition            336 federated inventories | 353 event requests finished
 Other event outcomes   3 imaging | 0 insufficient data | 36 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Ready earthquakes are being imaged. Others need federated data.
@@ -52,13 +52,13 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 03:10:00 UTC
+RUPTURE IMAGING   2026-12-03 03:20:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              109.4223 core-h | now 5.4 busy | peak 48.9 | cap 50
+Local CPU              109.9832 core-h | now 3.6 busy | peak 48.9 | cap 50
 CPU allocation         18 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           291.27 GB | cap 500 GB
+Project disk           293.06 GB | cap 500 GB
 AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
 Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -68,14 +68,14 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 288/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 288/390 catalog-only
-10 km station spacing  11/11 reference events | 288/390 catalog-only
-0.26 of shortest period 11/11 reference events | 288/390 catalog-only
+Backprojection         11/11 reference images complete | 303/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 303/390 catalog-only
+10 km station spacing  11/11 reference events | 303/390 catalog-only
+0.26 of shortest period 11/11 reference events | 303/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            322 federated inventories | 338 event requests finished
+Acquisition            336 federated inventories | 353 event requests finished
 Other event outcomes   3 imaging | 0 insufficient data | 36 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Ready earthquakes are being imaged. Others need federated data.
@@ -159,13 +159,13 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 03:10:00 UTC
+RUPTURE IMAGING   2026-12-03 03:20:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              109.4223 core-h | now 5.4 busy | peak 48.9 | cap 50
+Local CPU              109.9832 core-h | now 3.6 busy | peak 48.9 | cap 50
 CPU allocation         18 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           291.27 GB | cap 500 GB
+Project disk           293.06 GB | cap 500 GB
 AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
 Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -175,14 +175,14 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 288/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 288/390 catalog-only
-10 km station spacing  11/11 reference events | 288/390 catalog-only
-0.26 of shortest period 11/11 reference events | 288/390 catalog-only
+Backprojection         11/11 reference images complete | 303/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 303/390 catalog-only
+10 km station spacing  11/11 reference events | 303/390 catalog-only
+0.26 of shortest period 11/11 reference events | 303/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            322 federated inventories | 338 event requests finished
+Acquisition            336 federated inventories | 353 event requests finished
 Other event outcomes   3 imaging | 0 insufficient data | 36 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Ready earthquakes are being imaged. Others need federated data.
@@ -347,13 +347,13 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 03:10:00 UTC
+RUPTURE IMAGING   2026-12-03 03:20:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              109.4223 core-h | now 5.4 busy | peak 48.9 | cap 50
+Local CPU              109.9832 core-h | now 3.6 busy | peak 48.9 | cap 50
 CPU allocation         18 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           291.27 GB | cap 500 GB
+Project disk           293.06 GB | cap 500 GB
 AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
 Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -363,14 +363,14 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 288/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 288/390 catalog-only
-10 km station spacing  11/11 reference events | 288/390 catalog-only
-0.26 of shortest period 11/11 reference events | 288/390 catalog-only
+Backprojection         11/11 reference images complete | 303/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 303/390 catalog-only
+10 km station spacing  11/11 reference events | 303/390 catalog-only
+0.26 of shortest period 11/11 reference events | 303/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            322 federated inventories | 338 event requests finished
+Acquisition            336 federated inventories | 353 event requests finished
 Other event outcomes   3 imaging | 0 insufficient data | 36 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Ready earthquakes are being imaged. Others need federated data.
