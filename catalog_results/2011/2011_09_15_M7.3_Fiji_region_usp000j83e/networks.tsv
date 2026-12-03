@@ -1,0 +1,4 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AK	47	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	16	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/

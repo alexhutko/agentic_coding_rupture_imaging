@@ -1,0 +1,50 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1M	1	Irish Seismological Lithospheric Experi­ment /  Irish Seismological Upper Mantle Experiment	10.14470/6Z7558576550	https://www.fdsn.org/networks/detail/1M_2003/
+5T	13	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
+6E	2	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
+6G	1	Ketzin Seismic Monitoring Network	10.14470/1T7566735694	https://www.fdsn.org/networks/detail/6G_2008/
+8A	9	West Iberia Lithosphere and Astenosphere Structure	10.14470/3N7565750319	https://www.fdsn.org/networks/detail/8A_2010/
+BW	2	BayernNetz	10.7914/SN/BW	https://www.fdsn.org/networks/detail/BW/
+CA	16	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
+CH	33	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CL	1	Corinth Riff Laboratory	10.15778/RESIF.CL	https://www.fdsn.org/networks/detail/CL/
+CZ	6	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
+DK	12	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+EE	2	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+EI	1	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
+ES	27	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+FN	4	Northern Finland Seismological Network	10.14470/SA879454	https://www.fdsn.org/networks/detail/FN/
+FR	19	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	13	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GR	27	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+HA	9	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
+HE	15	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+HL	19	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
+HP	9	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
+HT	19	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
+HU	2	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
+IB	46	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
+LU	5	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=LU
+MD	1	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
+MT	1	French Landslide Observatory / OMIV: Permanent seismological records on unstable slopes	10.15778/RESIF.MT	https://www.fdsn.org/networks/detail/MT/
+NA	3	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
+NL	18	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+NO	8	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NR	2	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
+NS	15	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+NU	4	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
+PL	5	Polish Seismological Network	10.7914/90rh-0q80	https://www.fdsn.org/networks/detail/PL/
+PM	3	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+RD	5	CEA/DASE Seismic Network	10.15778/RESIF.RD	https://www.fdsn.org/networks/detail/RD/
+RN	2	RuhrNet - Seismic Network of the Ruhr-University Bochum	10.7914/SN/RN	https://www.fdsn.org/networks/detail/RN/
+RO	25	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+SK	3	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
+SX	7	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
+TH	10	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/
+WI	2	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
+WM	1	Western Mediterranean Seismic Network	10.14470/JZ581150	https://www.fdsn.org/networks/detail/WM/
+X7	39	PYRenean Observational Portable Experiment	10.15778/RESIF.X72010	https://www.fdsn.org/networks/detail/X7_2010/
+Y7	7	Deep OCean Test ARray experiment		https://www.fdsn.org/networks/detail/Y7_2011/
+Y9	1	Guerrero Gap Experiment (Mexico)	10.15778/RESIF.Y92009	https://www.fdsn.org/networks/detail/Y9_2009/
+ZW	22	JULS	10.14470/MJ7565224230	https://www.fdsn.org/networks/detail/ZW_2010/
