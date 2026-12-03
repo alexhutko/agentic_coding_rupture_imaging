@@ -714,30 +714,44 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
     fig.suptitle(title_text(res, ev, par), fontsize=10, y=.985)
     ax = fig.add_subplot(gs[0, 0])
     station_projection(ax, ev)
-    exclude = ~d["all_keep"]
-    az = np.radians(d["all_az"][exclude])
-    dd = d["all_dist"][exclude]
-    ax.scatter(dd*np.sin(az),dd*np.cos(az),s=5,c=".69",linewidths=0,label="Excluded")
     az = np.radians(d["used_az"])
-    # Draw the least coherent accepted stations last so dense clusters cannot hide them.
-    sort = np.argsort(cc)[::-1]
-    dots = ax.scatter((dist*np.sin(az))[sort], (dist*np.cos(az))[sort], c=cc[sort],
-                      cmap="RdBu_r", vmin=-1, vmax=1, s=13, edgecolors=".35",
-                      linewidths=.18,zorder=3)
+    colored = np.flatnonzero(np.isfinite(cc) & (cc >= 0))
+    omitted = len(cc) - len(colored)
+    # Some older stacks accepted a station at the imaging band whose broad-band
+    # correlation is negative. Keep the signed measurement in the station table.
+    cmap = matplotlib.colors.LinearSegmentedColormap.from_list(
+        "station_cc", ["#fdd5af", "#e67e55", "#b33137", "#620525"])
+    if len(colored):
+        order = colored[np.argsort(cc[colored])[::-1]]
+        weakest = float(min(cc[order]))
+        dots = ax.scatter((dist*np.sin(az))[order], (dist*np.cos(az))[order], c=cc[order],
+                          cmap=cmap, vmin=weakest, vmax=1, s=13, edgecolors=".28",
+                          linewidths=.22, zorder=3)
+        if weakest >= 1:
+            dots.set_array(None)
+            dots.set_facecolor(cmap(1.))
     ax.set_title("(a) Stations", loc="left")
-    ax.legend(loc="lower left",fontsize=6)
     notes = fig.add_subplot(gs[0, 1])
     notes.axis("off")
     lines = [f"N stations = {res['n_used']}",
              "Epicentral distance %.0f°–%.0f°" % tuple(res["dist_range"]),
              "Median 0.02–1 Hz P-stack CCC = %.2f" % np.nanmedian(cc),
-             "RMS station correction %.2f s" % res["rms_shift"], "", "Station selection"]
+             "RMS station correction %.2f s" % res["rms_shift"]]
+    if omitted:
+        lines.append(f"On map: {len(colored)} of {len(cc)} accepted stations")
+    lines.extend(["", "Station selection"])
     lines.extend(f"{reason}  ·  {count}" for reason,count in res["culls"].items())
     notes.text(0,.98,"\n".join(lines),va="top",fontsize=6.8,linespacing=1.23)
-    bar=fig.colorbar(dots,cax=notes.inset_axes([.01,.075,.78,.044]),orientation="horizontal",
-                     ticks=[-1,-.5,0,.5,1])
-    bar.set_label("0.02–1 Hz P-stack CCC",fontsize=7)
-    bar.ax.tick_params(labelsize=6)
+    if len(colored) and weakest < 1:
+        ticks = np.linspace(weakest, 1., 4)
+        digits = min(8, max(3, int(np.ceil(-np.log10((1.-weakest)/3)))+1))
+        bar = fig.colorbar(dots, cax=notes.inset_axes([.01,.056,.89,.044]),
+                           orientation="horizontal", ticks=ticks)
+        bar.set_ticklabels([f"{v:.{digits}f}".rstrip("0").rstrip(".") for v in ticks])
+        bar.set_label("0.02–1 Hz first-P stack CCC",fontsize=7)
+        bar.ax.tick_params(labelsize=6)
+    elif len(colored):
+        notes.text(.01, .05, "All mapped stations have CCC = 1", fontsize=7)
     # A shared amplitude scale for each station permits a visual timing comparison.
     corrected = shifted_records(band[stations],t0,dt,shifts[stations],seconds)
     predicted = shifted_records(band[stations],t0,dt,np.zeros(len(stations)),seconds)
@@ -761,8 +775,11 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
         ax.set(xlim=(-5,end),ylim=(-1.06,1.06),xlabel="Time after P (s)")
         ax.set_title(title,loc="left",fontsize=8)
         if col==0: ax.set_ylabel("Normalized amplitude")
-    caption=(f"Figure 1. Vertical P seismograms for {ev['place']}. Accepted stations are colored by signed "
-             "first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. "
+    caption=(f"Figure 1. Vertical P seismograms for {ev['place']}. The map colors accepted stations by "
+             "0.02–1 Hz first-P correlation with the stack of the other stations."
+             + (f" {omitted} accepted station{'s' if omitted != 1 else ''} with negative or undefined "
+                "broadband CCC omitted from the map." if omitted else "")
+             + " "
              f"Panels b and c show the same {len(stations)} stations sampled by distance at the imaging band. "
              f"Panels d and e show {len(overlays)} traces sampled across the accepted CCC range and the mean of all "
              f"{len(dist)} peak-normalized traces (black). All four panels span −5 to +{end} s."

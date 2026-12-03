@@ -61,6 +61,8 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 **[Catalog figures and animations](catalog_results/README.md)** covers all 401 earthquakes. Open an event for the station map, captioned figures, original movies and network credits.
 
+**[Review the first P arrivals](validation/mccc-review/README.md)** shows the accepted seismograms from 1,553 arrays, with the ambiguous first arrivals first. Mandalay has a paired European record section. Gorkha and Tohoku have independent-array MUSIC comparisons. [Mandalay before and after](validation/mandalay-selection/README.md) · [MUSIC comparisons](validation/music-arrays/README.md)
+
 **[Next-session handoff](README_prompt.md)** records the current phase, publication counts, running services, files to read and the next scientific check. It updates on the UTC ten-minute marks.
 
 The catalog origins are from the USGS. The reference observations come from the seismic networks listed for each earthquake. EarthScope supplied the archived backprojections used for comparison. Meng, Bao and Feng supplied the MUSICBP tutorial data and saved Palu solution. [Data, software and scientific references](REFERENCES.md) · [USGS ComCat](https://doi.org/10.5066/F7MS3QZH) · [IRIS DMC BackProjection](https://doi.org/10.17611/dp/bp.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5)

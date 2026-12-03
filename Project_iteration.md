@@ -2,6 +2,12 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 3, 2026 UTC · catalog station selection
+
+The investigator identified late scatter among the European records from Mandalay and excessive overlap in its Alaskan record section. Figure 1 samples stations by epicentral distance and by their correlation with the first-P stack. The catalog review shows four first-pass window choices and prints each displayed station's signed correlation. In the revised Mandalay European stack, 1,369 stations passed. The early lower tail improved, while 20% still had a correlation below 0.70 between +20 and +30 s. The strongest beam moved 7.2 km and one second. [Mandalay before and after](validation/mandalay-selection/README.md) · [Review the catalog first arrivals](validation/mccc-review/README.md)
+
+The investigator also identified an inappropriate fixed −1 to 1 station color scale for Tohoku. Its North American array retained 395 stations with first-P correlations of 0.642 and higher. The station map now colors only accepted stations with nonnegative signed broadband correlations, from the weakest mapped station to 1. Earlier selection used the imaging band and occasionally retained a station with a negative broadband coefficient. Its signed coefficient remains in the review table and the figure records its omission from the map.
+
 ## December 3, 2026 UTC · Palu MUSIC first-P alignment
 
 The investigator identified two groups in the shifted P seismograms. We reproduced the original section and varied the low-frequency MCCC window on the same 26 stations. The original window ended before a common positive crest on 14 of 15 distant records and included the crest on all 11 nearer ones. Revising the window from 10.6 to 30 s reduced their median separation from 4.35 to 0.01 s. All 26 revised station delays agree with the authors’ relative delays to within 0.09 s. [Before-and-after record section and station measurements](validation/music-reference/palu-mccc/README.md)

@@ -460,7 +460,7 @@ A first-P flag means at least three stations and 15% of the array differ by more
                 outcome,
                 len(index[n]),
                 sum(r["review"] == "review" for r in index[n]),
-                ",".join(map(str, sorted(sheets.get(n, set())))),
+                ",".join(map(str, sorted(sheets.get(n, set())))) or "none",
             )
         )
     obsolete = {p for p in (out / "figures").glob("*.png")} - {

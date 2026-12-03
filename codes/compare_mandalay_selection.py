@@ -85,7 +85,7 @@ def plot_pair(old, new, out):
             vals.extend(
                 (sta["production_shift_s"], sta["production_CCC"], run["late"][sid])
                 if sta
-                else ("", "", "")
+                else ("nan", "nan", "nan")
             )
         rows.append([sid, *vals])
     write(
