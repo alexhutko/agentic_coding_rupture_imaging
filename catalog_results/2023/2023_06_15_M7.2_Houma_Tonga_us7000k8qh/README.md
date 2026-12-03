@@ -1,0 +1,151 @@
+# M7.2 Houma Tonga · 2023-06-15
+
+Origin 2023-06-15T18:06:28.572000Z at -22.994°, -177.107°, depth 179.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000k8qh) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/README.pdf)
+
+![Stations retained by each array](Houma_Tonga_station_arrays.png)
+
+Station coverage for the M7.2 Houma Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Houma_Tonga_station_arrays.pdf)
+
+Houma Tonga. Figure 5. All arrays for the event of 2023-06-15T18:06:28 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Houma_Tonga_fig5_arrays.pdf)
+
+Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
+
+## Alaska (azimuth 25°)
+
+N stations = 178. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Houma_Tonga_fig1_data_AK_az025.pdf)**
+
+Figure 1. Vertical P seismograms for Houma Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 25°). N stations = 178. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Houma_Tonga_fig2_summary_AK_az025.pdf)**
+
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 25°). N stations = 178. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Houma_Tonga_fig3_velocity_AK_az025.pdf)**
+
+Houma Tonga. Figure 3. Rupture speed estimate for the event of 2023-06-15T18:06:28, array AK_az025. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Alaska (azimuth 25°). N stations = 178. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Houma_Tonga_fig4_arf_AK_az025.pdf)**
+
+Houma Tonga. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.27623 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 25°). N stations = 178. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](Houma_Tonga_fig6_linear_vs_root_AK_az025.pdf)**
+
+Houma Tonga. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 25°). N stations = 178. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Houma_Tonga_anim_AK_az025.mp4)**
+
+Movie. Houma Tonga. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Alaska (azimuth 25°). N stations = 178. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## South America (azimuth 110°)
+
+N stations = 66. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Houma_Tonga_fig1_data_SA_az110.pdf)**
+
+Figure 1. Vertical P seismograms for Houma Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 110°). N stations = 66. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+
+**[Beam power and source locations](Houma_Tonga_fig2_summary_SA_az110.pdf)**
+
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. South America (azimuth 110°). N stations = 66. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Houma_Tonga_fig3_velocity_SA_az110.pdf)**
+
+Houma Tonga. Figure 3. Rupture speed estimate for the event of 2023-06-15T18:06:28, array SA_az110. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. South America (azimuth 110°). N stations = 66. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Houma_Tonga_fig4_arf_SA_az110.pdf)**
+
+Houma Tonga. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.27623 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 110°). N stations = 66. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](Houma_Tonga_fig6_linear_vs_root_SA_az110.pdf)**
+
+Houma Tonga. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. South America (azimuth 110°). N stations = 66. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Houma_Tonga_anim_SA_az110.mp4)**
+
+Movie. Houma Tonga. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. South America (azimuth 110°). N stations = 66. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Australia (azimuth 245°)
+
+N stations = 25. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Houma_Tonga_fig1_data_AU_az245.pdf)**
+
+Figure 1. Vertical P seismograms for Houma Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 245°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Houma_Tonga_fig2_summary_AU_az245.pdf)**
+
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Australia (azimuth 245°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Houma_Tonga_fig3_velocity_AU_az245.pdf)**
+
+Houma Tonga. Figure 3. Rupture speed estimate for the event of 2023-06-15T18:06:28, array AU_az245. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Australia (azimuth 245°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Houma_Tonga_fig4_arf_AU_az245.pdf)**
+
+Houma Tonga. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.27623 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Australia (azimuth 245°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](Houma_Tonga_fig6_linear_vs_root_AU_az245.pdf)**
+
+Houma Tonga. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Australia (azimuth 245°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Houma_Tonga_anim_AU_az245.mp4)**
+
+Movie. Houma Tonga. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Australia (azimuth 245°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Alaska (azimuth 0°)
+
+N stations = 11. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Houma_Tonga_fig1_data_AK_az000.pdf)**
+
+Figure 1. Vertical P seismograms for Houma Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Houma_Tonga_fig2_summary_AK_az000.pdf)**
+
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Houma_Tonga_fig3_velocity_AK_az000.pdf)**
+
+Houma Tonga. Figure 3. Rupture speed estimate for the event of 2023-06-15T18:06:28, array AK_az000. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Alaska (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Houma_Tonga_fig4_arf_AK_az000.pdf)**
+
+Houma Tonga. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.27623 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](Houma_Tonga_fig6_linear_vs_root_AK_az000.pdf)**
+
+Houma Tonga. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+
+**[Animation](Houma_Tonga_anim_AK_az000.mp4)**
+
+Movie. Houma Tonga. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Alaska (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Antarctica and southern South America
+
+N stations = 14. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Houma_Tonga_fig1_data_ANT_az160.pdf)**
+
+Figure 1. Vertical P seismograms for Houma Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Houma_Tonga_fig2_summary_ANT_az160.pdf)**
+
+Figure 2. Houma Tonga. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Houma_Tonga_fig3_velocity_ANT_az160.pdf)**
+
+Houma Tonga. Figure 3. Rupture speed estimate for the event of 2023-06-15T18:06:28, array ANT_az160. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Houma_Tonga_fig4_arf_ANT_az160.pdf)**
+
+Houma Tonga. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.27623 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](Houma_Tonga_fig6_linear_vs_root_ANT_az160.pdf)**
+
+Houma Tonga. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Houma_Tonga_anim_ANT_az160.mp4)**
+
+Movie. Houma Tonga. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
