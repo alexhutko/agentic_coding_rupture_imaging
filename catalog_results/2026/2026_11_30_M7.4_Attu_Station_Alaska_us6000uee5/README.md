@@ -16,7 +16,7 @@ N stations = 587. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Attu_Station_Alaska_fig1_data_EU_az345.pdf)**
 
-Figure 1. Vertical P seismograms for Attu Station Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 345°). N stations = 587. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Attu Station Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 22 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 587 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 345°). N stations = 587. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_EU_az345.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 296. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Attu_Station_Alaska_fig1_data_NA_az060.pdf)**
 
-Figure 1. Vertical P seismograms for Attu Station Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 60°). N stations = 296. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Attu Station Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 296 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 60°). N stations = 296. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_NA_az060.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 35. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Attu_Station_Alaska_fig1_data_AU_az240.pdf)**
 
-Figure 1. Vertical P seismograms for Attu Station Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 240°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Attu Station Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 240°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_AU_az240.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Attu_Station_Alaska_fig1_data_PAC_az155.pdf)**
 
-Figure 1. Vertical P seismograms for Attu Station Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 155°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Attu Station Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 155°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_PAC_az155.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 36. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Attu_Station_Alaska_fig1_data_AS_az295.pdf)**
 
-Figure 1. Vertical P seismograms for Attu Station Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 295°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Attu Station Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 36 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 295°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_AS_az295.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Attu_Station_Alaska_fig1_data_NA_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Attu Station Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 10°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Attu Station Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 10°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_NA_az010.pdf)**
 
@@ -184,7 +184,7 @@ N stations = 25. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Attu_Station_Alaska_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Attu Station Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Attu Station Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Attu_Station_Alaska_fig2_summary_GLOBAL_LF.pdf)**
 

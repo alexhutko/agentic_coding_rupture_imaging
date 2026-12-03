@@ -16,7 +16,7 @@ N stations = 55. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ende_Indonesia_fig1_data_AK_az045.pdf)**
 
-Figure 1. Vertical P seismograms for Ende Indonesia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 45°). N stations = 55. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ende Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 55 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 45°). N stations = 55. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ende_Indonesia_fig2_summary_AK_az045.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 74. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ende_Indonesia_fig1_data_AS_az310.pdf)**
 
-Figure 1. Vertical P seismograms for Ende Indonesia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 310°). N stations = 74. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ende Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 74 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 310°). N stations = 74. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ende_Indonesia_fig2_summary_AS_az310.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 23. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ende_Indonesia_fig1_data_AF_az245.pdf)**
 
-Figure 1. Vertical P seismograms for Ende Indonesia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 245°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ende Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 245°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ende_Indonesia_fig2_summary_AF_az245.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 28. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ende_Indonesia_fig1_data_AU_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Ende Indonesia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 125°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ende Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ende_Indonesia_fig2_summary_AU_az125.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ende_Indonesia_fig1_data_JP_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Ende Indonesia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 0°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ende Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 0°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ende_Indonesia_fig2_summary_JP_az000.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 26. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Ende_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Ende Indonesia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 26. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ende Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 26. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ende_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 
