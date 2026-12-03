@@ -35,7 +35,7 @@ from resource_monitoring.common import (
     write,
 )
 from resource_monitoring.print_docs import print_docs, wrap_lines, TEXT_TITLES
-from resource_monitoring.resources import account, active_reservations, headroom, reading
+from resource_monitoring.resources import account, active_reservations, cpu_allocation_by_nice, headroom, reading
 
 LIVE = ("STATUS.txt", "STATUS_detailed.txt", "README_prompt", "README.md")
 LIVE_PATHS = list(LIVE) + [str(Path(n).with_suffix(".md")) for n in TEXT_TITLES] + ["pdfs/" + str(Path(n).with_suffix(".pdf")) for n in (*LIVE, "USAGE_CAP.txt")]
@@ -295,7 +295,11 @@ def refresh():
     busy = (after[2] - before[2]) / 1e6 / (after[3] - before[3])
     allowed, _ = headroom(before, after, limits)
     reservations = active_reservations()
-    reserved = sum(r["cpus"] for r in reservations)
+    allocation = cpu_allocation_by_nice(reservations)
+    reserved = sum(allocation.values())
+    priority = f"{allocation['nice']:g} nice + {allocation['non-nice']:g} non-nice"
+    if allocation["unknown"]:
+        priority += f" + {allocation['unknown']:g} unknown"
     active = len(reservations)
     with (REPO / "catalog/events.csv").open() as stream:
         catalog = list(csv.DictReader(stream))
@@ -356,7 +360,7 @@ def refresh():
         f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g}",
         f"AI time, estimated     {split}",
         f"Local CPU              {local['cpu_usec'] / 3.6e9:.4f} core-h | now {busy:.1f} busy | peak {local['peak_cpus']:.1f} | cap {limits.get('CPUS', 0):g}",
-        f"CPU allocation         {reserved:g} reserved | {max(0, allowed):.1f} available to project incl. reservations",
+        f"CPU allocation         {reserved:g} reserved ({priority}) | {max(0, allowed):.1f} available incl. reserved",
         f"Local memory peak      {local['peak_memory_bytes'] / 1e9:.2f} GB | cap {limits.get('RAM_GB', 0):g} GB",
         f"Project disk           {disk / 1e9:.2f} GB | cap {limits.get('DISK_GB', 0):g} GB",
         f"AI estimate through    {iso(usage['last'])} | unpriced or missing {usage['unpriced_or_unavailable']}",

@@ -15,7 +15,7 @@ import time
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from resource_monitoring.common import STATE, caps, check_totals, disk_usage, lock, store
+from resource_monitoring.common import STATE, caps, check_totals, disk_usage, lock, nice_catalog_work, store
 
 SLICE = "ruptureimaging.slice"
 GROUP = (
@@ -106,6 +106,30 @@ def active_reservations():
     return reservations
 
 
+def cpu_allocation_by_nice(reservations):
+    """Classify whole scope quotas. A scope with any normal-priority thread is non-nice."""
+    totals = {"nice": 0, "non-nice": 0, "unknown": 0}
+    for job in reservations:
+        priorities = set()
+        try:
+            tids = (GROUP / job["unit"] / "cgroup.threads").read_text().split()
+        except FileNotFoundError:
+            tids = []
+        for tid in tids:
+            try:
+                priorities.add(os.getpriority(os.PRIO_PROCESS, int(tid)))
+            except ProcessLookupError:
+                continue  # A worker can finish during the sample.
+        if not priorities and job.get("launch_nice") is not None:
+            priorities.add(job["launch_nice"])
+        if not priorities:
+            status = "unknown"  # Older reservation between scope creation and exit.
+        else:
+            status = "nice" if min(priorities) > 0 else "non-nice"
+        totals[status] += job["cpus"]
+    return totals
+
+
 def constrain_slice(cpu, ram):
     """Bound all reference process trees together, leaving 22% for other users."""
     if cpu < 0.01 or ram <= 0:
@@ -145,6 +169,8 @@ def periodic_disk_usage():
 
 
 def run(args):
+    if args.cpus > 1:
+        nice_catalog_work()
     if not args.command or args.cpus <= 0 or args.ram_gb <= 0:
         raise ValueError("Supply a command and positive resources")
     usage_file = STATE / "ai-account.json"
@@ -190,7 +216,8 @@ def run(args):
             ],
             umask=0o022,
         )
-        store(active, dict(unit=unit, cpus=args.cpus, reserved_memory=reserve, started=time.time()))
+        store(active, dict(unit=unit, cpus=args.cpus, reserved_memory=reserve, started=time.time(),
+                           launch_nice=os.getpriority(os.PRIO_PROCESS, 0)))
     try:
         next_check = 0
         while child.poll() is None:

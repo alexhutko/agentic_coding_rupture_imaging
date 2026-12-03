@@ -32,6 +32,32 @@ class ReportTests(unittest.TestCase):
             self.assertTrue((repo / pdf).is_file(), pdf)
             self.assertEqual(Path(pdf).stem, Path(md).stem)
 
+    def test_reserved_cpus_count_once_at_the_effective_worker_priority(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from resource_monitoring import resources
+
+        with TemporaryDirectory() as tmp, patch.object(resources, "GROUP", Path(tmp)):
+            jobs = []
+            for scope, cpus, tids, launch in [
+                ("catalog", 5, "1 2", 0), ("mixed", 3, "2 3", 10),
+                ("normal", 1, "4", 0), ("starting", 2, "", 12),
+                ("exiting", 1, "5", None),
+            ]:
+                directory = Path(tmp) / scope
+                directory.mkdir()
+                (directory / "cgroup.threads").write_text(tids)
+                jobs.append(dict(unit=scope, cpus=cpus, launch_nice=launch))
+            def priority(which, tid):
+                if tid == 5:
+                    raise ProcessLookupError
+                return {1: 10, 2: 12, 3: 0, 4: -1}[tid]
+            with patch.object(resources.os, "getpriority", priority):
+                self.assertEqual(resources.cpu_allocation_by_nice(jobs),
+                                 {"nice": 7, "non-nice": 4, "unknown": 1})
+            self.assertEqual(resources.cpu_allocation_by_nice([]),
+                             {"nice": 0, "non-nice": 0, "unknown": 0})
+
     def test_automatic_reports_follow_the_clock_after_a_manual_refresh(self):
         from resource_monitoring.status import scheduled_report_due
 

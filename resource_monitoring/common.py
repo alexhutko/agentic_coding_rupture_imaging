@@ -16,6 +16,13 @@ STATE = (REPO / ".status").resolve()
 PROJECT = STATE.parent
 LIMITS = REPO / "USAGE_CAP.txt"
 
+def nice_catalog_work():
+    """Run batch work at nice +10, preserving any lower priority inherited from the host."""
+    if hasattr(os, "getpriority"):
+        current = os.getpriority(os.PRIO_PROCESS, 0)
+        if current < 10:
+            os.setpriority(os.PRIO_PROCESS, 0, 10)
+
 
 @contextmanager
 def lock(path):
