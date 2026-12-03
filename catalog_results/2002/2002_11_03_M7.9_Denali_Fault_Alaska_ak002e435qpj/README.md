@@ -16,7 +16,7 @@ N stations = 213. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Denali_fig1_data_EU_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Denali, Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 213 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 20°). N stations = 213. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Denali, Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 213 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 20°). N stations = 213. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Denali_fig2_summary_EU_az020.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 105. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Denali_fig1_data_AS_az305.pdf)**
 
-Figure 1. Vertical P seismograms for Denali, Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 105 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 305°). N stations = 105. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Denali, Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 105 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 305°). N stations = 105. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Denali_fig2_summary_AS_az305.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 111. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Denali_fig1_data_NA_az110.pdf)**
 
-Figure 1. Vertical P seismograms for Denali, Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 111 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 110°). N stations = 111. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Denali, Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 111 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 110°). N stations = 111. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Denali_fig2_summary_NA_az110.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Denali_fig1_data_PAC_az160.pdf)**
 
-Figure 1. Vertical P seismograms for Denali, Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 160°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Denali, Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 160°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Denali_fig2_summary_PAC_az160.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Denali_fig1_data_NA_az060.pdf)**
 
-Figure 1. Vertical P seismograms for Denali, Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 60°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Denali, Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 60°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Denali_fig2_summary_NA_az060.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Denali_fig1_data_PAC_az215.pdf)**
 
-Figure 1. Vertical P seismograms for Denali, Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 215°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Denali, Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 215°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Denali_fig2_summary_PAC_az215.pdf)**
 

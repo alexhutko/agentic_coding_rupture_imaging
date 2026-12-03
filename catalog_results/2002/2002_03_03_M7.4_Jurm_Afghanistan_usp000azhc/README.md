@@ -16,7 +16,7 @@ N stations = 150. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_EU_az305.pdf)**
 
-Figure 1. Vertical P seismograms for Jurm Afghanistan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 150 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 305°). N stations = 150. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Jurm Afghanistan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 150 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 305°). N stations = 150. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Jurm_Afghanistan_fig2_summary_EU_az305.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 51. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_JP_az085.pdf)**
 
-Figure 1. Vertical P seismograms for Jurm Afghanistan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 51 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 85°). N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Jurm Afghanistan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 51 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 85°). N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Jurm_Afghanistan_fig2_summary_JP_az085.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 43. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_AF_az225.pdf)**
 
-Figure 1. Vertical P seismograms for Jurm Afghanistan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 225°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Jurm Afghanistan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 225°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Jurm_Afghanistan_fig2_summary_AF_az225.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 21. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_AK_az355.pdf)**
 
-Figure 1. Vertical P seismograms for Jurm Afghanistan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 355°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Jurm Afghanistan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 355°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Jurm_Afghanistan_fig2_summary_AK_az355.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 31. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Jurm Afghanistan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Jurm Afghanistan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Jurm_Afghanistan_fig2_summary_GLOBAL_LF.pdf)**
 
