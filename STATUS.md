@@ -3,7 +3,7 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-03 16:00:00 UTC
+RUPTURE IMAGING   2026-12-03 16:10:00 UTC
 AI dollars, estimated  $284.69 cumulative | cap $1000
 AI time, estimated     max/standard 7.74 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              116.5851 core-h | now 0.0 busy | peak 48.9 | cap 50
