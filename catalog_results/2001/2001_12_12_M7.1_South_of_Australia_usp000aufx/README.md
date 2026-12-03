@@ -16,7 +16,7 @@ N stations = 60. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_Australia_fig1_data_AS_az350.pdf)**
 
-Figure 1. Vertical P seismograms for South of Australia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 60 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 350°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of Australia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 60 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 350°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_Australia_fig2_summary_AS_az350.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 38. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_Australia_fig1_data_ANT_az185.pdf)**
 
-Figure 1. Vertical P seismograms for South of Australia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 38 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 185°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of Australia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 38 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 185°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_Australia_fig2_summary_ANT_az185.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_Australia_fig1_data_PAC_az085.pdf)**
 
-Figure 1. Vertical P seismograms for South of Australia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 85°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of Australia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 85°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_Australia_fig2_summary_PAC_az085.pdf)**
 
