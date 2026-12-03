@@ -379,7 +379,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2024-12-17](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/README.md) | 7.3 | [Port Vila Vanuatu](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/README.md) | 12 | 2 |
 | [2025-01-07](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) | 7.1 | [Southern Tibetan Plateau](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) | 22 | 4 |
 | [2025-02-08](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/README.md) | 7.6 | [George Town Cayman Islands](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/README.md) | 17 | 3 |
-| [2025-03-28](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | [Mandalay, Myanmar](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 32 | 6 |
+| [2025-03-28](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | [Mandalay, Myanmar · Earlier images. Latest outcome — Imaging](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 32 | 6 |
 | [2025-03-30](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/README.md) | 7 | [Pangai Tonga](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/README.md) | 17 | 3 |
 | [2025-05-02](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) | 7.4 | [Drake Passage](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) | 27 | 5 |
 | [2025-07-16](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/README.md) | 7.3 | [Sand Point Alaska](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/README.md) | 17 | 3 |
