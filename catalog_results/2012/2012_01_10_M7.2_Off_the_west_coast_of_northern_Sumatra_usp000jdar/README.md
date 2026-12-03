@@ -16,7 +16,7 @@ N stations = 265. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Off_the_west_coast_of_northern_Sumatra_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 325°). N stations = 265. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 265 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 265. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Off_the_west_coast_of_northern_Sumatra_fig2_summary_EU_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 56. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Off_the_west_coast_of_northern_Sumatra_fig1_data_AF_az265.pdf)**
 
-Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 265°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 56 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 265°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Off_the_west_coast_of_northern_Sumatra_fig2_summary_AF_az265.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Off_the_west_coast_of_northern_Sumatra_fig1_data_AU_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 125°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Off_the_west_coast_of_northern_Sumatra_fig2_summary_AU_az125.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Off_the_west_coast_of_northern_Sumatra_fig1_data_JP_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 30°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 30°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Off_the_west_coast_of_northern_Sumatra_fig2_summary_JP_az030.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 12. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Off_the_west_coast_of_northern_Sumatra_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 12. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Off the west coast of northern Sumatra. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 12. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Off_the_west_coast_of_northern_Sumatra_fig2_summary_GLOBAL_LF.pdf)**
 

@@ -16,7 +16,7 @@ N stations = 388. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Champerico_Guatemala_fig1_data_EU_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Champerico Guatemala. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 40°). N stations = 388. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Champerico Guatemala. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 388 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 40°). N stations = 388. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Champerico_Guatemala_fig2_summary_EU_az040.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 157. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Champerico_Guatemala_fig1_data_AK_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Champerico Guatemala. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 340°). N stations = 157. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Champerico Guatemala. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 157 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 340°). N stations = 157. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Champerico_Guatemala_fig2_summary_AK_az340.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 31. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Champerico_Guatemala_fig1_data_SA_az145.pdf)**
 
-Figure 1. Vertical P seismograms for Champerico Guatemala. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 145°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Champerico Guatemala. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 145°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Champerico_Guatemala_fig2_summary_SA_az145.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Champerico_Guatemala_fig1_data_AK_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Champerico Guatemala. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 0°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Champerico Guatemala. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Champerico_Guatemala_fig2_summary_AK_az000.pdf)**
 

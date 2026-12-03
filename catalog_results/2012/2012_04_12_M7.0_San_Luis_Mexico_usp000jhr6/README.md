@@ -16,7 +16,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Luis_Mexico_fig1_data_SA_az115.pdf)**
 
-Figure 1. Vertical P seismograms for San Luis Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 115°). N stations = 20. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for San Luis Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 115°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Luis_Mexico_fig2_summary_SA_az115.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 53. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Luis_Mexico_fig1_data_AK_az345.pdf)**
 
-Figure 1. Vertical P seismograms for San Luis Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 345°). N stations = 53. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Luis Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 53 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 345°). N stations = 53. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Luis_Mexico_fig2_summary_AK_az345.pdf)**
 
