@@ -16,7 +16,7 @@ N stations = 356. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Atka_Alaska_fig1_data_EU_az355.pdf)**
 
-Figure 1. Vertical P seismograms for Atka Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 355°). N stations = 356. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Atka Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 356 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 355°). N stations = 356. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atka_Alaska_fig2_summary_EU_az355.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 24. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Atka_Alaska_fig1_data_NA_az070.pdf)**
 
-Figure 1. Vertical P seismograms for Atka Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 70°). N stations = 24. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Atka Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 70°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atka_Alaska_fig2_summary_NA_az070.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 107. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Atka_Alaska_fig1_data_AS_az295.pdf)**
 
-Figure 1. Vertical P seismograms for Atka Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 295°). N stations = 107. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Atka Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 107 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 295°). N stations = 107. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atka_Alaska_fig2_summary_AS_az295.pdf)**
 

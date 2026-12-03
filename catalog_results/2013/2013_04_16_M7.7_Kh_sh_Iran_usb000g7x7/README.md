@@ -16,7 +16,7 @@ N stations = 466. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_EU_az315.pdf)**
 
-Figure 1. Vertical P seismograms for Kh sh Iran. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 315°). N stations = 466. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kh sh Iran. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 466 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 315°). N stations = 466. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_EU_az315.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 81. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_AK_az005.pdf)**
 
-Figure 1. Vertical P seismograms for Kh sh Iran. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 5°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kh sh Iran. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 81 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 5°). N stations = 81. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_AK_az005.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 60. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_JP_az095.pdf)**
 
-Figure 1. Vertical P seismograms for Kh sh Iran. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 95°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kh sh Iran. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 60 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 95°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_JP_az095.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 37. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_AF_az210.pdf)**
 
-Figure 1. Vertical P seismograms for Kh sh Iran. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 210°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kh sh Iran. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 37 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 210°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_AF_az210.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_JP_az045.pdf)**
 
-Figure 1. Vertical P seismograms for Kh sh Iran. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 45°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kh sh Iran. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 45°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_JP_az045.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_AU_az140.pdf)**
 
-Figure 1. Vertical P seismograms for Kh sh Iran. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 140°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kh sh Iran. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 140°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_AU_az140.pdf)**
 
@@ -184,7 +184,7 @@ N stations = 15. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Kh sh Iran. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 15. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kh sh Iran. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 15. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kh_sh_Iran_fig2_summary_GLOBAL_LF.pdf)**
 

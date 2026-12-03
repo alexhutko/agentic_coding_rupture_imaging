@@ -16,7 +16,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Falkland_Islands_region_fig1_data_SA_az350.pdf)**
 
-Figure 1. Vertical P seismograms for Falkland Islands region. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 350°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Falkland Islands region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 350°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Falkland_Islands_region_fig2_summary_SA_az350.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Falkland_Islands_region_fig1_data_AF_az055.pdf)**
 
-Figure 1. Vertical P seismograms for Falkland Islands region. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 55°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Falkland Islands region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 55°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Falkland_Islands_region_fig2_summary_AF_az055.pdf)**
 

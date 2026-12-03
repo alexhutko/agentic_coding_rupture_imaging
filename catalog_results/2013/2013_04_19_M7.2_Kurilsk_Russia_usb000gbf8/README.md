@@ -16,7 +16,7 @@ N stations = 344. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_EU_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Kurilsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 340°). N stations = 344. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kurilsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 344 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 340°). N stations = 344. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kurilsk_Russia_fig2_summary_EU_az340.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 220. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_NA_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Kurilsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 40°). N stations = 220. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Kurilsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 22 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 220 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 220. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kurilsk_Russia_fig2_summary_NA_az040.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 70. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_AS_az275.pdf)**
 
-Figure 1. Vertical P seismograms for Kurilsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 275°). N stations = 70. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kurilsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 70 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 275°). N stations = 70. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kurilsk_Russia_fig2_summary_AS_az275.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_AU_az190.pdf)**
 
-Figure 1. Vertical P seismograms for Kurilsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 190°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kurilsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 190°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kurilsk_Russia_fig2_summary_AU_az190.pdf)**
 

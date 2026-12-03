@@ -16,7 +16,7 @@ N stations = 383. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_EU_az025.pdf)**
 
-Figure 1. Vertical P seismograms for Edna Bay Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 25°). N stations = 383. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Edna Bay Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 383 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 25°). N stations = 383. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Edna_Bay_Alaska_fig2_summary_EU_az025.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 82. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_AS_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Edna Bay Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 325°). N stations = 82. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Edna Bay Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 82 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 82. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Edna_Bay_Alaska_fig2_summary_AS_az325.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 32. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_NA_az095.pdf)**
 
-Figure 1. Vertical P seismograms for Edna Bay Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 95°). N stations = 32. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Edna Bay Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 32 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 95°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Edna_Bay_Alaska_fig2_summary_NA_az095.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 12. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Edna Bay Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 12. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Edna Bay Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 12. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Edna_Bay_Alaska_fig2_summary_GLOBAL_LF.pdf)**
 
