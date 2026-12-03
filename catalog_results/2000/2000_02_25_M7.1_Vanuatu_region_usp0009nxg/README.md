@@ -16,7 +16,7 @@ N stations = 30. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Vanuatu_region_fig1_data_NA_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Vanuatu region. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 30°). N stations = 30. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Vanuatu region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 30°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Vanuatu_region_fig2_summary_NA_az030.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Vanuatu_region_fig1_data_JP_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Vanuatu region. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 325°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Vanuatu region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 325°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Vanuatu_region_fig2_summary_JP_az325.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 29. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Vanuatu_region_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Vanuatu region. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Vanuatu region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Vanuatu_region_fig2_summary_GLOBAL_LF.pdf)**
 

@@ -16,7 +16,7 @@ N stations = 139. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hihifo_Tonga_fig1_data_NA_az045.pdf)**
 
-Figure 1. Vertical P seismograms for Hihifo Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 45°). N stations = 139. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Hihifo Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 139 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 45°). N stations = 139. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hihifo_Tonga_fig2_summary_NA_az045.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 31. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hihifo_Tonga_fig1_data_JP_az300.pdf)**
 
-Figure 1. Vertical P seismograms for Hihifo Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 300°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hihifo Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 300°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hihifo_Tonga_fig2_summary_JP_az300.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 32. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hihifo_Tonga_fig1_data_SA_az110.pdf)**
 
-Figure 1. Vertical P seismograms for Hihifo Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 110°). N stations = 32. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Hihifo Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 32 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 110°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hihifo_Tonga_fig2_summary_SA_az110.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 33. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Hihifo_Tonga_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Hihifo Tonga. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hihifo Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 33 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hihifo_Tonga_fig2_summary_GLOBAL_LF.pdf)**
 
