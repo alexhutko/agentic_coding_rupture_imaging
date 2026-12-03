@@ -3,14 +3,14 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-02 23:50:00 UTC
-AI dollars, estimated  $218.62 cumulative | cap $1000
-AI time, estimated     max/standard 6.11 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              88.3685 core-h | now 1.3 busy | peak 47.3 | cap 50
-CPU allocation         6 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 00:06:11 UTC
+AI dollars, estimated  $226.25 cumulative | cap $1000
+AI time, estimated     max/standard 6.38 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              88.4656 core-h | now 0.0 busy | peak 47.3 | cap 50
+CPU allocation         6 reserved | 43.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.03 GB | cap 500 GB
-AI estimate through    2026-12-02 23:49:15 UTC | unpriced or missing 0
+Project disk           240.13 GB | cap 500 GB
+AI estimate through    2026-12-03 00:06:11 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -31,14 +31,16 @@ Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Catalog execution continues. The Wenchuan Europe and Maule GSN instrument-response
-                       comparisons are in progress.
-The validation turn was verified at max. The comparison starts with 70 Wenchuan stations
-    and
-                       all 13 previously accepted Maule GSN stations.
-Next milestone         Measure peak location, time, power and preprocessing cost on the
-    same
-                       archived seismograms, with and without response removal.
+Backprojection catalog execution continues. New event runs keep peak histories and
+    selected
+                       maps. Full grid-by-time beam power stays in memory.
+Wenchuan Europe and Maule GSN response tests are complete. The catalog retains
+    correction to
+                       velocity. Four Maule North American figures took 4.6 s using
+    compact
+                       inputs, previously 43.2 s.
+Next milestone         Image newly acquired events under the shared host caps and record
+                       elapsed time and output sizes in their ordinary receipts.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.

@@ -5,14 +5,14 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-02 23:50:00 UTC
-AI dollars, estimated  $218.62 cumulative | cap $1000
-AI time, estimated     max/standard 6.11 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              88.3685 core-h | now 1.3 busy | peak 47.3 | cap 50
-CPU allocation         6 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 00:06:11 UTC
+AI dollars, estimated  $226.25 cumulative | cap $1000
+AI time, estimated     max/standard 6.38 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              88.4656 core-h | now 0.0 busy | peak 47.3 | cap 50
+CPU allocation         6 reserved | 43.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.03 GB | cap 500 GB
-AI estimate through    2026-12-02 23:49:15 UTC | unpriced or missing 0
+Project disk           240.13 GB | cap 500 GB
+AI estimate through    2026-12-03 00:06:11 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -33,28 +33,30 @@ Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Catalog execution continues. The Wenchuan Europe and Maule GSN instrument-response
-                       comparisons are in progress.
-The validation turn was verified at max. The comparison starts with 70 Wenchuan stations
-    and
-                       all 13 previously accepted Maule GSN stations.
-Next milestone         Measure peak location, time, power and preprocessing cost on the
-    same
-                       archived seismograms, with and without response removal.
+Backprojection catalog execution continues. New event runs keep peak histories and
+    selected
+                       maps. Full grid-by-time beam power stays in memory.
+Wenchuan Europe and Maule GSN response tests are complete. The catalog retains
+    correction to
+                       velocity. Four Maule North American figures took 4.6 s using
+    compact
+                       inputs, previously 43.2 s.
+Next milestone         Image newly acquired events under the shared host caps and record
+                       elapsed time and output sizes in their ordinary receipts.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-02 23:50:00 UTC
-AI dollars, estimated  $218.62 cumulative | cap $1000
-AI time, estimated     max/standard 6.11 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              88.3685 core-h | now 1.3 busy | peak 47.3 | cap 50
-CPU allocation         6 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 00:06:11 UTC
+AI dollars, estimated  $226.25 cumulative | cap $1000
+AI time, estimated     max/standard 6.38 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              88.4656 core-h | now 0.0 busy | peak 47.3 | cap 50
+CPU allocation         6 reserved | 43.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.03 GB | cap 500 GB
-AI estimate through    2026-12-02 23:49:15 UTC | unpriced or missing 0
+Project disk           240.13 GB | cap 500 GB
+AI estimate through    2026-12-03 00:06:11 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -75,17 +77,28 @@ Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Catalog execution continues. The Wenchuan Europe and Maule GSN instrument-response
-                       comparisons are in progress.
-The validation turn was verified at max. The comparison starts with 70 Wenchuan stations
-    and
-                       all 13 previously accepted Maule GSN stations.
-Next milestone         Measure peak location, time, power and preprocessing cost on the
-    same
-                       archived seismograms, with and without response removal.
+Backprojection catalog execution continues. New event runs keep peak histories and
+    selected
+                       maps. Full grid-by-time beam power stays in memory.
+Wenchuan Europe and Maule GSN response tests are complete. The catalog retains
+    correction to
+                       velocity. Four Maule North American figures took 4.6 s using
+    compact
+                       inputs, previously 43.2 s.
+Next milestone         Image newly acquired events under the shared host caps and record
+                       elapsed time and output sizes in their ordinary receipts.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+At Wenchuan, repeating alignment and station selection on filtered counts shifted the
+two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
+passed the first-P checks and a different source lobe became strongest. See
+validation/instrument-response.
+
+The event now saves native peak tables, integrated maps, selected snapshots,
+seismograms and movies. Maule’s earlier six array archives and combined grid occupied
+7.76 GB. See validation/timing/compact-output.md.
 
 Wenchuan was imaged with 100 and 25 stations in Europe and Alaska, varying each
 temporal taper and both together. Four cutoffs and untrimmed controls gave 52 full-
@@ -120,14 +133,14 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-02 23:50:00 UTC
-AI dollars, estimated  $218.62 cumulative | cap $1000
-AI time, estimated     max/standard 6.11 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              88.3685 core-h | now 1.3 busy | peak 47.3 | cap 50
-CPU allocation         6 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 00:06:11 UTC
+AI dollars, estimated  $226.25 cumulative | cap $1000
+AI time, estimated     max/standard 6.38 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              88.4656 core-h | now 0.0 busy | peak 47.3 | cap 50
+CPU allocation         6 reserved | 43.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.03 GB | cap 500 GB
-AI estimate through    2026-12-02 23:49:15 UTC | unpriced or missing 0
+Project disk           240.13 GB | cap 500 GB
+AI estimate through    2026-12-03 00:06:11 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -148,17 +161,28 @@ Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Catalog execution continues. The Wenchuan Europe and Maule GSN instrument-response
-                       comparisons are in progress.
-The validation turn was verified at max. The comparison starts with 70 Wenchuan stations
-    and
-                       all 13 previously accepted Maule GSN stations.
-Next milestone         Measure peak location, time, power and preprocessing cost on the
-    same
-                       archived seismograms, with and without response removal.
+Backprojection catalog execution continues. New event runs keep peak histories and
+    selected
+                       maps. Full grid-by-time beam power stays in memory.
+Wenchuan Europe and Maule GSN response tests are complete. The catalog retains
+    correction to
+                       velocity. Four Maule North American figures took 4.6 s using
+    compact
+                       inputs, previously 43.2 s.
+Next milestone         Image newly acquired events under the shared host caps and record
+                       elapsed time and output sizes in their ordinary receipts.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+At Wenchuan, repeating alignment and station selection on filtered counts shifted the
+two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
+passed the first-P checks and a different source lobe became strongest. See
+validation/instrument-response.
+
+The event now saves native peak tables, integrated maps, selected snapshots,
+seismograms and movies. Maule’s earlier six array archives and combined grid occupied
+7.76 GB. See validation/timing/compact-output.md.
 
 Wenchuan was imaged with 100 and 25 stations in Europe and Alaska, varying each
 temporal taper and both together. Four cutoffs and untrimmed controls gave 52 full-
@@ -190,6 +214,16 @@ has a six-column peak file, with station lists where EarthScope published them.
 
 The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
 observed local maxima, with the same times for the point-source tests.
+
+Wenchuan counts retained 66 of 70 stations. On the fixed 70-station set, the 7 and 57
+s peaks moved 1.12 and 2.48 km and peak power fell about 29%. Maule retained 13
+stations on corrected velocity and 11 on counts with 10 in common. Holding those 10
+fixed reduced same-second location changes to 2.47 and 1.58 km.
+
+New catalog runs accumulate eligible regional images in memory and make each movie
+before releasing the full array. A short Wenchuan run and independent redraw matched
+all 6 peak tables, 12 PNGs and the 38 decoded frames of each of two MP4s. The
+separately reconstructed four regional-sum fields also yielded exact peak histories.
 
 For the 0.26 s beam, the full regional Hann windows use 21 and 39 samples. The 10%
 cutoff keeps 17 and 31, and all 31 second-root pulses retain their grid point and
@@ -234,14 +268,14 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-02 23:50:00 UTC
-AI dollars, estimated  $218.62 cumulative | cap $1000
-AI time, estimated     max/standard 6.11 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              88.3685 core-h | now 1.3 busy | peak 47.3 | cap 50
-CPU allocation         6 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 00:06:11 UTC
+AI dollars, estimated  $226.25 cumulative | cap $1000
+AI time, estimated     max/standard 6.38 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              88.4656 core-h | now 0.0 busy | peak 47.3 | cap 50
+CPU allocation         6 reserved | 43.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.03 GB | cap 500 GB
-AI estimate through    2026-12-02 23:49:15 UTC | unpriced or missing 0
+Project disk           240.13 GB | cap 500 GB
+AI estimate through    2026-12-03 00:06:11 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -262,17 +296,28 @@ Other event outcomes   0 imaging | 0 insufficient data | 0 execution errors
 Current constraint     Ready events share available CPU and RAM. Other events await
                        federated input.
 Questions for operator  None pending | Current_sticking_points.md
-Catalog execution continues. The Wenchuan Europe and Maule GSN instrument-response
-                       comparisons are in progress.
-The validation turn was verified at max. The comparison starts with 70 Wenchuan stations
-    and
-                       all 13 previously accepted Maule GSN stations.
-Next milestone         Measure peak location, time, power and preprocessing cost on the
-    same
-                       archived seismograms, with and without response removal.
+Backprojection catalog execution continues. New event runs keep peak histories and
+    selected
+                       maps. Full grid-by-time beam power stays in memory.
+Wenchuan Europe and Maule GSN response tests are complete. The catalog retains
+    correction to
+                       velocity. Four Maule North American figures took 4.6 s using
+    compact
+                       inputs, previously 43.2 s.
+Next milestone         Image newly acquired events under the shared host caps and record
+                       elapsed time and output sizes in their ordinary receipts.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+At Wenchuan, repeating alignment and station selection on filtered counts shifted the
+two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
+passed the first-P checks and a different source lobe became strongest. See
+validation/instrument-response.
+
+The event now saves native peak tables, integrated maps, selected snapshots,
+seismograms and movies. Maule’s earlier six array archives and combined grid occupied
+7.76 GB. See validation/timing/compact-output.md.
 
 Wenchuan was imaged with 100 and 25 stations in Europe and Alaska, varying each
 temporal taper and both together. Four cutoffs and untrimmed controls gave 52 full-
@@ -304,6 +349,16 @@ has a six-column peak file, with station lists where EarthScope published them.
 
 The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
 observed local maxima, with the same times for the point-source tests.
+
+Wenchuan counts retained 66 of 70 stations. On the fixed 70-station set, the 7 and 57
+s peaks moved 1.12 and 2.48 km and peak power fell about 29%. Maule retained 13
+stations on corrected velocity and 11 on counts with 10 in common. Holding those 10
+fixed reduced same-second location changes to 2.47 and 1.58 km.
+
+New catalog runs accumulate eligible regional images in memory and make each movie
+before releasing the full array. A short Wenchuan run and independent redraw matched
+all 6 peak tables, 12 PNGs and the 38 decoded frames of each of two MP4s. The
+separately reconstructed four regional-sum fields also yielded exact peak histories.
 
 For the 0.26 s beam, the full regional Hann windows use 21 and 39 samples. The 10%
 cutoff keeps 17 and 31, and all 31 second-root pulses retain their grid point and
@@ -345,6 +400,19 @@ separate counts.
 The one- and four-CPU runs using the same cached travel times have identical observed
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
+
+The effective effort for the 23:35 UTC validation turn was max. Both response branches
+used identical cached verticals. Source locations were first measured with fixed
+stations, signs and P shifts, then with independent station selection. Both used the 2
+km production map with a 0.5 km refinement. The 129 s Maule GSN velocity pulse had no
+distinct counts peak in its 126–130 s window.
+
+Four published North American figures took 43.20 s with the old Maule file and 4.61 s
+with the compact maps. Three PNGs matched exactly. The fourth differed by one RGB
+level in five channels. Caching the movie background gave no material gain in a
+20-frame test. The earlier estimate of 336 s for the seven full-grid writes came from
+Maule’s file times. Whole-event savings on new output are projections until measured
+on a comparable earthquake.
 
 The 19:49 UTC turn was verified at max. Fixed 100- and 25-station subsets supplied the
 complete Wenchuan regional grid. Six paired CPU timing repeats per subset and trial
