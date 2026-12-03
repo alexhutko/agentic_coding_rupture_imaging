@@ -3,14 +3,14 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-03 16:52:21 UTC
-AI dollars, estimated  $297.12 cumulative | cap $1000
-AI time, estimated     max/standard 8.14 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              118.5258 core-h | now 1.0 busy | peak 48.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 39.1 available incl. reserved
+RUPTURE IMAGING   2026-12-03 17:00:00 UTC
+AI dollars, estimated  $300.95 cumulative | cap $1000
+AI time, estimated     max/standard 8.27 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              118.6713 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 39.8 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           230.19 GB | cap 500 GB
-AI estimate through    2026-12-03 16:52:21 UTC | unpriced or missing 0
+AI estimate through    2026-12-03 16:59:56 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
