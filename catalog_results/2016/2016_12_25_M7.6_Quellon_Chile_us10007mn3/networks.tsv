@@ -1,0 +1,13 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+5M	1	FOSA	10.14470/0Z7560909466	https://www.fdsn.org/networks/detail/5M_2015/
+BK	6	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+BL	2	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+BR	20	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
+ES	5	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GL	1	Guadeloupe Seismic and Volcano Observatory Network	10.18715/guadeloupe.gl	https://www.fdsn.org/networks/detail/GL/
+MQ	1	Martinique Seismic and Volcano Observatory Network	10.18715/martinique.mq	https://www.fdsn.org/networks/detail/MQ/
+NA	3	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
+WI	12	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
+XC	4	Pantanal, Chaco and Paraná (PCPB) structural studies network	10.7914/8scf-yd39	https://www.fdsn.org/networks/detail/XC_2016/
+Z9	12	Sources of unrest at MOmotombo and MAsaya Volcanoes in NICaragua – MOMANIC Project	10.12686/SED/NETWORKS/Z9	https://www.fdsn.org/networks/detail/Z9_2016/

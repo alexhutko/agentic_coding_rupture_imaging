@@ -1,0 +1,11 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1A	23	Sri Lanka temporary broadband network	10.14470/6N7561723039	https://www.fdsn.org/networks/detail/1A_2016/
+8H	23	East Pamir	10.14470/3U7560589977	https://www.fdsn.org/networks/detail/8H_2015/
+9H	7	Sarez Pamir aftershock seismic network	10.14470/4U7561589984	https://www.fdsn.org/networks/detail/9H_2016/
+BK	2	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CI	8	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+CK	1	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+KC	1	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
+XN	1	Gorkha Earthquake 2015	10.14470/KA7560056170	https://www.fdsn.org/networks/detail/XN_2015/
