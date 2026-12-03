@@ -16,7 +16,7 @@ N stations = 570. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Komandorskiye_Ostrova_Russia_region_fig1_data_EU_az345.pdf)**
 
-Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 570 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 345°). N stations = 570. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 2 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 570 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 345°). N stations = 570. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Komandorskiye_Ostrova_Russia_region_fig2_summary_EU_az345.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 206. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Komandorskiye_Ostrova_Russia_region_fig1_data_NA_az060.pdf)**
 
-Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 206 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 60°). N stations = 206. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 206 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 60°). N stations = 206. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Komandorskiye_Ostrova_Russia_region_fig2_summary_NA_az060.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 32. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Komandorskiye_Ostrova_Russia_region_fig1_data_AS_az260.pdf)**
 
-Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 32 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 260°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 32 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 260°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Komandorskiye_Ostrova_Russia_region_fig2_summary_AS_az260.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Komandorskiye_Ostrova_Russia_region_fig1_data_AU_az200.pdf)**
 
-Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 200°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 200°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Komandorskiye_Ostrova_Russia_region_fig2_summary_AU_az200.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Komandorskiye_Ostrova_Russia_region_fig1_data_PAC_az145.pdf)**
 
-Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 145°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 145°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Komandorskiye_Ostrova_Russia_region_fig2_summary_PAC_az145.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Komandorskiye_Ostrova_Russia_region_fig1_data_NA_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 10°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Komandorskiye Ostrova Russia region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 10°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Komandorskiye_Ostrova_Russia_region_fig2_summary_NA_az010.pdf)**
 
