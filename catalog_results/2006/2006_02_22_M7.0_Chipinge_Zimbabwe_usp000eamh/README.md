@@ -16,7 +16,7 @@ N stations = 375. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_EU_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Chipinge Zimbabwe. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 375 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 340°). N stations = 375. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chipinge Zimbabwe. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 2 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 375 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 340°). N stations = 375. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chipinge_Zimbabwe_fig2_summary_EU_az340.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 69. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_AS_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Chipinge Zimbabwe. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 69 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 30°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chipinge Zimbabwe. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 69 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 30°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chipinge_Zimbabwe_fig2_summary_AS_az030.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 25. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_SA_az230.pdf)**
 
-Figure 1. Vertical P seismograms for Chipinge Zimbabwe. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 230°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chipinge Zimbabwe. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 230°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chipinge_Zimbabwe_fig2_summary_SA_az230.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_AU_az100.pdf)**
 
-Figure 1. Vertical P seismograms for Chipinge Zimbabwe. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 100°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chipinge Zimbabwe. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 100°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chipinge_Zimbabwe_fig2_summary_AU_az100.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_ANT_az155.pdf)**
 
-Figure 1. Vertical P seismograms for Chipinge Zimbabwe. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 155°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chipinge Zimbabwe. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 155°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chipinge_Zimbabwe_fig2_summary_ANT_az155.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_AF_az290.pdf)**
 
-Figure 1. Vertical P seismograms for Chipinge Zimbabwe. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 290°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chipinge Zimbabwe. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 290°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chipinge_Zimbabwe_fig2_summary_AF_az290.pdf)**
 

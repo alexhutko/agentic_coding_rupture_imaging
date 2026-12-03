@@ -16,7 +16,7 @@ N stations = 45. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Scotia_Sea_fig1_data_AF_az060.pdf)**
 
-Figure 1. Vertical P seismograms for Scotia Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 60°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Scotia Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 60°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Scotia_Sea_fig2_summary_AF_az060.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Scotia_Sea_fig1_data_AU_az180.pdf)**
 
-Figure 1. Vertical P seismograms for Scotia Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 180°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Scotia Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 180°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Scotia_Sea_fig2_summary_AU_az180.pdf)**
 

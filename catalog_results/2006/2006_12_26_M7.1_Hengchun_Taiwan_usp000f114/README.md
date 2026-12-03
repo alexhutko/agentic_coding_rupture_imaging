@@ -16,7 +16,7 @@ N stations = 472. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Hengchun Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 472 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 472. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hengchun Taiwan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 2 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 472 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 472. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hengchun_Taiwan_fig2_summary_EU_az320.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 58. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_AK_az050.pdf)**
 
-Figure 1. Vertical P seismograms for Hengchun Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 58 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 50°). N stations = 58. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hengchun Taiwan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 58 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 50°). N stations = 58. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hengchun_Taiwan_fig2_summary_AK_az050.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 23. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_AU_az160.pdf)**
 
-Figure 1. Vertical P seismograms for Hengchun Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 160°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hengchun Taiwan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 160°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hengchun_Taiwan_fig2_summary_AU_az160.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_AK_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Hengchun Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hengchun Taiwan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hengchun_Taiwan_fig2_summary_AK_az000.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_AF_az255.pdf)**
 
-Figure 1. Vertical P seismograms for Hengchun Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 255°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hengchun Taiwan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 255°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hengchun_Taiwan_fig2_summary_AF_az255.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 40. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Hengchun Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 40 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 40. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hengchun Taiwan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 40 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 40. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hengchun_Taiwan_fig2_summary_GLOBAL_LF.pdf)**
 
