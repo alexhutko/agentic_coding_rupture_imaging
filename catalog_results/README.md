@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**362 of 401 earthquakes have published images**, with 7,932 figures and 1,447 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**364 of 401 earthquakes have published images**, with 7,981 figures and 1,456 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -158,35 +158,35 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2010-04-04](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) | 7.2 | [Sierra El Mayor B C Mexico](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) | 27 | 5 |
 | [2010-04-06](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 7.8 | [Sinabang Indonesia](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 27 | 5 |
 | [2010-05-09](2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) | 7.2 | [Meulaboh Indonesia](2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) | 22 | 4 |
-| [2010-05-27](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hd84) | 7.2 | Sola Vanuatu · Acquisition failed | — | — |
-| [2010-06-12](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hdwb) | 7.5 | Nicobar Islands India region · Acquisition failed | — | — |
-| [2010-06-16](https://earthquake.usgs.gov/earthquakes/eventpage/usp000he3f) | 7 | Biak Indonesia · Acquisition failed | — | — |
-| [2010-07-18](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hfku) | 7.3 | New Britain region Papua New Guinea · Provider-limited acquisition | — | — |
-| [2010-07-23](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hgmd) | 7.3 | Gadung Philippines · Acquisition failed | — | — |
+| [2010-05-27](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hd84) | 7.2 | Sola Vanuatu · EarthScope waveform control returned HTTP 503 | — | — |
+| [2010-06-12](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hdwb) | 7.5 | Nicobar Islands India region · EarthScope waveform control timed out | — | — |
+| [2010-06-16](https://earthquake.usgs.gov/earthquakes/eventpage/usp000he3f) | 7 | Biak Indonesia · EarthScope waveform control returned HTTP 503 | — | — |
+| [2010-07-18](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hfku) | 7.3 | New Britain region Papua New Guinea · Too few usable stations for an array | — | — |
+| [2010-07-23](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hgmd) | 7.3 | Gadung Philippines · EarthScope waveform control returned HTTP 503 | — | — |
 | [2010-07-23](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md) | 7.6 | [Bantogon Philippines](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md) | 6 | 1 |
-| [2010-07-23](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hgmq) | 7.5 | Panubigan Philippines · Acquisition failed | — | — |
-| [2010-08-04](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hhhx) | 7 | Kimbe Papua New Guinea · Acquisition failed | — | — |
+| [2010-07-23](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hgmq) | 7.5 | Panubigan Philippines · EarthScope waveform control timed out | — | — |
+| [2010-08-04](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hhhx) | 7 | Kimbe Papua New Guinea · EarthScope waveform control timed out | — | — |
 | [2010-08-10](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/README.md) | 7.3 | [Port Vila Vanuatu](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/README.md) | 6 | 1 |
-| [2010-08-12](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hj05) | 7.1 | Ecuador · Acquisition failed | — | — |
-| [2010-09-03](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hk46) | 7 | Methven New Zealand · Acquisition failed | — | — |
-| [2010-09-29](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hmbq) | 7 | Near the south coast of Papua Indonesia · Acquisition failed | — | — |
-| [2010-10-25](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hnj4) | 7.8 | Sungai Penuh Indonesia · Acquisition failed | — | — |
-| [2010-12-21](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hr97) | 7.4 | Bonin Islands Japan region · Acquisition failed | — | — |
+| [2010-08-12](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hj05) | 7.1 | Ecuador · EarthScope waveform control returned HTTP 503 | — | — |
+| [2010-09-03](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hk46) | 7 | Methven New Zealand · EarthScope waveform control returned HTTP 503 | — | — |
+| [2010-09-29](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hmbq) | 7 | Near the south coast of Papua Indonesia · EarthScope waveform control returned HTTP 503 | — | — |
+| [2010-10-25](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hnj4) | 7.8 | Sungai Penuh Indonesia · EarthScope waveform control returned HTTP 503 | — | — |
+| [2010-12-21](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hr97) | 7.4 | Bonin Islands Japan region · EarthScope waveform control returned HTTP 503 | — | — |
 | [2010-12-25](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/README.md) | 7.3 | [Isangel Vanuatu](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/README.md) | 6 | 1 |
-| [2011-01-01](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hsdc) | 7 | El Hoyo Argentina · Acquisition failed | — | — |
-| [2011-01-02](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hsfq) | 7.2 | Carahue Chile · Acquisition failed | — | — |
-| [2011-01-13](https://earthquake.usgs.gov/earthquakes/eventpage/usp000ht15) | 7 | Tadine New Caledonia · Acquisition failed | — | — |
-| [2011-01-18](https://earthquake.usgs.gov/earthquakes/eventpage/usp000htb4) | 7.2 | Dalbandin Pakistan · Acquisition failed | — | — |
+| [2011-01-01](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hsdc) | 7 | El Hoyo Argentina · 60 s without data during the waveform control | — | — |
+| [2011-01-02](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hsfq) | 7.2 | Carahue Chile · 60 s without data during the waveform control | — | — |
+| [2011-01-13](https://earthquake.usgs.gov/earthquakes/eventpage/usp000ht15) | 7 | Tadine New Caledonia · 60 s without data during the waveform control | — | — |
+| [2011-01-18](https://earthquake.usgs.gov/earthquakes/eventpage/usp000htb4) | 7.2 | Dalbandin Pakistan · 60 s without data during the waveform control | — | — |
 | [2011-03-09](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/README.md) | 7.3 | [Funato Japan](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/README.md) | 6 | 1 |
 | [2011-03-11](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | [Tohoku](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 37 | 7 |
-| [2011-03-11](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hvpa) | 7.9 | Arai Japan · Provider-limited acquisition | — | — |
+| [2011-03-11](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hvpa) | 7.9 | Arai Japan · Too few usable stations for an array | — | — |
 | [2011-03-11](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/README.md) | 7.7 | [Kamaishi Japan](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/README.md) | 6 | 1 |
 | [2011-04-07](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/README.md) | 7.1 | [Ishinomaki Japan](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/README.md) | 12 | 2 |
 | [2011-06-24](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/README.md) | 7.3 | [Fox Islands Aleutian Islands Alaska](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/README.md) | 12 | 2 |
-| [2011-07-06](https://earthquake.usgs.gov/earthquakes/eventpage/usp000j48h) | 7.6 | Kermadec Islands region · Provider-limited acquisition | — | — |
+| [2011-07-06](https://earthquake.usgs.gov/earthquakes/eventpage/usp000j48h) | 7.6 | Kermadec Islands region · Too few usable stations for an array | — | — |
 | [2011-07-10](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/README.md) | 7 | [Ishinomaki Japan](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/README.md) | 12 | 2 |
-| [2011-08-20](https://earthquake.usgs.gov/earthquakes/eventpage/usp000j6r4) | 7.2 | Port Vila Vanuatu · Provider-limited acquisition | — | — |
-| [2011-08-20](https://earthquake.usgs.gov/earthquakes/eventpage/usp000j6rj) | 7.1 | Port Vila Vanuatu · Provider-limited acquisition | — | — |
+| [2011-08-20](https://earthquake.usgs.gov/earthquakes/eventpage/usp000j6r4) | 7.2 | Port Vila Vanuatu · Too few usable stations for an array | — | — |
+| [2011-08-20](https://earthquake.usgs.gov/earthquakes/eventpage/usp000j6rj) | 7.1 | Port Vila Vanuatu · Too few usable stations for an array | — | — |
 | [2011-08-24](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/README.md) | 7 | [Contamana Peru](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/README.md) | 12 | 2 |
 | [2011-09-03](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/README.md) | 7 | [Isangel Vanuatu](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/README.md) | 6 | 1 |
 | [2011-09-15](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/README.md) | 7.3 | [Fiji region](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/README.md) | 12 | 2 |
@@ -210,19 +210,19 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2012-12-07](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/README.md) | 7.3 | [Funato Japan](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/README.md) | 22 | 4 |
 | [2012-12-10](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/README.md) | 7.1 | [Banda Sea](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/README.md) | 32 | 6 |
 | [2013-01-05](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) | 7.5 | [Edna Bay Alaska](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) | 22 | 4 |
-| [2013-02-06](https://earthquake.usgs.gov/earthquakes/eventpage/usc000f1s0) | 8 | Santa Cruz Islands · Acquisition failed | — | — |
+| [2013-02-06](https://earthquake.usgs.gov/earthquakes/eventpage/usc000f1s0) | 8 | Santa Cruz Islands · 60 s without data during routing | — | — |
 | [2013-02-06](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/README.md) | 7.1 | [Lata Solomon Islands](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/README.md) | 17 | 3 |
-| [2013-02-06](https://earthquake.usgs.gov/earthquakes/eventpage/usc000f1ts) | 7 | Lata Solomon Islands · Provider-limited acquisition | — | — |
+| [2013-02-06](https://earthquake.usgs.gov/earthquakes/eventpage/usc000f1ts) | 7 | Lata Solomon Islands · Too few usable stations for an array | — | — |
 | [2013-02-08](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/README.md) | 7.1 | [Lata Solomon Islands](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/README.md) | 17 | 3 |
 | [2013-04-06](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/README.md) | 7 | [Abepura Indonesia](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/README.md) | 27 | 5 |
 | [2013-04-16](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) | 7.7 | [Kh sh Iran](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) | 37 | 7 |
 | [2013-04-19](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 7.2 | [Kurilsk Russia](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 22 | 4 |
 | [2013-05-23](2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | 7.4 | [Vaini Tonga](2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | 12 | 2 |
-| [2013-05-24](https://earthquake.usgs.gov/earthquakes/eventpage/usb000h4jh) | 8.3 | Sea of Okhotsk · Imaging | — | — |
+| [2013-05-24](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) | 8.3 | [Sea of Okhotsk](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) | 22 | 4 |
 | [2013-07-07](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/README.md) | 7.3 | [Kokopo Papua New Guinea](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/README.md) | 27 | 5 |
 | [2013-07-15](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) | 7.3 | [South Sandwich Islands region](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) | 12 | 2 |
 | [2013-08-30](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) | 7 | [Atka Alaska](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) | 17 | 3 |
-| [2013-09-24](https://earthquake.usgs.gov/earthquakes/eventpage/usb000jyiv) | 7.7 | Bela Pakistan · Imaging | — | — |
+| [2013-09-24](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | [Bela Pakistan](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 27 | 5 |
 | [2013-09-25](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/README.md) | 7.1 | [Atiquipa Peru](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/README.md) | 17 | 3 |
 | [2013-10-15](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/README.md) | 7.1 | [Sagbayan Philippines](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/README.md) | 12 | 2 |
 | [2013-10-25](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | [Off the east coast of Honshu Japan](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 22 | 4 |
@@ -233,11 +233,11 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2014-04-11](2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | 7.1 | [Panguna Papua New Guinea](2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | 27 | 5 |
 | [2014-04-12](2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md) | 7.6 | [Kirakira Solomon Islands](2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md) | 27 | 5 |
 | [2014-04-13](2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | 7.4 | [Kirakira Solomon Islands](2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | 22 | 4 |
-| [2014-04-18](https://earthquake.usgs.gov/earthquakes/eventpage/usb000pq41) | 7.2 | Coyuquilla Norte Mexico · Acquisition failed | — | — |
+| [2014-04-18](https://earthquake.usgs.gov/earthquakes/eventpage/usb000pq41) | 7.2 | Coyuquilla Norte Mexico · 60 s without data during routing | — | — |
 | [2014-04-19](2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | [Panguna Papua New Guinea](2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 22 | 4 |
 | [2014-06-23](2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | [Rat Islands Aleutian Islands Alaska](2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 22 | 4 |
 | [2014-10-09](2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | 7 | [Southern East Pacific Rise](2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | 22 | 4 |
-| [2014-10-14](https://earthquake.usgs.gov/earthquakes/eventpage/usb000slwn) | 7.3 | Intipuca El Salvador · Acquisition failed | — | — |
+| [2014-10-14](https://earthquake.usgs.gov/earthquakes/eventpage/usb000slwn) | 7.3 | Intipuca El Salvador · 60 s without data during routing | — | — |
 | [2014-11-01](2014/2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | 7.1 | [Fiji region](2014/2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | 17 | 3 |
 | [2014-11-15](2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | [Ternate Indonesia](2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 32 | 6 |
 | [2015-02-13](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | [Northern Mid Atlantic Ridge](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 27 | 5 |
@@ -258,25 +258,25 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2015-11-24](2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 7.6 | [Inapari Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 22 | 4 |
 | [2015-11-24](2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) | 7.6 | [Inapari Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) | 22 | 4 |
 | [2015-12-04](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 7.1 | [Southeast Indian Ridge](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 17 | 3 |
-| [2015-12-07](https://earthquake.usgs.gov/earthquakes/eventpage/us100044k6) | 7.2 | Murghob Tajikistan · Acquisition failed | — | — |
+| [2015-12-07](https://earthquake.usgs.gov/earthquakes/eventpage/us100044k6) | 7.2 | Murghob Tajikistan · 60 s without data during the waveform control | — | — |
 | [2016-01-24](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) | 7.1 | [Pedro Bay Alaska](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) | 12 | 2 |
-| [2016-01-30](https://earthquake.usgs.gov/earthquakes/eventpage/us20004vvx) | 7.2 | Milkovo Russia · Acquisition failed | — | — |
+| [2016-01-30](https://earthquake.usgs.gov/earthquakes/eventpage/us20004vvx) | 7.2 | Milkovo Russia · EarthScope waveform control timed out | — | — |
 | [2016-03-02](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | 7.8 | [Southwest of Sumatra Indonesia](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | 22 | 4 |
 | [2016-04-15](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 7 | [Kumamoto Japan](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 12 | 2 |
-| [2016-04-16](https://earthquake.usgs.gov/earthquakes/eventpage/us20005j32) | 7.8 | Muisne Ecuador · Acquisition failed | — | — |
+| [2016-04-16](https://earthquake.usgs.gov/earthquakes/eventpage/us20005j32) | 7.8 | Muisne Ecuador · 60 s without data during the waveform control | — | — |
 | [2016-04-28](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 7 | [Norsup Vanuatu](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 12 | 2 |
 | [2016-05-28](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | [South Sandwich Islands region](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 12 | 2 |
-| [2016-07-29](https://earthquake.usgs.gov/earthquakes/eventpage/us100068jg) | 7.7 | Pagan region Northern Mariana Islands · Acquisition failed | — | — |
+| [2016-07-29](https://earthquake.usgs.gov/earthquakes/eventpage/us100068jg) | 7.7 | Pagan region Northern Mariana Islands · EarthScope waveform control returned HTTP 503 | — | — |
 | [2016-08-12](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | [Southeast of the Loyalty Islands](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 6 | 1 |
 | [2016-08-19](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | [South Georgia Island region](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 17 | 3 |
 | [2016-08-29](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | [North of Ascension Island](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 12 | 2 |
-| [2016-09-01](https://earthquake.usgs.gov/earthquakes/eventpage/us10006jbi) | 7 | Gisborne New Zealand · Provider-limited acquisition | — | — |
+| [2016-09-01](https://earthquake.usgs.gov/earthquakes/eventpage/us10006jbi) | 7 | Gisborne New Zealand · Too few usable stations for an array | — | — |
 | [2016-11-13](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | [Amberley New Zealand](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 37 | 7 |
 | [2016-12-08](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 7.8 | [Kirakira Solomon Islands](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 6 | 1 |
 | [2016-12-17](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 7.9 | [Kokopo Papua New Guinea](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 12 | 2 |
 | [2016-12-25](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | [Quellon Chile](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 12 | 2 |
 | [2017-01-10](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md) | 7.3 | [Tabiauan Philippines](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md) | 6 | 1 |
-| [2017-01-22](https://earthquake.usgs.gov/earthquakes/eventpage/us10007uph) | 7.9 | Panguna Papua New Guinea · Provider-limited acquisition | — | — |
+| [2017-01-22](https://earthquake.usgs.gov/earthquakes/eventpage/us10007uph) | 7.9 | Panguna Papua New Guinea · Too few usable stations for an array | — | — |
 | [2017-07-17](2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 7.7 | [Komandorskiye Ostrova Russia region](2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 32 | 6 |
 | [2017-09-08](2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md) | 8.2 | [Tehuantepec Mexico](2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md) | 22 | 4 |
 | [2017-09-19](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | [Matzaco Mexico](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 22 | 4 |
@@ -321,7 +321,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2021-01-21](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/README.md) | 7 | [Pondaguitan Philippines](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/README.md) | 22 | 4 |
 | [2021-02-10](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | 7.7 | [Southeast of the Loyalty Islands](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | 6 | 1 |
 | [2021-02-13](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/README.md) | 7.1 | [Namie Japan](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/README.md) | 17 | 3 |
-| [2021-03-04](https://earthquake.usgs.gov/earthquakes/eventpage/us7000dffl) | 7.3 | Gisborne New Zealand · Acquisition failed | — | — |
+| [2021-03-04](https://earthquake.usgs.gov/earthquakes/eventpage/us7000dffl) | 7.3 | Gisborne New Zealand · 60 s without data during routing | — | — |
 | [2021-03-04](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | [Kermadec Islands New Zealand](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 42 | 8 |
 | [2021-03-04](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.md) | 8.1 | [Kermadec Islands New Zealand](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.md) | 27 | 5 |
 | [2021-03-20](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) | 7 | [Ishinomaki Japan](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) | 22 | 4 |
@@ -329,7 +329,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2021-07-29](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | [Chignik Alaska](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 17 | 3 |
 | [2021-08-11](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/README.md) | 7.1 | [Pondaguitan Philippines](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/README.md) | 22 | 4 |
 | [2021-08-12](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | [South Sandwich Islands region](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 17 | 3 |
-| [2021-08-12](https://earthquake.usgs.gov/earthquakes/eventpage/us6000f53e) | 8.1 | South Sandwich Islands · Provider-limited acquisition | — | — |
+| [2021-08-12](https://earthquake.usgs.gov/earthquakes/eventpage/us6000f53e) | 8.1 | South Sandwich Islands · Too few usable stations for an array | — | — |
 | [2021-08-14](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 7.2 | [Nippes Haiti](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 22 | 4 |
 | [2021-08-22](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/README.md) | 7.1 | [South Sandwich Islands region](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/README.md) | 22 | 4 |
 | [2021-09-08](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) | 7 | [Acapulco Mexico](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) | 17 | 3 |
@@ -340,14 +340,14 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2022-03-16](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) | 7.3 | [Namie Japan](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) | 17 | 3 |
 | [2022-03-31](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7 | [Southeast of the Loyalty Islands](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 12 | 2 |
 | [2022-05-26](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) | 7.2 | [Azangaro Peru](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) | 6 | 1 |
-| [2022-07-27](https://earthquake.usgs.gov/earthquakes/eventpage/us6000i5rd) | 7 | Bantay Philippines · Acquisition failed | — | — |
-| [2022-09-10](https://earthquake.usgs.gov/earthquakes/eventpage/us6000iitd) | 7.6 | Kainantu Papua New Guinea · Acquisition failed | — | — |
-| [2022-09-14](https://earthquake.usgs.gov/earthquakes/eventpage/us7000i7ya) | 7 | Isangel Vanuatu · Acquisition failed | — | — |
+| [2022-07-27](https://earthquake.usgs.gov/earthquakes/eventpage/us6000i5rd) | 7 | Bantay Philippines · EarthScope waveform control timed out | — | — |
+| [2022-09-10](https://earthquake.usgs.gov/earthquakes/eventpage/us6000iitd) | 7.6 | Kainantu Papua New Guinea · EarthScope waveform control returned HTTP 503 | — | — |
+| [2022-09-14](https://earthquake.usgs.gov/earthquakes/eventpage/us7000i7ya) | 7 | Isangel Vanuatu · EarthScope waveform control returned HTTP 503 | — | — |
 | [2022-09-19](2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/README.md) | 7.6 | [Aguililla Mexico](2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/README.md) | 17 | 3 |
 | [2022-11-09](2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) | 7 | [South of the Fiji Islands](2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) | 6 | 1 |
 | [2022-11-11](2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/README.md) | 7.3 | [Neiafu Tonga](2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/README.md) | 6 | 1 |
 | [2022-11-12](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/README.md) | 7 | [Fiji region](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/README.md) | 6 | 1 |
-| [2022-11-22](https://earthquake.usgs.gov/earthquakes/eventpage/us7000irfb) | 7 | Malango Solomon Islands · Acquisition failed | — | — |
+| [2022-11-22](https://earthquake.usgs.gov/earthquakes/eventpage/us7000irfb) | 7 | Malango Solomon Islands · EarthScope waveform control returned HTTP 503 | — | — |
 | [2023-01-08](2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/README.md) | 7 | [Port Olry Vanuatu](2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/README.md) | 6 | 1 |
 | [2023-01-09](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) | 7.6 | [Pulau Pulau Tanimbar Indonesia](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) | 6 | 1 |
 | [2023-01-18](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) | 7 | [Tobelo Indonesia](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) | 6 | 1 |
@@ -400,7 +400,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2026-04-20](2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/README.md) | 7.4 | [Miyako Japan](2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/README.md) | 17 | 3 |
 | [2026-06-07](2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/README.md) | 7.8 | [Kablalan Philippines](2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/README.md) | 22 | 4 |
 | [2026-06-24](2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) | 7.2 | [San Felipe Venezuela](2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) | 12 | 2 |
-| [2026-06-24](https://earthquake.usgs.gov/earthquakes/eventpage/us6000t7zp) | 7.5 | Catia La Mar Venezuela · Provider-limited acquisition | — | — |
+| [2026-06-24](https://earthquake.usgs.gov/earthquakes/eventpage/us6000t7zp) | 7.5 | Catia La Mar Venezuela · Too few usable stations for an array | — | — |
 | [2026-07-17](2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) | 7.3 | [Puerto Madero Mexico](2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) | 17 | 3 |
 | [2026-08-10](2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/README.md) | 7.4 | [San Jose del Palmar Colombia](2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/README.md) | 17 | 3 |
 | [2026-08-14](2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) | 7.8 | [Ende Indonesia](2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) | 32 | 6 |
