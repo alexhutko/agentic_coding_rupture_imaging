@@ -38,6 +38,8 @@ The 7,617 numbered local figure PNGs occupy **6.83 GB** and have vector PDF coun
 
 A restricted two-array release test produced six native peak histories identical to the retained-file run, two H.264 movies and zero NPZ files. As a separate recovery check, all 36 Gorkha Alaska stations were recovered from MiniSEED and their responses. For ten traces sampling the original range of correlations, the largest difference in normalized first-P amplitude was 0.000014. This permits a new first-P figure from the station roster without a new beam calculation.
 
+For the catalog Figure 1 color-scale correction, the saved record sections could be retained as vector artwork. The accepted-station roster and signed first-P table supplied the new map. At 150 dpi a sample comparison of the four seismogram panels had a mean absolute pixel difference of 0.00021 on a 0–255 scale. The corresponding four PNG panels were identical pixel for pixel. This also permits a station-map correction after the intermediate arrays have been removed.
+
 ## Contents of the temporary plotting files
 
 - Both six-column peak tables retain the time, source location, peak and median observed power, and peak point-source power at every reported second.

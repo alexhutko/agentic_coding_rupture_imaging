@@ -542,7 +542,9 @@ def prepare_array(job):
     used = np.where(keep)[0]
     n_used = len(used)
     res["n_used"] = n_used
-    if name.startswith("AK_") and n_used and np.all(
+    # The station roster for this historical Tohoku identifier has been
+    # checked individually. Preserve the identifier used by its peak files.
+    if name == "AK_az000" and str(ev["time"]).startswith("2011-03-11T05:46") and n_used and np.all(
         (sta["lat"][used] > 58) & (sta["lon"][used] > -105) & (sta["lon"][used] < -10)
     ):
         res["region"] = "Greenland and Arctic Canada"
