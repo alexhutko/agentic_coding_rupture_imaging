@@ -1,0 +1,33 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AZ	9	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	17	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CN	3	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CZ	1	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
+DK	9	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	13	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GR	19	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	13	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IS	1	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
+IU	18	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	7	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	3	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+LB	3	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+NL	2	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+NO	7	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NS	1	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+US	12	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UW	3	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XC	37	Geodynamics of the Yellowstone Hotspot from Seismic and GPS imaging	10.7914/SN/XC_2000	https://www.fdsn.org/networks/detail/XC_2000/
+XE	1	Broadband Experiment Across the Alaska Range	10.7914/SN/XE_1999	https://www.fdsn.org/networks/detail/XE_1999/
+XG	18	Eastern Turkey Seismic Experiment: Lithospheric Structure in an Active Continental Collision Zone	10.7914/SN/XG_1999	https://www.fdsn.org/networks/detail/XG_1999/
+XJ	3	Eastern Snake River Plain Experiment, Shear-wave Splitting in the Snake River Plain	10.7914/SN/XJ_2000	https://www.fdsn.org/networks/detail/XJ_2000/
+XM	14	Colorado Plateau/Rio Grand Rift/Great Plains Seismic Transect	10.7914/SN/XM_1999	https://www.fdsn.org/networks/detail/XM_1999/
+XQ	3	RUSH-I Reflectors Under Scottish Highlands, phase I	10.7914/SN/XQ_1999	https://www.fdsn.org/networks/detail/XQ_1999/
+XW	5	Multidisciplinary Investigation of the Mountain Building in the Tien Shan	10.7914/SN/XW_1997	https://www.fdsn.org/networks/detail/XW_1997/
+YF	1	Midsea - Mantle Investigation of the Deep Suture between Eurasia and Africa	10.7914/SN/YF_1999	https://www.fdsn.org/networks/detail/YF_1999/
+ZF	6	Hawaii Plume		https://www.fdsn.org/networks/detail/ZF_1999/
+ZR	29	DESERT		https://www.fdsn.org/networks/detail/ZR_2000/

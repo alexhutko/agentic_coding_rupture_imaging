@@ -1,0 +1,23 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AZ	8	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	17	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CI	18	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+CN	4	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	3	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	15	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	22	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	8	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	6	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+NC	2	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NO	4	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+UW	3	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XD	8	Natural Seismicity Investigation of Active Continental Breakup in the Woodlark Basin	10.7914/SN/XD_1999	https://www.fdsn.org/networks/detail/XD_1999/
+XE	5	Broadband Experiment Across the Alaska Range	10.7914/SN/XE_1999	https://www.fdsn.org/networks/detail/XE_1999/
+XG	16	Eastern Turkey Seismic Experiment: Lithospheric Structure in an Active Continental Collision Zone	10.7914/SN/XG_1999	https://www.fdsn.org/networks/detail/XG_1999/
+XK	14	Lithospheric Structure and Evolution of the Rocky Mountain Transect	10.7914/SN/XK_1999	https://www.fdsn.org/networks/detail/XK_1999/
+XM	10	Colorado Plateau/Rio Grand Rift/Great Plains Seismic Transect	10.7914/SN/XM_1999	https://www.fdsn.org/networks/detail/XM_1999/
+XW	20	Multidisciplinary Investigation of the Mountain Building in the Tien Shan	10.7914/SN/XW_1997	https://www.fdsn.org/networks/detail/XW_1997/
+YA	1	Crustal Structure of Coso Geothermal Field, California	10.7914/SN/YA_1998	https://www.fdsn.org/networks/detail/YA_1998/
+ZF	4	Hawaii Plume		https://www.fdsn.org/networks/detail/ZF_1999/

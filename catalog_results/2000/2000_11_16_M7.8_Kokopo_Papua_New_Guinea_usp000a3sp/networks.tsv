@@ -1,0 +1,13 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+BK	3	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+IC	7	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	4	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	4	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	7	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	4	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
+TW	10	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+XE	5	Broadband Experiment Across the Alaska Range	10.7914/SN/XE_1999	https://www.fdsn.org/networks/detail/XE_1999/
+YY	6	NCISP1	10.7914/SN/YY_2000	https://www.fdsn.org/networks/detail/YY_2000/
+ZF	1	Hawaii Plume		https://www.fdsn.org/networks/detail/ZF_1999/
