@@ -16,7 +16,7 @@ N stations = 497. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Eastern_Kamchatka_Russia_fig1_data_EU_az335.pdf)**
 
-Figure 1. Vertical P seismograms for Eastern Kamchatka Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 335°). N stations = 497. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Eastern Kamchatka Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 497 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 335°). N stations = 497. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Eastern_Kamchatka_Russia_fig2_summary_EU_az335.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 45. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Eastern_Kamchatka_Russia_fig1_data_NA_az050.pdf)**
 
-Figure 1. Vertical P seismograms for Eastern Kamchatka Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 50°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Eastern Kamchatka Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 50°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Eastern_Kamchatka_Russia_fig2_summary_NA_az050.pdf)**
 

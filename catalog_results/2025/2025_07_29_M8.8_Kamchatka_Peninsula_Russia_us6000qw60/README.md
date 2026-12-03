@@ -16,7 +16,7 @@ N stations = 562. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamchatka_Peninsula_Russia_fig1_data_EU_az335.pdf)**
 
-Figure 1. Vertical P seismograms for Kamchatka Peninsula Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 335°). N stations = 562. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamchatka Peninsula Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 22 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 562 peak- normalized traces (black). All four panels span −5 to +45 s. Europe (azimuth 335°). N stations = 562. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamchatka_Peninsula_Russia_fig2_summary_EU_az335.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 124. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamchatka_Peninsula_Russia_fig1_data_NA_az050.pdf)**
 
-Figure 1. Vertical P seismograms for Kamchatka Peninsula Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 50°). N stations = 124. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamchatka Peninsula Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 124 peak- normalized traces (black). All four panels span −5 to +60 s. North America (azimuth 50°). N stations = 124. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamchatka_Peninsula_Russia_fig2_summary_NA_az050.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 21. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamchatka_Peninsula_Russia_fig1_data_AU_az220.pdf)**
 
-Figure 1. Vertical P seismograms for Kamchatka Peninsula Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 220°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamchatka Peninsula Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 220°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamchatka_Peninsula_Russia_fig2_summary_AU_az220.pdf)**
 
