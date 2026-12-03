@@ -16,7 +16,7 @@ N stations = 490. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Fox_Islands_Aleutian_Islands_Alaska_fig1_data_EU_az005.pdf)**
 
-Figure 1. Vertical P seismograms for Fox Islands Aleutian Islands Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 490 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 5°). N stations = 490. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Fox Islands Aleutian Islands Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 490 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 5°). N stations = 490. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Fox_Islands_Aleutian_Islands_Alaska_fig2_summary_EU_az005.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Fox_Islands_Aleutian_Islands_Alaska_fig1_data_NA_az070.pdf)**
 
-Figure 1. Vertical P seismograms for Fox Islands Aleutian Islands Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 70°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Fox Islands Aleutian Islands Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 70°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Fox_Islands_Aleutian_Islands_Alaska_fig2_summary_NA_az070.pdf)**
 

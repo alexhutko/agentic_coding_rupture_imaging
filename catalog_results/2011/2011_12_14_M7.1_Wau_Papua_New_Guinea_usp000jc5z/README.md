@@ -16,7 +16,7 @@ N stations = 91. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wau_Papua_New_Guinea_fig1_data_AK_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Wau Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 91 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 40°). N stations = 91. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wau Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 91 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 40°). N stations = 91. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wau_Papua_New_Guinea_fig2_summary_AK_az040.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 57. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wau_Papua_New_Guinea_fig1_data_AS_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Wau Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 57 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 330°). N stations = 57. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wau Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 57 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 330°). N stations = 57. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wau_Papua_New_Guinea_fig2_summary_AS_az330.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wau_Papua_New_Guinea_fig1_data_AF_az240.pdf)**
 
-Figure 1. Vertical P seismograms for Wau Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 240°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wau Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 240°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wau_Papua_New_Guinea_fig2_summary_AF_az240.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wau_Papua_New_Guinea_fig1_data_AU_az165.pdf)**
 
-Figure 1. Vertical P seismograms for Wau Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +60 s. Australia (azimuth 165°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wau Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +60 s. Australia (azimuth 165°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wau_Papua_New_Guinea_fig2_summary_AU_az165.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 22. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Wau_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Wau Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 22. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wau Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 22. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wau_Papua_New_Guinea_fig2_summary_GLOBAL_LF.pdf)**
 
