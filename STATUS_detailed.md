@@ -5,23 +5,20 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 22:50:00 UTC
-AI dollars, estimated  $385.09 cumulative | cap $1000
-AI time, estimated     max/standard 11.32 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              125.1468 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 33.3 available incl. reserved
+RUPTURE IMAGING   2026-12-03 22:58:39 UTC
+AI dollars, estimated  $388.33 cumulative | cap $1000
+AI time, estimated     max/standard 11.47 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              125.1606 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 34.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           233.08 GB | cap 500 GB
-AI estimate through    2026-12-03 22:49:47 UTC | unpriced or missing 0
+Project disk           233.09 GB | cap 500 GB
+AI estimate through    2026-12-03 22:58:39 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  BP catalog complete. Signed second-root BP and MUSIC comparison
-    and
-                       first-run user guide complete. Compressive sensing and multiple
-    CMT
-                       are planned.
+Phase                  Paired BP (N=2) and MUSIC catalog in progress. Fast runs precede
+                       full-resolution runs with array-specific aftershock checks.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -36,46 +33,42 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator decision is pending. The guide and the eight
-                       reference-array comparisons are complete.
-Questions for operator  No decision pending. For the ambiguous first P arrivals see
-                       validation/mccc-review/README.md. | Current_sticking_points.md
-Released four reference earthquakes with signed second-root BP (N = 2) and MUSIC, five
-                       station treatments and two independent arrays per earthquake. The
-                       guide starts with one installed imaging command.
-Wenchuan on ten times common to both arrays: along-strike BP/MUSIC spans 144/145 km in
-                       Europe and 146/131 km in Alaska. Gorkha lacks a defensible common
-                       speed.
-Next milestone         Use guides/README.md for a first earthquake and
-                       paper/comparisons/README.md for the eight paired array images.
-    The
-                       European Gorkha tutorial includes a controlled
-    aftershock-slowness
-                       example. A waveform-derived aftershock calibration on independent
-                       stations remains a separate research question.
+Current constraint     Proceed on available shared host capacity with catalog work at
+    nice
+                       +10. Full catalog imaging follows the last fast event outcome.
+Questions for operator  No investigator decision is pending. |
+    Current_sticking_points.md
+The fast paired catalog has started. The complete Vanuatu full example produced figures
+    and
+                       individual and side-by-side movies.
+Fast imaging of Hihifo, Tonga, completed for four arrays from 30 to 139 stations,
+    including
+                       the low-frequency global array.
+Next milestone         Finish the fast catalog first. For the full catalog, measure
+    nearby
+                       earthquakes where possible, check withheld epicenters, and apply
+    the
+                       same supported correction to BP and MUSIC.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 22:50:00 UTC
-AI dollars, estimated  $385.09 cumulative | cap $1000
-AI time, estimated     max/standard 11.32 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              125.1468 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 33.3 available incl. reserved
+RUPTURE IMAGING   2026-12-03 22:58:39 UTC
+AI dollars, estimated  $388.33 cumulative | cap $1000
+AI time, estimated     max/standard 11.47 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              125.1606 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 34.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           233.08 GB | cap 500 GB
-AI estimate through    2026-12-03 22:49:47 UTC | unpriced or missing 0
+Project disk           233.09 GB | cap 500 GB
+AI estimate through    2026-12-03 22:58:39 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  BP catalog complete. Signed second-root BP and MUSIC comparison
-    and
-                       first-run user guide complete. Compressive sensing and multiple
-    CMT
-                       are planned.
+Phase                  Paired BP (N=2) and MUSIC catalog in progress. Fast runs precede
+                       full-resolution runs with array-specific aftershock checks.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -90,26 +83,31 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator decision is pending. The guide and the eight
-                       reference-array comparisons are complete.
-Questions for operator  No decision pending. For the ambiguous first P arrivals see
-                       validation/mccc-review/README.md. | Current_sticking_points.md
-Released four reference earthquakes with signed second-root BP (N = 2) and MUSIC, five
-                       station treatments and two independent arrays per earthquake. The
-                       guide starts with one installed imaging command.
-Wenchuan on ten times common to both arrays: along-strike BP/MUSIC spans 144/145 km in
-                       Europe and 146/131 km in Alaska. Gorkha lacks a defensible common
-                       speed.
-Next milestone         Use guides/README.md for a first earthquake and
-                       paper/comparisons/README.md for the eight paired array images.
-    The
-                       European Gorkha tutorial includes a controlled
-    aftershock-slowness
-                       example. A waveform-derived aftershock calibration on independent
-                       stations remains a separate research question.
+Current constraint     Proceed on available shared host capacity with catalog work at
+    nice
+                       +10. Full catalog imaging follows the last fast event outcome.
+Questions for operator  No investigator decision is pending. |
+    Current_sticking_points.md
+The fast paired catalog has started. The complete Vanuatu full example produced figures
+    and
+                       individual and side-by-side movies.
+Fast imaging of Hihifo, Tonga, completed for four arrays from 30 to 139 stations,
+    including
+                       the low-frequency global array.
+Next milestone         Finish the fast catalog first. For the full catalog, measure
+    nearby
+                       earthquakes where possible, check withheld epicenters, and apply
+    the
+                       same supported correction to BP and MUSIC.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+Every viable array is requested for both methods. Keep the same accepted channels,
+polarities, time shifts and geographic grid for paired runs.
+
+Full runs can use European aftershock picks for Gorkha and Noto. Uncalibrated arrays
+retain the ordinary iasp91 solution.
 
 The eight arrays are Gorkha Europe and Alaska, Wenchuan Europe and Alaska, Tohoku
 North America and Europe, and Wharton Basin Europe and Australia. Signed second-root
@@ -129,34 +127,23 @@ before-and-after first-P comparison.
 All 1,456 catalog Figure 1 color bars were checked against 136,205 signed station
 correlations. The 223 negative values, in 104 arrays, are omitted from their maps and
 retained in the review tables. Public files matched local figures and manifests.
-
-The first-P review displays 1,553 array sections. Gorkha and Tohoku supply independent
-arrays for MUSIC development. The Palu tutorial provides an alignment and a
-conventional beam comparison; the direct numerical comparison of the two MUSIC solvers
-is now complete.
-
-Removing all 1,767 original production grid archives released 79.93 GB. The final
-audit found zero production NPZ files.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 22:50:00 UTC
-AI dollars, estimated  $385.09 cumulative | cap $1000
-AI time, estimated     max/standard 11.32 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              125.1468 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 33.3 available incl. reserved
+RUPTURE IMAGING   2026-12-03 22:58:39 UTC
+AI dollars, estimated  $388.33 cumulative | cap $1000
+AI time, estimated     max/standard 11.47 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              125.1606 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 34.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           233.08 GB | cap 500 GB
-AI estimate through    2026-12-03 22:49:47 UTC | unpriced or missing 0
+Project disk           233.09 GB | cap 500 GB
+AI estimate through    2026-12-03 22:58:39 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  BP catalog complete. Signed second-root BP and MUSIC comparison
-    and
-                       first-run user guide complete. Compressive sensing and multiple
-    CMT
-                       are planned.
+Phase                  Paired BP (N=2) and MUSIC catalog in progress. Fast runs precede
+                       full-resolution runs with array-specific aftershock checks.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -171,26 +158,31 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator decision is pending. The guide and the eight
-                       reference-array comparisons are complete.
-Questions for operator  No decision pending. For the ambiguous first P arrivals see
-                       validation/mccc-review/README.md. | Current_sticking_points.md
-Released four reference earthquakes with signed second-root BP (N = 2) and MUSIC, five
-                       station treatments and two independent arrays per earthquake. The
-                       guide starts with one installed imaging command.
-Wenchuan on ten times common to both arrays: along-strike BP/MUSIC spans 144/145 km in
-                       Europe and 146/131 km in Alaska. Gorkha lacks a defensible common
-                       speed.
-Next milestone         Use guides/README.md for a first earthquake and
-                       paper/comparisons/README.md for the eight paired array images.
-    The
-                       European Gorkha tutorial includes a controlled
-    aftershock-slowness
-                       example. A waveform-derived aftershock calibration on independent
-                       stations remains a separate research question.
+Current constraint     Proceed on available shared host capacity with catalog work at
+    nice
+                       +10. Full catalog imaging follows the last fast event outcome.
+Questions for operator  No investigator decision is pending. |
+    Current_sticking_points.md
+The fast paired catalog has started. The complete Vanuatu full example produced figures
+    and
+                       individual and side-by-side movies.
+Fast imaging of Hihifo, Tonga, completed for four arrays from 30 to 139 stations,
+    including
+                       the low-frequency global array.
+Next milestone         Finish the fast catalog first. For the full catalog, measure
+    nearby
+                       earthquakes where possible, check withheld epicenters, and apply
+    the
+                       same supported correction to BP and MUSIC.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+Every viable array is requested for both methods. Keep the same accepted channels,
+polarities, time shifts and geographic grid for paired runs.
+
+Full runs can use European aftershock picks for Gorkha and Noto. Uncalibrated arrays
+retain the ordinary iasp91 solution.
 
 The eight arrays are Gorkha Europe and Alaska, Wenchuan Europe and Alaska, Tohoku
 North America and Europe, and Wharton Basin Europe and Australia. Signed second-root
@@ -210,14 +202,6 @@ before-and-after first-P comparison.
 All 1,456 catalog Figure 1 color bars were checked against 136,205 signed station
 correlations. The 223 negative values, in 104 arrays, are omitted from their maps and
 retained in the review tables. Public files matched local figures and manifests.
-
-The first-P review displays 1,553 array sections. Gorkha and Tohoku supply independent
-arrays for MUSIC development. The Palu tutorial provides an alignment and a
-conventional beam comparison; the direct numerical comparison of the two MUSIC solvers
-is now complete.
-
-Removing all 1,767 original production grid archives released 79.93 GB. The final
-audit found zero production NPZ files.
 
 A fresh unmodified Maduo Octave fit agreed to 1.2e-11 s across 1,891 source points and
 141 stations. The same station slowness table corrects the N = 2 and MUSIC images.
@@ -338,23 +322,20 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 22:50:00 UTC
-AI dollars, estimated  $385.09 cumulative | cap $1000
-AI time, estimated     max/standard 11.32 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              125.1468 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 33.3 available incl. reserved
+RUPTURE IMAGING   2026-12-03 22:58:39 UTC
+AI dollars, estimated  $388.33 cumulative | cap $1000
+AI time, estimated     max/standard 11.47 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              125.1606 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 34.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           233.08 GB | cap 500 GB
-AI estimate through    2026-12-03 22:49:47 UTC | unpriced or missing 0
+Project disk           233.09 GB | cap 500 GB
+AI estimate through    2026-12-03 22:58:39 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  BP catalog complete. Signed second-root BP and MUSIC comparison
-    and
-                       first-run user guide complete. Compressive sensing and multiple
-    CMT
-                       are planned.
+Phase                  Paired BP (N=2) and MUSIC catalog in progress. Fast runs precede
+                       full-resolution runs with array-specific aftershock checks.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -369,26 +350,31 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator decision is pending. The guide and the eight
-                       reference-array comparisons are complete.
-Questions for operator  No decision pending. For the ambiguous first P arrivals see
-                       validation/mccc-review/README.md. | Current_sticking_points.md
-Released four reference earthquakes with signed second-root BP (N = 2) and MUSIC, five
-                       station treatments and two independent arrays per earthquake. The
-                       guide starts with one installed imaging command.
-Wenchuan on ten times common to both arrays: along-strike BP/MUSIC spans 144/145 km in
-                       Europe and 146/131 km in Alaska. Gorkha lacks a defensible common
-                       speed.
-Next milestone         Use guides/README.md for a first earthquake and
-                       paper/comparisons/README.md for the eight paired array images.
-    The
-                       European Gorkha tutorial includes a controlled
-    aftershock-slowness
-                       example. A waveform-derived aftershock calibration on independent
-                       stations remains a separate research question.
+Current constraint     Proceed on available shared host capacity with catalog work at
+    nice
+                       +10. Full catalog imaging follows the last fast event outcome.
+Questions for operator  No investigator decision is pending. |
+    Current_sticking_points.md
+The fast paired catalog has started. The complete Vanuatu full example produced figures
+    and
+                       individual and side-by-side movies.
+Fast imaging of Hihifo, Tonga, completed for four arrays from 30 to 139 stations,
+    including
+                       the low-frequency global array.
+Next milestone         Finish the fast catalog first. For the full catalog, measure
+    nearby
+                       earthquakes where possible, check withheld epicenters, and apply
+    the
+                       same supported correction to BP and MUSIC.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+Every viable array is requested for both methods. Keep the same accepted channels,
+polarities, time shifts and geographic grid for paired runs.
+
+Full runs can use European aftershock picks for Gorkha and Noto. Uncalibrated arrays
+retain the ordinary iasp91 solution.
 
 The eight arrays are Gorkha Europe and Alaska, Wenchuan Europe and Alaska, Tohoku
 North America and Europe, and Wharton Basin Europe and Australia. Signed second-root
@@ -408,14 +394,6 @@ before-and-after first-P comparison.
 All 1,456 catalog Figure 1 color bars were checked against 136,205 signed station
 correlations. The 223 negative values, in 104 arrays, are omitted from their maps and
 retained in the review tables. Public files matched local figures and manifests.
-
-The first-P review displays 1,553 array sections. Gorkha and Tohoku supply independent
-arrays for MUSIC development. The Palu tutorial provides an alignment and a
-conventional beam comparison; the direct numerical comparison of the two MUSIC solvers
-is now complete.
-
-Removing all 1,767 original production grid archives released 79.93 GB. The final
-audit found zero production NPZ files.
 
 A fresh unmodified Maduo Octave fit agreed to 1.2e-11 s across 1,891 source points and
 141 stations. The same station slowness table corrects the N = 2 and MUSIC images.
