@@ -5,20 +5,20 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 19:30:00 UTC
-AI dollars, estimated  $338.70 cumulative | cap $1000
-AI time, estimated     max/standard 9.68 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              123.7653 core-h | now 1.0 busy | peak 48.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 39.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 19:37:20 UTC
+AI dollars, estimated  $342.15 cumulative | cap $1000
+AI time, estimated     max/standard 9.80 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              123.8295 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 39.4 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           231.34 GB | cap 500 GB
-AI estimate through    2026-12-03 19:30:00 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           231.36 GB | cap 500 GB
+AI estimate through    2026-12-03 19:37:17 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Conventional catalog complete. Testing common-station imaging on
-                       Tohoku, Gorkha, Wenchuan and the 2012 Wharton Basin mainshock.
+Phase                  Conventional catalog complete. Four-event BP and MUSIC comparison
+                       complete. Paper draft and user guide prepared.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -33,42 +33,45 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Work is active; no investigator decision is pending.
+Current constraint     All eight requested array comparisons are complete. No operator
+                       action is required.
 Questions for operator  No decision pending. For the ambiguous first P arrivals see
                        validation/mccc-review/README.md. | Current_sticking_points.md
-Eight arrays have complete first-pass comparisons. The final comparison fixes the
-                       origin-time reference for every estimator and station treatment.
-                       Workshop calibration, source maps and paper tables are being
-    checked.
-At Tohoku, default frequency selection moved the 60–70 s MUSIC maximum 17.9 km. Matching
-    the
-                       Fourier bins removed the displacement. The largest MUSIC field
-                       discrepancy was 1.32e-11 of a reference peak.
-Next milestone         Compare four estimators on the same source grid, measure the
-    effects
-                       of station selection and plotting thresholds, and publish the
-    paper
-                       draft and user guide.
+Four estimators, five station treatments and eight arrays are tabulated in
+                       paper/comparisons. Gorkha and Noto have separate paired SEBP
+    transfer
+                       tests.
+On the same spectra, array medians of peak separation between the conventional beam and
+                       MUSIC are 8–86 km. Raising broadband first-P CCC to 0.85 moves
+    MUSIC
+                       0–19 km within the original arrays.
+Next milestone         For scientific review, start at paper/README.md. Inspect the
+    Gorkha
+                       European pulses at 40 and 50 s and the before/after
+    peak-threshold
+                       maps. A waveform-derived aftershock calibration on the same
+    stations
+                       would test residual spatial bias.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 19:30:00 UTC
-AI dollars, estimated  $338.70 cumulative | cap $1000
-AI time, estimated     max/standard 9.68 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              123.7653 core-h | now 1.0 busy | peak 48.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 39.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 19:37:20 UTC
+AI dollars, estimated  $342.15 cumulative | cap $1000
+AI time, estimated     max/standard 9.80 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              123.8295 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 39.4 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           231.34 GB | cap 500 GB
-AI estimate through    2026-12-03 19:30:00 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           231.36 GB | cap 500 GB
+AI estimate through    2026-12-03 19:37:17 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Conventional catalog complete. Testing common-station imaging on
-                       Tohoku, Gorkha, Wenchuan and the 2012 Wharton Basin mainshock.
+Phase                  Conventional catalog complete. Four-event BP and MUSIC comparison
+                       complete. Paper draft and user guide prepared.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -83,25 +86,33 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Work is active; no investigator decision is pending.
+Current constraint     All eight requested array comparisons are complete. No operator
+                       action is required.
 Questions for operator  No decision pending. For the ambiguous first P arrivals see
                        validation/mccc-review/README.md. | Current_sticking_points.md
-Eight arrays have complete first-pass comparisons. The final comparison fixes the
-                       origin-time reference for every estimator and station treatment.
-                       Workshop calibration, source maps and paper tables are being
-    checked.
-At Tohoku, default frequency selection moved the 60–70 s MUSIC maximum 17.9 km. Matching
-    the
-                       Fourier bins removed the displacement. The largest MUSIC field
-                       discrepancy was 1.32e-11 of a reference peak.
-Next milestone         Compare four estimators on the same source grid, measure the
-    effects
-                       of station selection and plotting thresholds, and publish the
-    paper
-                       draft and user guide.
+Four estimators, five station treatments and eight arrays are tabulated in
+                       paper/comparisons. Gorkha and Noto have separate paired SEBP
+    transfer
+                       tests.
+On the same spectra, array medians of peak separation between the conventional beam and
+                       MUSIC are 8–86 km. Raising broadband first-P CCC to 0.85 moves
+    MUSIC
+                       0–19 km within the original arrays.
+Next milestone         For scientific review, start at paper/README.md. Inspect the
+    Gorkha
+                       European pulses at 40 and 50 s and the before/after
+    peak-threshold
+                       maps. A waveform-derived aftershock calibration on the same
+    stations
+                       would test residual spatial bias.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+The eight arrays are Gorkha Europe and Alaska, Wenchuan Europe and Alaska, Tohoku
+North America and Europe, and Wharton Basin Europe and Australia. All four estimators
+use the same vertical records, signs, P shifts and physical source clock within a
+trial.
 
 CPU allocation counts reserved cores once per job. A nice reservation has only worker
 threads with positive Linux niceness. A scope with any zero- or negative-nice thread
@@ -127,20 +138,20 @@ audit found zero production NPZ files.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 19:30:00 UTC
-AI dollars, estimated  $338.70 cumulative | cap $1000
-AI time, estimated     max/standard 9.68 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              123.7653 core-h | now 1.0 busy | peak 48.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 39.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 19:37:20 UTC
+AI dollars, estimated  $342.15 cumulative | cap $1000
+AI time, estimated     max/standard 9.80 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              123.8295 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 39.4 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           231.34 GB | cap 500 GB
-AI estimate through    2026-12-03 19:30:00 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           231.36 GB | cap 500 GB
+AI estimate through    2026-12-03 19:37:17 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Conventional catalog complete. Testing common-station imaging on
-                       Tohoku, Gorkha, Wenchuan and the 2012 Wharton Basin mainshock.
+Phase                  Conventional catalog complete. Four-event BP and MUSIC comparison
+                       complete. Paper draft and user guide prepared.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -155,25 +166,33 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Work is active; no investigator decision is pending.
+Current constraint     All eight requested array comparisons are complete. No operator
+                       action is required.
 Questions for operator  No decision pending. For the ambiguous first P arrivals see
                        validation/mccc-review/README.md. | Current_sticking_points.md
-Eight arrays have complete first-pass comparisons. The final comparison fixes the
-                       origin-time reference for every estimator and station treatment.
-                       Workshop calibration, source maps and paper tables are being
-    checked.
-At Tohoku, default frequency selection moved the 60–70 s MUSIC maximum 17.9 km. Matching
-    the
-                       Fourier bins removed the displacement. The largest MUSIC field
-                       discrepancy was 1.32e-11 of a reference peak.
-Next milestone         Compare four estimators on the same source grid, measure the
-    effects
-                       of station selection and plotting thresholds, and publish the
-    paper
-                       draft and user guide.
+Four estimators, five station treatments and eight arrays are tabulated in
+                       paper/comparisons. Gorkha and Noto have separate paired SEBP
+    transfer
+                       tests.
+On the same spectra, array medians of peak separation between the conventional beam and
+                       MUSIC are 8–86 km. Raising broadband first-P CCC to 0.85 moves
+    MUSIC
+                       0–19 km within the original arrays.
+Next milestone         For scientific review, start at paper/README.md. Inspect the
+    Gorkha
+                       European pulses at 40 and 50 s and the before/after
+    peak-threshold
+                       maps. A waveform-derived aftershock calibration on the same
+    stations
+                       would test residual spatial bias.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+The eight arrays are Gorkha Europe and Alaska, Wenchuan Europe and Alaska, Tohoku
+North America and Europe, and Wharton Basin Europe and Australia. All four estimators
+use the same vertical records, signs, P shifts and physical source clock within a
+trial.
 
 CPU allocation counts reserved cores once per job. A nice reservation has only worker
 threads with positive Linux niceness. A scope with any zero- or negative-nice thread
@@ -196,6 +215,12 @@ is now complete.
 
 Removing all 1,767 original production grid archives released 79.93 GB. The final
 audit found zero production NPZ files.
+
+A fresh unmodified Maduo Octave fit agreed to 1.2e-11 s across 1,891 source points and
+141 stations. The supplied-table option applies corrections to all four estimators.
+Withheld location tests use published picks for four Gorkha and seven Noto events,
+then demonstrate mainshock sensitivity on the recorded European arrays. These transfer
+tests do not supply independent mainshock locations.
 
 The final December 3 audit matched all 1,456 published catalog Figure 1 PDFs against
 local sources and publication manifests. All 401 frozen catalog events have outcomes,
@@ -310,20 +335,20 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 19:30:00 UTC
-AI dollars, estimated  $338.70 cumulative | cap $1000
-AI time, estimated     max/standard 9.68 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              123.7653 core-h | now 1.0 busy | peak 48.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 39.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 19:37:20 UTC
+AI dollars, estimated  $342.15 cumulative | cap $1000
+AI time, estimated     max/standard 9.80 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              123.8295 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 39.4 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           231.34 GB | cap 500 GB
-AI estimate through    2026-12-03 19:30:00 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           231.36 GB | cap 500 GB
+AI estimate through    2026-12-03 19:37:17 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Conventional catalog complete. Testing common-station imaging on
-                       Tohoku, Gorkha, Wenchuan and the 2012 Wharton Basin mainshock.
+Phase                  Conventional catalog complete. Four-event BP and MUSIC comparison
+                       complete. Paper draft and user guide prepared.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -338,25 +363,33 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Work is active; no investigator decision is pending.
+Current constraint     All eight requested array comparisons are complete. No operator
+                       action is required.
 Questions for operator  No decision pending. For the ambiguous first P arrivals see
                        validation/mccc-review/README.md. | Current_sticking_points.md
-Eight arrays have complete first-pass comparisons. The final comparison fixes the
-                       origin-time reference for every estimator and station treatment.
-                       Workshop calibration, source maps and paper tables are being
-    checked.
-At Tohoku, default frequency selection moved the 60–70 s MUSIC maximum 17.9 km. Matching
-    the
-                       Fourier bins removed the displacement. The largest MUSIC field
-                       discrepancy was 1.32e-11 of a reference peak.
-Next milestone         Compare four estimators on the same source grid, measure the
-    effects
-                       of station selection and plotting thresholds, and publish the
-    paper
-                       draft and user guide.
+Four estimators, five station treatments and eight arrays are tabulated in
+                       paper/comparisons. Gorkha and Noto have separate paired SEBP
+    transfer
+                       tests.
+On the same spectra, array medians of peak separation between the conventional beam and
+                       MUSIC are 8–86 km. Raising broadband first-P CCC to 0.85 moves
+    MUSIC
+                       0–19 km within the original arrays.
+Next milestone         For scientific review, start at paper/README.md. Inspect the
+    Gorkha
+                       European pulses at 40 and 50 s and the before/after
+    peak-threshold
+                       maps. A waveform-derived aftershock calibration on the same
+    stations
+                       would test residual spatial bias.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+The eight arrays are Gorkha Europe and Alaska, Wenchuan Europe and Alaska, Tohoku
+North America and Europe, and Wharton Basin Europe and Australia. All four estimators
+use the same vertical records, signs, P shifts and physical source clock within a
+trial.
 
 CPU allocation counts reserved cores once per job. A nice reservation has only worker
 threads with positive Linux niceness. A scope with any zero- or negative-nice thread
@@ -379,6 +412,12 @@ is now complete.
 
 Removing all 1,767 original production grid archives released 79.93 GB. The final
 audit found zero production NPZ files.
+
+A fresh unmodified Maduo Octave fit agreed to 1.2e-11 s across 1,891 source points and
+141 stations. The supplied-table option applies corrections to all four estimators.
+Withheld location tests use published picks for four Gorkha and seven Noto events,
+then demonstrate mainshock sensitivity on the recorded European arrays. These transfer
+tests do not supply independent mainshock locations.
 
 The final December 3 audit matched all 1,456 published catalog Figure 1 PDFs against
 local sources and publication manifests. All 401 frozen catalog events have outcomes,
@@ -491,6 +530,12 @@ The one- and four-CPU runs using the same cached travel times have identical obs
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
 
+The fixed-window spectral beam and MUSIC use the same Fourier coefficients at 0.3,
+0.5, 0.7 and 0.9 Hz. The four-event analysis has 236 array–time observations at 5 s
+spacing and 111 pass every contrast. The dot maps retain raw maxima before the 5%,
+10%, 20% and compactness decisions. Eight movies were decoded and all frame counts and
+integrated bookends were checked.
+
 The 395-station Tohoku stationary-pulse test separates reference windowing from the
 MUSIC estimator. On the array-azimuth transect, the absolute-window conventional
 maximum moved from −12 to +12 km while both reference-window methods remained at 0 km.
@@ -531,10 +576,6 @@ Mandalay Europe retained 1,369 stations. With 1,327 in common, the original and
 revised strongest beams were 7.2 km and one second apart. The first-P gallery covers
 1,553 arrays across 401 outcomes. The compact print gallery contains the waveform and
 all four window comparisons.
-
-Static-scene reuse cut the complete 283-frame Maule North America movie from 52.77 to
-33.56 seconds. Avoiding just this much encoding time across six similar arrays would
-save about 5% of the full Maule run.
 
 Mandalay EU azimuth 320° has accepted locations at 4–55 s. The radial fit uses 26
 positions from 16–55 s. The data and point-source maxima are at 29 and 0 s,
@@ -596,13 +637,6 @@ used identical cached verticals. Source locations were first measured with fixed
 stations, signs and P shifts, then with independent station selection. Both used the 2
 km production map with a 0.5 km refinement. The 129 s Maule GSN velocity pulse had no
 distinct counts peak in its 126–130 s window.
-
-Four published North American figures took 43.20 s with the old Maule file and 4.61 s
-with the compact maps. Three PNGs matched exactly. The fourth differed by one RGB
-level in five channels. Caching the movie background gave no material gain in a
-20-frame test. The earlier estimate of 336 s for the seven full-grid writes came from
-Maule’s file times. Whole-event savings on new output are projections until measured
-on a comparable earthquake.
 
 The 19:49 UTC turn was verified at max. Fixed 100- and 25-station subsets supplied the
 complete Wenchuan regional grid. Six paired CPU timing repeats per subset and trial
