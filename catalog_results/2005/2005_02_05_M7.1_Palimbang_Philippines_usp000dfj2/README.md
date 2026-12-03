@@ -16,7 +16,7 @@ N stations = 74. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_AS_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Palimbang Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 325°). N stations = 74. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Palimbang Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 74 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 74. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palimbang_Philippines_fig2_summary_AS_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 21. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_PAC_az050.pdf)**
 
-Figure 1. Vertical P seismograms for Palimbang Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 50°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Palimbang Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 50°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palimbang_Philippines_fig2_summary_PAC_az050.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_JP_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Palimbang Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 0°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Palimbang Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 0°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palimbang_Philippines_fig2_summary_JP_az000.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 40. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Palimbang Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 40. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Palimbang Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 40 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 40. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Palimbang_Philippines_fig2_summary_GLOBAL_LF.pdf)**
 
