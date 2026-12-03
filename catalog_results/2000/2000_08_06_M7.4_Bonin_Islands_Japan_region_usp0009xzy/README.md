@@ -16,7 +16,7 @@ N stations = 108. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_NA_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Bonin Islands Japan region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 108 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 35°). N stations = 108. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 108 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 35°). N stations = 108. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_NA_az035.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 126. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Bonin Islands Japan region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 126 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 126. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 126 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 126. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_EU_az320.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Bonin Islands Japan region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_EU_az000.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_PAC_az100.pdf)**
 
-Figure 1. Vertical P seismograms for Bonin Islands Japan region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak- normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 100°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 100°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_PAC_az100.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 28. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Bonin Islands Japan region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak- normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 28. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 28. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_GLOBAL_LF.pdf)**
 
