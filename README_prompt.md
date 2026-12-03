@@ -4,13 +4,13 @@
 
 ```text
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-03 02:30:00 UTC
+RUPTURE IMAGING   2026-12-03 02:40:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              106.1867 core-h | now 6.0 busy | peak 48.9 | cap 50
+Local CPU              107.2899 core-h | now 5.6 busy | peak 48.9 | cap 50
 CPU allocation         22 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           280.41 GB | cap 500 GB
+Project disk           284.02 GB | cap 500 GB
 AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
 Active worker groups   5 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -20,14 +20,14 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 242/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 242/390 catalog-only
-10 km station spacing  11/11 reference events | 242/390 catalog-only
-0.26 of shortest period 11/11 reference events | 242/390 catalog-only
+Backprojection         11/11 reference images complete | 254/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 254/390 catalog-only
+10 km station spacing  11/11 reference events | 254/390 catalog-only
+0.26 of shortest period 11/11 reference events | 254/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            276 federated inventories | 287 event requests finished
+Acquisition            288 federated inventories | 299 event requests finished
 Other event outcomes   4 imaging | 0 insufficient data | 30 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Ready earthquakes are being imaged. Others need federated data.
