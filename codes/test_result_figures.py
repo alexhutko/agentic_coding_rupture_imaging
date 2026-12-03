@@ -29,9 +29,10 @@ class ResultFigureTests(unittest.TestCase):
         self.assertFalse(set(small).intersection(peaks))
         idx = small["snapshot_indices"]
         self.assertLessEqual(len(idx), 6)
-        for key in ("root", "arf_root"):
-            np.testing.assert_array_equal(small["snap_"+key].reshape(len(idx), -1).T,
-                                          fields[key][:,idx])
+        for key, indices in [("root", idx), ("arf_root", small["arf_snapshot_indices"])]:
+            np.testing.assert_array_equal(small["snap_"+key].reshape(len(indices), -1).T,
+                                          fields[key][:,indices])
+            self.assertIn(np.argmax(peaks[key]["pow"]), indices)
         with TemporaryDirectory() as temp:
             folder = Path(temp)
             ev = {"place":"Wenchuan, China"}
@@ -79,6 +80,24 @@ class ResultFigureTests(unittest.TestCase):
         self.assertEqual(bp_plots.snapshot_indices([0, 1, 2], [0, 1, 3]).tolist(), [2])
         self.assertFalse(len(bp_plots.snapshot_indices([0, 1], [0, 0])))
 
+    def test_old_compact_maps_keep_their_true_times(self):
+        # The old snapshot at 4 s has a different source position from the
+        # synthetic maximum at 0 s. Neither map can stand in for the one at 8 s.
+        with TemporaryDirectory() as temp:
+            t = np.arange(12.)
+            cube = np.zeros((4, len(t)))
+            cube[0, 0], cube[1, 4], cube[2, 8] = 9., 3., 6.
+            path = Path(temp) / "cube_TEST.npz"
+            np.savez(path, arf_root=cube)
+            compact = dict(tau=t, lat_vec=[10, 11], lon_vec=[90, 91],
+                           peak_arf_root=cube.max(axis=0), snapshot_indices=[4],
+                           snap_arf_root=[cube[:, 4].reshape(2, 2)],
+                           arf_peak_map=cube[:, 0].reshape(2, 2))
+            idx, maps = bp_plots.response_snapshots(compact, dict(npz=path, name="TEST"),
+                                                   dict(peak_fraction=.05, t_avg=4.))
+            self.assertEqual(idx.tolist(), [0, 4, 8])
+            np.testing.assert_array_equal(np.array(maps).reshape(3, 4), cube[:, idx].T)
+
     def test_each_mapped_pulse_has_a_boxed_time_even_if_weak(self):
         m = dict(track_time=[7, 8, 9, 89], track_pow=[.8, 1, .7, .055],
                  track_lon=[103, 103.1, 103.2, 104], track_lat=[31, 31.1, 31.2, 32])
@@ -89,6 +108,18 @@ class ResultFigureTests(unittest.TestCase):
         self.assertEqual({artist.get_text() for artist in ax.texts}, {"8 s", "89 s"})
         self.assertTrue(all(a.get_bbox_patch() is not None for a in ax.texts))
         plt.close(fig)
+
+    def test_radial_and_backward_free_intercepts(self):
+        t = np.arange(8., 20.)
+        radial = 4 + 3*t
+        radial[t <= 10] = 200
+        m = dict(resolved=True, track_time=t, track_pow=np.ones_like(t),
+                 track_dist=radial, track_s=-(8 + 2*t), l_minus=40., length=90.)
+        fit = bp_metrics.migration_fit(m, "radial")
+        self.assertEqual((fit["speed"], fit["intercept"], fit["start"]), (3., 4., 11.))
+        back = bp_metrics.migration_fit(m, "backward")
+        self.assertEqual((back["speed"], back["intercept"], back["end"]), (2., 8., 16.))
+        self.assertIsNone(bp_metrics.migration_fit(dict(m, resolved=False), "radial"))
 
     def test_count_station_ids_independently_of_success_finding_coordinates(self):
         with TemporaryDirectory() as td:

@@ -8,7 +8,7 @@ import bp_metrics
 import bp_plots
 
 
-def draw(directory, movies=True, peak_files_only=False, array=None):
+def draw(directory, movies=True, peak_files_only=False, array=None, figures=None):
     with (directory / "render-state.json").open() as source:
         state = json.load(source)
     ev, par, arrays = state["ev"], state["par"], state["arrays"]
@@ -18,6 +18,13 @@ def draw(directory, movies=True, peak_files_only=False, array=None):
         raise ValueError(f"Array {array} is absent from {directory}")
     for res in selected:
         res["npz"] = str(directory / Path(res["npz"]).name)
+        if figures:
+            res = dict(res, static_plots=bp_plots.load_plot_data(res, par))
+            for number, plot in [(2, bp_plots.fig_summary), (3, bp_plots.fig_velocity),
+                                 (4, bp_plots.fig_arf)]:
+                if number in figures:
+                    plot(res, ev, par, directory, True)
+            continue
         bp_metrics.export_peak_histories(directory, ev, res)
         if peak_files_only:
             continue
@@ -32,7 +39,7 @@ def draw(directory, movies=True, peak_files_only=False, array=None):
             figure(res, ev, par, directory, True)
         if movies:
             bp_plots.animation(res, ev, par, directory)
-    if array:
+    if array or figures:
         return
     combined = state["combined"]
     if combined:
@@ -54,5 +61,9 @@ if __name__ == "__main__":
     p.add_argument("--no-movies", action="store_true")
     p.add_argument("--peak-files-only", action="store_true", help="Export native-power histories without drawing figures")
     p.add_argument("--array", help="Redraw one named array")
+    p.add_argument("--figures", nargs="+", type=int, choices=[2, 3, 4],
+                   help="Redraw only these figures from an existing event archive")
     a = p.parse_args()
-    draw(a.event_directory, not a.no_movies, a.peak_files_only, a.array)
+    if a.figures and a.peak_files_only:
+        p.error("--figures and --peak-files-only select different outputs")
+    draw(a.event_directory, not a.no_movies, a.peak_files_only, a.array, a.figures)

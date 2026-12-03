@@ -254,6 +254,41 @@ def line_through_origin(t, s, w):
     return float(v), float(v_err)
 
 
+def migration_fit(metrics, branch):
+    """Fit distance = intercept + speed × time to the accepted one-second locations.
+
+    The radial slope describes epicentral distance after the first ten seconds.
+    On the backward branch, distance increases toward negative along-axis position.
+    Use the same points as the backward origin-constrained estimate, ending when
+    that branch first reaches its measured length. Weight each second by beam power.
+    """
+    t = np.asarray(metrics["track_time"])
+    w = np.asarray(metrics["track_pow"])
+    if branch == "radial":
+        distance = np.asarray(metrics["track_dist"])
+        use = t > 10.0
+    elif branch == "backward":
+        distance = -np.asarray(metrics["track_s"])
+        end = metrics["l_minus"]
+        if not (metrics["length"] > 0 and end > 0.25 * metrics["length"]):
+            return None
+        reached = np.flatnonzero(distance >= end)
+        if not len(reached):
+            return None
+        use = (distance > 0) & (t > 0) & (t <= t[reached[0]])
+    else:
+        raise ValueError(f"Unknown migration fit: {branch}")
+    use &= np.isfinite(distance) & np.isfinite(w) & (w > 0)
+    if not metrics["resolved"] or use.sum() < 5:
+        return None
+    times = t[use]
+    speed, error, intercept = weighted_line(times, distance[use], w[use])
+    if not np.isfinite(speed):
+        return None
+    return dict(speed=speed, error=error, intercept=intercept,
+                start=float(times.min()), end=float(times.max()), n=int(use.sum()))
+
+
 def weighted_percentile(values, w, percent):
     """
     The value below which `percent` percent of the total weight lies

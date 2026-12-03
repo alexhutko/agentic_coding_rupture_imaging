@@ -736,14 +736,15 @@ def array_products(directory, name, power=None):
     """Read one array. Rebuild full power grids in RAM only for an explicit replay.
 
     A plotting file contains station traces, travel times, peak histories and
-    selected maps. For a movie use power="root"; numerical audits can request
-    power="both". Historical cube files already contain the full grids.
+    selected maps. For a movie use power="root". Use "arf_root" to recover
+    missing point-source snapshots, or "both" for both stack orders.
+    Historical cube files already contain the full grids.
     """
     import json
 
-    if power not in (None, "root", "both"):
+    if power not in (None, "root", "arf_root", "both"):
         raise ValueError(
-            "Choose root, both, or omit power to read only the stored products"
+            "Choose root, arf_root, both, or omit power to read only the stored products"
         )
     directory = Path(directory)
     path = directory / ("plot_" + name + ".npz")
@@ -758,11 +759,8 @@ def array_products(directory, name, power=None):
             state = json.loads((directory / "render-state.json").read_text())
             ev, par = state["ev"], state["par"]
             if name == "COMBINED":
-                keys = (
-                    ("root", "arf_root")
-                    if power == "root"
-                    else ("lin", "root", "arf_lin", "arf_root")
-                )
+                keys = {"arf_root": ("arf_root",), "root": ("root", "arf_root"),
+                        "both": ("lin", "root", "arf_lin", "arf_root")}[power]
                 for member in state["combined"]["members"]:
                     with array_products(directory, member, power=power) as regional:
                         for k in keys:
@@ -773,11 +771,8 @@ def array_products(directory, name, power=None):
                 yield ChainMap(grid, archive)
                 return
             res = next(row for row in state["arrays"] if row["name"] == name)
-            tr, t0, dt = (
-                archive["beam_traces"],
-                float(archive["beam_t0"]),
-                float(archive["tr_dt"]),
-            )
+            tr = archive["beam_traces"]
+            t0, dt = float(archive["beam_t0"]), float(archive["tr_dt"])
             delay = time_shifts(
                 grid["glat"],
                 grid["glon"],
@@ -799,10 +794,10 @@ def array_products(directory, name, power=None):
                 res["fmin"],
                 res["fmax"],
             )
-            for prefix, samples, statics in (
-                ("", tr, shift),
-                ("arf_", pulse, np.zeros_like(shift)),
-            ):
+            inputs = [("arf_", pulse, np.zeros_like(shift))]
+            if power != "arf_root":
+                inputs.insert(0, ("", tr, shift))
+            for prefix, samples, statics in inputs:
                 scan = stack(
                     samples,
                     t0,

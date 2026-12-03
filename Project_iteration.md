@@ -2,6 +2,14 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 3, 2026 UTC · migration plots and array-response snapshots
+
+The Mandalay European-array summary used a 150 s color scale for locations spanning 4–55 s. Three unlabeled lines made it difficult to read migration speeds. Figure 2 now labels the 2, 3 and 4 km/s lines and uses the time range of the accepted locations. For this array, 26 isolated locations between 16 and 55 s give a beam-power-weighted radial slope of 5.20 km/s. The map places the 29 s and 54 s pulses on opposite sides of the epicenter. A single radial slope therefore cannot establish a rupture speed along one fault segment. Figure 3 gives both origin-constrained and free-intercept fits on an eligible backward branch. [Mandalay European-array summary](catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/Mandalay_fig2_summary_EU_az320.pdf)
+
+Figure 4 previously sampled the synthetic point source at the observed pulse times. In the Mandalay example, this omitted the strongest synthetic response at origin time. Each column now selects its own pulses. The observed maximum is at 29 s and the synthetic maximum is at 0 s. [Observed and synthetic snapshots](catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/Mandalay_fig4_arf_EU_az320.pdf)
+
+For the disputed Palu MUSIC record section, the investigator requested varying the MCCC window length. The comparison should hold the 26 stations, passband and lag convention fixed and show which P pulse each window aligns. The independent Palu source locations remain withdrawn pending that check. [Palu record section](validation/music-reference/README.md#palu-indonesia)
+
 ## December 2, 2026 UTC · retaining the Hann taper tails
 
 The investigator asked whether the low-weight tails of the 5 s and 10 s Hann averages justified their cost, using only 100 and 25 stations in Europe and Alaska. The four Wenchuan arrays were imaged at 10%, 20%, 30% and 50% cutoff, changing each window separately and both together. Cutting both at 10% preserved the 31 signed second-root peak times and grid locations. At 20% one peak shifted 4.45 km on the catalog grid. All four joint cutoffs preserved the common-track speed within 0.014 km/s. The 20% cutoff saved an estimated 3.4 s of a 749 s event. The catalog retains the full tapers. [Peak shifts, faint power, timings and movies](validation/hann-trimming/README.md)

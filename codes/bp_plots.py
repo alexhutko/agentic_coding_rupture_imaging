@@ -25,7 +25,8 @@ Outputs: PNG (300 dpi), optionally PDF, and a caption text file next to
 Conventions (the same in every figure, so that events, arrays and later
 methods can be compared directly)
     - Power maps run from white through brown to purple as beam power increases.
-    - Source time uses the full post-origin imaging interval for every array.
+    - Figure 2 colors locations from the earliest to the latest accepted second.
+      Multi-array and two-stack comparisons share the event time scale.
     - Circle area proportional to beam power; bursts have a thick outline.
     - All maps of one event have the same extent (the grid) and are drawn
       in plain longitude/latitude with the aspect ratio 1/cos(latitude).
@@ -99,13 +100,6 @@ def static_maps(fields, par, histories):
     """Keep the maps used on paper and the peak curves. Full time series stay in RAM."""
     out = {}
     shape = (len(fields["lat_vec"]), len(fields["lon_vec"]))
-    indices = snapshot_indices(
-        fields["tau"],
-        histories["root"]["pow"],
-        par["peak_fraction"],
-        max(1.0, 0.5 * par["t_avg"]),
-    )
-    out["snapshot_indices"] = indices
     for key in ("lin", "root", "arf_lin", "arf_root"):
         peak = histories[key]
         out["peak_" + key] = peak["pow"]
@@ -113,7 +107,10 @@ def static_maps(fields, par, histories):
             summed = fields[key].sum(axis=1).reshape(shape)
             out["sum_" + key] = summed / max(float(summed.max()), np.finfo("f4").tiny)
         if key in ("root", "arf_root"):
-            out["snap_" + key] = fields[key][:, indices].T.reshape((-1, *shape))
+            indices = snapshot_indices(fields["tau"], peak["pow"], par["peak_fraction"],
+                                       max(1.0, 0.5 * par["t_avg"]))
+            out["snapshot_indices" if key == "root" else "arf_snapshot_indices"] = indices
+            out["snap_" + key] = fields[key][:, indices].T.reshape((len(indices), *shape))
         if key in ("lin", "root"):
             for item in ("lat", "lon", "median"):
                 out[item + "_" + key] = peak[item]
@@ -135,7 +132,7 @@ def load_plot_data(res, par):
             for k in z.files:
                 if (
                     k.startswith(("sum_", "peak_", "snap_", "arf_peak_"))
-                    or k == "snapshot_indices"
+                    or k in ("snapshot_indices", "arf_snapshot_indices")
                 ):
                     d[k] = z[k]
         else:
@@ -276,19 +273,20 @@ def speed_lines(ax, t_hi, s_hi, both_signs=False):
         ax.plot([0.0, t_hi], [0.0, v * t_hi], color="0.6", lw=0.7, zorder=1)
         if both_signs:
             ax.plot([0.0, t_hi], [0.0, -v * t_hi], color="0.6", lw=0.7, zorder=1)
-        t_lab = min(0.97 * t_hi, 0.97 * s_hi / v)
+        t_lab = min(0.96 * t_hi, 0.94 * s_hi / v)
         ax.text(
             t_lab,
             v * t_lab,
-            "%.0f km/s " % v,
-            fontsize=6.5,
+            "%.0f km/s" % v,
+            fontsize=7,
             color="0.25",
             ha="right",
             va="bottom",
             rotation=math.degrees(math.atan2(v, 1.0)),
             rotation_mode="anchor",
             transform_rotates_text=True,
-            zorder=2,
+            zorder=6,
+            path_effects=[patheffects.withStroke(linewidth=2.6, foreground="white")],
         )
 
 
@@ -369,14 +367,14 @@ def label_peak_times(ax, lon, lat, times):
                                         shrinkA=0, shrinkB=2))
 
 
-def draw_track(ax, m, par, label_bursts=True):
+def draw_track(ax, m, par, label_bursts=True, color_limits=None):
     """Draw a continuous track only between consecutive isolated peak locations."""
     from matplotlib.collections import LineCollection
 
     time = np.asarray(m["track_time"])
     power = np.asarray(m["track_pow"])
     lon, lat = np.asarray(m["track_lon"]), np.asarray(m["track_lat"])
-    c1, c2 = time_limits(par)
+    c1, c2 = color_limits if color_limits is not None else time_limits(par)
     idx = track_pulses(m) if label_bursts else np.arange(len(time))
     if label_bursts and len(time) > 1:
         xy = np.column_stack((lon, lat))
@@ -532,7 +530,7 @@ def save_figure(fig, ev, out_dir, base, caption, make_pdf):
     print("Figure written: %s" % png)
 
 
-def power_curves(ax, d, res, par, with_dots=True):
+def power_curves(ax, d, res, par, with_dots=True, color_limits=None):
     """
     Peak beam power against time: Nth-root stack (gray fill), linear stack
     (blue line), array response (red dashes); dots colored by time as on
@@ -565,7 +563,7 @@ def power_curves(ax, d, res, par, with_dots=True):
         label="array response (point source)",
     )
     if with_dots and len(m["track_time"]) > 0:
-        c1, c2 = time_limits(par)
+        c1, c2 = color_limits if color_limits is not None else time_limits(par)
         idx = track_pulses(m)
         ax.scatter(
             np.asarray(m["track_time"])[idx],
@@ -824,6 +822,10 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
     """Time-integrated power, source migration and the peak beam-power history."""
     d = load_plot_data(res, par)
     m = res["m_root"]
+    tau = np.asarray(m["track_time"])
+    color_limits = (tau.min(), tau.max()) if len(tau) else (0., 1.)
+    if len(tau) == 1:
+        color_limits = (tau[0] - 0.5, tau[0] + 0.5)
     fig = plt.figure(figsize=(7.6, 6.5))
     gs = fig.add_gridspec(
         3,
@@ -841,7 +843,7 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
     ax = fig.add_subplot(gs[0, 0])
     im = draw_image(ax, d["sum_root"], d)
     draw_base(ax, d, ev)
-    sc = draw_track(ax, m, par)
+    sc = draw_track(ax, m, par, color_limits=color_limits)
     if res["kind"] == "regional":
         array_arrow(ax, res["az_center"], left=True)
     x1, x2, y1, y2 = map_extent(d)
@@ -861,12 +863,10 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
     )
     ax.set_title("(a) Time-integrated beam power", loc="left", fontsize=9)
     ax = fig.add_subplot(gs[0, 1])
-    tau = np.asarray(m["track_time"])
     dist = np.asarray(m["track_dist"])
     power = np.asarray(m["track_pow"])
     t_hi, d_hi = par.get("migration_axes", migration_limits([res]))
-    for v in (2.0, 3.0, 4.0):
-        ax.plot([0, t_hi], [0, v * t_hi], color=".80", lw=0.65, zorder=1)
+    speed_lines(ax, t_hi, d_hi)
     if len(tau):
         ax.scatter(
             tau,
@@ -874,8 +874,8 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
             s=7 + 47 * power,
             c=tau,
             cmap=bp_params.TIME_CMAP,
-            vmin=0,
-            vmax=par["t_end"],
+            vmin=color_limits[0],
+            vmax=color_limits[1],
             edgecolors=".18",
             lw=0.45,
             zorder=2,
@@ -896,16 +896,35 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
         ylabel="Distance from epicenter (km)",
     )
     ax.set_title("(b) Rupture migration vs. time", loc="left", fontsize=9)
+    fit = bp_metrics.migration_fit(m, "radial")
+    if fit:
+        tt = np.array([fit["start"], fit["end"]])
+        ax.plot(tt, fit["intercept"] + fit["speed"] * tt, "--", color="black",
+                lw=1.1, label=f"Radial fit  {fit['speed']:.2f} km/s")
+        ax.legend(loc="upper left", frameon=True, facecolor="white", edgecolor="none")
     for col, artist, title in [
         (0, im, "Time-integrated relative beam power"),
         (1, sc, "Time after origin (s)"),
     ]:
         cax = fig.add_subplot(gs[1, col])
+        if col == 1 and len(tau) <= 1:
+            cax.set_axis_off()
+            if len(tau):
+                cax.scatter(.44, .5, s=25, color=sc.cmap(.5), edgecolors="k", lw=.5,
+                            transform=cax.transAxes)
+                cax.text(.5, .5, f"{tau[0]:g} s", va="center", transform=cax.transAxes)
+            continue
         bar = fig.colorbar(artist, cax=cax, orientation="horizontal")
+        if col == 1:
+            # Print both endpoints so a reader can recover the time of the
+            # first and last symbols even when they fall between round ticks.
+            lo, hi = color_limits
+            ticks = [v for v in bar.get_ticks() if lo + .12*(hi-lo) < v < hi - .12*(hi-lo)]
+            bar.set_ticks([lo, *ticks, hi])
         bar.set_label(title, fontsize=8)
         bar.ax.tick_params(labelsize=7)
     ax = fig.add_subplot(gs[2, :])
-    power_curves(ax, d, res, par)
+    power_curves(ax, d, res, par, color_limits=color_limits)
     ax.legend(loc="upper right", fontsize=6.8, frameon=False)
     ax.set_title("(c) Peak beam power", loc="left", fontsize=9)
     caption = (
@@ -914,7 +933,13 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
         + ". Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above "
         + format(par["peak_fraction"], ".0%")
         + " of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. "
-        "The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum."
+        "The star is the epicenter. Gray lines mark constant radial speeds. "
+        + (f"The dashed line fits epicentral distance at {fit['n']} isolated maxima from "
+           f"{fit['start']:g} to {fit['end']:g} s, weighted by beam power. Its slope is "
+           f"{fit['speed']:.2f} km/s and its free intercept is {fit['intercept']:.1f} km. "
+           if fit else ("The array does not resolve the spatial extent of the source. "
+                        if not m["resolved"] else "Too few isolated locations follow 10 s for a radial fit. "))
+        + "Each curve in panel c is normalized to its own maximum."
         + caption_tail(res, par)
     )
     save_figure(fig, ev, out_dir, "fig2_summary_" + res["name"], caption, make_pdf)
@@ -996,8 +1021,9 @@ def fig_velocity(res, ev, par, out_dir, make_pdf):
                 label="same points, free intercept: %.2f +- %.2f km/s"
                 % (m["speed_free"], m["speed_free_err"]),
             )
-        if m["speed_neg"] == m["speed_neg"]:
-            tt = np.array([0.0, t_hi])
+        backward = bp_metrics.migration_fit(m, "backward")
+        if backward:
+            tt = np.array([0.0, backward["end"]])
             ax.plot(
                 tt,
                 -m["speed_neg"] * tt,
@@ -1005,9 +1031,12 @@ def fig_velocity(res, ev, par, out_dir, make_pdf):
                 lw=1.5,
                 ls=":",
                 zorder=5,
-                label="backward side, through the origin: %.2f +- %.2f km/s"
-                % (m["speed_neg"], m["speed_neg_err"]),
+                label="backward, through origin: %.2f km/s" % m["speed_neg"],
             )
+            tt = np.array([backward["start"], backward["end"]])
+            ax.plot(tt, -(backward["intercept"] + backward["speed"] * tt),
+                    color="#542788", lw=1.4, ls="--", zorder=5,
+                    label=f"backward, free intercept: {backward['speed']:.2f} km/s")
         for side, sign in [("l_plus", 1.0), ("l_minus", -1.0)]:
             if m[side] > 0.0:
                 ax.axhline(sign * m[side], color="0.35", lw=0.6, ls="-.", zorder=2)
@@ -1043,7 +1072,9 @@ def fig_velocity(res, ev, par, out_dir, make_pdf):
         "directions. Thick black line: power-weighted least-squares line through the origin (the "
         "hypocenter at the origin time) for the points on the positive side up to the time the far end is "
         "reached; this is the speed quoted. Thin dashed black line: the same points with a free "
-        "intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90%% of "
+        "intercept. On a measurable backward branch, dotted black and dashed purple lines show the "
+        "origin-constrained and free-intercept fits to the same points. A positive backward speed "
+        "denotes motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between which 90%% of "
         "the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the "
         "same projection for the array response, i.e. the apparent motion that a stationary point "
         "source would show. The slope measures apparent migration along this axis."
@@ -1063,7 +1094,7 @@ def fig_velocity(res, ev, par, out_dir, make_pdf):
 # Figure 4: data and array response side by side
 # ----------------------------------------------------------------------
 def snapshot_indices(times, power, fraction=0.05, separation_s=5.0, limit=6):
-    """Select distinct observed pulses, retaining the absolute maximum unconditionally.
+    """Select local maxima of one power history, always including its strongest pulse.
 
     A flat peak is represented once. Rank the remaining local maxima by power
     and require the stated time separation from every stronger selected pulse.
@@ -1090,19 +1121,44 @@ def snapshot_indices(times, power, fraction=0.05, separation_s=5.0, limit=6):
     return np.asarray(sorted(selected), dtype=int)
 
 
+def response_snapshots(d, res, par):
+    """Recover the synthetic maps at their own peak times from either archive format.
+
+    Older compact files saved synthetic maps at the observed pulse times plus the
+    strongest synthetic map. Replay only the point source if a secondary peak is
+    missing. The observed station seismograms never need to be stacked for this.
+    """
+    if "arf_snapshot_indices" in d:
+        return d["arf_snapshot_indices"], d["snap_arf_root"]
+    curve = d["peak_arf_root"]
+    selected = snapshot_indices(d["tau"], curve, par["peak_fraction"], max(1., 0.5 * par["t_avg"]))
+    stored = dict(zip(d["snapshot_indices"], d["snap_arf_root"]))
+    stored[int(np.argmax(curve))] = d["arf_peak_map"]
+    missing = [j for j in selected if j not in stored]
+    if missing:
+        with bp_stack.array_products(Path(res["npz"]).parent, res["name"], power="arf_root") as saved:
+            data = saved["arf_root"][:, missing].T
+            if not np.allclose(data.max(axis=1), curve[missing], rtol=1e-5, atol=0):
+                raise ValueError(f"Replayed point-source power differs from the saved history for {res['name']}")
+            for j, frame in zip(missing, data):
+                stored[j] = frame.reshape(len(d["lat_vec"]), len(d["lon_vec"]))
+    return selected, [stored[j] for j in selected]
+
+
 def fig_arf(res, ev, par, out_dir, make_pdf):
     """Figure 4: data (left) and array response (right), same extent and colors."""
     d = load_plot_data(res, par)
     tau = d["tau"]
     separation = max(1.0, 0.5 * par["t_avg"])
-    observed_curve = d["peak_root"]
-    snapshots = d["snapshot_indices"]
-    times = tau[snapshots]
-    response_curve = d["peak_arf_root"]
+    arf_indices, arf_maps = response_snapshots(d, res, par)
+    series = [("root", "DATA", d["snapshot_indices"], d["snap_root"]),
+              ("arf_root", "ARRAY RESPONSE", arf_indices, arf_maps)]
     with open(os.path.join(out_dir, event_filename(ev, "fig4_snapshot_times_" + res["name"] + ".tsv")), "w") as out:
-        print("time_after_origin_s\tobserved_peak_fraction\tpoint_source_peak_fraction", file=out)
-        for j in snapshots:
-            print(f"{tau[j]:g}\t{observed_curve[j]/observed_curve.max():.7f}\t{response_curve[j]/response_curve.max():.7f}", file=out)
+        print("series\ttime_after_origin_s\tpeak_fraction", file=out)
+        for key, _, indices, _ in series:
+            curve = d["peak_" + key]
+            for j in indices:
+                print(f"{'observed' if key == 'root' else 'point_source'}\t{tau[j]:g}\t{curve[j]/curve.max():.7f}", file=out)
     fig = plt.figure(figsize=(7.5, 9.2))
     outer = fig.add_gridspec(
         3,
@@ -1117,9 +1173,8 @@ def fig_arf(res, ev, par, out_dir, make_pdf):
     )
     fig.suptitle(title_text(res, ev, par), fontsize=9, y=0.95)
     add_banner(fig, res, par)
-    for col, (key, label) in enumerate(
-        [("root", "DATA"), ("arf_root", "ARRAY RESPONSE")]
-    ):
+    for col, (key, label, snapshots, maps) in enumerate(series):
+        times = tau[snapshots]
         peak = d["peak_" + key]
         curve = peak / peak.max()
         # top: time-summed image
@@ -1131,14 +1186,14 @@ def fig_arf(res, ev, par, out_dir, make_pdf):
         if res["kind"] == "regional":
             array_arrow(ax, res["az_center"])
         ax.set_title("%s: summed over time" % label, loc="left")
-        # Use the same observed pulse times in both columns. With a single
-        # scale throughout each series, a weak point-source tail stays weak.
+        # A response with just one peak has one readable map. All maps cover
+        # the same geographic bounds and use one amplitude scale per series.
         columns = max(1, min(3, len(snapshots)))
         inner = outer[1, col].subgridspec(max(1, math.ceil(len(snapshots) / columns)),
                                           columns, hspace=0.20, wspace=0.06)
         for k, j in enumerate(snapshots):
             ax = fig.add_subplot(inner[k // columns, k % columns])
-            draw_image(ax, d["snap_" + key][k] / peak.max(), d)
+            draw_image(ax, maps[k] / peak.max(), d)
             draw_base(ax, d, ev, ticks=False, scale=(k == len(snapshots) - 1))
             percent = 100 * curve[j]
             power_text = "<0.1%" if 0 < percent < 0.1 else f"{percent:.1f}%"
@@ -1173,8 +1228,8 @@ def fig_arf(res, ev, par, out_dir, make_pdf):
         f"Figure 4. Observed beam power (left) and the response to a point source at the hypocenter "
         f"(right). The synthetic P pulse is a triangle {par['tri_width']:g} s wide, filtered and "
         "stacked with the observed array geometry. Top maps show time-integrated power, each scaled "
-        "to its maximum. Both snapshot series use the observed local maxima marked on the lower "
-        f"left curve, including its 100% maximum. Up to six pulses separated by at least {separation:g} s "
+        "to its maximum. Each column shows local maxima of its own power history. Open circles below "
+        f"identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least {separation:g} s "
         f"are shown. Additional pulses must reach {par['peak_fraction']:.0%} after origin. "
         "Snapshot color and printed percentages are relative to the maximum over all times in "
         "that column. The final snapshot in each series carries a distance scale."
