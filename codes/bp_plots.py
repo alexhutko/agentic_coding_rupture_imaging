@@ -693,119 +693,81 @@ def station_map(arrays, ev, out_dir, make_pdf):
 
 
 def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
-    """Station coverage and the first 35 seconds surrounding the direct P onset."""
-    with np.load(res["npz"]) as z:
-        d = {
-            k: z[k]
-            for k in (
-                "tr_t0",
-                "tr_dt",
-                "tr_bp",
-                "tr_bb",
-                "used_dist",
-                "used_shift",
-                "used_az",
-                "all_keep",
-                "all_az",
-                "all_dist",
-            )
-        }
-    t = d["tr_t0"] + d["tr_dt"] * np.arange(d["tr_bp"].shape[1])
-    dist, shift = d["used_dist"], d["used_shift"]
-    fig = plt.figure(figsize=(7.2, 8.0))
-    gs = fig.add_gridspec(
-        3,
-        2,
-        height_ratios=[2.55, 1.23, 0.89],
-        left=0.09,
-        right=0.98,
-        top=0.939,
-        bottom=0.062,
-        hspace=0.36,
-        wspace=0.21,
+    """Locate the stations and show their P arrivals on the same time axes before and after MCCC."""
+    from p_wave_sections import (
+        correlation_comb, display_bands, display_end, distance_comb, load_records,
+        normalize_rows, shifted_records, stack_cc,
     )
-    fig.suptitle(title_text(res, ev, par), fontsize=10, y=0.986)
+
+    d = res.get("records") or load_records(res["npz"])
+    broad, band, dt = display_bands(d["tr_bb"], d["tr_bp"], float(d["tr_dt"]))
+    t0, dist, shifts = float(d["tr_t0"]), d["used_dist"], d["used_shift"]
+    cc = stack_cc(broad, t0, dt, shifts, res["first_P_s"], res["kind"] == "global")
+    end = display_end(broad, t0, dt, shifts, par["t_end"])
+    seconds = np.arange(-5, end + dt / 2, dt)
+    shifted = normalize_rows(shifted_records(band, t0, dt, shifts, seconds))
+    stations = distance_comb(dist)
+    overlays = correlation_comb(cc, maximum=12)
+    fig = plt.figure(figsize=(6.35, 8.35))
+    gs = fig.add_gridspec(3, 2, height_ratios=[1.58, 1.15, .89],
+                          left=.115, right=.97, top=.93, bottom=.065, hspace=.40, wspace=.27)
+    fig.suptitle(title_text(res, ev, par), fontsize=10, y=.985)
     ax = fig.add_subplot(gs[0, 0])
     station_projection(ax, ev)
-    for mask, color, size, label in [
-        (~d["all_keep"], ".69", 5, "excluded"),
-        (d["all_keep"], "#cb3434", 13, "used"),
-    ]:
-        az = np.radians(d["all_az"][mask])
-        dd = d["all_dist"][mask]
-        ax.scatter(
-            dd * np.sin(az),
-            dd * np.cos(az),
-            s=size,
-            facecolor=color,
-            edgecolor="white",
-            linewidth=0.2,
-            label=label,
-            zorder=3,
-        )
+    exclude = ~d["all_keep"]
+    az = np.radians(d["all_az"][exclude])
+    dd = d["all_dist"][exclude]
+    ax.scatter(dd*np.sin(az),dd*np.cos(az),s=5,c=".69",linewidths=0,label="Excluded")
+    az = np.radians(d["used_az"])
+    # Draw the least coherent accepted stations last so dense clusters cannot hide them.
+    sort = np.argsort(cc)[::-1]
+    dots = ax.scatter((dist*np.sin(az))[sort], (dist*np.cos(az))[sort], c=cc[sort],
+                      cmap="RdBu_r", vmin=-1, vmax=1, s=13, edgecolors=".35",
+                      linewidths=.18,zorder=3)
     ax.set_title("(a) Stations", loc="left")
-    ax.legend(loc="lower left", fontsize=6, framealpha=0.9)
-    ax = fig.add_subplot(gs[0, 1])
-    ax.axis("off")
-    notes = [
-        "N stations = %d" % res["n_used"],
-        "Epicentral distance %.0f°–%.0f°" % tuple(res["dist_range"]),
-        "Mean long-period correlation %.2f" % res["mean_cc_lo"],
-        "RMS static correction %.2f s" % res["rms_shift"],
-        "Peak normalization window −5 to %+.1f s" % res["norm_win_end"],
-        "",
-        "Station quality control",
-    ]
-    notes.extend(
-        "%s  ·  %d" % (reason, count) for reason, count in res["culls"].items()
-    )
-    ax.text(0.01, 0.98, "\n".join(notes), va="top", fontsize=7.4, linespacing=1.3)
-    for col, sh in enumerate((np.zeros(len(dist)), shift)):
-        ax = fig.add_subplot(gs[1, col])
-        record_section(ax, t, d["tr_bp"], dist, sh, -5, 30, res["norm_win_end"])
-        ax.axvline(0, color=".5", lw=0.55)
-        ax.set_title("(b) Predicted P" if col == 0 else "(c) MCCC shifted", loc="left")
-        ax.set_xlabel("Time after P (s)")
-        ax.set_ylabel("Epicentral distance (°)" if col == 0 else "")
-    x = np.arange(-5, 30 + d["tr_dt"] / 2, d["tr_dt"])
-    for j, key in enumerate(("tr_bb", "tr_bp")):
-        ax = fig.add_subplot(gs[2, j])
-        waves = []
-        for i in range(len(dist)):
-            w = np.interp(x + shift[i], t, d[key][i])
-            peak = np.max(abs(w))
-            if peak > 0:
-                w = w / peak
-                waves.append(w)
-                ax.plot(
-                    x,
-                    w,
-                    color=".34",
-                    alpha=max(0.07, min(0.35, 8 / len(dist))),
-                    lw=0.45,
-                )
-        if waves:
-            ax.plot(x, np.mean(waves, axis=0), color="k", lw=1.0)
-        ax.axvline(0, color=".5", lw=0.5)
-        ax.set(xlim=(-5, 30), ylim=(-1.08, 1.08), xlabel="Time after P (s)")
-        ax.set_title(
-            "(d) MCCC shifted · 0.02–2 Hz"
-            if j == 0
-            else "(e) MCCC shifted · %.2g–%.2g Hz" % (res["fmin"], res["fmax"]),
-            loc="left",
-        )
-        if j == 0:
-            ax.set_ylabel("Normalized amplitude")
-    caption = (
-        "Figure 1. Vertical P seismograms for "
-        + ev["place"]
-        + ". Red stations enter the stack. Gray stations were excluded. "
-        "Panels b and c show the same records at their epicentral distances before and after the static corrections. "
-        "Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). "
-        "All four seismogram panels span −5 to +30 s relative to P."
-        + caption_tail(res, par)
-    )
-    save_figure(fig, ev, out_dir, "fig1_data_" + res["name"], caption, make_pdf)
+    ax.legend(loc="lower left",fontsize=6)
+    notes = fig.add_subplot(gs[0, 1])
+    notes.axis("off")
+    lines = [f"N stations = {res['n_used']}",
+             "Epicentral distance %.0f°–%.0f°" % tuple(res["dist_range"]),
+             "Median 0.02–1 Hz P-stack CCC = %.2f" % np.nanmedian(cc),
+             "RMS station correction %.2f s" % res["rms_shift"], "", "Station selection"]
+    lines.extend(f"{reason}  ·  {count}" for reason,count in res["culls"].items())
+    notes.text(0,.98,"\n".join(lines),va="top",fontsize=6.8,linespacing=1.23)
+    bar=fig.colorbar(dots,cax=notes.inset_axes([.01,.075,.78,.044]),orientation="horizontal",
+                     ticks=[-1,-.5,0,.5,1])
+    bar.set_label("0.02–1 Hz P-stack CCC",fontsize=7)
+    bar.ax.tick_params(labelsize=6)
+    # A shared amplitude scale for each station permits a visual timing comparison.
+    corrected = shifted_records(band[stations],t0,dt,shifts[stations],seconds)
+    predicted = shifted_records(band[stations],t0,dt,np.zeros(len(stations)),seconds)
+    peak = np.maximum(abs(corrected).max(axis=1),abs(predicted).max(axis=1))
+    gain = .81 * max(1.,np.ptp(dist))/max(1,24-1)
+    for col,(title,waves) in enumerate((("(b) Predicted P",predicted),("(c) MCCC shifted",corrected))):
+        ax=fig.add_subplot(gs[1,col])
+        for i,w in enumerate(waves):
+            ax.plot(seconds,dist[stations[i]] + gain*w/max(peak[i],1.e-20),color=".14",lw=.51)
+        ax.axvline(0,color=".62",lw=.55,zorder=0)
+        ax.set(xlim=(-5,end),ylim=(dist.min()-1.2*gain,dist.max()+1.2*gain),xlabel="Time after P (s)")
+        ax.set_title(title, loc="left")
+        if col==0: ax.set_ylabel("Epicentral distance (°)")
+    for col,(title,waves) in enumerate((("(d) MCCC shifted · 0.02–1 Hz",normalize_rows(shifted_records(broad,t0,dt,shifts,seconds))),
+                                    (f"(e) MCCC shifted · {res['fmin']:.2g}–{res['fmax']:.2g} Hz",shifted))):
+        ax=fig.add_subplot(gs[2,col])
+        for w in waves[overlays]:
+            ax.plot(seconds,w,color=".53",lw=.53,alpha=.78)
+        ax.plot(seconds,waves.mean(axis=0),color="black",lw=1.1)
+        ax.axvline(0,color=".62",lw=.55,zorder=0)
+        ax.set(xlim=(-5,end),ylim=(-1.06,1.06),xlabel="Time after P (s)")
+        ax.set_title(title,loc="left",fontsize=8)
+        if col==0: ax.set_ylabel("Normalized amplitude")
+    caption=(f"Figure 1. Vertical P seismograms for {ev['place']}. Accepted stations are colored by signed "
+             "first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. "
+             f"Panels b and c show the same {len(stations)} stations sampled by distance at the imaging band. "
+             f"Panels d and e show {len(overlays)} traces sampled across the accepted CCC range and the mean of all "
+             f"{len(dist)} peak-normalized traces (black). All four panels span −5 to +{end} s."
+             +caption_tail(res,par))
+    save_figure(fig,ev,out_dir,"fig1_data_"+res["name"],caption,make_pdf)
 
 
 def migration_limits(arrays):
@@ -1618,7 +1580,10 @@ def animation(res, ev, par, out_dir, fields=None):
         fname = os.path.join(
             out_dir, event_filename(ev, "anim_" + res["name"] + ".mp4")
         )
-        writer = mpl_animation.FFMpegWriter(
+        from movie_frames import BeamMovieWriter
+        writer = BeamMovieWriter(
+            maps=images, markers=[*circles, *dots], time_label=time_label,
+            cursor=cursor, legend=ax.get_legend(),
             fps=6,
             codec="h264",
             extra_args=[

@@ -240,6 +240,8 @@ def image(job):
             "bp_metrics.py",
             "bp_params.py",
             "bp_plots.py",
+            "p_wave_sections.py",
+            "movie_frames.py",
             "bp_stack.py",
             "run_BP.py",
         ):
@@ -251,6 +253,10 @@ def image(job):
                 / ("snapshot.tsv" if mode == "snapshot" else "acquisition.tsv")
             ).read_bytes()
         )
+        with (ROOT / "catalog/array_alignment.tsv").open() as rules:
+            for rule in csv.DictReader(rules, delimiter="\t"):
+                if rule["event"] == case:
+                    stamp.update(repr(sorted(rule.items())).encode())
         digest = stamp.hexdigest()
         if (
             report.exists()
@@ -291,6 +297,8 @@ def image(job):
                 str(dest),
                 "-prepared",
             ]
+            if mode == "backprojection":
+                command.append("-discard-plot-files")
             logpath = catalog / (case + ".log")
             with logpath.open("w") as log:
                 runner = subprocess.run(
@@ -377,6 +385,9 @@ def image(job):
 
 
 def main():
+    sys.path.insert(0, str(ROOT))
+    from resource_monitoring.common import nice_catalog_work
+    nice_catalog_work()
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
         "--stage",

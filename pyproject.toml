@@ -10,9 +10,10 @@ requires-python = ">=3.11"
 dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "pyproj", "requests", "aiohttp>=3.9", "Pillow", "numba>=0.59"]
 
 [tool.setuptools]
-package-dir = {"" = "codes", "resource_monitoring" = "resource_monitoring", "map_data" = "map_data"}
-py-modules = ["bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events", "plot_event", "federated", "download_queue", "music", "run_MUSIC", "check_music_reference", "prepare_catalog_travel_times", "earthscope_archive", "publish_reference", "seed_observations"]
-packages = ["resource_monitoring", "map_data"]
+package-dir = {"" = "codes", "resource_monitoring" = "resource_monitoring", "map_data" = "map_data", "rupture_imaging_catalog" = "catalog"}
+py-modules = ["bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "movie_frames", "p_wave_sections", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events", "plot_event", "federated", "download_queue", "music", "run_MUSIC", "check_music_reference", "prepare_catalog_travel_times", "earthscope_archive", "publish_reference", "seed_observations"]
+packages = ["resource_monitoring", "map_data", "rupture_imaging_catalog"]
 
 [tool.setuptools.package-data]
 map_data = ["*.txt"]
+rupture_imaging_catalog = ["array_alignment.tsv"]

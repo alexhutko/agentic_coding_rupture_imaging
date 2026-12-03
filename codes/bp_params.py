@@ -289,3 +289,19 @@ def event_filename(ev, base):
     ascii_name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
     prefix = re.sub(r"[^A-Za-z0-9]+", "_", ascii_name).strip("_")
     return prefix + "_" + base
+
+
+def array_alignment_settings(event_name):
+    """Read the reviewed first-P settings, keyed by receiving array for this earthquake."""
+    import csv
+    from pathlib import Path
+    from importlib.resources import files
+
+    table = Path(__file__).resolve().parents[1] / "catalog" / "array_alignment.tsv"
+    if not table.is_file():
+        table = files("rupture_imaging_catalog").joinpath("array_alignment.tsv")
+    with table.open() as rows:
+        return {
+            row["array"]: {k: float(row[k]) for k in ("first_fraction", "broad_cc_min") if row[k]}
+            for row in csv.DictReader(rows, delimiter="\t") if row["event"] == event_name
+        }

@@ -26,3 +26,10 @@ Lingsen Meng, Han Bao and Tian Feng distribute MUSICBP, including the SAC exampl
 ## Cartography
 
 The station and source maps use Natural Earth coastlines at 1:110 million and 1:10 million. Trench coordinates come from the file distributed with the IRIS DMC backprojection release. The brown-to-purple beam-power palette follows the presentation of Lay, Ye, Ammon, Dunham and Koper (2016). [Natural Earth vectors](https://github.com/nvkelso/natural-earth-vector/tree/ca96624a56bd078437bca8184e78163e5039ad19/geojson) · [IRIS DMC license](map_data/LICENSE-IRIS-DMC) · [IRIS DMC trench file](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/assets/global_trenches_AV.txt) · [Lay et al. (2016)](https://doi.org/10.1002/2016GL069931)
+
+
+## Gorkha and Tohoku array comparisons
+
+- Meng, L., Zhang, A. and Yagi, Y. (2016). Improving back projection imaging with a novel physics-based aftershock calibration approach. A case study of the 2015 Gorkha earthquake. *Geophysical Research Letters*. [Article](https://doi.org/10.1002/2015GL067034)
+- Zhang and colleagues (2016). Multiarray rupture imaging of the devastating 2015 Gorkha, Nepal, earthquake sequence. *Geophysical Research Letters*. [Article](https://doi.org/10.1002/2015GL066657)
+- Meng, L., Inbal, A. and Ampuero, J.-P. (2011). A window into the complexity of the dynamic rupture of the 2011 Mw 9 Tohoku-Oki earthquake. *Geophysical Research Letters*. [Article](https://doi.org/10.1029/2011GL048118)

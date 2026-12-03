@@ -124,6 +124,10 @@ def read_command_line():
         help="use the previously acquired federated inputs for this event",
     )
     p.add_argument(
+        "-discard-plot-files", action="store_true",
+        help="remove intermediate array plotting files once the figures and movies are complete",
+    )
+    p.add_argument(
         "-localdir",
         type=str,
         default=None,
@@ -347,6 +351,9 @@ def prepare_array(job):
     )
     lower = par.get("first_highpass") or (0.025 if antarctic else 0.05)
     fraction = par.get("first_fraction")
+    reviewed = par.get("array_alignment", {}).get(name, {})
+    if fraction is None and "first_fraction" in reviewed:
+        fraction = reviewed["first_fraction"]
     if fraction is None and antarctic:
         fraction = 0.25
     lag = par.get("first_lag_override") or (7.5 if antarctic else par["xc_maxlag"])
@@ -477,6 +484,23 @@ def prepare_array(job):
     coherent = np.isfinite(stack_cc) & (stack_cc >= apar["ccmin"])
     reason[keep & ~coherent] = "low correlation with aligned P stack"
     keep &= coherent
+    if "broad_cc_min" in reviewed and keep.any():
+        # Some verticals agree at 0.25–1 Hz but have opposite or poorly timed
+        # early P motion at longer periods. Test the first P before thinning.
+        from scipy import signal
+
+        sos = signal.butter(4, 1.0, btype="lowpass", fs=1/dt, output="sos")
+        ids = np.flatnonzero(keep)
+        first_p = signal.sosfiltfilt(sos, tr_bb[ids], axis=-1)
+        cc_broad = bp_align.correlation_with_p_stack(
+            first_p, t0, dt, ali["shift"][ids], ali["pol"][ids],
+            np.ones(len(ids), bool), onset, is_global,
+        )
+        threshold = reviewed["broad_cc_min"]
+        reject = ids[~np.isfinite(cc_broad) | (cc_broad < threshold)]
+        reason[reject] = f"0.02–1 Hz first-P stack CCC below {threshold:.2f}"
+        keep[reject] = False
+        res["first_P_broad_cc_min"] = threshold
     if par.get("stack_distance") is not None:
         lo, hi = par["stack_distance"]
         inside = (sta["dist"] >= lo) & (sta["dist"] <= hi)
@@ -918,6 +942,9 @@ def main():
     #         values replace the defaults.
     # ==================================================================
     par = bp_params.event_parameters(ev, args.fast)
+    # Only event/array pairs with a published station-selection comparison
+    # have additional settings. Other arrays use the magnitude-scaled windows.
+    par["array_alignment"] = bp_params.array_alignment_settings(ev_id)
     par["mag"], par["mag_source"], par["fast"] = mag, mag_source, args.fast
     for key, value in [
         ("grid_hw", args.gridhw),
@@ -1424,6 +1451,7 @@ def main():
                 par=par,
                 arrays=good,
                 combined=combined,
+                plot_files_retained=not args.discard_plot_files,
             ),
             file,
             default=lambda x: x.tolist() if hasattr(x, "tolist") else str(x),
@@ -1455,6 +1483,14 @@ def main():
                 print("Animation written: %s" % (Path(out_dir) / movie_file.name))
         stage_time["animation"] = movie_seconds
     movie_dir.cleanup()
+
+    if args.discard_plot_files:
+        # Each array (and the combined image) has finished using its maps and
+        # filtered traces. The station lists, peak histories and media are final.
+        for result in good:
+            Path(result["npz"]).unlink()
+        if combined:
+            Path(combined["npz"]).unlink()
 
     # Final bookkeeping: summary again (now with figure and animation
     # times and the final wall clock) and the cross-event catalog.

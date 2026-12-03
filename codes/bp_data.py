@@ -883,6 +883,7 @@ def preprocess(
     first_band=None,
     *,
     correct_response=True,
+    sample_rate=None,
 ):
     """
     Read the cached waveforms of the stations idx and turn them into
@@ -919,7 +920,8 @@ def preprocess(
     import obspy
 
     first_band = first_band or bp_params.BAND_LOW
-    dt = 1.0 / bp_params.SAMPLE_RATE
+    sample_rate = bp_params.SAMPLE_RATE if sample_rate is None else sample_rate
+    dt = 1.0 / sample_rate
     t0 = T_AXIS_START
     n_samp = int(round((t_end + T_AXIS_AFTER_END - t0) / dt)) + 1
     n = len(idx)
@@ -997,10 +999,10 @@ def preprocess(
 
         # --- 3. common time axis in seconds relative to predicted P
         try:
-            if fs > bp_params.SAMPLE_RATE * 1.01:
+            if fs > sample_rate * 1.01:
                 trace.filter(
                     "lowpass",
-                    freq=0.4 * bp_params.SAMPLE_RATE,
+                    freq=0.4 * sample_rate,
                     corners=4,
                     zerophase=True,
                 )
@@ -1008,7 +1010,7 @@ def preprocess(
             j1 = max(0, int(np.ceil((trace.stats.starttime - axis_start) / dt)))
             j2 = min(n_samp - 1, int(np.floor((trace.stats.endtime - axis_start) / dt)))
             trace.interpolate(
-                bp_params.SAMPLE_RATE,
+                sample_rate,
                 starttime=axis_start + j1 * dt,
                 npts=j2 - j1 + 1,
                 method="lanczos",

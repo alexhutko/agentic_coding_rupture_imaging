@@ -131,6 +131,18 @@ def print_docs(names):
             .replace("<!-- live -->", "")
             .replace("<!-- /live -->", "")
         )
+        if name == "validation/mccc-review/README.md":
+            from resource_monitoring.print_record_sections import print_sections
+            # Print the introduction and the outcomes table, then the complete
+            # overview and four-window sheets in the same order as on GitHub.
+            intro = text.split("## ",1)[0]
+            tail = "## Earthquakes without a record section"
+            if tail in text:
+                intro += "\n" + tail + text.split(tail,1)[1]
+            html = "<style>" + STYLE + "</style>" + markdown.render(intro)
+            cover = HTML(string=html,base_url=WEB+name,url_fetcher=asset).write_pdf()
+            print_sections(text,REPO/name,REPO/"pdfs"/Path(name).with_suffix(".pdf"),cover)
+            continue
         body = (
             markdown.render(text)
             if name.endswith(".md")
