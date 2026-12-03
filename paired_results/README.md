@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 138/401 · Full 0/401
+Completed outcomes · Fast 145/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -114,6 +114,7 @@ Completed outcomes · Fast 138/401 · Full 0/401
 | 2007-09-30 · M 7.4 - Auckland Islands, New Zealand region | [2 arrays](2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/fast/README.md) | Pending |
 | 2007-10-31 · M 7.2 - Pagan region, Northern Mariana Islands | [6 arrays](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/fast/README.md) | Pending |
 | 2007-11-14 · M 7.7 - 36 km ESE of Tocopilla, Chile | [4 arrays](2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/fast/README.md) | Pending |
+| 2007-11-29 · M 7.4 - 18 km WNW of Basse-Pointe, Martinique | [6 arrays](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/fast/README.md) | Pending |
 | 2007-12-09 · M 7.8 - south of the Fiji Islands | [7 arrays](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/fast/README.md) | Pending |
 | 2007-12-19 · M 7.2 - 207 km WSW of Adak, Alaska | [6 arrays](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/fast/README.md) | Pending |
 | 2008-02-20 · M 7.4 - 56 km NW of Sinabang, Indonesia | [6 arrays](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/fast/README.md) | Pending |
@@ -123,9 +124,11 @@ Completed outcomes · Fast 138/401 · Full 0/401
 | 2008-04-12 · M 7.1 - Macquarie Island region | [5 arrays](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/fast/README.md) | Pending |
 | 2008-05-12 · M 7.9 - 58 km W of Tianpeng, China | [7 arrays](2008/2008_05_12_M7.9_Wenchuan_usp000g650/fast/README.md) | Pending |
 | 2008-06-30 · M 7.0 - South Sandwich Islands region | [5 arrays](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/fast/README.md) | Pending |
+| 2008-07-05 · M 7.7 - Sea of Okhotsk | [6 arrays](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/fast/README.md) | Pending |
 | 2008-09-29 · M 7.0 - Kermadec Islands, New Zealand | [7 arrays](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/fast/README.md) | Pending |
 | 2008-11-16 · M 7.4 - 135 km NW of Gorontalo, Indonesia | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/fast/README.md) | Pending |
 | 2009-01-03 · M 7.7 - 140 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/fast/README.md) | Pending |
+| 2009-01-15 · M 7.4 - east of the Kuril Islands | [6 arrays](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/fast/README.md) | Pending |
 | 2009-02-11 · M 7.2 - 196 km SSE of Sarangani, Philippines | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/fast/README.md) | Pending |
 | 2009-02-18 · M 7.0 - Kermadec Islands region | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/fast/README.md) | Pending |
 | 2009-03-19 · M 7.6 - 191 km S of ‘Ohonua, Tonga | [4 arrays](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/fast/README.md) | Pending |
@@ -146,3 +149,7 @@ Completed outcomes · Fast 138/401 · Full 0/401
 | 2010-04-06 · M 7.8 - 75 km E of Sinabang, Indonesia | [5 arrays](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/fast/README.md) | Pending |
 | 2010-07-23 · M 7.6 - 61 km W of Bantogon, Philippines | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/fast/README.md) | Pending |
 | 2011-04-07 · M 7.1 - 29 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/fast/README.md) | Pending |
+| 2011-06-24 · M 7.3 - Fox Islands, Aleutian Islands, Alaska | [2 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/fast/README.md) | Pending |
+| 2011-07-10 · M 7.0 - 177 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/fast/README.md) | Pending |
+| 2011-09-15 · M 7.3 - Fiji region | [2 arrays](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/fast/README.md) | Pending |
+| 2012-08-27 · M 7.3 - 126 km S of Puerto El Triunfo, El Salvador | [1 arrays](2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/fast/README.md) | Pending |
