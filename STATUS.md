@@ -3,14 +3,14 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-03 14:50:00 UTC
-AI dollars, estimated  $269.33 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.42 h
-Local CPU              114.8195 core-h | now 3.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 14:56:40 UTC
+AI dollars, estimated  $272.27 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              115.6972 core-h | now 7.1 busy | peak 48.9 | cap 50
 CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.87 GB | cap 500 GB
-AI estimate through    2026-12-03 14:49:59 UTC | unpriced or missing 0
+Project disk           311.07 GB | cap 500 GB
+AI estimate through    2026-12-03 14:56:39 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -31,10 +31,10 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Backprojection figure production is active. The live turn opened
-    at
-                       xhigh. Palu MUSIC development requires max.
-Questions for operator  Resume this thread at max for scientific validation |
+Current constraint     The next Palu MUSIC turn is queued with max selected. Check its
+                       effective setting before scientific work. Catalog redraw and
+                       publication continue on sermeq.
+Questions for operator  None. The investigator authorized the window comparison. |
                        Current_sticking_points.md
 Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is
     awaiting a
@@ -43,11 +43,11 @@ Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC
     other
                        37 catalog rows give their acquisition or station-coverage
     outcome.
-Next milestone         Publish the revised backprojection figures and captions. At
-    verified
-                       max effort, compare MCCC window lengths on the fixed Palu MUSIC
-                       station set, inspect the P arrivals and report station-level
-    timing.
+Next milestone         The investigator sent “continue”. Confirm the queued turn is at
+    max,
+                       then run the Palu MCCC window comparison on the same 26 stations.
+                       While it runs, verify completion of the catalog Figure 2–4
+    release.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
