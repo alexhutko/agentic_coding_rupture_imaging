@@ -4,15 +4,15 @@
 
 ```text
 Earthquake rupture imaging handoff
-RUPTURE IMAGING   2026-12-03 03:50:00 UTC
+RUPTURE IMAGING   2026-12-03 04:00:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              112.8342 core-h | now 6.0 busy | peak 48.9 | cap 50
-CPU allocation         22 reserved | 50.0 available to project incl. reservations
+Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           303.22 GB | cap 500 GB
+Project disk           305.02 GB | cap 500 GB
 AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -20,15 +20,15 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 339/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 339/390 catalog-only
-10 km station spacing  11/11 reference events | 339/390 catalog-only
-0.26 of shortest period 11/11 reference events | 339/390 catalog-only
+Backprojection         11/11 reference images complete | 346/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 346/390 catalog-only
+10 km station spacing  11/11 reference events | 346/390 catalog-only
+0.26 of shortest period 11/11 reference events | 346/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            374 federated inventories | 390 event requests finished
-Other event outcomes   4 imaging | 0 insufficient data | 36 provider-limited or failed
+Acquisition            374 federated inventories | 394 event requests finished
+Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Ready earthquakes are being imaged. Others need federated data.
     An
