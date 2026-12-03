@@ -16,7 +16,7 @@ N stations = 378. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Elbistan_fig1_data_NA_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Elbistan, Türkiye. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 378 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 340°). N stations = 378. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Elbistan, Türkiye. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 378 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 340°). N stations = 378. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Elbistan_fig2_summary_NA_az340.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 183. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Elbistan_fig1_data_EU_az290.pdf)**
 
-Figure 1. Vertical P seismograms for Elbistan, Türkiye. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 183 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 290°). N stations = 183. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Elbistan, Türkiye. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 183 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 290°). N stations = 183. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Elbistan_fig2_summary_EU_az290.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 47. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Elbistan_fig1_data_AK_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Elbistan, Türkiye. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 47 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 30°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Elbistan, Türkiye. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 47 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 30°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Elbistan_fig2_summary_AK_az030.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 87. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Elbistan_fig1_data_AS_az080.pdf)**
 
-Figure 1. Vertical P seismograms for Elbistan, Türkiye. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 87 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 80°). N stations = 87. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Elbistan, Türkiye. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 87 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 80°). N stations = 87. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Elbistan_fig2_summary_AS_az080.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Elbistan_fig1_data_AF_az185.pdf)**
 
-Figure 1. Vertical P seismograms for Elbistan, Türkiye. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 185°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Elbistan, Türkiye. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 185°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Elbistan_fig2_summary_AF_az185.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Elbistan_fig1_data_AS_az130.pdf)**
 
-Figure 1. Vertical P seismograms for Elbistan, Türkiye. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 130°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Elbistan, Türkiye. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 130°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Elbistan_fig2_summary_AS_az130.pdf)**
 
@@ -184,7 +184,7 @@ N stations = 45. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Elbistan_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Elbistan, Türkiye. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 45. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Elbistan, Türkiye. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 45. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Elbistan_fig2_summary_GLOBAL_LF.pdf)**
 
