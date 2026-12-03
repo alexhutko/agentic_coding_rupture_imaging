@@ -7,13 +7,13 @@ We compare where teleseismic P waves place high-frequency radiation during large
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 20:00:00 UTC
-AI dollars, estimated  $343.62 cumulative | cap $1000
-AI time, estimated     max/standard 9.86 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              123.8320 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 20:10:00 UTC
+AI dollars, estimated  $346.45 cumulative | cap $1000
+AI time, estimated     max/standard 9.96 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              124.1001 core-h | now 5.8 busy | peak 48.9 | cap 50
+CPU allocation         12 reserved (12 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           231.39 GB | cap 500 GB
+Project disk           231.40 GB | cap 500 GB
 Phase                  Conventional catalog complete. Four-event BP and MUSIC comparison
                        complete. Paper draft and user guide prepared.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
