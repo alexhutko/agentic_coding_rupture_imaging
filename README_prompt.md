@@ -6,20 +6,20 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-03 14:40:00 UTC
-AI dollars, estimated  $262.74 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.28 h
-Local CPU              114.4697 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 14:50:00 UTC
+AI dollars, estimated  $269.33 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.42 h
+Local CPU              114.8195 core-h | now 3.0 busy | peak 48.9 | cap 50
+CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.81 GB | cap 500 GB
-AI estimate through    2026-12-03 05:50:40 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           310.87 GB | cap 500 GB
+AI estimate through    2026-12-03 14:49:59 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog published. MUSIC first-arrival validation
-                       pending.
+Phase                  Backprojection catalog complete. Revising radial migration,
+                       backward-branch fits and point-source snapshots.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -34,32 +34,31 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The BP run is complete. Scientific validation of Palu MUSIC
-    requires
-                       a max-effort turn.
+Current constraint     Backprojection figure production is active. The live turn opened
+    at
+                       xhigh. Palu MUSIC development requires max.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection publication is complete. MUSIC is in reference development. Both
-                       independent 26-station Palu windows are withdrawn from
-                       interpretation.
+Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is
+    awaiting a
+                       max-effort window-length comparison on the same 26 stations.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
     other
                        37 catalog rows give their acquisition or station-coverage
     outcome.
-Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
-                       arrivals by station, check polarities and the authors’
-    common-station
-                       timing, and re-image only after the alignment is defensible.
+Next milestone         Publish the revised backprojection figures and captions. At
+    verified
+                       max effort, compare MCCC window lengths on the fixed Palu MUSIC
+                       station set, inspect the P arrivals and report station-level
+    timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 Resume here
-At verified max effort, measure pre- and post-shift Palu first-P arrivals by station,
-    check
-    polarities and the authors’ common-station timing, and re-image only after the
-    alignment
-    is defensible.
+Publish the revised backprojection figures and captions. At verified max effort, compare
+    MCCC window lengths on the fixed Palu MUSIC station set, inspect the P arrivals and
+    report station-level timing.
 All 401 BP outcomes are recorded. The station-level Palu MUSIC investigation is next.
     After
     MUSIC validation, the scientific specification covers compressive sensing and

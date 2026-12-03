@@ -1,18 +1,18 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 14:40:00 UTC
-AI dollars, estimated  $262.74 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.28 h
-Local CPU              114.4697 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 14:50:00 UTC
+AI dollars, estimated  $269.33 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.42 h
+Local CPU              114.8195 core-h | now 3.0 busy | peak 48.9 | cap 50
+CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.81 GB | cap 500 GB
-AI estimate through    2026-12-03 05:50:40 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           310.87 GB | cap 500 GB
+AI estimate through    2026-12-03 14:49:59 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection catalog published. MUSIC first-arrival validation
-                       pending.
+Phase                  Backprojection catalog complete. Revising radial migration,
+                       backward-branch fits and point-source snapshots.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -25,37 +25,36 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The BP run is complete. Scientific validation of Palu MUSIC requires
-                       a max-effort turn.
+Current constraint     Backprojection figure production is active. The live turn opened at
+                       xhigh. Palu MUSIC development requires max.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection publication is complete. MUSIC is in reference development. Both
-                       independent 26-station Palu windows are withdrawn from
-                       interpretation.
+Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is awaiting a
+                       max-effort window-length comparison on the same 26 stations.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The other
                        37 catalog rows give their acquisition or station-coverage outcome.
-Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
-                       arrivals by station, check polarities and the authors’ common-station
-                       timing, and re-image only after the alignment is defensible.
+Next milestone         Publish the revised backprojection figures and captions. At verified
+                       max effort, compare MCCC window lengths on the fixed Palu MUSIC
+                       station set, inspect the P arrivals and report station-level timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 14:40:00 UTC
-AI dollars, estimated  $262.74 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.28 h
-Local CPU              114.4697 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 14:50:00 UTC
+AI dollars, estimated  $269.33 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.42 h
+Local CPU              114.8195 core-h | now 3.0 busy | peak 48.9 | cap 50
+CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.81 GB | cap 500 GB
-AI estimate through    2026-12-03 05:50:40 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           310.87 GB | cap 500 GB
+AI estimate through    2026-12-03 14:49:59 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection catalog published. MUSIC first-arrival validation
-                       pending.
+Phase                  Backprojection catalog complete. Revising radial migration,
+                       backward-branch fits and point-source snapshots.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -68,18 +67,17 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The BP run is complete. Scientific validation of Palu MUSIC requires
-                       a max-effort turn.
+Current constraint     Backprojection figure production is active. The live turn opened at
+                       xhigh. Palu MUSIC development requires max.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection publication is complete. MUSIC is in reference development. Both
-                       independent 26-station Palu windows are withdrawn from
-                       interpretation.
+Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is awaiting a
+                       max-effort window-length comparison on the same 26 stations.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The other
                        37 catalog rows give their acquisition or station-coverage outcome.
-Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
-                       arrivals by station, check polarities and the authors’ common-station
-                       timing, and re-image only after the alignment is defensible.
+Next milestone         Publish the revised backprojection figures and captions. At verified
+                       max effort, compare MCCC window lengths on the fixed Palu MUSIC
+                       station set, inspect the P arrivals and report station-level timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -161,19 +159,19 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 14:40:00 UTC
-AI dollars, estimated  $262.74 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.28 h
-Local CPU              114.4697 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 14:50:00 UTC
+AI dollars, estimated  $269.33 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.42 h
+Local CPU              114.8195 core-h | now 3.0 busy | peak 48.9 | cap 50
+CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.81 GB | cap 500 GB
-AI estimate through    2026-12-03 05:50:40 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           310.87 GB | cap 500 GB
+AI estimate through    2026-12-03 14:49:59 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection catalog published. MUSIC first-arrival validation
-                       pending.
+Phase                  Backprojection catalog complete. Revising radial migration,
+                       backward-branch fits and point-source snapshots.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -186,18 +184,17 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The BP run is complete. Scientific validation of Palu MUSIC requires
-                       a max-effort turn.
+Current constraint     Backprojection figure production is active. The live turn opened at
+                       xhigh. Palu MUSIC development requires max.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection publication is complete. MUSIC is in reference development. Both
-                       independent 26-station Palu windows are withdrawn from
-                       interpretation.
+Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is awaiting a
+                       max-effort window-length comparison on the same 26 stations.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The other
                        37 catalog rows give their acquisition or station-coverage outcome.
-Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
-                       arrivals by station, check polarities and the authors’ common-station
-                       timing, and re-image only after the alignment is defensible.
+Next milestone         Publish the revised backprojection figures and captions. At verified
+                       max effort, compare MCCC window lengths on the fixed Palu MUSIC
+                       station set, inspect the P arrivals and report station-level timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -382,19 +379,19 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 14:40:00 UTC
-AI dollars, estimated  $262.74 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.28 h
-Local CPU              114.4697 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 14:50:00 UTC
+AI dollars, estimated  $269.33 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.42 h
+Local CPU              114.8195 core-h | now 3.0 busy | peak 48.9 | cap 50
+CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.81 GB | cap 500 GB
-AI estimate through    2026-12-03 05:50:40 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           310.87 GB | cap 500 GB
+AI estimate through    2026-12-03 14:49:59 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection catalog published. MUSIC first-arrival validation
-                       pending.
+Phase                  Backprojection catalog complete. Revising radial migration,
+                       backward-branch fits and point-source snapshots.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -407,18 +404,17 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The BP run is complete. Scientific validation of Palu MUSIC requires
-                       a max-effort turn.
+Current constraint     Backprojection figure production is active. The live turn opened at
+                       xhigh. Palu MUSIC development requires max.
 Questions for operator  Resume this thread at max for scientific validation |
                        Current_sticking_points.md
-Catalog backprojection publication is complete. MUSIC is in reference development. Both
-                       independent 26-station Palu windows are withdrawn from
-                       interpretation.
+Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is awaiting a
+                       max-effort window-length comparison on the same 26 stations.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The other
                        37 catalog rows give their acquisition or station-coverage outcome.
-Next milestone         At verified max effort, measure pre- and post-shift Palu first-P
-                       arrivals by station, check polarities and the authors’ common-station
-                       timing, and re-image only after the alignment is defensible.
+Next milestone         Publish the revised backprojection figures and captions. At verified
+                       max effort, compare MCCC window lengths on the fixed Palu MUSIC
+                       station set, inspect the P arrivals and report station-level timing.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -600,6 +596,11 @@ separate counts.
 The one- and four-CPU runs using the same cached travel times have identical observed
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
+
+Mandalay EU azimuth 320° has accepted locations at 4–55 s. The radial fit uses 26
+positions from 16–55 s. The data and point-source maxima are at 29 and 0 s,
+respectively. Earlier Figure 4 paired both series at the observed times and omitted
+the synthetic maximum.
 
 The independent publication check read both the original and published bytes for all
 9,437 media files and matched their SHA-256 values to the event manifests. All 1,456
