@@ -16,7 +16,7 @@ N stations = 77. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Merizo_Village_Guam_fig1_data_AS_az305.pdf)**
 
-Figure 1. Vertical P seismograms for Merizo Village Guam. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 305°). N stations = 77. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Merizo Village Guam. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 77 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 305°). N stations = 77. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Merizo_Village_Guam_fig2_summary_AS_az305.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 47. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Merizo_Village_Guam_fig1_data_AU_az130.pdf)**
 
-Figure 1. Vertical P seismograms for Merizo Village Guam. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 130°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Merizo Village Guam. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 47 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 130°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Merizo_Village_Guam_fig2_summary_AU_az130.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 33. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Merizo_Village_Guam_fig1_data_NA_az050.pdf)**
 
-Figure 1. Vertical P seismograms for Merizo Village Guam. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 50°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Merizo Village Guam. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 33 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 50°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Merizo_Village_Guam_fig2_summary_NA_az050.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Merizo_Village_Guam_fig1_data_AK_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Merizo Village Guam. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Merizo Village Guam. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Merizo_Village_Guam_fig2_summary_AK_az000.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 20. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Merizo_Village_Guam_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Merizo Village Guam. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 20. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Merizo Village Guam. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 20. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Merizo_Village_Guam_fig2_summary_GLOBAL_LF.pdf)**
 

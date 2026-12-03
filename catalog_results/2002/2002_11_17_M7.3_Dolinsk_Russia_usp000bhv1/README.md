@@ -16,7 +16,7 @@ N stations = 201. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Dolinsk_Russia_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Dolinsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 325°). N stations = 201. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Dolinsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 201 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 201. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_EU_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 148. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Dolinsk_Russia_fig1_data_NA_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Dolinsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 40°). N stations = 148. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Dolinsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 148 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 148. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_NA_az040.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 63. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Dolinsk_Russia_fig1_data_AS_az275.pdf)**
 
-Figure 1. Vertical P seismograms for Dolinsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 275°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Dolinsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 63 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 275°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_AS_az275.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Dolinsk_Russia_fig1_data_PAC_az120.pdf)**
 
-Figure 1. Vertical P seismograms for Dolinsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 120°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Dolinsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 120°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_PAC_az120.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 49. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Dolinsk_Russia_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Dolinsk Russia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 49. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Dolinsk Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 49 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 49. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Dolinsk_Russia_fig2_summary_GLOBAL_LF.pdf)**
 

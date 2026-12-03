@@ -16,7 +16,7 @@ N stations = 136. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_EU_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Hualien City Taiwan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 330°). N stations = 136. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hualien City Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 136 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 330°). N stations = 136. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_EU_az330.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_AU_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Hualien City Taiwan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 125°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hualien City Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_AU_az125.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 52. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_AF_az280.pdf)**
 
-Figure 1. Vertical P seismograms for Hualien City Taiwan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 280°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hualien City Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 52 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 280°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_AF_az280.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_AK_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Hualien City Taiwan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 20°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hualien City Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 20°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_AK_az020.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 34. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Hualien City Taiwan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 34. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Hualien City Taiwan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 34 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 34. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_GLOBAL_LF.pdf)**
 

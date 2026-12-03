@@ -16,7 +16,7 @@ N stations = 93. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AS_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Aitape Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 325°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aitape Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 93 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aitape_Papua_New_Guinea_fig2_summary_AS_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 31. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AU_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Aitape Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aitape Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aitape_Papua_New_Guinea_fig2_summary_AU_az125.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AK_az005.pdf)**
 
-Figure 1. Vertical P seismograms for Aitape Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 5°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aitape Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 5°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aitape_Papua_New_Guinea_fig2_summary_AK_az005.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 35. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Aitape Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 35. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Aitape Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak- normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 35. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aitape_Papua_New_Guinea_fig2_summary_GLOBAL_LF.pdf)**
 
