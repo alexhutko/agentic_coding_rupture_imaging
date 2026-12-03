@@ -16,7 +16,7 @@ N stations = 102. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Samoa_fig1_data_AK_az025.pdf)**
 
-Figure 1. Vertical P seismograms for Samoa. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 102 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 102. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Samoa. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 102 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 102. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Samoa_fig2_summary_AK_az025.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Samoa_fig1_data_AU_az245.pdf)**
 
-Figure 1. Vertical P seismograms for Samoa. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 245°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Samoa. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 245°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Samoa_fig2_summary_AU_az245.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 21. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Samoa_fig1_data_JP_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Samoa. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 320°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Samoa. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 320°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Samoa_fig2_summary_JP_az320.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 12. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Samoa_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Samoa. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 12. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Samoa. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 12. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Samoa_fig2_summary_GLOBAL_LF.pdf)**
 

@@ -16,7 +16,7 @@ N stations = 133. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_EU_az310.pdf)**
 
-Figure 1. Vertical P seismograms for Banjar Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 133 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 310°). N stations = 133. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banjar Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 133 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 310°). N stations = 133. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banjar_Indonesia_fig2_summary_EU_az310.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 26. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_JP_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Banjar Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 20°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banjar Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 20°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banjar_Indonesia_fig2_summary_JP_az020.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 28. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_AU_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Banjar Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banjar Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banjar_Indonesia_fig2_summary_AU_az125.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 29. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Banjar Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banjar Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banjar_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 

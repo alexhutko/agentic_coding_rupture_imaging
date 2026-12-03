@@ -16,7 +16,7 @@ N stations = 77. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ohonua_Tonga_fig1_data_AK_az025.pdf)**
 
-Figure 1. Vertical P seismograms for Ohonua Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 77 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 77. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ohonua Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 77 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 77. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ohonua_Tonga_fig2_summary_AK_az025.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 25. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ohonua_Tonga_fig1_data_AU_az250.pdf)**
 
-Figure 1. Vertical P seismograms for Ohonua Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 250°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ohonua Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 250°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ohonua_Tonga_fig2_summary_AU_az250.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ohonua_Tonga_fig1_data_JP_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Ohonua Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 320°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ohonua Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 320°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ohonua_Tonga_fig2_summary_JP_az320.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 11. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Ohonua_Tonga_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Ohonua Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 11. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ohonua Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 11. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ohonua_Tonga_fig2_summary_GLOBAL_LF.pdf)**
 
