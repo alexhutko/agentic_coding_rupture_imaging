@@ -1,0 +1,19 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AK	1	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+IC	10	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	9	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	3	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	14	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	10	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	3	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+TW	1	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+XA	3	Bhutan Pilot Experiment	10.7914/SN/XA_2002	https://www.fdsn.org/networks/detail/XA_2002/
+XD	8	Broadband Seismic Experiment in Various Regions in China	10.7914/SN/XD_2002	https://www.fdsn.org/networks/detail/XD_2002/
+XF	10	Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone	10.7914/SN/XF_2002	https://www.fdsn.org/networks/detail/XF_2002/
+XP	6	A Broadband Seismic Investigation of Deep Continental Structure Across the East-West Antarctic Boundary	10.7914/SN/XP_2000	https://www.fdsn.org/networks/detail/XP_2000/
+XQ	8	Hikurangi Subduction System (New Zealand) Seismic Transects, North Island Geophysical Transect Passive	10.7914/SN/XQ_2001	https://www.fdsn.org/networks/detail/XQ_2001/
+YL	20	Himalayan Seismotectonics, Nepal and Tibet	10.7914/SN/YL_2001	https://www.fdsn.org/networks/detail/YL_2001/
+ZQ	4	NCISP2	10.7914/SN/ZQ_2001	https://www.fdsn.org/networks/detail/ZQ_2001/

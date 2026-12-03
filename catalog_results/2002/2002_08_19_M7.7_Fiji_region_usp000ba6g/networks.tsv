@@ -1,0 +1,19 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+2A	9	Gravity Lineations, Intraplate Melting, Petrologic and Seismic Expedition		https://www.fdsn.org/networks/detail/2A_2001/
+AZ	12	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	13	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+IC	8	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	4	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	16	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+LB	1	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NR	5	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+TW	6	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+US	3	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+XL	1	COnsortium for Arizona Reconnaissance Seismic Experiment		https://www.fdsn.org/networks/detail/XL_2002/
+XN	1	Parkfield Passive Seismic Array	10.7914/SN/XN_2000	https://www.fdsn.org/networks/detail/XN_2000/
+YH	6	Imaging Galapagos Upwelling & Neotectonics of the Archipelago	10.7914/8t8q-5r03	https://www.fdsn.org/networks/detail/YH_1999/
+ZI	3	Polynesian Lithosphere and Upper Mantle Experiment (PLUME)	10.15778/RESIF.ZI2001	https://www.fdsn.org/networks/detail/ZI_2001/
+ZQ	21	NCISP2	10.7914/SN/ZQ_2001	https://www.fdsn.org/networks/detail/ZQ_2001/
