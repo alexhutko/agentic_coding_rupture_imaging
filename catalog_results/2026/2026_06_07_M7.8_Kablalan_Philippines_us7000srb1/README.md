@@ -16,7 +16,7 @@ N stations = 238. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_AK_az015.pdf)**
 
-Figure 1. Vertical P seismograms for Kablalan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 238 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 15°). N stations = 238. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kablalan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 238 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 15°). N stations = 238. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kablalan_Philippines_fig2_summary_AK_az015.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 63. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Kablalan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 63 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kablalan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 63 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kablalan_Philippines_fig2_summary_EU_az325.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_PAC_az095.pdf)**
 
-Figure 1. Vertical P seismograms for Kablalan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 95°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kablalan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 95°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kablalan_Philippines_fig2_summary_PAC_az095.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 19. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Kablalan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 19. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kablalan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 19. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kablalan_Philippines_fig2_summary_GLOBAL_LF.pdf)**
 

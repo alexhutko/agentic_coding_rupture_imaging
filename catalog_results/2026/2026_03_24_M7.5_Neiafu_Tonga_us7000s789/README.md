@@ -16,7 +16,7 @@ N stations = 147. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Neiafu_Tonga_fig1_data_AK_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Neiafu Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 147 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 30°). N stations = 147. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Neiafu Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 147 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 30°). N stations = 147. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Neiafu_Tonga_fig2_summary_AK_az030.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Neiafu_Tonga_fig1_data_AU_az240.pdf)**
 
-Figure 1. Vertical P seismograms for Neiafu Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 240°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Neiafu Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 240°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Neiafu_Tonga_fig2_summary_AU_az240.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Neiafu_Tonga_fig1_data_AK_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Neiafu Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Neiafu Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Neiafu_Tonga_fig2_summary_AK_az000.pdf)**
 

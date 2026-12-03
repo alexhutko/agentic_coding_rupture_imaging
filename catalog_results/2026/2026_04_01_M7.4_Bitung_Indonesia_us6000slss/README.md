@@ -16,7 +16,7 @@ N stations = 215. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Bitung_Indonesia_fig1_data_AK_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Bitung Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 215 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 215. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bitung Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 215 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 215. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bitung_Indonesia_fig2_summary_AK_az010.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 48. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Bitung_Indonesia_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Bitung Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 48 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 48. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bitung Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 48 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 48. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bitung_Indonesia_fig2_summary_EU_az320.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Bitung_Indonesia_fig1_data_AF_az260.pdf)**
 
-Figure 1. Vertical P seismograms for Bitung Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 260°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bitung Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 260°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bitung_Indonesia_fig2_summary_AF_az260.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Bitung_Indonesia_fig1_data_PAC_az090.pdf)**
 
-Figure 1. Vertical P seismograms for Bitung Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 90°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bitung Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 90°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bitung_Indonesia_fig2_summary_PAC_az090.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 32. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Bitung_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Bitung Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 32 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 32. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Bitung Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 32 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 32. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Bitung_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 

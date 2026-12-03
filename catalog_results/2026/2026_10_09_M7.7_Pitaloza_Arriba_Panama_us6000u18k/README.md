@@ -16,7 +16,7 @@ N stations = 354. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pitaloza_Arriba_Panama_fig1_data_AK_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 354 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 330°). N stations = 354. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 354 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 330°). N stations = 354. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pitaloza_Arriba_Panama_fig2_summary_AK_az330.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 324. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pitaloza_Arriba_Panama_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 324 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 324. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 324 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 324. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pitaloza_Arriba_Panama_fig2_summary_EU_az030.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 35. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pitaloza_Arriba_Panama_fig1_data_SA_az150.pdf)**
 
-Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 150°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pitaloza Arriba Panama. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 150°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pitaloza_Arriba_Panama_fig2_summary_SA_az150.pdf)**
 
