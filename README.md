@@ -7,28 +7,28 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 02:10:00 UTC
+RUPTURE IMAGING   2026-12-03 02:20:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              104.1461 core-h | now 4.6 busy | peak 48.9 | cap 50
-CPU allocation         18 reserved | 50.0 available to project incl. reservations
+Local CPU              104.7907 core-h | now 9.5 busy | peak 48.9 | cap 50
+CPU allocation         30 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           273.28 GB | cap 500 GB
+Project disk           275.74 GB | cap 500 GB
 AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and iteration
+Active worker groups   7 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Backprojection catalog execution and MUSIC reference development
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
-Backprojection         11/11 reference images complete | 218/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 218/390 catalog-only
-10 km station spacing  11/11 reference events | 218/390 catalog-only
-0.26 of shortest period 11/11 reference events | 218/390 catalog-only
+Backprojection         11/11 reference images complete | 228/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 228/390 catalog-only
+10 km station spacing  11/11 reference events | 228/390 catalog-only
+0.26 of shortest period 11/11 reference events | 228/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
-Acquisition            248 federated inventories | 260 event requests finished
-Other event outcomes   3 imaging | 0 insufficient data | 28 provider-limited or failed
+Acquisition            263 federated inventories | 275 event requests finished
+Other event outcomes   6 imaging | 0 insufficient data | 30 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Ready earthquakes are being imaged. Others need federated data. An
                        EarthScope 503 on the known minute holds that event’s downloads.
