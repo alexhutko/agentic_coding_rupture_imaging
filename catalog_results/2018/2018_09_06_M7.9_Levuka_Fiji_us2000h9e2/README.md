@@ -16,7 +16,7 @@ N stations = 214. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_AK_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Levuka Fiji. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 214 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 30°). N stations = 214. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Levuka Fiji. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 214 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 30°). N stations = 214. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Levuka_Fiji_fig2_summary_AK_az030.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_AU_az240.pdf)**
 
-Figure 1. Vertical P seismograms for Levuka Fiji. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 240°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Levuka Fiji. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 240°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Levuka_Fiji_fig2_summary_AU_az240.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 44. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_JP_az315.pdf)**
 
-Figure 1. Vertical P seismograms for Levuka Fiji. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 44 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 315°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Levuka Fiji. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 44 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 315°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Levuka_Fiji_fig2_summary_JP_az315.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_SA_az115.pdf)**
 
-Figure 1. Vertical P seismograms for Levuka Fiji. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 115°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Levuka Fiji. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 115°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Levuka_Fiji_fig2_summary_SA_az115.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 29. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Levuka Fiji. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Levuka Fiji. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Levuka_Fiji_fig2_summary_GLOBAL_LF.pdf)**
 

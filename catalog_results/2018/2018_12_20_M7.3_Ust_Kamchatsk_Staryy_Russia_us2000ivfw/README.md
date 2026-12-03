@@ -16,7 +16,7 @@ N stations = 673. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ust_Kamchatsk_Staryy_Russia_fig1_data_EU_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 673 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 340°). N stations = 673. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 673 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 340°). N stations = 673. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ust_Kamchatsk_Staryy_Russia_fig2_summary_EU_az340.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 217. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ust_Kamchatsk_Staryy_Russia_fig1_data_NA_az055.pdf)**
 
-Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 217 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 55°). N stations = 217. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 217 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 55°). N stations = 217. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ust_Kamchatsk_Staryy_Russia_fig2_summary_NA_az055.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ust_Kamchatsk_Staryy_Russia_fig1_data_AS_az245.pdf)**
 
-Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 245°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 245°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ust_Kamchatsk_Staryy_Russia_fig2_summary_AS_az245.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ust_Kamchatsk_Staryy_Russia_fig1_data_AU_az195.pdf)**
 
-Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 195°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 195°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ust_Kamchatsk_Staryy_Russia_fig2_summary_AU_az195.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 23. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ust_Kamchatsk_Staryy_Russia_fig1_data_PAC_az140.pdf)**
 
-Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak- normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 140°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak- normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 140°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ust_Kamchatsk_Staryy_Russia_fig2_summary_PAC_az140.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Ust_Kamchatsk_Staryy_Russia_fig1_data_EU_az005.pdf)**
 
-Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 5°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Ust Kamchatsk Staryy Russia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 5°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Ust_Kamchatsk_Staryy_Russia_fig2_summary_EU_az005.pdf)**
 

@@ -16,7 +16,7 @@ N stations = 147. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_AK_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 147 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 40°). N stations = 147. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 147 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 40°). N stations = 147. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_AK_az040.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 63. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_AS_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 63 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 63 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_AS_az325.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_AU_az215.pdf)**
 
-Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 215°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 215°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_AU_az215.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_AU_az165.pdf)**
 
-Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 165°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 165°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_AU_az165.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 16. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 16. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kimbe Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 16. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kimbe_Papua_New_Guinea_fig2_summary_GLOBAL_LF.pdf)**
 
