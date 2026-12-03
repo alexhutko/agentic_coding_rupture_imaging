@@ -16,7 +16,7 @@ N stations = 101. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Vaini_Tonga_fig1_data_AK_az025.pdf)**
 
-Figure 1. Vertical P seismograms for Vaini Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 101 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 101. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Vaini Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 101 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 101. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Vaini_Tonga_fig2_summary_AK_az025.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Vaini_Tonga_fig1_data_AU_az250.pdf)**
 
-Figure 1. Vertical P seismograms for Vaini Tonga. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 250°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Vaini Tonga. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 250°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Vaini_Tonga_fig2_summary_AU_az250.pdf)**
 
