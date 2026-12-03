@@ -1,0 +1,25 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AI	2	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+AU	15	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+BL	3	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+C	4	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+C1	45	Red Sismologica Nacional	10.7914/SN/C1	https://www.fdsn.org/networks/detail/C1/
+CX	1	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
+G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	2	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
+HV	15	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
+IC	1	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	3	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	3	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+M8	2	Australian Semi-Permanent Support Network	10.7914/6e8t-6g37	https://www.fdsn.org/networks/detail/M8/
+OI	1	Oceania International	10.7914/2jer-f064	https://www.fdsn.org/networks/detail/OI/
+PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PT	4	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
+RI	1	National Seismic Network of Argentina	10.7914/j77s-wb89	https://www.fdsn.org/networks/detail/RI/
+S1	6	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+TM	11	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TQ	1	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
+WA	1	West Central Argentina Network		https://www.fdsn.org/networks/detail/WA/
+YT	8	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
