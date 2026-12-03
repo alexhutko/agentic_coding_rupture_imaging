@@ -16,7 +16,7 @@ N stations = 486. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Southern_Tibetan_Plateau_fig1_data_EU_az315.pdf)**
 
-Figure 1. Vertical P seismograms for Southern Tibetan Plateau. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 486 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 315°). N stations = 486. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southern Tibetan Plateau. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 486 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 315°). N stations = 486. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southern_Tibetan_Plateau_fig2_summary_EU_az315.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 166. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Southern_Tibetan_Plateau_fig1_data_AK_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Southern Tibetan Plateau. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 166 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 20°). N stations = 166. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southern Tibetan Plateau. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 166 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 20°). N stations = 166. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southern_Tibetan_Plateau_fig2_summary_AK_az020.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 23. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Southern_Tibetan_Plateau_fig1_data_AU_az130.pdf)**
 
-Figure 1. Vertical P seismograms for Southern Tibetan Plateau. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 130°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southern Tibetan Plateau. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 130°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southern_Tibetan_Plateau_fig2_summary_AU_az130.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Southern_Tibetan_Plateau_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Southern Tibetan Plateau. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southern Tibetan Plateau. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southern_Tibetan_Plateau_fig2_summary_EU_az000.pdf)**
 

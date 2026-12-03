@@ -16,7 +16,7 @@ N stations = 457. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](George_Town_Cayman_Islands_fig1_data_EU_az035.pdf)**
 
-Figure 1. Vertical P seismograms for George Town Cayman Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 457 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 35°). N stations = 457. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for George Town Cayman Islands. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 457 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 35°). N stations = 457. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](George_Town_Cayman_Islands_fig2_summary_EU_az035.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 233. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](George_Town_Cayman_Islands_fig1_data_AK_az320.pdf)**
 
-Figure 1. Vertical P seismograms for George Town Cayman Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 233 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 320°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for George Town Cayman Islands. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 233 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 320°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](George_Town_Cayman_Islands_fig2_summary_AK_az320.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 40. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](George_Town_Cayman_Islands_fig1_data_SA_az155.pdf)**
 
-Figure 1. Vertical P seismograms for George Town Cayman Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 40 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 155°). N stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for George Town Cayman Islands. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 40 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 155°). N stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](George_Town_Cayman_Islands_fig2_summary_SA_az155.pdf)**
 

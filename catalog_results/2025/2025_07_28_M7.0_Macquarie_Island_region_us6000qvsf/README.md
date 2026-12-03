@@ -16,7 +16,7 @@ N stations = 42. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Macquarie_Island_region_fig1_data_AU_az310.pdf)**
 
-Figure 1. Vertical P seismograms for Macquarie Island region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 42 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 310°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Macquarie Island region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 42 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 310°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Macquarie_Island_region_fig2_summary_AU_az310.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 71. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Macquarie_Island_region_fig1_data_SA_az150.pdf)**
 
-Figure 1. Vertical P seismograms for Macquarie Island region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 71 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica and southern South America. N stations = 71. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Macquarie Island region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 71 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica and southern South America. N stations = 71. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
 
 **[Beam power and source locations](Macquarie_Island_region_fig2_summary_SA_az150.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 26. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Macquarie_Island_region_fig1_data_PAC_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Macquarie Island region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak- normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 20°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Macquarie Island region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak- normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 20°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Macquarie_Island_region_fig2_summary_PAC_az020.pdf)**
 

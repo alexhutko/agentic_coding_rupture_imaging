@@ -18,7 +18,7 @@ N stations = 1369. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Mandalay_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Mandalay, Myanmar. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 1369 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 1369. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Mandalay, Myanmar. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 1369 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 1369. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Mandalay_fig2_summary_EU_az320.pdf)**
 
@@ -46,7 +46,7 @@ N stations = 233. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Mandalay_fig1_data_AK_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Mandalay, Myanmar. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 233 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 40°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Mandalay, Myanmar. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 233 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 40°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Mandalay_fig2_summary_AK_az040.pdf)**
 
@@ -74,7 +74,7 @@ N stations = 163. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Mandalay_fig1_data_AU_az140.pdf)**
 
-Figure 1. Vertical P seismograms for Mandalay, Myanmar. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 163 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 140°). N stations = 163. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Mandalay, Myanmar. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 163 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 140°). N stations = 163. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Mandalay_fig2_summary_AU_az140.pdf)**
 
@@ -102,7 +102,7 @@ N stations = 27. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Mandalay_fig1_data_AF_az245.pdf)**
 
-Figure 1. Vertical P seismograms for Mandalay, Myanmar. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 245°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Mandalay, Myanmar. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 245°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Mandalay_fig2_summary_AF_az245.pdf)**
 
@@ -130,7 +130,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Mandalay_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Mandalay, Myanmar. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Mandalay, Myanmar. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Mandalay_fig2_summary_EU_az000.pdf)**
 
@@ -158,7 +158,7 @@ N stations = 50. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Mandalay_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Mandalay, Myanmar. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 50 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 50. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Mandalay, Myanmar. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 50 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 50. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Mandalay_fig2_summary_GLOBAL_LF.pdf)**
 

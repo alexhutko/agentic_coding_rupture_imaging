@@ -16,7 +16,7 @@ N stations = 440. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sand_Point_Alaska_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Sand Point Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 440 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 440. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sand Point Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 440 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 440. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sand_Point_Alaska_fig2_summary_EU_az000.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 67. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sand_Point_Alaska_fig1_data_NA_az075.pdf)**
 
-Figure 1. Vertical P seismograms for Sand Point Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 67 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 75°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sand Point Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 67 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 75°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sand_Point_Alaska_fig2_summary_NA_az075.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sand_Point_Alaska_fig1_data_NA_az085.pdf)**
 
-Figure 1. Vertical P seismograms for Sand Point Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 85°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sand Point Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 85°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sand_Point_Alaska_fig2_summary_NA_az085.pdf)**
 
