@@ -16,7 +16,7 @@ N stations = 187. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_EU_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 187 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 40°). N stations = 187. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 187 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 40°). N stations = 187. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sierra_El_Mayor_B_C_Mexico_fig2_summary_EU_az040.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_SA_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 125°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 125°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sierra_El_Mayor_B_C_Mexico_fig2_summary_SA_az125.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 74. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_AK_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 74 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 320°). N stations = 74. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 74 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 320°). N stations = 74. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sierra_El_Mayor_B_C_Mexico_fig2_summary_AK_az320.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sierra_El_Mayor_B_C_Mexico_fig2_summary_EU_az000.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 21. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak- normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sierra El Mayor B C Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak- normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sierra_El_Mayor_B_C_Mexico_fig2_summary_GLOBAL_LF.pdf)**
 

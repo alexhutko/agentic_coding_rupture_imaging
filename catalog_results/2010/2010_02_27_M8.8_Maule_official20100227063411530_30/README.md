@@ -16,7 +16,7 @@ N stations = 803. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Maule_fig1_data_NA_az345.pdf)**
 
-Figure 1. Vertical P seismograms for Maule, Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 803 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 345°). N stations = 803. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Maule, Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 803 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 345°). N stations = 803. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maule_fig2_summary_NA_az345.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 43. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Maule_fig1_data_PAC_az230.pdf)**
 
-Figure 1. Vertical P seismograms for Maule, Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 230°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Maule, Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 230°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maule_fig2_summary_PAC_az230.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 51. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Maule_fig1_data_ANT_az175.pdf)**
 
-Figure 1. Vertical P seismograms for Maule, Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 51 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 175°). N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Maule, Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 51 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 175°). N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maule_fig2_summary_ANT_az175.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Maule_fig1_data_SA_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Maule, Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 35°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Maule, Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 35°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maule_fig2_summary_SA_az035.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Maule_fig1_data_AF_az095.pdf)**
 
-Figure 1. Vertical P seismograms for Maule, Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 95°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Maule, Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 95°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maule_fig2_summary_AF_az095.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 13. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Maule_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Maule, Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 13. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Maule, Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 13. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maule_fig2_summary_GLOBAL_LF.pdf)**
 

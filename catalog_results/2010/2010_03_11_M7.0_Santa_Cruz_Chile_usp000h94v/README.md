@@ -16,7 +16,7 @@ N stations = 112. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Santa_Cruz_Chile_fig1_data_NA_az345.pdf)**
 
-Figure 1. Vertical P seismograms for Santa Cruz Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 112 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 345°). N stations = 112. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Santa Cruz Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 112 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 345°). N stations = 112. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Santa_Cruz_Chile_fig2_summary_NA_az345.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Santa_Cruz_Chile_fig1_data_AU_az205.pdf)**
 
-Figure 1. Vertical P seismograms for Santa Cruz Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 205°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Santa Cruz Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 205°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Santa_Cruz_Chile_fig2_summary_AU_az205.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Santa_Cruz_Chile_fig1_data_EU_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Santa Cruz Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 35°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Santa Cruz Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 35°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Santa_Cruz_Chile_fig2_summary_EU_az035.pdf)**
 
