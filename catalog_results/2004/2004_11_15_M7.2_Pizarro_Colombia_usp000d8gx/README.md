@@ -16,7 +16,7 @@ N stations = 134. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pizarro_Colombia_fig1_data_NA_az335.pdf)**
 
-Figure 1. Vertical P seismograms for Pizarro Colombia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 335°). N stations = 134. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Pizarro Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 134 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 335°). N stations = 134. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pizarro_Colombia_fig2_summary_NA_az335.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 209. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pizarro_Colombia_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Pizarro Colombia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 30°). N stations = 209. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pizarro Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 209 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 209. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pizarro_Colombia_fig2_summary_EU_az030.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pizarro_Colombia_fig1_data_SA_az155.pdf)**
 
-Figure 1. Vertical P seismograms for Pizarro Colombia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 155°). N stations = 20. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Pizarro Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 155°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pizarro_Colombia_fig2_summary_SA_az155.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pizarro_Colombia_fig1_data_NA_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Pizarro Colombia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Pizarro Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pizarro_Colombia_fig2_summary_NA_az000.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 30. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Pizarro_Colombia_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Pizarro Colombia. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pizarro Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pizarro_Colombia_fig2_summary_GLOBAL_LF.pdf)**
 

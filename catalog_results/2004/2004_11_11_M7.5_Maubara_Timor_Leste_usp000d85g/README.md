@@ -16,7 +16,7 @@ N stations = 56. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Maubara_Timor_Leste_fig1_data_AS_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Maubara Timor Leste. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 340°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Maubara Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 56 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 340°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maubara_Timor_Leste_fig2_summary_AS_az340.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Maubara_Timor_Leste_fig1_data_PAC_az045.pdf)**
 
-Figure 1. Vertical P seismograms for Maubara Timor Leste. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 45°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Maubara Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 45°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maubara_Timor_Leste_fig2_summary_PAC_az045.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 29. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Maubara_Timor_Leste_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Maubara Timor Leste. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Maubara Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Maubara_Timor_Leste_fig2_summary_GLOBAL_LF.pdf)**
 
