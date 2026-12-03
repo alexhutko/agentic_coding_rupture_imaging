@@ -11,14 +11,13 @@ import csv
 import json
 from pathlib import Path
 
-import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
-from matplotlib.ticker import MaxNLocator
-import numpy as np
-
 import bp_plots
 import bp_stack
+import matplotlib.pyplot as plt
+import numpy as np
 from compare_tohoku_alaska import write_tsv
+from matplotlib.lines import Line2D
+from matplotlib.ticker import MaxNLocator
 from p_wave_sections import display_bands, stack_cc
 
 COLORS = ("#216285", "#bb581c", "#802c79")
@@ -86,45 +85,45 @@ def plot(directories, output):
             j = peak.argmax()
             size = a["arf_root"]
             cases.append(
-                dict(
-                    band=band,
-                    title=band.replace("-", "–") + " Hz",
-                    lat=data["lat_vec"],
-                    lon=data["lon_vec"],
-                    response=data["arf_peak_map"],
-                    tau=time,
-                    power=peak / peak[j],
-                    az=a["az_center"],
-                )
+                {
+                    "band": band,
+                    "title": band.replace("-", "–") + " Hz",
+                    "lat": data["lat_vec"],
+                    "lon": data["lon_vec"],
+                    "response": data["arf_peak_map"],
+                    "tau": time,
+                    "power": peak / peak[j],
+                    "az": a["az_center"],
+                }
             )
             shapes = read_table(folder / "peak-shape_Alaska_root.tsv")
             rows.append(
-                dict(
-                    band_Hz=band,
-                    available=a["n_assigned"],
-                    stations=len(ids),
-                    near_deg=round(a["dist_range"][0], 3),
-                    far_deg=round(a["dist_range"][1], 3),
-                    az_min_deg=round(a["az_range"][0], 3),
-                    az_max_deg=round(a["az_range"][1], 3),
-                    native_beam_spacing_s=a["dt_beam"],
-                    power_window_s=a["t_win"],
-                    smoothing_s=state["par"]["t_avg"],
-                    median_imaging_P_CCC=round(
+                {
+                    "band_Hz": band,
+                    "available": a["n_assigned"],
+                    "stations": len(ids),
+                    "near_deg": round(a["dist_range"][0], 3),
+                    "far_deg": round(a["dist_range"][1], 3),
+                    "az_min_deg": round(a["az_range"][0], 3),
+                    "az_max_deg": round(a["az_range"][1], 3),
+                    "native_beam_spacing_s": a["dt_beam"],
+                    "power_window_s": a["t_win"],
+                    "smoothing_s": state["par"]["t_avg"],
+                    "median_imaging_P_CCC": round(
                         float(np.median(data["used_stack_cc"])), 5
                     ),
-                    min_broad_P_CCC=round(float(min(cc)), 5),
-                    median_broad_P_CCC=round(float(np.median(cc)), 5),
-                    peak_time_s=int(time[j]),
-                    peak_latitude=round(float(data["lat_root"][j]), 5),
-                    peak_longitude=round(float(data["lon_root"][j]), 5),
-                    peak_shape=shapes[j]["assessment"],
-                    isolated_seconds=a["m_root"]["n_track"],
-                    integrated_major_km=round(size["major_km"], 2),
-                    integrated_minor_km=round(size["minor_km"], 2),
-                    integrated_area_km2=round(size["area_km2"], 1),
-                    spatial_extent_resolved=int(a["m_root"]["resolved"]),
-                )
+                    "min_broad_P_CCC": round(float(min(cc)), 5),
+                    "median_broad_P_CCC": round(float(np.median(cc)), 5),
+                    "peak_time_s": int(time[j]),
+                    "peak_latitude": round(float(data["lat_root"][j]), 5),
+                    "peak_longitude": round(float(data["lon_root"][j]), 5),
+                    "peak_shape": shapes[j]["assessment"],
+                    "isolated_seconds": a["m_root"]["n_track"],
+                    "integrated_major_km": round(size["major_km"], 2),
+                    "integrated_minor_km": round(size["minor_km"], 2),
+                    "integrated_area_km2": round(size["area_km2"], 1),
+                    "spatial_extent_resolved": int(a["m_root"]["resolved"]),
+                }
             )
     write_tsv(output / "Tohoku_Alaska_passbands.tsv", list(rows[0]), rows)
     fixed = read_table(output / "Tohoku_Alaska_common_snapshots.tsv")
@@ -259,8 +258,8 @@ def plot(directories, output):
             va="center",
             fontsize=6.8,
             zorder=7,
-            bbox=dict(facecolor="white", edgecolor="none", pad=0.7, alpha=0.91),
-            arrowprops=dict(arrowstyle="-", lw=0.45, color=".3"),
+            bbox={"facecolor": "white", "edgecolor": "none", "pad": 0.7, "alpha": 0.91},
+            arrowprops={"arrowstyle": "-", "lw": 0.45, "color": ".3"},
         )
     handles = [
         Line2D(

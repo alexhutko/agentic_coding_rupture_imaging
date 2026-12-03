@@ -13,13 +13,12 @@ import csv
 import json
 from pathlib import Path
 
-import numpy as np
-from scipy import ndimage
-
 import bp_metrics
 import bp_params
 import bp_stack as bp
+import numpy as np
 from check_station_spacing import local_scan
+from scipy import ndimage
 
 
 def write_tsv(path, keys, rows):
@@ -72,13 +71,13 @@ def run(directories, output):
         output / "Tohoku_Alaska_common_stations.tsv",
         ["station", "latitude", "longitude", "P_correction_s", "weight"],
         [
-            dict(
-                station=s,
-                latitude=la,
-                longitude=lo,
-                P_correction_s=f"{t:.6f}",
-                weight=f"{w:.8f}",
-            )
+            {
+                "station": s,
+                "latitude": la,
+                "longitude": lo,
+                "P_correction_s": f"{t:.6f}",
+                "weight": f"{w:.8f}",
+            }
             for s, la, lo, t, w in zip(ids, lat, lon, shifts, weights, strict=True)
         ],
     )
@@ -157,22 +156,22 @@ def run(directories, output):
             float(image[other_peaks].max() / image.max()) if other_peaks.any() else 0.0
         )
         responses.append(
-            dict(
-                band_Hz=key,
-                stations=len(ids),
-                time_s=0,
-                major_km=round(size["major_km"], 2),
-                minor_km=round(size["minor_km"], 2),
-                area_km2=round(size["area_km2"], 1),
-                major_az_deg=round(size["major_az"], 2),
-                n_half_power_lobes=n_lobes,
-                other_spatial_peak_fraction=round(side, 5),
-                grid_edge=int(size["clipped"]),
-                beam_spacing_s=par["dt_beam"],
-                power_window_s=win,
-                smoothing_s=par["t_avg"],
-                normalization_end_s=round(baseline["norm_win_end"], 3),
-            )
+            {
+                "band_Hz": key,
+                "stations": len(ids),
+                "time_s": 0,
+                "major_km": round(size["major_km"], 2),
+                "minor_km": round(size["minor_km"], 2),
+                "area_km2": round(size["area_km2"], 1),
+                "major_az_deg": round(size["major_az"], 2),
+                "n_half_power_lobes": n_lobes,
+                "other_spatial_peak_fraction": round(side, 5),
+                "grid_edge": int(size["clipped"]),
+                "beam_spacing_s": par["dt_beam"],
+                "power_window_s": win,
+                "smoothing_s": par["t_avg"],
+                "normalization_end_s": round(baseline["norm_win_end"], 3),
+            }
         )
         for second in seconds:
             field, _ = local_scan(
@@ -186,20 +185,20 @@ def run(directories, output):
             )
             n, cells, fraction, assessment = details[0]
             snapshots.append(
-                dict(
-                    band_Hz=key,
-                    stations=len(ids),
-                    time_s=second,
-                    latitude=f"{glat[idx]:.5f}",
-                    longitude=f"{glon[idx]:.5f}",
-                    peak_power=f"{field[idx, 0]:.8g}",
-                    n_half_power_lobes=n,
-                    main_lobe_area_km2=round(
+                {
+                    "band_Hz": key,
+                    "stations": len(ids),
+                    "time_s": second,
+                    "latitude": f"{glat[idx]:.5f}",
+                    "longitude": f"{glon[idx]:.5f}",
+                    "peak_power": f"{field[idx, 0]:.8g}",
+                    "n_half_power_lobes": n,
+                    "main_lobe_area_km2": round(
                         cells * (bp.KM_PER_DEG * (ys[1] - ys[0])) ** 2, 1
                     ),
-                    fraction_inside_response=f"{fraction:.4f}",
-                    assessment=assessment,
-                )
+                    "fraction_inside_response": f"{fraction:.4f}",
+                    "assessment": assessment,
+                }
             )
         print(key, len(ids), "stations; compared seconds", seconds, flush=True)
     base = {
