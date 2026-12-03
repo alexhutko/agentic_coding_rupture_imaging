@@ -177,6 +177,11 @@ def main(argv=None):
     parser.add_argument(
         "--out", type=Path, help="write this run into an explicit result directory"
     )
+    parser.add_argument(
+        "--matrix",
+        action="store_true",
+        help="compare normalization, density weights and first-P correlation on the same earthquake",
+    )
     parser.add_argument("--cpus", type=int, default=1)
     parser.add_argument(
         "--offline",
@@ -193,6 +198,8 @@ def main(argv=None):
     )
     parser.add_argument("--station-weights", choices=("equal", "density"))
     args = parser.parse_args(argv)
+    if args.matrix and args.method != "compare":
+        parser.error("Use --matrix with --method compare.")
     params = (args.origin, args.latitude, args.longitude, args.depth, args.magnitude)
     if (args.example or args.event) and (
         any(x is not None for x in params) or args.name
@@ -295,6 +302,8 @@ def main(argv=None):
         dest /= "slowness" if corrected else "uncorrected-matched"
     if args.trace_policy or args.station_weights:
         dest /= "-".join(x for x in (args.trace_policy, args.station_weights) if x)
+    if args.matrix:
+        dest /= "station-treatments"
     if args.out:
         dest = args.out.resolve()
     dest.mkdir(exist_ok=True, parents=True)
@@ -416,6 +425,8 @@ def main(argv=None):
         ]
         if args.end:
             scan += ["--end", str(args.end)]
+        if args.matrix:
+            scan.append("--matrix")
         if fast:
             scan.append("--no-movie")
         if args.method == "music":

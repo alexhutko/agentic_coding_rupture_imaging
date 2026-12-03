@@ -4,15 +4,15 @@ Start with the [first-run guide](README.md) for a new earthquake. The commands b
 
 ## Compare the same stations
 
-For these archival examples, the study directory contains data/backprojection and results/backprojection for the complete Gorkha catalog ID. The following command runs second-root BP (N = 2) and MUSIC on the same accepted Gorkha seismograms. The catalog clock, depth, grid, frequency band and polarity are fixed. The rank-one MUSIC scan keeps the station spectra fixed while searching each time window. On the processing host, `--project ..` reads an existing catalog event directly. Output includes the exact station table, peak coordinates, figures and an MP4. No full time-dependent grid files are written.
+Start with any catalog earthquake or supply its hypocenter. These commands image Gorkha on a European array centered at azimuth 315°. The first uses equal station weights. The second changes the weighting and amplitude normalization for both methods. The third repeats the five station treatments on the same local observations. Each writes its own results.
 
 ```sh
-python codes/compare_imaging.py Gorkha AK_az035 --project /path/to/study --out work/gorkha-common
-python codes/compare_imaging.py Gorkha AK_az035 --project /path/to/study --out work/gorkha-bp \
-  --trace-policy bp
-python codes/compare_imaging.py Gorkha AK_az035 --project /path/to/study --out work/gorkha-tests \
-  --matrix
+run_rupture_imaging --method compare --event Gorkha --azimuth 315
+run_rupture_imaging --method compare --event Gorkha --azimuth 315 --offline --trace-policy bp
+run_rupture_imaging --method compare --event Gorkha --azimuth 315 --offline --matrix
 ```
+
+The master command accepts the trace policy, station weights, matrix and slowness options. For additional controls over an existing aligned array, the lower-level `codes/compare_imaging.py` accepts the following options. The station tables record every channel, polarity, weight, delay and trace divisor.
 
 | Option | What it changes |
 |---|---|

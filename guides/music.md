@@ -58,22 +58,13 @@ For Gorkha the European array recovers sustained eastward motion. A free-interce
 
 A compact lobe at Tohoku near the hypocenter in the first ten seconds gives the same location with both estimators. At 60–70 s the maxima differ by 51 km. Agreement at onset alone establishes little about later rupture. At Palu, the first MCCC window runs from −5 to +25 s at 0.05–0.25 Hz. On the same 26 stations this recovers a common early P crest and agrees with the authors’ relative station corrections to within 0.09 s. Reopening selection retains 44 stations. To compare a ten-second interval between reductions, recover the archive’s P reference from its saved shifts and SAC timestamps. On these 44 stations its zero precedes ours by 4.383 s. Across 20 matched starts the median distance from the archived conventional maximum is 10.0 km. The later project 20–30 s maximum moves 192 km when three stations are withheld. Check aperture and pulse identity before interpreting migration. [Palu MCCC measurements](../validation/music-reference/palu-mccc/README.md) · [Maps, measured offsets and station sets](../validation/music-reference/README.md) · [Bao et al. (2019)](https://doi.org/10.1038/s41561-018-0297-z)
 
-## Running the reference cases
+## Run MUSIC for an earthquake
 
-With the project dependencies installed, use the two SAC directories and MATLAB files in the pinned MUSICBP release. On the shared project host, put each scientific command under the resource guard. For example, from the repository root run the following, replacing the source path with the local MUSICBP code directory.
+After installing the package, select the event and the resolution. These commands fetch public data for Palu. Select `--event Tohoku` to change the earthquake, or use `--method compare` to image the same stations with signed second-root BP and MUSIC.
 
 ```sh
-python3 resource_monitoring/resources.py --cpus 1 --ram-gb 3 -- \
-  python3 codes/run_MUSIC.py --event Palu \
-  --source /path/to/MUSICBP/code --out results/music/Palu
-
-python3 resource_monitoring/resources.py --cpus 1 --ram-gb 1 -- \
-  python3 codes/check_music_reference.py \
-  /path/to/MUSICBP/code results/music/Palu
-
-python3 resource_monitoring/resources.py --cpus 1 --ram-gb 2 -- \
-  python3 codes/check_palu_mccc_windows.py \
-  /path/to/MUSICBP/code results/music/Palu/palu-mccc
+run_rupture_imaging --method MUSIC --event Palu --preset fast
+run_rupture_imaging --method MUSIC --event Palu --preset full
 ```
 
-Select `--event Tohoku` for the second earthquake. With data and travel times cached, the Palu reference maps, tables and figures took about 3 s on one CPU. The two-window Tohoku comparison took 13–19 s. These are short validation runs. Each public figure set occupies a few MB. The 3 GB in the command is the tested reservation. Catalog-scale runtime and peak memory estimates require full time histories on several events. [Print guide](../pdfs/guides/music.pdf)
+For the specific task of reproducing the authors’ original SAC example, the solver validation gives the version, station inputs, common frequencies and numerical comparison. The archived Palu case took about 3 s on one CPU after preparation. The user's guide gives end-to-end timings for ordinary earthquake runs. [First-run guide](README.md) · [Original-solver comparison](../validation/music-solver/README.md) · [First-P alignment test](../validation/music-reference/palu-mccc/README.md) · [Print MUSIC guide](../pdfs/guides/music.pdf)

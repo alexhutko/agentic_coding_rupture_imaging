@@ -71,6 +71,8 @@ run_rupture_imaging --method compare --event Gorkha --azimuth 315 --offline \
   --corrections none --slowness-table validation/sebp/Gorkha_Europe_transfer_SEBP.tsv
 ```
 
+Add `--matrix` to a Compare run to test both trace normalizations, both weightings and a stricter first-P correlation cutoff on the same records.
+
 The Gorkha table transfers published aftershock picks to the European geometry. In leave-one-out tests the median error fell from 21.8 to 11.8 km, and one of four aftershocks moved farther from its catalog location. Use an event’s own calibration when available. [Calibration data and limitations](../validation/sebp/README.md) · [Custom station lists, weights and calibration tables](comparing-methods.md)
 
 ## Fast and full settings
