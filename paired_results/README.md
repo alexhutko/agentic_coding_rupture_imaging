@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 372/401 · Full 0/401
+Completed outcomes · Fast 373/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -167,6 +167,7 @@ Completed outcomes · Fast 372/401 · Full 0/401
 | 2010-07-23 · M 7.3 - 68 km W of Gadung, Philippines | [5 arrays](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/fast/README.md) | Pending |
 | 2010-07-23 · M 7.6 - 61 km W of Bantogon, Philippines | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/fast/README.md) | Pending |
 | 2010-07-23 · M 7.5 - 72 km S of Panubigan, Philippines | [4 arrays](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/fast/README.md) | Pending |
+| 2010-08-04 · M 7.0 - 72 km ESE of Kimbe, Papua New Guinea | [5 arrays](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/fast/README.md) | Pending |
 | 2010-08-10 · M 7.3 - 33 km NW of Port-Vila, Vanuatu | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/fast/README.md) | Pending |
 | 2010-08-12 · M 7.1 - Ecuador | [3 arrays](2010/2010_08_12_M7.1_Ecuador_usp000hj05/fast/README.md) | Pending |
 | 2010-09-03 · M 7.0 - 19 km NE of Methven, New Zealand | [1 arrays](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/fast/README.md) | Pending |
