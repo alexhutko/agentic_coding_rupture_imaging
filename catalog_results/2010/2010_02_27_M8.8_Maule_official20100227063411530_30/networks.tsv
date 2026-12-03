@@ -1,0 +1,62 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1A	4	Arlita	10.15778/RESIF.1A2009	https://www.fdsn.org/networks/detail/1A_2009/
+5F	4	CASE-IPY		https://www.fdsn.org/networks/detail/5F_2010/
+AE	1	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
+AF	6	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+AI	2	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+AU	1	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AW	2	AWI Network Antarctica	10.14470/NJ617293	https://www.fdsn.org/networks/detail/AW/
+AZ	11	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	20	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CI	50	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+CN	29	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CO	2	South Carolina Seismic Network	10.7914/SN/CO	https://www.fdsn.org/networks/detail/CO/
+CU	8	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+DR	1	Centro Nacional de Sismologia	10.7914/SN/DR	https://www.fdsn.org/networks/detail/DR/
+EP	1	UTEP Seismic Network		https://www.fdsn.org/networks/detail/EP/
+ES	5	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+ET	2	CERI Southern Appalachian Seismic Network	10.7914/878r-3059	https://www.fdsn.org/networks/detail/ET/
+G	9	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	4	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	6	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	21	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IW	12	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
+LB	2	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+LD	11	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
+NA	2	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
+NC	13	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NE	1	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
+NM	16	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
+NN	1	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NU	4	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
+NZ	6	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
+PA	1	ChiriNet	10.7914/SN/PA	https://www.fdsn.org/networks/detail/PA/
+PE	3	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
+PN	4	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
+PO	21	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
+SC	1	New Mexico Tech Seismic Network	10.7914/0abk-1345	https://www.fdsn.org/networks/detail/SC/
+SS	1	SINGLE STATION	10.7914/SN/SS	https://www.fdsn.org/networks/detail/SS/
+TA	388	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+US	43	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UU	11	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+WI	1	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
+X2	1	Seismic  Analysis of the HiKurangi Experimentm Wellington Geophysical Transect	10.7914/SN/X2_2009	https://www.fdsn.org/networks/detail/X2_2009/
+X9	2	Dallas Earthquake Swarm	10.7914/SN/X9_2008	https://www.fdsn.org/networks/detail/X9_2008/
+XE	5	Sierra Negra Array Galapagos	10.7914/SN/XE_2009	https://www.fdsn.org/networks/detail/XE_2009/
+XR	63	Seismic Investigation of Edge Driven Convection Associated with the Rio Grande Rift.	10.7914/SN/XR_2008	https://www.fdsn.org/networks/detail/XR_2008/
+XV	34	Bighorn Arch Seismic Experiment	10.7914/SN/XV_2009	https://www.fdsn.org/networks/detail/XV_2009/
+Y7	1	Geothermal Exploration Arkansas Valley, Mt. Princeton Geothermal System	10.7914/SN/Y7_2009	https://www.fdsn.org/networks/detail/Y7_2009/
+Y8	1	Detection and location of non-volcanic tremor in the New Madrid Seismic Zone	10.7914/SN/Y8_2009	https://www.fdsn.org/networks/detail/Y8_2009/
+Y9	4	Guerrero Gap Experiment (Mexico)	10.15778/RESIF.Y92009	https://www.fdsn.org/networks/detail/Y9_2009/
+YB	4	Haiti Earthquake Aftershock Experiment	10.15778/RESIF.YB2010	https://www.fdsn.org/networks/detail/YB_2010/
+YG	4	San Andreas Virtual Earthquake Experiment Los Angeles		https://www.fdsn.org/networks/detail/YG_2010/
+YL	22	Lau Basin OBS Experiment		https://www.fdsn.org/networks/detail/YL_2009/
+YT	24	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+YU	5	Northern California Delta	10.7914/SN/YU_2006	https://www.fdsn.org/networks/detail/YU_2006/
+YZ	7	Nicoya Seismogenic Zone	10.7914/SN/YZ_2009	https://www.fdsn.org/networks/detail/YZ_2009/
+Z1	5	Mantle flow and magma supply to the Eastern Lau Spreading Center	10.7914/SN/Z1_2009	https://www.fdsn.org/networks/detail/Z1_2009/
+Z4	1	Appalachian Seismic Transect	10.7914/SN/Z4_2009	https://www.fdsn.org/networks/detail/Z4_2009/
+Z8	6	Deep Geothermal HADES seismic array	10.7914/SN/Z8_2009	https://www.fdsn.org/networks/detail/Z8_2009/
+ZM	8	A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica	10.7914/SN/ZM_2007	https://www.fdsn.org/networks/detail/ZM_2007/
