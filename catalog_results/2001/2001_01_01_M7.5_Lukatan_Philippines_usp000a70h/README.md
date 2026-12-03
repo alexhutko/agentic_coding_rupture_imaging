@@ -16,7 +16,7 @@ N stations = 69. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lukatan_Philippines_fig1_data_AS_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Lukatan Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 325°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lukatan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 69 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_AS_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 21. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lukatan_Philippines_fig1_data_AK_az050.pdf)**
 
-Figure 1. Vertical P seismograms for Lukatan Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 50°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lukatan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 50°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_AK_az050.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 25. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lukatan_Philippines_fig1_data_AF_az275.pdf)**
 
-Figure 1. Vertical P seismograms for Lukatan Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 275°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lukatan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 275°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_AF_az275.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 38. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Lukatan_Philippines_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Lukatan Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 38. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Lukatan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 38 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 38. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_GLOBAL_LF.pdf)**
 
