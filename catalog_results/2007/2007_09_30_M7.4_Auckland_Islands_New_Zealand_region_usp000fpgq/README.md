@@ -10,7 +10,7 @@ Auckland Islands New Zealand region. Figure 5. All arrays for the event of 2007-
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Japan (azimuth 310°)
+## East Asia (azimuth 310°)
 
 N stations = 22. P-wave passband 0.25–1 Hz.
 
