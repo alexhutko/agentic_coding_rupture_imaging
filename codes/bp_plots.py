@@ -642,7 +642,7 @@ def station_projection(ax, ev):
 def station_map(arrays, ev, out_dir, make_pdf):
     """Show the stations used by each array together, including GSN overlap."""
     fig, ax = plt.subplots(figsize=(7.2, 4.9))
-    fig.subplots_adjust(right=0.72, left=0.04, top=0.90, bottom=0.04)
+    fig.subplots_adjust(right=0.69, left=0.04, top=0.90, bottom=0.04)
     station_projection(ax, ev)
     colors = [
         "#c43b32",
@@ -655,20 +655,33 @@ def station_map(arrays, ev, out_dir, make_pdf):
         "#a74170",
     ]
     for j, res in enumerate(arrays):
-        with np.load(res["npz"]) as data:
-            az = np.radians(data["used_az"])
-            dist = data["used_dist"]
+        if res.get("npz") and os.path.isfile(res["npz"]):
+            with np.load(res["npz"]) as data:
+                az = np.radians(data["used_az"])
+                dist = data["used_dist"]
+        else:
+            # Finished catalog events retain the coordinates and acceptance
+            # flag for each station after their plotting files are released.
+            table = os.path.join(out_dir, "stations_" + res["name"] + ".txt")
+            with open(table) as handle:
+                keys = next(handle).lstrip("#").split()
+                rows = [dict(zip(keys, line.split())) for line in handle if line.strip()]
+            used = [row for row in rows if row["USED"] == "1"]
+            az = np.radians([float(row["AZ"]) for row in used])
+            dist = np.array([float(row["DIST"]) for row in used])
         glob = res["kind"] == "global"
+        comparison = res.get("overlapping_aperture", False)
         color = "black" if glob else colors[j % len(colors)]
         ax.scatter(
             dist * np.sin(az),
             dist * np.cos(az),
-            s=24 if glob else 12,
-            facecolors="none" if glob else color,
-            edgecolors=color if glob else "white",
-            linewidths=0.7 if glob else 0.25,
+            s=24 if glob else 20 if comparison else 12,
+            marker="^" if comparison else "o",
+            facecolors="none" if glob or comparison else color,
+            edgecolors=color if glob or comparison else "white",
+            linewidths=0.7 if glob or comparison else 0.25,
             label=res.get("region", array_name(res["name"])) + " · " + str(len(az)),
-            zorder=5 if glob else 3,
+            zorder=6 if comparison else 5 if glob else 3,
         )
     ax.legend(
         loc="center left",
@@ -687,7 +700,9 @@ def station_map(arrays, ev, out_dir, make_pdf):
         out_dir,
         "station_arrays",
         f"Station coverage for the M{ev['mag']:.1f} {ev['place']} earthquake"
-        + ". Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°.",
+        + ". Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°."
+        + (" Open triangles identify the independent Alaska-centered stack at 0.25–1 Hz. It overlaps the North American array and is excluded from the regional sum."
+           if any(r.get("overlapping_aperture") for r in arrays) else ""),
         make_pdf,
     )
 
@@ -937,6 +952,21 @@ def fig_velocity(res, ev, par, out_dir, make_pdf):
     fig.subplots_adjust(left=0.12, right=0.96, bottom=0.11, top=0.86)
     fig.suptitle(title_text(res, ev, par), fontsize=8.5, y=0.925)
     add_banner(fig, res, par)
+    if not len(t_tr):
+        # There is no rupture axis to project onto. Show the recorded power
+        # history so that the absence of a velocity estimate is unambiguous.
+        peak = d["peak_root"] / max(float(d["peak_root"].max()), np.finfo(float).tiny)
+        ax.fill_between(d["tau"], 0, peak, color=".81")
+        ax.plot(d["tau"], peak, color=".25", lw=1)
+        ax.set(xlim=(d["tau"][0], d["tau"][-1]), ylim=(0,1.24),
+               xlabel="Time after origin (s)", ylabel="Relative peak beam power")
+        ax.text(.5, .95, "No isolated source locations for a migration fit",
+                transform=ax.transAxes, ha="center", va="top", fontsize=9)
+        save_figure(fig, ev, out_dir, "fig3_velocity_" + res["name"],
+                    "Figure 3. " + ev["place"] + ". The curve is the signed Nth-root peak beam power "
+                    "normalized to its maximum. No source maximum passed the isolation and power "
+                    "criteria, so this array gives no estimate of rupture velocity." + caption_tail(res,par), make_pdf)
+        return
     t_hi = max(20.0, (m["t10_last"] if m["t10_last"] == m["t10_last"] else 20.0) + 5.0)
     s_hi = max(50.0, 1.25 * (np.abs(s_tr).max() if len(s_tr) > 0 else 0.0))
     speed_lines(ax, t_hi, s_hi, both_signs=True)

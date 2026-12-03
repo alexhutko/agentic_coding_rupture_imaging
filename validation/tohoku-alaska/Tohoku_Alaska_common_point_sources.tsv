@@ -1,0 +1,4 @@
+band_Hz	stations	time_s	major_km	minor_km	area_km2	major_az_deg	n_half_power_lobes	other_spatial_peak_fraction	grid_edge	beam_spacing_s	power_window_s	smoothing_s	normalization_end_s
+0.25-1	72	0	153.55	101.54	11918.9	47.6	1	0.01511	0	0.12	5.0	30.0	29.96
+0.4-1.5	72	0	101.04	55.89	4359.6	45.5	1	0.01731	0	0.12	5.0	30.0	29.96
+0.4-2	72	0	98.24	55.87	4115.6	45.86	1	0.01538	0	0.12	5.0	30.0	29.96

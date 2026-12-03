@@ -30,6 +30,8 @@ The station and source maps use Natural Earth coastlines at 1:110 million and 1:
 
 ## Gorkha and Tohoku array comparisons
 
+Koper, K. D., Hutko, A. R. and Lay, T. (2011). Along-dip variation of teleseismic short-period radiation from the 11 March 2011 Tohoku earthquake. *Geophysical Research Letters*. Their frequency-band comparison used North American P waves. The present Alaska station selections, pulse times and point-source widths are tabulated separately. [Article](https://doi.org/10.1029/2011GL049689) · [Alaska measurements](validation/tohoku-alaska/README.md)
+
 - Meng, L., Zhang, A. and Yagi, Y. (2016). Improving back projection imaging with a novel physics-based aftershock calibration approach. A case study of the 2015 Gorkha earthquake. *Geophysical Research Letters*. [Article](https://doi.org/10.1002/2015GL067034)
 - Zhang and colleagues (2016). Multiarray rupture imaging of the devastating 2015 Gorkha, Nepal, earthquake sequence. *Geophysical Research Letters*. [Article](https://doi.org/10.1002/2015GL066657)
 - Meng, L., Inbal, A. and Ampuero, J.-P. (2011). A window into the complexity of the dynamic rupture of the 2011 Mw 9 Tohoku-Oki earthquake. *Geophysical Research Letters*. [Article](https://doi.org/10.1029/2011GL048118)

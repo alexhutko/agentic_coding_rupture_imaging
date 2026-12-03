@@ -219,6 +219,23 @@ def prepare(row):
                 f"[MUSIC source windows]({report}{study}_MUSIC_source_windows.pdf) · "
                 f"[MUSIC station map and P seismograms]({report}{study}_MUSIC_stations_and_P.pdf)"
             )
+    if row["id"] in {"us20002926", "official20110311054624120_30"}:
+        text.append("[Independent two-array MUSIC results for Gorkha and Tohoku]"
+                    "(../../../validation/music-arrays/README.md)")
+    if row["id"] == "official20110311054624120_30" and (ROOT / "validation/tohoku-alaska/README.md").is_file():
+        study = "../../../validation/tohoku-alaska/"
+        text.extend(["## Alaska-centered backprojection",
+                     "Public vertical records within 1,500 km of central Alaska give an independent, shorter-distance "
+                     "view of Tohoku. The 0.25–1 Hz stack retained 82 stations, the 0.4–1.5 Hz stack 77 and the "
+                     "0.4–2 Hz stack 75. The common-station comparison holds 72 station corrections and weights fixed. "
+                     "The archived array identifier AK_az000 refers to Greenland and Arctic Canada.",
+                     "![Alaska stations, passbands and Tohoku source locations](" + study + "Tohoku_Alaska_frequency_comparison.png)",
+                     "The contours give point-source resolution. The lines in the source map join estimates for the same second. "
+                     f"[Figures, movies, peak tables and interpretation]({study}README.md) · "
+                     f"[Station selection and first-P correlations]({study}Tohoku_Alaska_first_P_stations.tsv)"])
+    if row["id"] == "us7000pn9s":
+        text.append("[Mandalay European P waves before and after station selection]"
+                    "(../../../validation/mandalay-selection/README.md)")
     if len(arrays) > 1:
         fn, cap = copy_media(
             src, dst, event_filename(ev, "fig5_arrays"), False, manifest

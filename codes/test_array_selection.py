@@ -15,6 +15,15 @@ import bp_plots
 
 
 class ArrayTests(unittest.TestCase):
+    def test_alaska_uses_station_coordinates_across_networks(self):
+        # All four have similar source azimuth. Only the two available
+        # stations in Alaska and the Yukon belong to this comparison.
+        sta = dict(lat=np.array([63., 62., 44., 64.]), lon=np.array([-150., -140., -118., -151.]),
+                   az=np.array([37., 42., 42., 38.]), net=np.array(["AK", "CN", "US", "AK"]))
+        array, = bp_data.alaska_array(sta, np.array([True, True, True, False]), 2, 1.5)
+        self.assertEqual(array["idx"].tolist(), [0, 1])
+        self.assertAlmostEqual(array["az_center"], 39.5)
+
     def test_two_components_at_one_station(self):
         ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
         with TemporaryDirectory() as tmp:

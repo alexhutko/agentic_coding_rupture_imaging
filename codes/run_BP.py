@@ -86,8 +86,9 @@ def read_command_line():
         "-arrays",
         type=str,
         default="auto",
-        help="auto (default), or a list from NA,EU,AU (fixed EarthScope centers), or none",
+        help="auto, NA/EU/AU azimuth windows, Alaska (stations within 1,500 km of central Alaska), or none",
     )
+    p.add_argument("-only-array", metavar="ARRAY", help="process one named array after the usual selection")
     p.add_argument(
         "-narrays",
         type=int,
@@ -541,6 +542,10 @@ def prepare_array(job):
     used = np.where(keep)[0]
     n_used = len(used)
     res["n_used"] = n_used
+    if name.startswith("AK_") and n_used and np.all(
+        (sta["lat"][used] > 58) & (sta["lon"][used] > -105) & (sta["lon"][used] < -10)
+    ):
+        res["region"] = "Greenland and Arctic Canada"
     if (
         not is_global
         and n_used
@@ -965,7 +970,7 @@ def main():
         )
     if not 0 < args.peakfraction <= 1:
         raise ValueError("Peak fraction must lie in (0,1]")
-    if args.fmax > 1 and (args.fmax > 2 or args.azwidth > 15):
+    if args.fmax > 1 and (args.fmax > 2 or (args.arrays != "Alaska" and args.azwidth > 15)):
         raise ValueError(
             "Passbands above 1 Hz require a narrow array (half-width ≤15 degrees, high corner ≤2 Hz)"
         )
@@ -1137,7 +1142,9 @@ def main():
         dtype=bool,
     )
     n_thinned = int(has_data.sum())
-    if args.arrays == "auto":
+    if args.arrays == "Alaska":
+        arrays = bp_data.alaska_array(sta, has_data, args.minarr, args.fmax)
+    elif args.arrays == "auto":
         arrays = bp_data.choose_arrays(
             sta, has_data, par["azwidth"], par["narrays"], args.minarr
         )
@@ -1194,6 +1201,8 @@ def main():
                     min_sep=0.0,
                 )
             )
+    if args.only_array:
+        jobs = [job for job in jobs if job["name"] == args.only_array]
     if not jobs:
         raise SystemExit("No array has sufficient archived waveforms for an image.")
     for job in jobs:

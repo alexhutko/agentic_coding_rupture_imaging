@@ -1,0 +1,13 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AK	27	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	6	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	4	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+CN	14	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+II	1	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	1	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+US	2	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+XF	2	Collaborative Research: Relating glacier-generated seismicity to ice motion, basal processes and iceberg calving.	10.7914/SN/XF_2009	https://www.fdsn.org/networks/detail/XF_2009/
+XL	1	Collaborative Research: Dynamic controls on tidewater glacier retreat	10.7914/SN/XL_2008	https://www.fdsn.org/networks/detail/XL_2008/
+XZ	17	Collaborative Research: St. Elias Erosion/Tectonics Project	10.7914/SN/XZ_2005	https://www.fdsn.org/networks/detail/XZ_2005/
+YO	1	Tidewater glacier and ice marginal dynamic behavior	10.7914/SN/YO_2010	https://www.fdsn.org/networks/detail/YO_2010/

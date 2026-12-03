@@ -1,0 +1,4 @@
+band_Hz	available	stations	near_deg	far_deg	az_min_deg	az_max_deg	native_beam_spacing_s	power_window_s	smoothing_s	median_imaging_P_CCC	min_broad_P_CCC	median_broad_P_CCC	peak_time_s	peak_latitude	peak_longitude	peak_shape	isolated_seconds	integrated_major_km	integrated_minor_km	integrated_area_km2	spatial_extent_resolved
+0.25-1	103	82	37.242	57.735	27.619	45.071	0.26	5.0	30.0	0.94704	0.65164	0.9473	101	37.95526	141.50211	broader than array response	36	166.44	97.36	12350.9	0
+0.4-1.5	103	77	43.952	57.735	27.619	45.071	0.16	3.227486121839514	30.0	0.87735	0.62345	0.95271	143	37.2358	140.97499	broader than array response	5	112.37	56.06	4751.6	0
+0.4-2	103	75	43.952	57.735	27.619	45.071	0.12	2.7950849718747373	30.0	0.87307	0.63071	0.95526	142	37.16386	140.95207	broader than array response	0	108.12	55.79	4471.6	0

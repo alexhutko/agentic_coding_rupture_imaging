@@ -1,0 +1,300 @@
+"""Illustrate how passband and station selection affect the Tohoku Alaska images.
+
+The left map identifies stations common to all three independently selected
+arrays. The two source maps share axes. Contours show the observed arrays'
+responses to a pulse at the hypocenter; symbols show observed P-wave maxima
+on the fixed common stations at the same source times.
+"""
+
+import argparse
+import csv
+import json
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+from matplotlib.ticker import MaxNLocator
+import numpy as np
+
+import bp_plots
+import bp_stack
+from compare_tohoku_alaska import write_tsv
+from p_wave_sections import display_bands, stack_cc
+
+COLORS = ("#216285", "#bb581c", "#802c79")
+STYLES = ("-", "--", ":")
+MARKERS = ("o", "^", "s")
+
+
+def read_table(path):
+    with path.open() as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
+def geography(ax, xs, ys, center, trenches=False):
+    """Draw coastlines within the requested bounds. Preserve breaks at the date line."""
+    layers = [("coast_10m.txt", ".39", "-")]
+    if trenches:
+        layers.append(("global_trenches_AV.txt", "#50779c", "--"))
+    for file, color, style in layers:
+        lon, lat = bp_plots.read_lines(file)
+        lon = center + (lon - center + 180) % 360 - 180
+        within = (
+            (lon >= xs[0] - 1)
+            & (lon <= xs[1] + 1)
+            & (lat >= ys[0] - 1)
+            & (lat <= ys[1] + 1)
+        )
+        ax.plot(
+            np.where(within, lon, np.nan),
+            np.where(within, lat, np.nan),
+            style,
+            c=color,
+            lw=0.65,
+            zorder=1,
+        )
+    ax.set(xlim=xs, ylim=ys, aspect=1 / np.cos(np.deg2rad(np.mean(ys))))
+    ax.xaxis.set_major_locator(MaxNLocator(4, integer=True))
+    ax.yaxis.set_major_locator(MaxNLocator(4, integer=True))
+    ax.tick_params(labelsize=7)
+    ax.set_xlabel("Longitude (°)", fontsize=8)
+    ax.set_ylabel("Latitude (°N)", fontsize=8)
+    for side in ax.spines.values():
+        side.set_visible(True)
+
+
+def plot(directories, output):
+    cases, rows, accepted = [], [], {}
+    for folder in directories:
+        state = json.loads((folder / "render-state.json").read_text())
+        (a,) = state["arrays"]
+        ev = state["ev"]
+        with np.load(folder / "plot_Alaska.npz") as data:
+            broad, _, dt = display_bands(
+                data["tr_bb"], data["tr_bp"], float(data["tr_dt"])
+            )
+            cc = stack_cc(
+                broad, float(data["tr_t0"]), dt, data["used_shift"], a["first_P_s"]
+            )
+            band = f"{a['fmin']:g}-{a['fmax']:g}"
+            ids = data["used_id"].astype(str)
+            for s, la, lo in zip(ids, data["used_lat"], data["used_lon"], strict=True):
+                lat, lon, bands = accepted.setdefault(s, (la, lo, []))
+                bands.append(band)
+            peak = data["peak_root"]
+            time = data["tau"]
+            j = peak.argmax()
+            size = a["arf_root"]
+            cases.append(
+                dict(
+                    band=band,
+                    title=band.replace("-", "–") + " Hz",
+                    lat=data["lat_vec"],
+                    lon=data["lon_vec"],
+                    response=data["arf_peak_map"],
+                    tau=time,
+                    power=peak / peak[j],
+                    az=a["az_center"],
+                )
+            )
+            shapes = read_table(folder / "peak-shape_Alaska_root.tsv")
+            rows.append(
+                dict(
+                    band_Hz=band,
+                    available=a["n_assigned"],
+                    stations=len(ids),
+                    near_deg=round(a["dist_range"][0], 3),
+                    far_deg=round(a["dist_range"][1], 3),
+                    az_min_deg=round(a["az_range"][0], 3),
+                    az_max_deg=round(a["az_range"][1], 3),
+                    native_beam_spacing_s=a["dt_beam"],
+                    power_window_s=a["t_win"],
+                    smoothing_s=state["par"]["t_avg"],
+                    median_imaging_P_CCC=round(
+                        float(np.median(data["used_stack_cc"])), 5
+                    ),
+                    min_broad_P_CCC=round(float(min(cc)), 5),
+                    median_broad_P_CCC=round(float(np.median(cc)), 5),
+                    peak_time_s=int(time[j]),
+                    peak_latitude=round(float(data["lat_root"][j]), 5),
+                    peak_longitude=round(float(data["lon_root"][j]), 5),
+                    peak_shape=shapes[j]["assessment"],
+                    isolated_seconds=a["m_root"]["n_track"],
+                    integrated_major_km=round(size["major_km"], 2),
+                    integrated_minor_km=round(size["minor_km"], 2),
+                    integrated_area_km2=round(size["area_km2"], 1),
+                    spatial_extent_resolved=int(a["m_root"]["resolved"]),
+                )
+            )
+    write_tsv(output / "Tohoku_Alaska_passbands.tsv", list(rows[0]), rows)
+    fixed = read_table(output / "Tohoku_Alaska_common_snapshots.tsv")
+    seconds = sorted({int(r["time_s"]) for r in fixed})
+    fig = plt.figure(figsize=(8.1, 7.1))
+    gs = fig.add_gridspec(
+        2, 2, left=0.088, right=0.976, top=0.882, bottom=0.11, wspace=0.29, hspace=0.42
+    )
+    fig.suptitle(
+        "M9.1 Tohoku, Japan  ·  Alaska-centered backprojection", y=0.98, fontsize=13
+    )
+    fig.text(
+        0.5,
+        0.933,
+        "11 March 2011   ·   teleseismic vertical P waves",
+        ha="center",
+        fontsize=9,
+    )
+    ax = fig.add_subplot(gs[0, 0])
+    geography(ax, (-178, -123), (50, 72.5), -150)
+    for common, color, mark, label in (
+        (False, "#b86640", "o", "One or two bands"),
+        (True, "#1b536b", "^", "All three bands"),
+    ):
+        points = [
+            (lo, la)
+            for la, lo, bands in accepted.values()
+            if (len(bands) == 3) == common
+        ]
+        ax.scatter(
+            *np.asarray(points).T,
+            s=16 if common else 19,
+            c=color,
+            marker=mark,
+            edgecolors="white",
+            linewidths=0.35,
+            zorder=3 if common else 4,
+            label=f"{label} ({len(points)})",
+        )
+    ax.text(-160, 69.5, "Alaska", fontsize=8, color=".3")
+    ax.text(-139.8, 66.5, "Yukon", fontsize=7, color=".3")
+    ax.legend(
+        loc="lower left",
+        fontsize=6.4,
+        frameon=True,
+        framealpha=0.98,
+        edgecolor="none",
+        handletextpad=0.25,
+    )
+    ax.set_title("(a) Accepted stations", loc="left", fontsize=10)
+    ax = fig.add_subplot(gs[0, 1])
+    lines = []
+    for i, c in enumerate(cases):
+        (h,) = ax.plot(
+            c["tau"], c["power"], STYLES[i], color=COLORS[i], lw=1.45, label=c["title"]
+        )
+        lines.append(h)
+    ax.set(
+        xlim=(-30, 240),
+        ylim=(0, 1.07),
+        xlabel="Time after origin (s)",
+        ylabel="Relative peak beam power",
+    )
+    ax.legend(handles=lines, loc="upper right", fontsize=7, frameon=False)
+    ax.set_title("(b) Observed peak beam power", loc="left", fontsize=10)
+    for side in ax.spines.values():
+        side.set_visible(True)
+
+    # Include every fixed-station maximum on identical map axes in c and d.
+    xx = [float(r["longitude"]) for r in fixed] + [ev["lon"]]
+    yy = [float(r["latitude"]) for r in fixed] + [ev["lat"]]
+    west, east = min(140, min(xx) - 0.25), max(144.0, max(xx) + 0.25)
+    south, north = min(36.2, min(yy) - 0.25), max(39.6, max(yy) + 0.25)
+    axes = [fig.add_subplot(gs[1, k]) for k in range(2)]
+    for ax in axes:
+        geography(ax, (west, east), (south, north), ev["lon"], trenches=True)
+        ax.scatter(
+            ev["lon"],
+            ev["lat"],
+            c="white",
+            edgecolors="black",
+            linewidths=0.9,
+            marker="*",
+            s=88,
+            zorder=6,
+        )
+    ax = axes[0]
+    ax.set_title("(c) Point-source half-power contours", loc="left", fontsize=9.5)
+    for i, c in enumerate(cases):
+        ax.contour(
+            c["lon"],
+            c["lat"],
+            c["response"] / c["response"].max(),
+            levels=[0.5],
+            colors=[COLORS[i]],
+            linestyles=[STYLES[i]],
+            linewidths=1.5,
+        )
+    bp_plots.array_arrow(ax, cases[0]["az"], "Alaska", left=True)
+    x, y = west + 0.06 * (east - west), south + 0.065 * (north - south)
+    dx = 100 / (bp_stack.KM_PER_DEG * np.cos(np.radians(y)))
+    ax.plot([x, x + dx], [y, y], lw=2, color=".15")
+    ax.text(x + dx / 2, y + 0.035, "100 km", ha="center", va="bottom", fontsize=7)
+    ax = axes[1]
+    ax.set_title("(d) Same stations and P corrections", loc="left", fontsize=9.5)
+    # Label one centroid per source time. Offset near-coincident late groups
+    # on alternating sides, with a leader to the corresponding stations' beam maxima.
+    offsets = [(7, 15), (12, -9), (-12, 12), (-12, -15), (10, -15)]
+    for k, t in enumerate(seconds):
+        group = [r for r in fixed if int(r["time_s"]) == t]
+        x = [float(r["longitude"]) for r in group]
+        y = [float(r["latitude"]) for r in group]
+        ax.plot(x, y, color=".58", lw=0.65, zorder=2)
+        for i, (lon, lat) in enumerate(zip(x, y, strict=True)):
+            ax.scatter(
+                lon,
+                lat,
+                s=(62, 36, 12)[i],
+                marker=MARKERS[i],
+                facecolors="none" if i < 2 else COLORS[i],
+                edgecolors=COLORS[i],
+                linewidths=0.9,
+                zorder=8 + i,
+            )
+        dx, dy = offsets[k % len(offsets)]
+        ax.annotate(
+            f"{t} s",
+            (np.mean(x), np.mean(y)),
+            (dx, dy),
+            textcoords="offset points",
+            ha="left" if dx > 0 else "right",
+            va="center",
+            fontsize=6.8,
+            zorder=7,
+            bbox=dict(facecolor="white", edgecolor="none", pad=0.7, alpha=0.91),
+            arrowprops=dict(arrowstyle="-", lw=0.45, color=".3"),
+        )
+    handles = [
+        Line2D(
+            [],
+            [],
+            ls=STYLES[i],
+            color=COLORS[i],
+            marker=MARKERS[i],
+            ms=4,
+            label=c["title"],
+        )
+        for i, c in enumerate(cases)
+    ]
+    fig.legend(
+        handles=handles,
+        loc="lower center",
+        bbox_to_anchor=(0.5, 0.014),
+        frameon=False,
+        ncol=3,
+        fontsize=8,
+    )
+    bp_plots.save_figure(
+        fig,
+        ev,
+        output,
+        "Alaska_frequency_comparison",
+        "Tohoku, Japan. (a) Stations accepted in at least one band. (b) One-second second-root peak beam power, normalized to each independently selected array’s maximum. (c) Half-power contour at the strongest point-source time for each of those arrays. The star locates the hypocenter and the arrow points toward Alaska. Dashed blue lines follow the Japan Trench. (d) Global maxima at the labeled source times on the common stations, using identical shifts, weights and time windows. Gray lines join estimates for the same second. Multiple half-power lobes can make a maximum ambiguous. See the table of lobe counts.",
+        True,
+    )
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("output", type=Path)
+    p.add_argument("bands", nargs=3, type=Path)
+    args = p.parse_args()
+    plot(args.bands, args.output)

@@ -247,6 +247,25 @@ def choose_arrays(sta, available, az_halfwidth, n_arrays, min_n):
     return arrays
 
 
+def alaska_array(sta, available, min_n, high_corner):
+    """Choose Alaska and adjacent stations from the event's direct-P annulus.
+
+    Alaska and the lower 48 states can occupy the same azimuth window from
+    Japan. Use station coordinates and the archived vertical components from
+    every network inside 1,500 km of 63°N, 150°W. Measure the source azimuth
+    on the selected stations before using a passband above 1 Hz.
+    """
+    distance, _ = bp_stack.dist_az(63., -150., sta["lat"], sta["lon"])
+    idx = np.flatnonzero(available & (np.radians(distance) * 6371. <= 1500.))
+    if len(idx) < min_n:
+        return []
+    azimuths = sta["az"][idx]
+    center = np.degrees(np.angle(np.mean(np.exp(1j * np.radians(azimuths))))) % 360
+    if high_corner > 1 and np.max(az_difference(azimuths, center)) > 15:
+        raise ValueError("The Alaska stations extend beyond ±15° in source azimuth for a band above 1 Hz.")
+    return [dict(name="Alaska", az_center=float(center), idx=idx)]
+
+
 def fixed_arrays(sta, available, ev, names, az_halfwidth, min_n):
     """
     Arrays as in the EarthScope archive: stations within az_halfwidth of
