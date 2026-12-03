@@ -1,0 +1,10 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+C	2	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+CU	4	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+DR	1	Centro Nacional de Sismologia	10.7914/SN/DR	https://www.fdsn.org/networks/detail/DR/
+EC	1	Ecuador Seismic Network		https://www.fdsn.org/networks/detail/EC/
+ES	3	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+GH	5	Ghana Digital Seismic Network	10.7914/SN/GH	https://www.fdsn.org/networks/detail/GH/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+JM	1	Jamaica Seismograph Network		https://www.fdsn.org/networks/detail/JM/

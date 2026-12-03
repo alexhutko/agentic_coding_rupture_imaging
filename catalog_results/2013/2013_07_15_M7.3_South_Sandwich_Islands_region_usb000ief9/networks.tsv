@@ -1,0 +1,16 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1C	1	Seismic Characterization of Menengai Crater, Kenya	10.7914/SN/1C_2011	https://www.fdsn.org/networks/detail/1C_2011/
+3E	4	Mauritius Seismic Land Station	10.14470/8R7567391163	https://www.fdsn.org/networks/detail/3E_2012/
+8G	15	MEJIPE	10.7914/SN/8G_2013	https://www.fdsn.org/networks/detail/8G_2013/
+AF	2	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+BL	6	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+C	4	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+CX	14	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GT	3	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	1	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IQ	8	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=IQ
+PF	4	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
+X1	4	Réunion Hotspot and Upper Mantle Project	10.14470/K67568473685	https://www.fdsn.org/networks/detail/X1_2013/
+YV	20	RUM-RHUM	10.15778/RESIF.YV2011	https://www.fdsn.org/networks/detail/YV_2011/
+ZE	42	SELASOMA Project,  Madagascar 2012-2014	10.14470/MR7567431421	https://www.fdsn.org/networks/detail/ZE_2012/
