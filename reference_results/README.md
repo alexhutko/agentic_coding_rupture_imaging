@@ -1,5 +1,7 @@
 # Backprojection of reference earthquakes
 
+These pages preserve the arrays and figures used in the development comparisons. The production catalog pages give the revised migration fits and independent point-source snapshots for each earthquake. [Wenchuan catalog figures](../catalog_results/2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) · [Palu catalog figures](../catalog_results/2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) · [Kaikōura catalog figures](../catalog_results/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)
+
 | Earthquake | Observations and comparisons |
 |---|---|
 | [Wenchuan, China, 12 May 2008](2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | Six arrays in a frozen development set. Five independent comparisons with four EarthScope arrays show where the time and position of peak power agree or differ. |
