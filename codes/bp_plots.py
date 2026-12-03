@@ -17,7 +17,7 @@ What it does
     and summary_pdf, which turns the text summary of a run into a PDF file.
 
 Inputs:  each function takes the result dictionary `res` of one array
-         (from run_BP.process_array), which names the file cube_<array>.npz
+         of one array, which names its compact plotting file
          holding the images, plus the event and parameter dictionaries.
 Outputs: PNG (300 dpi), optionally PDF, and a caption text file next to
          each figure.  Each figure is announced with one printed line.
@@ -95,11 +95,69 @@ def read_lines(name):
     return LINE_FILES[name]
 
 
-def load_cube(res):
-    """Read cube_<array>.npz into a dictionary and add the grid dimensions."""
-    d = dict(np.load(res["npz"]))
-    d["n_lat"] = len(d["lat_vec"])
-    d["n_lon"] = len(d["lon_vec"])
+def static_maps(fields, par, histories):
+    """Keep the maps used on paper and the peak curves. Full time series stay in RAM."""
+    out = {}
+    shape = (len(fields["lat_vec"]), len(fields["lon_vec"]))
+    indices = snapshot_indices(
+        fields["tau"],
+        histories["root"]["pow"],
+        par["peak_fraction"],
+        max(1.0, 0.5 * par["t_avg"]),
+    )
+    out["snapshot_indices"] = indices
+    for key in ("lin", "root", "arf_lin", "arf_root"):
+        peak = histories[key]
+        out["peak_" + key] = peak["pow"]
+        if key in ("lin", "root", "arf_root"):
+            summed = fields[key].sum(axis=1).reshape(shape)
+            out["sum_" + key] = summed / max(float(summed.max()), np.finfo("f4").tiny)
+        if key in ("root", "arf_root"):
+            out["snap_" + key] = fields[key][:, indices].T.reshape((-1, *shape))
+        if key in ("lin", "root"):
+            for item in ("lat", "lon", "median"):
+                out[item + "_" + key] = peak[item]
+    out["arf_peak_map"] = fields["arf_root"][
+        :, np.argmax(out["peak_arf_root"])
+    ].reshape(shape)
+    out["arf_peak_lat"] = histories["arf_root"]["lat"]
+    out["arf_peak_lon"] = histories["arf_root"]["lon"]
+    return out
+
+
+def load_plot_data(res, par):
+    """Read the small plotting products or reduce an older full-grid archive in memory."""
+    if "static_plots" in res:
+        return res["static_plots"]
+    with np.load(res["npz"]) as z:
+        d = {k: z[k] for k in ("lat_vec", "lon_vec", "tau", "direct_p") if k in z}
+        if "snapshot_indices" in z:
+            for k in z.files:
+                if (
+                    k.startswith(("sum_", "peak_", "snap_", "arf_peak_"))
+                    or k == "snapshot_indices"
+                ):
+                    d[k] = z[k]
+        else:
+            fields = {
+                **d,
+                **{
+                    k: z[k]
+                    for k in ("lin", "root", "arf_lin", "arf_root", "glat", "glon")
+                },
+            }
+            histories = {
+                k: bp_metrics.peaks(
+                    fields[k],
+                    d["tau"],
+                    fields["glat"],
+                    fields["glon"],
+                    d.get("direct_p"),
+                )
+                for k in ("lin", "root", "arf_lin", "arf_root")
+            }
+            d.update(static_maps(fields, par, histories))
+    d["n_lat"], d["n_lon"] = len(d["lat_vec"]), len(d["lon_vec"])
     return d
 
 
@@ -482,9 +540,9 @@ def power_curves(ax, d, res, par, with_dots=True):
     """
     tau = d["tau"]
     m = res["m_root"]
-    root = d["root"].max(axis=0) / d["root"].max()
-    lin = d["lin"].max(axis=0) / d["lin"].max()
-    arf = d["arf_root"].max(axis=0) / d["arf_root"].max()
+    root = d["peak_root"] / d["peak_root"].max()
+    lin = d["peak_lin"] / d["peak_lin"].max()
+    arf = d["peak_arf_root"] / d["peak_arf_root"].max()
     ax.fill_between(tau, 0.0, root, color="0.8", lw=0, zorder=1)
     ax.plot(
         tau,
@@ -764,7 +822,7 @@ def migration_limits(arrays):
 
 def fig_summary(res, ev, par, out_dir, make_pdf):
     """Time-integrated power, source migration and the peak beam-power history."""
-    d = load_cube(res)
+    d = load_plot_data(res, par)
     m = res["m_root"]
     fig = plt.figure(figsize=(7.6, 6.5))
     gs = fig.add_gridspec(
@@ -781,16 +839,14 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
     )
     fig.suptitle(title_text(res, ev, par), fontsize=10.5, y=0.986)
     ax = fig.add_subplot(gs[0, 0])
-    im = draw_image(ax, summed_image(d["root"], d), d)
+    im = draw_image(ax, d["sum_root"], d)
     draw_base(ax, d, ev)
     sc = draw_track(ax, m, par)
     if res["kind"] == "regional":
         array_arrow(ax, res["az_center"], left=True)
     x1, x2, y1, y2 = map_extent(d)
     # Use the same instantaneous point-source response as the isolation test.
-    arf = d["arf_root"]
-    it = int(np.argmax(arf.max(axis=0)))
-    ref = arf[:, it].reshape(d["n_lat"], d["n_lon"])
+    ref = d["arf_peak_map"]
     i, j = np.unravel_index(np.argmax(ref), ref.shape)
     xc = x1 + 0.77 * (x2 - x1)
     yc = y1 + 0.20 * (y2 - y1)
@@ -866,7 +922,7 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
 
 def fig_velocity(res, ev, par, out_dir, make_pdf):
     """Figure 3: position of the peaks along the rupture axis against time."""
-    d = load_cube(res)
+    d = load_plot_data(res, par)
     m = res["m_root"]
     t_tr, s_tr, p_tr = (
         np.array(m["track_time"]),
@@ -886,10 +942,9 @@ def fig_velocity(res, ev, par, out_dir, make_pdf):
     # source also "moves" (toward the array), and this shows how fast.
     axis_az = m["axis_az"]
     if axis_az == axis_az:
-        pk_arf = bp_metrics.peaks(d["arf_root"], d["tau"], d["glat"], d["glon"])
-        strong = pk_arf["pow"] >= bp_params.LEVEL_TRACK * pk_arf["pow"].max()
+        strong = d["peak_arf_root"] >= bp_params.LEVEL_TRACK * d["peak_arf_root"].max()
         x, y = bp_stack.local_km(
-            ev["lat"], ev["lon"], pk_arf["lat"][strong], pk_arf["lon"][strong]
+            ev["lat"], ev["lon"], d["arf_peak_lat"][strong], d["arf_peak_lon"][strong]
         )
         s_arf = x * math.sin(math.radians(axis_az)) + y * math.cos(
             math.radians(axis_az)
@@ -1037,13 +1092,13 @@ def snapshot_indices(times, power, fraction=0.05, separation_s=5.0, limit=6):
 
 def fig_arf(res, ev, par, out_dir, make_pdf):
     """Figure 4: data (left) and array response (right), same extent and colors."""
-    d = load_cube(res)
+    d = load_plot_data(res, par)
     tau = d["tau"]
     separation = max(1.0, 0.5 * par["t_avg"])
-    observed_curve = d["root"].max(axis=0)
-    snapshots = snapshot_indices(tau, observed_curve, par["peak_fraction"], separation)
+    observed_curve = d["peak_root"]
+    snapshots = d["snapshot_indices"]
     times = tau[snapshots]
-    response_curve = d["arf_root"].max(axis=0)
+    response_curve = d["peak_arf_root"]
     with open(os.path.join(out_dir, event_filename(ev, "fig4_snapshot_times_" + res["name"] + ".tsv")), "w") as out:
         print("time_after_origin_s\tobserved_peak_fraction\tpoint_source_peak_fraction", file=out)
         for j in snapshots:
@@ -1065,11 +1120,11 @@ def fig_arf(res, ev, par, out_dir, make_pdf):
     for col, (key, label) in enumerate(
         [("root", "DATA"), ("arf_root", "ARRAY RESPONSE")]
     ):
-        cube = d[key] / d[key].max()
-        curve = cube.max(axis=0)
+        peak = d["peak_" + key]
+        curve = peak / peak.max()
         # top: time-summed image
         ax = fig.add_subplot(outer[0, col])
-        im = draw_image(ax, summed_image(cube, d), d)
+        im = draw_image(ax, d["sum_" + key], d)
         draw_base(ax, d, ev)
         if col == 1:
             ax.set_ylabel("")
@@ -1083,7 +1138,7 @@ def fig_arf(res, ev, par, out_dir, make_pdf):
                                           columns, hspace=0.20, wspace=0.06)
         for k, j in enumerate(snapshots):
             ax = fig.add_subplot(inner[k // columns, k % columns])
-            draw_image(ax, cube[:, j].reshape(d["n_lat"], d["n_lon"]), d)
+            draw_image(ax, d["snap_" + key][k] / peak.max(), d)
             draw_base(ax, d, ev, ticks=False, scale=(k == len(snapshots) - 1))
             percent = 100 * curve[j]
             power_text = "<0.1%" if 0 < percent < 0.1 else f"{percent:.1f}%"
@@ -1191,10 +1246,10 @@ def fig_arrays(good, combined, ev, par, out_dir, make_pdf):
         )
     ]
     for k, res in enumerate(panels):
-        d = load_cube(res)
+        d = load_plot_data(res, par)
         m = res["m_root"]
         ax = fig.add_subplot(top[k // 3, k % 3])
-        im = draw_image(ax, summed_image(d["root"], d), d)
+        im = draw_image(ax, d["sum_root"], d)
         draw_base(ax, d, ev, ticks=False)
         sc = draw_track(ax, m, par, label_bursts=False)
         if res["kind"] == "regional":
@@ -1207,7 +1262,7 @@ def fig_arrays(good, combined, ev, par, out_dir, make_pdf):
             loc="left",
             color="k",
         )
-        curve = d["root"].max(axis=0) / d["root"].max()
+        curve = d["peak_root"] / d["peak_root"].max()
         ax_curve.plot(
             d["tau"],
             curve,
@@ -1274,7 +1329,7 @@ def fig_arrays(good, combined, ev, par, out_dir, make_pdf):
 # ----------------------------------------------------------------------
 def fig_lin_vs_root(res, ev, par, out_dir, make_pdf):
     """Figure 6: the linear stack  next to the Nth-root stack."""
-    d = load_cube(res)
+    d = load_plot_data(res, par)
     fig = plt.figure(figsize=(7.5, 7.2))
     gs = fig.add_gridspec(
         2,
@@ -1293,7 +1348,7 @@ def fig_lin_vs_root(res, ev, par, out_dir, make_pdf):
         [("lin", "Linear stack "), ("root", "Nth-root stack, N = %d" % res["nroot"])]
     ):
         ax = fig.add_subplot(gs[0, col])
-        im = draw_image(ax, summed_image(d[key], d), d)
+        im = draw_image(ax, d["sum_" + key], d)
         draw_base(ax, d, ev)
         sc = draw_track(ax, res["m_" + key], par)
         if res["kind"] == "regional":
@@ -1389,16 +1444,36 @@ def summary_pdf(text_file, pdf_file):
 
 
 # ----------------------------------------------------------------------
-# Animation (made last)
+# Animation from the current array or a reconstruction using the station traces
 # ----------------------------------------------------------------------
-def animation(res, ev, par, out_dir):
+def animation(res, ev, par, out_dir, fields=None):
     """
     Animation: data (left) and array response (right) at each second, with
     the beam power curves and a moving time cursor below.  Six frames per
     second of video.  MP4 if ffmpeg is installed, otherwise GIF.
     Returns the name of the file written.
     """
-    d = load_cube(res)
+    if fields is None:
+        with bp_stack.array_products(
+            Path(res["npz"]).parent, res["name"], power="root"
+        ) as saved:
+            d = {
+                k: saved[k]
+                for k in (
+                    "tau",
+                    "lat_vec",
+                    "lon_vec",
+                    "glat",
+                    "glon",
+                    "root",
+                    "arf_root",
+                )
+            }
+            if "direct_p" in saved:
+                d["direct_p"] = saved["direct_p"]
+    else:
+        d = fields
+    d["n_lat"], d["n_lon"] = len(d["lat_vec"]), len(d["lon_vec"])
     tau = d["tau"]
     data = d["root"] / d["root"].max()
     arf = d["arf_root"] / d["arf_root"].max()
@@ -1562,6 +1637,5 @@ def animation(res, ev, par, out_dir):
             )
             + "\n"
         )
-    # The file name is returned and announced by run_BP.py: lines printed
-    # by a worker process can get lost when several workers end together.
+    # The event driver announces the movie once it is in the event directory.
     return fname

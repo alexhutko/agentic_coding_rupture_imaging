@@ -71,7 +71,7 @@ def compare(
         }
     if subdivisions < 1:
         raise ValueError("Subdivisions must be positive")
-    with np.load(directory / Path(info["npz"]).name) as cube:
+    with bp.array_products(directory, array, power="both") as cube:
         lat, lon = cube["lat_vec"], cube["lon_vec"]
         st_lat, st_lon = cube["used_lat"], cube["used_lon"]
         shift, t0, dt = cube["used_shift"], float(cube["tr_t0"]), float(cube["tr_dt"])

@@ -1,0 +1,4 @@
+M7.9 Wenchuan, China, Europe. Circles on the map are 30°, 60° and 90° from the epicenter
+(star). Symbols identify the two independently selected station sets. Each seismogram is
+normalized by its own peak amplitude in the displayed window. Times are relative to
+predicted P before station corrections.

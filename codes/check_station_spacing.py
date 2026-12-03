@@ -40,7 +40,7 @@ def reference_pulses(times, field, shape):
 
 
 def local_scan(
-    traces, t0, dt, delay, shift, weight, times, par, win, point_source=False
+    traces, t0, dt, delay, shift, weight, times, par, win, point_source=False, *, linear=False
 ):
     """Keep the original beam time origin and both smoothing windows at every output second."""
     full = bp.beam_axis(par["t_start"], par["t_end"], par["dt_beam"], win, par["t_avg"])
@@ -65,7 +65,7 @@ def local_scan(
         # Integer offsets then select exactly the same samples even at half-sample ties.
         offset = np.floor((d + shift + full[0] - t0) / dt + 0.5) + first * stride
         if point_source:
-            _, signed = bp.point_source_beams(
+            summed, signed = bp.point_source_beams(
                 data[0],
                 root[0],
                 offset,
@@ -76,8 +76,8 @@ def local_scan(
                 int(nonzero[-1]),
             )
         else:
-            _, signed = bp.nearest_beams(data, root, offset, w, stride, len(tau))
-        beam = np.sign(signed) * abs(signed) ** par["nroot"]
+            summed, signed = bp.nearest_beams(data, root, offset, w, stride, len(tau))
+        beam = summed if linear else np.sign(signed) * abs(signed) ** par["nroot"]
         beam[~valid[block]] = 0.0
         out[block] = bp.beam_power(
             beam,
@@ -136,7 +136,7 @@ def compare(directory, label, destination, spacings, divisions):
         dat = dict(data)
     tr, t0, dt = dat["traces"], float(dat["t0"]), float(dat["dt"])
     st_lat, st_lon = dat["lat"], dat["lon"]
-    with np.load(directory / f"cube_{array}.npz") as cube:
+    with bp.array_products(directory, array, power="root") as cube:
         lat, lon, times, control, arf = [
             cube[k] for k in ("lat_vec", "lon_vec", "tau", "root", "arf_root")
         ]

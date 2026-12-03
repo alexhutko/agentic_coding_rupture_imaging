@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Redraw a completed earthquake from its saved grids and station seismograms."""
+"""Redraw an earthquake from its selected maps, peak histories and station seismograms."""
 
 from argparse import ArgumentParser
 from pathlib import Path
@@ -22,6 +22,7 @@ def draw(directory, movies=True, peak_files_only=False, array=None):
         if peak_files_only:
             continue
         bp_plots.fig_data(res, ev, par, [], {}, directory, True)
+        res = dict(res, static_plots=bp_plots.load_plot_data(res, par))
         for figure in (
             bp_plots.fig_summary,
             bp_plots.fig_velocity,

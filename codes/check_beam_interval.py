@@ -82,7 +82,7 @@ def prepare(inputs, production, work, results, region):
         raise ValueError(
             "Reprocessed station count differs from production before thinning"
         )
-    with np.load(production / f"cube_{name}.npz") as archive:
+    with bp.array_products(production, name) as archive:
         lat, lon = archive["lat_vec"], archive["lon_vec"]
         # Check the original aligned traces against every retained catalog trace.
         index = {s: i for i, s in enumerate(data["station"])}
@@ -199,7 +199,7 @@ def verify_control(inputs, production, results, region):
     y, x, sh = (d[k][mask] for k in ("lat", "lon", "shifts"))
     t0, dt = float(d["t0"]), float(d["dt"])
     tr = bp.normalize_traces(d["traces"][mask], t0, dt, sh, -5.0, info["norm_win_end"])
-    with np.load(production / f"cube_{name}.npz") as z:
+    with bp.array_products(production, name, power="both") as z:
         if not np.array_equal(d["station"][mask], z["used_id"]):
             raise ValueError("The 10 km station identities differ from the catalog")
         g = np.linspace(0, len(z["glat"]) - 1, 65, dtype=int)

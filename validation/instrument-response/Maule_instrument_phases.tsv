@@ -1,0 +1,14 @@
+station	sensor	phase_low_deg	phase_center_deg	phase_high_deg	counts_per_velocity_high_over_low
+II.PFO.00.BHZ	Streckeisen STS-1 Seismometer with Metrozet E300	5.31	2.49	0.67	1.0224
+II.SACV.00.BHZ	Geotech KS-54000 Borehole Seismometer	12.93	2.95	-5.22	1.0271
+IU.AFI.00.BHZ	Velocity Sensor	2.06	-3.37	-11.09	1.0017
+IU.ANMO.10.HHZ	Guralp CMG3-T Seismometer (borehole)	13.52	5.92	2.45	1.0006
+IU.HKT.00.BHZ	Streckeisen STS-1V/VBB Seismometer	4.15	1.21	-0.89	0.9921
+IU.HRV.00.BHZ	Velocity Sensor	2.06	-3.37	-11.09	1.0017
+IU.MACI..HHZ	Streckeisen STS-2/VBB Seismometer	13.03	5.62	2.14	0.9995
+IU.OTAV.10.HHZ	Velocity Sensor	16.24	11.79	15.47	1.0019
+IU.RSSD.10.HHZ	Streckeisen STS-2 High-gain	13.74	6.11	2.75	1.0014
+IU.SNZO.00.BHZ	Geotech KS-54000 Borehole Seismometer	13.03	4.2	-1.94	1.0175
+IU.SSPA.00.BHZ	Geotech KS-36000-I Borehole Seismometer	4.36	0.31	-3.54	0.9937
+IU.TUC.00.BHZ	Velocity Sensor	2.06	-3.37	-11.09	1.0017
+IU.WCI.00.BHZ	Streckeisen STS-1V/VBB Seismometer	4.15	1.21	-0.89	0.9921

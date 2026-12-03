@@ -25,6 +25,10 @@ Assumptions: all grid points are at the hypocentral depth; a 1-D Earth
 model (TauP) gives the travel times; depth phases are not modeled.
 """
 
+from collections import ChainMap
+from contextlib import contextmanager
+from pathlib import Path
+
 import numpy as np
 from scipy import signal
 
@@ -707,3 +711,117 @@ def arf_traces(n_sta, n_samp, t0, dt, tri_width, fmin, fmax):
         pulse[int(round(-t0 / dt))] = 1.0
     pulse = bandpass(pulse, dt, fmin, fmax)
     return np.tile(pulse.astype(np.float32), (n_sta, 1))
+
+
+def add_relative_power(total, key, field):
+    """Add one equally weighted array to a regional sum without a full grid-sized copy."""
+    if key not in total:
+        total[key] = np.zeros_like(field)
+    maximum = field.max()
+    if maximum > 0:
+        for i in range(0, len(field), 4096):
+            total[key][i : i + 4096] += field[i : i + 4096] / maximum
+
+
+def normalize_regional_sum(field, coverage):
+    """Normalize the sum over trial sources having direct P at every contributing array."""
+    field[~coverage] = 0.0
+    maximum = field.max()
+    if maximum > 0:
+        field /= maximum
+
+
+@contextmanager
+def array_products(directory, name, power=None):
+    """Read one array. Rebuild full power grids in RAM only for an explicit replay.
+
+    A plotting file contains station traces, travel times, peak histories and
+    selected maps. For a movie use power="root"; numerical audits can request
+    power="both". Historical cube files already contain the full grids.
+    """
+    import json
+
+    if power not in (None, "root", "both"):
+        raise ValueError(
+            "Choose root, both, or omit power to read only the stored products"
+        )
+    directory = Path(directory)
+    path = directory / ("plot_" + name + ".npz")
+    if not path.is_file():
+        with np.load(directory / ("cube_" + name + ".npz")) as archive:
+            yield archive
+        return
+    with np.load(path) as archive:
+        lat, lon = archive["lat_vec"], archive["lon_vec"]
+        grid = {"glat": np.repeat(lat, len(lon)), "glon": np.tile(lon, len(lat))}
+        if power is not None:
+            state = json.loads((directory / "render-state.json").read_text())
+            ev, par = state["ev"], state["par"]
+            if name == "COMBINED":
+                keys = (
+                    ("root", "arf_root")
+                    if power == "root"
+                    else ("lin", "root", "arf_lin", "arf_root")
+                )
+                for member in state["combined"]["members"]:
+                    with array_products(directory, member, power=power) as regional:
+                        for k in keys:
+                            add_relative_power(grid, k, regional[k])
+                coverage = archive["direct_p"]
+                for k in keys:
+                    normalize_regional_sum(grid[k], coverage)
+                yield ChainMap(grid, archive)
+                return
+            res = next(row for row in state["arrays"] if row["name"] == name)
+            tr, t0, dt = (
+                archive["beam_traces"],
+                float(archive["beam_t0"]),
+                float(archive["tr_dt"]),
+            )
+            delay = time_shifts(
+                grid["glat"],
+                grid["glon"],
+                archive["used_lat"],
+                archive["used_lon"],
+                ev["lat"],
+                ev["lon"],
+                archive["tt_dist"],
+                archive["tt_seconds"],
+            )[0]
+            shift, weight = archive["used_shift"], archive["beam_weight"]
+            nearest = par["sampling"] == "nearest"
+            pulse = arf_traces(
+                1 if nearest else len(shift),
+                tr.shape[1],
+                t0,
+                dt,
+                par["tri_width"],
+                res["fmin"],
+                res["fmax"],
+            )
+            for prefix, samples, statics in (
+                ("", tr, shift),
+                ("arf_", pulse, np.zeros_like(shift)),
+            ):
+                scan = stack(
+                    samples,
+                    t0,
+                    dt,
+                    delay,
+                    statics,
+                    weight,
+                    par["t_start"],
+                    par["t_end"],
+                    res["dt_beam"],
+                    1.0,
+                    par["nroot"],
+                    res["t_win"],
+                    par["t_avg"],
+                    sampling=par["sampling"],
+                    point_source=bool(prefix) and nearest,
+                )
+                grid[prefix + "root"] = scan["root"]
+                if power == "both":
+                    grid[prefix + "lin"] = scan["lin"]
+                del scan
+        yield ChainMap(grid, archive)

@@ -3,6 +3,7 @@
 from argparse import ArgumentParser
 from pathlib import Path
 
+import bp_stack as bp
 import numpy as np
 import matplotlib
 
@@ -17,7 +18,8 @@ def main():
     p.add_argument("out", type=Path)
     a = p.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
-    d = np.load(a.source / "cube_ANT_az160.npz")
+    with bp.array_products(a.source, "ANT_az160") as z:
+        d = {k: z[k] for k in ("tr_t0","tr_dt","tr_bb","used_shift","used_dist")}
     t0, dt = float(d["tr_t0"]), float(d["tr_dt"])
     tr = d["tr_bb"]
     old = d["used_shift"]

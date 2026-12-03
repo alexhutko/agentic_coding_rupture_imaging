@@ -9,10 +9,43 @@ import numpy as np
 
 import bp_metrics
 import bp_plots
+import bp_stack
 from compare_earthscope import read_station_list
 
 
 class ResultFigureTests(unittest.TestCase):
+    def test_saved_maps_and_peak_histories_do_not_require_complete_fields(self):
+        """Every source second remains in the tables; only selected seconds have maps."""
+        seconds = np.arange(13.)
+        rng = np.random.default_rng(27)
+        lat, lon = np.array([31., 32., 33.]), np.array([103., 104.])
+        y, x = np.repeat(lat, len(lon)), np.tile(lon, len(lat))
+        fields = dict(tau=seconds, lat_vec=lat, lon_vec=lon)
+        peaks = {}
+        for key in ("lin", "root", "arf_lin", "arf_root"):
+            fields[key] = rng.random((len(y), len(seconds)), dtype=np.float32)
+            peaks[key] = bp_metrics.peaks(fields[key], seconds, y, x)
+        small = bp_plots.static_maps(fields, {"peak_fraction":.05, "t_avg":2.}, peaks)
+        self.assertFalse(set(small).intersection(peaks))
+        idx = small["snapshot_indices"]
+        self.assertLessEqual(len(idx), 6)
+        for key in ("root", "arf_root"):
+            np.testing.assert_array_equal(small["snap_"+key].reshape(len(idx), -1).T,
+                                          fields[key][:,idx])
+        with TemporaryDirectory() as temp:
+            folder = Path(temp)
+            ev = {"place":"Wenchuan, China"}
+            res = {"name":"EU", "npz":str(folder/"plot_EU.npz")}
+            np.savez(res["npz"], **small, tau=seconds, lat_vec=lat, lon_vec=lon)
+            bp_metrics.export_peak_histories(folder, ev, res)
+            path = folder/bp_metrics.peak_filename(ev, "EU", "root")
+            recovered = path.read_bytes()
+            bp_metrics.write_peak_history(folder, ev, "EU", "root", peaks["root"], peaks["arf_root"])
+            self.assertEqual(recovered, path.read_bytes())
+            with bp_stack.array_products(folder, "EU") as saved:
+                np.testing.assert_array_equal(saved["glat"], y)
+                np.testing.assert_array_equal(saved["glon"], x)
+
     def test_six_native_power_columns_and_grid_coverage(self):
         with TemporaryDirectory() as temp:
             ev = {"place": "Wenchuan, China"}

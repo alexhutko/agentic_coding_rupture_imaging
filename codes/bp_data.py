@@ -731,7 +731,8 @@ def snr_ratio(x, t0, dt):
     return float(np.abs(x[s1:s2]).max() / noise)
 
 
-def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min, first_band=None):
+def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min, first_band=None,
+               *, correct_response=True):
     """
     Read the cached waveforms of the stations idx and turn them into
     filtered traces on a common time axis.
@@ -742,13 +743,15 @@ def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min, first_band=N
              t_end      end of the BP time span (s after origin)
              fmin, fmax BP band of this array (Hz)
              snr_min    signal-to-noise threshold
+             correct_response  convert counts to ground velocity using StationXML.
+                        False keeps counts for the instrument-response comparison.
     Outputs: tr_lo, tr_bp, tr_bb  arrays [len(idx), n_samp] (float32): the
                         low band (0.05-0.25 Hz), the BP band, and a broad
                         band (0.02-2 Hz) for display.  Rows of rejected
                         stations are zero.
              t0, dt     time axis: t = t0 + j*dt, t = 0 at predicted P
              keep[len(idx)], reason[len(idx)], snr[len(idx)]
-             n_no_response  number of local traces used without response
+             n_no_response  number of traces carried to resampling in counts
 
     Steps per station:
       1. Reject if there is no file, or a gap, NaN or Inf, or a flat trace
@@ -822,10 +825,10 @@ def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min, first_band=N
         trace.detrend("demean")
         trace.detrend("linear")
         trace.taper(0.05, max_length=10.0)
-        xfile = os.path.join(
-            cache_dir, "local" if sub == "local" else "stations", sid + ".xml"
-        )
-        if os.path.exists(xfile):
+        if correct_response:
+            xfile = os.path.join(
+                cache_dir, "local" if sub == "local" else "stations", sid + ".xml"
+            )
             try:
                 inv = obspy.read_inventory(xfile)
                 trace.remove_response(
@@ -839,8 +842,7 @@ def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min, first_band=N
                 reason[k] = "response removal failed"
                 continue
         else:
-            reason[k] = "response removal failed"
-            continue
+            n_no_response += 1
 
         # --- 3. common time axis in seconds relative to predicted P
         try:

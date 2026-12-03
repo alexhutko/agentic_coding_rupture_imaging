@@ -7,7 +7,7 @@ response at each station, and group stations by source-to-station azimuth.
 Within each array measure static corrections from the first P arrivals,
 thin unusually dense clusters, then form linear and signed Nth-root beams.
 Compute the response of the same array to a point source at the hypocenter.
-Save station lists, corrections, time-dependent images and illustrated results.
+Save station lists, corrections, peak histories, selected maps and illustrated results.
 See guides/backprojection.md for units and interpretation.
 """
 
@@ -326,20 +326,12 @@ def dir_size_mb(path):
     return total / 1.0e6
 
 
-def process_array(job):
-    """
-    Steps 6 to 12 for one virtual array.  Runs in its own process.
+def prepare_array(job):
+    """Read, align and select one array. Return station data for beamforming and plots.
 
-    Input:  job, a dictionary with: name, kind ('regional' or 'global'),
-            az_center, idx (rows of the station table), fmin, fmax, sta
-            (station table), ev, par, cache_dir, out_dir, tab_dist,
-            tab_time (travel-time table), phase_dist, phase_delay (later phases)
-    Output: res, a dictionary of small items (counts, metrics, grade, file
-            names).  The images themselves are written to cube_<name>.npz.
+    Independent arrays can prepare their seismograms in separate processes.
+    No grid-by-time fields cross that process boundary.
     """
-    from numba import set_num_threads
-
-    set_num_threads(job.get("threads", 1))
     bp_params.SAMPLE_RATE = job["par"].get("sample_rate", 25.0)
     t_begin = time.time()
     name = job["name"]
@@ -563,7 +555,7 @@ def process_array(job):
             n_used,
             bp_params.MIN_ARRAY_STA_AFTER_CULL,
         )
-        return res
+        return res, None, None
     shift = sta["shift"][used]
     tr_use = (
         tr_bp[used] * sta["pol"][used][:, None]
@@ -603,9 +595,91 @@ def process_array(job):
     sta["weight"][used] = weight
     bp_metrics.write_stations(station_file, sta)
 
-    # ------------------------------------------------------------------
-    # Step 9. Grid and differential travel times.
-    # ------------------------------------------------------------------
+    res["phase_delay"], res["frac_contaminated"] = {}, {}
+
+    # Array geometry for the quality grade.
+    rel_az = (sta["az"][used] - job["az_center"] + 180.0) % 360.0 - 180.0
+    if is_global:
+        az_sorted = np.sort(sta["az"][used])
+        gaps = np.diff(np.concatenate([az_sorted, [az_sorted[0] + 360.0]]))
+        az_spread = 360.0 - gaps.max()
+    else:
+        az_spread = rel_az.max() - rel_az.min()
+    if is_global:
+        res["az_range"] = [0.0, 360.0]
+    else:
+        # from the most counterclockwise to the most clockwise station
+        res["az_range"] = [
+            float((job["az_center"] + rel_az.min()) % 360.0),
+            float((job["az_center"] + rel_az.max()) % 360.0),
+        ]
+    res["az_spread"] = float(az_spread)
+    res["dist_range"] = [float(sta["dist"][used].min()), float(sta["dist"][used].max())]
+    res["mean_cc_lo"] = float(np.mean(sta["cc_lo"][used]))
+    res["mean_cc_hi"] = (
+        float(np.nanmean(sta["cc_hi"][used]))
+        if np.any(np.isfinite(sta["cc_hi"][used]))
+        else float("nan")
+    )
+    res["rms_shift"] = float(np.sqrt(np.mean(shift**2)))
+    res["n_no_response"] = n_no_response
+    sta_info = {
+        "n_used": n_used,
+        "mean_cc_lo": res["mean_cc_lo"],
+        "az_spread": res["az_spread"],
+        "dist_spread": res["dist_range"][1] - res["dist_range"][0],
+        "pass2": res["pass2"],
+        "frac_contaminated": res["frac_contaminated"],
+        "n_no_response": n_no_response,
+    }
+    res["t_win"] = t_win
+    j1 = int(round((-30.0 - t0) / dt))
+    j2 = int(round((min(par["t_end"], 200.0) + 20.0 - t0) / dt))
+    wave = dict(
+        tr_t0=t0 + j1 * dt,
+        tr_dt=dt,
+        tr_bp=tr_use[:, j1:j2],
+        tr_bb=tr_bb[used][:, j1:j2] * sta["pol"][used][:, None],
+        used_shift=shift,
+        used_dist=sta["dist"][used],
+        used_az=sta["az"][used],
+        used_cc=sta["cc_lo"][used],
+        used_stack_cc=stack_cc[used],
+        used_snr=snr[used],
+        used_id=station_ids[used],
+        used_lat=sta["lat"][used],
+        used_lon=sta["lon"][used],
+        norm_t=norm_t,
+        norm_stack=norm_stack,
+        all_lat=sta["lat"],
+        all_lon=sta["lon"],
+        all_dist=sta["dist"],
+        all_az=sta["az"],
+        all_keep=keep,
+        beam_t0=t0,
+        beam_traces=tr_norm,
+        beam_weight=weight,
+        tt_dist=job["tab_dist"],
+        tt_seconds=job["tab_time"],
+    )
+    timing["prepare"] = time.time() - t_begin
+    res["timing"] = timing
+    return res, wave, sta_info
+
+
+def image_array(job, res, wave, sta_info):
+    """Form both observed beams and point-source responses on the same grid.
+
+    Save the text results, selected snapshot maps and aligned station data.
+    Return the time-dependent fields for the movie and regional sum; the
+    caller releases them before imaging the next array.
+    """
+    t_begin = time.time()
+    ev, par, name = job["ev"], job["par"], res["name"]
+    shift, weight = wave["used_shift"], wave["beam_weight"]
+    tr_norm, t0, dt = wave["beam_traces"], wave["beam_t0"], wave["tr_dt"]
+    fmin, fmax, t_win, dt_beam = res["fmin"], res["fmax"], res["t_win"], res["dt_beam"]
+    timing = res["timing"]
     t1 = time.time()
     glat, glon, lat_vec, lon_vec = bp_stack.make_grid(
         ev["lat"],
@@ -617,8 +691,8 @@ def process_array(job):
     dT, d_near, d_far = bp_stack.time_shifts(
         glat,
         glon,
-        sta["lat"][used],
-        sta["lon"][used],
+        wave["used_lat"],
+        wave["used_lon"],
         ev["lat"],
         ev["lon"],
         job["tab_dist"],
@@ -659,14 +733,14 @@ def process_array(job):
     timing["observed_beams"] = response_start - observed_start
     shared_pulse = par["sampling"] == "nearest"
     arf_tr = bp_stack.arf_traces(
-        1 if shared_pulse else n_used, tr_norm.shape[1], t0, dt, par["tri_width"], fmin, fmax
+        1 if shared_pulse else len(shift), tr_norm.shape[1], t0, dt, par["tri_width"], fmin, fmax
     )
     arf = bp_stack.stack(
         arf_tr,
         t0,
         dt,
         dT,
-        np.zeros(n_used),
+        np.zeros(len(shift)),
         weight,
         par["t_start"],
         par["t_end"],
@@ -728,87 +802,52 @@ def process_array(job):
     )
 
     m = res["m_root"]
-    res["phase_delay"], res["frac_contaminated"] = {}, {}
 
-    # Array geometry for the quality grade.
-    rel_az = (sta["az"][used] - job["az_center"] + 180.0) % 360.0 - 180.0
-    if is_global:
-        az_sorted = np.sort(sta["az"][used])
-        gaps = np.diff(np.concatenate([az_sorted, [az_sorted[0] + 360.0]]))
-        az_spread = 360.0 - gaps.max()
-    else:
-        az_spread = rel_az.max() - rel_az.min()
-    if is_global:
-        res["az_range"] = [0.0, 360.0]
-    else:
-        # from the most counterclockwise to the most clockwise station
-        res["az_range"] = [
-            float((job["az_center"] + rel_az.min()) % 360.0),
-            float((job["az_center"] + rel_az.max()) % 360.0),
-        ]
-    res["az_spread"] = float(az_spread)
-    res["dist_range"] = [float(sta["dist"][used].min()), float(sta["dist"][used].max())]
-    res["mean_cc_lo"] = float(np.mean(sta["cc_lo"][used]))
-    res["mean_cc_hi"] = (
-        float(np.nanmean(sta["cc_hi"][used]))
-        if np.any(np.isfinite(sta["cc_hi"][used]))
-        else float("nan")
-    )
-    res["rms_shift"] = float(np.sqrt(np.mean(shift**2)))
-    res["n_no_response"] = n_no_response
-    sta_info = {
-        "n_used": n_used,
-        "mean_cc_lo": res["mean_cc_lo"],
-        "az_spread": res["az_spread"],
-        "dist_spread": res["dist_range"][1] - res["dist_range"][0],
-        "pass2": res["pass2"],
-        "frac_contaminated": res["frac_contaminated"],
-        "n_no_response": n_no_response,
-    }
     res["grade"], res["reasons"], res["warnings"] = bp_metrics.quality(m, sta_info, par)
 
-    # ------------------------------------------------------------------
-    # Save the images and the traces needed for the figures.
-    # ------------------------------------------------------------------
-    j1 = int(round((-30.0 - t0) / dt))
-    j2 = int(round((min(par["t_end"], 200.0) + 20.0 - t0) / dt))
-    res["npz"] = os.path.join(job["out_dir"], "cube_%s.npz" % name)
-    np.savez_compressed(
-        res["npz"],
+    # Only the selected static maps and the station data needed to rebuild
+    # a movie go to disk. The four time-dependent power fields stay in RAM.
+    import bp_plots
+
+    fields = dict(
         tau=tau,
         glat=glat,
         glon=glon,
-        direct_p=cube["direct_p"],
         lat_vec=lat_vec,
         lon_vec=lon_vec,
+        direct_p=cube["direct_p"],
         lin=cube["lin"],
         root=cube["root"],
         arf_lin=arf["lin"],
         arf_root=arf["root"],
-        tr_t0=t0 + j1 * dt,
-        tr_dt=dt,
-        tr_bp=tr_use[:, j1:j2],
-        tr_bb=tr_bb[used][:, j1:j2] * sta["pol"][used][:, None],
-        used_shift=shift,
-        used_dist=sta["dist"][used],
-        used_az=sta["az"][used],
-        used_cc=sta["cc_lo"][used],
-        used_stack_cc=stack_cc[used],
-        used_snr=snr[used],
-        used_id=station_ids[used],
-        used_lat=sta["lat"][used],
-        used_lon=sta["lon"][used],
-        norm_t=norm_t,
-        norm_stack=norm_stack,
-        all_lat=sta["lat"],
-        all_lon=sta["lon"],
-        all_dist=sta["dist"],
-        all_az=sta["az"],
-        all_keep=keep,
     )
-    timing["total"] = time.time() - t_begin
-    res["timing"] = timing
-    return res
+    histories = {**pk, **{"arf_" + k: v for k, v in pk_arf.items()}}
+    res["npz"] = os.path.join(job["out_dir"], "plot_" + name + ".npz")
+    compact_start = time.time()
+    np.savez(
+        res["npz"],
+        **wave,
+        tau=tau,
+        lat_vec=lat_vec,
+        lon_vec=lon_vec,
+        direct_p=cube["direct_p"],
+        **bp_plots.static_maps(fields, par, histories),
+    )
+    timing["plot_data"] = time.time() - compact_start
+    timing["total"] = timing["prepare"] + time.time() - t_begin
+    return fields
+
+
+def prepared_arrays(jobs, n_cpu):
+    """Prepare at most one batch of station arrays in advance of the grid calculation."""
+    if n_cpu == 1:
+        for job in jobs:
+            yield job, prepare_array(job)
+    else:
+        with multiprocessing.get_context("spawn").Pool(n_cpu) as pool:
+            for i in range(0, len(jobs), n_cpu):
+                batch = jobs[i : i + n_cpu]
+                yield from zip(batch, pool.map(prepare_array, batch))
 
 
 def main():
@@ -1171,16 +1210,35 @@ def main():
             }
         )
     budget = max(1, args.ncpu or 1)
-    # Split CPUs between independent arrays and independent grid points.
+    from numba import config as numba_config, set_num_threads
+    from tempfile import TemporaryDirectory
+
     n_cpu = min(len(jobs), budget, 2 if ev["mag"] >= 8.5 else 4)
-    for job in jobs:
-        job["threads"] = max(1, budget // n_cpu)
-    if n_cpu > 1:
-        with multiprocessing.get_context("spawn").Pool(n_cpu) as pool:
-            results = pool.map(process_array, jobs)
-    else:
-        results = [process_array(job) for job in jobs]
-    stage_time["pre-process, align, stack"] = time.time() - t1
+    grid_threads = min(budget, numba_config.NUMBA_NUM_THREADS)
+    set_num_threads(grid_threads)
+    results, total = [], {}
+    multiple_regional = sum(job["kind"] == "regional" for job in jobs) >= 2
+    # Encode each movie while its array is resident. Deliver completed MP4s
+    # after the static figures, without writing a numeric grid at every second.
+    movie_dir = TemporaryDirectory(prefix=".movies-", dir=out_dir)
+    movie_seconds = 0.0
+    for job, (res, wave, sta_info) in prepared_arrays(jobs, n_cpu):
+        results.append(res)
+        if not res["dropped"]:
+            fields = image_array(job, res, wave, sta_info)
+            if (
+                multiple_regional
+                and res["kind"] == "regional"
+                and res["grade"] in ("A", "B")
+            ):
+                bp_metrics.add_regional_power(total, fields)
+            if not args.noanim:
+                start = time.time()
+                bp_plots.animation(res, ev, par, movie_dir.name, fields)
+                movie_seconds += time.time() - start
+            del fields
+        del wave
+    stage_time["pre-process, align, stack"] = time.time() - t1 - movie_seconds
     for res in results:
         if res["dropped"]:
             print("  array %s: %s" % (res["name"], res["message"]))
@@ -1232,7 +1290,7 @@ def main():
     members = [res for res in regional if res["grade"] in ("A", "B")]
     left_out = [res["name"] for res in regional if res["grade"] not in ("A", "B")]
     if len(members) >= 2:
-        combined = bp_metrics.combine_cubes(members, ev, out_dir, par["peak_fraction"])
+        combined = bp_metrics.finish_combined(total, members, ev, out_dir, par)
         combined["left_out"] = left_out
         print(
             "  combined image: %s%s"
@@ -1243,6 +1301,8 @@ def main():
                 else "",
             )
         )
+
+    total.clear()
 
     # Differences between arrays.
     between = {}
@@ -1285,8 +1345,9 @@ def main():
         "chans": chans,
         "messages": messages,
         "cpu_budget": budget,
-        "stack_threads_per_array": max(1, budget // n_cpu),
+        "stack_threads_per_array": grid_threads,
         "n_cpu_used": n_cpu,
+        "station_preparation_workers": n_cpu,
         "n_cpu_available": os.cpu_count(),
         "stage_time": stage_time,
         "between": between,
@@ -1351,8 +1412,8 @@ def main():
             },
         )
 
-    # A plotting change can reuse the complete numerical results. This
-    # private record retains pre-rounding metric values and input paths.
+    # Record the array parameters and unrounded measurements. A later redraw
+    # uses the saved maps or rebuilds a movie from the saved station traces.
     import json
 
     with open(os.path.join(out_dir, "render-state.json"), "w") as file:
@@ -1375,6 +1436,7 @@ def main():
     t1 = time.time()
     for res in good:
         bp_plots.fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf)
+        res = dict(res, static_plots=bp_plots.load_plot_data(res, par))
         bp_plots.fig_summary(res, ev, par, out_dir, make_pdf)
         bp_plots.fig_velocity(res, ev, par, out_dir, make_pdf)
         bp_plots.fig_arf(res, ev, par, out_dir, make_pdf)
@@ -1385,19 +1447,13 @@ def main():
         bp_plots.fig_arrays(good, combined, ev, par, out_dir, make_pdf)
     stage_time["figures"] = time.time() - t1
 
-    # The animation comes last.
     if not args.noanim:
-        t1 = time.time()
-        if n_cpu > 1:
-            with multiprocessing.Pool(n_cpu) as pool:
-                names = pool.starmap(
-                    bp_plots.animation, [(res, ev, par, out_dir) for res in good]
-                )
-        else:
-            names = [bp_plots.animation(res, ev, par, out_dir) for res in good]
-        for name in names:
-            print("Animation written: %s" % name)
-        stage_time["animation"] = time.time() - t1
+        for movie_file in sorted(Path(movie_dir.name).iterdir()):
+            os.replace(movie_file, Path(out_dir) / movie_file.name)
+            if movie_file.suffix in (".mp4", ".gif"):
+                print("Animation written: %s" % (Path(out_dir) / movie_file.name))
+        stage_time["animation"] = movie_seconds
+    movie_dir.cleanup()
 
     # Final bookkeeping: summary again (now with figure and animation
     # times and the final wall clock) and the cross-event catalog.

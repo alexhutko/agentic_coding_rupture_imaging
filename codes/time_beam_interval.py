@@ -66,7 +66,7 @@ def measure(args):
     s = json.loads((event / "render-state.json").read_text())
     par, ev = s["par"], s["ev"]
     a = next(v for v in s["arrays"] if v["name"] == name)
-    with np.load(event / f"cube_{name}.npz") as z:
+    with bp.array_products(event, name) as z:
         cut, old_t0, dt = z["tr_bp"], float(z["tr_t0"]), float(z["tr_dt"])
         y, x, shift = z["used_lat"], z["used_lon"], z["used_shift"]
         indices = np.linspace(0, len(z["glat"]) - 1, 3072, dtype=int)

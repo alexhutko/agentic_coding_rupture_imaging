@@ -26,7 +26,7 @@ def records(directory, array):
             for row in stream
             if not row.startswith("#") and (f := row.split()) and f[15] == "1"
         ]
-    with np.load(directory / f"cube_{array}.npz") as z:
+    with bp.array_products(directory, array) as z:
         values = {
             k: z[k]
             for k in (

@@ -681,8 +681,21 @@ def write_peak_history(directory, ev, array, stack, observed, response):
 
 
 def export_peak_histories(directory, ev, res):
-    """Recover the six-column products exactly from a previously saved beam cube."""
+    """Write the six-column peak tables from compact histories or an older full grid."""
     with np.load(os.path.join(directory, os.path.basename(res["npz"]))) as cube:
+        if "peak_root" in cube:
+            for stack in ("root", "lin"):
+                obs = {k: cube[k + "_" + stack] for k in ("lat", "lon", "median")}
+                obs.update(time=cube["tau"], pow=cube["peak_" + stack])
+                write_peak_history(
+                    directory,
+                    ev,
+                    res["name"],
+                    stack,
+                    obs,
+                    {"pow": cube["peak_arf_" + stack]},
+                )
+            return
         grid = [cube["tau"], cube["glat"], cube["glon"], cube.get("direct_p")]
         for stack in ("root", "lin"):
             observed = peaks(cube[stack], *grid)
@@ -1139,9 +1152,20 @@ def write_summary(filename, ev, par, run, results):
             add("  WARNING: %s" % b["warning"])
         add("")
     add("RESOURCES")
-    if "cpu_budget" in run:
-        add("  CPU budget %d; up to %d simultaneous arrays with %d stacking threads per array"
-            % (run["cpu_budget"], run["n_cpu_used"], run["stack_threads_per_array"]))
+    if "station_preparation_workers" in run:
+        add(
+            "  CPU budget %d. Prepare up to %d arrays together. Stack one array at a time with up to %d threads."
+            % (
+                run["cpu_budget"],
+                run["station_preparation_workers"],
+                run["stack_threads_per_array"],
+            )
+        )
+    elif "cpu_budget" in run:
+        add(
+            "  CPU budget %d; up to %d simultaneous arrays with %d stacking threads per array"
+            % (run["cpu_budget"], run["n_cpu_used"], run["stack_threads_per_array"])
+        )
     else:
         add("  up to %d simultaneous arrays" % run["n_cpu_used"])
     add(
@@ -1167,42 +1191,29 @@ def write_summary(filename, ev, par, run, results):
         f.write("\n".join(lines) + "\n")
 
 
-def combine_cubes(regional, ev, out_dir, threshold=0.05):
-    """
-    Combined image of several regional arrays: the sum of their power
-    cubes, each first divided by its own maximum.
+def add_regional_power(total, fields):
+    """Add one qualified array to the running, equally weighted regional sum in RAM."""
+    if not total:
+        total.update(
+            {k: fields[k] for k in ("tau", "glat", "glon", "lat_vec", "lon_vec")}
+        )
+        total["direct_p"] = fields["direct_p"].copy()
+    else:
+        total["direct_p"] &= fields["direct_p"]
+    for key in ("lin", "root", "arf_lin", "arf_root"):
+        bp_stack.add_relative_power(total, key, fields[key])
 
-    Each array was aligned separately, so this is an INCOHERENT sum of
-    images, not a joint stack of all stations; it mainly shows where the
-    arrays agree.  (Koper et al., 2012, call combining arrays "generally
-    hard to justify"; it is offered as a convenience and labeled as such.)
 
-    Inputs:  regional  list of result dictionaries of the regional arrays to
-                       be summed (run_BP.py passes those with grade A or B)
-    Output:  a result dictionary like those of single arrays (name
-             'COMBINED'), with the cube written to cube_COMBINED.npz
-    """
-    total = {}
-    coverage = None
-    for res in regional:
-        with np.load(res["npz"]) as d:
-            mask = d["direct_p"] if "direct_p" in d else np.ones(len(d["glat"]), bool)
-            coverage = mask.copy() if coverage is None else coverage & mask
-            for key in ("lin", "root", "arf_lin", "arf_root"):
-                field = d[key]
-                peak = field.max()
-                if key not in total:
-                    total[key] = np.zeros_like(field)
-                if peak > 0:
-                    total[key] += field / peak
-            tau, glat, glon, lat_vec, lon_vec = (
-                d[k] for k in ("tau", "glat", "glon", "lat_vec", "lon_vec")
-            )
-    for field in total.values():
-        field[~coverage] = 0.0
-        peak = field.max()
-        if peak > 0:
-            field /= peak
+def finish_combined(total, regional, ev, out_dir, par):
+    """Measure the accumulated regional power and retain its peak histories and static maps."""
+    import bp_plots
+
+    tau, glat, glon, lat_vec, lon_vec, coverage = (
+        total[k] for k in ("tau", "glat", "glon", "lat_vec", "lon_vec", "direct_p")
+    )
+    threshold = par["peak_fraction"]
+    for key in ("lin", "root", "arf_lin", "arf_root"):
+        bp_stack.normalize_regional_sum(total[key], coverage)
     out = {
         "name": "COMBINED",
         "kind": "combined",
@@ -1214,24 +1225,16 @@ def combine_cubes(regional, ev, out_dir, threshold=0.05):
         "fmin": regional[0]["fmin"],
         "fmax": regional[0]["fmax"],
         "nroot": regional[0]["nroot"],
-        "npz": os.path.join(out_dir, "cube_COMBINED.npz"),
+        "npz": os.path.join(out_dir, "plot_COMBINED.npz"),
     }
-    np.savez_compressed(
-        out["npz"],
-        tau=tau,
-        glat=glat,
-        glon=glon,
-        lat_vec=lat_vec,
-        lon_vec=lon_vec,
-        direct_p=coverage,
-        **total,
-    )
+    histories = {}
     for key in ["lin", "root"]:
         out["arf_" + key] = arf_metrics(
             total["arf_" + key], tau, glat, glon, lat_vec, lon_vec, ev["lat"], ev["lon"]
         )
         pk = peaks(total[key], tau, glat, glon, coverage)
         point = peaks(total["arf_" + key], tau, glat, glon, coverage)
+        histories[key], histories["arf_" + key] = pk, point
         write_peak_history(out_dir, ev, out["name"], key, pk, point)
         pk["clean"], _ = isolated_power_peaks(
             total[key],
@@ -1244,4 +1247,12 @@ def combine_cubes(regional, ev, out_dir, threshold=0.05):
         out["m_" + key] = rupture_metrics(
             pk, ev["lat"], ev["lon"], len(lat_vec), len(lon_vec), out["arf_" + key]
         )
+    np.savez(
+        out["npz"],
+        tau=tau,
+        lat_vec=lat_vec,
+        lon_vec=lon_vec,
+        direct_p=coverage,
+        **bp_plots.static_maps(total, par, histories),
+    )
     return out

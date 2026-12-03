@@ -71,7 +71,7 @@ def main():
         .splitlines()
         if row and not row.startswith("#") and row.split()[15] == "1"
     ]
-    with np.load(a.event / Path(r["npz"]).name) as z:
+    with bp.array_products(a.event, r["name"]) as z:
         coords = np.column_stack((z["used_lat"], z["used_lon"]))
         t0, dt = float(z["tr_t0"]), float(z["tr_dt"])
         static = z["used_shift"]

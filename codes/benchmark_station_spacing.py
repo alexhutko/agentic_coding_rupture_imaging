@@ -38,7 +38,7 @@ def measure(directory, array, spacing, output):
     )
     if int(receipt["cpus"]) != 1:
         raise ValueError("Use a one-CPU event for this sequential wall-time estimate")
-    with np.load(directory / f"cube_{array}.npz") as cube:
+    with bp.array_products(directory, array) as cube:
         short, old_t0, dt = cube["tr_bp"], float(cube["tr_t0"]), float(cube["tr_dt"])
         lat, lon, shift = cube["used_lat"], cube["used_lon"], cube["used_shift"]
         interval = max(1, int(np.ceil(len(cube["glat"]) / 2048)))
