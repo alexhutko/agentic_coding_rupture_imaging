@@ -16,7 +16,7 @@ N stations = 127. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_AS_az335.pdf)**
 
-Figure 1. Vertical P seismograms for Banda Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 127 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 335°). N stations = 127. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 127 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 335°). N stations = 127. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AS_az335.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 131. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_AK_az045.pdf)**
 
-Figure 1. Vertical P seismograms for Banda Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 131 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 45°). N stations = 131. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 131 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 45°). N stations = 131. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AK_az045.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 39. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_AU_az135.pdf)**
 
-Figure 1. Vertical P seismograms for Banda Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 39 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 135°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 39 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 135°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AU_az135.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_AF_az270.pdf)**
 
-Figure 1. Vertical P seismograms for Banda Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 270°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 270°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AF_az270.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 25. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_JP_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Banda Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 0°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 0°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_JP_az000.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 38. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Banda Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 38 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 38. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 38 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 38. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_GLOBAL_LF.pdf)**
 
