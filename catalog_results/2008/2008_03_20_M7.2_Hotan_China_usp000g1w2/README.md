@@ -16,7 +16,7 @@ N stations = 596. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_EU_az310.pdf)**
 
-Figure 1. Vertical P seismograms for Hotan China. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 310°). N stations = 596. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hotan China. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 596 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 310°). N stations = 596. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hotan_China_fig2_summary_EU_az310.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 68. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_AK_az045.pdf)**
 
-Figure 1. Vertical P seismograms for Hotan China. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 45°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hotan China. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 68 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 45°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hotan_China_fig2_summary_AK_az045.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 38. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_AU_az120.pdf)**
 
-Figure 1. Vertical P seismograms for Hotan China. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 120°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hotan China. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 38 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 120°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hotan_China_fig2_summary_AU_az120.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 67. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_AF_az230.pdf)**
 
-Figure 1. Vertical P seismograms for Hotan China. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 230°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hotan China. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 67 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 230°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hotan_China_fig2_summary_AF_az230.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 34. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_AU_az170.pdf)**
 
-Figure 1. Vertical P seismograms for Hotan China. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 170°). N stations = 34. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hotan China. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 34 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 170°). N stations = 34. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hotan_China_fig2_summary_AU_az170.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 29. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Hotan China. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hotan China. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hotan_China_fig2_summary_GLOBAL_LF.pdf)**
 
