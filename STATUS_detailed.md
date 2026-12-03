@@ -5,14 +5,14 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 22:58:39 UTC
-AI dollars, estimated  $388.33 cumulative | cap $1000
-AI time, estimated     max/standard 11.47 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-03 23:00:00 UTC
+AI dollars, estimated  $388.53 cumulative | cap $1000
+AI time, estimated     max/standard 11.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              125.1606 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 34.3 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 35.4 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           233.09 GB | cap 500 GB
-AI estimate through    2026-12-03 22:58:39 UTC | unpriced or missing 0
+AI estimate through    2026-12-03 22:59:07 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -55,14 +55,14 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 22:58:39 UTC
-AI dollars, estimated  $388.33 cumulative | cap $1000
-AI time, estimated     max/standard 11.47 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-03 23:00:00 UTC
+AI dollars, estimated  $388.53 cumulative | cap $1000
+AI time, estimated     max/standard 11.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              125.1606 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 34.3 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 35.4 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           233.09 GB | cap 500 GB
-AI estimate through    2026-12-03 22:58:39 UTC | unpriced or missing 0
+AI estimate through    2026-12-03 22:59:07 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -130,14 +130,14 @@ retained in the review tables. Public files matched local figures and manifests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 22:58:39 UTC
-AI dollars, estimated  $388.33 cumulative | cap $1000
-AI time, estimated     max/standard 11.47 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-03 23:00:00 UTC
+AI dollars, estimated  $388.53 cumulative | cap $1000
+AI time, estimated     max/standard 11.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              125.1606 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 34.3 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 35.4 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           233.09 GB | cap 500 GB
-AI estimate through    2026-12-03 22:58:39 UTC | unpriced or missing 0
+AI estimate through    2026-12-03 22:59:07 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -322,14 +322,14 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 22:58:39 UTC
-AI dollars, estimated  $388.33 cumulative | cap $1000
-AI time, estimated     max/standard 11.47 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-03 23:00:00 UTC
+AI dollars, estimated  $388.53 cumulative | cap $1000
+AI time, estimated     max/standard 11.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              125.1606 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 34.3 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 35.4 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           233.09 GB | cap 500 GB
-AI estimate through    2026-12-03 22:58:39 UTC | unpriced or missing 0
+AI estimate through    2026-12-03 22:59:07 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
