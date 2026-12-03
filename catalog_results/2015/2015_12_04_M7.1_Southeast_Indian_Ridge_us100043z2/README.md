@@ -16,7 +16,7 @@ N stations = 53. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Southeast_Indian_Ridge_fig1_data_AS_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Southeast Indian Ridge. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 53 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 330°). N stations = 53. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southeast Indian Ridge. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 53 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 330°). N stations = 53. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southeast_Indian_Ridge_fig2_summary_AS_az330.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Southeast_Indian_Ridge_fig1_data_AS_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Southeast Indian Ridge. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 20°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southeast Indian Ridge. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 20°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southeast_Indian_Ridge_fig2_summary_AS_az020.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Southeast_Indian_Ridge_fig1_data_AU_az075.pdf)**
 
-Figure 1. Vertical P seismograms for Southeast Indian Ridge. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 75°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southeast Indian Ridge. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 75°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southeast_Indian_Ridge_fig2_summary_AU_az075.pdf)**
 

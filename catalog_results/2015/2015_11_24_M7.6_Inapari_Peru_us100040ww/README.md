@@ -16,7 +16,7 @@ N stations = 257. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Inapari_Peru_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Inapari Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 257 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 257. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 257 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 257. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_EU_az030.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 91. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Inapari_Peru_fig1_data_NA_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Inapari Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 91 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 340°). N stations = 91. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 91 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 340°). N stations = 91. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_NA_az340.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Inapari_Peru_fig1_data_ANT_az170.pdf)**
 
-Figure 1. Vertical P seismograms for Inapari Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica and southern South America. N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica and southern South America. N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_ANT_az170.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Inapari_Peru_fig1_data_AF_az090.pdf)**
 
-Figure 1. Vertical P seismograms for Inapari Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 90°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Inapari Peru. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 90°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Inapari_Peru_fig2_summary_AF_az090.pdf)**
 

@@ -16,7 +16,7 @@ N stations = 296. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hindu_Kush_region_Afghanistan_fig1_data_EU_az300.pdf)**
 
-Figure 1. Vertical P seismograms for Hindu Kush region Afghanistan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 296 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 300°). N stations = 296. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hindu Kush region Afghanistan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 296 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 300°). N stations = 296. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hindu_Kush_region_Afghanistan_fig2_summary_EU_az300.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 77. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hindu_Kush_region_Afghanistan_fig1_data_AK_az355.pdf)**
 
-Figure 1. Vertical P seismograms for Hindu Kush region Afghanistan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 77 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 355°). N stations = 77. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hindu Kush region Afghanistan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 77 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 355°). N stations = 77. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hindu_Kush_region_Afghanistan_fig2_summary_AK_az355.pdf)**
 
