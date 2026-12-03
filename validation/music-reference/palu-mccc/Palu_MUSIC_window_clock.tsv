@@ -1,0 +1,13 @@
+case	method	records	window_start_on_case_clock_s	archive_zero_minus_project_zero_s	latitude_deg	longitude_deg	distance_to_archived_conventional_peak_km
+fixed26_catalog_P	MUSIC	26	20.000	-4.314	0.67939	119.68432	167.03
+fixed26_catalog_P	conventional	26	20.000	-4.314	0.76933	119.61237	177.44
+fixed26_archive_clock	MUSIC	26	15.675	-4.314	-0.86744	119.79224	8.58
+fixed26_archive_clock	conventional	26	15.675	-4.314	-0.86744	119.79224	8.58
+reselected_catalog_P	MUSIC	44	20.000	-4.383	0.55349	119.52244	154.68
+reselected_catalog_P	conventional	44	20.000	-4.383	0.66141	119.45049	167.85
+reselected_archive_clock	MUSIC	44	15.625	-4.383	-0.77751	119.70231	5.82
+reselected_archive_clock	conventional	44	15.625	-4.383	-0.77751	119.72029	5.07
+archive_same_26	MUSIC	26	20.000	0.000	-0.86444	119.83153	12.25
+archive_same_26	conventional	26	20.000	0.000	-0.82207	119.79763	7.54
+archive_all	MUSIC	50	20.000	0.000	-0.86444	119.74678	5.07
+archive_all	conventional	50	20.000	0.000	-0.86444	119.74678	5.07

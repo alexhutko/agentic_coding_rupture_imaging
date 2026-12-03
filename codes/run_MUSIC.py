@@ -2,33 +2,37 @@
 """Evaluate MUSIC on the published Palu and Tohoku arrays, using the catalog source grid.
 
 This reference driver uses local SAC records from the MUSICBP tutorial by Meng, Bao and Feng.
-Choose the earthquake and an output directory. The two windows are measured in
-seconds from the aligned hypocentral P. Each reported peak also has a source-time
+Choose the earthquake and an output directory. Windows are measured in seconds
+from the aligned hypocentral P. For Palu, an additional window matches the
+authors' archived 20–30 s interval. Each reported peak also has a source-time
 interval corrected for the mean differential P travel time to that location.
 """
 
-from argparse import ArgumentParser
-from pathlib import Path
 import csv
 import time
-
-import numpy as np
-from obspy import UTCDateTime, read
-from scipy.signal import detrend
-from scipy.signal.windows import tukey
+from argparse import ArgumentParser
+from pathlib import Path
 
 import bp_align
-from bp_data import spaced_stations
 import bp_params
 import bp_plots
 import bp_stack
-from music import spectral_windows, source_maps
+import numpy as np
+from bp_data import spaced_stations
+from check_music_reference import archive_time_reference, distance
+from music import source_maps, spectral_windows
+from obspy import UTCDateTime, read
+from scipy.signal import detrend
+from scipy.signal.windows import tukey
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES = {
     "Palu": ("PaluAUData", "Australia", (0, 20)),
     "Tohoku": ("TohokuTAData", "North America", (0, 60)),
 }
+# In the Australian Palu records a 10.6 s first window split the first P
+# arrival into two distance groups. The 25, 30 and 35 s trials align both.
+PALU_FIRST_WINDOW_S = 30.0
 
 
 def write_table(path, names, rows):
@@ -38,7 +42,7 @@ def write_table(path, names, rows):
         out.writerows(rows)
 
 
-def station_windows(directory, ev, travel, intervals, band):
+def station_windows(directory, ev, travel, intervals, band, first_window_s=None, stations=None):
     """Put each SAC vertical on time from predicted P, then check SNR and P coherence."""
     rows = []
     for p in sorted(directory.iterdir()):
@@ -46,6 +50,8 @@ def station_windows(directory, ev, travel, intervals, band):
             continue
         tr = read(str(p), format="SAC")[0]
         if tr.stats.channel not in ("BHZ", "HHZ"):
+            continue
+        if stations is not None and tr.id not in stations:
             continue
         la, lo = map(float, (tr.stats.sac.stla, tr.stats.sac.stlo))
         distance, az = bp_stack.dist_az(ev["lat"], ev["lon"], la, lo)
@@ -121,6 +127,10 @@ def station_windows(directory, ev, travel, intervals, band):
         raise ValueError("Fewer than four eligible station records")
     par = bp_params.event_parameters(ev)
     par.update(fmin=band[0], fmax=band[1], ccmin=0.55, xc_maxlag=4.0)
+    if first_window_s is not None:
+        if not par["xc_maxlag"] < first_window_s <= seconds[-1] + bp_align.WIN_LEAD_LO:
+            raise ValueError("The first MCCC window must cover the lag search and fit in the record")
+        par["xc_win_lo"] = first_window_s
     ok = np.ones(len(selected), bool)
     align = bp_align.align_array(
         array("low"), array("band"), seconds[0], dt, ok, par, False
@@ -192,25 +202,27 @@ def figures(
         np.angle(np.mean(np.exp(1j * np.radians([r["az"] for r in kept]))), deg=True)
         % 360
     )
-    fig, axs = plt.subplots(2, 2, figsize=(7.1, 7.5))
+    height = 8.25
+    fig, axs = plt.subplots(2, len(intervals), figsize=(7.6, height))
     fig.subplots_adjust(
-        left=0.105, right=0.985, top=0.875, bottom=0.235, wspace=0.15, hspace=0.26
+        left=0.105, right=0.985, top=1 - 0.94 / height,
+        bottom=1.85 / height, wspace=0.17, hspace=0.26
     )
     tname = f"M{ev['mag']:.1f} {ev['place']}  ·  {region}"
     fig.suptitle(
         tname + f"\nN stations = {len(kept)}   ·   {band[0]:g}–{band[1]:g} Hz", y=0.985
     )
-    for col, (method, field) in enumerate(
+    for row, (method, field) in enumerate(
         zip(("MUSIC pseudospectrum", "Conventional beam power"), maps)
     ):
         for j, start in enumerate(intervals):
-            ax = axs[j, col]
+            ax = axs[row, j]
             image = field[j].reshape(len(lat), len(lon))
             low, high = np.nanmin(image), np.nanmax(image)
             contrast = (image - low) / (high - low)
             im = bp_plots.draw_image(ax, np.ma.masked_invalid(contrast), d)
-            bp_plots.draw_base(ax, d, ev, scale=(j == 1 and col == 1))
-            bp_plots.array_arrow(ax, az)
+            bp_plots.draw_base(ax, d, ev, scale=(j == len(intervals) - 1 and row == 1))
+            bp_plots.array_arrow(ax, az, label="")
             y, x = np.unravel_index(np.nanargmax(image), image.shape)
             ax.plot(
                 lon[x],
@@ -222,7 +234,7 @@ def figures(
                 ms=7,
                 zorder=9,
             )
-            if archived_peak and start == archived_peak["window"]:
+            if archived_peak and start == archived_peak["project_start"]:
                 ax.plot(
                     archived_peak["lon"],
                     archived_peak["lat"],
@@ -233,21 +245,26 @@ def figures(
                     mew=1.2,
                     zorder=10,
                 )
-            ax.set_title(f"{method}   ·   {start:g}–{start + width:g} s", fontsize=9)
-            if col:
+            ax.set_title(f"{method}\n{start:g}–{start + width:g} s", fontsize=8.5)
+            if j:
                 ax.set_ylabel("")
-            if not j:
+            if row == 0:
                 ax.set_xlabel("")
     cb = fig.colorbar(
-        im, cax=fig.add_axes([0.27, 0.155, 0.49, 0.014]), orientation="horizontal"
+        im, cax=fig.add_axes([0.27, 1.15 / height, 0.49, 0.10 / height]), orientation="horizontal"
     )
     cb.set_label("Fraction of peak above the map minimum")
     caption = f"{tname}. N stations = {len(kept)}, {band[0]:g}–{band[1]:g} Hz. Circles mark the maxima, the star the epicenter and the arrow the array. The panels use the same stations and ten-second windows measured from aligned hypocentral P. Colors span the minimum to the maximum in each map."
     if archived_peak:
-        caption += " Diamonds mark the archived 50-station conventional maximum for the 20–30 s window at 0.5–2 Hz."
-    save(fig, out / (name + "_MUSIC_source_windows"), caption, 0.096)
+        caption += (
+            f" The project interval starting at {archived_peak['project_start']:g} s matches the authors’ "
+            "20–30 s interval. Diamonds mark their 0.5–2 Hz conventional maximum "
+            "(50 records at 49 stations)."
+        )
+    save(fig, out / (name + "_MUSIC_source_windows"), caption, 0.71 / height)
+    count = len(kept) if name == "Palu" else min(len(kept), 30)
     fig, (ax, trace) = plt.subplots(
-        1, 2, figsize=(7.4, 4.8), gridspec_kw={"width_ratios": (1, 1.2)}
+        1, 2, figsize=(7.4, max(4.8, 1.9 + 0.105 * count)), gridspec_kw={"width_ratios": (1, 1.2)}
     )
     fig.subplots_adjust(left=0.055, right=0.97, top=0.82, bottom=0.24, wspace=0.30)
     fig.suptitle(
@@ -270,7 +287,7 @@ def figures(
     order = np.argsort(dist)
     # Offset successive traces evenly and label their range, so neighboring
     # stations remain legible in the dense North American array.
-    shown = order[np.linspace(0, len(order) - 1, min(len(order), 30), dtype=int)]
+    shown = order[np.linspace(0, len(order) - 1, count, dtype=int)]
     for j, i in enumerate(shown):
         w = aligned[i, view]
         trace.plot(t[view], j + 0.9 * w / max(abs(w)), color=".14", lw=0.4)
@@ -289,22 +306,23 @@ def figures(
 
 
 def figure_credits(stem):
-    """Identify the source of the plotted records and the status of the Palu reduction."""
+    """Credit the data and the reference implementation on the figure itself."""
     if stem == "Palu_MUSIC_archived_alignment":
         return ("Aligned records and conventional source positions from the MUSICBP Palu example.",
                 "Meng, Bao and Feng (software and archive). Bao et al. (2019), doi:10.1038/s41561-018-0297-z.")
     if stem.startswith("Palu_"):
-        return ("First-P alignment under review. Both Palu source windows are withdrawn from interpretation.",
-                "P records from AU and S1, distributed in MUSICBP by Meng, Bao and Feng.")
+        return ("P seismograms and archived station corrections from MUSICBP (Meng, Bao and Feng).",
+                "Palu rupture study: Bao et al. (2019), doi:10.1038/s41561-018-0297-z. Network credits accompany the station table.")
     return ("P records from the USArray Transportable Array and the United States National Seismic Network.",
             "SAC files from MUSICBP by Meng, Bao and Feng. Meng et al. (2011), doi:10.1029/2011GL048118.")
 
 
 def save(fig, base, caption, y):
     """Extend the figure below the caption so credits stay with the downloadable artwork."""
+    from textwrap import fill
+
     import matplotlib.pyplot as plt
     from matplotlib.transforms import Bbox
-    from textwrap import fill
 
     fig.text(0.055, y, fill(caption, 108), ha="left", va="top", fontsize=7.4)
     width, height = fig.get_size_inches()
@@ -319,13 +337,11 @@ def save(fig, base, caption, y):
     plt.close(fig)
 
 
-def run(args):
-    clock = time.monotonic()
-    src, region, intervals = CASES[args.event]
-    base = args.source or next((ROOT.parent / "data/sources/musicbp").glob("*/code"))
+def reference_event(name):
+    """Read the catalog hypocenter and the direct-P table for its focal depth."""
     with (ROOT / "catalog/events.csv").open() as f:
         row = next(
-            r for r in csv.DictReader(f) if r["reference"].lower() == args.event.lower()
+            r for r in csv.DictReader(f) if r["reference"].lower() == name.lower()
         )
     ev = dict(
         time=UTCDateTime(row["utc"]),
@@ -333,24 +349,17 @@ def run(args):
         lon=float(row["lon"]),
         mag=float(row["mag"]),
         depth=float(row["depth_km"]),
-        place="Palu, Indonesia" if args.event == "Palu" else "Tohoku, Japan",
+        place="Palu, Indonesia" if name == "Palu" else "Tohoku, Japan",
     )
     directory = ROOT.parent / "data/backprojection" / row["event_name"]
-    tab = bp_stack.tt_table(ev["depth"], cache_dir=directory)
-    out = args.out
-    out.mkdir(parents=True, exist_ok=True)
-    band = (0.25, 1.0)
-    rows, kept, t, aligned, rate = station_windows(base / src, ev, tab, intervals, band)
-    print(args.event, "accepted", len(kept), "of", len(rows), "SAC files", flush=True)
-    names = ["sid", "lat", "lon", "dist", "az", "snr", "cc", "shift", "reason", "file"]
-    write_table(
-        out / (args.event + "_MUSIC_stations.tsv"),
-        names,
-        [[r.get(k, "NA") for k in names] for r in rows],
-    )
+    return ev, bp_stack.tt_table(ev["depth"], cache_dir=directory)
+
+
+def source_grid(name, ev, tab, kept):
+    """Return the event grid and the differential P time to every retained station."""
     par = bp_params.event_parameters(ev)
     bounds = par["grid_bounds_km"]
-    if args.event == "Palu":
+    if name == "Palu":
         # The 20–30 s maximum reached the southern edge of the standard M7.5 grid.
         # Extend the same 2 km grid south for both methods.
         half_width = par["grid_hw"] * bp_stack.KM_PER_DEG
@@ -367,15 +376,42 @@ def run(args):
         ev["lon"],
         *tab,
     )[0]
+    return glat, glon, lat, lon, delays
+
+
+def image_windows(aligned, t, rate, intervals, width, band, delays):
+    """Image the same station records with MUSIC and conventional spectral beamforming."""
     windows = []
-    width = 10.0
     for begin in intervals:
         i = int(round((begin - t[0]) * rate))
         freq, x = spectral_windows(aligned[:, i : i + int(width * rate)], rate, band)
         windows.append(x)
-    maps = source_maps(windows, freq, delays)
+    return freq, source_maps(windows, freq, delays)
+
+
+def run(name, base, out, first_window_s=None, stations=None):
+    """Image the reference windows. Retain the same stations for both estimators."""
+    clock = time.monotonic()
+    src, region, intervals = CASES[name]
+    ev, tab = reference_event(name)
+    if first_window_s is None and name == "Palu":
+        first_window_s = PALU_FIRST_WINDOW_S
+    out.mkdir(parents=True, exist_ok=True)
+    band = (0.25, 1.0)
+    rows, kept, t, aligned, rate = station_windows(base / src, ev, tab, intervals, band, first_window_s, stations)
+    if name == "Palu" and any(r["tr"].stats.network == "ND" for r in kept):
+        region = "Australia and New Caledonia"
+    print(name, "accepted", len(kept), "of", len(rows), "SAC files", flush=True)
+    names = ["sid", "lat", "lon", "dist", "az", "snr", "cc", "shift", "reason", "file"]
+    write_table(
+        out / (name + "_MUSIC_stations.tsv"),
+        names,
+        [[r.get(k, "NA") for k in names] for r in rows],
+    )
+    width = 10.0
+    glat, glon, lat, lon, delays = source_grid(name, ev, tab, kept)
     archived_peak = None
-    if args.event == "Palu":
+    if name == "Palu":
         # The distributed workspace saves the conventional time-domain beam.
         # It contains Pm alone and the peak power equals Pm at that location.
         from scipy.io import loadmat
@@ -385,8 +421,18 @@ def run(args):
             simplify_cells=True,
             variable_names=["t", "bux", "buy", "ret", "Power", "Pm", "Pw"],
         )
+        archived_start = int(stored["t"][-1])
+        _, zero = archive_time_reference(kept, ev, tab, stored["ret"])
+        shifts = np.array([r["shift"] for r in kept])
+        if not np.isfinite(zero).any():
+            raise ValueError("No station in this selection has a unique time reference in the Palu archive")
+        # Relative MCCC corrections leave an arbitrary common time shift.
+        # Match the archive to the closest sample on the project's 40 Hz clock.
+        offset = np.nanmedian(zero - shifts)
+        project_start = round((archived_start + offset) * rate) / rate
+        intervals = sorted({*intervals, project_start})
         archived_peak = dict(
-            window=int(stored["t"][-1]),
+            project_start=project_start, archive_start=archived_start, offset=offset,
             lat=stored["bux"][-1, 0],
             lon=stored["buy"][-1, 0],
         )
@@ -394,6 +440,7 @@ def run(args):
             raise ValueError(
                 "Unexpected Palu reference workspace; check the archived beam definition"
             )
+    freq, maps = image_windows(aligned, t, rate, intervals, width, band, delays)
     results = []
     for method, field in zip(("MUSIC", "conventional"), maps):
         for start, values in zip(intervals, field):
@@ -418,7 +465,7 @@ def run(args):
                 ]
             )
     write_table(
-        out / (args.event + "_MUSIC_peaks.tsv"),
+        out / (name + "_MUSIC_peaks.tsv"),
         [
             "method",
             "window_start_s",
@@ -436,34 +483,40 @@ def run(args):
         results,
     )
     if archived_peak:
-        selected = [r for r in results if r[1] == archived_peak["window"]]
+        selected = [r for r in results if r[1] == archived_peak["project_start"]]
         comparison = []
         for r in selected:
-            delta, _ = bp_stack.dist_az(
+            delta = distance(
                 float(r[4]), float(r[5]), archived_peak["lat"], archived_peak["lon"]
             )
             comparison.append(
                 [
                     r[0],
                     r[1],
+                    archived_peak["archive_start"],
+                    f"{archived_peak['offset']:.3f}",
                     r[3],
                     r[4],
                     r[5],
                     len(stored["ret"]["r"]),
+                    len({n.strip() for n in stored["ret"]["nm"]}),
                     f"{archived_peak['lat']:.5f}",
                     f"{archived_peak['lon']:.5f}",
-                    f"{float(delta) * bp_stack.KM_PER_DEG:.1f}",
+                    f"{float(delta) * 111.195:.2f}",
                 ]
             )
         write_table(
             out / "Palu_archived_comparison.tsv",
             [
                 "method",
-                "aligned_window_start_s",
+                "project_window_start_s",
+                "archive_window_start_s",
+                "archive_zero_minus_project_zero_s",
                 "stations",
                 "latitude_deg",
                 "longitude_deg",
-                "archive_stations",
+                "archive_records",
+                "archive_named_stations",
                 "archive_latitude_deg",
                 "archive_longitude_deg",
                 "separation_km",
@@ -472,7 +525,7 @@ def run(args):
         )
     figures(
         out,
-        args.event,
+        name,
         region,
         ev,
         kept,
@@ -486,7 +539,7 @@ def run(args):
         archived_peak,
     )
     print(
-        args.event,
+        name,
         "frequencies",
         freq,
         "elapsed",
@@ -504,4 +557,7 @@ if __name__ == "__main__":
         help="MUSICBP code directory containing the two SAC folders",
     )
     p.add_argument("--out", type=Path, required=True)
-    run(p.parse_args())
+    p.add_argument("--first-window", type=float, help="Length in seconds of the first, 0.05–0.25 Hz MCCC window")
+    args = p.parse_args()
+    base = args.source or next((ROOT.parent / "data/sources/musicbp").glob("*/code"))
+    run(args.event, base, args.out, args.first_window)

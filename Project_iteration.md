@@ -2,13 +2,19 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 3, 2026 UTC · Palu MUSIC first-P alignment
+
+The investigator identified two groups in the shifted P seismograms. We reproduced the original section and varied the low-frequency MCCC window on the same 26 stations. The original window ended before a common positive crest on 14 of 15 distant records and included the crest on all 11 nearer ones. Revising the window from 10.6 to 30 s reduced their median separation from 4.35 to 0.01 s. All 26 revised station delays agree with the authors’ relative delays to within 0.09 s. [Before-and-after record section and station measurements](validation/music-reference/palu-mccc/README.md)
+
+A second error in our original comparison assigned the same time zero to two independently aligned arrays. Reading the SAC times and saved archive sample indices showed a 4.38 s offset on the reselected 44 stations. At matched times the late comparison gives a 5.8 km separation from the authors’ conventional maximum. The median across all 20 matched starts is 10.0 km and the largest is 42.3 km. A later wave packet is highly sensitive to station choice. Removing three eastern Australian stations moves its MUSIC maximum 192 km. [Time-matched measurements and station-removal test](validation/music-reference/palu-mccc/README.md#matching-the-archive-in-time)
+
 ## December 3, 2026 UTC · migration plots and array-response snapshots
 
 The Mandalay European-array summary used a 150 s color scale for locations spanning 4–55 s. Three unlabeled lines made it difficult to read migration speeds. Figure 2 now labels the 2, 3 and 4 km/s lines and uses the time range of the accepted locations. For this array, 26 isolated locations between 16 and 55 s give a beam-power-weighted radial slope of 5.20 km/s. The map places the 29 s and 54 s pulses on opposite sides of the epicenter. A single radial slope therefore cannot establish a rupture speed along one fault segment. Figure 3 gives both origin-constrained and free-intercept fits on an eligible backward branch. [Mandalay European-array summary](catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/Mandalay_fig2_summary_EU_az320.pdf)
 
 Figure 4 previously sampled the synthetic point source at the observed pulse times. In the Mandalay example, this omitted the strongest synthetic response at origin time. Each column now selects its own pulses. The observed maximum is at 29 s and the synthetic maximum is at 0 s. [Observed and synthetic snapshots](catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/Mandalay_fig4_arf_EU_az320.pdf)
 
-For the disputed Palu MUSIC record section, the investigator requested varying the MCCC window length. The comparison should hold the 26 stations, passband and lag convention fixed and show which P pulse each window aligns. The independent Palu source locations remain withdrawn pending that check. [Palu record section](validation/music-reference/README.md#palu-indonesia)
+The revised Figures 2–4 are published for all 1,456 arrays from the 364 imaged earthquakes. Verification matched 4,368 PDFs to the processing outputs and event manifests. It also checked the 5,661 observed and 1,755 point-source snapshot selections against their respective peak histories and independently recalculated all 204 eligible radial fits. [Catalog figures, movies and station lists](catalog_results/README.md)
 
 ## December 2, 2026 UTC · retaining the Hann taper tails
 

@@ -1,0 +1,16 @@
+# Palu MUSIC source windows
+
+[Plain text](Palu_MUSIC_source_windows.txt) · [PDF](../../pdfs/validation/music-reference/Palu_MUSIC_source_windows.pdf)
+
+```text
+M7.5 Palu, Indonesia  ·  Australia and New Caledonia. N stations = 44, 0.25–1 Hz.
+Circles mark the maxima, the star the epicenter and the arrow the array. The panels use
+the same stations and ten-second windows measured from aligned hypocentral P. Colors
+span the minimum to the maximum in each map. The project interval starting at 15.625 s
+matches the authors’ 20–30 s interval. Diamonds mark their 0.5–2 Hz conventional maximum
+(50 records at 49 stations).
+
+P seismograms and archived station corrections from MUSICBP (Meng, Bao and Feng).
+Palu rupture study: Bao et al. (2019), doi:10.1038/s41561-018-0297-z. Network credits
+    accompany the station table.
+```

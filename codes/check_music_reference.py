@@ -7,13 +7,13 @@ map axes. Compare with the archived conventional 0.5–2 Hz location at every
 window. The raw aligned broad-band array is absent from this workspace.
 """
 
+import csv
 from argparse import ArgumentParser
 from pathlib import Path
-import csv
 
 import numpy as np
-from scipy.io import loadmat
 from music import source_maps, spectral_windows
+from scipy.io import loadmat
 
 
 def distance(latitude, longitude, station_latitude, station_longitude):
@@ -28,16 +28,45 @@ def distance(latitude, longitude, station_latitude, station_longitude):
     return np.degrees(2 * np.arcsin(np.sqrt(np.clip(hav, 0, 1))))
 
 
-def compare(source, out):
-    """Locate the strongest source on the authors' 60 by 60 grid in 20 windows."""
-    saved = loadmat(
-        source / "movieBP.mat",
-        simplify_cells=True,
-        variable_names=["ret", "ux", "uy", "t", "bux", "buy"],
-    )
+def archive_time_reference(records, ev, travel, par):
+    """Express the archive's P reference in seconds from our iasp91 P at each station.
+
+    MUSICBP decimates each SAC record, advances it by ret.timeshift and starts
+    its first window at MATLAB index ret.parr * sr. ret.t1 gives the first
+    decimated sample relative to the SAC reference timestamp. SAC b gives the
+    first native sample relative to that timestamp. A shared origin offset
+    cancels in comparisons of relative station delays.
+    """
+    names = np.char.strip(par["nm"].astype(str))
+    indices = np.full(len(records), -1, int)
+    zero = np.full(len(records), np.nan)
+    sr = par["sr"]
+    first = int(par["parr"] * sr) - 1
+    for i, r in enumerate(records):
+        tr = r["tr"]
+        matches = np.flatnonzero(
+            (names == tr.stats.station)
+            & (abs(par["r"][:, 0] - r["lon"]) < 0.001)
+            & (abs(par["r"][:, 1] - r["lat"]) < 0.001)
+        )
+        # The archive omits channel and location codes. Two records share the
+        # name and coordinates of CTAO; neither can identify this station's zero.
+        if len(matches) != 1:
+            continue
+        j = indices[i] = matches[0]
+        pred = ev["time"] + np.interp(r["dist"], *travel)
+        first_sample = par["t1"][j] - float(tr.stats.sac.b)
+        zero[i] = (
+            tr.stats.starttime - pred + first_sample + par["timeshift"][j] + first / sr
+        )
+    return indices, zero
+
+
+def archived_maps(source, saved, times, stations=slice(None)):
+    """Image the saved, aligned records on the authors' grid and sample clock."""
     par = saved["ret"]
     rate, width, p = par["sr"], par["win"], par["parr"]
-    receiver_lon, receiver_lat = par["r"].T
+    receiver_lon, receiver_lat = par["r"][stations].T
     epicentral = distance(par["lat0"], par["lon0"], receiver_lat, receiver_lon)
     if not np.all((epicentral >= 30) & (epicentral <= 90)):
         raise ValueError(
@@ -55,11 +84,10 @@ def compare(source, out):
     # MATLAB's time*rate is a one-based sample index. Its scale window includes
     # both endpoints. Dividing each record by its own standard deviation follows
     # the normalization in runteleBPmusic.m.
-    traces = par["x"]
+    traces = par["x"][stations]
     scaled = (
         traces / traces[:, p * rate - 1 : (p + 30) * rate].std(axis=1, ddof=1)[:, None]
     )
-    times = np.asarray(saved["t"], dtype=int)
     spectra = []
     for start in times:
         first = (start + p) * rate - 1
@@ -68,6 +96,19 @@ def compare(source, out):
         )
         spectra.append(x)
     music, conventional = source_maps(spectra, freq, delays)
+    return glat, glon, delays, music, conventional
+
+
+def compare(source, out):
+    """Locate the strongest source in each of the twenty archived windows."""
+    saved = loadmat(source / "movieBP.mat", simplify_cells=True,
+                    variable_names=["ret", "ux", "uy", "t", "bux", "buy"])
+    par = saved["ret"]
+    times = np.asarray(saved["t"], dtype=int)
+    glat, glon, delays, music, conventional = archived_maps(source, saved, times)
+    receiver_lon, receiver_lat = par["r"].T
+    epicentral = distance(par["lat0"], par["lon0"], receiver_lat, receiver_lon)
+    n_stations = len({n.strip() for n in par["nm"]})
     out.mkdir(parents=True, exist_ok=True)
     with (out / "Palu_archived_alignment.tsv").open("w") as f:
         record = csv.writer(f, delimiter="\t", lineterminator="\n")
@@ -76,6 +117,7 @@ def compare(source, out):
                 "aligned_window_start_s",
                 "method",
                 "stations",
+                "records",
                 "latitude_deg",
                 "longitude_deg",
                 "archive_conventional_latitude_deg",
@@ -93,7 +135,8 @@ def compare(source, out):
                     [
                         start,
                         name,
-                        len(traces),
+                        n_stations,
+                        len(par["r"]),
                         f"{glat[i]:.5f}",
                         f"{glon[i]:.5f}",
                         f"{ref_lat:.5f}",
@@ -126,7 +169,7 @@ def plot_comparison(out, saved, glat, glon, music, conventional):
 
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    from bp_plots import draw_base, array_arrow
+    from bp_plots import array_arrow, draw_base
     from bp_stack import dist_az
     from run_MUSIC import save
 
@@ -135,7 +178,7 @@ def plot_comparison(out, saved, glat, glon, music, conventional):
     )
     fig.subplots_adjust(left=0.075, right=0.98, bottom=0.35, top=0.85, wspace=0.31)
     fig.suptitle(
-        "M7.5 Palu, Indonesia   ·   Australia\nPublished alignment   ·   N stations = 50",
+        "M7.5 Palu, Indonesia   ·   Published alignment\n50 archived records   ·   N stations = 49",
         y=0.975,
     )
     ax.set_title("Peak locations", fontsize=10)
@@ -208,8 +251,8 @@ def plot_comparison(out, saved, glat, glon, music, conventional):
         fontsize=8,
     )
     caption = (
-        "M7.5 Palu, Australia. Each symbol represents a ten-second window for the same "
-        "50 stations and the archived P alignment. The black line follows the published "
+        "M7.5 Palu, Indonesia. Each symbol represents a ten-second window for the same "
+        "50 archived records at 49 named stations and their published P alignment. The black line follows the published "
         "0.5–2 Hz conventional maxima. Open circles and crosses use the archived 0.5–1 Hz "
         "alignment records. Separations compare maxima at identical window starts."
     )

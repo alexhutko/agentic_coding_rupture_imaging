@@ -1,11 +1,31 @@
 """Source location and covariance checks for MUSIC on a small, asymmetric array."""
 
 import unittest
+from types import SimpleNamespace
+
 import numpy as np
+from check_music_reference import archive_time_reference
 from music import spectral_windows, source_maps
 
 
 class MusicTests(unittest.TestCase):
+    def test_archived_first_sample_relative_to_predicted_p(self):
+        # Predicted P is at 120 s. Starting at 97.05 s on the decimated
+        # seismogram, advance 1.2 s and read MATLAB sample 200 at 10 Hz.
+        archive = {
+            "nm": np.array(["A", "B", "B"]),
+            "r": np.array([[14.0, 5.0], [14.0, 5.0], [14.0, 5.0]]),
+            "t1": np.full(3, -3.95), "timeshift": np.full(3, 1.2),
+            "parr": 20, "sr": 10,
+        }
+        records = []
+        for name in ("A", "B"):
+            stats = SimpleNamespace(station=name, starttime=97.0, sac=SimpleNamespace(b=-4))
+            records.append({"tr": SimpleNamespace(stats=stats), "dist": 20, "lon": 14, "lat": 5})
+        indices, offsets = archive_time_reference(records, {"time": 100}, ([0, 40], [20, 20]), archive)
+        np.testing.assert_equal(indices, [0, -1])
+        np.testing.assert_allclose(offsets, [-1.85, np.nan])
+
     def test_delayed_time_series_locate_the_injected_source(self):
         # The second trial source predicts a different P lag at each station.
         rate = 40

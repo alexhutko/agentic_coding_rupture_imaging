@@ -1,0 +1,7 @@
+method	window_start_s	window_end_s	stations	latitude_deg	longitude_deg	minimum	maximum	mean_differential_P_s	estimated_source_window_start_s	estimated_source_window_end_s	on_grid_edge
+MUSIC	0	10.0	26	-0.34583	119.86419	4.036477	33.03946	-0.697	0.697	10.697	no
+MUSIC	15.675	25.675	26	-0.86744	119.79224	4.024829	9.762431	-3.970	19.645	29.645	no
+MUSIC	20	30.0	26	0.67939	119.68432	4.068816	5.452469	7.120	12.880	22.880	no
+conventional	0	10.0	26	-0.30986	119.84620	6947.043	840513.3	-0.371	0.371	10.371	no
+conventional	15.675	25.675	26	-0.86744	119.79224	5382.616	424040.3	-3.970	19.645	29.645	no
+conventional	20	30.0	26	0.76933	119.61237	3349.913	172726.6	8.042	11.958	21.958	no

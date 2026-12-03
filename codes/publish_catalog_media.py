@@ -209,8 +209,8 @@ def prepare(row):
         if ev["place"].split(",")[0] == study:
             report = "../../../validation/music-reference/"
             note = (
-                "The independent 26-station Palu alignment is under review. "
-                "Both source windows are withdrawn from interpretation. "
+                "A 30 s first MCCC window resolved the Palu arrival-time split. "
+                f"[Window comparison and 44-station source estimates]({report}palu-mccc/README.md). "
                 if study == "Palu"
                 else ""
             )
