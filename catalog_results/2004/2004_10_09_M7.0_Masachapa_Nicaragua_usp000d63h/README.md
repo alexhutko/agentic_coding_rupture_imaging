@@ -16,7 +16,7 @@ N stations = 125. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Masachapa_Nicaragua_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Masachapa Nicaragua. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 125 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 2 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 125 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Masachapa_Nicaragua_fig2_summary_EU_az030.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 159. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Masachapa_Nicaragua_fig1_data_AK_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Masachapa Nicaragua. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 159 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 330°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 159 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 330°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Masachapa_Nicaragua_fig2_summary_AK_az330.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Masachapa_Nicaragua_fig1_data_SA_az145.pdf)**
 
-Figure 1. Vertical P seismograms for Masachapa Nicaragua. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 145°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 145°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Masachapa_Nicaragua_fig2_summary_SA_az145.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 18. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Masachapa_Nicaragua_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Masachapa Nicaragua. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 18. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 18. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Masachapa_Nicaragua_fig2_summary_GLOBAL_LF.pdf)**
 
