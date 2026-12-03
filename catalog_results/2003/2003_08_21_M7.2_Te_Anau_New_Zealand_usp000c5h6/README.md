@@ -10,7 +10,7 @@ Te Anau New Zealand. Figure 5. All arrays for the event of 2003-08-21T12:12:49 (
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Japan (azimuth 340°)
+## East Asia (azimuth 340°)
 
 N stations = 28. P-wave passband 0.25–1 Hz.
 
