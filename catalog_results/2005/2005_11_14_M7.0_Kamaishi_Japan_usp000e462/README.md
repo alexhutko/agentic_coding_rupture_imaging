@@ -16,7 +16,7 @@ N stations = 340. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamaishi_Japan_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Kamaishi Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 340 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 340. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 340 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 340. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamaishi_Japan_fig2_summary_EU_az320.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 325. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamaishi_Japan_fig1_data_NA_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Kamaishi Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 325 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 325. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 325 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 325. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamaishi_Japan_fig2_summary_NA_az040.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamaishi_Japan_fig1_data_PAC_az110.pdf)**
 
-Figure 1. Vertical P seismograms for Kamaishi Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 110°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 110°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamaishi_Japan_fig2_summary_PAC_az110.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamaishi_Japan_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Kamaishi Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamaishi_Japan_fig2_summary_EU_az000.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamaishi_Japan_fig1_data_AS_az270.pdf)**
 
-Figure 1. Vertical P seismograms for Kamaishi Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 270°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 270°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamaishi_Japan_fig2_summary_AS_az270.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kamaishi_Japan_fig1_data_AU_az185.pdf)**
 
-Figure 1. Vertical P seismograms for Kamaishi Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 185°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 185°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamaishi_Japan_fig2_summary_AU_az185.pdf)**
 
@@ -184,7 +184,7 @@ N stations = 46. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Kamaishi_Japan_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Kamaishi Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 46 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 46. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 46 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 46. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamaishi_Japan_fig2_summary_GLOBAL_LF.pdf)**
 
