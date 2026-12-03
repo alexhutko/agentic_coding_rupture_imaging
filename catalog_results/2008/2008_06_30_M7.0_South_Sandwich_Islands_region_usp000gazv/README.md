@@ -16,7 +16,7 @@ N stations = 129. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_SA_az295.pdf)**
 
-Figure 1. Vertical P seismograms for South Sandwich Islands region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 129 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 295°). N stations = 129. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South Sandwich Islands region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 129 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 295°). N stations = 129. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_Sandwich_Islands_region_fig2_summary_SA_az295.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 51. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_AF_az075.pdf)**
 
-Figure 1. Vertical P seismograms for South Sandwich Islands region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 51 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 75°). N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South Sandwich Islands region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 51 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 75°). N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_Sandwich_Islands_region_fig2_summary_AF_az075.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 30. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_SA_az345.pdf)**
 
-Figure 1. Vertical P seismograms for South Sandwich Islands region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 345°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South Sandwich Islands region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 345°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_Sandwich_Islands_region_fig2_summary_SA_az345.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 10. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_ANT_az170.pdf)**
 
-Figure 1. Vertical P seismograms for South Sandwich Islands region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 170°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South Sandwich Islands region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 170°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_Sandwich_Islands_region_fig2_summary_ANT_az170.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 11. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for South Sandwich Islands region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 11. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South Sandwich Islands region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 11. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_Sandwich_Islands_region_fig2_summary_GLOBAL_LF.pdf)**
 
