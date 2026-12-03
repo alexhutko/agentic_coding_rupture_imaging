@@ -7,14 +7,14 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 01:07:12 UTC
-AI dollars, estimated  $244.87 cumulative | cap $1000
-AI time, estimated     max/standard 7.24 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              99.9280 core-h | now 0.4 busy | peak 48.9 | cap 50
-CPU allocation         7 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 01:10:00 UTC
+AI dollars, estimated  $245.35 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              99.9685 core-h | now 3.0 busy | peak 48.9 | cap 50
+CPU allocation         10 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           258.63 GB | cap 500 GB
-AI estimate through    2026-12-03 01:07:10 UTC | unpriced or missing 0
+Project disk           258.92 GB | cap 500 GB
+AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
@@ -27,11 +27,11 @@ Backprojection         11/11 reference images complete | 151/390 catalog-only im
 0.26 of shortest period 11/11 reference events | 151/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
-Acquisition            168 federated inventories | 178 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 16 provider-limited or failed
+Acquisition            170 federated inventories | 180 event requests finished
+Other event outcomes   1 imaging | 0 insufficient data | 16 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     EarthScope preflights failed. New acquisitions wait for one shared
-                       known-minute service check. Prepared earthquakes can still be imaged.
+Current constraint     Ready earthquakes are being imaged. Others need federated data. An
+                       EarthScope 503 on the known minute holds that event’s downloads.
 Questions for operator  None pending | Current_sticking_points.md
 Backprojection is running the catalog. MUSIC is in reference development with public Palu
                        and Tohoku results.
