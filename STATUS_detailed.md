@@ -5,20 +5,20 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 14:56:40 UTC
-AI dollars, estimated  $272.27 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              115.6972 core-h | now 7.1 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 15:00:00 UTC
+AI dollars, estimated  $274.09 cumulative | cap $1000
+AI time, estimated     max/standard 7.30 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              116.1188 core-h | now 5.8 busy | peak 48.9 | cap 50
 CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           311.07 GB | cap 500 GB
-AI estimate through    2026-12-03 14:56:39 UTC | unpriced or missing 0
+Project disk           311.18 GB | cap 500 GB
+AI estimate through    2026-12-03 14:59:23 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog complete. Revising radial migration,
-                       backward-branch fits and point-source snapshots.
+Phase                  Backprojection figures in publication. MUSIC first-P validation
+                       active on Palu.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -33,43 +33,43 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The next Palu MUSIC turn is queued with max selected. Check its
-                       effective setting before scientific work. Catalog redraw and
-                       publication continue on sermeq.
+Current constraint     Palu timing validation is active at max. The original 26-station
+    maps
+                       are withdrawn pending the check.
 Questions for operator  None. The investigator authorized the window comparison. |
                        Current_sticking_points.md
-Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is
-    awaiting a
-                       max-effort window-length comparison on the same 26 stations.
+At verified max effort, assessing the two groups in the 26 Palu MUSIC seismograms with
+                       fixed-station MCCC windows. The catalog backprojection figure
+    release
+                       is running.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
     other
                        37 catalog rows give their acquisition or station-coverage
     outcome.
-Next milestone         The investigator sent “continue”. Confirm the queued turn is at
-    max,
-                       then run the Palu MCCC window comparison on the same 26 stations.
-                       While it runs, verify completion of the catalog Figure 2–4
-    release.
+Next milestone         Measure first-P timing by station, compare the MCCC windows with
+    the
+                       published alignment and re-image the two fixed Australian-array
+                       windows. Verify the catalog figure release.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 14:56:40 UTC
-AI dollars, estimated  $272.27 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              115.6972 core-h | now 7.1 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 15:00:00 UTC
+AI dollars, estimated  $274.09 cumulative | cap $1000
+AI time, estimated     max/standard 7.30 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              116.1188 core-h | now 5.8 busy | peak 48.9 | cap 50
 CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           311.07 GB | cap 500 GB
-AI estimate through    2026-12-03 14:56:39 UTC | unpriced or missing 0
+Project disk           311.18 GB | cap 500 GB
+AI estimate through    2026-12-03 14:59:23 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog complete. Revising radial migration,
-                       backward-branch fits and point-source snapshots.
+Phase                  Backprojection figures in publication. MUSIC first-P validation
+                       active on Palu.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -84,23 +84,23 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The next Palu MUSIC turn is queued with max selected. Check its
-                       effective setting before scientific work. Catalog redraw and
-                       publication continue on sermeq.
+Current constraint     Palu timing validation is active at max. The original 26-station
+    maps
+                       are withdrawn pending the check.
 Questions for operator  None. The investigator authorized the window comparison. |
                        Current_sticking_points.md
-Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is
-    awaiting a
-                       max-effort window-length comparison on the same 26 stations.
+At verified max effort, assessing the two groups in the 26 Palu MUSIC seismograms with
+                       fixed-station MCCC windows. The catalog backprojection figure
+    release
+                       is running.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
     other
                        37 catalog rows give their acquisition or station-coverage
     outcome.
-Next milestone         The investigator sent “continue”. Confirm the queued turn is at
-    max,
-                       then run the Palu MCCC window comparison on the same 26 stations.
-                       While it runs, verify completion of the catalog Figure 2–4
-    release.
+Next milestone         Measure first-P timing by station, compare the MCCC windows with
+    the
+                       published alignment and re-image the two fixed Australian-array
+                       windows. Verify the catalog figure release.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -182,20 +182,20 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 14:56:40 UTC
-AI dollars, estimated  $272.27 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              115.6972 core-h | now 7.1 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 15:00:00 UTC
+AI dollars, estimated  $274.09 cumulative | cap $1000
+AI time, estimated     max/standard 7.30 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              116.1188 core-h | now 5.8 busy | peak 48.9 | cap 50
 CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           311.07 GB | cap 500 GB
-AI estimate through    2026-12-03 14:56:39 UTC | unpriced or missing 0
+Project disk           311.18 GB | cap 500 GB
+AI estimate through    2026-12-03 14:59:23 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog complete. Revising radial migration,
-                       backward-branch fits and point-source snapshots.
+Phase                  Backprojection figures in publication. MUSIC first-P validation
+                       active on Palu.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -210,23 +210,23 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The next Palu MUSIC turn is queued with max selected. Check its
-                       effective setting before scientific work. Catalog redraw and
-                       publication continue on sermeq.
+Current constraint     Palu timing validation is active at max. The original 26-station
+    maps
+                       are withdrawn pending the check.
 Questions for operator  None. The investigator authorized the window comparison. |
                        Current_sticking_points.md
-Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is
-    awaiting a
-                       max-effort window-length comparison on the same 26 stations.
+At verified max effort, assessing the two groups in the 26 Palu MUSIC seismograms with
+                       fixed-station MCCC windows. The catalog backprojection figure
+    release
+                       is running.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
     other
                        37 catalog rows give their acquisition or station-coverage
     outcome.
-Next milestone         The investigator sent “continue”. Confirm the queued turn is at
-    max,
-                       then run the Palu MCCC window comparison on the same 26 stations.
-                       While it runs, verify completion of the catalog Figure 2–4
-    release.
+Next milestone         Measure first-P timing by station, compare the MCCC windows with
+    the
+                       published alignment and re-image the two fixed Australian-array
+                       windows. Verify the catalog figure release.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -411,20 +411,20 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 14:56:40 UTC
-AI dollars, estimated  $272.27 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              115.6972 core-h | now 7.1 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 15:00:00 UTC
+AI dollars, estimated  $274.09 cumulative | cap $1000
+AI time, estimated     max/standard 7.30 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              116.1188 core-h | now 5.8 busy | peak 48.9 | cap 50
 CPU allocation         31 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           311.07 GB | cap 500 GB
-AI estimate through    2026-12-03 14:56:39 UTC | unpriced or missing 0
+Project disk           311.18 GB | cap 500 GB
+AI estimate through    2026-12-03 14:59:23 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog complete. Revising radial migration,
-                       backward-branch fits and point-source snapshots.
+Phase                  Backprojection figures in publication. MUSIC first-P validation
+                       active on Palu.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -439,23 +439,23 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     The next Palu MUSIC turn is queued with max selected. Check its
-                       effective setting before scientific work. Catalog redraw and
-                       publication continue on sermeq.
+Current constraint     Palu timing validation is active at max. The original 26-station
+    maps
+                       are withdrawn pending the check.
 Questions for operator  None. The investigator authorized the window comparison. |
                        Current_sticking_points.md
-Redrawing catalog backprojection Figures 2–4 from the saved arrays. Palu MUSIC is
-    awaiting a
-                       max-effort window-length comparison on the same 26 stations.
+At verified max effort, assessing the two groups in the 26 Palu MUSIC seismograms with
+                       fixed-station MCCC windows. The catalog backprojection figure
+    release
+                       is running.
 7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The
     other
                        37 catalog rows give their acquisition or station-coverage
     outcome.
-Next milestone         The investigator sent “continue”. Confirm the queued turn is at
-    max,
-                       then run the Palu MCCC window comparison on the same 26 stations.
-                       While it runs, verify completion of the catalog Figure 2–4
-    release.
+Next milestone         Measure first-P timing by station, compare the MCCC windows with
+    the
+                       published alignment and re-image the two fixed Australian-array
+                       windows. Verify the catalog figure release.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
