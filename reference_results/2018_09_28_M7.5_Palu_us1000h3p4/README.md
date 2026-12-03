@@ -2,6 +2,8 @@
 
 This development comparison used the 370 channel files and responses available at 2026-12-02 09:31:40 UTC. The wider federated search is continuing.
 
+[Recording networks and data citations](Network_credits.md) · [Backprojection methods and map sources](../../REFERENCES.md) · [USGS earthquake record](https://earthquake.usgs.gov/earthquakes/eventpage/us1000h3p4)
+
 The catalog origin is 10:02:45.250 UTC at -0.256°, 119.846°, depth 20.0 km. The trial-source spacing is 2.0 km with 1 s between images. The point-source tests below measure the spatial response of each array.
 
 ![Stations used by each array](Palu_station_arrays.png)

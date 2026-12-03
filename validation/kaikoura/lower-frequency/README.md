@@ -17,3 +17,5 @@ The fixed input comprises 57 stations in Antarctica and southern South America. 
 ## Peak amplitudes by source time
 
 The files contain time from origin, peak latitude and longitude, observed maximum and median power, and maximum point-source power at every second. [Signed second-root stack](Kaikoura_ANT_az160_PeakAmps.txt) · [Linear stack](Kaikoura_ANT_az160_linear_PeakAmps.txt) · [Figure 4 snapshot times](Kaikoura_fig4_snapshot_times_ANT_az160.tsv)
+
+The fixed Antarctic station control uses the investigator-supplied Kaikōura example. The revised station shifts and peak series were calculated here. [USGS origin](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i) · [First-arrival comparison](../README.md) · [Event interpretation and independent rupture study](../../../reference_results/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/Interpretation.md)

@@ -2,3 +2,6 @@ M9.1 Tohoku, Japan  ·  North America. N stations = 103, 0.25–1 Hz. Circles ma
 maxima, the star the epicenter and the arrow the array. The panels use the same stations
 and ten-second windows measured from aligned hypocentral P. Colors span the minimum to
 the maximum in each map.
+
+P records from the USArray Transportable Array and the United States National Seismic Network.
+SAC files from MUSICBP by Meng, Bao and Feng. Meng et al. (2011), doi:10.1029/2011GL048118.

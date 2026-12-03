@@ -2,3 +2,6 @@ M9.1 Tohoku, Japan  ·  North America. Triangles mark all 103 accepted stations.
 lie 30°, 60° and 90° from the epicenter. P seismograms are shifted by their station
 corrections and normalized by peak amplitude in the displayed window. The section
 displays 30 of 103 stations, sampled in order of distance.
+
+P records from the USArray Transportable Array and the United States National Seismic Network.
+SAC files from MUSICBP by Meng, Bao and Feng. Meng et al. (2011), doi:10.1029/2011GL048118.

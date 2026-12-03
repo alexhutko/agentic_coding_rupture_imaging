@@ -4,6 +4,8 @@ Each earthquake that needs network data starts with a fresh one-minute waveform 
 
 Search EarthScope FedCatalog first, then EIDA routing, for all networks with HHZ or BHZ in the 30°–90° direct-P annulus. A saved event inventory supplies the same routing information on replay. For a channel listed at several centers, try EarthScope first. Channels routed exclusively to another center go to that center. The same station can have several candidate channels. Try alternate routes for HHZ before falling back to BHZ. Retain one continuous P seismogram and its epoch-matched response per station. Geographic and waveform quality selection follows acquisition. [EarthScope FedCatalog](https://service.earthscope.org/irisws/fedcatalog/1/) · [EIDA routing](https://www.orfeus-eu.org/eidaws/routing/1/)
 
+For waveform credit, use the recording network and deployment active on the earthquake date. The service URL identifies the center that delivered the data. The public reference events list the network datasets beside the station rosters. [FDSN network citation service](https://www.fdsn.org/networks/citation/) · [Published network credits](../REFERENCES.md#earthquake-catalog-and-seismograms)
+
 ## Request limits
 
 | Operation | Catalog setting |

@@ -46,6 +46,7 @@ def wrapped_markdown(source):
 DOCS = (
     "README.md",
     "AGENTS.md",
+    "REFERENCES.md",
     "metaprompt.md",
     "DECISIONS.md",
     "Current_sticking_points.md",

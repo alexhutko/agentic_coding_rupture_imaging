@@ -7,3 +7,5 @@
 | [Kaikōura, New Zealand, 13 November 2016](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | Seven regional and global arrays. Compare the early and late pulses with the [fixed 51-station Antarctic control](../validation/kaikoura/lower-frequency/README.md). |
 
 The event-wide search covers public vertical broadband data at 30°–90° through the federation. Wenchuan and Palu use frozen waveform subsets. The Kaikōura page reports the event-wide federated search and the remaining provider gaps. Current progress on the eleven comparison earthquakes and the full catalog appears in the [operating status](../STATUS.txt).
+
+The earthquake origins are from USGS ComCat. Each event page links the network datasets for its retained stations. The archived comparison beams are from the IRIS DMC BackProjection data product. [USGS ComCat](https://doi.org/10.5066/F7MS3QZH) · [IRIS DMC BackProjection](https://doi.org/10.17611/dp/bp.1) · [Scientific and software references](../REFERENCES.md)

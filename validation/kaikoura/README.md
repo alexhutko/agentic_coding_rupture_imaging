@@ -47,3 +47,5 @@ The files contain time from origin, peak latitude and longitude, observed maximu
 ![Time histories for seven Kaikōura arrays](Kaikoura_early_late_pulses.png)
 
 Relative peak power is scaled separately for each array. The 64-station Antarctic group gives its largest peak at 67 s. The 21-station Antarctic group gives its largest peak at 18 s. Each records both pulses. [Vector figure](Kaikoura_early_late_pulses.pdf) · [Array measurements](Kaikoura_array_pulses.tsv) · [All seven arrays](../../reference_results/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)
+
+The original control and station corrections were supplied in the investigator’s Backprojection example. The shifts and acceptance decisions reported here are project remeasurements. [USGS Kaikōura](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i) · [VanDecar and Crosson (1990), multichannel relative arrival times](https://pubs.geoscienceworld.org/bssa/article-lookup/80/1/150) · [Network datasets for the published station tables](../network_citations.tsv)

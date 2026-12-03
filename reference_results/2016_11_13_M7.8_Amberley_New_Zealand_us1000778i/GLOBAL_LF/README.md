@@ -4,6 +4,8 @@ N stations = 12 from 35 candidates. Retained stations span 31.9°–87.5°. The 
 
 [All arrays for this earthquake](../README.md)
 
+The station table identifies the vertical channels used in these figures. The event credits list the recording networks and dataset identifiers. [Network credits](../Network_credits.md) · [Backprojection method and map sources](../../../guides/backprojection.md)
+
 ## Peak power at every source time
 
 [Signed Nth-root stack](Kaikoura_GLOBAL_LF_PeakAmps.txt) · [Linear stack](Kaikoura_GLOBAL_LF_linear_PeakAmps.txt)
@@ -36,7 +38,7 @@ Kaikōura, New Zealand. Figure 6. Linear (left) and signed Nth-root (right) beam
 
 ## EarthScope comparison
 
-[Station membership](Kaikoura_station_membership_GSN_GLOBAL_LF.tsv) · [EarthScope peak-amplitude file](https://data.earthscope.org/archive/seismology/products/back_projections/events/2016/es-dp-bp_eseid-5197722/2016.11.13.11.02.BP.N.2.0.05to0.25Hz.GSN.PeakAmps.txt)
+EarthScope supplied the archived comparison series. [IRIS DMC BackProjection dataset](https://doi.org/10.17611/dp/bp.1) · [Station membership](Kaikoura_station_membership_GSN_GLOBAL_LF.tsv) · [EarthScope peak-amplitude file](https://data.earthscope.org/archive/seismology/products/back_projections/events/2016/es-dp-bp_eseid-5197722/2016.11.13.11.02.BP.N.2.0.05to0.25Hz.GSN.PeakAmps.txt)
 
 ![Comparison with EarthScope station coverage, beam power and maximum locations](Kaikoura_EarthScope_comparison_GSN_GLOBAL_LF.png)
 

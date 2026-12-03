@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 from bp_plots import array_name, event_filename
 from bp_metrics import peak_filename
+from network_credits import write_credits
 
 
 def copy_figure(src, dst, ev, basename):
@@ -34,6 +35,23 @@ def caption(src, stem):
 def figure(src, dst, ev, key, label):
     stem = copy_figure(src, dst, ev, key)
     return f"![{label}]({stem}.png)\n\n{caption(src, stem)} [Vector figure]({stem}.pdf)"
+
+
+ARRAY_CREDITS = (
+    "The station table identifies the vertical channels used in these figures. "
+    "The event credits list the recording networks and dataset identifiers. "
+    "[Network credits](../Network_credits.md) · [Backprojection method and map sources](../../../guides/backprojection.md)"
+)
+
+
+def event_sources(event_name):
+    with (ROOT / "catalog/events.csv").open() as file:
+        event = next((row for row in csv.DictReader(file) if row["event_name"] == event_name), None)
+    sources = ("[Recording networks and data citations](Network_credits.md) · "
+               "[Backprojection methods and map sources](../../REFERENCES.md)")
+    if event:
+        sources += f" · [USGS earthquake record](https://earthquake.usgs.gov/earthquakes/eventpage/{event['id']})"
+    return sources
 
 
 def publish(src, target, archive, input_dir):
@@ -65,6 +83,7 @@ def publish(src, target, archive, input_dir):
     top = [
         f"# {ev['place']} · M{ev['mag']:.1f} · {ev['time'][:10]}",
         provenance,
+        event_sources(ev["id"]),
         f"The catalog origin is {ev['time'][11:23]} UTC at {ev['lat']:.3f}°, {ev['lon']:.3f}°, depth {ev['depth']:.1f} km. The trial-source spacing is {par['grid_step'] * 111.195:.1f} km with 1 s between images. The point-source tests below measure the spatial response of each array.",
         figure(src, dst, ev, "station_arrays", "Stations used by each array"),
         "## Regional arrays and the global stack",
@@ -84,6 +103,7 @@ def publish(src, target, archive, input_dir):
             f"# {ev['place']} · {area}",
             f"N stations = {r['n_used']} from {r['n_assigned']} candidates. Retained stations span {r['dist_range'][0]:.1f}°–{r['dist_range'][1]:.1f}°. The source time of the largest signed second-root beam is {power['t_max']:.0f} s after origin. {power['n_track']} one-second samples passed the peak and half-power footprint tests. The point-source response measures {majors} km. Its peak-power history spans {response['dur25']:.0f} s above 25% of maximum.",
             "[All arrays for this earthquake](../README.md)",
+            ARRAY_CREDITS,
         ]
         peak_sections = []
         for stack, label in (("root", "Signed Nth-root stack"), ("lin", "Linear stack")):
@@ -148,7 +168,7 @@ def publish(src, target, archive, input_dir):
                 page.extend(
                     [
                         "## EarthScope comparison",
-                        f"[Station membership]({membership}) · [EarthScope peak-amplitude file]({archive_url.rstrip('/')}/{comp['earthscope_peak_file']})",
+                        f"EarthScope supplied the archived comparison series. [IRIS DMC BackProjection dataset](https://doi.org/10.17611/dp/bp.1) · [Station membership]({membership}) · [EarthScope peak-amplitude file]({archive_url.rstrip('/')}/{comp['earthscope_peak_file']})",
                         figure(
                             src,
                             folder,
@@ -159,6 +179,7 @@ def publish(src, target, archive, input_dir):
                     ]
                 )
         (folder / "README.md").write_text("\n\n".join(page) + "\n")
+    write_credits(dst, ev["place"], ev["time"][:10], [r["name"] for r in arrays])
     if len(arrays) > 1:
         top.append(
             figure(

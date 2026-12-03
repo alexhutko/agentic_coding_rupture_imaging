@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Evaluate MUSIC on the published Palu and Tohoku arrays, using the catalog source grid.
 
-This reference driver uses local SAC records from Meng and Bao's MUSICBP tutorial.
+This reference driver uses local SAC records from the MUSICBP tutorial by Meng, Bao and Feng.
 Choose the earthquake and an output directory. The two windows are measured in
 seconds from the aligned hypocentral P. Each reported peak also has a source-time
 interval corrected for the mean differential P travel time to that location.
@@ -288,14 +288,34 @@ def figures(
     save(fig, out / (name + "_MUSIC_stations_and_P"), caption, 0.125)
 
 
+def figure_credits(stem):
+    """Identify the source of the plotted records and the status of the Palu reduction."""
+    if stem == "Palu_MUSIC_archived_alignment":
+        return ("Aligned records and conventional source positions from the MUSICBP Palu example.",
+                "Meng, Bao and Feng (software and archive). Bao et al. (2019), doi:10.1038/s41561-018-0297-z.")
+    if stem.startswith("Palu_"):
+        return ("First-P alignment under review. Both Palu source windows are withdrawn from interpretation.",
+                "P records from AU and S1, distributed in MUSICBP by Meng, Bao and Feng.")
+    return ("P records from the USArray Transportable Array and the United States National Seismic Network.",
+            "SAC files from MUSICBP by Meng, Bao and Feng. Meng et al. (2011), doi:10.1029/2011GL048118.")
+
+
 def save(fig, base, caption, y):
+    """Extend the figure below the caption so credits stay with the downloadable artwork."""
     import matplotlib.pyplot as plt
+    from matplotlib.transforms import Bbox
     from textwrap import fill
 
     fig.text(0.055, y, fill(caption, 108), ha="left", va="top", fontsize=7.4)
-    fig.savefig(base.with_suffix(".png"), dpi=260)
-    fig.savefig(base.with_suffix(".pdf"))
-    base.with_suffix(".txt").write_text(fill(caption, 88) + "\n")
+    width, height = fig.get_size_inches()
+    credits = figure_credits(base.name)
+    footer_inches = 0.35
+    for line, depth in zip(credits, (0.07, 0.21)):
+        fig.text(0.055, -depth / height, line, va="top", fontsize=7.1)
+    page = Bbox.from_bounds(0, -footer_inches, width, height + footer_inches)
+    fig.savefig(base.with_suffix(".png"), dpi=260, bbox_inches=page)
+    fig.savefig(base.with_suffix(".pdf"), bbox_inches=page)
+    base.with_suffix(".txt").write_text(fill(caption, 88) + "\n\n" + "\n".join(credits) + "\n")
     plt.close(fig)
 
 

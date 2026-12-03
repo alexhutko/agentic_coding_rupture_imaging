@@ -58,3 +58,5 @@ python codes/prepare_response_comparison.py WORK REPORT
 python codes/check_instrument_response.py WORK REPORT
 python codes/plot_instrument_response.py WORK REPORT
 ```
+
+The USGS origins locate the trial sources. ObsPy applies the recorded instrument responses before stacking. The table gives our paired calculations. [Wenchuan](https://earthquake.usgs.gov/earthquakes/eventpage/usp000g650) · [Maule](https://earthquake.usgs.gov/earthquakes/eventpage/official20100227063411530_30) · [ObsPy](https://doi.org/10.1785/gssrl.81.3.530) The Maule station selections used the IRIS/IDA and IRIS/USGS Global Seismograph Network deployments. [II dataset](https://doi.org/10.7914/SN/II) · [IU dataset](https://doi.org/10.7914/SN/IU) · [Network datasets for the published station tables](../network_citations.tsv)

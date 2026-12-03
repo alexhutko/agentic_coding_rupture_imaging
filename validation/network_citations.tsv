@@ -1,0 +1,265 @@
+published_station_table	event_or_geometry	date_utc	network	distinct_stations_in_table_selection	registered_network_name	dataset_doi	fdsn_record
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	4F	1	Askja 2007	10.7914/SN/4F_2007	https://www.fdsn.org/networks/detail/4F_2007/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	6E	1	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	7E	4	PASSEQ	10.14470/2R383989	https://www.fdsn.org/networks/detail/7E_2006/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	9C	1	"IPY Project ""Continental Margin"""	10.14470/4P044426	https://www.fdsn.org/networks/detail/9C_2007/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	9H	2	Integrated observations from NEAR shore sourcES of Tsunamis: towards an early warning system	10.14470/4U972300	https://www.fdsn.org/networks/detail/9H_2007/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	CH	1	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	CZ	1	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	DK	2	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	EI	1	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	ES	6	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	FR	2	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	GB	3	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	GE	7	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	GR	1	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	HA	1	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	HE	4	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	IB	3	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	II	4	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	IU	1	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	IV	5	Italian National Seismic Network	10.13127/sd/x0fxnh7qfy	https://www.fdsn.org/networks/detail/IV/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	KZ	2	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	NL	1	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	NO	1	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	NS	2	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	OE	1	Austrian Seismic Network	10.7914/SN/OE	https://www.fdsn.org/networks/detail/OE/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	RO	3	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	SL	1	Seismic Network of the Republic of Slovenia	10.7914/SN/SL	https://www.fdsn.org/networks/detail/SL/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	UK	1	UK Schools Seismic Network		https://www.fdsn.org/networks/detail/UK/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	XK	2	POLENET/LAPNET	10.15778/RESIF.XK2007	https://www.fdsn.org/networks/detail/XK_2007/
+instrument-response/Wenchuan_stations.tsv	Wenchuan	2008-05-12	XY	3	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XY2007	https://www.fdsn.org/networks/detail/XY_2007/
+instrument-response/Maule_stations.tsv	Maule	2010-02-27	II	3	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+instrument-response/Maule_stations.tsv	Maule	2010-02-27	IU	11	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	EI	7	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	ES	93	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	FR	8	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	GB	27	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	IM	18	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	IU	2	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	LX	3	University of Lisbon Seismic Network	10.7914/SN/LX	https://www.fdsn.org/networks/detail/LX/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	PM	5	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	RD	1	CEA/DASE Seismic Network	10.15778/RESIF.RD	https://www.fdsn.org/networks/detail/RD/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	SS	1	SINGLE STATION	10.7914/SN/SS	https://www.fdsn.org/networks/detail/SS/
+station-spacing/Elbistan-stations.tsv	Elbistan	2023-02-06	WM	4	Western Mediterranean Seismic Network	10.14470/JZ581150	https://www.fdsn.org/networks/detail/WM/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	7A	8	Mid-Atlantic Geophysical Integrative Collaboration	10.7914/SN/7A_2013	https://www.fdsn.org/networks/detail/7A_2013/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	AE	6	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	AG	1	Arkansas Seismic Network	10.7914/2eyr-kd92	https://www.fdsn.org/networks/detail/AG/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	AZ	17	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	BC	7	Red Sísmica del Noroeste de México	10.7914/SN/BC	https://www.fdsn.org/networks/detail/BC/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	BK	35	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	C8	3	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	CC	10	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	CI	70	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	CN	10	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	EP	1	UTEP Seismic Network		https://www.fdsn.org/networks/detail/EP/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	GS	11	US Geological Survey Networks	10.7914/SN/GS	https://www.fdsn.org/networks/detail/GS/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	IU	7	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	IW	14	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	LB	3	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	LD	26	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	MB	1	Montana Regional Seismic Network	10.7914/SN/MB	https://www.fdsn.org/networks/detail/MB/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	MX	2	Mexican National Seismic Network	10.21766/SSNMX/SN/MX	https://www.fdsn.org/networks/detail/MX/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	N4	32	Central and Eastern US Network	10.7914/SN/N4	https://www.fdsn.org/networks/detail/N4/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	NE	12	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	NM	5	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	NN	23	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	NX	23	Nanometrics Research Network	10.7914/SN/NX	https://www.fdsn.org/networks/detail/NX/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	OK	7	Oklahoma Seismic Network	10.7914/SN/OK	https://www.fdsn.org/networks/detail/OK/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	PB	9	Plate Boundary Observatory Borehole Seismic Network		https://www.fdsn.org/networks/detail/PB/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	PE	1	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	PY	13	Piñon Flats Observatory Array	10.7914/SN/PY	https://www.fdsn.org/networks/detail/PY/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	RV	2	Regional Alberta Observatory for Earthquake Studies Network	10.7914/SN/RV	https://www.fdsn.org/networks/detail/RV/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	SC	1	New Mexico Tech Seismic Network	10.7914/0abk-1345	https://www.fdsn.org/networks/detail/SC/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	SN	1	Southern Great Basin Network	10.7914/SN/SN	https://www.fdsn.org/networks/detail/SN/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	TA	59	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	TO	36	Tectonic Observatory - MASE, VEOX , PeruSE, CCSE	10.7909/C3RN35SP	https://www.fdsn.org/networks/detail/TO/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	UO	3	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	US	36	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	UU	29	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	UW	17	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	WU	19	The Southern Ontario Seismic Network		https://www.fdsn.org/networks/detail/WU/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	WY	11	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	X6	16	Homestake Gold Mine Three-dimensional, Broadband Array	10.7914/SN/X6_2014	https://www.fdsn.org/networks/detail/X6_2014/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	XD	28	Collaborative Research: Illuminating the architecture of the greater Mount St. Helens magmatic systems from slab to surface	10.7914/SN/XD_2014	https://www.fdsn.org/networks/detail/XD_2014/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	XP	3	Seismic Experiment for Imaging Structure beneath Connecticut	10.7914/SN/XP_2015	https://www.fdsn.org/networks/detail/XP_2015/
+station-spacing/Illapel-stations.tsv	Illapel	2015-09-16	YN	13	San Jacinto Fault Zone Experiment	10.7914/SN/YN_2010	https://www.fdsn.org/networks/detail/YN_2010/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	1N	1	French Landslide Observatory – OMIV (Temporary data)	10.15778/RESIF.1N2015	https://www.fdsn.org/networks/detail/1N_2015/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	1P	18	DB MISS	10.7914/SN/1P_2022	https://www.fdsn.org/networks/detail/1P_2022/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	2D	1	Eifel Seismic Monitoring	10.14470/7Q967108	https://www.fdsn.org/networks/detail/2D_2021/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	4P	9	AdriaArray Temporary Network: Italy - north, south	10.13127/sd/ytma1d_9q9	https://www.fdsn.org/networks/detail/4P_2022/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	8D	1	Swiss Seismological Service Aftershock Deployments	10.12686/sed/networks/8d	https://www.fdsn.org/networks/detail/8D_1980/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	8R	5	Bedretto Underground  Laboratory for Geosciences and Geoenergies (BULGG) Seismic Network, Switzerland	10.12686/SED/NETWORKS/8R	https://www.fdsn.org/networks/detail/8R_2018/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	BE	26	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	BW	20	BayernNetz	10.7914/SN/BW	https://www.fdsn.org/networks/detail/BW/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	C4	2	CERN Seismic Network	10.12686/sed/networks/c4	https://www.fdsn.org/networks/detail/C4/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	CA	14	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	CH	69	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	DK	2	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	DL	1	DLR/ESA LUNA Facility Seismic Network	10.7914/6bw0-a779	https://www.fdsn.org/networks/detail/DL/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	E3	6	Einstein Telescope Sardinia Geophysical Network (ET Sardinia)		https://www.fdsn.org/networks/detail/E3/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	EB	1	Ebre Observatory Regional Seismic Network	10.7914/SN/EB	https://www.fdsn.org/networks/detail/EB/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	EI	5	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	ES	63	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	FO	3	French Associated Seismological Network	10.15778/resif.fo	https://www.fdsn.org/networks/detail/FO/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	FR	148	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	G2	3	GEOBEST Switzerland	10.12686/SED/NETWORKS/G2	https://www.fdsn.org/networks/detail/G2/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	GB	24	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	GE	5	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	GR	25	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	GU	21	Regional Seismic Network of North Western Italy	10.7914/SN/GU	https://www.fdsn.org/networks/detail/GU/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	II	3	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	IM	21	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	IU	2	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	IV	86	Italian National Seismic Network	10.13127/sd/x0fxnh7qfy	https://www.fdsn.org/networks/detail/IV/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	LU	11	Luxembourg National Seismic Network	10.7914/haet-1d18	https://www.fdsn.org/networks/detail/LU/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	LX	2	University of Lisbon Seismic Network	10.7914/SN/LX	https://www.fdsn.org/networks/detail/LX/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	MN	3	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	MT	5	French Landslide Observatory / OMIV: Permanent seismological records on unstable slopes	10.15778/RESIF.MT	https://www.fdsn.org/networks/detail/MT/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	NL	65	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	NS	10	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	OE	7	Austrian Seismic Network	10.7914/SN/OE	https://www.fdsn.org/networks/detail/OE/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	OX	6	North-East Italy Seismic Network	10.7914/SN/OX	https://www.fdsn.org/networks/detail/OX/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	PM	4	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	RD	12	CEA/DASE Seismic Network	10.15778/RESIF.RD	https://www.fdsn.org/networks/detail/RD/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	SI	4	Province Südtirol		https://www.fdsn.org/networks/detail/SI/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	ST	2	Trentino Seismic Network	10.7914/SN/ST	https://www.fdsn.org/networks/detail/ST/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	TH	17	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	WM	5	Western Mediterranean Seismic Network	10.14470/JZ581150	https://www.fdsn.org/networks/detail/WM/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	XF	60	MACIV profiles (Multiscale seismic imaging of Massif Central)	10.15778/RESIF.XF2024	https://www.fdsn.org/networks/detail/XF_2024/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	XP	33	AdriaArray Temporary Network: France - MACIV backbone (Multiscale seismic imaging of Massif Central)	10.15778/RESIF.XP2023	https://www.fdsn.org/networks/detail/XP_2023/
+station-spacing/Mandalay-stations.tsv	Mandalay	2025-03-28	ZO	1	Dynamic Planet (PD) multiparametric Northern Italy seismic network	10.13127/sd/yhcfomcbo_	https://www.fdsn.org/networks/detail/ZO_2021/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	AK	21	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	AT	7	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	AV	4	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	CN	8	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	IU	5	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	US	1	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	X5	6	Hudson Bay Lithospheric Experiment		https://www.fdsn.org/networks/detail/X5_2007/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	XZ	16	Collaborative Research: St. Elias Erosion/Tectonics Project	10.7914/SN/XZ_2005	https://www.fdsn.org/networks/detail/XZ_2005/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	Y5	3	Canadian Rockies and Alberta Network		https://www.fdsn.org/networks/detail/Y5_2006/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	YC	1	Partnership in Research and Education in Volcanology	10.7914/SN/YC_2006	https://www.fdsn.org/networks/detail/YC_2006/
+beam-interval/Wenchuan_AK_stations.tsv	Wenchuan	2008-05-12	YV	25	Multidisciplinary Observations Of Subduction	10.7914/SN/YV_2006	https://www.fdsn.org/networks/detail/YV_2006/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	4F	1	Askja 2007	10.7914/SN/4F_2007	https://www.fdsn.org/networks/detail/4F_2007/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	6E	5	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	7E	40	PASSEQ	10.14470/2R383989	https://www.fdsn.org/networks/detail/7E_2006/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	9C	1	"IPY Project ""Continental Margin"""	10.14470/4P044426	https://www.fdsn.org/networks/detail/9C_2007/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	9H	15	Integrated observations from NEAR shore sourcES of Tsunamis: towards an early warning system	10.14470/4U972300	https://www.fdsn.org/networks/detail/9H_2007/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	BE	1	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	CA	8	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	CH	14	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	CZ	5	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	DK	3	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	EE	2	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	EI	2	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	ES	22	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	FN	3	Northern Finland Seismological Network	10.14470/SA879454	https://www.fdsn.org/networks/detail/FN/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	FR	7	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	GB	8	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	GE	24	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	GR	15	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	HA	2	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	HE	11	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	HL	3	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	HP	3	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	HT	6	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	HU	4	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	IB	27	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	II	6	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	IU	2	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	IV	48	Italian National Seismic Network	10.13127/sd/x0fxnh7qfy	https://www.fdsn.org/networks/detail/IV/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	KZ	4	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	MN	9	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	MT	1	French Landslide Observatory / OMIV: Permanent seismological records on unstable slopes	10.15778/RESIF.MT	https://www.fdsn.org/networks/detail/MT/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	NL	4	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	NO	3	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	NS	5	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	OE	10	Austrian Seismic Network	10.7914/SN/OE	https://www.fdsn.org/networks/detail/OE/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	PM	2	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	RO	8	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	SK	2	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	SL	2	Seismic Network of the Republic of Slovenia	10.7914/SN/SL	https://www.fdsn.org/networks/detail/SL/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	SX	2	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	UK	1	UK Schools Seismic Network		https://www.fdsn.org/networks/detail/UK/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	WM	1	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=WM
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	XK	21	POLENET/LAPNET	10.15778/RESIF.XK2007	https://www.fdsn.org/networks/detail/XK_2007/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	XS	6	Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea	10.7914/SN/XS_2006	https://www.fdsn.org/networks/detail/XS_2006/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	XW	6	Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XW2007	https://www.fdsn.org/networks/detail/XW_2007/
+beam-interval/Wenchuan_EU_stations.tsv	Wenchuan	2008-05-12	XY	24	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XY2007	https://www.fdsn.org/networks/detail/XY_2007/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	2A	1	COGEAR Temporary Deployments, Valais, Switzerland	10.12686/sed/networks/2a	https://www.fdsn.org/networks/detail/2A_2007/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	4F	1	Askja 2007	10.7914/SN/4F_2007	https://www.fdsn.org/networks/detail/4F_2007/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	7E	9	PASSEQ	10.14470/2R383989	https://www.fdsn.org/networks/detail/7E_2006/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	9H	16	Integrated observations from NEAR shore sourcES of Tsunamis: towards an early warning system	10.14470/4U972300	https://www.fdsn.org/networks/detail/9H_2007/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	BE	2	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	CH	13	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	CZ	3	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	EI	2	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	FR	6	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	GB	8	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	GE	19	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	GR	5	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	GU	1	Regional Seismic Network of North Western Italy	10.7914/SN/GU	https://www.fdsn.org/networks/detail/GU/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	HE	14	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	HL	4	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	HT	2	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	HU	1	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	II	9	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	IU	4	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	IV	43	Italian National Seismic Network	10.13127/sd/x0fxnh7qfy	https://www.fdsn.org/networks/detail/IV/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	KZ	1	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	MN	11	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	NL	2	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	NS	1	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	PM	3	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	RO	1	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	SK	2	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	SX	1	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	XK	2	POLENET/LAPNET	10.15778/RESIF.XK2007	https://www.fdsn.org/networks/detail/XK_2007/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	XS	1	Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea	10.7914/SN/XS_2006	https://www.fdsn.org/networks/detail/XS_2006/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	XW	7	Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XW2007	https://www.fdsn.org/networks/detail/XW_2007/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	XY	16	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XY2007	https://www.fdsn.org/networks/detail/XY_2007/
+station-density/Wenchuan_station_subsets.tsv	Wenchuan	2008-05-12	Y1	1	SCANLIPS2		https://www.fdsn.org/networks/detail/Y1_2007/
+station-density/Japan_station_geometry.tsv	Japan station geometry	2025-06-01	G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+station-density/Japan_station_geometry.tsv	Japan station geometry	2025-06-01	II	1	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+station-density/Japan_station_geometry.tsv	Japan station geometry	2025-06-01	IU	1	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+station-density/Japan_station_geometry.tsv	Japan station geometry	2025-06-01	JP	20	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+station-density/Japan_station_geometry.tsv	Japan station geometry	2025-06-01	PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	C	1	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	C1	4	Red Sismologica Nacional	10.7914/SN/C1	https://www.fdsn.org/networks/detail/C1/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	GT	2	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	IU	4	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	XH	8	Collaborative Research: Collaborative Research: Dynamic Response of the Ross Ice Shelf to Ocean Waves and Structure and Dynamics of the Ross Sea from a Passive Seismic Deployment on the Ross Ice Shelf	10.7914/SN/XH_2014	https://www.fdsn.org/networks/detail/XH_2014/
+kaikoura/first-pass-stations.tsv	Kaikōura	2016-11-13	YT	27	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
+sampling/station-pair-lags.tsv	Kaikōura	2016-11-13	CB	2	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+sampling/station-pair-lags.tsv	Kaikōura	2016-11-13	TM	3	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+sampling/station-pair-lags.tsv	Kaikōura	2016-11-13	YS	3	Transitions in the Banda Arc-Australia continental collision	10.7914/SN/YS_2014	https://www.fdsn.org/networks/detail/YS_2014/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	BK	5	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	CC	1	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	CI	4	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	CU	2	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	GS	1	US Geological Survey Networks	10.7914/SN/GS	https://www.fdsn.org/networks/detail/GS/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	IU	8	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	IW	3	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	MX	6	Mexican National Seismic Network	10.21766/SSNMX/SN/MX	https://www.fdsn.org/networks/detail/MX/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	NM	1	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	TX	2	Texas Seismological Network	10.7914/SN/TX	https://www.fdsn.org/networks/detail/TX/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	US	14	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+earthscope-stations/Rat_Islands_EarthScope_NA_stations.tsv	Rat Islands	2026-11-30	UU	1	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/

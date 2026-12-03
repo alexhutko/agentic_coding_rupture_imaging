@@ -25,7 +25,7 @@ class ReportTests(unittest.TestCase):
         index = (repo / "README.md").read_text().split("## Project documents", 1)[1]
         pairs = re.findall(r"\[Markdown\]\(([^)]+)\) \| \[PDF\]\(([^)]+)\)", index)
         expected = {"README", "STATUS", "STATUS_detailed", "README_prompt", "USAGE_CAP", "metaprompt",
-                    "AGENTS", "Current_sticking_points", "DECISIONS", "Project_iteration", "TILLICUM"}
+                    "AGENTS", "REFERENCES", "Current_sticking_points", "DECISIONS", "Project_iteration", "TILLICUM"}
         self.assertEqual({Path(md).stem for md, _ in pairs}, expected)
         for md, pdf in pairs:
             self.assertTrue((repo / md).is_file(), md)

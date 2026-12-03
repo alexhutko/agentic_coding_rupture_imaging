@@ -2,6 +2,8 @@
 
 This development comparison used the 719 channel files and responses available at 2026-12-02 09:05:13 UTC. The wider federated search is continuing.
 
+[Recording networks and data citations](Network_credits.md) · [Backprojection methods and map sources](../../REFERENCES.md) · [USGS earthquake record](https://earthquake.usgs.gov/earthquakes/eventpage/usp000g650)
+
 The catalog origin is 06:28:01.570 UTC at 31.002°, 103.322°, depth 19.0 km. The trial-source spacing is 2.0 km with 1 s between images. The point-source tests below measure the spatial response of each array.
 
 ![Stations used by each array](Wenchuan_station_arrays.png)

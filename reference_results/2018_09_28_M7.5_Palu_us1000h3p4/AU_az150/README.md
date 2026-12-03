@@ -4,6 +4,8 @@ N stations = 27 from 85 candidates. Retained stations span 37.2°–65.5°. The 
 
 [All arrays for this earthquake](../README.md)
 
+The station table identifies the vertical channels used in these figures. The event credits list the recording networks and dataset identifiers. [Network credits](../Network_credits.md) · [Backprojection method and map sources](../../../guides/backprojection.md)
+
 ## Peak power at every source time
 
 [Signed Nth-root stack](Palu_AU_az150_PeakAmps.txt) · [Linear stack](Palu_AU_az150_linear_PeakAmps.txt)
@@ -36,7 +38,7 @@ Palu, Indonesia. Figure 6. Linear (left) and signed Nth-root (right) beam power 
 
 ## EarthScope comparison
 
-[Station membership](Palu_station_membership_AU_AU_az150.tsv) · [EarthScope peak-amplitude file](https://data.earthscope.org/archive/seismology/products/back_projections/events/2018/es-dp-bp_eseid-10953070/2018.09.28.10.02.BP.N.2.0.25to1.0Hz.AU.PeakAmps.txt)
+EarthScope supplied the archived comparison series. [IRIS DMC BackProjection dataset](https://doi.org/10.17611/dp/bp.1) · [Station membership](Palu_station_membership_AU_AU_az150.tsv) · [EarthScope peak-amplitude file](https://data.earthscope.org/archive/seismology/products/back_projections/events/2018/es-dp-bp_eseid-10953070/2018.09.28.10.02.BP.N.2.0.25to1.0Hz.AU.PeakAmps.txt)
 
 ![Comparison with EarthScope station coverage, beam power and maximum locations](Palu_EarthScope_comparison_AU_AU_az150.png)
 

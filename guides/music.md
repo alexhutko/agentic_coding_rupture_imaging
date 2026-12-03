@@ -1,6 +1,8 @@
 # MUSIC imaging of teleseismic P waves
 
-MUSIC (multiple signal classification) locates coherent P-wave radiation by comparing station-to-station phase differences with predicted P travel times. The quantity mapped is a pseudospectrum. Its maximum locates the trial source whose predicted phases best fit the signal subspace. Amplitudes depend on the bandwidth, station set and assumed number of independent signals. The two reference earthquakes have public station lists, seismograms, source maps and numerical peak tables. [Palu and Tohoku results](../validation/music-reference/README.md) · [Meng, Inbal & Ampuero (2011)](https://doi.org/10.1029/2011GL048118)
+MUSIC (multiple signal classification) locates coherent P-wave radiation by comparing station-to-station phase differences with predicted P travel times. The quantity mapped is a pseudospectrum. Its maximum locates the trial source whose predicted phases best fit the signal subspace. Amplitudes depend on the bandwidth, station set and assumed number of independent signals. The two reference earthquakes have public station lists, seismograms, source maps and numerical peak tables. [Schmidt (1986), MUSIC estimator](https://doi.org/10.1109/TAP.1986.1143830) · [Palu and Tohoku results](../validation/music-reference/README.md) · [Meng, Inbal & Ampuero (2011)](https://doi.org/10.1029/2011GL048118)
+
+The SAC records and saved Palu alignment come from the MUSICBP release by Lingsen Meng, Han Bao and Tian Feng. Their archive provides a conventional beam for the comparison. [Authors’ release](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Bao et al. (2019), Palu rupture](https://doi.org/10.1038/s41561-018-0297-z) · [Recording networks](../validation/music-reference/README.md)
 
 ## From seismograms to a source map
 
@@ -13,7 +15,7 @@ The independent reductions use Australian P records for Palu and North American 
 
 ## Interpreting the results
 
-A compact lobe at Tohoku near the hypocenter in the first ten seconds gives the same location with both estimators. At 60–70 s the maxima differ by 51 km. Agreement at onset alone establishes little about later rupture. A late Palu window produces an elongated lobe and a source far southeast of the archived result. The two estimators can agree closely with one another while both select a displaced lobe. Inspect the array aperture, alternate bands, source-time correction and an independent array before deriving a rupture speed. [Maps, measured offsets and station sets](../validation/music-reference/README.md) · [Bao et al. (2019)](https://doi.org/10.1038/s41561-018-0297-z)
+A compact lobe at Tohoku near the hypocenter in the first ten seconds gives the same location with both estimators. At 60–70 s the maxima differ by 51 km. Agreement at onset alone establishes little about later rupture. The independent 26-station Palu maps have been withdrawn from rupture interpretation. The investigator identified two apparent arrival groups separated by about 5–6 s in the shifted record section. Both windows depend on these station corrections. The two estimators can agree closely with one another while both select a displaced lobe. Inspect the array aperture, alternate bands, source-time correction and an independent array before deriving a rupture speed. [Maps, measured offsets and station sets](../validation/music-reference/README.md) · [Bao et al. (2019)](https://doi.org/10.1038/s41561-018-0297-z)
 
 ## Running the reference cases
 

@@ -59,3 +59,5 @@ python codes/time_hann_tapers.py INPUTS WORK --workers 4
 python codes/compare_hann_tapers.py INPUTS WORK REPORT EVENT --workers 4
 python codes/plot_hann_tapers.py INPUTS WORK REPORT --workers 2
 ```
+
+The timing and displacement measurements use Wenchuan P records and the signed Nth-root beam. The percentages and velocity comparisons are measured in this experiment. [Wenchuan origin](https://earthquake.usgs.gov/earthquakes/eventpage/usp000g650) · [Muirhead and Datt (1976), Nth-root array processing](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x) · [Network datasets for the published station tables](../network_citations.tsv)

@@ -1,0 +1,96 @@
+fdsn_code	start_date	end_date	doi	name
+1D	2016-01-01	2018-12-31	10.7914/SN/1D_2016	UKANET: UK Antarctic Network
+2A	2007-01-01	2014-12-31	10.12686/sed/networks/2a	COGEAR Temporary Deployments, Valais, Switzerland
+2P	2017-01-01	2019-12-31	10.7914/SN/2P_2017	Broadband East Coast Network
+3C	2017-01-01	2018-12-31	10.7914/SN/3C_2017	NZ3D FWI
+4F	2007-01-01	2011-12-31	10.7914/SN/4F_2007	Askja 2007
+4O	2018-01-01	2020-12-31	10.14470/9B7563261622	Longmen P
+4S	2018-01-01	2018-12-31	10.7914/SN/4S_2018	STAK
+7E	2006-01-01	2008-12-31	10.14470/2R383989	PASSEQ
+7G	2016-01-01	2018-12-31	10.14470/2T7561654577	Jailolo network, West Halmahera - Indonesia
+9H	2007-01-01	2011-12-31	10.14470/4U972300	Integrated observations from NEAR shore sourcES of Tsunamis: towards an early warning system
+AF	2004-01-01		10.7914/SN/AF	AfricaArray
+AI	1992-01-01		10.7914/SN/AI	Antarctic Seismographic Argentinean Italian Network - ASAIN
+AK	1987-01-01		10.7914/SN/AK	Alaska Geophysical Network
+AT	1967-01-01		10.7914/SN/AT	National Tsunami Warning Center Alaska Seismic Network
+AU	1994-01-01		10.26186/144675	Australian National Seismograph Network
+AV	1988-01-01		10.7914/SN/AV	Alaska Volcano Observatory
+AW	2006-01-01		10.14470/NJ617293	AWI Network Antarctica
+BE	1985-01-01		10.7914/SN/BE	Belgian Seismic Network
+C	1991-01-01			Chilean National Seismic Network
+C1	2012-01-01		10.7914/SN/C1	Red Sismologica Nacional
+CB	2000-01-01		10.7914/SN/CB	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA
+CH	1986-01-01		10.12686/sed/networks/ch	Switzerland Seismological Network
+CK	2009-01-01			CAREMON Central Asian Cross-border network
+CN	1975-01-01		10.7914/SN/CN	Canadian National Seismograph Network
+CZ	1973-01-01		10.7914/SN/CZ	Czech Regional Seismic Network
+DY	1980-01-01	2599-12-31	10.13127/sd/n2im7z-ttv	Polar Seismic Italian Network
+EI	1993-01-01		10.7914/SN/EI	Irish National Seismic Network
+ER	1981-01-01		10.7914/bm06-aw19	Mount Erebus Volcano Observatory Seismic Network
+FR	1962-01-01		10.15778/RESIF.FR	RESIF and other broad-band and accelerometric permanent networks in metropolitan France
+G	1982-01-01		10.18715/GEOSCOPE.G	GEOSCOPE - French Global Network of Seismological Broadband Stations
+GB	1970-01-01		10.7914/av8j-nc83	Great Britain Seismograph Network
+GE	1991-01-01		10.14470/TR560404	GEOFON
+GR	1976-01-01		10.25928/mbx6-hr74	German Regional Seismic Network
+GT	1993-01-01		10.7914/SN/GT	Global Telemetered Seismograph Network (USAF/USGS)
+GU	1967-01-01		10.7914/SN/GU	Regional Seismic Network of North Western Italy
+HE	1980-01-01		10.14470/UR044600	Finnish National Seismic Network
+HK	2009-01-01			Hong Kong Seismograph Network
+HL	1975-01-01		10.7914/SN/HL	Hellenic Unified Seismological Network
+HT	1981-01-01		10.7914/SN/HT	Hellenic Unified Seismological Network
+HU	1992-01-01		10.14470/UH028726	Hungarian National Seismological Network
+HV	1956-01-01		10.7914/SN/HV	Hawaiian Volcano Observatory Network
+IC	1992-01-01		10.7914/SN/IC	New China Digital Seismograph Network
+II	1986-01-01		10.7914/SN/II	Global Seismograph Network - II
+IU	1988-01-01		10.7914/SN/IU	Global Seismograph Network (GSN - IRIS/USGS)
+IV	1988-01-01		10.13127/sd/x0fxnh7qfy	Italian National Seismic Network
+JP	1994-01-01			Japan Meteorological Agency Seismic Network
+KC	2008-01-01		10.7914/SN/KC	Central Asian Seismic Network of CAIAG
+KG	1997-01-01			Korean Seismic Network - KIGAM
+KR	2007-01-01		10.7914/SN/KR	Kyrgyz Digital Network
+KZ	1994-01-01		10.7914/SN/KZ	Kazakhstan Network
+MI	2000-01-01		10.7914/SN/MI	USGS Northern Mariana Islands Network
+MM	2016-01-01		10.7914/SN/MM	Myanmar National Seismic Network
+MN	1988-01-01		10.13127/sd/fbbbtdtd6q	Mediterranean Very Broadband Seismographic Network
+MP	2014-01-01		10.7914/SN/MP	Iraqi Seismic Observatory
+MY	2003-01-01			Malaysian National Seismic Network
+NL	1993-01-01		10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	Netherlands Seismic and Acoustic Network
+NS	1982-01-01		10.7914/SN/NS	University of Bergen Seismic Network
+NZ	1916-01-01		10.21420/G19Y-9D40	New Zealand National Seismograph Network
+PM	2006-01-01		10.7914/SN/PM	Portuguese National Seismic Network
+PS	1989-01-01			Pacific21
+PT	1965-01-01		10.7914/SN/PT	Pacific Tsunami Warning Seismic System
+RM	2008-01-01		10.7914/SN/RM	Regional Integrated Multi-Hazard Early Warning System
+RO	1994-01-01		10.7914/SN/RO	Romanian Seismic Network
+S1	2011-01-01		10.7914/SN/S1	Australian Seismometers in Schools
+SK	2002-01-01		10.14470/FX099882	Slovak National Seismic Network
+SX	2001-01-01		10.7914/SN/SX	SXNET Saxon Seismic Network
+TJ	2009-01-01		10.7914/SN/TJ	Tajikistan National Seismic Network
+TM	2008-01-01		10.1186/s40562-023-00278-7	Thai Seismic Monitoring Network
+TU	1990-01-01		10.7914/SN/TU	Turkish National Seismic Network
+TW	1996-03-15		10.7914/SN/TW	Broadband Array in Taiwan for Seismology
+US	1990-01-01		10.7914/SN/US	United States National Seismic Network
+WA	1958-01-01			West Central Argentina Network
+X5	2007-01-01	2011-12-31		Hudson Bay Lithospheric Experiment
+XA	2017-01-01	2023-12-31	10.7914/SN/XA_2017	The Caucasus Seismic Network: The Uplift and Structure of the Greater and Lesser Caucasus
+XH	2014-01-01	2017-12-31	10.7914/SN/XH_2014	Collaborative Research: Collaborative Research: Dynamic Response of the Ross Ice Shelf to Ocean Waves and Structure and Dynamics of the Ross Sea from a Passive Seismic Deployment on the Ross Ice Shelf
+XK	2007-01-01	2009-12-31	10.15778/RESIF.XK2007	POLENET/LAPNET
+XN	2015-01-01	2021-12-31	10.14470/KA7560056170	Gorkha Earthquake 2015
+XO	2018-01-01	2019-12-31	10.7914/SN/XO_2018	AACSE: Alaska Amphibious Community seismic Experiment
+XR	2018-01-01	2022-12-31	10.7914/SN/XR_2018	Tripartite-BIMA (Bangladesh-India-Myanmar Array)
+XS	2006-01-01	2009-12-31	10.7914/SN/XS_2006	Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea
+XW	2007-01-01	2008-12-31	10.15778/RESIF.XW2007	Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain
+XY	2007-01-01	2009-12-31	10.15778/RESIF.XY2007	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain
+Y1	2007-01-01	2009-12-31		SCANLIPS2
+Y5	2006-01-01	2018-12-31		Canadian Rockies and Alberta Network
+YA	2017-01-01	2019-12-31	10.7914/SN/YA_2017	Back-arc rifting in New Zealand
+YC	2006-01-01	2010-12-31	10.7914/SN/YC_2006	Partnership in Research and Education in Volcanology
+YS	2014-01-01	2018-12-31	10.7914/SN/YS_2014	Transitions in the Banda Arc-Australia continental collision
+YT	2007-01-01	2028-12-31	10.7914/SN/YT_2007	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets
+ZB	2007-01-01	2009-12-31	10.7914/h3xt-a129	Sumatra Segmentation and Aftershocks Deployment
+ZC	2006-01-01	2008-12-31	10.7914/SN/ZC_2006	Anatahan and submarine Mariana volcanos
+ZE	2007-01-01	2009-12-31	10.7914/SN/ZE_2007	AFAR07
+ZF	2007-01-01	2009-12-31		Afar Consortium Network
+ZO	2008-01-01	2009-12-31	10.15778/RESIF.ZO2008	ARC-Vanuatu Seismic Experiment (Volcanoes)
+ZP	2007-01-01	2009-12-31	10.7914/SN/ZP_2007	Africa Array- Uganda/Tanzania
+ZR	2015-01-01	2018-12-31	10.7914/SN/ZR_2015	Laguna del Maule seismic imaging

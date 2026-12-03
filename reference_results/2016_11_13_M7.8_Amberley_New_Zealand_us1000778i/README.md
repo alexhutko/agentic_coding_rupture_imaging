@@ -2,6 +2,8 @@
 
 The all-network federated search identified 608 stations. A continuous vertical P record and response were available at 431 stations. Stations still affected by provider errors numbered 45.
 
+[Recording networks and data citations](Network_credits.md) · [Backprojection methods and map sources](../../REFERENCES.md) · [USGS earthquake record](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i)
+
 The catalog origin is 11:02:56.340 UTC at -42.737°, 173.054°, depth 15.1 km. The trial-source spacing is 2.0 km with 1 s between images. The point-source tests below measure the spatial response of each array.
 
 ![Stations used by each array](Kaikoura_station_arrays.png)

@@ -7,18 +7,18 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 05:10:00 UTC
-AI dollars, estimated  $245.35 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:30:00 UTC
+AI dollars, estimated  $255.17 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.98 h
+Local CPU              113.5029 core-h | now 10.9 busy | peak 48.9 | cap 50
+CPU allocation         28 reserved | 40.3 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.02 GB | cap 500 GB
-AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           305.03 GB | cap 500 GB
+AI estimate through    2026-12-03 05:29:51 UTC | unpriced or missing 0
+Active worker groups   7 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection catalog execution and MUSIC reference development
+Phase                  Backprojection catalog and MUSIC first-arrival review
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 346/390 catalog-only imaged
@@ -27,20 +27,22 @@ Backprojection         11/11 reference images complete | 346/390 catalog-only im
 0.26 of shortest period 11/11 reference events | 346/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
-Acquisition            374 federated inventories | 394 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Acquisition            374 federated inventories | 401 event requests finished
+Other event outcomes   7 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes are being imaged. Others need federated data. An
-                       EarthScope 503 on the known minute holds that event’s downloads.
-Questions for operator  None pending | Current_sticking_points.md
-Backprojection is running the catalog. MUSIC is in reference development with public Palu
-                       and Tohoku results.
-Six concurrent acquisitions all verified the EarthScope minute, completed 310 HTTP starts
-                       and retained 341–618 stations each. The late Palu MUSIC result
-                       remains sensitive to station selection and P alignment.
-Next milestone         Continue guarded catalog BPs and acquisitions. For MUSIC, separate
-                       the effects of bandwidth and station corrections and compare
-                       independent arrays before inferring rupture speeds.
+Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
+                       acquisition uses its separate EarthScope preflight.
+Questions for operator  Resume this thread at max for scientific validation |
+                       Current_sticking_points.md
+Backprojection catalog accounting continues. MUSIC is in reference development. The
+                       independent 26-station Palu source positions are withdrawn from
+                       interpretation.
+The investigator identified two apparent first-P groups about 5–6 s apart after alignment.
+                       Eleven tutorial records labeled S match Australian network S1 by
+                       station, channel and coordinates.
+Next milestone         At verified max effort, check the Palu first arrivals by station
+                       against independent timing evidence and the MUSICBP archive before
+                       revising source positions.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -56,9 +58,11 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 ## Results and programs
 
+The catalog origins are from the USGS. The reference observations come from the seismic networks listed for each earthquake. EarthScope supplied the archived backprojections used for comparison. Meng, Bao and Feng supplied the MUSICBP tutorial data and saved Palu solution. [Data, software and scientific references](REFERENCES.md) · [USGS ComCat](https://doi.org/10.5066/F7MS3QZH) · [IRIS DMC BackProjection](https://doi.org/10.17611/dp/bp.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5)
+
 [Reference earthquakes](reference_results/README.md) · [Backprojection guide](guides/backprojection.md) · [EarthScope station lists](validation/earthscope-stations/README.md)
 
-Six acquisition workers share one local request queue. Every earthquake that needs network data first verifies a known EarthScope waveform minute. The next method, MUSIC, is in reference development on Palu and Tohoku. [Download limits and live queue](guides/data-acquisition.md) · [MUSIC guide](guides/music.md) · [MUSIC reference maps and seismograms](validation/music-reference/README.md)
+Six acquisition workers share one local request queue. Every earthquake that needs network data first verifies a known EarthScope waveform minute. MUSIC is in reference development on Palu and Tohoku. The 26-station Palu source estimates are withdrawn from interpretation while two apparent groups in the shifted P arrivals are investigated. [Download limits and live queue](guides/data-acquisition.md) · [MUSIC guide](guides/music.md) · [MUSIC reference maps and seismograms](validation/music-reference/README.md)
 
 The programs and their tests are in [codes](codes/). [run_BP.py](codes/run_BP.py) processes one earthquake. [bp_align.py](codes/bp_align.py) measures station corrections and [bp_stack.py](codes/bp_stack.py) forms the beams. [run_catalog.py](codes/run_catalog.py) runs the frozen event list. Coastlines and plate boundaries are in [map_data](map_data/). Shared-host resource controls, status publication and print generation are in [resource_monitoring](resource_monitoring/).
 
@@ -71,6 +75,7 @@ The catalog uses 50 Hz waveforms and nearest-sample P delays. Each point-source 
 | Document | Contents | Read online | Print |
 |---|---|---|---|
 | Project overview | Scientific goal, current phase, resource use and links to results | [Markdown](README.md) | [PDF](pdfs/README.pdf) |
+| Sources and acknowledgments | Recording networks, catalog origins, published methods, software and map data | [Markdown](REFERENCES.md) | [PDF](pdfs/REFERENCES.pdf) |
 | Current status | Timestamp, estimated AI usage, CPU, RAM, disk and completed events | [Markdown](STATUS.md) | [PDF](pdfs/STATUS.pdf) |
 | Detailed status | Four levels of detail, from the operating summary to current measurements and decisions | [Markdown](STATUS_detailed.md) | [PDF](pdfs/STATUS_detailed.pdf) |
 | Handoff prompt | Current work, supporting files and instructions for resuming | [Markdown](README_prompt.md) | [PDF](pdfs/README_prompt.pdf) |

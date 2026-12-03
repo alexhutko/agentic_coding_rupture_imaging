@@ -77,3 +77,5 @@ The revised Kaikōura Antarctic-array calculation included response removal, bot
 | 4 | 88 | 43.9 | Same cached table |
 
 On the two runs that read the same table, all four complete power fields matched bit for bit. Four CPUs saved 69 s per event against that one-CPU run. The first one-CPU run gave the same reported peak and station count. Small field differences arose because the earlier travel-time writer rounded to four decimal places on disk. The current writer preserves full precision. These are single measurements on a shared host. Four CPUs can reduce latency for a repeated full-grid reference calculation. For many independent earthquakes, assign one CPU to each by default. [Timings and checksums](Kaikoura_complete_event.tsv) · [Resulting images](../kaikoura/lower-frequency/README.md)
+
+These wall times were measured on the project host with the station sets and processing options identified above. The reference origins are from ComCat. [USGS ComCat](https://doi.org/10.5066/F7MS3QZH) · [Backprojection implementation and data sources](../../REFERENCES.md)

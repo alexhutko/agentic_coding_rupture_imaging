@@ -4,6 +4,8 @@ N stations = 37 from 53 candidates. Retained stations span 35.4°–89.5°. The 
 
 [All arrays for this earthquake](../README.md)
 
+The station table identifies the vertical channels used in these figures. The event credits list the recording networks and dataset identifiers. [Network credits](../Network_credits.md) · [Backprojection method and map sources](../../../guides/backprojection.md)
+
 ## Peak power at every source time
 
 [Signed Nth-root stack](Wenchuan_AK_az020_PeakAmps.txt) · [Linear stack](Wenchuan_AK_az020_linear_PeakAmps.txt)
@@ -36,7 +38,7 @@ Wenchuan, China. Figure 6. Linear (left) and signed Nth-root (right) beam power 
 
 ## EarthScope comparison
 
-[Station membership](Wenchuan_station_membership_NA_AK_az020.tsv) · [EarthScope peak-amplitude file](https://data.earthscope.org/archive/seismology/products/back_projections/events/2008/es-dp-bp_eseid-2695921/2008.05.12.06.27.BP.N.2.0.25to1.0Hz.NA.PeakAmps.txt)
+EarthScope supplied the archived comparison series. [IRIS DMC BackProjection dataset](https://doi.org/10.17611/dp/bp.1) · [Station membership](Wenchuan_station_membership_NA_AK_az020.tsv) · [EarthScope peak-amplitude file](https://data.earthscope.org/archive/seismology/products/back_projections/events/2008/es-dp-bp_eseid-2695921/2008.05.12.06.27.BP.N.2.0.25to1.0Hz.NA.PeakAmps.txt)
 
 ![Comparison with EarthScope station coverage, beam power and maximum locations](Wenchuan_EarthScope_comparison_NA_AK_az020.png)
 

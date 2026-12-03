@@ -5,19 +5,19 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 05:10:00 UTC
-AI dollars, estimated  $245.35 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:30:00 UTC
+AI dollars, estimated  $255.17 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.98 h
+Local CPU              113.5029 core-h | now 10.9 busy | peak 48.9 | cap 50
+CPU allocation         28 reserved | 40.3 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.02 GB | cap 500 GB
-AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           305.03 GB | cap 500 GB
+AI estimate through    2026-12-03 05:29:51 UTC | unpriced or missing 0
+Active worker groups   7 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog execution and MUSIC reference development
+Phase                  Backprojection catalog and MUSIC first-arrival review
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -28,43 +28,43 @@ Backprojection         11/11 reference images complete | 346/390 catalog-only im
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            374 federated inventories | 394 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Acquisition            374 federated inventories | 401 event requests finished
+Other event outcomes   7 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes are being imaged. Others need federated data.
-    An
-                       EarthScope 503 on the known minute holds that event’s downloads.
-Questions for operator  None pending | Current_sticking_points.md
-Backprojection is running the catalog. MUSIC is in reference development with public
-    Palu
-                       and Tohoku results.
-Six concurrent acquisitions all verified the EarthScope minute, completed 310 HTTP
-    starts
-                       and retained 341–618 stations each. The late Palu MUSIC result
-                       remains sensitive to station selection and P alignment.
-Next milestone         Continue guarded catalog BPs and acquisitions. For MUSIC,
-    separate
-                       the effects of bandwidth and station corrections and compare
-                       independent arrays before inferring rupture speeds.
+Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
+                       acquisition uses its separate EarthScope preflight.
+Questions for operator  Resume this thread at max for scientific validation |
+                       Current_sticking_points.md
+Backprojection catalog accounting continues. MUSIC is in reference development. The
+                       independent 26-station Palu source positions are withdrawn from
+                       interpretation.
+The investigator identified two apparent first-P groups about 5–6 s apart after
+    alignment.
+                       Eleven tutorial records labeled S match Australian network S1 by
+                       station, channel and coordinates.
+Next milestone         At verified max effort, check the Palu first arrivals by station
+                       against independent timing evidence and the MUSICBP archive
+    before
+                       revising source positions.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 05:10:00 UTC
-AI dollars, estimated  $245.35 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:30:00 UTC
+AI dollars, estimated  $255.17 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.98 h
+Local CPU              113.5029 core-h | now 10.9 busy | peak 48.9 | cap 50
+CPU allocation         28 reserved | 40.3 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.02 GB | cap 500 GB
-AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           305.03 GB | cap 500 GB
+AI estimate through    2026-12-03 05:29:51 UTC | unpriced or missing 0
+Active worker groups   7 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog execution and MUSIC reference development
+Phase                  Backprojection catalog and MUSIC first-arrival review
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -75,27 +75,32 @@ Backprojection         11/11 reference images complete | 346/390 catalog-only im
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            374 federated inventories | 394 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Acquisition            374 federated inventories | 401 event requests finished
+Other event outcomes   7 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes are being imaged. Others need federated data.
-    An
-                       EarthScope 503 on the known minute holds that event’s downloads.
-Questions for operator  None pending | Current_sticking_points.md
-Backprojection is running the catalog. MUSIC is in reference development with public
-    Palu
-                       and Tohoku results.
-Six concurrent acquisitions all verified the EarthScope minute, completed 310 HTTP
-    starts
-                       and retained 341–618 stations each. The late Palu MUSIC result
-                       remains sensitive to station selection and P alignment.
-Next milestone         Continue guarded catalog BPs and acquisitions. For MUSIC,
-    separate
-                       the effects of bandwidth and station corrections and compare
-                       independent arrays before inferring rupture speeds.
+Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
+                       acquisition uses its separate EarthScope preflight.
+Questions for operator  Resume this thread at max for scientific validation |
+                       Current_sticking_points.md
+Backprojection catalog accounting continues. MUSIC is in reference development. The
+                       independent 26-station Palu source positions are withdrawn from
+                       interpretation.
+The investigator identified two apparent first-P groups about 5–6 s apart after
+    alignment.
+                       Eleven tutorial records labeled S match Australian network S1 by
+                       station, channel and coordinates.
+Next milestone         At verified max effort, check the Palu first arrivals by station
+                       against independent timing evidence and the MUSICBP archive
+    before
+                       revising source positions.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+The original two-window, 26-station Palu solution is withdrawn. The apparent second P
+group reported by the investigator requires first-break measurements before
+interpreting rupture migration. The authors’ independent archived alignment remains
+available for comparison.
 
 After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
 shared service check. A verified minute reopens admission; the next earthquake still
@@ -159,19 +164,19 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 05:10:00 UTC
-AI dollars, estimated  $245.35 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:30:00 UTC
+AI dollars, estimated  $255.17 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.98 h
+Local CPU              113.5029 core-h | now 10.9 busy | peak 48.9 | cap 50
+CPU allocation         28 reserved | 40.3 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.02 GB | cap 500 GB
-AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           305.03 GB | cap 500 GB
+AI estimate through    2026-12-03 05:29:51 UTC | unpriced or missing 0
+Active worker groups   7 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog execution and MUSIC reference development
+Phase                  Backprojection catalog and MUSIC first-arrival review
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -182,27 +187,32 @@ Backprojection         11/11 reference images complete | 346/390 catalog-only im
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            374 federated inventories | 394 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Acquisition            374 federated inventories | 401 event requests finished
+Other event outcomes   7 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes are being imaged. Others need federated data.
-    An
-                       EarthScope 503 on the known minute holds that event’s downloads.
-Questions for operator  None pending | Current_sticking_points.md
-Backprojection is running the catalog. MUSIC is in reference development with public
-    Palu
-                       and Tohoku results.
-Six concurrent acquisitions all verified the EarthScope minute, completed 310 HTTP
-    starts
-                       and retained 341–618 stations each. The late Palu MUSIC result
-                       remains sensitive to station selection and P alignment.
-Next milestone         Continue guarded catalog BPs and acquisitions. For MUSIC,
-    separate
-                       the effects of bandwidth and station corrections and compare
-                       independent arrays before inferring rupture speeds.
+Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
+                       acquisition uses its separate EarthScope preflight.
+Questions for operator  Resume this thread at max for scientific validation |
+                       Current_sticking_points.md
+Backprojection catalog accounting continues. MUSIC is in reference development. The
+                       independent 26-station Palu source positions are withdrawn from
+                       interpretation.
+The investigator identified two apparent first-P groups about 5–6 s apart after
+    alignment.
+                       Eleven tutorial records labeled S match Australian network S1 by
+                       station, channel and coordinates.
+Next milestone         At verified max effort, check the Palu first arrivals by station
+                       against independent timing evidence and the MUSICBP archive
+    before
+                       revising source positions.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+The original two-window, 26-station Palu solution is withdrawn. The apparent second P
+group reported by the investigator requires first-break measurements before
+interpreting rupture migration. The authors’ independent archived alignment remains
+available for comparison.
 
 After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
 shared service check. A verified minute reopens admission; the next earthquake still
@@ -263,6 +273,12 @@ has a six-column peak file, with station lists where EarthScope published them.
 
 The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
 observed local maxima, with the same times for the point-source tests.
+
+Fifteen of the retained Palu channels belong to the Australian National Seismograph
+Network. Eleven match Australian Seismometers in Schools (S1) in the event-epoch
+federated inventory by station, location, BHZ and coordinates. Timing has yet to be
+measured for those groups. See validation/music-
+reference/Palu_station_identifiers.tsv.
 
 EarthScope responded HTTP 503 on multiple controls after 01:00 UTC. The queue holds
 new catalog starts after three consecutive inconclusive controls and permits only one
@@ -347,19 +363,19 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 05:10:00 UTC
-AI dollars, estimated  $245.35 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 05:30:00 UTC
+AI dollars, estimated  $255.17 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.98 h
+Local CPU              113.5029 core-h | now 10.9 busy | peak 48.9 | cap 50
+CPU allocation         28 reserved | 40.3 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.02 GB | cap 500 GB
-AI estimate through    2026-12-03 01:08:07 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           305.03 GB | cap 500 GB
+AI estimate through    2026-12-03 05:29:51 UTC | unpriced or missing 0
+Active worker groups   7 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog execution and MUSIC reference development
+Phase                  Backprojection catalog and MUSIC first-arrival review
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -370,27 +386,32 @@ Backprojection         11/11 reference images complete | 346/390 catalog-only im
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            374 federated inventories | 394 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Acquisition            374 federated inventories | 401 event requests finished
+Other event outcomes   7 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes are being imaged. Others need federated data.
-    An
-                       EarthScope 503 on the known minute holds that event’s downloads.
-Questions for operator  None pending | Current_sticking_points.md
-Backprojection is running the catalog. MUSIC is in reference development with public
-    Palu
-                       and Tohoku results.
-Six concurrent acquisitions all verified the EarthScope minute, completed 310 HTTP
-    starts
-                       and retained 341–618 stations each. The late Palu MUSIC result
-                       remains sensitive to station selection and P alignment.
-Next milestone         Continue guarded catalog BPs and acquisitions. For MUSIC,
-    separate
-                       the effects of bandwidth and station corrections and compare
-                       independent arrays before inferring rupture speeds.
+Current constraint     Palu first-arrival validation requires a max-effort turn. Catalog
+                       acquisition uses its separate EarthScope preflight.
+Questions for operator  Resume this thread at max for scientific validation |
+                       Current_sticking_points.md
+Backprojection catalog accounting continues. MUSIC is in reference development. The
+                       independent 26-station Palu source positions are withdrawn from
+                       interpretation.
+The investigator identified two apparent first-P groups about 5–6 s apart after
+    alignment.
+                       Eleven tutorial records labeled S match Australian network S1 by
+                       station, channel and coordinates.
+Next milestone         At verified max effort, check the Palu first arrivals by station
+                       against independent timing evidence and the MUSICBP archive
+    before
+                       revising source positions.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+The original two-window, 26-station Palu solution is withdrawn. The apparent second P
+group reported by the investigator requires first-break measurements before
+interpreting rupture migration. The authors’ independent archived alignment remains
+available for comparison.
 
 After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
 shared service check. A verified minute reopens admission; the next earthquake still
@@ -451,6 +472,12 @@ has a six-column peak file, with station lists where EarthScope published them.
 
 The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
 observed local maxima, with the same times for the point-source tests.
+
+Fifteen of the retained Palu channels belong to the Australian National Seismograph
+Network. Eleven match Australian Seismometers in Schools (S1) in the event-epoch
+federated inventory by station, location, BHZ and coordinates. Timing has yet to be
+measured for those groups. See validation/music-
+reference/Palu_station_identifiers.tsv.
 
 EarthScope responded HTTP 503 on multiple controls after 01:00 UTC. The queue holds
 new catalog starts after three consecutive inconclusive controls and permits only one
@@ -533,14 +560,20 @@ The one- and four-CPU runs using the same cached travel times have identical obs
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
 
+The current turn is recorded at xhigh. The 5–6 s separation is an investigator
+observation. The timing cause and membership of each arrival group remain unmeasured.
+Source positions from both independent Palu windows are withheld. The archived
+50-station control uses separate corrections. Network attribution alone does not
+identify an arrival or a timing error.
+
 At 01:02 UTC, seven commissioning earthquakes had one recorded HTTP 503 control and no
 earthquake-data request. Their acquisition receipts preserve the upstream failure. The
 shared preflight now observes a 20 s minimum on transient errors, honors longer Retry-
 After, and serializes new event checks. Completed and concurrently running BPs proceed
 under the host guard. An empty known minute and a 429 have separate stop rules.
 
-The active investigation was verified at gpt-6.2-astra max before validation. The
-former collector serialized entire transfers. A commissioning batch exposed disk-lock
+The earlier acquisition-queue investigation ran at verified max effort. The former
+collector serialized entire transfers. A commissioning batch exposed disk-lock
 contention; a short request queue transaction now reserves each center slot. A
 subsequent audit found that CPU scheduling could bring requests together after
 reservation. HTTP callbacks now enforce separate 0.1 s clocks at dispatch and before
@@ -625,10 +658,11 @@ stations at 70–90 degrees. Mandalay used 834 European stations at 70–90 degr
 continental alignment. The distant-only Mandalay alignment found no unambiguous first
 P.
 
-The active validation turn was recorded at max. Wenchuan and Mandalay were selected on
-observed half-power contours, estimated point-source resolution and station aperture.
-Their European arrays retained 574 and 1,336 stations in the frozen 25 Hz comparison.
-The 44-station Palu Australian group is a multi-lobed sensitivity case.
+The earlier waveform-sampling validation turn was recorded at max. Wenchuan and
+Mandalay were selected on observed half-power contours, estimated point-source
+resolution and station aperture. Their European arrays retained 574 and 1,336 stations
+in the frozen 25 Hz comparison. The 44-station Palu Australian group is a multi-lobed
+sensitivity case.
 
 The new 50 Hz series and the earlier sampling controls have separate accounting. The
 supervisor preserves existing reference products locally before replacing them. Active

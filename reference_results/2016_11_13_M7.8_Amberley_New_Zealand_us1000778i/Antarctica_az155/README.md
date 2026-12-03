@@ -4,6 +4,8 @@ N stations = 64 from 77 candidates. Retained stations span 35.8°–67.4°. The 
 
 [All arrays for this earthquake](../README.md)
 
+The station table identifies the vertical channels used in these figures. The event credits list the recording networks and dataset identifiers. [Network credits](../Network_credits.md) · [Backprojection method and map sources](../../../guides/backprojection.md)
+
 ## Peak power at every source time
 
 [Signed Nth-root stack](Kaikoura_Antarctica_az155_PeakAmps.txt) · [Linear stack](Kaikoura_Antarctica_az155_linear_PeakAmps.txt)
