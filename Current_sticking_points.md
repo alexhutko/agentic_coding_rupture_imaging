@@ -1,6 +1,8 @@
 # Current sticking points
 
-**No investigator decision is pending.** Signed second-root BP (N = 2) and MUSIC both recover northeastward migration at Wenchuan. At Gorkha, the common European branch after 10 s has only three usable times and the Alaskan point-source response is wider than the observed track. A shared speed there remains unresolved. The user's guide starts from public waveforms and includes matched slowness-corrected and uncorrected runs. [Event results](paper/comparisons/README.md) · [First-run guide](guides/README.md) · [Aftershock tests](validation/sebp/README.md)
+**Gorkha, European array.** Aftershock slowness corrections reduced the median location error from **21.8 to 11.8 km**. Three of four withheld aftershocks improved. The strongest second-root mainshock BP peak shifted **15.6 km at 30 s**. Its true location is unknown. [Aftershock results](validation/sebp/README.md#withholding-published-locations) · [Mainshock measurements](validation/sebp/mainshock_calibration_transfer.tsv)
+
+**Calibration question for the investigator.** Published tables cover Gorkha–Europe and Noto–Europe. For the other arrays, should we try nearby earthquakes and use a correction only where independent, withheld locations improve, or run ordinary full-resolution imaging? The proposed choice is to try nearby earthquakes. The fast catalog can proceed in either case.
 
 The two MUSIC solvers select the same grid point in all 23 tested windows when they sum the same Fourier frequencies. Tohoku’s 0.25 Hz lower corner exposed a difference in default bin selection. [Direct solver comparison](validation/music-solver/README.md)
 
