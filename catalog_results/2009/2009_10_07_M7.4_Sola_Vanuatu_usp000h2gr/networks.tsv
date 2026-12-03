@@ -1,0 +1,26 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+5C	1	Dynamics of Lake-Calving Glaciers: Yakutat Glacier, Alaska	10.7914/SN/5C_2009	https://www.fdsn.org/networks/detail/5C_2009/
+AK	4	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	1	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AZ	4	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+CB	10	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+CN	1	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+HW	1	Hanford Washington Seismic Network		https://www.fdsn.org/networks/detail/HW/
+IC	1	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	1	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	1	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	1	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+NN	1	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+PO	1	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
+TA	2	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+TM	2	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+UO	2	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+US	2	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UW	5	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XF	1	Collaborative Research: Relating glacier-generated seismicity to ice motion, basal processes and iceberg calving.	10.7914/SN/XF_2009	https://www.fdsn.org/networks/detail/XF_2009/
+XI	3	Collision of the Burma Arc accretionary prism and foldbelt with the Ganges-Brahmaputra Delta in Bangladesh	10.7914/SN/XI_2007	https://www.fdsn.org/networks/detail/XI_2007/
+XZ	4	Collaborative Research: St. Elias Erosion/Tectonics Project	10.7914/SN/XZ_2005	https://www.fdsn.org/networks/detail/XZ_2005/
+YP	40	Collaborative Research: Northeast China Extended Seismic Array: Deep subduction, mantle dynamics and lithospheric evolution beneath Northeast China	10.7914/SN/YP_2009	https://www.fdsn.org/networks/detail/YP_2009/

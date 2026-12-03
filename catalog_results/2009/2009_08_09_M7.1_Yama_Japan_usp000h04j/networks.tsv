@@ -1,0 +1,10 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+4F	9	Askja 2007	10.7914/SN/4F_2007	https://www.fdsn.org/networks/detail/4F_2007/
+5C	1	Dynamics of Lake-Calving Glaciers: Yakutat Glacier, Alaska	10.7914/SN/5C_2009	https://www.fdsn.org/networks/detail/5C_2009/
+AE	1	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
+AK	14	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+GR	24	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+MD	1	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
+RO	17	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+SX	8	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
+TH	4	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/

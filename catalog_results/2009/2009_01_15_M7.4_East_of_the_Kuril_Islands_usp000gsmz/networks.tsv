@@ -1,0 +1,51 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+3A	16	ARC-Vanuatu	10.15778/RESIF.3A2008	https://www.fdsn.org/networks/detail/3A_2008/
+6A	1	Rohrbach/Vogtland seismic array 2008	10.14470/1N934013	https://www.fdsn.org/networks/detail/6A_2008/
+6E	6	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
+7B	22	TIPAGE	10.14470/2O097102	https://www.fdsn.org/networks/detail/7B_2008/
+AK	18	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	20	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	3	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AZ	12	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BE	1	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
+CC	4	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
+CZ	2	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
+EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+FR	8	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+G	7	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	28	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+HE	10	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+HW	3	Hanford Washington Seismic Network		https://www.fdsn.org/networks/detail/HW/
+II	18	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	4	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IS	3	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
+IU	17	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IW	10	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
+LB	1	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+LD	16	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
+MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+NE	10	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
+NL	1	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+NM	16	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
+NN	2	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NZ	2	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
+PO	1	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
+PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
+SK	2	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
+SS	1	SINGLE STATION	10.7914/SN/SS	https://www.fdsn.org/networks/detail/SS/
+TA	374	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
+UO	2	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+US	36	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UU	10	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+UW	28	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+WY	3	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
+X4	45	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
+X5	4	Hudson Bay Lithospheric Experiment		https://www.fdsn.org/networks/detail/X5_2007/
+XA	4	Central Oregon Locked Zone Array, Monitoring seismicity associated with a possible asperity on the Cascadia megathrust	10.7914/SN/XA_2008	https://www.fdsn.org/networks/detail/XA_2008/
+XC	88	Collaborative Research: Understanding the causes of continental intraplate tectonomagmatism: A case study in the Pacific Northwest	10.7914/SN/XC_2006	https://www.fdsn.org/networks/detail/XC_2006/
+XK	27	POLENET/LAPNET	10.15778/RESIF.XK2007	https://www.fdsn.org/networks/detail/XK_2007/
+XP	53	Colorado Rockies Experiment and Seismic Transect	10.7914/SN/XP_2008	https://www.fdsn.org/networks/detail/XP_2008/
+XQ	11	Seismic and Geodetic Investigations of Mendocino Triple Junction Dynamics	10.7914/SN/XQ_2007	https://www.fdsn.org/networks/detail/XQ_2007/
+XY	19	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XY2007	https://www.fdsn.org/networks/detail/XY_2007/
+YI	15	SIMBAAD-Etransect (Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain)	10.15778/RESIF.YI2008	https://www.fdsn.org/networks/detail/YI_2008/

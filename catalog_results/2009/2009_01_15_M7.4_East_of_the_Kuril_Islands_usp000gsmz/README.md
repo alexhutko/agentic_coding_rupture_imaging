@@ -1,0 +1,179 @@
+# M7.4 East of the Kuril Islands · 2009-01-15
+
+Origin 2009-01-15T17:49:39.070000Z at 46.857°, 155.154°, depth 36.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000gsmz) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.pdf)
+
+![Stations retained by each array](East_of_the_Kuril_Islands_station_arrays.png)
+
+Station coverage for the M7.4 East of the Kuril Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](East_of_the_Kuril_Islands_station_arrays.pdf)
+
+East of the Kuril Islands. Figure 5. All arrays for the event of 2009-01-15T17:49:39 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](East_of_the_Kuril_Islands_fig5_arrays.pdf)
+
+Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
+
+## North America (azimuth 45°)
+
+N stations = 729. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_NA_az045.pdf)**
+
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 45°). N stations = 729. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_NA_az045.pdf)**
+
+Figure 2. East of the Kuril Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. North America (azimuth 45°). N stations = 729. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](East_of_the_Kuril_Islands_fig3_velocity_NA_az045.pdf)**
+
+East of the Kuril Islands. Figure 3. Rupture speed estimate for the event of 2009-01-15T17:49:39, array NA_az045. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. North America (azimuth 45°). N stations = 729. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](East_of_the_Kuril_Islands_fig4_arf_NA_az045.pdf)**
+
+East of the Kuril Islands. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. North America (azimuth 45°). N stations = 729. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](East_of_the_Kuril_Islands_fig6_linear_vs_root_NA_az045.pdf)**
+
+East of the Kuril Islands. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. North America (azimuth 45°). N stations = 729. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](East_of_the_Kuril_Islands_anim_NA_az045.mp4)**
+
+Movie. East of the Kuril Islands. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. North America (azimuth 45°). N stations = 729. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Europe (azimuth 320°)
+
+N stations = 120. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_EU_az320.pdf)**
+
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 320°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_EU_az320.pdf)**
+
+Figure 2. East of the Kuril Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](East_of_the_Kuril_Islands_fig3_velocity_EU_az320.pdf)**
+
+East of the Kuril Islands. Figure 3. Rupture speed estimate for the event of 2009-01-15T17:49:39, array EU_az320. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Europe (azimuth 320°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](East_of_the_Kuril_Islands_fig4_arf_EU_az320.pdf)**
+
+East of the Kuril Islands. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 320°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](East_of_the_Kuril_Islands_fig6_linear_vs_root_EU_az320.pdf)**
+
+East of the Kuril Islands. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 320°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](East_of_the_Kuril_Islands_anim_EU_az320.mp4)**
+
+Movie. East of the Kuril Islands. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 320°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Asia (azimuth 270°)
+
+N stations = 68. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AS_az270.pdf)**
+
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 270°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_AS_az270.pdf)**
+
+Figure 2. East of the Kuril Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Asia (azimuth 270°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](East_of_the_Kuril_Islands_fig3_velocity_AS_az270.pdf)**
+
+East of the Kuril Islands. Figure 3. Rupture speed estimate for the event of 2009-01-15T17:49:39, array AS_az270. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Asia (azimuth 270°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](East_of_the_Kuril_Islands_fig4_arf_AS_az270.pdf)**
+
+East of the Kuril Islands. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Asia (azimuth 270°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](East_of_the_Kuril_Islands_fig6_linear_vs_root_AS_az270.pdf)**
+
+East of the Kuril Islands. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Asia (azimuth 270°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](East_of_the_Kuril_Islands_anim_AS_az270.mp4)**
+
+Movie. East of the Kuril Islands. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Asia (azimuth 270°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Australia (azimuth 185°)
+
+N stations = 44. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AU_az185.pdf)**
+
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 185°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_AU_az185.pdf)**
+
+Figure 2. East of the Kuril Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Australia (azimuth 185°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](East_of_the_Kuril_Islands_fig3_velocity_AU_az185.pdf)**
+
+East of the Kuril Islands. Figure 3. Rupture speed estimate for the event of 2009-01-15T17:49:39, array AU_az185. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Australia (azimuth 185°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](East_of_the_Kuril_Islands_fig4_arf_AU_az185.pdf)**
+
+East of the Kuril Islands. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Australia (azimuth 185°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](East_of_the_Kuril_Islands_fig6_linear_vs_root_AU_az185.pdf)**
+
+East of the Kuril Islands. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Australia (azimuth 185°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](East_of_the_Kuril_Islands_anim_AU_az185.mp4)**
+
+Movie. East of the Kuril Islands. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Australia (azimuth 185°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Australia (azimuth 220°)
+
+N stations = 17. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AU_az220.pdf)**
+
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 220°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_AU_az220.pdf)**
+
+Figure 2. East of the Kuril Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Australia (azimuth 220°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](East_of_the_Kuril_Islands_fig3_velocity_AU_az220.pdf)**
+
+East of the Kuril Islands. Figure 3. Rupture speed estimate for the event of 2009-01-15T17:49:39, array AU_az220. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Australia (azimuth 220°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](East_of_the_Kuril_Islands_fig4_arf_AU_az220.pdf)**
+
+East of the Kuril Islands. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Australia (azimuth 220°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](East_of_the_Kuril_Islands_fig6_linear_vs_root_AU_az220.pdf)**
+
+East of the Kuril Islands. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Australia (azimuth 220°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](East_of_the_Kuril_Islands_anim_AU_az220.mp4)**
+
+Movie. East of the Kuril Islands. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Australia (azimuth 220°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Global (GSN)
+
+N stations = 33. P-wave passband 0.05–0.25 Hz.
+
+**[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_GLOBAL_LF.pdf)**
+
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+
+**[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_GLOBAL_LF.pdf)**
+
+Figure 2. East of the Kuril Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](East_of_the_Kuril_Islands_fig3_velocity_GLOBAL_LF.pdf)**
+
+East of the Kuril Islands. Figure 3. Rupture speed estimate for the event of 2009-01-15T17:49:39, array GLOBAL_LF. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](East_of_the_Kuril_Islands_fig4_arf_GLOBAL_LF.pdf)**
+
+East of the Kuril Islands. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](East_of_the_Kuril_Islands_fig6_linear_vs_root_GLOBAL_LF.pdf)**
+
+East of the Kuril Islands. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](East_of_the_Kuril_Islands_anim_GLOBAL_LF.mp4)**
+
+Movie. East of the Kuril Islands. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
