@@ -16,7 +16,7 @@ N stations = 31. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Flores_Sea_fig1_data_AK_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Flores Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Flores Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Flores_Sea_fig2_summary_AK_az010.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Flores_Sea_fig1_data_AS_az310.pdf)**
 
-Figure 1. Vertical P seismograms for Flores Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 310°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Flores Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 310°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Flores_Sea_fig2_summary_AS_az310.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Flores_Sea_fig1_data_AU_az150.pdf)**
 
-Figure 1. Vertical P seismograms for Flores Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 150°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Flores Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 150°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Flores_Sea_fig2_summary_AU_az150.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Flores_Sea_fig1_data_AF_az250.pdf)**
 
-Figure 1. Vertical P seismograms for Flores Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 250°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Flores Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 250°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Flores_Sea_fig2_summary_AF_az250.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Flores_Sea_fig1_data_PAC_az090.pdf)**
 
-Figure 1. Vertical P seismograms for Flores Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 2 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 90°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Flores Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 2 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 90°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Flores_Sea_fig2_summary_PAC_az090.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 10. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Flores_Sea_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Flores Sea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 10. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Flores Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 10. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Flores_Sea_fig2_summary_GLOBAL_LF.pdf)**
 

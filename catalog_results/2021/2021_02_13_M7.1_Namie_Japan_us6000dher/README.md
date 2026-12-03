@@ -16,7 +16,7 @@ N stations = 349. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Namie_Japan_fig1_data_EU_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Namie Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 349 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 330°). N stations = 349. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 349 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 330°). N stations = 349. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_EU_az330.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 179. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Namie_Japan_fig1_data_AK_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Namie Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 179 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 35°). N stations = 179. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 179 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 35°). N stations = 179. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_AK_az035.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 26. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Namie_Japan_fig1_data_AU_az175.pdf)**
 
-Figure 1. Vertical P seismograms for Namie Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 175°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Namie Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 175°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Namie_Japan_fig2_summary_AU_az175.pdf)**
 

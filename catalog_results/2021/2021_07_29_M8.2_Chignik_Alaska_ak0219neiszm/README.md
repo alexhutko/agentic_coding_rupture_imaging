@@ -16,7 +16,7 @@ N stations = 450. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chignik_Alaska_fig1_data_EU_az015.pdf)**
 
-Figure 1. Vertical P seismograms for Chignik Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 450 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 15°). N stations = 450. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chignik Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 450 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 15°). N stations = 450. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chignik_Alaska_fig2_summary_EU_az015.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 86. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chignik_Alaska_fig1_data_NA_az080.pdf)**
 
-Figure 1. Vertical P seismograms for Chignik Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 86 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 80°). N stations = 86. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chignik Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 86 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 80°). N stations = 86. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chignik_Alaska_fig2_summary_NA_az080.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 29. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Chignik_Alaska_fig1_data_NA_az105.pdf)**
 
-Figure 1. Vertical P seismograms for Chignik Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 105°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Chignik Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 105°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Chignik_Alaska_fig2_summary_NA_az105.pdf)**
 

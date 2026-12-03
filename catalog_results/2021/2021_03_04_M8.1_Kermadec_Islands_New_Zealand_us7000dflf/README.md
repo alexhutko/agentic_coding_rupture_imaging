@@ -16,7 +16,7 @@ N stations = 41. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kermadec_Islands_New_Zealand_fig1_data_AK_az025.pdf)**
 
-Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 41 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 41. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 41 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 41. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kermadec_Islands_New_Zealand_fig2_summary_AK_az025.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kermadec_Islands_New_Zealand_fig1_data_Antarctica_az145.pdf)**
 
-Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 145°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 145°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kermadec_Islands_New_Zealand_fig2_summary_Antarctica_az145.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 42. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kermadec_Islands_New_Zealand_fig1_data_SA_az145.pdf)**
 
-Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 42 peak- normalized traces (black). All four panels span −5 to +45 s. South America (azimuth 145°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 42 peak- normalized traces (black). All four panels span −5 to +45 s. South America (azimuth 145°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kermadec_Islands_New_Zealand_fig2_summary_SA_az145.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kermadec_Islands_New_Zealand_fig1_data_AU_az285.pdf)**
 
-Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 285°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 285°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kermadec_Islands_New_Zealand_fig2_summary_AU_az285.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Kermadec_Islands_New_Zealand_fig1_data_JP_az335.pdf)**
 
-Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 335°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kermadec Islands New Zealand. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 335°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kermadec_Islands_New_Zealand_fig2_summary_JP_az335.pdf)**
 

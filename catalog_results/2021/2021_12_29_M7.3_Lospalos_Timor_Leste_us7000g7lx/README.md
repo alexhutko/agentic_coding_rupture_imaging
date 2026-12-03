@@ -16,7 +16,7 @@ N stations = 110. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lospalos_Timor_Leste_fig1_data_AK_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Lospalos Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 110 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 110. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lospalos Timor Leste. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 110 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 110. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lospalos_Timor_Leste_fig2_summary_AK_az010.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 35. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lospalos_Timor_Leste_fig1_data_AS_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Lospalos Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 320°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lospalos Timor Leste. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 320°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lospalos_Timor_Leste_fig2_summary_AS_az320.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 26. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lospalos_Timor_Leste_fig1_data_AF_az270.pdf)**
 
-Figure 1. Vertical P seismograms for Lospalos Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 270°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lospalos Timor Leste. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 270°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lospalos_Timor_Leste_fig2_summary_AF_az270.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 25. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lospalos_Timor_Leste_fig1_data_AU_az115.pdf)**
 
-Figure 1. Vertical P seismograms for Lospalos Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 115°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lospalos Timor Leste. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 115°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lospalos_Timor_Leste_fig2_summary_AU_az115.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lospalos_Timor_Leste_fig1_data_PAC_az045.pdf)**
 
-Figure 1. Vertical P seismograms for Lospalos Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 45°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lospalos Timor Leste. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 45°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lospalos_Timor_Leste_fig2_summary_PAC_az045.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 31. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Lospalos_Timor_Leste_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Lospalos Timor Leste. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lospalos Timor Leste. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lospalos_Timor_Leste_fig2_summary_GLOBAL_LF.pdf)**
 

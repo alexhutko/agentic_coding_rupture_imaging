@@ -16,7 +16,7 @@ N stations = 213. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_AK_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Pondaguitan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 213 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 213. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pondaguitan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 213 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 213. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pondaguitan_Philippines_fig2_summary_AK_az010.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Pondaguitan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pondaguitan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pondaguitan_Philippines_fig2_summary_EU_az320.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 27. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_AF_az255.pdf)**
 
-Figure 1. Vertical P seismograms for Pondaguitan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 255°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pondaguitan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 255°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pondaguitan_Philippines_fig2_summary_AF_az255.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 29. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_AU_az150.pdf)**
 
-Figure 1. Vertical P seismograms for Pondaguitan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 150°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pondaguitan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 150°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pondaguitan_Philippines_fig2_summary_AU_az150.pdf)**
 
