@@ -16,7 +16,7 @@ N stations = 505. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_NA_az030.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Fiji Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 30°). N stations = 505. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Fiji Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 22 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 505 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 30°). N stations = 505. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Fiji_Islands_fig2_summary_NA_az030.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 71. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_JP_az300.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Fiji Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 300°). N stations = 71. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Fiji Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 71 peak- normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 300°). N stations = 71. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Fiji_Islands_fig2_summary_JP_az300.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_ANT_az160.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Fiji Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Fiji Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica and southern South America. N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Fiji_Islands_fig2_summary_ANT_az160.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_NA_az065.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Fiji Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 65°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Fiji Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 65°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Fiji_Islands_fig2_summary_NA_az065.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 26. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_AU_az250.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Fiji Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 250°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Fiji Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 250°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Fiji_Islands_fig2_summary_AU_az250.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_JP_az340.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Fiji Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 340°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Fiji Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak- normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 340°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Fiji_Islands_fig2_summary_JP_az340.pdf)**
 
@@ -184,7 +184,7 @@ N stations = 28. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Fiji Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 28. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Fiji Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak- normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 28. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Fiji_Islands_fig2_summary_GLOBAL_LF.pdf)**
 

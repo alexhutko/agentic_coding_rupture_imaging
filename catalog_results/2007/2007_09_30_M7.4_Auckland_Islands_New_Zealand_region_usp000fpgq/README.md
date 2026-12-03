@@ -16,7 +16,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Auckland_Islands_New_Zealand_region_fig1_data_JP_az310.pdf)**
 
-Figure 1. Vertical P seismograms for Auckland Islands New Zealand region. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 310°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Auckland Islands New Zealand region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 310°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Auckland_Islands_New_Zealand_region_fig2_summary_JP_az310.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 24. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Auckland_Islands_New_Zealand_region_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Auckland Islands New Zealand region. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 24. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Auckland Islands New Zealand region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 24. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Auckland_Islands_New_Zealand_region_fig2_summary_GLOBAL_LF.pdf)**
 

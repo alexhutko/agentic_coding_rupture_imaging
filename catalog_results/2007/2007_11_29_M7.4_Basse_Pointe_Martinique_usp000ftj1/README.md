@@ -16,7 +16,7 @@ N stations = 854. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_NA_az315.pdf)**
 
-Figure 1. Vertical P seismograms for Basse Pointe Martinique. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 315°). N stations = 854. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Basse Pointe Martinique. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 854 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 315°). N stations = 854. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Basse_Pointe_Martinique_fig2_summary_NA_az315.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 559. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_EU_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Basse Pointe Martinique. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 35°). N stations = 559. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Basse Pointe Martinique. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 559 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 35°). N stations = 559. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Basse_Pointe_Martinique_fig2_summary_EU_az035.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 55. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_SA_az170.pdf)**
 
-Figure 1. Vertical P seismograms for Basse Pointe Martinique. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 170°). N stations = 55. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Basse Pointe Martinique. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 55 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 170°). N stations = 55. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Basse_Pointe_Martinique_fig2_summary_SA_az170.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 21. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_NA_az265.pdf)**
 
-Figure 1. Vertical P seismograms for Basse Pointe Martinique. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 265°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Basse Pointe Martinique. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 265°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Basse_Pointe_Martinique_fig2_summary_NA_az265.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_AF_az070.pdf)**
 
-Figure 1. Vertical P seismograms for Basse Pointe Martinique. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 70°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Basse Pointe Martinique. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 70°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Basse_Pointe_Martinique_fig2_summary_AF_az070.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_NA_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Basse Pointe Martinique. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 0°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Basse Pointe Martinique. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 0°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Basse_Pointe_Martinique_fig2_summary_NA_az000.pdf)**
 
