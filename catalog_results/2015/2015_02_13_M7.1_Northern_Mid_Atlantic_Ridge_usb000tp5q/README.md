@@ -16,7 +16,7 @@ N stations = 122. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_EU_az070.pdf)**
 
-Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 70°). N stations = 122. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 122 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 70°). N stations = 122. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_EU_az070.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 33. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_NA_az285.pdf)**
 
-Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 285°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 33 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 285°). N stations = 33. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_NA_az285.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 83. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_SA_az205.pdf)**
 
-Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 205°). N stations = 83. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 83 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 205°). N stations = 83. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_SA_az205.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 36. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_AK_az350.pdf)**
 
-Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 350°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 36 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 350°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_AK_az350.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 28. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_EU_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 20°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Northern Mid Atlantic Ridge. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 20°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Northern_Mid_Atlantic_Ridge_fig2_summary_EU_az020.pdf)**
 
