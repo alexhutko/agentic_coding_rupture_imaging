@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 01:00:00 UTC
-AI dollars, estimated  $242.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.12 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              99.4975 core-h | now 1.5 busy | peak 48.9 | cap 50
-CPU allocation         10 reserved | 49.9 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 01:03:57 UTC
+AI dollars, estimated  $244.08 cumulative | cap $1000
+AI time, estimated     max/standard 7.19 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              99.8707 core-h | now 2.4 busy | peak 48.9 | cap 50
+CPU allocation         15 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           257.58 GB | cap 500 GB
-AI estimate through    2026-12-03 00:59:37 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           258.17 GB | cap 500 GB
+AI estimate through    2026-12-03 01:03:48 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -21,18 +21,19 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 141/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 141/390 catalog-only
-10 km station spacing  11/11 reference events | 141/390 catalog-only
-0.26 of shortest period 11/11 reference events | 141/390 catalog-only
+Backprojection         11/11 reference images complete | 148/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 148/390 catalog-only
+10 km station spacing  11/11 reference events | 148/390 catalog-only
+0.26 of shortest period 11/11 reference events | 148/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            159 federated inventories | 153 event requests finished
-Other event outcomes   1 imaging | 0 insufficient data | 0 provider-limited or failed
+Acquisition            163 federated inventories | 174 event requests finished
+Other event outcomes   2 imaging | 0 insufficient data | 13 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes share available CPUs and RAM. Remaining events
-                       require station data from the paced federation.
+Current constraint     Ready earthquakes are being imaged. Others need federated data.
+    An
+                       EarthScope 503 on the known minute holds that event’s downloads.
 Questions for operator  None pending | Current_sticking_points.md
 Backprojection is running the catalog. MUSIC is in reference development with public
     Palu
@@ -51,15 +52,15 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 01:00:00 UTC
-AI dollars, estimated  $242.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.12 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              99.4975 core-h | now 1.5 busy | peak 48.9 | cap 50
-CPU allocation         10 reserved | 49.9 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 01:03:57 UTC
+AI dollars, estimated  $244.08 cumulative | cap $1000
+AI time, estimated     max/standard 7.19 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              99.8707 core-h | now 2.4 busy | peak 48.9 | cap 50
+CPU allocation         15 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           257.58 GB | cap 500 GB
-AI estimate through    2026-12-03 00:59:37 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           258.17 GB | cap 500 GB
+AI estimate through    2026-12-03 01:03:48 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -67,18 +68,19 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 141/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 141/390 catalog-only
-10 km station spacing  11/11 reference events | 141/390 catalog-only
-0.26 of shortest period 11/11 reference events | 141/390 catalog-only
+Backprojection         11/11 reference images complete | 148/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 148/390 catalog-only
+10 km station spacing  11/11 reference events | 148/390 catalog-only
+0.26 of shortest period 11/11 reference events | 148/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            159 federated inventories | 153 event requests finished
-Other event outcomes   1 imaging | 0 insufficient data | 0 provider-limited or failed
+Acquisition            163 federated inventories | 174 event requests finished
+Other event outcomes   2 imaging | 0 insufficient data | 13 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes share available CPUs and RAM. Remaining events
-                       require station data from the paced federation.
+Current constraint     Ready earthquakes are being imaged. Others need federated data.
+    An
+                       EarthScope 503 on the known minute holds that event’s downloads.
 Questions for operator  None pending | Current_sticking_points.md
 Backprojection is running the catalog. MUSIC is in reference development with public
     Palu
@@ -94,6 +96,10 @@ Next milestone         Continue guarded catalog BPs and acquisitions. For MUSIC,
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+EarthScope subsequently returned HTTP 503 for several one-minute controls. Those
+earthquakes sent no event-data requests. New event preflights run one at a time; a
+transient error permits one bounded retry after the shared backoff.
 
 Six event acquisitions share three requests per data center and a host-wide 0.1 s
 interval. Each event needing the network must verify a known EarthScope waveform
@@ -153,15 +159,15 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 01:00:00 UTC
-AI dollars, estimated  $242.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.12 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              99.4975 core-h | now 1.5 busy | peak 48.9 | cap 50
-CPU allocation         10 reserved | 49.9 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 01:03:57 UTC
+AI dollars, estimated  $244.08 cumulative | cap $1000
+AI time, estimated     max/standard 7.19 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              99.8707 core-h | now 2.4 busy | peak 48.9 | cap 50
+CPU allocation         15 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           257.58 GB | cap 500 GB
-AI estimate through    2026-12-03 00:59:37 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           258.17 GB | cap 500 GB
+AI estimate through    2026-12-03 01:03:48 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -169,18 +175,19 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 141/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 141/390 catalog-only
-10 km station spacing  11/11 reference events | 141/390 catalog-only
-0.26 of shortest period 11/11 reference events | 141/390 catalog-only
+Backprojection         11/11 reference images complete | 148/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 148/390 catalog-only
+10 km station spacing  11/11 reference events | 148/390 catalog-only
+0.26 of shortest period 11/11 reference events | 148/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            159 federated inventories | 153 event requests finished
-Other event outcomes   1 imaging | 0 insufficient data | 0 provider-limited or failed
+Acquisition            163 federated inventories | 174 event requests finished
+Other event outcomes   2 imaging | 0 insufficient data | 13 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes share available CPUs and RAM. Remaining events
-                       require station data from the paced federation.
+Current constraint     Ready earthquakes are being imaged. Others need federated data.
+    An
+                       EarthScope 503 on the known minute holds that event’s downloads.
 Questions for operator  None pending | Current_sticking_points.md
 Backprojection is running the catalog. MUSIC is in reference development with public
     Palu
@@ -196,6 +203,10 @@ Next milestone         Continue guarded catalog BPs and acquisitions. For MUSIC,
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+EarthScope subsequently returned HTTP 503 for several one-minute controls. Those
+earthquakes sent no event-data requests. New event preflights run one at a time; a
+transient error permits one bounded retry after the shared backoff.
 
 Six event acquisitions share three requests per data center and a host-wide 0.1 s
 interval. Each event needing the network must verify a known EarthScope waveform
@@ -330,15 +341,15 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 01:00:00 UTC
-AI dollars, estimated  $242.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.12 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
-Local CPU              99.4975 core-h | now 1.5 busy | peak 48.9 | cap 50
-CPU allocation         10 reserved | 49.9 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 01:03:57 UTC
+AI dollars, estimated  $244.08 cumulative | cap $1000
+AI time, estimated     max/standard 7.19 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
+Local CPU              99.8707 core-h | now 2.4 busy | peak 48.9 | cap 50
+CPU allocation         15 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           257.58 GB | cap 500 GB
-AI estimate through    2026-12-03 00:59:37 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           258.17 GB | cap 500 GB
+AI estimate through    2026-12-03 01:03:48 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -346,18 +357,19 @@ Phase                  Backprojection catalog execution and MUSIC reference deve
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 141/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 141/390 catalog-only
-10 km station spacing  11/11 reference events | 141/390 catalog-only
-0.26 of shortest period 11/11 reference events | 141/390 catalog-only
+Backprojection         11/11 reference images complete | 148/390 catalog-only imaged
+50 Hz nearest sample   11/11 reference events | 148/390 catalog-only
+10 km station spacing  11/11 reference events | 148/390 catalog-only
+0.26 of shortest period 11/11 reference events | 148/390 catalog-only
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            159 federated inventories | 153 event requests finished
-Other event outcomes   1 imaging | 0 insufficient data | 0 provider-limited or failed
+Acquisition            163 federated inventories | 174 event requests finished
+Other event outcomes   2 imaging | 0 insufficient data | 13 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Ready earthquakes share available CPUs and RAM. Remaining events
-                       require station data from the paced federation.
+Current constraint     Ready earthquakes are being imaged. Others need federated data.
+    An
+                       EarthScope 503 on the known minute holds that event’s downloads.
 Questions for operator  None pending | Current_sticking_points.md
 Backprojection is running the catalog. MUSIC is in reference development with public
     Palu
@@ -373,6 +385,10 @@ Next milestone         Continue guarded catalog BPs and acquisitions. For MUSIC,
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
+
+EarthScope subsequently returned HTTP 503 for several one-minute controls. Those
+earthquakes sent no event-data requests. New event preflights run one at a time; a
+transient error permits one bounded retry after the shared backoff.
 
 Six event acquisitions share three requests per data center and a host-wide 0.1 s
 interval. Each event needing the network must verify a known EarthScope waveform
@@ -504,6 +520,12 @@ separate counts.
 The one- and four-CPU runs using the same cached travel times have identical observed
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
+
+At 01:02 UTC, seven commissioning earthquakes had one recorded HTTP 503 control and no
+earthquake-data request. Their acquisition receipts preserve the upstream failure. The
+shared preflight now observes a 20 s minimum on transient errors, honors longer Retry-
+After, and serializes new event checks. Completed and concurrently running BPs proceed
+under the host guard. An empty known minute and a 429 have separate stop rules.
 
 The active investigation was verified at gpt-6.2-astra max before validation. The
 former collector serialized entire transfers. A commissioning batch exposed disk-lock
