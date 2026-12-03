@@ -5,22 +5,22 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 17:20:00 UTC
-AI dollars, estimated  $309.86 cumulative | cap $1000
-AI time, estimated     max/standard 8.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              120.1813 core-h | now 8.3 busy | peak 48.9 | cap 50
-CPU allocation         25 reserved (25 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-03 17:30:00 UTC
+AI dollars, estimated  $315.26 cumulative | cap $1000
+AI time, estimated     max/standard 8.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              121.1882 core-h | now 5.6 busy | peak 48.9 | cap 50
+CPU allocation         32 reserved (32 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.65 GB | cap 500 GB
-AI estimate through    2026-12-03 17:20:00 UTC | unpriced or missing 0
+Project disk           230.67 GB | cap 500 GB
+AI estimate through    2026-12-03 17:30:00 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Catalog backprojection completed. Reviewing first-P alignments
-    and
-                       validating the Tohoku Alaska array.
+Phase                  Catalog BP complete. Tohoku Alaska frequency validation
+    completed.
+                       Publishing revised station figures.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -35,40 +35,43 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No operator hold. Alaska frequency checks and accepted-station
-    map
-                       redraws are running.
-Questions for operator  No decision pending. The gallery puts 285 imaged arrays with
-                       ambiguous first P arrivals first. | Current_sticking_points.md
-Mandalay reprocessing finished. Two independent Tohoku Alaska passbands are being imaged
-                       from archived seismograms.
-364 of 401 earthquakes imaged. Released 79.93 GB of BP plotting archives. The catalog
-                       first-P review covers 1,553 arrays.
-Next milestone         Compare Alaska source locations and point-source resolution
-    across
-                       frequency, and verify corrected station maps.
+Current constraint     No investigator hold. Catalog figures are being rebuilt from
+    archived
+                       observations and saved station corrections.
+Questions for operator  No decision pending. Review uncertain first-P alignments on the
+                       catalog record-section page. | Current_sticking_points.md
+The three-band Tohoku comparison is complete. The remaining catalog task is publishing
+                       accepted-station Figure 1 maps.
+Tohoku Alaska retained 82, 77 and 75 stations in three passbands. On 72 common stations
+    the
+                       fixed-time 101 s maxima shift 119 km and split into several
+    lobes.
+Next milestone         Verify all 1,456 revised Figure 1 PDFs against their
+    accepted-station
+                       records and GitHub manifests. Continue MUSIC reference validation
+                       beyond the published two-array comparisons.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 17:20:00 UTC
-AI dollars, estimated  $309.86 cumulative | cap $1000
-AI time, estimated     max/standard 8.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              120.1813 core-h | now 8.3 busy | peak 48.9 | cap 50
-CPU allocation         25 reserved (25 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-03 17:30:00 UTC
+AI dollars, estimated  $315.26 cumulative | cap $1000
+AI time, estimated     max/standard 8.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              121.1882 core-h | now 5.6 busy | peak 48.9 | cap 50
+CPU allocation         32 reserved (32 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.65 GB | cap 500 GB
-AI estimate through    2026-12-03 17:20:00 UTC | unpriced or missing 0
+Project disk           230.67 GB | cap 500 GB
+AI estimate through    2026-12-03 17:30:00 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Catalog backprojection completed. Reviewing first-P alignments
-    and
-                       validating the Tohoku Alaska array.
+Phase                  Catalog BP complete. Tohoku Alaska frequency validation
+    completed.
+                       Publishing revised station figures.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -83,18 +86,21 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No operator hold. Alaska frequency checks and accepted-station
-    map
-                       redraws are running.
-Questions for operator  No decision pending. The gallery puts 285 imaged arrays with
-                       ambiguous first P arrivals first. | Current_sticking_points.md
-Mandalay reprocessing finished. Two independent Tohoku Alaska passbands are being imaged
-                       from archived seismograms.
-364 of 401 earthquakes imaged. Released 79.93 GB of BP plotting archives. The catalog
-                       first-P review covers 1,553 arrays.
-Next milestone         Compare Alaska source locations and point-source resolution
-    across
-                       frequency, and verify corrected station maps.
+Current constraint     No investigator hold. Catalog figures are being rebuilt from
+    archived
+                       observations and saved station corrections.
+Questions for operator  No decision pending. Review uncertain first-P alignments on the
+                       catalog record-section page. | Current_sticking_points.md
+The three-band Tohoku comparison is complete. The remaining catalog task is publishing
+                       accepted-station Figure 1 maps.
+Tohoku Alaska retained 82, 77 and 75 stations in three passbands. On 72 common stations
+    the
+                       fixed-time 101 s maxima shift 119 km and split into several
+    lobes.
+Next milestone         Verify all 1,456 revised Figure 1 PDFs against their
+    accepted-station
+                       records and GitHub manifests. Continue MUSIC reference validation
+                       beyond the published two-array comparisons.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -116,22 +122,22 @@ compare independent MUSIC arrays for Gorkha and Tohoku.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 17:20:00 UTC
-AI dollars, estimated  $309.86 cumulative | cap $1000
-AI time, estimated     max/standard 8.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              120.1813 core-h | now 8.3 busy | peak 48.9 | cap 50
-CPU allocation         25 reserved (25 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-03 17:30:00 UTC
+AI dollars, estimated  $315.26 cumulative | cap $1000
+AI time, estimated     max/standard 8.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              121.1882 core-h | now 5.6 busy | peak 48.9 | cap 50
+CPU allocation         32 reserved (32 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.65 GB | cap 500 GB
-AI estimate through    2026-12-03 17:20:00 UTC | unpriced or missing 0
+Project disk           230.67 GB | cap 500 GB
+AI estimate through    2026-12-03 17:30:00 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Catalog backprojection completed. Reviewing first-P alignments
-    and
-                       validating the Tohoku Alaska array.
+Phase                  Catalog BP complete. Tohoku Alaska frequency validation
+    completed.
+                       Publishing revised station figures.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -146,18 +152,21 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No operator hold. Alaska frequency checks and accepted-station
-    map
-                       redraws are running.
-Questions for operator  No decision pending. The gallery puts 285 imaged arrays with
-                       ambiguous first P arrivals first. | Current_sticking_points.md
-Mandalay reprocessing finished. Two independent Tohoku Alaska passbands are being imaged
-                       from archived seismograms.
-364 of 401 earthquakes imaged. Released 79.93 GB of BP plotting archives. The catalog
-                       first-P review covers 1,553 arrays.
-Next milestone         Compare Alaska source locations and point-source resolution
-    across
-                       frequency, and verify corrected station maps.
+Current constraint     No investigator hold. Catalog figures are being rebuilt from
+    archived
+                       observations and saved station corrections.
+Questions for operator  No decision pending. Review uncertain first-P alignments on the
+                       catalog record-section page. | Current_sticking_points.md
+The three-band Tohoku comparison is complete. The remaining catalog task is publishing
+                       accepted-station Figure 1 maps.
+Tohoku Alaska retained 82, 77 and 75 stations in three passbands. On 72 common stations
+    the
+                       fixed-time 101 s maxima shift 119 km and split into several
+    lobes.
+Next milestone         Verify all 1,456 revised Figure 1 PDFs against their
+    accepted-station
+                       records and GitHub manifests. Continue MUSIC reference validation
+                       beyond the published two-array comparisons.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -285,22 +294,22 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 17:20:00 UTC
-AI dollars, estimated  $309.86 cumulative | cap $1000
-AI time, estimated     max/standard 8.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              120.1813 core-h | now 8.3 busy | peak 48.9 | cap 50
-CPU allocation         25 reserved (25 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-03 17:30:00 UTC
+AI dollars, estimated  $315.26 cumulative | cap $1000
+AI time, estimated     max/standard 8.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              121.1882 core-h | now 5.6 busy | peak 48.9 | cap 50
+CPU allocation         32 reserved (32 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.65 GB | cap 500 GB
-AI estimate through    2026-12-03 17:20:00 UTC | unpriced or missing 0
+Project disk           230.67 GB | cap 500 GB
+AI estimate through    2026-12-03 17:30:00 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Catalog backprojection completed. Reviewing first-P alignments
-    and
-                       validating the Tohoku Alaska array.
+Phase                  Catalog BP complete. Tohoku Alaska frequency validation
+    completed.
+                       Publishing revised station figures.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -315,18 +324,21 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No operator hold. Alaska frequency checks and accepted-station
-    map
-                       redraws are running.
-Questions for operator  No decision pending. The gallery puts 285 imaged arrays with
-                       ambiguous first P arrivals first. | Current_sticking_points.md
-Mandalay reprocessing finished. Two independent Tohoku Alaska passbands are being imaged
-                       from archived seismograms.
-364 of 401 earthquakes imaged. Released 79.93 GB of BP plotting archives. The catalog
-                       first-P review covers 1,553 arrays.
-Next milestone         Compare Alaska source locations and point-source resolution
-    across
-                       frequency, and verify corrected station maps.
+Current constraint     No investigator hold. Catalog figures are being rebuilt from
+    archived
+                       observations and saved station corrections.
+Questions for operator  No decision pending. Review uncertain first-P alignments on the
+                       catalog record-section page. | Current_sticking_points.md
+The three-band Tohoku comparison is complete. The remaining catalog task is publishing
+                       accepted-station Figure 1 maps.
+Tohoku Alaska retained 82, 77 and 75 stations in three passbands. On 72 common stations
+    the
+                       fixed-time 101 s maxima shift 119 km and split into several
+    lobes.
+Next milestone         Verify all 1,456 revised Figure 1 PDFs against their
+    accepted-station
+                       records and GitHub manifests. Continue MUSIC reference validation
+                       beyond the published two-array comparisons.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -451,6 +463,17 @@ separate counts.
 The one- and four-CPU runs using the same cached travel times have identical observed
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
+
+The 188-station direct-P inventory around central Alaska yielded 103 prepared vertical
+channels. Of 82 accepted at 0.25–1 Hz, 37 also enter the continental North America
+stack. The overlap is excluded from the regional sum. Greenland and Arctic Canada
+retains its 20 original stations and byte-identical peak histories.
+
+At the origin time the common 72-station half-power widths are 154 by 102 km, 101 by
+56 km and 98 by 56 km for 0.25–1, 0.4–1.5 and 0.4–2 Hz. The corresponding independent
+observations have 36, five and zero isolated source seconds. The early (22 s) maximum
+shifts less than 6 km across bands. None of the Alaska arrays establishes a rupture
+velocity.
 
 The Tohoku North American stack contains 395 stations (first-P CCC 0.642 or higher).
 The old azimuth-zero array comprises 20 Greenland and Arctic Canada stations. A 1,500
