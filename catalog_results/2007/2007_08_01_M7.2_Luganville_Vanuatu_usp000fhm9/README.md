@@ -16,7 +16,7 @@ N stations = 431. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_NA_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Luganville Vanuatu. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 431 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 35°). N stations = 431. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Luganville Vanuatu. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 431 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 35°). N stations = 431. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Luganville_Vanuatu_fig2_summary_NA_az035.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 165. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_AS_az310.pdf)**
 
-Figure 1. Vertical P seismograms for Luganville Vanuatu. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 165 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 310°). N stations = 165. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Luganville Vanuatu. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 165 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 310°). N stations = 165. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Luganville_Vanuatu_fig2_summary_AS_az310.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 24. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_AU_az260.pdf)**
 
-Figure 1. Vertical P seismograms for Luganville Vanuatu. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 2 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +60 s. Australia (azimuth 260°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Luganville Vanuatu. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 2 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +60 s. Australia (azimuth 260°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Luganville_Vanuatu_fig2_summary_AU_az260.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 26. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Luganville Vanuatu. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 26. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Luganville Vanuatu. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 26. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Luganville_Vanuatu_fig2_summary_GLOBAL_LF.pdf)**
 

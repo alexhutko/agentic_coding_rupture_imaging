@@ -16,7 +16,7 @@ N stations = 366. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Padang Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 366 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 366. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Padang Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 366 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 366. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Padang_Indonesia_fig2_summary_EU_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 166. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_AS_az015.pdf)**
 
-Figure 1. Vertical P seismograms for Padang Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 166 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 15°). N stations = 166. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Padang Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 166 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 15°). N stations = 166. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Padang_Indonesia_fig2_summary_AS_az015.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 39. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_AF_az265.pdf)**
 
-Figure 1. Vertical P seismograms for Padang Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 39 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 265°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Padang Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 2 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 39 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 265°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Padang_Indonesia_fig2_summary_AF_az265.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_AU_az120.pdf)**
 
-Figure 1. Vertical P seismograms for Padang Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 120°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Padang Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 120°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Padang_Indonesia_fig2_summary_AU_az120.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 43. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Padang Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 43. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Padang Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 43. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Padang_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 

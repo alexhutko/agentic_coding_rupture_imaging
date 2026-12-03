@@ -16,7 +16,7 @@ N stations = 646. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_NA_az065.pdf)**
 
-Figure 1. Vertical P seismograms for Adak Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 646 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 65°). N stations = 646. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Adak Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 646 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 65°). N stations = 646. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Adak_Alaska_fig2_summary_NA_az065.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 373. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_EU_az350.pdf)**
 
-Figure 1. Vertical P seismograms for Adak Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 373 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 350°). N stations = 373. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Adak Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 373 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 350°). N stations = 373. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Adak_Alaska_fig2_summary_EU_az350.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 250. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_AS_az285.pdf)**
 
-Figure 1. Vertical P seismograms for Adak Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 250 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 285°). N stations = 250. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Adak Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 250 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 285°). N stations = 250. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Adak_Alaska_fig2_summary_AS_az285.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 24. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_AU_az235.pdf)**
 
-Figure 1. Vertical P seismograms for Adak Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 235°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Adak Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 235°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Adak_Alaska_fig2_summary_AU_az235.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 28. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_AS_az300.pdf)**
 
-Figure 1. Vertical P seismograms for Adak Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 300°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Adak Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 300°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Adak_Alaska_fig2_summary_AS_az300.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 61. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Adak Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 61 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 61. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Adak Alaska. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 61 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 61. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Adak_Alaska_fig2_summary_GLOBAL_LF.pdf)**
 
