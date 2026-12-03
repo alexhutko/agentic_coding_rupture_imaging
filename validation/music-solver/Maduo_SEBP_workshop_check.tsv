@@ -1,0 +1,18 @@
+quantity	value
+MUSICBP_SEBP_revision	26ca07aa73cc9602a7f7b90737ecee8ca2b1ea5c
+runtime	GNU Octave 9.4.0
+calibration_routine	get_dS_2Dplus.m
+example_location_pairs	af04_M51,af06_M52,af08_M52 from create_ca.m
+selection	one BHZ or HHZ site present at all four events, 30 to 90 degrees from mainshock
+mainshock_eligible_vertical_stations	147
+common_vertical_stations	141
+catalog_calibrators	3
+depth_km	7.607
+reference_station	AU.KORDA
+fit_columns	3
+xy_design_rank	3
+horizontal_spread_ratio	36.92609592270143
+offset_max_abs_s	0.42530687520319577
+north_max_abs_s_per_km	0.036591457809988105
+east_max_abs_s_per_km	0.012093385831974392
+independent_aftershocks_tested	0

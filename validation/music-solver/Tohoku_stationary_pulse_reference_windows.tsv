@@ -1,0 +1,8 @@
+window_center_s	stations	array_azimuth_deg	absolute_window_beam_peak_km	reference_window_beam_peak_km	reference_window_MUSIC_peak_km	absolute_beam_max_over_power_at_true_source
+24	395	47.039	-12.0	0.0	0.0	1.19163
+26	395	47.039	-8.0	0.0	0.0	1.07879
+28	395	47.039	-4.0	0.0	0.0	1.01894
+30	395	47.039	0.0	0.0	0.0	1.00000
+32	395	47.039	4.0	0.0	0.0	1.01896
+34	395	47.039	8.0	0.0	0.0	1.07897
+36	395	47.039	12.0	0.0	0.0	1.19226
