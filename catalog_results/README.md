@@ -47,7 +47,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2002-09-08](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | [Aitape Papua New Guinea](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 22 | 4 |
 | [2002-10-10](2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) | 7.6 | [Manokwari Indonesia](2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) | 22 | 4 |
 | [2002-11-02](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 7.4 | [Sinabang Indonesia](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 22 | 4 |
-| [2002-11-03](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | 7.9 | [Denali Fault Alaska](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | 32 | 6 |
+| [2002-11-03](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | 7.9 | [Denali, Alaska](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | 32 | 6 |
 | [2002-11-17](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md) | 7.3 | [Dolinsk Russia](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md) | 27 | 5 |
 | [2003-01-20](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/README.md) | 7.3 | [Kirakira Solomon Islands](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/README.md) | 22 | 4 |
 | [2003-01-22](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/README.md) | 7.6 | [Cuyutlan Mexico](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/README.md) | 17 | 3 |
@@ -78,7 +78,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2004-11-26](2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/README.md) | 7.1 | [Nabire Indonesia](2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/README.md) | 22 | 4 |
 | [2004-11-28](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/README.md) | 7 | [Nemuro Japan](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/README.md) | 37 | 7 |
 | [2004-12-23](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md) | 8.1 | [Tasman Sea](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md) | 17 | 3 |
-| [2004-12-26](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | [Sumatra Andaman](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 22 | 4 |
+| [2004-12-26](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | [Sumatra–Andaman](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 22 | 4 |
 | [2004-12-26](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/README.md) | 7.2 | [Sabang Indonesia](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/README.md) | 22 | 4 |
 | [2005-02-05](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/README.md) | 7.1 | [Palimbang Philippines](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/README.md) | 22 | 4 |
 | [2005-03-02](2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/README.md) | 7.1 | [Banda Sea](2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/README.md) | 22 | 4 |
@@ -125,7 +125,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2008-03-20](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) | 7.2 | [Hotan China](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) | 32 | 6 |
 | [2008-04-09](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/README.md) | 7.3 | [Isangel Vanuatu](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/README.md) | 37 | 7 |
 | [2008-04-12](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) | 7.1 | [Macquarie Island region](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) | 27 | 5 |
-| [2008-05-12](2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | [Wenchuan](2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 37 | 7 |
+| [2008-05-12](2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | [Wenchuan, China](2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 37 | 7 |
 | [2008-06-30](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) | 7 | [South Sandwich Islands region](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) | 27 | 5 |
 | [2008-07-05](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) | 7.7 | [Sea of Okhotsk](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) | 32 | 6 |
 | [2008-07-19](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/README.md) | 7 | [Namie Japan](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/README.md) | 32 | 6 |
@@ -152,7 +152,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2010-01-03](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/README.md) | 7.1 | [Gizo Solomon Islands](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/README.md) | 12 | 2 |
 | [2010-01-12](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/README.md) | 7 | [Leogane Haiti](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/README.md) | 22 | 4 |
 | [2010-02-26](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) | 7 | [Katsuren haebaru Japan](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) | 27 | 5 |
-| [2010-02-27](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) | 8.8 | [Maule](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) | 32 | 6 |
+| [2010-02-27](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) | 8.8 | [Maule, Chile](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) | 32 | 6 |
 | [2010-02-27](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/README.md) | 7.4 | [Lebu Chile](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/README.md) | 12 | 2 |
 | [2010-03-11](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/README.md) | 7 | [Santa Cruz Chile](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/README.md) | 17 | 3 |
 | [2010-04-04](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) | 7.2 | [Sierra El Mayor B C Mexico](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) | 27 | 5 |
@@ -178,7 +178,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2011-01-13](https://earthquake.usgs.gov/earthquakes/eventpage/usp000ht15) | 7 | Tadine New Caledonia · 60 s without data during the waveform control | — | — |
 | [2011-01-18](https://earthquake.usgs.gov/earthquakes/eventpage/usp000htb4) | 7.2 | Dalbandin Pakistan · 60 s without data during the waveform control | — | — |
 | [2011-03-09](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/README.md) | 7.3 | [Funato Japan](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/README.md) | 6 | 1 |
-| [2011-03-11](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | [Tohoku](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 37 | 7 |
+| [2011-03-11](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | [Tohoku, Japan](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 37 | 7 |
 | [2011-03-11](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hvpa) | 7.9 | Arai Japan · Too few usable stations for an array | — | — |
 | [2011-03-11](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/README.md) | 7.7 | [Kamaishi Japan](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/README.md) | 6 | 1 |
 | [2011-04-07](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/README.md) | 7.1 | [Ishinomaki Japan](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/README.md) | 12 | 2 |
@@ -251,7 +251,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2015-06-17](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | 7 | [Southern Mid Atlantic Ridge](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | 6 | 1 |
 | [2015-07-18](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/README.md) | 7 | [Lata Solomon Islands](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/README.md) | 27 | 5 |
 | [2015-07-27](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 7 | [Abepura Indonesia](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 32 | 6 |
-| [2015-09-16](2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md) | 8.3 | [Illapel](2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md) | 27 | 5 |
+| [2015-09-16](2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md) | 8.3 | [Illapel, Chile](2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md) | 27 | 5 |
 | [2015-09-16](2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/README.md) | 7 | [Illapel Chile](2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/README.md) | 6 | 1 |
 | [2015-10-20](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) | 7.1 | [Port Olry Vanuatu](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) | 22 | 4 |
 | [2015-10-26](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md) | 7.5 | [Hindu Kush region Afghanistan](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md) | 12 | 2 |
@@ -271,7 +271,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2016-08-19](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | [South Georgia Island region](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 17 | 3 |
 | [2016-08-29](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | [North of Ascension Island](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 12 | 2 |
 | [2016-09-01](https://earthquake.usgs.gov/earthquakes/eventpage/us10006jbi) | 7 | Gisborne New Zealand · Too few usable stations for an array | — | — |
-| [2016-11-13](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | [Amberley New Zealand](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 37 | 7 |
+| [2016-11-13](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | [Kaikōura, New Zealand](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 37 | 7 |
 | [2016-12-08](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 7.8 | [Kirakira Solomon Islands](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 6 | 1 |
 | [2016-12-17](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 7.9 | [Kokopo Papua New Guinea](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 12 | 2 |
 | [2016-12-25](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | [Quellon Chile](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 12 | 2 |
@@ -292,7 +292,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2018-08-24](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/README.md) | 7.1 | [Inapari Peru](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/README.md) | 27 | 5 |
 | [2018-08-29](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md) | 7.1 | [Tadine New Caledonia](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md) | 27 | 5 |
 | [2018-09-06](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md) | 7.9 | [Levuka Fiji](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md) | 27 | 5 |
-| [2018-09-28](2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | [Palu](2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 32 | 6 |
+| [2018-09-28](2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | [Palu, Indonesia](2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 32 | 6 |
 | [2018-10-10](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) | 7 | [Kimbe Papua New Guinea](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) | 27 | 5 |
 | [2018-11-30](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/README.md) | 7.1 | [Point MacKenzie Alaska](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/README.md) | 37 | 7 |
 | [2018-12-05](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | [Tadine New Caledonia](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 37 | 7 |
@@ -352,7 +352,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2023-01-09](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) | 7.6 | [Pulau Pulau Tanimbar Indonesia](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) | 6 | 1 |
 | [2023-01-18](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) | 7 | [Tobelo Indonesia](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) | 6 | 1 |
 | [2023-02-06](2023/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md) | 7.8 | [Pazarcik](2023/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md) | 17 | 3 |
-| [2023-02-06](2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | [Elbistan Turkiye](2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 37 | 7 |
+| [2023-02-06](2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | [Elbistan, Türkiye](2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 37 | 7 |
 | [2023-03-16](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/README.md) | 7 | [Kermadec Islands region](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/README.md) | 12 | 2 |
 | [2023-04-02](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/README.md) | 7 | [Ambunti Papua New Guinea](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/README.md) | 6 | 1 |
 | [2023-04-14](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/README.md) | 7 | [Java Indonesia](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/README.md) | 12 | 2 |
@@ -379,7 +379,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 | [2024-12-17](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/README.md) | 7.3 | [Port Vila Vanuatu](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/README.md) | 12 | 2 |
 | [2025-01-07](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) | 7.1 | [Southern Tibetan Plateau](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) | 22 | 4 |
 | [2025-02-08](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/README.md) | 7.6 | [George Town Cayman Islands](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/README.md) | 17 | 3 |
-| [2025-03-28](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | [Mandalay Myanmar](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 32 | 6 |
+| [2025-03-28](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | [Mandalay, Myanmar](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 32 | 6 |
 | [2025-03-30](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/README.md) | 7 | [Pangai Tonga](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/README.md) | 17 | 3 |
 | [2025-05-02](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) | 7.4 | [Drake Passage](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) | 27 | 5 |
 | [2025-07-16](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/README.md) | 7.3 | [Sand Point Alaska](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/README.md) | 17 | 3 |
