@@ -16,7 +16,7 @@ N stations = 550. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hyuganada_Sea_Japan_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Hyuganada Sea Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 22 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 550 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 550. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hyuganada Sea Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 22 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 550 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 550. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hyuganada_Sea_Japan_fig2_summary_EU_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 223. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hyuganada_Sea_Japan_fig1_data_AK_az025.pdf)**
 
-Figure 1. Vertical P seismograms for Hyuganada Sea Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 223 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 223. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hyuganada Sea Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 223 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 223. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hyuganada_Sea_Japan_fig2_summary_AK_az025.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 27. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Hyuganada_Sea_Japan_fig1_data_AU_az170.pdf)**
 
-Figure 1. Vertical P seismograms for Hyuganada Sea Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 170°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Hyuganada Sea Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 170°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Hyuganada_Sea_Japan_fig2_summary_AU_az170.pdf)**
 

@@ -16,7 +16,7 @@ N stations = 133. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Pedro_de_Atacama_Chile_fig1_data_NA_az350.pdf)**
 
-Figure 1. Vertical P seismograms for San Pedro de Atacama Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 133 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 350°). N stations = 133. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Pedro de Atacama Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 133 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 350°). N stations = 133. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Pedro_de_Atacama_Chile_fig2_summary_NA_az350.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 65. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Pedro_de_Atacama_Chile_fig1_data_EU_az055.pdf)**
 
-Figure 1. Vertical P seismograms for San Pedro de Atacama Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 65 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 55°). N stations = 65. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Pedro de Atacama Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 65 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 55°). N stations = 65. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Pedro_de_Atacama_Chile_fig2_summary_EU_az055.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Pedro_de_Atacama_Chile_fig1_data_NA_az300.pdf)**
 
-Figure 1. Vertical P seismograms for San Pedro de Atacama Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 300°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Pedro de Atacama Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 300°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Pedro_de_Atacama_Chile_fig2_summary_NA_az300.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Pedro_de_Atacama_Chile_fig1_data_ANT_az170.pdf)**
 
-Figure 1. Vertical P seismograms for San Pedro de Atacama Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica and southern South America. N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Pedro de Atacama Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica and southern South America. N stations = 15. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
 
 **[Beam power and source locations](San_Pedro_de_Atacama_Chile_fig2_summary_ANT_az170.pdf)**
 
