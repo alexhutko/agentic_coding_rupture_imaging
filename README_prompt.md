@@ -6,15 +6,15 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-03 19:20:00 UTC
-AI dollars, estimated  $334.97 cumulative | cap $1000
-AI time, estimated     max/standard 9.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              123.4503 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 38.4 available incl. reserved
+RUPTURE IMAGING   2026-12-03 19:30:00 UTC
+AI dollars, estimated  $338.70 cumulative | cap $1000
+AI time, estimated     max/standard 9.68 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              123.7653 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 39.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           231.29 GB | cap 500 GB
-AI estimate through    2026-12-03 19:19:37 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           231.34 GB | cap 500 GB
+AI estimate through    2026-12-03 19:30:00 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
