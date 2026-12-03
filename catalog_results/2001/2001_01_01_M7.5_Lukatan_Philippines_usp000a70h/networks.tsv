@@ -1,0 +1,19 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+CN	1	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	5	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+IC	5	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	15	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IS	1	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
+IU	18	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	9	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	3	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+XE	16	Broadband Experiment Across the Alaska Range	10.7914/SN/XE_1999	https://www.fdsn.org/networks/detail/XE_1999/
+XG	22	Eastern Turkey Seismic Experiment: Lithospheric Structure in an Active Continental Collision Zone	10.7914/SN/XG_1999	https://www.fdsn.org/networks/detail/XG_1999/
+XI	5	Seismic Investigation of Deep Structure Beneath the Ethiopian Plateau and Afar Depression	10.7914/SN/XI_2000	https://www.fdsn.org/networks/detail/XI_2000/
+YB	12	Central Zagros 2001 transect	10.15778/RESIF.YB2000	https://www.fdsn.org/networks/detail/YB_2000/
+YR	2	Horn of Africa (Ethiopa, Yemen) broad-band experiment	10.15778/RESIF.YR1999	https://www.fdsn.org/networks/detail/YR_1999/
+YY	2	NCISP1	10.7914/SN/YY_2000	https://www.fdsn.org/networks/detail/YY_2000/
+ZF	1	Hawaii Plume		https://www.fdsn.org/networks/detail/ZF_1999/
+ZR	18	DESERT		https://www.fdsn.org/networks/detail/ZR_2000/

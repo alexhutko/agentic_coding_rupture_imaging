@@ -1,0 +1,23 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AZ	5	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	15	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CN	2	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+DK	1	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+IC	1	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	10	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	21	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	10	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	3	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+LB	3	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+NN	2	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NO	1	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+US	1	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+XB	2	Array studies of anisotropy and converted phases in the Marlborough Fault Zone of New Zealand	10.7914/SN/XB_2000	https://www.fdsn.org/networks/detail/XB_2000/
+XN	2	Parkfield Passive Seismic Array	10.7914/SN/XN_2000	https://www.fdsn.org/networks/detail/XN_2000/
+XT	4	Tonga-Fiji Dual Array Experiment	10.7914/SN/XT_2001	https://www.fdsn.org/networks/detail/XT_2001/
+YL	5	Himalayan Seismotectonics, Nepal and Tibet	10.7914/SN/YL_2001	https://www.fdsn.org/networks/detail/YL_2001/
+YT	9	West Kunlun 2001 transect	10.15778/RESIF.YT2001	https://www.fdsn.org/networks/detail/YT_2001/
+YY	14	NCISP1	10.7914/SN/YY_2000	https://www.fdsn.org/networks/detail/YY_2000/
+ZQ	16	NCISP2	10.7914/SN/ZQ_2001	https://www.fdsn.org/networks/detail/ZQ_2001/

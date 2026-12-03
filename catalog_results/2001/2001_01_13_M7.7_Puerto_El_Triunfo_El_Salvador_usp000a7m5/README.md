@@ -1,0 +1,95 @@
+# M7.7 Puerto El Triunfo El Salvador · 2001-01-13
+
+Origin 2001-01-13T17:33:32.380000Z at 13.049°, -88.660°, depth 60.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000a7m5) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/README.pdf)
+
+![Stations retained by each array](Puerto_El_Triunfo_El_Salvador_station_arrays.png)
+
+Station coverage for the M7.7 Puerto El Triunfo El Salvador earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Puerto_El_Triunfo_El_Salvador_station_arrays.pdf)
+
+Puerto El Triunfo El Salvador. Figure 5. All arrays for the event of 2001-01-13T17:33:32 (M 7.7). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Puerto_El_Triunfo_El_Salvador_fig5_arrays.pdf)
+
+Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
+
+## North America (azimuth 335°)
+
+N stations = 112. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Puerto_El_Triunfo_El_Salvador_fig1_data_NA_az335.pdf)**
+
+Figure 1. Vertical P seismograms for Puerto El Triunfo El Salvador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 335°). N stations = 112. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Puerto_El_Triunfo_El_Salvador_fig2_summary_NA_az335.pdf)**
+
+Figure 2. Puerto El Triunfo El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. North America (azimuth 335°). N stations = 112. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Puerto_El_Triunfo_El_Salvador_fig3_velocity_NA_az335.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 3. Rupture speed estimate for the event of 2001-01-13T17:33:32, array NA_az335. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power- weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. North America (azimuth 335°). N stations = 112. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Puerto_El_Triunfo_El_Salvador_fig4_arf_NA_az335.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 4.43435 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. North America (azimuth 335°). N stations = 112. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](Puerto_El_Triunfo_El_Salvador_fig6_linear_vs_root_NA_az335.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. North America (azimuth 335°). N stations = 112. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Puerto_El_Triunfo_El_Salvador_anim_NA_az335.mp4)**
+
+Movie. Puerto El Triunfo El Salvador. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point- source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. North America (azimuth 335°). N stations = 112. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Europe (azimuth 35°)
+
+N stations = 69. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Puerto_El_Triunfo_El_Salvador_fig1_data_EU_az035.pdf)**
+
+Figure 1. Vertical P seismograms for Puerto El Triunfo El Salvador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 35°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Puerto_El_Triunfo_El_Salvador_fig2_summary_EU_az035.pdf)**
+
+Figure 2. Puerto El Triunfo El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Puerto_El_Triunfo_El_Salvador_fig3_velocity_EU_az035.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 3. Rupture speed estimate for the event of 2001-01-13T17:33:32, array EU_az035. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power- weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Europe (azimuth 35°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Puerto_El_Triunfo_El_Salvador_fig4_arf_EU_az035.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 4.43435 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 35°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](Puerto_El_Triunfo_El_Salvador_fig6_linear_vs_root_EU_az035.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 35°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Puerto_El_Triunfo_El_Salvador_anim_EU_az035.mp4)**
+
+Movie. Puerto El Triunfo El Salvador. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point- source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 35°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## South America (azimuth 145°)
+
+N stations = 29. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Puerto_El_Triunfo_El_Salvador_fig1_data_SA_az145.pdf)**
+
+Figure 1. Vertical P seismograms for Puerto El Triunfo El Salvador. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 145°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Puerto_El_Triunfo_El_Salvador_fig2_summary_SA_az145.pdf)**
+
+Figure 2. Puerto El Triunfo El Salvador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines in panel b give 2, 3 and 4 km/s. Each curve in panel c is normalized to its own maximum. South America (azimuth 145°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Puerto_El_Triunfo_El_Salvador_fig3_velocity_SA_az145.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 3. Rupture speed estimate for the event of 2001-01-13T17:33:32, array SA_az145. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power- weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. South America (azimuth 145°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Puerto_El_Triunfo_El_Salvador_fig4_arf_SA_az145.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 4.43435 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both snapshot series use the observed local maxima marked on the lower left curve, including its 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 145°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Linear and second-root stacks](Puerto_El_Triunfo_El_Salvador_fig6_linear_vs_root_SA_az145.pdf)**
+
+Puerto El Triunfo El Salvador. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. South America (azimuth 145°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Puerto_El_Triunfo_El_Salvador_anim_SA_az145.mp4)**
+
+Movie. Puerto El Triunfo El Salvador. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point- source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. South America (azimuth 145°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

@@ -1,0 +1,20 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AZ	8	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BK	17	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+CN	1	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+DK	1	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	5	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+II	4	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	12	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+LB	3	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+NC	2	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+PN	1	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
+US	19	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UU	5	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+UW	3	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+WY	1	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
+XJ	3	Eastern Snake River Plain Experiment, Shear-wave Splitting in the Snake River Plain	10.7914/SN/XJ_2000	https://www.fdsn.org/networks/detail/XJ_2000/
+XR	3	The Florida to Edmonton Broadband Experiment	10.7914/SN/XR_2001	https://www.fdsn.org/networks/detail/XR_2001/
+YK	2	Coordinated Seismic Experiment in the Azores		https://www.fdsn.org/networks/detail/YK_2000/
