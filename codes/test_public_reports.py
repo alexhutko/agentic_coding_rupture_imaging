@@ -42,6 +42,18 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(marks, [10, 20, 30, 40, 50, 60])
         self.assertFalse(scheduled_report_due(hour + 601, hour + 600))
 
+    def test_uncommitted_landing_edit_does_not_hold_the_handoff(self):
+        from resource_monitoring.status import LIVE_PATHS, publishable_reports
+
+        original = "Title\n<!-- live -->old status<!-- /live -->\nMethods"
+        updated = original.replace("old status", "new status")
+        self.assertEqual(publishable_reports(original, updated), LIVE_PATHS)
+        paths = publishable_reports(original, updated + " under review")
+        self.assertIn("README_prompt.md", paths)
+        self.assertIn("pdfs/README_prompt.pdf", paths)
+        self.assertNotIn("README.md", paths)
+        self.assertNotIn("pdfs/README.pdf", paths)
+
     def test_wrapped_copy_preserves_long_station_rows_in_raw_table(self):
         from tempfile import TemporaryDirectory
         from unittest.mock import patch

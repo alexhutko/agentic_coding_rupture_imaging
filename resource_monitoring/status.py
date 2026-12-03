@@ -198,6 +198,20 @@ def push(tip):
         raise ValueError("Remote revision mismatch")
 
 
+def publishable_reports(committed_landing, working_landing):
+    """Keep the handoff publishing during edits to the scientific landing text."""
+    def outside(text):
+        start, marker, tail = text.partition("<!-- live -->")
+        _, end, after = tail.partition("<!-- /live -->")
+        if not marker or not end:
+            raise ValueError("Missing live section")
+        return start.rstrip(), after.rstrip()
+
+    if outside(committed_landing) != outside(working_landing):
+        return [n for n in LIVE_PATHS if n not in {"README.md", "pdfs/README.pdf"}]
+    return LIVE_PATHS
+
+
 def publish():
     if not (STATE / "restart-publish").exists():
         return
@@ -214,17 +228,7 @@ def publish():
         else:
             return
 
-    def outside(text):
-        start, marker, tail = text.partition("<!-- live -->")
-        _, end, after = tail.partition("<!-- /live -->")
-        if not marker or not end:
-            raise ValueError("Missing live section")
-        return start.rstrip(), after.rstrip()
-
-    if outside(git("show", "HEAD:README.md")) != outside(
-        (REPO / "README.md").read_text()
-    ):
-        return
+    paths = publishable_reports(git("show", "HEAD:README.md"), (REPO / "README.md").read_text())
     for n in LIVE_PATHS:
         if (REPO / n).resolve() != REPO / n:
             raise ValueError("Unexpected report path")
@@ -234,14 +238,14 @@ def publish():
             (REPO / n).read_text(),
         ):
             raise ValueError("Unsafe report content")
-    if git("diff", "--name-only", "--", *LIVE_PATHS):
+    if git("diff", "--name-only", "--", *paths):
         git(
             "commit",
             "--only",
             "-m",
             "Refresh project operating status",
             "--",
-            *LIVE_PATHS,
+            *paths,
         )
         head = git("rev-parse", "HEAD")
         write(STATE / "restart-pending-tip", head)
