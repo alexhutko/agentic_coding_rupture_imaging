@@ -14,7 +14,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Southeast_of_the_Loyalty_Islands_fig1_data_AU_az275.pdf)**
 
-Figure 1. Vertical P seismograms for Southeast of the Loyalty Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 275°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southeast of the Loyalty Islands. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 275°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southeast_of_the_Loyalty_Islands_fig2_summary_AU_az275.pdf)**
 

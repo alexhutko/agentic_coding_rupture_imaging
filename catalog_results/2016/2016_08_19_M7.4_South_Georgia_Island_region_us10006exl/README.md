@@ -16,7 +16,7 @@ N stations = 116. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_Georgia_Island_region_fig1_data_SA_az325.pdf)**
 
-Figure 1. Vertical P seismograms for South Georgia Island region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 116 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 325°). N stations = 116. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South Georgia Island region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 116 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 325°). N stations = 116. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_Georgia_Island_region_fig2_summary_SA_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_Georgia_Island_region_fig1_data_AF_az085.pdf)**
 
-Figure 1. Vertical P seismograms for South Georgia Island region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 85°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South Georgia Island region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 85°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_Georgia_Island_region_fig2_summary_AF_az085.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_Georgia_Island_region_fig1_data_EU_az010.pdf)**
 
-Figure 1. Vertical P seismograms for South Georgia Island region. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 10°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South Georgia Island region. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 10°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_Georgia_Island_region_fig2_summary_EU_az010.pdf)**
 
