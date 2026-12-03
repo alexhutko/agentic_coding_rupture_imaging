@@ -125,6 +125,8 @@ def event_results(task):
         scores = saved_late_correlations(folder, entries, stations, archive_for)
         for row in entries:
             a = row["array"]
+            if arrays.get(a, {}).get("region"):
+                row["region"] = arrays[a]["region"]
             old = [v for v in stations if v["array"] == a]
             cc = np.array([scores[(a, r["station"])] for r in old])
             for r, c in zip(old, cc, strict=True):
@@ -207,7 +209,7 @@ def panel(ax, row, data, key, small_title=False):
         title = f"{tag}  ·  ends +{float(row[n]):g} s"
     else:
         place = row["place"].split(",")[0].replace("_", " ")
-        region = array_name(row["array"])
+        region = row.get("region", array_name(row["array"]))
         if " (azimuth " in region:
             region = region.replace(" (azimuth ", " ").removesuffix(")")
         title = f"M{float(row['mag']):.1f} {place}\n{row['event'][:10].replace('_', '-')}  ·  {region}  ·  N={row['stations']}"
@@ -289,7 +291,7 @@ def sheet(job):
                             ax.text(
                                 0,
                                 1.21,
-                                f"M{float(row['mag']):.1f} {row['place']}  ·  {row['array']}  ·  N={row['stations']}",
+                                f"M{float(row['mag']):.1f} {row['place']}  ·  {row.get('region', row['array'])}  ·  N={row['stations']}",
                                 transform=ax.transAxes,
                                 fontsize=7.3,
                                 weight="bold",
@@ -420,6 +422,11 @@ The four window trials use all originally accepted station pairs, fixed polarity
 A first-P flag means at least three stations and 15% of the array differ by more than 1 s among window choices, the early CCC distribution is weak (10th percentile below 0.45 or at least a quarter below 0.70), the 30% crossing is late or unmet, or a sizable group differs from the production shifts by over 2 s. A separate late-waveform flag marks at least three traces and 20% of the array below 0.70 in the last ten seconds shown. Later radiation can vary with azimuth even when the first P is well aligned. Arrays below ten stations are listed for review. A single station has no independent stack CCC. Network credits and station coordinates are on the linked catalog event pages. [MCCC method](https://doi.org/10.1785/BSSA0800010150) · [Catalog data credits](../../catalog_results/README.md)
 """
     md = [intro]
+    alaska = out.parent / "tohoku-alaska"
+    if (alaska / "Tohoku_Alaska_first_P.png").exists():
+        md.extend(["## Tohoku, Japan · Alaska-centered frequency comparison\n",
+                   "![Accepted first P arrivals in the three Alaska passbands](../tohoku-alaska/Tohoku_Alaska_first_P.png)",
+                   "The same 103 station candidates entered each frequency test. Each section shows the accepted broadband first arrivals after the MCCC solution for that imaging band. [Station measurements, windows and source images](../tohoku-alaska/README.md)\n"])
     event_rows = []
     sheets = {}
     for heading, group in groups:

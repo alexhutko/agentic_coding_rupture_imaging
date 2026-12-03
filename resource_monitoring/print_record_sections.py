@@ -25,7 +25,9 @@ from pypdf.generic import (
 def png_stream(path):
     """Keep sixteen colors for the printed linework, including the colored headings."""
     with Image.open(path) as image:
-        # The source is already indexed. Choose the print palette on a
+        if image.mode != "P":
+            image = image.convert("RGB").quantize(colors=256)
+        # Choose the print palette on a
         # thumbnail, then map the original pixels without resampling any trace.
         sample = image.copy()
         sample.thumbnail((240, 240), Image.Resampling.NEAREST)
@@ -99,10 +101,12 @@ def print_sections(markdown, source, dest, intro_pdf):
     for line in markdown.splitlines():
         if line.startswith("## "):
             section = line[3:]
-        match = re.match(r"!\[.*?\]\((figures/[^)]+\.png)\)", line)
+        match = re.match(r"!\[.*?\]\(([^)]+\.png)\)", line)
         if not match:
             continue
-        path = source.parent / match[1]
+        path = (source.parent / match[1]).resolve()
+        if not path.is_relative_to(source.parent.parent.resolve()):
+            raise ValueError(f"Record section is outside the public validation pages: {match[1]}")
         image, nx, ny = png_stream(path)
         width, height = (792, 612) if nx >= ny else (612, 792)
         page = writer.add_blank_page(width=width, height=height)

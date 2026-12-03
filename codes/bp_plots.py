@@ -707,29 +707,15 @@ def station_map(arrays, ev, out_dir, make_pdf):
     )
 
 
-def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
-    """Locate the stations and show their P arrivals on the same time axes before and after MCCC."""
-    from p_wave_sections import (
-        correlation_comb, display_bands, display_end, distance_comb, load_records,
-        normalize_rows, shifted_records, stack_cc,
-    )
-
-    d = res.get("records") or load_records(res["npz"])
-    broad, band, dt = display_bands(d["tr_bb"], d["tr_bp"], float(d["tr_dt"]))
-    t0, dist, shifts = float(d["tr_t0"]), d["used_dist"], d["used_shift"]
-    cc = stack_cc(broad, t0, dt, shifts, res["first_P_s"], res["kind"] == "global")
-    end = display_end(broad, t0, dt, shifts, par["t_end"])
-    seconds = np.arange(-5, end + dt / 2, dt)
-    shifted = normalize_rows(shifted_records(band, t0, dt, shifts, seconds))
-    stations = distance_comb(dist)
-    overlays = correlation_comb(cc, maximum=12)
+def station_cc_panels(res, ev, par, dist, azimuth, cc):
+    """Draw the Figure 1 station map with the signed broadband CCC measured on its accepted traces."""
     fig = plt.figure(figsize=(6.35, 8.35))
     gs = fig.add_gridspec(3, 2, height_ratios=[1.58, 1.15, .89],
                           left=.115, right=.97, top=.93, bottom=.065, hspace=.40, wspace=.27)
     fig.suptitle(title_text(res, ev, par), fontsize=10, y=.985)
     ax = fig.add_subplot(gs[0, 0])
     station_projection(ax, ev)
-    az = np.radians(d["used_az"])
+    az = np.radians(azimuth)
     colored = np.flatnonzero(np.isfinite(cc) & (cc >= 0))
     omitted = len(cc) - len(colored)
     # Some older stacks accepted a station at the imaging band whose broad-band
@@ -767,6 +753,35 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
         bar.ax.tick_params(labelsize=6)
     elif len(colored):
         notes.text(.01, .05, "All mapped stations have CCC = 1", fontsize=7)
+    return fig, gs, omitted
+
+
+def station_cc_caption(ev, omitted):
+    """Explain the map scale and account for any accepted station absent from the map."""
+    return (f"Figure 1. Vertical P seismograms for {ev['place']}. The map colors accepted stations by "
+             "0.02–1 Hz first-P correlation with the stack of the other stations."
+             + (f" {omitted} accepted station{'s' if omitted != 1 else ''} with negative or undefined "
+                "broadband CCC omitted from the map." if omitted else "")
+)
+
+
+def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
+    """Locate the stations and show their P arrivals on the same time axes before and after MCCC."""
+    from p_wave_sections import (
+        correlation_comb, display_bands, display_end, distance_comb, load_records,
+        normalize_rows, shifted_records, stack_cc,
+    )
+
+    d = res.get("records") or load_records(res["npz"])
+    broad, band, dt = display_bands(d["tr_bb"], d["tr_bp"], float(d["tr_dt"]))
+    t0, dist, shifts = float(d["tr_t0"]), d["used_dist"], d["used_shift"]
+    cc = stack_cc(broad, t0, dt, shifts, res["first_P_s"], res["kind"] == "global")
+    end = display_end(broad, t0, dt, shifts, par["t_end"])
+    seconds = np.arange(-5, end + dt / 2, dt)
+    shifted = normalize_rows(shifted_records(band, t0, dt, shifts, seconds))
+    stations = distance_comb(dist)
+    overlays = correlation_comb(cc, maximum=12)
+    fig, gs, omitted = station_cc_panels(res, ev, par, dist, d["used_az"], cc)
     # A shared amplitude scale for each station permits a visual timing comparison.
     corrected = shifted_records(band[stations],t0,dt,shifts[stations],seconds)
     predicted = shifted_records(band[stations],t0,dt,np.zeros(len(stations)),seconds)
@@ -790,10 +805,7 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
         ax.set(xlim=(-5,end),ylim=(-1.06,1.06),xlabel="Time after P (s)")
         ax.set_title(title,loc="left",fontsize=8)
         if col==0: ax.set_ylabel("Normalized amplitude")
-    caption=(f"Figure 1. Vertical P seismograms for {ev['place']}. The map colors accepted stations by "
-             "0.02–1 Hz first-P correlation with the stack of the other stations."
-             + (f" {omitted} accepted station{'s' if omitted != 1 else ''} with negative or undefined "
-                "broadband CCC omitted from the map." if omitted else "")
+    caption=(station_cc_caption(ev, omitted)
              + " "
              f"Panels b and c show the same {len(stations)} stations sampled by distance at the imaging band. "
              f"Panels d and e show {len(overlays)} traces sampled across the accepted CCC range and the mean of all "

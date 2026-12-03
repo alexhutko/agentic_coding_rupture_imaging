@@ -8,6 +8,11 @@ The four window trials use all originally accepted station pairs, fixed polarity
 
 A first-P flag means at least three stations and 15% of the array differ by more than 1 s among window choices, the early CCC distribution is weak (10th percentile below 0.45 or at least a quarter below 0.70), the 30% crossing is late or unmet, or a sizable group differs from the production shifts by over 2 s. A separate late-waveform flag marks at least three traces and 20% of the array below 0.70 in the last ten seconds shown. Later radiation can vary with azimuth even when the first P is well aligned. Arrays below ten stations are listed for review. A single station has no independent stack CCC. Network credits and station coordinates are on the linked catalog event pages. [MCCC method](https://doi.org/10.1785/BSSA0800010150) · [Catalog data credits](../../catalog_results/README.md)
 
+## Tohoku, Japan · Alaska-centered frequency comparison
+
+![Accepted first P arrivals in the three Alaska passbands](../tohoku-alaska/Tohoku_Alaska_first_P.png)
+The same 103 station candidates entered each frequency test. Each section shows the accepted broadband first arrivals after the MCCC solution for that imaging band. [Station measurements, windows and source images](../tohoku-alaska/README.md)
+
 ## Review these first P arrivals
 
 ![Accepted P seismograms for Mandalay, Tohoku, Sumatra–Andaman, Maule, Wharton Basin](figures/001_Mandalay_P.png)
