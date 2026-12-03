@@ -155,6 +155,8 @@ def print_docs(names):
             if name in {"Project_iteration.md", "DECISIONS.md"}
             else ""
         )
+        if name == "guides/README.md":
+            extra += "pre,table{break-inside:avoid}td:first-child{min-width:23%}"
         body = re.sub(
             r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>",
             r"<figure>\1<figcaption>\2</figcaption></figure>",

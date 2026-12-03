@@ -5,7 +5,7 @@ The catalog hypocenter and origin time define the travel-time reference.
 Query the federated inventory, read a vertical seismogram and instrument
 response at each station, and group stations by source-to-station azimuth.
 Within each array measure static corrections from the first P arrivals,
-thin unusually dense clusters, then form linear and signed Nth-root beams.
+thin unusually dense clusters, then form the signed second-root beam.
 Compute the response of the same array to a point source at the hypocenter.
 Save station lists, corrections, peak histories, selected maps and illustrated results.
 See guides/backprojection.md for units and interpretation.
@@ -57,7 +57,7 @@ import sebp
 def read_command_line():
     """Define and read the command-line options."""
     p = argparse.ArgumentParser(
-        description="Teleseismic P-wave backprojection (linear and Nth-root beam stacking).",
+        description="Teleseismic P-wave backprojection with signed second-root stacking.",
         epilog="Example: ./run_BP.py -lat -36.122 -lon -72.898 -depth 22.9 "
         "-time 2010-02-27T06:34:11.53 -mag 8.8",
     )
@@ -91,6 +91,8 @@ def read_command_line():
         default="auto",
         help="auto, NA/EU/AU azimuth windows, Alaska (stations within 1,500 km of central Alaska), or none",
     )
+    p.add_argument("-azimuth", type=float, help="center of the array in degrees clockwise from source north")
+    p.add_argument("-station-list", help="restrict selection to the station column of this TSV")
     p.add_argument("-only-array", metavar="ARRAY", help="process one named array after the usual selection")
     p.add_argument(
         "-narrays",
@@ -175,9 +177,9 @@ def read_command_line():
     )
     p.add_argument(
         "-nroot",
-        type=int,
+        type=int, choices=(2,),
         default=bp_params.NROOT,
-        help="stacking root N of the main result (1 = linear)",
+        help="stacking root N of the main result (2)",
     )
     p.add_argument(
         "-twin",
@@ -283,6 +285,7 @@ def read_command_line():
         default=os.path.join(HERE, "..", "data", "backprojection"),
         help="data cache directory",
     )
+    p.add_argument("-align-only", action="store_true", help="Write the selected stations and P corrections for MUSIC or a matched comparison, then finish")
     p.add_argument("-noanim", action="store_true", help="skip the animation")
     imaging_options.add_options(p, "bp")
     return p.parse_args()
@@ -791,7 +794,7 @@ def image_array(job, res, wave, sta_info):
         par["nroot"],
         t_win,
         par["t_avg"],
-        sampling=par["sampling"],
+        sampling=par["sampling"], root_only=True,
     )
     tau = cube["tau"]
     res["grid_without_direct_p"] = int((~cube["direct_p"]).sum())
@@ -821,7 +824,7 @@ def image_array(job, res, wave, sta_info):
         t_win,
         par["t_avg"],
         sampling=par["sampling"],
-        point_source=shared_pulse,
+        point_source=shared_pulse, root_only=True,
     )
     timing["point_source_beams"] = time.time() - response_start
     timing["stack"] = time.time() - t1
@@ -830,45 +833,43 @@ def image_array(job, res, wave, sta_info):
     # Step 12. Peaks, rupture metrics, quality grade.
     # ------------------------------------------------------------------
     n_lat, n_lon = len(lat_vec), len(lon_vec)
-    pk, pk_arf = {}, {}
-    for key in ["lin", "root"]:
-        pk[key] = bp_metrics.peaks(cube[key], tau, glat, glon, cube["direct_p"])
-        clean, shape = bp_metrics.isolated_power_peaks(
-            cube[key], arf[key], (n_lat, n_lon), par["peak_fraction"], cube["direct_p"]
+    observed_peak = bp_metrics.peaks(cube["root"], tau, glat, glon, cube["direct_p"])
+    clean, shape = bp_metrics.isolated_power_peaks(
+        cube["root"], arf["root"], (n_lat, n_lon), par["peak_fraction"], cube["direct_p"]
+    )
+    observed_peak["clean"], observed_peak["threshold"] = clean, par["peak_fraction"]
+    with open(
+        os.path.join(job["out_dir"], "peak-shape_" + name + "_root.tsv"), "w"
+    ) as log:
+        print(
+            "time_s\tn_half_power_lobes\tmain_lobe_cells\tfraction_inside_array_response\tassessment",
+            file=log,
         )
-        pk[key]["clean"], pk[key]["threshold"] = clean, par["peak_fraction"]
-        with open(
-            os.path.join(job["out_dir"], "peak-shape_" + name + "_" + key + ".tsv"), "w"
-        ) as log:
+        for t, vals in zip(tau, shape):
             print(
-                "time_s\tn_half_power_lobes\tmain_lobe_cells\tfraction_inside_array_response\tassessment",
+                "%g" % t,
+                vals[0],
+                vals[1],
+                "%.4f" % vals[2],
+                vals[3],
+                sep="\t",
                 file=log,
             )
-            for t, vals in zip(tau, shape):
-                print(
-                    "%g" % t,
-                    vals[0],
-                    vals[1],
-                    "%.4f" % vals[2],
-                    vals[3],
-                    sep="\t",
-                    file=log,
-                )
-        pk_arf[key] = bp_metrics.peaks(arf[key], tau, glat, glon, cube["direct_p"])
-        bp_metrics.write_peak_history(job["out_dir"], ev, name, key, pk[key], pk_arf[key])
-        res["arf_" + key] = bp_metrics.arf_metrics(
-            arf[key], tau, glat, glon, lat_vec, lon_vec, ev["lat"], ev["lon"]
-        )
-        res["m_" + key] = bp_metrics.rupture_metrics(
-            pk[key], ev["lat"], ev["lon"], n_lat, n_lon, res["arf_" + key]
-        )
+    point_peak = bp_metrics.peaks(arf["root"], tau, glat, glon, cube["direct_p"])
+    bp_metrics.write_peak_history(job["out_dir"], ev, name, "root", observed_peak, point_peak)
+    res["arf_root"] = bp_metrics.arf_metrics(
+        arf["root"], tau, glat, glon, lat_vec, lon_vec, ev["lat"], ev["lon"]
+    )
+    res["m_root"] = bp_metrics.rupture_metrics(
+        observed_peak, ev["lat"], ev["lon"], n_lat, n_lon, res["arf_root"]
+    )
     bp_metrics.write_peaks(
         os.path.join(job["out_dir"], "peaks_%s.txt" % name),
         tau,
-        pk["lin"],
-        pk["root"],
-        pk_arf["lin"],
-        pk_arf["root"],
+        None,
+        observed_peak,
+        None,
+        point_peak,
         par["nroot"],
     )
 
@@ -877,7 +878,7 @@ def image_array(job, res, wave, sta_info):
     res["grade"], res["reasons"], res["warnings"] = bp_metrics.quality(m, sta_info, par)
 
     # Only the selected static maps and the station data needed to rebuild
-    # a movie go to disk. The four time-dependent power fields stay in RAM.
+    # a movie go to disk. Observed and point-source power fields stay in RAM.
     import bp_plots
 
     fields = dict(
@@ -887,12 +888,10 @@ def image_array(job, res, wave, sta_info):
         lat_vec=lat_vec,
         lon_vec=lon_vec,
         direct_p=cube["direct_p"],
-        lin=cube["lin"],
         root=cube["root"],
-        arf_lin=arf["lin"],
         arf_root=arf["root"],
     )
-    histories = {**pk, **{"arf_" + k: v for k, v in pk_arf.items()}}
+    histories = {"root": observed_peak, "arf_root": point_peak}
     res["npz"] = os.path.join(job["out_dir"], "plot_" + name + ".npz")
     compact_start = time.time()
     np.savez(
@@ -952,7 +951,7 @@ def main():
     ev["id"] = ev_id
     from pathlib import Path
 
-    with (Path(__file__).resolve().parents[1] / "catalog/events.csv").open() as cat:
+    with bp_params.catalog_file("events.csv").open() as cat:
         row = next((r for r in csv.DictReader(cat) if r["event_name"] == ev_id), None)
     ev["place"] = ev_id.replace("_", " ")
     if row:
@@ -965,6 +964,7 @@ def main():
         "2008-05-12T06:28": "Wenchuan, China",
         "2002-11-03T22:12": "Denali, Alaska",
         "2018-09-28T10:02": "Palu, Indonesia",
+        "2015-04-25T06:11": "Gorkha, Nepal",
         "2004-12-26T00:58": "Sumatra–Andaman",
         "2015-09-16T22:54": "Illapel, Chile",
         "2012-04-11T08:38": "Wharton Basin",
@@ -1063,6 +1063,7 @@ def main():
     par["snrmin"] = args.snrmin
     par["norefine"] = args.norefine
     par["normwin"] = args.normwin
+    par["root_only"] = True
     par["ttmodel"] = args.ttmodel
     par["azwidth"] = args.azwidth
     par["narrays"] = (
@@ -1187,8 +1188,16 @@ def main():
         ],
         dtype=bool,
     )
+    if args.station_list:
+        with Path(args.station_list).open() as f:
+            allowed = {row["station"] for row in csv.DictReader(f, delimiter="\t")}
+        has_data &= np.array([bp_data.station_id(sta, i) in allowed for i in range(len(has_data))])
     n_thinned = int(has_data.sum())
-    if args.arrays == "Alaska":
+    if args.azimuth is not None:
+        if not 0 <= args.azimuth <= 360 or not 0 < par["azwidth"] <= 180:
+            raise SystemExit("Choose an azimuth in 0–360° and a half-width in (0, 180]°.")
+        arrays = bp_data.azimuth_array(sta, has_data, args.azimuth % 360, par["azwidth"], args.minarr)
+    elif args.arrays == "Alaska":
         arrays = bp_data.alaska_array(sta, has_data, args.minarr, args.fmax)
     elif args.arrays == "auto":
         arrays = bp_data.choose_arrays(
@@ -1303,6 +1312,20 @@ def main():
     multiple_regional = sum(job["kind"] == "regional" for job in jobs) >= 2
     # Encode each movie while its array is resident. Deliver completed MP4s
     # after the static figures, without writing a numeric grid at every second.
+    if args.align_only:
+        # Station preparation already measured both MCCC passes and wrote the roster.
+        # The frequency-domain solver reads the original records with these corrections.
+        aligned = []
+        for job, (res, wave, _) in prepared_arrays(jobs, n_cpu):
+            if not res["dropped"]:
+                res["mccc_shifts_s"] = dict(zip(wave["used_id"], map(float, wave["used_shift"]), strict=True))
+                aligned.append(res)
+        if not aligned:
+            raise SystemExit("No array passed first-P selection. See stations_*.txt in " + out_dir)
+        bp_metrics.write_json(os.path.join(out_dir, "alignment.json"), {
+            "ev": {**ev, "time": str(ev["time"])}, "par": par, "arrays": aligned})
+        print("Aligned station lists: " + ", ".join(a["name"] for a in aligned))
+        return
     movie_dir = TemporaryDirectory(prefix=".movies-", dir=out_dir)
     movie_seconds = 0.0
     for job, (res, wave, sta_info) in prepared_arrays(jobs, n_cpu):
@@ -1486,7 +1509,6 @@ def main():
                     dict(
                         res,
                         m_root=bp_metrics.hide_unresolved(res["m_root"]),
-                        m_lin=bp_metrics.hide_unresolved(res["m_lin"]),
                     )
                     if not res["dropped"]
                     else res
@@ -1524,8 +1546,6 @@ def main():
         bp_plots.fig_summary(res, ev, par, out_dir, make_pdf)
         bp_plots.fig_velocity(res, ev, par, out_dir, make_pdf)
         bp_plots.fig_arf(res, ev, par, out_dir, make_pdf)
-        if not args.fast:
-            bp_plots.fig_lin_vs_root(res, ev, par, out_dir, make_pdf)
     bp_plots.station_map(good, ev, out_dir, make_pdf)
     if len(good) >= 2:
         bp_plots.fig_arrays(good, combined, ev, par, out_dir, make_pdf)
@@ -1552,36 +1572,35 @@ def main():
     write_text_outputs()
     rows = []
     for res in good:
-        for key in ["root", "lin"]:
-            m = bp_metrics.hide_unresolved(res["m_" + key])
-            arf = res["arf_" + key]
-            rows.append(
-                {
-                    "id": ev_id,
-                    "time": str(ev["time"]),
-                    "lat": ev["lat"],
-                    "lon": ev["lon"],
-                    "depth": ev["depth"],
-                    "mag": mag,
-                    "array": res["name"],
-                    "n_sta": res["n_used"],
-                    "band": "%g-%g" % (res["fmin"], res["fmax"]),
-                    "nroot": res["nroot"] if key == "root" else 1,
-                    "duration_10": m["dur10"],
-                    "duration_25": m["dur25"],
-                    "t_max": m["t_max"],
-                    "length": m["length"],
-                    "az": m["axis_az"],
-                    "unilateral_pct": m["unilateral_pct"],
-                    "speed": m["speed"],
-                    "speed_err": m["speed_err"],
-                    "arf_major": arf["major_km"],
-                    "arf_minor": arf["minor_km"],
-                    "grade": res["grade"],
-                    "resolved": 1 if m["resolved"] else 0,
-                    "wall_s": run["wall_s"],
-                }
-            )
+        m = bp_metrics.hide_unresolved(res["m_root"])
+        arf = res["arf_root"]
+        rows.append(
+            {
+                "id": ev_id,
+                "time": str(ev["time"]),
+                "lat": ev["lat"],
+                "lon": ev["lon"],
+                "depth": ev["depth"],
+                "mag": mag,
+                "array": res["name"],
+                "n_sta": res["n_used"],
+                "band": "%g-%g" % (res["fmin"], res["fmax"]),
+                "nroot": res["nroot"],
+                "duration_10": m["dur10"],
+                "duration_25": m["dur25"],
+                "t_max": m["t_max"],
+                "length": m["length"],
+                "az": m["axis_az"],
+                "unilateral_pct": m["unilateral_pct"],
+                "speed": m["speed"],
+                "speed_err": m["speed_err"],
+                "arf_major": arf["major_km"],
+                "arf_minor": arf["minor_km"],
+                "grade": res["grade"],
+                "resolved": 1 if m["resolved"] else 0,
+                "wall_s": run["wall_s"],
+            }
+        )
     bp_metrics.append_catalog(os.path.join(args.outdir, "bp_catalog.csv"), rows)
     print("Done in %.0f s. Results are in %s" % (time.time() - t_wall, out_dir))
 

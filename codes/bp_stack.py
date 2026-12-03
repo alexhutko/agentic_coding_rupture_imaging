@@ -486,7 +486,7 @@ def trace_phases(traces, step):
 
 
 @njit(parallel=True, cache=True)
-def nearest_beams(traces, roots, offsets, weights, step, n_time):
+def nearest_beams(traces, roots, offsets, weights, step, n_time, root_only=False):
     """Sum one observed amplitude per station at each trial location and beam time.
 
     Round the MCCC-corrected arrival time to the closest trace sample. Exact
@@ -494,7 +494,7 @@ def nearest_beams(traces, roots, offsets, weights, step, n_time):
     regional beams read every thirteenth sample. Those samples are contiguous
     in memory. Different trial source locations run on separate CPU threads.
     """
-    linear = np.zeros((len(offsets), n_time), np.float32)
+    linear = np.zeros((len(offsets), 0 if root_only else n_time), np.float32)
     signed = np.zeros((len(offsets), n_time), np.float32)
     n_samples = traces.shape[2] * step
     for g in prange(len(offsets)):
@@ -512,14 +512,16 @@ def nearest_beams(traces, roots, offsets, weights, step, n_time):
             lin = linear[g, first:end]
             sig = signed[g, first:end]
             weight = np.float64(weights[s])
+            if not root_only:
+                for k in range(end - first):
+                    lin[k] += weight * data[k]
             for k in range(end - first):
-                lin[k] += weight * data[k]
                 sig[k] += weight * root[k]
     return linear, signed
 
 
 @njit(parallel=True, cache=True)
-def point_source_beams(pulse, root_pulse, offsets, weights, step, n_time, first, last):
+def point_source_beams(pulse, root_pulse, offsets, weights, step, n_time, first, last, root_only=False):
     """Form a nearest-sample array response from one filtered point-source pulse.
 
     At a trial source, stations with the same rounded P delay read exactly
@@ -528,7 +530,7 @@ def point_source_beams(pulse, root_pulse, offsets, weights, step, n_time, first,
     linear pulse and its signed root. Leading and trailing zeros contribute
     no power. Each grid point has its own distribution of station delays.
     """
-    linear = np.zeros((len(offsets), n_time), np.float32)
+    linear = np.zeros((len(offsets), 0 if root_only else n_time), np.float32)
     signed = np.zeros((len(offsets), n_time), np.float32)
     for g in prange(len(offsets)):
         starts = np.floor(offsets[g] + 0.5).astype(np.int64)
@@ -549,8 +551,10 @@ def point_source_beams(pulse, root_pulse, offsets, weights, step, n_time, first,
             phase, j = sample % step, sample // step
             data, root = pulse[phase, j:], root_pulse[phase, j:]
             lin, sig = linear[g, begin:end], signed[g, begin:end]
+            if not root_only:
+                for k in range(end - begin):
+                    lin[k] += weight * data[k]
             for k in range(end - begin):
-                lin[k] += weight * data[k]
                 sig[k] += weight * root[k]
     return linear, signed
 
@@ -577,7 +581,26 @@ def prepare_stack_traces(tr, dt, weight, tau, nroot, sampling="interpolated"):
     return data, roots, weights, step
 
 
-def beams_on_grid(prepared, t0, dt, dT, shift, tau, nroot, sampling="interpolated", pulse_extent=None):
+@njit(parallel=True, cache=True)
+def interpolate_signed_roots(roots, offsets, weights, step, n_time):
+    """Sum only the signed roots at the fractional delay of each station."""
+    out = np.zeros((len(offsets), n_time), np.float32)
+    for g in prange(len(offsets)):
+        for station in range(len(roots)):
+            offset = offsets[g, station]
+            start = int(np.floor(offset))
+            fraction = np.float32(offset - start)
+            weights0 = weights[station] * (1 - fraction)
+            weights1 = weights[station] * fraction
+            first = max(0, (-start + step - 1) // step)
+            end = min(n_time, (roots.shape[1] - 2 - start) // step + 1)
+            for i in range(first, end):
+                j = start + i * step
+                out[g, i] += weights0 * roots[station, j] + weights1 * roots[station, j + 1]
+    return out
+
+
+def beams_on_grid(prepared, t0, dt, dT, shift, tau, nroot, sampling="interpolated", pulse_extent=None, root_only=False):
     """Read each trace at source time + MCCC correction + differential P time.
 
     Add the normalized amplitudes for the linear beam. For the Nth-root beam
@@ -586,11 +609,15 @@ def beams_on_grid(prepared, t0, dt, dT, shift, tau, nroot, sampling="interpolate
     data, roots, weights, step = prepared
     offsets = (dT.astype(np.float64) + shift + tau[0] - t0) / dt
     if pulse_extent is not None:
-        linear, signed = point_source_beams(data[0], roots[0], offsets, weights, step, len(tau), *pulse_extent)
+        linear, signed = point_source_beams(data[0], roots[0], offsets, weights, step, len(tau), *pulse_extent, root_only)
+    elif sampling == "nearest":
+        linear, signed = nearest_beams(data, roots, offsets, weights, step, len(tau), root_only)
+    elif root_only:
+        signed = interpolate_signed_roots(roots, offsets, weights, step, len(tau))
     else:
-        kernel = nearest_beams if sampling == "nearest" else add_shifted_seismograms
-        linear, signed = kernel(data, roots, offsets, weights, step, len(tau))
-    return linear, np.sign(signed) * abs(signed) ** nroot
+        linear, signed = add_shifted_seismograms(data, roots, offsets, weights, step, len(tau))
+    restored = np.sign(signed) * abs(signed) ** nroot
+    return (restored,) if root_only else (linear, restored)
 
 
 def stack_beams(tr, t0, dt, dT, shift, weight, tau, nroot):
@@ -656,6 +683,7 @@ def stack(
     save_unsmoothed=False,
     sampling="interpolated",
     point_source=False,
+    root_only=False,
 ):
     """
     Complete stacking for one array: beams, then beam power, for both the
@@ -672,10 +700,11 @@ def stack(
     n_out = int(round((t_end - t_start) / dt_out)) + 1
     # Allocate only the reported times for the entire grid. Each block of
     # full-rate beams is discarded once its power has been averaged in time.
-    out = {k: np.empty((len(dT), n_out), np.float32) for k in ("lin", "root")}
+    keys = ("root",) if root_only else ("lin", "root")
+    out = {k: np.empty((len(dT), n_out), np.float32) for k in keys}
     if save_unsmoothed:
-        for key in ("lin_raw", "root_raw"):
-            out[key] = np.empty((len(dT), n_out), np.float32)
+        for key in keys:
+            out[key + "_raw"] = np.empty((len(dT), n_out), np.float32)
     # A point outside the direct-P branch for any station cannot be compared
     # with the same array. Keep a coverage mask and zero power there.
     valid = np.isfinite(dT).all(axis=1)
@@ -693,8 +722,8 @@ def stack(
         if not valid[block].all():
             delays = delays.copy()
             delays[~valid[block]] = 0
-        beams = beams_on_grid(prepared, t0, dt, delays, shift, tau, nroot, sampling, pulse_extent)
-        for key, beam in zip(("lin", "root"), beams):
+        beams = beams_on_grid(prepared, t0, dt, delays, shift, tau, nroot, sampling, pulse_extent, root_only)
+        for key, beam in zip(keys, beams, strict=True):
             beam[~valid[block]] = 0
             out["tau"], out[key][block], raw = beam_power(
                 beam, tau, t_start, t_end, dt_out, t_win, t_avg
@@ -729,6 +758,35 @@ def arf_traces(n_sta, n_samp, t0, dt, tri_width, fmin, fmax):
         pulse[int(round(-t0 / dt))] = 1.0
     pulse = bandpass(pulse, dt, fmin, fmax)
     return np.tile(pulse.astype(np.float32), (n_sta, 1))
+
+
+def second_root_footprint(delays, origin_delays, valid, weights, dt, beam_step, band, triangle_width):
+    """Image a common band-limited hypocentral pulse with the observed weights.
+
+    Integrate the squared signed second-root beam over the complete pulse at
+    each trial location. Removing the common delay at each grid point only
+    translates that pulse in time. This compares spatial resolution with the
+    source time free. Store one integrated power per point.
+    """
+    half_length = int(np.ceil(max(8 / band[0], triangle_width) / dt))
+    t0 = -half_length * dt
+    pulse = arf_traces(1, 2 * half_length + 1, t0, dt, triangle_width, *band)
+    tau = np.array([0., beam_step])
+    prepared = prepare_stack_traces(pulse, dt, weights, tau, 2, "nearest")
+    extent = (0, pulse.shape[1] - 1)
+    response = np.zeros(len(delays))
+    for start in range(0, len(delays), 256):
+        idx = np.flatnonzero(valid[start:start+256]) + start
+        if not len(idx):
+            continue
+        relative = delays[idx].astype(float) - origin_delays
+        relative -= relative.mean(axis=1, keepdims=True)
+        half_steps = int(np.ceil((abs(t0) + np.max(abs(relative))) / beam_step))
+        tau = np.arange(-half_steps, half_steps + 1) * beam_step
+        (beam,) = beams_on_grid(prepared, t0, dt, relative, 0., tau, 2,
+                                "nearest", extent, root_only=True)
+        response[idx] = np.sum(beam * beam, axis=1, dtype=float) * beam_step
+    return response
 
 
 def add_relative_power(total, key, field):
@@ -776,6 +834,8 @@ def array_products(directory, name, power=None):
         if power is not None:
             state = json.loads((directory / "render-state.json").read_text())
             ev, par = state["ev"], state["par"]
+            if par.get("root_only") and power == "both":
+                power = "root"
             if name == "COMBINED":
                 keys = {"arf_root": ("arf_root",), "root": ("root", "arf_root"),
                         "both": ("lin", "root", "arf_lin", "arf_root")}[power]
@@ -844,6 +904,7 @@ def array_products(directory, name, power=None):
                     par["t_avg"],
                     sampling=par["sampling"],
                     point_source=bool(prefix) and nearest,
+                    root_only=power != "both",
                 )
                 grid[prefix + "root"] = scan["root"]
                 if power == "both":

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare linear BP, signed second-root BP, a fixed-window beam and MUSIC on one array.
+"""Compare signed second-root BP (N=2) and MUSIC on one array.
 
 Use the accepted station list and polarity corrections from a catalog BP event.
 Every estimator sees the same samples, delays, station amplitudes and weights
@@ -18,6 +18,7 @@ from scipy.ndimage import binary_erosion
 import bp_metrics
 import bp_stack
 import imaging_options
+import radiation_lobes
 import sebp
 from music import source_maps, spectral_windows
 from p_wave_sections import catalog_records
@@ -25,7 +26,7 @@ from p_wave_sections import catalog_records
 # West, east, south and north extents in km. These cover the published ruptures
 # and are identical for every array, station treatment and estimator of an event.
 REFERENCES = {
-    "Gorkha": ("2015_04_25_M7.8_Bharatpur_Nepal_us20002926", (-110, 190, -100, 110), 70),
+    "Gorkha": ("2015_04_25_M7.8_Bharatpur_Nepal_us20002926", (-280, 280, -280, 280), 70),
     "Wenchuan": ("2008_05_12_M7.9_Wenchuan_usp000g650", (-110, 340, -110, 340), 120),
     "Tohoku": ("2011_03_11_M9.1_Tohoku_official20110311054624120_30", (-240, 240, -340, 300), 200),
     "Wharton": (
@@ -34,8 +35,8 @@ REFERENCES = {
         180,
     ),
 }
-METHODS = ("linear_BP", "second_root_BP", "reference_beam", "MUSIC")
-LABELS = ("Linear BP", "Second-root BP", "Reference-window beam", "MUSIC")
+METHODS = ("second_root_BP", "MUSIC")
+LABELS = ("Second-root BP (N = 2)", "MUSIC")
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -46,9 +47,9 @@ def write_table(path, header, rows):
         writer.writerows(rows)
 
 
-def observations(project, directory, array, state, cache):
+def observations(project, directory, array, state, cache, event_dir=None, data_dir=None):
     """Use archived channel identities, signed polarities and fractional station shifts."""
-    path = project / "results/backprojection" / directory
+    path = event_dir or project / "results/backprojection" / directory
     if cache:
         path_in = cache / directory / array["name"]
         with (path_in / "stations.tsv").open() as f:
@@ -60,7 +61,7 @@ def observations(project, directory, array, state, cache):
         tr = np.load(path_in / "band.npy", mmap_mode="r")
         t0, dt = map(float, (path_in / "time.tsv").read_text().split())
     else:
-        d = catalog_records(path, array, state["ev"], state["par"], full_record=True)
+        d = catalog_records(path, array, state["ev"], state["par"], full_record=True, data_dir=data_dir)
         sid, slat, slon, shift = [d[k] for k in ("used_id", "used_lat", "used_lon", "used_shift")]
         tr, t0, dt = d["tr_bp"], d["tr_t0"], d["tr_dt"]
     review = ROOT / "validation/mccc-review/stations" / (directory + ".tsv")
@@ -96,7 +97,7 @@ def observations(project, directory, array, state, cache):
     return tr, t0, dt, sid, slat, slon, shift, cc, [pol[s] for s in sid]
 
 
-def spectral_fields(tr, t0, dt, shifts, weight, delay, times, band, width, ref_step, mean, valid):
+def spectral_fields(tr, t0, dt, shifts, weight, delay, times, band, width, ref_step, mean, valid, music_only=False):
     """Scan fixed P windows, then interpolate each grid point to its physical source time.
 
     At each grid point, a window centered at aligned-P time u has source
@@ -123,29 +124,29 @@ def spectral_fields(tr, t0, dt, shifts, weight, delay, times, band, width, ref_s
         a = round((u - clock[0]) / dt)
         freq, x = spectral_windows(aligned[:, a : a + samples], rate, band)
         spectra.append(x)
-    result = [np.zeros((len(times), len(delay)), np.float32) for _ in range(2)]
+    result = [np.zeros((len(times), len(delay)), np.float32) for _ in range(1 if music_only else 2)]
     # Stream blocks so that high-cadence spectra need no permanent grid files.
     for i in range(0, len(delay), 4096):
         which = np.flatnonzero(valid[i : i + 4096]) + i
         if not len(which):
             continue
-        music, beam = source_maps(spectra, freq, delay[which], station_weights=weight)
+        music, beam = source_maps(spectra, freq, delay[which], station_weights=weight, include_conventional=not music_only)
         pos = (times[:, None] + mean[which] - clock[0]) / ref_step
         left = np.floor(pos).astype(int)
         frac = pos - left
         g = np.arange(len(which))
-        for out, maps in zip(result, (beam, music)):
+        for out, maps in zip(result, (music,) if music_only else (beam, music), strict=True):
             out[:, which] = (1 - frac) * maps[left, g] + frac * maps[left + 1, g]
     return result, freq
 
 
-def measure(fields, geometry, times, footprint, valid, floors):
+def measure(fields, geometry, times, footprint, valid, floors, names=METHODS):
     """Measure peaks before display, then apply the identical compact-lobe test to all methods."""
     glat, glon, lat, lon = geometry
     rows = []
     summaries = []
     peaks = {}
-    for name, raw, floor in zip(METHODS, fields, floors, strict=True):
+    for name, raw, floor in zip(names, fields, floors, strict=True):
         values = np.maximum(raw - floor, 0)
         values[:, ~valid] = 0
         high = values.max(axis=1)
@@ -223,20 +224,23 @@ def compare_pair(f1, f2, p1, p2, geometry, times, valid):
 
 
 def run(args):
-    directory, bounds, end = REFERENCES.get(args.event, (args.event, None, None))
+    directory, bounds, end = (args.event, None, None) if args.event_dir else REFERENCES.get(args.event, (args.event, None, None))
     project = args.project.resolve()
-    event = project / "results/backprojection" / directory
-    state = json.loads((event / "render-state.json").read_text())
+    event = args.event_dir or project / "results/backprojection" / directory
+    state = json.loads((event / ("alignment.json" if args.event_dir else "render-state.json")).read_text())
+    cache_dir = args.data_dir or project / "data/backprojection" / directory
     ev = state["ev"]
     ev["id"] = directory
     par = state["par"]
+    if args.array == "auto" and state["arrays"]:
+        args.array = max(state["arrays"], key=lambda a: a["n_used"])["name"]
     array = next((a for a in state["arrays"] if a["name"] == args.array), None)
     if not array:
         raise ValueError("Choose a published array from the event station map")
     band = (array["fmin"], array["fmax"])
     end = args.end if args.end is not None else (end or par["t_end"])
     if (
-        end <= 0
+        not np.isfinite(args.spacing_km) or args.spacing_km <= 0 or end <= 0
         or args.step <= 0
         or args.ref_step <= 0
         or args.window <= 0
@@ -248,16 +252,16 @@ def run(args):
         ev["lat"],
         ev["lon"],
         par["grid_hw"],
-        2 / bp_stack.KM_PER_DEG,
+        args.spacing_km / bp_stack.KM_PER_DEG,
         args.bounds or bounds or par["grid_bounds_km"],
     )
     tr, t0, dt, ids, slat, slon, shift, cc, pol = observations(
-        project, directory, array, state, args.input_cache
+        project, directory, array, state, args.input_cache, event, cache_dir
     )
     table = bp_stack.tt_table(
         ev["depth"],
         par.get("ttmodel", "iasp91"),
-        cache_dir=project / "data/backprojection" / directory,
+        cache_dir=cache_dir,
     )
     opt = imaging_options.settings(args)
     out = args.out
@@ -297,6 +301,7 @@ def run(args):
                 trials.append((label, norm, wt, mask, None))
         if opt["sebp_table"]:
             trials.append(("calibrated", standard[1], standard[2], prekeep, opt["sebp_table"]))
+    lobes, outlines, point_response = [], [], []
     peaks_rows = []
     counts = []
     differences = []
@@ -308,6 +313,8 @@ def run(args):
         raise ValueError("No source grid point has direct P at every station")
     mean_delay = np.mean(all_delays, axis=1, dtype=float)
     skipped = []
+    names = ("MUSIC",) if args.spectral_only else METHODS
+    footprints = {}
     for trial, norm, wt, keep, correction in trials:
         if keep.sum() < 4:
             if trial == "common":
@@ -347,22 +354,23 @@ def run(args):
         injection = sebp.apply_table(delay, glat, glon, ev, args.array, sid, correction)
         # One common ten-second aperture. Time BP averages squared beams with
         # a Hann taper. The spectral estimators use one Tukey taper before FFT.
-        cube = bp_stack.stack(
-            trace,
-            t0,
-            dt,
-            delay,
-            sh,
-            weight,
-            0,
-            times[-1],
-            array["dt_beam"],
-            args.step,
-            2,
-            args.window,
-            0,
-            sampling="nearest",
-        )
+        if not args.spectral_only:
+            cube = bp_stack.stack(
+                trace,
+                t0,
+                dt,
+                delay,
+                sh,
+                weight,
+                0,
+                times[-1],
+                array["dt_beam"],
+                args.step,
+                2,
+                args.window,
+                0,
+                sampling="nearest", root_only=True,
+            )
         fixed, freq = spectral_fields(
             trace,
             t0,
@@ -375,31 +383,39 @@ def run(args):
             args.window,
             args.ref_step,
             mean_delay,
-            valid,
+            valid, music_only=True,
         )
-        fields = [cube["lin"].T, cube["root"].T, *fixed]
-        # A noiseless MUSIC point source has a singular pseudospectrum. Use the
-        # finite conventional point-source footprint as a common resolution criterion.
-        arf = np.zeros(len(delay))
-        for i in range(0, len(delay), 1024):
-            block = delay[i : i + 1024] - injection
-            for f in freq:
-                arf[i : i + 1024] += abs(np.exp(-2j * np.pi * f * block) @ fractions) ** 2
-        arf[~valid] = 0
-        peakrows, dots, peaks = measure(fields, geometry, times, arf, valid, (0, 0, 0, len(freq)))
+        fields = fixed if args.spectral_only else [cube["root"].T, *fixed]
+        floors = (len(freq),) if args.spectral_only else (0, len(freq))
+        # A noiseless MUSIC point source has a singular peak. Use a finite
+        # signed second-root point-source beam for both methods' resolution test.
+        footprint_key = (keep.tobytes(), weight.tobytes(), correction)
+        if footprint_key not in footprints:
+            footprints[footprint_key] = bp_stack.second_root_footprint(
+                delay, injection, valid, weight, dt, array["dt_beam"], band, par["tri_width"]
+            )
+        arf = footprints[footprint_key]
+        peakrows, dots, peaks = measure(fields, geometry, times, arf, valid, floors, names)
+        lobe_rows, paths, response = radiation_lobes.measure_lobes(
+            fields, names, floors, times, geometry, ev, valid, arf, trial
+        )
+        lobes.extend(lobe_rows)
+        outlines.extend(paths)
+        point_response.extend(response)
         peaks_rows.extend((trial, *r) for r in peakrows)
         counts.extend((trial, *r) for r in dots)
-        for ia, ib in ((0, 1), (0, 2), (2, 3), (0, 3)):
+        if not args.spectral_only:
+            ia, ib = 0, 1
             pairs = compare_pair(
                 fields[ia],
                 fields[ib],
-                peaks[METHODS[ia]],
-                peaks[METHODS[ib]],
+                peaks[names[ia]],
+                peaks[names[ib]],
                 geometry,
                 times,
                 valid,
             )
-            differences.extend((trial, METHODS[ia], trial, METHODS[ib], *r) for r in pairs)
+            differences.extend((trial, names[ia], trial, names[ib], *r) for r in pairs)
         if trial == "common":
             base_fields, base_peaks, base_valid = fields, peaks, valid
             if not args.no_media:
@@ -426,9 +442,10 @@ def run(args):
                     cc[keep],
                     band,
                     correction,
+                    names=names, make_movie=not args.no_movie,
                 )
         else:
-            for i, name in enumerate(METHODS):
+            for i, name in enumerate(names):
                 pairs = compare_pair(
                     base_fields[i],
                     fields[i],
@@ -449,6 +466,10 @@ def run(args):
             "source times",
             flush=True,
         )
+    write_table(out / (prefix + "_lobes.tsv"), radiation_lobes.HEADER, lobes)
+    write_table(out / (prefix + "_outlines.tsv"), radiation_lobes.OUTLINE, outlines)
+    write_table(out / (prefix + "_point_response.tsv"),
+                ("trial", "east_km", "north_km", "touches_boundary"), point_response)
     write_table(
         out / (prefix + "_stations.tsv"),
         (
@@ -518,15 +539,19 @@ def run(args):
         ("quantity", "value"),
         [
             ("event", directory),
+            ("methods", ", ".join(names)),
             ("band_Hz", str(band)),
             ("fourier_bins_Hz", ",".join(f"{v:g}" for v in freq)),
             ("observed_first_P_from_aligned_prediction_s", array["first_P_s"]),
             ("clock", "catalog origin and full-array mean differential P time"),
             ("depth_km", ev["depth"]),
-            ("spacing_km", 2),
+            ("spacing_km", args.spacing_km),
+            ("travel_time_model", par.get("ttmodel", "iasp91")),
             ("bounds_lon_lat", f"{lon[0]} {lon[-1]} {lat[0]} {lat[-1]}"),
+            ("point_source_response", "time-integrated signed second-root BP (N = 2), observed station weights"),
+            ("point_source_triangle_width_s", par["tri_width"]),
             ("waveform_dt_s", dt),
-            ("absolute_beam_dt_s", array["dt_beam"]),
+            ("absolute_beam_dt_s", "unused" if args.spectral_only else array["dt_beam"]),
             ("window_s", args.window),
             ("source_step_s", args.step),
             ("reference_window_step_s", args.ref_step),
@@ -548,6 +573,11 @@ if __name__ == "__main__":
         "--project", type=Path, default=ROOT.parent, help="Directory containing data/ and results/"
     )
     p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--event-dir", type=Path, help="Directory containing a new earthquake's alignment.json")
+    p.add_argument("--data-dir", type=Path, help="Directory containing this earthquake's waveforms and responses")
+    p.add_argument("--spacing-km", type=float, default=2., help="Horizontal sampling of the source grid in km")
+    p.add_argument("--spectral-only", action="store_true", help="Compute MUSIC only")
+    p.add_argument("--no-movie", action="store_true", help="Write the figures and omit the movie")
     p.add_argument("--input-cache", type=Path, help=argparse.SUPPRESS)
     p.add_argument(
         "--station-list",

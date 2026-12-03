@@ -1,0 +1,433 @@
+#!/usr/bin/env python3
+"""Image one earthquake from public P seismograms. See guides/README.md."""
+
+import argparse
+import csv
+from datetime import datetime, timezone
+from importlib.resources import files
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+import bp_params
+
+HERE = Path(__file__).resolve().parent
+ALIASES = {
+    "gorkha": "us20002926",
+    "wharton": "official20120411083836720_20",
+    "noto": "us6000m0xl",
+    "tohoku": "official20110311054624120_30",
+}
+# These two tables transfer published aftershock picks to specific European arrays.
+CALIBRATIONS = {"us20002926": "Gorkha", "us6000m0xl": "Noto"}
+
+
+def distributed_file(directory, package, filename):
+    path = HERE.parent / directory / filename
+    return path if path.is_file() else Path(str(files(package).joinpath(filename)))
+
+
+def catalog_event(query):
+    """Resolve an event ID, unique place name or reviewed reference name."""
+    key = ALIASES.get(query.casefold(), query).casefold()
+    with bp_params.catalog_file("events.csv").open() as f:
+        events = list(csv.DictReader(f))
+    for row in events:
+        if key in {
+            row["id"].casefold(),
+            row["event_name"].casefold(),
+            *row["aliases"].casefold().split("|"),
+        }:
+            return row
+    matches = [
+        r
+        for r in events
+        if key
+        and (
+            key == r["reference"].casefold()
+            or key in r["event_name"].casefold()
+            or key in r["title"].casefold()
+        )
+    ]
+    if len(matches) == 1:
+        return matches[0]
+    if not matches:
+        raise ValueError(
+            "No match in the bundled catalog. Supply --time, --lat, --lon, --depth and --mag."
+        )
+    choices = ", ".join(f"{r['utc'][:10]} {r['id']}" for r in matches[:8])
+    raise ValueError(
+        f"{len(matches)} earthquakes match {query!r}. Choose a catalog ID: {choices}"
+    )
+
+
+def calibration_stations(table, name, array, azimuth):
+    """Select just the calibrated array. Keep every measured full channel ID."""
+    with table.open() as f:
+        rows = [r for r in csv.DictReader(f, delimiter="\t") if r["event_id"] == name]
+    labels = {r["array"] for r in rows}
+    if azimuth is not None:
+        labels = {
+            s
+            for s in labels
+            if re.search(r"_az([0-9.]+)$", s)
+            and float(s.rsplit("_az", 1)[1]) == azimuth % 360
+        }
+    elif array:
+        labels = {s for s in labels if s == array or s.startswith(array + "_az")}
+    if len(labels) != 1:
+        raise ValueError(
+            f"Choose one calibrated array for {name}. Available: "
+            + (", ".join(sorted({r["array"] for r in rows})) or "none in this table")
+        )
+    label = labels.pop()
+    stations = sorted(r["station"] for r in rows if r["array"] == label)
+    if len(stations) != len(set(stations)):
+        raise ValueError("Duplicate channel in the calibration table")
+    return label, stations
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(
+        description="Image an earthquake using teleseismic P waves.",
+        epilog="Example: run_rupture_imaging --method MUSIC --example",
+    )
+    parser.add_argument(
+        "--method",
+        type=str.lower,
+        choices=("bp", "music", "compare"),
+        required=True,
+        help="BP (signed second root, N=2), MUSIC, or both on identical input",
+    )
+    parser.add_argument("--preset", choices=("fast", "full"), default="fast")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument(
+        "--example", action="store_true", help="Vanuatu recorded in northeast China"
+    )
+    source.add_argument(
+        "--event", help="unique catalog ID or name, e.g. Palu, Gorkha or usp000g650"
+    )
+    parser.add_argument(
+        "--name", help="optional output label for a manually entered earthquake"
+    )
+    parser.add_argument(
+        "--time", "-time", "--origin", dest="origin", help="UTC origin time"
+    )
+    parser.add_argument(
+        "--lat",
+        "-lat",
+        "--latitude",
+        dest="latitude",
+        type=float,
+        help="latitude, north positive",
+    )
+    parser.add_argument(
+        "--lon",
+        "-lon",
+        "--longitude",
+        dest="longitude",
+        type=float,
+        help="longitude, east positive",
+    )
+    parser.add_argument("--depth", "-depth", type=float, help="focal depth in km")
+    parser.add_argument(
+        "--mag",
+        "-mag",
+        "--magnitude",
+        dest="magnitude",
+        type=float,
+        help="earthquake magnitude",
+    )
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument(
+        "--array",
+        type=lambda s: {"alaska": "Alaska"}.get(s.lower(), s.upper()),
+        choices=("NA", "EU", "AU", "Alaska"),
+        help="named station region",
+    )
+    choice.add_argument(
+        "--azimuth",
+        "-azimuth",
+        type=float,
+        help="bearing from source to stations, clockwise from north",
+    )
+    parser.add_argument(
+        "--azimuth-width",
+        type=float,
+        default=25.0,
+        help="half-width on either side of the bearing (degrees)",
+    )
+    parser.add_argument(
+        "--corrections",
+        choices=("none", "slowness"),
+        help="use 1-D P times or an aftershock slowness calibration; first-P MCCC applies to both",
+    )
+    parser.add_argument(
+        "--slowness-table",
+        "--sebp-table",
+        dest="sebp_table",
+        type=Path,
+        help="station-specific correction TSV; built in for Gorkha and Noto, Europe",
+    )
+    parser.add_argument(
+        "--work", type=Path, default=Path("work"), help="local observations and results"
+    )
+    parser.add_argument(
+        "--out", type=Path, help="write this run into an explicit result directory"
+    )
+    parser.add_argument("--cpus", type=int, default=1)
+    parser.add_argument(
+        "--offline",
+        action="store_true",
+        help="reuse local observations without a network request",
+    )
+    parser.add_argument(
+        "--end", type=float, help="last source time after origin in seconds"
+    )
+    parser.add_argument(
+        "--trace-policy",
+        choices=("bp", "music"),
+        help="peak/density or standard-deviation/equal",
+    )
+    parser.add_argument("--station-weights", choices=("equal", "density"))
+    args = parser.parse_args(argv)
+    params = (args.origin, args.latitude, args.longitude, args.depth, args.magnitude)
+    if (args.example or args.event) and (
+        any(x is not None for x in params) or args.name
+    ):
+        parser.error("Choose --example, --event, or your own source parameters.")
+    row = None
+    if args.example:
+        name, time, lat, lon, depth, mag = (
+            "Vanuatu",
+            "2009-10-07T22:03:14.47",
+            -13.006,
+            166.510,
+            45.0,
+            7.7,
+        )
+    elif args.event:
+        try:
+            row = catalog_event(args.event)
+        except ValueError as exc:
+            parser.error(str(exc))
+        name, time = row["event_name"], row["utc"]
+        lat, lon, depth, mag = (
+            float(row[key]) for key in ("lat", "lon", "depth_km", "mag")
+        )
+    else:
+        if any(x is None for x in params):
+            parser.error(
+                "Give --example, --event, or --time --lat --lon --depth --mag."
+            )
+        time, lat, lon, depth, mag = params
+        try:
+            utc = datetime.fromisoformat(time)
+            utc = (
+                utc.replace(tzinfo=timezone.utc)
+                if utc.tzinfo is None
+                else utc.astimezone(timezone.utc)
+            )
+        except ValueError:
+            parser.error("Use an ISO origin time such as 2008-05-12T06:28:01.57Z.")
+        time = utc.isoformat()
+        name = args.name or utc.strftime("%Y%m%dT%H%M%S") + f"_M{mag:g}"
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", name):
+        parser.error("Use letters, numbers, hyphens or underscores in the event name")
+    if not (
+        -80 <= lat <= 80 and -180 <= lon <= 180 and 0 <= depth <= 700 and 0 < mag < 11
+    ):
+        parser.error("Check latitude, longitude, focal depth (km) and magnitude")
+    if args.cpus < 1 or args.end is not None and args.end <= 0:
+        parser.error("CPU count and duration must be positive")
+    if (
+        args.azimuth is not None
+        and not 0 <= args.azimuth <= 360
+        or not 0 < args.azimuth_width <= 180
+    ):
+        parser.error(
+            "Azimuth is 0–360°, with a half-width greater than 0° and at most 180°."
+        )
+    corrected = args.corrections == "slowness" or (
+        args.corrections is None and bool(args.sebp_table)
+    )
+    table = args.sebp_table
+    if corrected and not table:
+        builtin = CALIBRATIONS.get(row["id"] if row else None)
+        if not builtin:
+            parser.error(
+                "Supply --slowness-table with aftershock coefficients for this earthquake and array."
+            )
+        table = distributed_file(
+            "validation/sebp",
+            "rupture_imaging_calibrations",
+            builtin + "_Europe_transfer_SEBP.tsv",
+        )
+    calibrated = []
+    if table:
+        if not table.is_file():
+            parser.error(f"Missing slowness table: {table}")
+        try:
+            label, calibrated = calibration_stations(
+                table, name, args.array, args.azimuth
+            )
+        except (ValueError, KeyError) as exc:
+            parser.error(str(exc))
+        if "_az" in label:
+            args.azimuth = float(label.rsplit("_az", 1)[1])
+            args.array = None
+        elif label in {"NA", "EU", "AU", "Alaska"}:
+            args.array = label
+        else:
+            parser.error(
+                "The calibration array must name a supported region or use REGION_azNNN."
+            )
+    fast = args.preset == "fast"
+    cache = args.work.resolve() / "data/backprojection" / name
+    dest = args.work.resolve() / "results" / name / args.preset / args.method
+    if args.azimuth is not None:
+        dest /= f"az{args.azimuth % 360:g}_width{args.azimuth_width:g}"
+    elif args.array:
+        dest /= args.array
+    if table:
+        dest /= "slowness" if corrected else "uncorrected-matched"
+    if args.trace_policy or args.station_weights:
+        dest /= "-".join(x for x in (args.trace_policy, args.station_weights) if x)
+    if args.out:
+        dest = args.out.resolve()
+    dest.mkdir(exist_ok=True, parents=True)
+    cache.mkdir(exist_ok=True, parents=True)
+    # A frozen federated roster makes the tutorial reproducible across dates. For a
+    # new earthquake run_BP always queries the full 30–90 degree annulus.
+    identity = cache / "input-event.tsv"
+    values = (
+        "\t".join(
+            map(
+                str,
+                (
+                    time,
+                    lat,
+                    lon,
+                    depth,
+                    mag,
+                    "tutorial" if args.example else "federated",
+                ),
+            )
+        )
+        + "\n"
+    )
+    if identity.is_file() and identity.read_text() != values:
+        parser.error("This label already has a different origin or roster in --work")
+    identity.write_text(values)
+    if args.example:
+        routes = distributed_file(
+            "examples", "rupture_imaging_examples", "Vanuatu_routes.tsv"
+        ).read_bytes()
+        (cache / "federated_channels.tsv").write_bytes(routes)
+        # The frozen route table contains all routes advertised for the tutorial sites.
+        (cache / "alternative_routes.tsv").write_bytes(
+            routes.splitlines(keepends=True)[0]
+        )
+    env = dict(
+        os.environ,
+        OPENBLAS_NUM_THREADS="1",
+        OMP_NUM_THREADS="1",
+        MKL_NUM_THREADS="1",
+        NUMBA_NUM_THREADS=str(args.cpus),
+    )
+    policy = args.trace_policy or ("bp" if args.method == "bp" else "music")
+    shared = ["--trace-policy", policy]
+    if args.station_weights:
+        shared += ["--station-weights", args.station_weights]
+    if corrected:
+        shared += ["--sebp-table", str(table.resolve())]
+    bp = [
+        sys.executable,
+        str(HERE / "run_BP.py"),
+        "-time",
+        time,
+        "-lat",
+        str(lat),
+        "-lon",
+        str(lon),
+        "-depth",
+        str(depth),
+        "-mag",
+        str(mag),
+        "-id",
+        name,
+        "-cachedir",
+        str(cache.parent),
+        "-outdir",
+        str(dest),
+        "-ncpu",
+        str(args.cpus),
+        "-arrays",
+        args.array or "auto",
+        "-narrays",
+        "1",
+        "-nolf",
+        "-discard-plot-files",
+        "-gridstep",
+        str((4 if fast else 2) / 111.195),
+        "-beamfraction",
+        "0.26",
+        *shared,
+    ]
+    bp += ["-azwidth", str(args.azimuth_width)]
+    if args.azimuth is not None:
+        bp += ["-azimuth", str(args.azimuth)]
+    if calibrated:
+        roster = dest / "calibration_stations.tsv"
+        roster.write_text("station\n" + "\n".join(calibrated) + "\n")
+        bp += ["-station-list", str(roster)]
+    if args.end:
+        bp += ["-tend", str(args.end)]
+    if args.offline:
+        bp.append("-prepared")
+    if fast:
+        bp += ["-fast", "-noanim"]
+    if args.method != "bp":
+        bp.append("-align-only")
+    result = subprocess.run(bp, env=env)
+    if result.returncode:
+        raise SystemExit(result.returncode)
+    if args.method != "bp":
+        scan = [
+            sys.executable,
+            str(HERE / "compare_imaging.py"),
+            name,
+            "auto",
+            "--event-dir",
+            str(dest / name),
+            "--data-dir",
+            str(cache),
+            "--out",
+            str(dest),
+            "--spacing-km",
+            "4" if fast else "2",
+            "--ref-step",
+            "2" if fast else "1",
+            "--step",
+            "10" if fast else "5",
+            *shared,
+        ]
+        if args.end:
+            scan += ["--end", str(args.end)]
+        if fast:
+            scan.append("--no-movie")
+        if args.method == "music":
+            scan.append("--spectral-only")
+        result = subprocess.run(scan, env=env)
+        if result.returncode:
+            raise SystemExit(result.returncode)
+    print(
+        "Open the figures and station tables in",
+        dest / name if args.method == "bp" else dest,
+    )
+
+
+if __name__ == "__main__":
+    main()

@@ -2,6 +2,12 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 3, 2026 UTC · compare rupture paths and make the first run reproducible
+
+The investigator requested signed second-root BP (N = 2), comparison of rupture extent and velocity at shared source times, and an entry point that a new seismologist can run. We replaced the four-estimator display with BP and MUSIC on eight arrays and used the observed weights for each signed second-root point-source test. Wenchuan gives similar along-strike extents on common windows. Gorkha exposes the limits of fitting a single velocity when different patches dominate or the array response spans hundreds of kilometres. [Figures, movies and measurements](paper/comparisons/README.md)
+
+The new `run_rupture_imaging` command accepts either a catalog event or hypocentral parameters and a station azimuth. A reader can compare ordinary and calibrated P travel times on the same stations. The guide starts with the methods and corrections, shows the Mandalay alignment before and after, and identifies usable Asian arrays by earthquake epoch. [User guide](guides/README.md) · [Asian arrays](guides/asian-arrays.md)
+
 ## December 3, 2026 UTC · why the MUSIC comparison was idle
 
 I finished publishing the conventional backprojection catalog and ended the turn with the direct MUSIC solver comparison listed as future work. The investigator had already authorized it. At 10:10 a.m. Pacific, no scientific job or data request was running. I resumed the comparison at 10:12 a.m. Pacific under verified max reasoning.

@@ -30,10 +30,9 @@ EVENTS = {
 # Hold every factor except the named change fixed. All seven contrasts share
 # the same interior source times within each array, including the QC trial.
 CONTRASTS = {
-    "linear_root": ("common", "linear_BP", "common", "second_root_BP"),
-    "linear_reference": ("common", "linear_BP", "common", "reference_beam"),
-    "linear_MUSIC": ("common", "linear_BP", "common", "MUSIC"),
-    "reference_MUSIC": ("common", "reference_beam", "common", "MUSIC"),
+    "root_MUSIC": ("common", "second_root_BP", "common", "MUSIC"),
+    "root_density": ("common", "second_root_BP", "std_density", "second_root_BP"),
+    "root_high_CCC": ("common", "second_root_BP", "high_CCC", "second_root_BP"),
     "MUSIC_density": ("common", "MUSIC", "std_density", "MUSIC"),
     "MUSIC_peak": ("common", "MUSIC", "peak_equal", "MUSIC"),
     "MUSIC_high_CCC": ("common", "MUSIC", "high_CCC", "MUSIC"),
@@ -142,7 +141,7 @@ def run(root):
                 if r["trial"] == "common"
             )
         aa, bb = (histories[a] for a in arrays)
-        for m in ("linear_BP", "second_root_BP", "reference_beam", "MUSIC"):
+        for m in ("second_root_BP", "MUSIC"):
             values = []
             for k, r in aa.items():
                 if k[0] != m or k not in bb:
@@ -218,14 +217,14 @@ def run(root):
 
     yy = np.arange(len(groups))
     for k, lab, off, c, marker in [
-        ("linear_MUSIC", "Linear BP vs MUSIC", -0.24, "#663a78", "o"),
-        ("reference_MUSIC", "Spectral beam vs MUSIC", -0.08, "#30548c", "s"),
+        ("root_density", "Second-root BP, density weights", -0.24, "#663a78", "o"),
+        ("root_MUSIC", "Second-root BP vs MUSIC", -0.08, "#30548c", "s"),
         ("MUSIC_density", "MUSIC, density weights", 0.08, "#9b5810", "^"),
         ("MUSIC_high_CCC", "MUSIC, stricter P selection", 0.24, "#287462", "D"),
     ]:
         ax.plot(vals(k, 1), yy + off, marker, ms=5, color=c, label=lab)
     bx.plot(
-        vals("reference_MUSIC", 2),
+        vals("root_MUSIC", 2),
         yy - 0.12,
         "o",
         color="#30548c",
@@ -233,7 +232,7 @@ def run(root):
         label="Spatial rank correlation",
     )
     bx.plot(
-        vals("reference_MUSIC", 3),
+        vals("root_MUSIC", 3),
         yy + 0.12,
         "s",
         color="#9b5810",
@@ -241,7 +240,7 @@ def run(root):
         label="Top-decile overlap",
     )
     labels = [
-        f"{EVENTS[e]} · {REGIONS[a[:2]]}  ({grid[e, a, 'reference_MUSIC'][0]})" for e, a in groups
+        f"{EVENTS[e]} · {REGIONS[a[:2]]}  ({grid[e, a, 'root_MUSIC'][0]})" for e, a in groups
     ]
     ax.set_yticks(yy, labels)
     bx.set_yticks(yy, [])
@@ -252,12 +251,12 @@ def run(root):
         for y in (1.5, 3.5, 5.5):
             a.axhline(y, color=".84", lw=0.6)
     ax.set_xscale("symlog", linthresh=5)
-    ax.set_xlim(-0.2, max(100, max(vals("linear_MUSIC", 1)) * 1.2))
+    ax.set_xlim(-0.2, max(100, max(vals("root_MUSIC", 1)) * 1.2))
     ticks = [0, 2, 5, 10, 25, 50, 100]
     ax.set_xticks(ticks, [str(t) for t in ticks])
     ax.set_xlabel("Median peak separation (km)")
     ax.set_title("Change in source location", fontsize=10)
-    bx.set(xlim=(-0.02, 1.03), xlabel="Median coefficient", title="Spectral beam vs MUSIC")
+    bx.set(xlim=(-0.02, 1.03), xlabel="Median coefficient", title="Second-root BP vs MUSIC")
     bx.title.set_fontsize(10)
     fig.legend(
         *ax.get_legend_handles_labels(),
@@ -281,7 +280,7 @@ def run(root):
         fontsize=8,
     )
     for ext in ("pdf", "png"):
-        fig.savefig(root / ("Tohoku_Gorkha_Wenchuan_Wharton_method_comparison." + ext), dpi=200)
+        fig.savefig(root / ("Tohoku_Gorkha_Wenchuan_Wharton_peak_diagnostics." + ext), dpi=200)
     plt.close(fig)
 
 

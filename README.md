@@ -1,19 +1,19 @@
 # Earthquake rupture imaging
 
-We compare where teleseismic P waves place high-frequency radiation during large earthquakes. This project was developed by AI using publicly available seismic data. The catalog contains 401 earthquakes.
+We use teleseismic P waves to compare the path, extent and apparent speed of rupture in signed second-root backprojection (N = 2) and MUSIC. This project was developed by AI using publicly available seismic data. The catalog contains 401 earthquakes.
 
 <!-- live -->
 
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 20:20:00 UTC
-AI dollars, estimated  $350.94 cumulative | cap $1000
-AI time, estimated     max/standard 10.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              124.3282 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 20:30:00 UTC
+AI dollars, estimated  $355.70 cumulative | cap $1000
+AI time, estimated     max/standard 10.29 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              124.9295 core-h | now 6.8 busy | peak 48.9 | cap 50
+CPU allocation         15 reserved (15 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           232.15 GB | cap 500 GB
+Project disk           232.20 GB | cap 500 GB
 Phase                  Conventional catalog complete. Four-event BP and MUSIC comparison
                        complete. Paper draft and user guide prepared.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -35,12 +35,12 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 | I want to… | Open |
 |---|---|
-| Run a backprojection or MUSIC, or compare them on the same stations | [User guide and worked examples](guides/README.md) |
+| Run a backprojection or MUSIC, or compare them on the same stations | [First run with run_rupture_imaging](guides/README.md) · [Open Asian arrays](guides/asian-arrays.md) |
 | Read what changes a rupture image | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
 | Compare the four reference earthquakes | [Tohoku, Gorkha, Wenchuan and Wharton Basin](paper/comparisons/README.md) |
 | Find the figures, movies and station lists for an earthquake | [Catalog results](catalog_results/README.md) · [Reference events](reference_results/README.md) |
-| Check station selection or a BP parameter | [Data selection and BP parameter tuning](validation/README.md) |
-| Find the implementation | [Time-domain stacking](codes/bp_stack.py) · [Spectral beam and MUSIC](codes/music.py) · [Calibration](codes/sebp.py) |
+| Check station selection or a BP parameter | [Mandalay alignment before and after](validation/mandalay-selection/README.md) · [Data selection and BP parameter tuning](validation/README.md) |
+| Find the implementation | [MUSIC and the slowness correction](guides/music.md#music-reference-windows-and-slowness-corrections) · [Time-domain stacking](codes/bp_stack.py) · [MUSIC](codes/music.py) · [Calibration](codes/sebp.py) |
 | Resume work or administer the project | [Session handoff](README_prompt.md) · [Questions for the investigator](Current_sticking_points.md) · [Project documents and PDFs](#project-documents) |
 
 The recording networks are credited on each event page. EarthScope supplied the comparison backprojections. Meng, Bao and Feng supplied the MUSICBP examples. [Sources and acknowledgments](REFERENCES.md) · [EarthScope data product](https://doi.org/10.17611/dp/bp.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP)

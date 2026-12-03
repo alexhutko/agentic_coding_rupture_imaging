@@ -17,7 +17,7 @@ from p_wave_sections import correlation_comb
 
 
 def footer(fig, caption):
-    fig.text(0.055, 0.023, fill(caption, 125), fontsize=7.6, va="bottom", ha="left")
+    fig.text(0.055, 0.023, fill(caption, int(fig.get_figwidth() * 15)), fontsize=7.6, va="bottom", ha="left")
 
 
 def save(fig, out, name):
@@ -47,20 +47,27 @@ def products(
     cc,
     band,
     correction,
+    names=None, make_movie=True,
 ):
     from compare_imaging import LABELS, METHODS
 
+    names = names or METHODS
+    labels = dict(zip(METHODS, LABELS))
+    n = len(names)
     _, _, lat, lon = geometry
     shape = (len(lat), len(lon))
     grid = dict(lat_vec=lat, lon_vec=lon)
     dist, bearings = bp_stack.dist_az(ev["lat"], ev["lon"], slat, slon)
     az = np.degrees(np.angle(np.mean(np.exp(1j * np.radians(bearings))))) % 360
-    event = prefix.split("_")[0]
+    event = ev.get("place", prefix.rsplit("_" + array, 1)[0]).split(",")[0]
+    if prefix.startswith(("Gorkha_", "Tohoku_", "Wharton_", "Wenchuan_")):
+        event = prefix.split("_")[0]
     event = "Wharton Basin" if event == "Wharton" else event
     region = bp_plots.array_name(array)
     title = f"M{ev['mag']:.1f} {event}   ·   {region}   ·   N stations = {len(ids)}"
-    height = [np.maximum(v - floor, 0) for v, floor in zip(fields, (0, 0, 0, nfreq), strict=True)]
-    j = int(np.argmax(fields[0][:, valid].max(axis=1)))
+    height = [np.maximum(v - floor, 0) for v, floor in zip(fields, [nfreq if name == "MUSIC" else 0 for name in names], strict=True)]
+    preferred = names.index("second_root_BP") if "second_root_BP" in names else names.index("MUSIC")
+    j = int(np.argmax(height[preferred][:, valid].max(axis=1)))
     caption = (
         f"{event}, {times[j]:g} s after origin. The upper row scales each map from zero to its own peak. "
         "The lower row shows the percentile of each grid point in the same map. Circles mark the same maxima in both rows. "
@@ -82,24 +89,24 @@ def products(
             ax.tick_params(labelleft=False)
         return im
 
-    fig, axes = plt.subplots(2, 4, figsize=(9.1, 6.5))
+    fig, axes = plt.subplots(2, n, figsize=(6.8 if n == 2 else 6.1, 6.7), squeeze=False)
     fig.subplots_adjust(left=0.07, right=0.985, top=0.83, bottom=0.23, hspace=0.17, wspace=0.14)
     fig.suptitle(
         title + f"\nSource time {times[j]:g} s   ·   {band[0]:g}–{band[1]:g} Hz",
         y=0.966,
         fontsize=13,
     )
-    for i, (v, name) in enumerate(zip(height, METHODS, strict=True)):
+    for i, (v, name) in enumerate(zip(height, names, strict=True)):
         row = v[j]
         ranks = np.zeros(len(row))
         ranks[valid] = rankdata(row[valid]) / valid.sum()
         y, x = np.unravel_index(peaks[name][0][j], shape)
         for k, vals in enumerate((row / max(row.max(), 1e-30), ranks)):
             ax = axes[k, i]
-            im = draw(ax, vals, i, i == 3 and k == 1)
+            im = draw(ax, vals, i, i == n - 1 and k == 1)
             ax.plot(lon[x], lat[y], "o", ms=6, mec="black", mfc="none", zorder=9)
             if not k:
-                ax.set_title(LABELS[i], fontsize=9)
+                ax.set_title(labels[name], fontsize=9)
                 ax.tick_params(labelbottom=False)
         if i == 0:
             axes[0, i].set_ylabel("Relative height", fontsize=8)
@@ -157,24 +164,26 @@ def products(
         a.tick_params(labelsize=8)
     footer(
         fig,
-        f"{event}. Red triangles show stations common to all four estimators in the baseline. Seismograms ({band[0]:g}–{band[1]:g} Hz) are scaled to peak amplitude in −5 to 30 s. CCC is the signed 0.02–1 Hz first-P correlation with the other stations.",
+        f"{event}. Red triangles show accepted stations. Seismograms ({band[0]:g}–{band[1]:g} Hz) are scaled to peak amplitude in −5 to 30 s. CCC is the signed 0.02–1 Hz first-P correlation with the other stations.",
     )
     save(fig, out, prefix + "_stations_and_P")
-    # All four panels use event-wide peak scaling. A small dot remains visible
+    # Both source maps use event-wide peak scaling. A small dot remains visible
     # in frames which fail the common half-power isolation criterion.
-    fig, axs = plt.subplots(2, 2, figsize=(7.2, 7.0), dpi=105)
-    fig.subplots_adjust(left=0.10, right=0.97, top=0.835, bottom=0.18, hspace=0.27, wspace=0.15)
+    if not make_movie:
+        return
+    fig, axs = plt.subplots(1, n, figsize=(7.2 if n == 2 else 5.7, 5.3), dpi=105, squeeze=False)
+    fig.subplots_adjust(left=0.11, right=0.96, top=0.795, bottom=0.28, wspace=0.20)
     fig.suptitle(title, y=0.967, fontsize=12)
     clock = fig.text(0.5, 0.918, "", ha="center", fontsize=11)
     images = []
     marks = []
     for i, ax in enumerate(axs.flat):
-        im = draw(ax, np.zeros(len(valid)), i % 2, i == 3)
+        im = draw(ax, np.zeros(len(valid)), i % 2, i == n - 1)
         images.append(im)
-        ax.set_title(LABELS[i], fontsize=9)
+        ax.set_title(labels[names[i]], fontsize=9)
         marks.append(ax.plot([], [], "o", mec="black", ms=6, zorder=9)[0])
     cb = fig.colorbar(
-        images[0], cax=fig.add_axes([0.30, 0.11, 0.40, 0.017]), orientation="horizontal"
+        images[0], cax=fig.add_axes([0.30, 0.19, 0.40, 0.019]), orientation="horizontal"
     )
     cb.set_label("Fraction of each estimator’s event peak", fontsize=8)
     footer(
@@ -223,7 +232,7 @@ def products(
                 clock.set_text(
                     "Time-integrated image" if frame is None else f"{times[frame]:g} s after origin"
                 )
-                for i, name in enumerate(METHODS):
+                for i, name in enumerate(names):
                     field = (
                         totals[i] / max(totals[i].max(), 1e-30)
                         if frame is None

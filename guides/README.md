@@ -1,80 +1,93 @@
-# Running the rupture imaging programs
+# Choose a rupture imaging method
 
-Start with one earthquake and one array. The catalog gives the accepted stations, the P seismograms and the peak histories. For a method comparison use the same vertical channels, P shifts, polarities, passband and source grid for every estimator. [Browse the catalog](../catalog_results/README.md) · [Four worked earthquakes](../paper/comparisons/README.md)
+**Backprojection (BP, N = 2)** follows bursts of coherent teleseismic P radiation through time. It aligns the seismograms, takes their signed square roots, stacks them and restores the amplitude before measuring beam power. Choose BP for one-second maps of the rupture path and a point-source test of what the array can resolve. Nearby stations can share weight so that a dense cluster has less influence. [BP guide](backprojection.md) · [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
 
-## Set up
+**MUSIC** locates the source whose predicted P-wave phases best match the phase differences across the stations. It can separate tightly spaced candidate locations when the records are coherent. The analysis window stays fixed during each spatial scan to suppress apparent source motion, sometimes called *swimming*. MUSIC height measures coherence and has no calibration in slip or seismic moment. [MUSIC guide](music.md) · [Meng et al. (2012)](https://doi.org/10.5047/eps.2012.05.010)
 
-From the checkout, use Python 3.11 or later and install the package with `python -m pip install -e .`. Install FFmpeg for movies. On the shared processing host use the project environment and prefix each scientific command with the resource guard. For example, reserve two CPUs with `python3 resource_monitoring/resources.py --cpus 2 --ram-gb 6 -- nice -n 10`. Limit BLAS and Numba threads to the reservation. The commands below assume the current directory is the checkout. [Data acquisition](data-acquisition.md) · [Tillicum and Slurm](../TILLICUM.md)
+**Compare** runs BP and MUSIC side by side on identical stations, P shifts, polarities, weights, travel times and grid. Use it to see which portions of a rupture path survive a change of method. Both methods can also use **slowness corrections** from independently located aftershocks. These correct the way each station’s predicted P time changes as the source moves. Ordinary runs already align the first P arrivals by multichannel cross-correlation (MCCC). [Aftershock calibration](../validation/sebp/README.md) · [Four published comparisons](../paper/comparisons/README.md)
 
-## Run conventional BP
+Compressive sensing and multiple-CMT inversion are planned methods.
 
-This example selects the Alaskan array for Gorkha and writes the result under `work/gorkha-study`. On the processing host the cached observations are already in `../data/backprojection`. Link them into the example as shown. For a new acquisition, omit the link and the `-prepared` flag. The federated queue queries EarthScope first. [Acquisition settings](data-acquisition.md)
+## Install and make a first image
 
-```sh
-study=work/gorkha-study
-mkdir -p "$study/data"
-ln -s "$(realpath ../data/backprojection)" "$study/data/backprojection"
-event=2015_04_25_M7.8_Bharatpur_Nepal_us20002926
-python codes/run_BP.py -id "$event" -lat 28.2305 -lon 84.7314 -depth 8.22 \
-  -time 2015-04-25T06:11:25.95 -mag 7.8 -only-array AK_az035 -nolf \
-  -cachedir "$study/data/backprojection" -outdir "$study/results/backprojection" -prepared
-```
-
-Open the station map and MCCC-shifted P seismograms before interpreting the rupture map. The point-source response estimates the resolving power of that array. The linear and second-root beams have separate peak histories. [BP guide and figures](backprojection.md) · [First-P review](../validation/mccc-review/README.md)
-
-## Compare the same stations
-
-The following command runs four estimators on the same accepted Gorkha seismograms. The catalog clock, depth, grid, frequency band and polarity are fixed. The conventional spectral beam and MUSIC also share the same Fourier coefficients. On the processing host, `--project ..` reads an existing catalog event directly. Output includes the exact station table, peak coordinates, figures and an MP4. No full time-dependent grid files are written.
+You need Python 3.11 or later and Git. Full runs also use FFmpeg for the movie. This checkout downloads the code, maps, catalog and calibrated examples. The full figure archive stays on GitHub.
 
 ```sh
-python codes/compare_imaging.py Gorkha AK_az035 --project work/gorkha-study --out work/gorkha-common
-python codes/compare_imaging.py Gorkha AK_az035 --project work/gorkha-study --out work/gorkha-bp \
-  --trace-policy bp
-python codes/compare_imaging.py Gorkha AK_az035 --project work/gorkha-study --out work/gorkha-tests \
-  --matrix
+git clone --depth 1 --filter=blob:none --sparse https://github.com/alexhutko/agentic_coding_rupture_imaging.git
+cd agentic_coding_rupture_imaging
+git sparse-checkout set codes map_data catalog examples guides resource_monitoring validation/sebp
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e .
+run_rupture_imaging --method BP --example
 ```
 
-| Option | What it changes |
+The example downloads P seismograms of the 2009 M7.7 Vanuatu earthquake recorded in northeast China. It has routes for 48 geographically distributed sites. In our test, 46 stations supplied data and passed selection. Open Figure 1 for the stations and aligned P arrivals, Figure 2 for the rupture track and Figure 4 for the point-source response. The command prints the output directory. If your system lacks Python's venv package, `virtualenv .venv` also works. [Vanuatu catalog event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000h2g9) · [NECESSArray data](https://doi.org/10.7914/SN/YP_2009)
+
+Run any of the three choices on the same observations. Each line includes the settings for a complete run.
+
+```sh
+run_rupture_imaging --method BP      --example --preset fast
+run_rupture_imaging --method MUSIC   --example --preset fast
+run_rupture_imaging --method compare --example --preset fast
+
+run_rupture_imaging --method BP      --example --preset full
+run_rupture_imaging --method MUSIC   --example --preset full
+run_rupture_imaging --method compare --example --preset full
+```
+
+For MUSIC and Compare, open the figures ending in `stations_and_P` and `source_maps`. Source positions, lobe outlines and station weights are tabulated alongside them. Use `--offline` to reuse cached observations and `--cpus 2` to assign two cores. On sermeq, prefix the command with `python3 resource_monitoring/resources.py --cpus 2 --ram-gb 6 -- nice -n 10` and give the same CPU count to the imaging command. [Tillicum and Slurm](../TILLICUM.md)
+
+## Choose your earthquake and array
+
+Use a catalog name or USGS ID. The program supplies the origin, magnitude and focal depth. For an earthquake outside the catalog, enter its origin time in UTC, latitude, longitude, depth in km and magnitude. Azimuth is measured clockwise from north at the epicenter. `--azimuth 320 --azimuth-width 20` selects bearings from 300° through 340°. A search crosses 0° normally. With no bearing specified, the program selects a populated azimuth range at 30°–90° epicentral distance across all routed networks.
+
+```sh
+run_rupture_imaging --method MUSIC --event Palu
+run_rupture_imaging --method compare --event usp000g650 --azimuth 320
+
+run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
+  --lat 31.002 --lon 103.322 --depth 19 --mag 7.9 --name Wenchuan \
+  --azimuth 320 --azimuth-width 20 --preset full --cpus 2
+```
+
+`--array Alaska` selects stations within 1,500 km of central Alaska. `--array EU`, `NA` or `AU` selects a bearing toward that region. Use `--end 120` to end at 120 s after origin. By default, magnitude sets the duration and map extent. `--work` sets the waveform cache and results directory. `--out` names a particular result. [Federated waveform acquisition](data-acquisition.md) · [Which Asian arrays have usable data?](asian-arrays.md)
+
+## Choose corrections and weights
+
+| Option | When to use it |
 |---|---|
-| `--trace-policy music` | Divide by the standard deviation from 0–30 s and weight stations equally. Default for paired runs and standalone MUSIC. |
-| `--trace-policy bp` | Divide by the largest absolute sample in the early P window and use inverse station density. Default for standalone BP. |
-| `--normalization peak` or `std` | Change the trace divisor alone. The station table gives the measured divisor and time window. |
-| `--station-weights equal` or `density` | Change weights alone. For density, count other accepted stations within `--weight-radius-km` (250 km by default) and use 1/(1 + count). [Spacing tests](../validation/station-spacing/README.md) |
-| `--weight-file weights.tsv` | Supply tab-separated columns `station` and `weight`. Give each retained full channel ID one positive weight. Row order is immaterial. |
-| `--station-list roster.tsv`, `--min-ccc 0.85` | In the paired driver, restrict all methods to named stations or apply the same additional signed first-P CCC cutoff. Use the `station` column from a published station table, including empty location codes. |
-| `--matrix` | Compare the four normalization and weighting combinations, then repeat with CCC ≥ 0.85. A supplied slowness table adds a corrected comparison. |
-| `--step`, `--ref-step`, `--window` | Set the reported source-time interval, spacing of fixed spectral windows and window duration in seconds. Paired defaults are 5, 1 and 10 s. |
-| `--end`, `--bounds W E S N` | Set the last second and the signed grid limits in km relative to the epicenter. Use identical bounds for both arrays. |
-| `--no-media` | Write the numerical comparison only. |
+| `--corrections none` (default) | Use iasp91 P travel times and measured first-P MCCC shifts. Use this for a new event without aftershock calibration. |
+| `--corrections slowness` | Apply an event- and array-specific slowness correction to BP, MUSIC or both. The European Gorkha and Noto examples include tables derived from published aftershock locations. Other cases require a measured `--slowness-table`. |
+| `--trace-policy bp` | Normalize at the early P peak and downweight dense clusters. Default for standalone BP. |
+| `--trace-policy music` | Normalize by the first 30 s standard deviation and weight stations equally. Default for MUSIC and Compare. |
+| `--station-weights equal` or `density` | Override only the weights. With density weighting, each station receives 1/(1 + number of accepted neighbors within 250 km). |
 
-For example, `--trace-policy music --station-weights density` changes only station weighting. To supply your own table, copy the `station` and `weight` columns of the **common** trial from the published station table. Adapt the positive weights as needed. A full ID such as `AU.KORDA..BHZ` includes the empty location field. The same normalizations and weighting flags work in all three drivers. [Station influence and Nth-root stacking](../paper/supporting-information.md#station-influence)
-
-To change the dots on the published maps, use the peak tables already in the checkout. This example redraws both Wenchuan arrays, showing peaks above 10% and ringing those above 25%.
+This pair compares the Gorkha European array with and without its published slowness correction. Both commands restrict selection to stations covered by the same table. The first run fetches the data. The second uses the same local records. Each writes to its own directory. In the worked Gorkha test, both used identical shifts, weights and trace divisors for all 362 accepted channels.
 
 ```sh
-python codes/plot_peak_thresholds.py paper/comparisons --event Wenchuan \
-  --threshold 0.10 --ring-threshold 0.25 --out work/dot-maps
+run_rupture_imaging --method compare --event Gorkha --azimuth 315 --corrections slowness
+run_rupture_imaging --method compare --event Gorkha --azimuth 315 --offline \
+  --corrections none --slowness-table validation/sebp/Gorkha_Europe_transfer_SEBP.tsv
 ```
 
-## Run the authors’ MUSIC example
+The Gorkha table transfers published aftershock picks to the European geometry. In leave-one-out tests the median error fell from 21.8 to 11.8 km, and one of four aftershocks moved farther from its catalog location. Use an event’s own calibration when available. [Calibration data and limitations](../validation/sebp/README.md) · [Custom station lists, weights and calibration tables](comparing-methods.md)
 
-Download the pinned MUSICBP example code and SAC data. Supply the directory containing `PaluAUData` and `movieBP.mat`. The project driver applies its own selection to these records. A separate reference program runs the original MATLAB code in MATLAB or GNU Octave for a numerical comparison. [Authors’ software and data](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Solver comparison](../validation/music-solver/README.md)
+## Fast and full settings
 
-```sh
-python codes/run_MUSIC.py --event Palu --source /path/to/MUSICBP/code --out work/palu
-```
+| Setting | Fast | Full |
+|---|---|---|
+| Grid spacing at the same search extent | 4 km | 2 km |
+| Regional BP, 0.25–1 Hz | Evaluate beam every 0.26 s, report every 1 s | Same |
+| MUSIC and Compare | Fixed windows every 2 s, report every 10 s | Fixed windows every 1 s, report every 5 s |
+| Figures | Static | Static and movie |
 
-## Apply aftershock slowness corrections
+With 46 stations, 150 s of source time and a 490 km search area, two cores took about **10/19 s for BP, 11/13 s for MUSIC and 11/16 s for Compare** (fast/full). These processing times include alignment and output, with warm compiled code. The tutorial download took 7–12 s in two fresh requests. Across 230 wide catalog acquisitions returning new records, median download time was **4.7 min** (middle half 4.4–4.8 min). Large events and additional arrays can take much longer. [Catalog timing measurements](../validation/timing/README.md)
 
-Measure the apparent locations of early aftershock P pulses using the same aperture and passband as the mainshock. Supply those positions alongside independent catalog locations. Three noncollinear events determine an offset and two horizontal gradients at each station. Additional earthquakes allow a withheld-event test. The distributed Maduo example uses its own P table and reference station. [Input tables, units and worked example](../validation/sebp/README.md) · [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
+On the Vanuatu 4 km grid, evaluating the regional BP beam every 1.04 s displaced the strongest pulse by 13 km and shifted it by 1 s. The fast preset therefore keeps 0.26 s at the 1 Hz high corner. For native global-network BP at a 0.25 Hz high corner the same frequency-scaled rule gives 1.04 s. [Wenchuan beam-interval tests](../validation/beam-interval/README.md)
 
-```sh
-python codes/fit_sebp.py --stations validation/sebp/Maduo_stations.tsv \
-  --locations validation/sebp/Maduo_calibrators.tsv --depth-km 7.607 \
-  --event-id Maduo --array AU --reference-station AU.KORDA..BHZ \
-  --travel-table /path/to/Ptimesdepth.mat --out work/Maduo_SEBP.tsv
-```
+## Inspect the first P before interpreting a track
 
-On your own event pass the resulting table to either method with `--sebp-table FILE`. Each row names the event, array and full channel ID. In `compare_imaging.py`, adding `--matrix` also retains the uncorrected control. For standalone BP use `-only-array` if the calibration applies to one array. A catalog event ID here is the complete event directory name.
+![Same eight Mandalay station seismograms before and after revising first-P selection](../validation/mandalay-selection/Mandalay_Europe_first_P_before_after.png)
 
-[Full BP options](../codes/run_BP.py) · [MUSIC guide](music.md) · [Supporting tests](../validation/README.md) · [Print this guide](../pdfs/guides/README.pdf)
+**M7.7 Mandalay, Europe.** The bottom panels compare the same eight stations from −5 to +30 s in the same 0.02–1 Hz band. The lowest accepted first-P correlation rose from −0.79 to 0.55. Scatter later in the records persisted. The top panels reproduce the original production displays. [Full-resolution figure and selection details](../validation/mandalay-selection/README.md) · [Palu alignment before and after](../validation/music-reference/palu-mccc/README.md) · [Print guide](../pdfs/guides/README.pdf)

@@ -47,9 +47,10 @@ def draw(directory, movies=True, peak_files_only=False, array=None, figures=None
             bp_plots.fig_summary,
             bp_plots.fig_velocity,
             bp_plots.fig_arf,
-            bp_plots.fig_lin_vs_root,
         ):
             figure(res, ev, par, directory, True)
+        if "m_lin" in res:
+            bp_plots.fig_lin_vs_root(res, ev, par, directory, True)
         if movies:
             bp_plots.animation(res, ev, par, directory)
     if array or figures:

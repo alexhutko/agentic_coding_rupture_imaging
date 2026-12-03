@@ -720,6 +720,8 @@ def export_peak_histories(directory, ev, res):
     with np.load(os.path.join(directory, os.path.basename(res["npz"]))) as cube:
         if "peak_root" in cube:
             for stack in ("root", "lin"):
+                if "peak_" + stack not in cube:
+                    continue
                 obs = {k: cube[k + "_" + stack] for k in ("lat", "lon", "median")}
                 obs.update(time=cube["tau"], pow=cube["peak_" + stack])
                 write_peak_history(
@@ -733,6 +735,8 @@ def export_peak_histories(directory, ev, res):
             return
         grid = [cube["tau"], cube["glat"], cube["glon"], cube.get("direct_p")]
         for stack in ("root", "lin"):
+            if stack not in cube:
+                continue
             observed = peaks(cube[stack], *grid)
             response = peaks(cube["arf_" + stack], *grid)
             write_peak_history(directory, ev, res["name"], stack, observed, response)
@@ -750,6 +754,8 @@ def write_peaks(filename, tau, pk_lin, pk_root, arf_lin, arf_root, nroot):
             ("linear stack (N=1)", pk_lin, arf_lin),
             ("Nth-root stack (N=%d)" % nroot, pk_root, arf_root),
         ]:
+            if pk is None:
+                continue
             f.write("# %s\n" % label)
             f.write(
                 "#%9s%10s%10s%13s%13s%13s%10s%10s\n"
@@ -1137,6 +1143,8 @@ def write_summary(filename, ev, par, run, results):
             ("root", "Nth-root stack, N = %d (main result)" % res["nroot"]),
             ("lin", "linear stack (baseline)"),
         ]:
+            if "arf_" + key not in res:
+                continue
             arf = res["arf_" + key]
             add("  %s" % label)
             add(
@@ -1251,7 +1259,8 @@ def add_regional_power(total, fields):
     else:
         total["direct_p"] &= fields["direct_p"]
     for key in ("lin", "root", "arf_lin", "arf_root"):
-        bp_stack.add_relative_power(total, key, fields[key])
+        if key in fields:
+            bp_stack.add_relative_power(total, key, fields[key])
 
 
 def finish_combined(total, regional, ev, out_dir, par):
@@ -1263,7 +1272,8 @@ def finish_combined(total, regional, ev, out_dir, par):
     )
     threshold = par["peak_fraction"]
     for key in ("lin", "root", "arf_lin", "arf_root"):
-        bp_stack.normalize_regional_sum(total[key], coverage)
+        if key in total:
+            bp_stack.normalize_regional_sum(total[key], coverage)
     out = {
         "name": "COMBINED",
         "kind": "combined",
@@ -1279,6 +1289,8 @@ def finish_combined(total, regional, ev, out_dir, par):
     }
     histories = {}
     for key in ["lin", "root"]:
+        if key not in total:
+            continue
         out["arf_" + key] = arf_metrics(
             total["arf_" + key], tau, glat, glon, lat_vec, lon_vec, ev["lat"], ev["lon"]
         )

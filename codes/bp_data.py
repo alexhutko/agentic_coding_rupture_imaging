@@ -10,7 +10,7 @@ from pathlib import Path
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from collections import deque
 from threading import Event
-from download_queue import DownloadStopped, center_name
+from download_queue import DownloadStopped, PROJECT, center_name
 import csv
 from fnmatch import fnmatchcase
 from io import BytesIO
@@ -51,7 +51,7 @@ def location_rank(loc):
 
 def archive_cache(event):
     """All workers share pacing, known-data probes and successful HTTP replies."""
-    return Cache(Path(__file__).resolve().parents[2] / "data/restart/fdsn", event=event)
+    return Cache(PROJECT / "data/restart/fdsn", event=event)
 
 
 def find_stations(
@@ -245,6 +245,16 @@ def choose_arrays(sta, available, az_halfwidth, n_arrays, min_n):
         )
         arrays.append({"name": name, "az_center": float(best_center), "idx": idx})
     return arrays
+
+
+def azimuth_array(sta, available, center, half_width, min_n):
+    """Select stations within a source-to-station azimuth interval, including across north."""
+    idx = np.flatnonzero(available & (az_difference(sta["az"], center) <= half_width))
+    if len(idx) < min_n:
+        return []
+    region = region_name(sta["lat"][idx], sta["lon"][idx])
+    bearing = f"{center:03.0f}" if center == int(center) else f"{center:g}"
+    return [dict(name=f"{region}_az{bearing}", az_center=center, idx=idx)]
 
 
 def alaska_array(sta, available, min_n, high_corner):

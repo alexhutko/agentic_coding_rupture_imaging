@@ -87,7 +87,7 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
                 lat_vec=np.linspace(s, n, 1 + round((n - s) / dt)),
                 lon_vec=np.linspace(w, e, 1 + round((e - w) * np.cos(np.radians(ev["lat"])) / dt)),
             )
-            fig, axes = plt.subplots(2, 4, figsize=(9.1, 6.4))
+            fig, axes = plt.subplots(2, len(METHODS), figsize=(6.8, 6.6))
             fig.subplots_adjust(
                 left=0.074, right=0.978, top=0.845, bottom=0.233, hspace=0.19, wspace=0.17
             )
@@ -116,7 +116,7 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
                     x = [float(r["longitude"]) for r in rows]
                     y = [float(r["latitude"]) for r in rows]
                     high = [float(r["relative_height"]) >= ring_threshold for r in rows]
-                    bp_plots.draw_base(ax, grid, ev, ticks=True, scale=i == 3 and j == 1)
+                    bp_plots.draw_base(ax, grid, ev, ticks=True, scale=i == len(METHODS) - 1 and j == 1)
                     bp_plots.array_arrow(ax, az, label="")
                     sm = ax.scatter(
                         x,
@@ -142,7 +142,7 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
                     ax.text(
                         0.03,
                         0.97,
-                        f"{len(rows)} of {len(vals) // 4}",
+                        f"{len(rows)} of {sum(r['method'] == m for r in vals)}",
                         ha="left",
                         va="top",
                         transform=ax.transAxes,

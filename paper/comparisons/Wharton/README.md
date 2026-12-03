@@ -1,45 +1,53 @@
 # M8.6 Wharton Basin, Indian Ocean
 
-This is the M8.6 mainshock of 11 April 2012. Meng and colleagues imaged its branching rupture with Europe and Japan. This comparison uses Europe and Australia. At 25 s the two Australian spectral estimates lie 4 km apart. At 15 s the separation reaches 182 km. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030) · [Recording networks and dataset DOIs](../../../catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/networks.tsv)
+Both methods place the late Australian-array radiation about 200 km west of the early pulses. All four tracks share observations only from 15 to 40 s. These observations alone leave the branch transfer unresolved. The published study used Europe and Japanese Hi-net. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030) · [Recording networks and dataset DOIs](../../../catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/networks.tsv)
 
-![Accepted stations for both arrays for Wharton](Wharton_station_arrays.png)
+![Relative P-wave radiation paths for Wharton](Wharton_relative_radiation_paths.png)
 
-**Figure 1.** M8.6 Wharton Basin, Indian Ocean. Colors distinguish the station sets used for both BP and MUSIC. The star marks the epicenter. Dashed distance circles are centered on the earthquake. [Vector map](Wharton_station_arrays.pdf)
+**Figure 1.** M8.6 Wharton Basin, Indian Ocean. Paths follow the centroids of the connected half-height patches of signed second-root BP (N = 2) and MUSIC on the same 0.25–1 Hz P records. The cross marks the common early reference time. Shading outlines the radiating patch at the time printed in each panel. Below, position is projected east and measured in kilometres from the early centroid. Lines join consecutive accepted windows. [Vector figure](Wharton_relative_radiation_paths.pdf) · [Coordinates](../relative_coordinates.tsv)
 
-## Europe · 747 stations
+![Stations for both arrays at Wharton](Wharton_station_arrays.png)
 
-Of 37 source times, 15 meet the joint amplitude and coverage criteria for the method comparison. The median separation of spectral-beam and MUSIC maxima is 18.8 km. The stricter selection keeps 689 stations. [Comparison movie](EU_az325/Wharton_EU_az325_comparison.mp4) · [All source maxima](EU_az325/Wharton_EU_az325_peaks.tsv)
-
-![M8.6 Wharton Basin, Indian Ocean, Europe, accepted stations and first P arrivals](EU_az325/Wharton_EU_az325_stations_and_P.png)
-
-**Figure 2.** M8.6 Wharton Basin, Indian Ocean, Europe. Triangles show the common array. The 0.25–1 Hz seismograms are MCCC-shifted and scaled by their peak amplitude in the plotted window. The comb samples the range of broadband first-P correlations, printed at right. [Vector figure](EU_az325/Wharton_EU_az325_stations_and_P.pdf)
-
-![M8.6 Wharton Basin, Indian Ocean, Europe, relative power and spatial ranks](EU_az325/Wharton_EU_az325_source_maps.png)
-
-**Figure 3.** M8.6 Wharton Basin, Indian Ocean, Europe. Source maps at the strongest linear-BP time. Each upper panel is scaled to its maximum. Lower panels show spatial percentiles of the same field. A circle marks the maximum, a star the epicenter and an arrow the array azimuth. [Vector figure](EU_az325/Wharton_EU_az325_source_maps.pdf)
-
-![M8.6 Wharton Basin, Indian Ocean, Europe, locations at different thresholds](EU_az325/Wharton_EU_az325_peak_thresholds.png)
-
-**Figure 4.** M8.6 Wharton Basin, Indian Ocean, Europe. Dots mark maxima exceeding 5% of the event peak for that estimator. Rings mark those above 20%. The lower row additionally requires one isolated half-height lobe. Color gives time after origin in seconds. [Vector figure](EU_az325/Wharton_EU_az325_peak_thresholds.pdf)
-
-[Station weights and trace divisors](EU_az325/Wharton_EU_az325_stations.tsv) · [Grid, time windows and frequencies](EU_az325/Wharton_EU_az325_settings.tsv) · [Per-time differences](EU_az325/Wharton_EU_az325_comparisons.tsv) · [Threshold counts](EU_az325/Wharton_EU_az325_thresholds.tsv)
+**Figure 2.** M8.6 Wharton Basin, Indian Ocean. Colors distinguish the two station arrays. Both methods use every station shown for that array. The star is the epicenter. Circles give epicentral distance. [Vector map](Wharton_station_arrays.pdf)
 
 ## Australia · 64 stations
 
-Of 37 source times, 9 meet the joint amplitude and coverage criteria for the method comparison. The median separation of spectral-beam and MUSIC maxima is 8.2 km. The stricter selection keeps 53 stations. [Comparison movie](AU_az120/Wharton_AU_az120_comparison.mp4) · [All source maxima](AU_az120/Wharton_AU_az120_peaks.tsv)
+On 8 common source times, the projected radiation spans are 201 and 200 km (BP and MUSIC). The signed second-root point-source width on the same axis is 48 km. Spans measure the 5th–95th percentile range of lobe centroids.
 
-![M8.6 Wharton Basin, Indian Ocean, Australia, accepted stations and first P arrivals](AU_az120/Wharton_AU_az120_stations_and_P.png)
+![Accepted stations and first P arrivals for Wharton, Australia](AU_az120/Wharton_AU_az120_stations_and_P.png)
 
-**Figure 5.** M8.6 Wharton Basin, Indian Ocean, Australia. Triangles show the common array. The 0.25–1 Hz seismograms are MCCC-shifted and scaled by their peak amplitude in the plotted window. The comb samples the range of broadband first-P correlations, printed at right. [Vector figure](AU_az120/Wharton_AU_az120_stations_and_P.pdf)
+**Figure 3.** Wharton, Australia. Triangles show accepted broadband stations. The 0.25–1 Hz seismograms are MCCC-shifted and normalized by peak amplitude in the plotted window. The station sample spans the accepted first-P correlations, printed at right. [Vector figure](AU_az120/Wharton_AU_az120_stations_and_P.pdf)
 
-![M8.6 Wharton Basin, Indian Ocean, Australia, relative power and spatial ranks](AU_az120/Wharton_AU_az120_source_maps.png)
+![Signed second-root BP and MUSIC source maps for Wharton, Australia](AU_az120/Wharton_AU_az120_source_maps.png)
 
-**Figure 6.** M8.6 Wharton Basin, Indian Ocean, Australia. Source maps at the strongest linear-BP time. Each upper panel is scaled to its maximum. Lower panels show spatial percentiles of the same field. A circle marks the maximum, a star the epicenter and an arrow the array azimuth. [Vector figure](AU_az120/Wharton_AU_az120_source_maps.pdf)
+**Figure 4.** Wharton, Australia. Both source maps use the time at which second-root BP has its strongest pulse. Upper panels scale height to each map’s peak. Lower panels show the spatial percentile at every grid point. Stars mark the epicenter, circles the maxima and arrows the array direction. [Vector figure](AU_az120/Wharton_AU_az120_source_maps.pdf)
 
-![M8.6 Wharton Basin, Indian Ocean, Australia, locations at different thresholds](AU_az120/Wharton_AU_az120_peak_thresholds.png)
+![Effect of peak thresholds on the two methods for Wharton, Australia](AU_az120/Wharton_AU_az120_peak_thresholds.png)
 
-**Figure 7.** M8.6 Wharton Basin, Indian Ocean, Australia. Dots mark maxima exceeding 5% of the event peak for that estimator. Rings mark those above 20%. The lower row additionally requires one isolated half-height lobe. Color gives time after origin in seconds. [Vector figure](AU_az120/Wharton_AU_az120_peak_thresholds.pdf)
+**Figure 5.** Wharton, Australia. Dots show maxima above 5% of the event peak, with rings above 20%. The lower row also requires a compact half-height lobe. Color gives seconds after origin. [Vector figure](AU_az120/Wharton_AU_az120_peak_thresholds.pdf)
 
-[Station weights and trace divisors](AU_az120/Wharton_AU_az120_stations.tsv) · [Grid, time windows and frequencies](AU_az120/Wharton_AU_az120_settings.tsv) · [Per-time differences](AU_az120/Wharton_AU_az120_comparisons.tsv) · [Threshold counts](AU_az120/Wharton_AU_az120_thresholds.tsv)
+**Movie.** Wharton, Australia, 0.25–1 Hz. BP and MUSIC are each scaled to their own event peak. An open circle marks an isolated peak above 5%, and a small dot locates other maxima. The first and last frames integrate the radiation over time. [Play or download MP4](AU_az120/Wharton_AU_az120_comparison.mp4)
+
+[Station weights and shifts](AU_az120/Wharton_AU_az120_stations.tsv) · [Image settings](AU_az120/Wharton_AU_az120_settings.tsv) · [Peak locations](AU_az120/Wharton_AU_az120_peaks.tsv) · [Lobe measurements](AU_az120/Wharton_AU_az120_lobes.tsv) · [Threshold counts](AU_az120/Wharton_AU_az120_thresholds.tsv)
+
+## Europe · 747 stations
+
+On 13 common source times, the projected radiation spans are 229 and 196 km (BP and MUSIC). The signed second-root point-source width on the same axis is 88 km. Spans measure the 5th–95th percentile range of lobe centroids.
+
+![Accepted stations and first P arrivals for Wharton, Europe](EU_az325/Wharton_EU_az325_stations_and_P.png)
+
+**Figure 6.** Wharton, Europe. Triangles show accepted broadband stations. The 0.25–1 Hz seismograms are MCCC-shifted and normalized by peak amplitude in the plotted window. The station sample spans the accepted first-P correlations, printed at right. [Vector figure](EU_az325/Wharton_EU_az325_stations_and_P.pdf)
+
+![Signed second-root BP and MUSIC source maps for Wharton, Europe](EU_az325/Wharton_EU_az325_source_maps.png)
+
+**Figure 7.** Wharton, Europe. Both source maps use the time at which second-root BP has its strongest pulse. Upper panels scale height to each map’s peak. Lower panels show the spatial percentile at every grid point. Stars mark the epicenter, circles the maxima and arrows the array direction. [Vector figure](EU_az325/Wharton_EU_az325_source_maps.pdf)
+
+![Effect of peak thresholds on the two methods for Wharton, Europe](EU_az325/Wharton_EU_az325_peak_thresholds.png)
+
+**Figure 8.** Wharton, Europe. Dots show maxima above 5% of the event peak, with rings above 20%. The lower row also requires a compact half-height lobe. Color gives seconds after origin. [Vector figure](EU_az325/Wharton_EU_az325_peak_thresholds.pdf)
+
+**Movie.** Wharton, Europe, 0.25–1 Hz. BP and MUSIC are each scaled to their own event peak. An open circle marks an isolated peak above 5%, and a small dot locates other maxima. The first and last frames integrate the radiation over time. [Play or download MP4](EU_az325/Wharton_EU_az325_comparison.mp4)
+
+[Station weights and shifts](EU_az325/Wharton_EU_az325_stations.tsv) · [Image settings](EU_az325/Wharton_EU_az325_settings.tsv) · [Peak locations](EU_az325/Wharton_EU_az325_peaks.tsv) · [Lobe measurements](EU_az325/Wharton_EU_az325_lobes.tsv) · [Threshold counts](EU_az325/Wharton_EU_az325_thresholds.tsv)
 
 [Conventional catalog event](../../../catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) · [All four earthquakes](../README.md) · [Print event comparison](../../../pdfs/paper/comparisons/Wharton/README.pdf)

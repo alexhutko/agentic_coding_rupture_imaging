@@ -1,12 +1,16 @@
 quantity	value
 event	2008_05_12_M7.9_Wenchuan_usp000g650
+methods	second_root_BP, MUSIC
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
 observed_first_P_from_aligned_prediction_s	-0.88
 clock	catalog origin and full-array mean differential P time
 depth_km	19.0
-spacing_km	2
+spacing_km	2.0
+travel_time_model	iasp91
 bounds_lon_lat	102.16782817327176 106.88944019170549 30.01270240129508 34.05982894145157
+point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_triangle_width_s	5.0
 waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0

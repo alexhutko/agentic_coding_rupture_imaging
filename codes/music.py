@@ -33,7 +33,7 @@ def spectral_windows(traces, sample_hz, band, time_bandwidth=0.5, frequency_stri
     return freq[bins], x[:, :, bins].transpose(2, 0, 1)
 
 
-def source_maps(spectra, frequencies, delays, rank=1, station_weights=None):
+def source_maps(spectra, frequencies, delays, rank=1, station_weights=None, include_conventional=True):
     """Compute MUSIC and conventional beam power on the same grid and Fourier bins.
 
     Let w sum to the station count N. Multiply every row of the observed
@@ -56,7 +56,7 @@ def source_maps(spectra, frequencies, delays, rank=1, station_weights=None):
     valid = np.flatnonzero(np.isfinite(delays).all(axis=1))
     if not len(valid):
         raise ValueError("No grid points with a direct P at every station")
-    maps = np.zeros((2, windows, len(delays)))
+    maps = np.zeros((2 if include_conventional else 1, windows, len(delays)))
     floor = 32 * np.finfo(float).eps * n
     for i, f in enumerate(frequencies):
         # Pack the windows into columns, so all of them can use the same travel-time phases.
@@ -90,6 +90,7 @@ def source_maps(spectra, frequencies, delays, rank=1, station_weights=None):
                     abs((phase @ vectors).reshape(len(ix), windows, rank)) ** 2, axis=2
                 )
             maps[0][:, ix] += (n / np.maximum(n - projection, floor)).T
-            maps[1][:, ix] += (power / (k * n)).T
+            if include_conventional:
+                maps[1][:, ix] += (power / (k * n)).T
     maps[:, :, ~np.isfinite(delays).all(axis=1)] = np.nan
-    return maps[0], maps[1]
+    return maps[0], maps[1] if include_conventional else None

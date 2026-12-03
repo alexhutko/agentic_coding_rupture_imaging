@@ -120,7 +120,7 @@ def load_records(path):
         }
 
 
-def catalog_records(directory, array, event, par, *, full_record=False):
+def catalog_records(directory, array, event, par, *, full_record=False, data_dir=None):
     """Rebuild accepted vertical P records locally after the catalog releases its plot files.
 
     The published station table fixes identity, polarity and correction. Use
@@ -134,9 +134,9 @@ def catalog_records(directory, array, event, par, *, full_record=False):
 
     directory = Path(directory).resolve()
     project = directory.parent.parent.parent
-    cache = project / "data" / "backprojection" / directory.name
+    cache = Path(data_dir) if data_dir else project / "data" / "backprojection" / directory.name
     inventory = cache / "federated_channels.tsv"
-    if not inventory.is_file():
+    if not inventory.is_file() and not (cache / "local").is_dir():
         raise FileNotFoundError(
             f"Missing local catalog channel inventory for {directory.name}"
         )
@@ -200,7 +200,9 @@ def catalog_records(directory, array, event, par, *, full_record=False):
         / "validation/mccc-review/stations"
         / (directory.name + ".tsv")
     )
-    if review.is_file():
+    if "mccc_shifts_s" in array:
+        shifts = np.array([array["mccc_shifts_s"][sid] for sid in ids])
+    elif review.is_file():
         with review.open() as f:
             measured = {
                 r["station"]: float(r["production_shift_s"])

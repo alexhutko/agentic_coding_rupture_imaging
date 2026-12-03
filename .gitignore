@@ -24,3 +24,9 @@ __pycache__/
 /data_cache/
 *.nbc
 *.nbi
+/work/
+/current_download_requests
+/data/restart/fdsn/
+
+/build/
+/.venv/

@@ -2,6 +2,8 @@
 
 The December 1 restart supersedes earlier implementation choices. Use xhigh or higher for every project AI task and max for validation and iteration. Start with the upstream EarthScope backprojection program and qualify it against archived event products. Use rupture_imaging/ for the new package and pdfs/ for print copies.
 
+The December 3 comparison uses signed second-root BP (N = 2) and MUSIC. Image both methods on common station sets and compare the path, extent and apparent velocity of coherent radiation. The first-run guide uses `run_rupture_imaging` for both methods and their aftershock slowness corrections. [Method guide](guides/README.md)
+
 ## Goal and deliverables
 
 Build four readable Python methods for rapid rupture imaging. Validate each against published earthquakes, then attempt every method on each global M7.0+ event since 2000. Freeze a dated USGS catalog with event IDs, magnitude type and origin revisions. Separate development references from the remaining catalog. Preserve failures and insufficient-data cases. Make methods usable for individual events around M6.5+ and label results outside their useful range.

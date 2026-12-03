@@ -51,7 +51,7 @@ FIXED_ARRAY_CENTERS = {"NA": (38.9, -98.4), "EU": (51.6, 20.6), "AU": (-24.3, 13
 
 # Region names for automatic arrays: the array is named after the nearest
 # center to the mean station position.  NA, EU, AU are the EarthScope centers;
-# the others are and only affect the name, not the processing.
+# the other centers supply geographic labels for the selected stations.
 REGION_CENTERS = {
     "NA": (38.9, -98.4),
     "EU": (51.6, 20.6),
@@ -61,6 +61,7 @@ REGION_CENTERS = {
     "AF": (5.0, 20.0),
     "AS": (40.0, 95.0),
     "JP": (37.0, 138.0),
+    "NEC": (46.0, 125.0),
     "PAC": (15.0, -165.0),
     "ANT": (-80.0, 0.0),
 }
@@ -291,15 +292,20 @@ def event_filename(ev, base):
     return prefix + "_" + base
 
 
+def catalog_file(name):
+    """Locate the catalog shipped in a checkout or installed Python package."""
+    from importlib.resources import files
+    from pathlib import Path
+
+    path = Path(__file__).resolve().parents[1] / "catalog" / name
+    return path if path.is_file() else files("rupture_imaging_catalog").joinpath(name)
+
+
 def array_alignment_settings(event_name):
     """Read the reviewed first-P settings, keyed by receiving array for this earthquake."""
     import csv
-    from pathlib import Path
-    from importlib.resources import files
 
-    table = Path(__file__).resolve().parents[1] / "catalog" / "array_alignment.tsv"
-    if not table.is_file():
-        table = files("rupture_imaging_catalog").joinpath("array_alignment.tsv")
+    table = catalog_file("array_alignment.tsv")
     with table.open() as rows:
         return {
             row["array"]: {k: float(row[k]) for k in ("first_fraction", "broad_cc_min") if row[k]}

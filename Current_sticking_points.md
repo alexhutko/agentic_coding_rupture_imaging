@@ -1,6 +1,6 @@
 # Current sticking points
 
-**No investigator decision is pending.** The matched comparison covers Tohoku, Gorkha, Wenchuan and the M8.6 Wharton Basin mainshock. The Gorkha European median rests on four common times, and the shared point-source compactness rule removes all above-threshold linear-BP locations across the eight arrays. Both limitations are shown in the paper. The separately tested SEBP tables transfer published aftershock locations onto these recording geometries. An independent waveform calibration would require aftershocks on the same station set. [Paper](paper/README.md) · [Event figures](paper/comparisons/README.md) · [Calibration tests](validation/sebp/README.md)
+**No investigator decision is pending.** Signed second-root BP (N = 2) and MUSIC both recover northeastward migration at Wenchuan. At Gorkha, the common European branch after 10 s has only three usable times and the Alaskan point-source response is wider than the observed track. A shared speed there remains unresolved. The user's guide starts from public waveforms and includes matched slowness-corrected and uncorrected runs. [Event results](paper/comparisons/README.md) · [First-run guide](guides/README.md) · [Aftershock tests](validation/sebp/README.md)
 
 The two MUSIC solvers select the same grid point in all 23 tested windows when they sum the same Fourier frequencies. Tohoku’s 0.25 Hz lower corner exposed a difference in default bin selection. [Direct solver comparison](validation/music-solver/README.md)
 

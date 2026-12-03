@@ -254,6 +254,8 @@ def prepare(row):
             f"N stations = {a['n_used']}. P-wave passband {a['fmin']:g}–{a['fmax']:g} Hz.",
         ]
         for key, label in PANELS:
+            if key == "fig6_linear_vs_root" and state["par"].get("root_only"):
+                continue
             stem = event_filename(ev, key + "_" + a["name"])
             fn, cap = copy_media(src, dst, stem, key == "anim", manifest)
             section.append(f"**[{label}]({fn})**\n\n{cap}")

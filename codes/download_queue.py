@@ -19,7 +19,11 @@ from uuid import uuid4
 
 import requests
 
-PROJECT = Path(__file__).resolve().parents[2]
+CHECKOUT = Path(__file__).resolve().parents[1]
+# The processing host shares one queue across checkouts. A visitor writes
+# inside the checkout by default, even when its parent is read-only.
+_host_root = CHECKOUT.parent if (CHECKOUT.parent / ".status/downloads/queue.sqlite3").is_file() else CHECKOUT
+PROJECT = Path(os.environ.get("RUPTURE_DOWNLOAD_ROOT", _host_root)).resolve()
 START_INTERVAL = 0.1
 CENTER_SLOTS = 3
 CONNECT_TIMEOUT = 10.0

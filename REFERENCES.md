@@ -45,3 +45,8 @@ Koper, K. D., Hutko, A. R. and Lay, T. (2011). Along-dip variation of teleseismi
 - Fan, W. and P. M. Shearer (2017) examined spatial uncertainties using independently located M6 earthquakes. [Article](https://doi.org/10.1002/2017JB014495)
 
 The four comparison pages link directly to the recording-network citations for each event. Station tables list the channels used in each reduction. [Four-event comparisons](paper/comparisons/README.md)
+
+## Interpreting relative rupture paths and finding Asian waveforms
+
+- Meng and colleagues discuss the relationship between high-frequency radiation and the MUSIC pseudospectrum. Tsai and colleagues give a distinct long-period multiple-CMT estimate of seismic moment. [MUSIC and high-frequency radiation](https://doi.org/10.1029/2011JB008702) · [Multiple-CMT inversion](https://doi.org/10.1029/2005GL023813)
+- The Vanuatu tutorial uses the Northeast China Extended Seismic Array (YP, 2009–2011). Waveforms and station responses are credited to the network. JMA, NIED, BATS and India’s NCS offer different coverage and access arrangements. [NECESSArray](https://doi.org/10.7914/SN/YP_2009) · [Event-specific access tests and primary archive links](guides/asian-arrays.md)

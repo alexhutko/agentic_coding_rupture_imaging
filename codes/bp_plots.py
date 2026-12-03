@@ -101,6 +101,8 @@ def static_maps(fields, par, histories):
     out = {}
     shape = (len(fields["lat_vec"]), len(fields["lon_vec"]))
     for key in ("lin", "root", "arf_lin", "arf_root"):
+        if key not in histories:
+            continue
         peak = histories[key]
         out["peak_" + key] = peak["pow"]
         if key in ("lin", "root", "arf_root"):
@@ -458,6 +460,7 @@ ARRAY_NAMES = {
     "ANT": "Antarctica",
     "AF": "Africa",
     "JP": "East Asia",
+    "NEC": "Northeast China",
     "PAC": "Pacific",
     "GLOBAL": "Global (GSN)",
     "COMBINED": "Regional arrays",
@@ -539,7 +542,6 @@ def power_curves(ax, d, res, par, with_dots=True, color_limits=None):
     tau = d["tau"]
     m = res["m_root"]
     root = d["peak_root"] / d["peak_root"].max()
-    lin = d["peak_lin"] / d["peak_lin"].max()
     arf = d["peak_arf_root"] / d["peak_arf_root"].max()
     ax.fill_between(tau, 0.0, root, color="0.8", lw=0, zorder=1)
     ax.plot(
@@ -550,9 +552,9 @@ def power_curves(ax, d, res, par, with_dots=True, color_limits=None):
         zorder=3,
         label="Nth-root stack (N = %d)" % res["nroot"],
     )
-    ax.plot(
-        tau, lin, color=bp_params.COLOR_LINEAR, lw=1.0, zorder=2, label="linear stack"
-    )
+    if "peak_lin" in d:
+        lin = d["peak_lin"] / d["peak_lin"].max()
+        ax.plot(tau, lin, color=bp_params.COLOR_LINEAR, lw=1.0, zorder=2, label="linear stack")
     ax.plot(
         tau,
         arf,
