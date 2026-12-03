@@ -16,7 +16,7 @@ N stations = 140. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Gamut_Philippines_fig1_data_AK_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Gamut Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 10°). N stations = 140. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Gamut Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 140 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 140. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_AK_az010.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 75. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Gamut_Philippines_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Gamut Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 320°). N stations = 75. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Gamut Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 75 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 75. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_EU_az320.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 21. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Gamut_Philippines_fig1_data_AF_az245.pdf)**
 
-Figure 1. Vertical P seismograms for Gamut Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 245°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Gamut Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 245°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_AF_az245.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Gamut_Philippines_fig1_data_AU_az170.pdf)**
 
-Figure 1. Vertical P seismograms for Gamut Philippines. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 170°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Gamut Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 170°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Gamut_Philippines_fig2_summary_AU_az170.pdf)**
 
