@@ -10,7 +10,7 @@ Norsup Vanuatu. Figure 5. All arrays for the event of 2016-04-28T19:33:24 (M 7.0
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Japan (azimuth 335°)
+## East Asia (azimuth 335°)
 
 N stations = 25. P-wave passband 0.25–1 Hz.
 
