@@ -3,14 +3,14 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-03 05:40:06 UTC
-AI dollars, estimated  $258.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.14 h
-Local CPU              114.3317 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 05:43:02 UTC
+AI dollars, estimated  $259.88 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
+Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         2 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           309.91 GB | cap 500 GB
-AI estimate through    2026-12-03 05:39:39 UTC | unpriced or missing 0
+Project disk           310.77 GB | cap 500 GB
+AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -23,7 +23,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      244/401 earthquakes | 5,423 figures | 990 movies on GitHub
+Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches

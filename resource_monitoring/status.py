@@ -376,6 +376,12 @@ def refresh():
         "Next milestone         " + info["next"],
         "Forecast               " + info["forecast"],
     ]
+    gallery = STATE / "catalog-media-published.json"
+    if gallery.is_file():
+        published = json.loads(gallery.read_text())
+        lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
+                     f"Published BP media      {published['events']}/{len(catalog)} earthquakes | "
+                     f"{published['figures']:,} figures | {published['movies']:,} movies on GitHub")
     simple = wrap_lines("\n".join(lines), width=92, continuation="                       ")
     explain = info["detail"]
 
@@ -397,15 +403,31 @@ def refresh():
         expanded = expanded.rstrip() + "\n\n" + paragraphs(items) + "\n"
         detailed += "\n" + heading + "\n\n" + expanded
     handoff = (
-        "Earthquake rupture imaging handoff\n"
+        "Earthquake rupture imaging · next-session handoff\n"
         + simple
-        + "\nRead AGENTS.md, metaprompt.md and Project_iteration.md. "
-        "Verify max for validation and iteration and xhigh or higher for other work. Use the pinned EarthScope checkout and its published event products. "
-        "Record your inputs, comparisons and unresolved discrepancies. The retired results are historical.\n\n"
-        + info["scope"]
-        + "\n"
-        + "\n".join(explain)
-        + "\n"
+        + "\nResume here\n"
+        + info["next"] + "\n" + info["scope"] + "\n"
+        + "Read Current_sticking_points.md before interpreting Palu. It records the open first-P "
+          "alignment issue and the evidence required to release the independent source positions. "
+          "The 50-station MUSICBP comparison uses the authors’ own corrections.\n"
+        + "\nWorking files\n"
+          "On sermeq use the canonical agentic_coding_rupture_imaging checkout. Read AGENTS.md, "
+          "USAGE_CAP.txt, metaprompt.md, the private original prompt, Project_iteration.md, and "
+          ".status/restart-handoff.md. Verify max in the current turn before scientific validation "
+          "or iteration. Other project work requires xhigh or higher.\n"
+          "catalog/events.csv is the frozen event list. catalog_results/README.md locates the "
+          "production figures, movies and data credits. reference_results/README.md contains the "
+          "separate development comparisons. validation/music-reference/README.md retains the "
+          "original Palu seismograms and the two-window measurements.\n"
+          "\nRunning operations\n"
+          "The host stores final BP outcomes under results/backprojection/progress in the project "
+          "directory. Check existing workers and receipts before launching a job. Use the shared "
+          "resource guard for local processing and the shared queue for live FDSN access. "
+          "The host reporting job checks for completed event media every ten minutes. "
+          "To reconcile a figure-only redraw, run python3 resource_monitoring/publish_catalog.py "
+          "sync --force from the canonical checkout.\n"
+          "The separate status timer refreshes and pushes this handoff on the UTC :00, :10, :20, "
+          ":30, :40 and :50 marks. STATUS_detailed.txt contains the full operating history.\n"
     )
     for n, v in [(LIVE[0], simple), (LIVE[1], detailed), (LIVE[2], handoff)]:
         write(REPO / n, wrap_lines(v, width=92) if n == "README_prompt" else v, 0o644)
@@ -489,3 +511,10 @@ if __name__ == "__main__":
         elif action != "refresh":
             raise SystemExit("Use start or refresh")
         refresh()
+    if action == "tick" and (STATE / "catalog-media-publish").is_file():
+        # The next tick is already scheduled. A transfer cannot hold up the
+        # handoff on the next clock boundary or compete with a current upload.
+        with (STATE / "catalog-publication.log").open("a") as log:
+            subprocess.run([sys.executable, str(REPO / "resource_monitoring/publish_catalog.py"),
+                            "sync", "--if-idle"], cwd=REPO, stdout=log, stderr=subprocess.STDOUT,
+                           check=True)

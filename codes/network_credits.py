@@ -47,6 +47,16 @@ def update_index(registry_file):
         arrays = [p.parent.name for p in event.glob("*/stations_*.txt")]
         for code in used_stations(event, arrays):
             needed[code].add(day)
+    for roster in (ROOT / "catalog_results").glob("*/*/networks.tsv"):
+        day = roster.parent.name[:10].replace("_", "-")
+        with roster.open() as file:
+            for row in csv.DictReader(file, delimiter="\t"):
+                needed[row["network"]].add(day)
+    validation = ROOT / "validation" / "network_citations.tsv"
+    if validation.exists():
+        with validation.open() as file:
+            for row in csv.DictReader(file, delimiter="\t"):
+                needed[row["network"]].add(row["date_utc"])
     with INDEX.open("w") as file:
         out = csv.DictWriter(
             file, FIELDS, delimiter="\t", lineterminator="\n", extrasaction="ignore"

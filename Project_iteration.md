@@ -127,3 +127,7 @@ The investigator observed idle CPUs while earthquake requests and imaging were q
 ## Palu MUSIC alignment and attribution · 3 December 2026 UTC
 
 The investigator identified two apparent P-arrival groups separated by about 5–6 s in the shifted Australian section. The 26-station Palu source estimates have been withdrawn from interpretation pending an independent first-arrival check. The 50-station comparison uses the MUSICBP authors’ saved alignment. The investigator also requested citations throughout the public results. Event pages now identify their recording networks, the USGS origin and the provenance of the EarthScope comparisons. [Palu record section](validation/music-reference/README.md) · [Sources and acknowledgments](REFERENCES.md)
+
+## Catalog figures, movies and next-session handoff · 3 December 2026 UTC
+
+The investigator requested publication of the figures and animations for every earthquake. Each completed event now has the original vector figures, MP4s, station-channel roster, network credits and captions. Seven interrupted acquisitions still held 182–900 continuous P records with responses. Processing those local records completed seven further earthquakes. Of the 401 catalog events, 27 lost data access during the waveform control or routing, and ten had too few usable stations for a backprojection. The catalog keeps an outcome for each. The public handoff reports the number of events confirmed on GitHub and identifies the unresolved Palu MUSIC alignment. [Catalog](catalog_results/README.md) · [Next-session handoff](README_prompt.md)

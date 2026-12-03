@@ -1,96 +1,704 @@
 fdsn_code	start_date	end_date	doi	name
+16	2015-01-01	2027-12-31	10.7914/gm3m-q077	Seismicity monitoring along the St. Lawrence paleorift system in Quebec
+1A	2007-01-01	2008-12-31	10.7914/SN/1A_2007	NCISP6
+1A	2009-01-01	2012-12-31	10.15778/RESIF.1A2009	Arlita
+1A	2016-01-01	2017-12-31	10.14470/6N7561723039	Sri Lanka temporary broadband network
+1A	2019-01-01	2022-12-31	10.7914/SN/1A_2019	Seismic monitoring of post-fire debris flows in northern Arizona
+1B	2006-01-01	2008-12-31		UGANDA
+1C	2011-01-01	2014-12-31	10.7914/SN/1C_2011	Seismic Characterization of Menengai Crater, Kenya
 1D	2016-01-01	2018-12-31	10.7914/SN/1D_2016	UKANET: UK Antarctic Network
+1D	2023-01-01	2043-12-31	10.14470/6Q705117	Longterm monitoring of swarm earthquakes in the western Eger rift
+1E	2008-01-01	2008-12-31	10.15778/RESIF.1E2008	Postsismic experiment after 8th June 2008 Movri (Greece) event
+1E	2010-01-01	2012-12-31		ELLITE
+1E	2018-01-01	2030-12-31	10.7914/fz33-f679	GSC-BCOGC Induced Seismicity Study
+1G	2010-01-01	2011-12-31	10.7914/SN/1G_2010	Seismic Imaging of the Ordos Plateau
+1G	2012-01-01	2017-12-31	10.14470/6T569239	ScanArray core
+1G	2022-01-01	2028-12-31	10.7914/yn66-gz48	Erebus Backbone Network
+1M	2003-01-01	2015-12-31	10.14470/6Z7558576550	Irish Seismological Lithospheric Experi­ment /  Irish Seismological Upper Mantle Experiment
+1N	2015-01-01	2027-12-31	10.15778/RESIF.1N2015	French Landslide Observatory – OMIV (Temporary data)
+1P	2014-01-01	2016-12-31	10.14470/6C709520	DEEP-TEE Phase 1
+1P	2018-01-01	2021-12-31	10.7914/SN/1P_2018	Solid Earth response of the Patagonia Andes to post-Little Ice Age glacial retreat
+1P	2022-01-01	2027-12-31	10.7914/SN/1P_2022	DB MISS
+1Q	2018-01-01	2018-12-31		Darss Sill shallow water OBS Test
+1Q	2019-01-01	2021-12-31	10.7914/SN/1Q_2019	Northern Lake Abaya Broadband Network
+1T	2014-01-01	2014-12-31	10.14470/6G7569676919	TomoEtna
+1T	2018-01-01	2030-12-31	10.15778/resif.1t2018	Temporal seismological network Mayotte
+1U	2013-01-01	2015-12-31	10.7914/SN/1U_2013	Mt. Paektu Seismic Network
+1V	2018-01-01	2021-12-31	10.14470/6I800592	Identification and Assessment of Deep Geothermal Heat Resources in Challenging Urban Environments
+1W	2024-01-01	2025-12-31	10.7914/t59y-k271	Passive Seismic Observations of a glacier surge: Turner Glacier, Alaska, USA (Turner Glacier)
+1Y	2022-01-01	2026-12-31	10.7914/y0t2-3b67	AdriaArray Temporary Network: Greece, North Macedonia
+2A	2001-01-01	2002-12-31		Gravity Lineations, Intraplate Melting, Petrologic and Seismic Expedition
 2A	2007-01-01	2014-12-31	10.12686/sed/networks/2a	COGEAR Temporary Deployments, Valais, Switzerland
+2B	2007-01-01	2009-12-31	10.14470/7O092361	PUDEL Network, Argentina, 2007-2009
+2B	2019-01-01	2022-12-31	10.7914/SN/2B_2019	Eruption or Catastrophe: Learning to Implement Preparedness for future Supervolcano Eruptions
+2C	2018-01-01	2022-12-31	10.12686/sed/networks/2c	COntrol SEISmicity and Manage Induced earthQuakes
+2D	2010-01-01	2011-12-31		Albacore
+2D	2021-01-01	2043-12-31	10.14470/7Q967108	Eifel Seismic Monitoring
+2F	2012-01-01	2013-12-31	10.14470/7S7567431325	LONGMEN
+2F	2017-01-01	2020-12-31	10.7914/SN/2F_2017	Crust and lithosphere Investigation of the Easternmost expression of the Laramide Orogeny - Pilot Experiment
+2G	2010-01-01	2015-12-31	10.7914/SN/2G_2010	Testing of the effectiveness of incorporating seismic data in seismic hazard assessment within a traditional field course
+2H	2009-01-01	2013-12-31	10.7914/SN/2H_2009	AFAR0911
+2H	2016-01-01	2024-12-31	10.7914/SN/2H_2016	Interim Broadband Monitoring of the Mount Erebus Volcano
+2I	2024-01-01	2050-12-31	10.13127/sd/b3m2aw6cwl	INGV temporary seismic network of Osservatorio Vesuviano
+2K	2014-01-01	2029-12-31	10.7914/SN/2K_2014	Scientific Induced Seismicity Monitoring Network
+2L	2020-03-05	2022-12-31	10.7914/SN/2L_2020	Wellington Wellbore Velocity change experiment
+2M	2015-01-01	2018-12-31	10.7914/SN/2M_2015	MISTERIOS
+2O	2019-01-01	2026-12-31	10.7914/SN/2O_2019	Beetaloo Seismic Monitoring Project
 2P	2017-01-01	2019-12-31	10.7914/SN/2P_2017	Broadband East Coast Network
+2S	2016-01-01	2017-12-31	10.14470/7F826824	Seismic neTwoRk/Array in norThwEstern arGentina
+2V	2016-01-01	2016-12-31	10.14470/7I253999	Microseism source characterisation in the North East Atlantic, west of Ireland
+2Z	2020-01-01	2040-12-31	10.14470/7M341834	Seismological experiment at Strokkur from 2020
+3A	2008-01-01	2009-12-31	10.15778/RESIF.3A2008	ARC-Vanuatu
+3A	2021-01-01	2021-12-31	10.7914/SN/3A_2021	Reykjanes 2021
+3A	2025-01-01	2027-12-31	10.7914/0ccm-qc90	ISLA2
+3C	2014-01-01	2014-12-31	10.7914/SN/3C_2014	Arizona Rapid Array Array Mobilization Program
 3C	2017-01-01	2018-12-31	10.7914/SN/3C_2017	NZ3D FWI
+3C	2019-01-01	2021-12-31	10.15778/RESIF.3C2019	M5 Le Teil 20191111 PostSeismic
+3C	2022-01-01	2025-12-31	10.7914/SN/3C_2022	Modeling, Uplift, Seismology, and Igneous-geochemistry in the Colombian Andes
+3D	2010-01-01	2013-12-31	10.7914/SN/3D_2010	Morocco-Muenster
+3D	2014-01-01	2016-12-31	10.14470/8Q7569558037	HART Pisagua Earthquake
+3E	2012-01-01	2014-12-31	10.14470/8R7567391163	Mauritius Seismic Land Station
+3H	2014-01-01	2015-12-31	10.14470/8U7569253520	Crustal Seismicity along for the Southern Andes Volcanic Zone
+3H	2023-01-01	2024-12-31	10.7914/21e7-nq54	An Open Access Experiment to Seismically Image Galapagos Plume-Ridge Interaction
+3J	2011-01-01	2012-12-31		Deep OCean Test ARray DOCTAR (OBS part)
+3J	2013-01-01	2015-12-31	10.14470/8W7568280780	HIRE-II
+3J	2016-01-01	2018-12-31	10.7914/SN/3J_2016	Broadband Array in Longmenshan Seismic Gap
+3K	2016-01-01	2019-12-31	10.7914/SN/3K_2016	TROODOS:  Tomography and Receiver function Observations of an Ophiolite using Data Obtained from Seismology
+3P	2017-01-01	2021-12-31	10.14470/8C7562967492	Theistareykir monitoring network
+3Y	2020-01-01	2022-12-31	10.7914/t185-ha39	Along-Dip Influence of the Challenger Fault Zone on Slip Behavior and Rheology, Chile
+4A	2012-01-01	2014-12-31	10.14470/9N904956	Pollino Seismic Experiment
+4A	2016-01-01	2019-12-31	10.7914/SN/4A_2016	SP Crater Network
+4A	2022-01-01	2024-12-31	10.7914/SN/4A_2022	Mapping the structure of the Duluth Complex & Animikie Basin
+4B	2008-01-01	2009-12-31		TASK FORCE KIRGISTAN
+4C	2011-01-01	2014-12-31	10.15778/RESIF.4C2011	NERA-JRA1-A
 4F	2007-01-01	2011-12-31	10.7914/SN/4F_2007	Askja 2007
+4F	2015-01-01	2025-12-31	10.7914/SN/4F_2015	North Texas Earthquake Study: Venus (Johnson County), TX
+4H	2011-01-01	2012-12-31	10.7914/SN/4H_2011	Nabro Urgency Array
+4J	2017-01-01	2024-12-31	10.7914/SN/4J_2017	Red sísmica Bioko
+4K	2017-01-01	2022-12-31	10.14470/9X7562122052	Ruegen Cliff Observatory
+4N	2024-01-01	2025-12-31	10.7914/5ftj-a296	4N - New Jersey 2024 Earthquake Sequence
 4O	2018-01-01	2020-12-31	10.14470/9B7563261622	Longmen P
+4O	2026-01-01	2028-12-31	10.7914/8nc9-jv59	4O
+4P	2020-01-01	2021-12-31	10.7914/SN/4P_2020	Carnegie Washington Backyard Network
+4P	2022-01-01	2026-12-31	10.13127/sd/ytma1d_9q9	AdriaArray Temporary Network: Italy - north, south
+4Q	2019-01-01	2021-12-31	10.14470/9D7564946595	GFZ contribution to the COSEISMIQ seismic network
 4S	2018-01-01	2018-12-31	10.7914/SN/4S_2018	STAK
+4T	2018-01-01	2099-12-31	10.7914/SN/4T_2018	Texas Seismological Network
+4V	2011-01-01	2020-12-31	10.14470/9I744537	Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs)
+5A	2005-01-01	2009-12-31	10.7914/SN/5A_2005	Samoa Lithosphere Integrated Seismic-Petrologic Expedition
+5A	2010-01-01	2012-12-31	10.7914/SN/5A_2010	Basin & Range, Pleasant Valley Faulting, Crustal-Scale Geometry of Active Continental Normal Faults
+5A	2014-01-01	2016-12-31	10.7914/SN/5A_2014	Subduction Reversal and the Ontong Java Plateau
+5A	2021-01-01	2030-12-31	10.12686/sed/networks/5a	Temporary deployments operated by industry partners of the Swiss Seismological Service.
+5C	2009-01-01	2011-12-31	10.7914/SN/5C_2009	Dynamics of Lake-Calving Glaciers: Yakutat Glacier, Alaska
+5C	2012-01-01	2014-12-31	10.14470/0P7567352807	TIPTIMON TAJIKISTAN
+5E	2011-01-01	2013-12-31	10.14470/ab466166	MINAS
+5F	2010-01-01	2011-12-31		CASE-IPY
+5F	2015-01-01	2016-12-31	10.7914/SN/5F_2015	Magnetotelluric and seismic investigation of arc melt generation, delivery, and storage beneath Okmok Volcano
+5G	2004-01-01	2010-12-31	10.7914/SN/5G_2004	Dongbei Broadband Network
+5H	2011-01-01	2012-12-31	10.7914/SN/5H_2011	Eritrea Seismic Project
+5H	2013-01-01	2016-12-31	10.7914/SN/5H_2013	Crust of the Oman Ophiolite and its Lithosphere
+5H	2017-01-01	2019-12-31	10.7914/SN/5H_2017	Central Virginia and South Carolina seismic monitoring experiment
+5K	2015-01-01	2016-12-31	10.14470/0X7560499728	Wanrong Network
+5L	2013-01-01	2017-12-31	10.14470/0Y7568667884	Seismic array data for monitoring and tracking tremor sources during subglacial floods and volcanic eruptions at Vatnajökull (Vatna Glacier), Iceland
+5M	2015-01-01	2016-12-31	10.14470/0Z7560909466	FOSA
+5M	2018-01-01	2020-12-31	10.14470/0Z7563857972	BRAVOSEIS Onshore Seismic Array
+5P	2013-01-01	2033-12-31	10.7914/SN/5P_2013	Structural health monitoring of rock arches and towers
+5Q	2018-01-01	2018-12-31	10.7914/h6ar-x071	West Greenland Moulins, Sermeq Avannarleq, Greenland
+5R	2024-01-01	2025-12-31	10.7914/1fnp-n820	dbMISS
+5T	2010-01-01	2022-12-31	10.14470/0G7565901444	Ireland Array
+6A	2008-01-01	2009-12-31	10.14470/1N934013	Rohrbach/Vogtland seismic array 2008
+6A	2010-01-01	2012-12-31	10.14470/1N134371	Walvis Ridge Passive Source Seismic Experiment
+6A	2017-01-01	2018-12-31	10.7914/SN/6A_2017	Teno Valley Seismic Network
+6C	2009-01-01	2010-12-31	10.14470/1P035555	Ferghana
+6C	2018-01-01	2022-12-31	10.14470/1P7564636194	Myanmar subduction to collision imaging array
+6C	2025-10-13	2028-12-31	10.7914/tgr0-wp60	Seismic sensing to monitor changes in groundwater storage in California’s Central Valley
+6D	2009-01-01	2016-12-31	10.7914/SN/6D_2009	Telica Seismic and Deformation Network
+6E	2007-01-01	2011-12-31		Nisyros network
+6E	2013-01-01	2016-12-31	10.7914/SN/6E_2013	Wabash Valley Seismic Zone
+6G	2008-01-01	2012-12-31	10.14470/1T7566735694	Ketzin Seismic Monitoring Network
+6H	2011-01-01	2013-12-31	10.7914/SN/6H_2011	Mozambique Rift Tomography
+6J	2021-01-01	2022-12-31	10.7914/SN/6J_2021	RAPID: Response to the 29 July 2021 Chignik Earthquake
+6K	2014-01-01	2015-12-31	10.7914/SN/6K_2014	Otago temporary broadband network
+6O	2016-01-01	2025-12-31	10.7914/SN/6O_2016	The Ohio State University School of Earth Sciences FanQuakes Project
+6Q	2021-01-01	2023-12-31	10.7914/SN/ZV_2022	Fuego Lahar Monitoring
+6R	2019-01-01	2021-12-31	10.7914/SN/6R_2019	Turkana Rift Arrays to Investigate Lithospheric Strains - UK component
+7A	2013-01-01	2016-12-31	10.7914/SN/7A_2013	Mid-Atlantic Geophysical Integrative Collaboration
+7A	2019-01-01	2019-12-31	10.14470/2N7564774946	CATENA
+7B	2008-01-01	2010-12-31	10.14470/2O097102	TIPAGE
+7B	2022-01-01	2026-12-31		AdriaArray Temporary Network: Austria, Croatia, Slovakia
+7C	2015-01-01	2019-12-31	10.7914/SN/7C_2015	The Mackenzie Mountains Transect: Active Deformation from Margin to Craton
+7D	2011-01-01	2017-12-31	10.7914/SN/7D_2011	Cascadia Initiative Community Experiment - OBS Component
+7D	2018-01-01	2021-12-31	10.7914/SN/7D_2018	Lake-induced earthquakes in Lake Erie
+7D	2022-12-01	2026-12-31	10.7914/SN/7D_2022	Puysegur Tremor And Nucleation Geophysical Observatory
 7E	2006-01-01	2008-12-31	10.14470/2R383989	PASSEQ
+7F	2013-01-01	2014-12-31		Brazilian Temporary Seismographic Experiments
+7G	2014-01-01	2015-12-31	10.7914/SN/7G_2014	Popocatepetl Tremor Experiment
 7G	2016-01-01	2018-12-31	10.14470/2T7561654577	Jailolo network, West Halmahera - Indonesia
+7G	2021-06-15	2024-05-31	10.7914/SN/7G_2021	Collaborative Research: Constraining transient magma intrusion processes in the Nyiragongo-Kivu continental rift zone
+7K	2018-01-01	2019-12-31	10.7914/SN/7K_2018	AtlanticNoise
+7L	2017-01-01	2018-12-31	10.14470/2Y7562610816	Strokkur_1yr
+7O	2018-01-01	2025-12-31	10.7914/SN/7O_2018	New England Seismic Transect
+7S	2019-02-28	2021-12-31	10.7914/SN/8N_2019	Dense Westland Arrays Researching Fault Segmentation: What controls earthquake segmentation along New Zealand's Alpine Fault?
+7U	2019-12-29	2021-12-26	10.7914/tjps-zt28	Thwaites Margins Seismic Broadband
+8A	2010-01-01	2012-12-31	10.14470/3N7565750319	West Iberia Lithosphere and Astenosphere Structure
+8A	2015-01-01	2018-12-31	10.7914/SN/8A_2015	AfricaArray - Namibia
+8A	2019-01-01	2022-12-31	10.7914/SN/8A_2019	Gofar_Transfrom_Fault
+8C	2019-01-01	2025-12-31	10.15778/RESIF.8C2019	Mont-Blanc
+8D	1980-01-01	2030-12-31	10.12686/sed/networks/8d	Swiss Seismological Service Aftershock Deployments
+8E	2011-01-01	2013-12-31		Mammoth Mountain Broadband Experiment
+8E	2022-12-01	2028-12-01	10.7914/SN/8E_2022	Erebus low-noise broadband network
+8F	2005-01-01	2012-12-31	10.14470/3S7550699980	West--Fissure- and Atacama-Fault Seismic Network, Northern Chile
+8G	2013-01-01	2015-12-31	10.7914/SN/8G_2013	MEJIPE
+8G	2018-01-01	2019-12-31	10.7914/SN/8G_2018	Investigating Geophysical Unrest at Sierra Negra
+8H	2015-01-01	2017-12-31	10.14470/3U7560589977	East Pamir
+8M	2019-01-01	2020-12-31	10.14470/3Z326135	Loki Castle
+8Q	2021-01-01	2023-12-31	10.7914/zq61-bg92	Mapping and Understanding Seismic Anisotropy in the Northeast Pacific Ocean
+8R	2018-01-01	2030-12-31	10.12686/SED/NETWORKS/8R	Bedretto Underground  Laboratory for Geosciences and Geoenergies (BULGG) Seismic Network, Switzerland
+8U	2023-06-14	2023-12-31	10.7914/8nm9-4h22	Seismic reconnaisance of Milne Ice Shelf, Nunavut, Canada, as a platform for study of sea-ice using microsesism.
+8W	2022-01-01	2023-12-31	10.7914/w3ac-xw14	Fernandina seismic deployment
+8X	2016-01-01	2019-12-31	10.12686/alparray/8x_2016	Central Adriatic Seismic Experiment
+9A	2007-01-01	2008-12-31	10.14470/4N7552467332	COBO
+9C	2007-01-01	2008-12-31	10.14470/4P044426	"IPY Project ""Continental Margin"""
+9C	2010-01-01	2011-12-31	10.14470/4P7565788335	High Resolution Seismological Profiling across Sierra Nevad
+9C	2014-01-01	2016-12-31	10.7914/SN/9C_2014	Aleutian Array of Arrays
+9D	2010-01-01	2012-12-31	10.7914/SN/9D_2010	Ice-ocean interaction at Nuuk tidewater glaciers
+9F	2021-01-01	2022-12-31	10.14470/4S7576570845	2-year seismological experiment near Fagradalsfjall, Reykjanes peninsula in 2021/22
+9G	2011-01-01	2011-12-31		Seismic Analysis of the Hikurangi Experiment Wellington Geophysical Transect
 9H	2007-01-01	2011-12-31	10.14470/4U972300	Integrated observations from NEAR shore sourcES of Tsunamis: towards an early warning system
+9H	2013-01-01	2015-12-31	10.14470/4U7568470291	TRANSCORBE
+9H	2016-01-01	2017-12-31	10.14470/4U7561589984	Sarez Pamir aftershock seismic network
+9H	2020-01-01	2021-12-31	10.14470/4U7575229166	MAGma in ICeland
+9J	2012-01-01	2014-12-31	10.14470/4W615776	Illgraben
+9J	2017-01-01	2018-12-31	10.14470/4W7562667842	FoMaPS
+9K	2019-01-01	2020-12-31	10.14470/4X7564679396	Durres, Albania earthquake aftershock campaign
+9M	2019-01-01	2021-12-31	10.7914/SN/9M_2019	Mugello Temporary Seismic Deployment
+9O	2021-01-01	2030-12-31	10.13127/sd/ejrchkljal	DIVEnet
+9P	2022-01-01	2025-12-31	10.7914/4555-bm25	GEology of New England via Seismic Imaging Studies
+9S	2012-01-01	2030-12-31	10.12686/SED/NETWORKS/XP	Temporary deployments in Switzerland associated with landslides
+A0	1980-01-01		10.7914/SN/A0	Armenian National Seismic Network
+A2	2022-01-01		10.7914/SN/A2	Armenian Seismological Network
+AB	2003-01-01			National Seismic Network of Azerbaijan
+AC	2002-01-01		10.7914/SN/AC	Albanian Seismological Network
+AE	2007-01-01		10.7914/SN/AE	Arizona Broadband Seismic Network
 AF	2004-01-01		10.7914/SN/AF	AfricaArray
+AG	2009-01-01		10.7914/2eyr-kd92	Arkansas Seismic Network
 AI	1992-01-01		10.7914/SN/AI	Antarctic Seismographic Argentinean Italian Network - ASAIN
 AK	1987-01-01		10.7914/SN/AK	Alaska Geophysical Network
+AO	2011-01-01			Arkansas Seismic Observatory
+AR	2000-01-01			Northern Arizona Network
 AT	1967-01-01		10.7914/SN/AT	National Tsunami Warning Center Alaska Seismic Network
 AU	1994-01-01		10.26186/144675	Australian National Seismograph Network
 AV	1988-01-01		10.7914/SN/AV	Alaska Volcano Observatory
 AW	2006-01-01		10.14470/NJ617293	AWI Network Antarctica
+AY	2010-01-01			Haitian Seismic Network
+AZ	1982-01-01		10.7914/SN/AZ	ANZA Regional Network
+BA	2005-01-01			UniBAS
+BC	1980-01-01		10.7914/SN/BC	Red Sísmica del Noroeste de México
 BE	1985-01-01		10.7914/SN/BE	Belgian Seismic Network
+BK	1980-01-01		10.7932/BDSN	Berkeley Digital Seismograph Network
+BL	1988-01-01			Brazilian Lithospheric Seismic Project
+BQ	2016-01-01		10.7914/SN/BQ	Bensberg Earthquake Network
+BR	1995-01-01			University of Brasilia Seismic Network
+BS	1980-01-01		10.7914/SN/BS	National Seismic Network of Bulgaria
+BW	2001-01-01		10.7914/SN/BW	BayernNetz
+BX	2001-01-01		10.7914/SN/BX	Botswana Seismological Network
 C	1991-01-01			Chilean National Seismic Network
+C0	2016-01-01		10.7914/SN/C0	Colorado Geological Survey Seismic Network
 C1	2012-01-01		10.7914/SN/C1	Red Sismologica Nacional
+C4	2017-01-01		10.12686/sed/networks/c4	CERN Seismic Network
+C8	2002-01-01		10.7914/601s-ak68	Canadian Seismic Research Network
+CA	1984-01-01		10.7914/SN/CA	Catalan Seismic Network
 CB	2000-01-01		10.7914/SN/CB	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA
+CC	2001-01-01		10.7914/SN/CC	Cascade Chain Volcano Monitoring
 CH	1986-01-01		10.12686/sed/networks/ch	Switzerland Seismological Network
+CI	1926-01-01	2599-12-31	10.7914/SN/CI	Southern California Seismic Network
 CK	2009-01-01			CAREMON Central Asian Cross-border network
+CL	2000-01-01		10.15778/RESIF.CL	Corinth Riff Laboratory
+CM	1993-01-01		10.7914/SN/CM	Red Sismológica Nacional de Colombia
 CN	1975-01-01		10.7914/SN/CN	Canadian National Seismograph Network
+CO	1987-01-01		10.7914/SN/CO	South Carolina Seismic Network
+CP	2008-01-01		10.14470/PC311625	CIVISA Seismo-Volcanic Monitoring Network-Azores Islands
+CQ	2013-01-01		10.7914/SN/CQ	Cyprus Broadband Seismological Network
+CR	2001-01-01		10.7914/SN/CR	Croatian Seismograph Network
+CU	2006-09-06		10.7914/SN/CU	Caribbean Network
+CW	1998-01-01		10.7914/SN/CW	Servicio Sismologico Nacional de Cuba
+CX	2006-01-01		10.14470/PK615318	Plate Boundary Observatory Network Northern Chile
+CY	2006-01-01			Cayman Islands
 CZ	1973-01-01		10.7914/SN/CZ	Czech Regional Seismic Network
+DE	2013-01-01			Nanometrics Research Network
+DK	1976-01-01		10.7914/nw3x-df02	Danish Seismological Network
+DL	2023-01-01		10.7914/6bw0-a779	DLR/ESA LUNA Facility Seismic Network
+DR	1998-01-01		10.7914/SN/DR	Centro Nacional de Sismologia
+DU	1995-01-01		10.7914/SN/DU	Seismological Association of Australia
 DY	1980-01-01	2599-12-31	10.13127/sd/n2im7z-ttv	Polar Seismic Italian Network
+DZ	1990-01-01			REALSAS
+E3	2021-01-01			Einstein Telescope Sardinia Geophysical Network (ET Sardinia)
+EB	2009-01-01		10.7914/SN/EB	Ebre Observatory Regional Seismic Network
+EC	2002-01-01			Ecuador Seismic Network
+EE	1998-01-01		10.14470/RR425351	Estonian National Seismic Network (EESN)
 EI	1993-01-01		10.7914/SN/EI	Irish National Seismic Network
+EO	2018-01-01	2599-12-31	10.7914/SN/EO	EON-ROSE
+EP	2009-01-01			UTEP Seismic Network
 ER	1981-01-01		10.7914/bm06-aw19	Mount Erebus Volcano Observatory Seismic Network
+ES	1999-01-01		10.7914/SN/ES	Spanish Digital Seismic Network
+ET	1982-01-01		10.7914/878r-3059	CERI Southern Appalachian Seismic Network
+FN	2005-01-01		10.14470/SA879454	Northern Finland Seismological Network
+FO	1900-01-01		10.15778/resif.fo	French Associated Seismological Network
 FR	1962-01-01		10.15778/RESIF.FR	RESIF and other broad-band and accelerometric permanent networks in metropolitan France
 G	1982-01-01		10.18715/GEOSCOPE.G	GEOSCOPE - French Global Network of Seismological Broadband Stations
+G2	2006-01-01		10.12686/SED/NETWORKS/G2	GEOBEST Switzerland
 GB	1970-01-01		10.7914/av8j-nc83	Great Britain Seismograph Network
 GE	1991-01-01		10.14470/TR560404	GEOFON
+GG	2012-01-01		10.7914/SN/GG	Greenland Ice Sheet Monitoring Network
+GH	2012-01-01		10.7914/SN/GH	Ghana Digital Seismic Network
+GI	1976-01-01		10.7914/SN/GI	Red Sismologica Nacional
+GL	1950-01-01		10.18715/guadeloupe.gl	Guadeloupe Seismic and Volcano Observatory Network
+GM	2016-01-01	2599-12-31	10.7914/SN/GM	U.S. Geological Survey Networks
+GO	1988-01-01		10.7914/1yx9-8844	National Seismic Network of Georgia
+GQ	2020-01-01			German Strong Earthquake Network
 GR	1976-01-01		10.25928/mbx6-hr74	German Regional Seismic Network
+GS	1980-01-01		10.7914/SN/GS	US Geological Survey Networks
 GT	1993-01-01		10.7914/SN/GT	Global Telemetered Seismograph Network (USAF/USGS)
 GU	1967-01-01		10.7914/SN/GU	Regional Seismic Network of North Western Italy
+GX	1992-01-01			GFZ Affiliated Stations
+H2	1999-01-01	2003-12-31		Hawaii 2 Observatory
+HA	2008-01-01		10.7914/SN/HA	Hellenic Unified Seismological Network
+HC	2006-01-01		10.7914/SN/HC	Seismological Network of Crete
 HE	1980-01-01		10.14470/UR044600	Finnish National Seismic Network
+HF	1969-01-01			Swedish Seismic Array Network
 HK	2009-01-01			Hong Kong Seismograph Network
 HL	1975-01-01		10.7914/SN/HL	Hellenic Unified Seismological Network
+HP	2000-01-01		10.7914/SN/HP	Hellenic Unified Seismological Network
+HS	2012-01-01		10.7914/SN/HS	Hessischer Erdbebendienst
 HT	1981-01-01		10.7914/SN/HT	Hellenic Unified Seismological Network
 HU	1992-01-01		10.14470/UH028726	Hungarian National Seismological Network
 HV	1956-01-01		10.7914/SN/HV	Hawaiian Volcano Observatory Network
+HW	1980-01-01			Hanford Washington Seismic Network
+I0	2014-01-01	2599-12-31	10.7914/eeh3-2y80	The Scientific Induced Seismicity Monitoring Network
+IB	2007-01-01	2599-12-31	10.7914/SN/IB	IberArray
 IC	1992-01-01		10.7914/SN/IC	New China Digital Seismograph Network
+IE	1972-01-01	2599-12-31	10.7914/SN/IE	INL Seismic Monitoring Program
 II	1986-01-01		10.7914/SN/II	Global Seismograph Network - II
+IM	1965-01-01		10.7914/vefq-vh75	International Miscellaneous Stations
+IN	2000-01-01			National Seismic Network of India
+IO	2014-01-01		10.7914/SN/IO	International OGS Network
+IS	1982-01-01			Israel Seismic Network
 IU	1988-01-01		10.7914/SN/IU	Global Seismograph Network (GSN - IRIS/USGS)
 IV	1988-01-01		10.13127/sd/x0fxnh7qfy	Italian National Seismic Network
+IW	2003-01-01		10.7914/SN/IW	Intermountain West Seismic Network
+IX	2005-01-01			Irpinia Seismic Network
+IY	1981-01-01		10.7914/SN/IY	Rete Sismica Unical
+JM	1985-01-01			Jamaica Seismograph Network
 JP	1994-01-01			Japan Meteorological Agency Seismic Network
+JW	2024-01-01			Lake Valley
+K3	2024-01-01		10.7914/86vd-f763	KM3NeT Seismic Network (K3SN)
+K5	2017-01-01		10.7914/SN/K5	Bhutan Seismic Network
 KC	2008-01-01		10.7914/SN/KC	Central Asian Seismic Network of CAIAG
 KG	1997-01-01			Korean Seismic Network - KIGAM
+KN	1991-01-01		10.7914/SN/KN	Kyrgyz Seismic Telemetry Network
+KO	1971-01-01		10.7914/SN/KO	Kandilli Observatory And Earthquake Research Institute (KOERI)
+KP	2013-01-01		10.7914/SN/KP	Korea Polar Observation Network
+KQ	2017-01-01		10.7914/SN/KQ	Kiel University Earthquake Monitoring
 KR	2007-01-01		10.7914/SN/KR	Kyrgyz Digital Network
+KW	1997-01-01			Kuwait National Seismic Network
+KY	1982-01-01		10.7914/SN/KY	Kentucky Seismic and Strong Motion Network
 KZ	1994-01-01		10.7914/SN/KZ	Kazakhstan Network
+LB	1994-01-01			Leo Brady Network
+LC	2011-01-01		10.7914/SN/LC	LSC (Laboratorio Subterraneo Canfranc)
+LD	1970-01-01		10.7914/SN/LD	Lamont-Doherty Cooperative Seismographic Network
+LE	2009-01-01		10.7914/SN/LE	Erdbebendienst Südwest
+LI	2000-01-01		10.7914/SN/LI	Laser Interferometer Gravitational-Wave Experiment
+LM	2016-01-01		10.7914/SN/LM	Michigan Seismic Network
+LU	2013-01-01		10.7914/haet-1d18	Luxembourg National Seismic Network
+LX	2003-01-01		10.7914/SN/LX	University of Lisbon Seismic Network
+M8	2024-01-01		10.7914/6e8t-6g37	Australian Semi-Permanent Support Network
+MB	1982-01-01		10.7914/SN/MB	Montana Regional Seismic Network
+MD	2007-01-01		10.7914/SN/MD	Moldova Digital Seismic Network
+ME	1982-01-01		10.7914/SN/ME	Montenegrin Seismic Network
+MG	2003-01-01		10.7914/SN/MG	Permanent Seismic Network of Queretaro State, Mexico
 MI	2000-01-01		10.7914/SN/MI	USGS Northern Mariana Islands Network
+MK	1966-01-01		10.7914/v6tz-xh04	Seismological network of the Republic of North Macedonia
 MM	2016-01-01		10.7914/SN/MM	Myanmar National Seismic Network
 MN	1988-01-01		10.13127/sd/fbbbtdtd6q	Mediterranean Very Broadband Seismographic Network
 MP	2014-01-01		10.7914/SN/MP	Iraqi Seismic Observatory
+MQ	1935-01-01		10.18715/martinique.mq	Martinique Seismic and Volcano Observatory Network
+MR	2000-01-01			Mauritius Seismic Network
+MS	1996-01-01			Singapore Seismological Network
+MT	2006-01-01		10.15778/RESIF.MT	French Landslide Observatory / OMIV: Permanent seismological records on unstable slopes
+MU	2005-01-01			Miami University Seismic Network
+MX	1970-01-01		10.21766/SSNMX/SN/MX	Mexican National Seismic Network
 MY	2003-01-01			Malaysian National Seismic Network
+MZ	2022-01-01		10.7914/zd74-x973	National Seismic Network of Mozambique
+N4	2013-01-01	2599-12-31	10.7914/SN/N4	Central and Eastern US Network
+NA	2006-01-01		10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	Caribbean Netherlands Seismic Network
+NC	1966-01-01		10.7914/SN/NC	USGS Northern California Seismic Network
+ND	2010-01-01		10.15778/RESIF.ND	New CaleDonia Broadband Seismic Network
+NE	1994-01-01		10.7914/SN/NE	New England Seismic Network
+NI	2002-01-01		10.7914/SN/NI	North-East Italy Broadband Network
+NJ	2009-01-01		10.7914/SN/NJ	Nigerian National Network of Seismographi Stations (NNNSS)
+NK	1978-01-01	2599-12-31	10.7914/SN/NK	Nepal Kathmandu
 NL	1993-01-01		10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	Netherlands Seismic and Acoustic Network
+NM	1977-01-01		10.7914/8q4p-eq15	Cooperative New Madrid Seismic Network
+NN	1971-01-01		10.7914/SN/NN	Nevada Seismic Network
+NO	1971-01-01		10.21348/d.no.0001	NORSAR Station Network
+NR	1983-01-01		10.7914/SN/NR	NARS
 NS	1982-01-01		10.7914/SN/NS	University of Bergen Seismic Network
+NU	1975-01-01		10.7914/SN/NU	Nicaraguan Seismic Network
+NV	2009-01-01		10.7914/SN/NV	NEPTUNE
+NW	2014-01-01		10.7914/bbsy-k258	Northwestern University Distributed Seismometers
+NX	2013-01-01		10.7914/SN/NX	Nanometrics Research Network
+NY	2013-01-01		10.7914/SN/NY	Yukon-Northwest Seismic Network
 NZ	1916-01-01		10.21420/G19Y-9D40	New Zealand National Seismograph Network
+OE	1987-01-01		10.7914/SN/OE	Austrian Seismic Network
+OH	1999-01-01		10.7914/SN/OH	Ohio Seismic Network
+OI	2023-01-01		10.7914/2jer-f064	Oceania International
+OK	1978-01-01		10.7914/SN/OK	Oklahoma Seismic Network
+ON	2011-01-01	2599-12-31	10.7914/SN/ON	Rede Sismográfica do Sul e do Sudeste
+OO	2013-01-01		10.7914/SN/OO	Ocean Observatories Initiative
+OR	2016-01-01		10.7914/SN/OR	OR - Reykjavik Energy
+OT	2013-01-01		10.7914/SN/OT	OTRIONS
+OV	1984-01-01		10.7914/SN/OV	Observatorio Vulcanológico y Sismológico de Costa Rica
+OX	2016-01-01		10.7914/SN/OX	North-East Italy Seismic Network
+OZ	1976-01-01			Seismology Research Centre
+PA	2000-01-01		10.7914/SN/PA	ChiriNet
+PB	2004-01-01			Plate Boundary Observatory Borehole Seismic Network
+PE	2004-01-01		10.7914/SN/PE	Pennsylvania State Seismic Network
+PF	1980-01-01		10.18715/reunion.PF	Piton de la Fournaise Volcano Observatory Network (Reunion Island)
+PL	1990-01-01		10.7914/90rh-0q80	Polish Seismological Network
 PM	2006-01-01		10.7914/SN/PM	Portuguese National Seismic Network
+PN	1998-01-01			PEPP-Indiana
+PO	2000-01-01		10.7914/h981-v432	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity
+PQ	2013-01-01		10.7914/SN/PQ	Public Safety Geoscience Program Canadian Research Network
+PR	1986-01-01		10.7914/SN/PR	Puerto Rico Seismic Network & Puerto Rico Strong Motion Program
 PS	1989-01-01			Pacific21
 PT	1965-01-01		10.7914/SN/PT	Pacific Tsunami Warning Seismic System
+PY	2014-01-01		10.7914/SN/PY	Piñon Flats Observatory Array
+QM	2019-01-01		10.18715/MAYOTTE.QM	Comoros Archipelago Seismic and Volcano Network
+QZ	2003-01-01		10.7914/SN/QZ	Seismic network of the Seismological Experience and Methodology Expedition CS MES RK
+RD	1962-01-01		10.15778/RESIF.RD	CEA/DASE Seismic Network
+RI	1972-01-01		10.7914/j77s-wb89	National Seismic Network of Argentina
 RM	2008-01-01		10.7914/SN/RM	Regional Integrated Multi-Hazard Early Warning System
+RN	2007-01-01		10.7914/SN/RN	RuhrNet - Seismic Network of the Ruhr-University Bochum
 RO	1994-01-01		10.7914/SN/RO	Romanian Seismic Network
+RU	1989-01-01		10.7914/040r-yt67	Seismic network of the European part of the Russian Federation
+RV	2013-01-01		10.7914/SN/RV	Regional Alberta Observatory for Earthquake Studies Network
 S1	2011-01-01		10.7914/SN/S1	Australian Seismometers in Schools
+SB	1989-01-01		10.7914/SN/SB	UC Santa Barbara Engineering Seismology Network
+SC	1999-01-01		10.7914/0abk-1345	New Mexico Tech Seismic Network
+SI	2006-01-01			Province Südtirol
+SJ	1906-01-01		10.7914/SN/SJ	Serbian Seismological Network
 SK	2002-01-01		10.14470/FX099882	Slovak National Seismic Network
+SL	1990-01-01		10.7914/SN/SL	Seismic Network of the Republic of Slovenia
+SN	1992-01-01	2599-12-31	10.7914/SN/SN	Southern Great Basin Network
+SP	2000-01-01	2004-12-31	10.7914/SN/SP	South Carolina Earth Physics Project
+SS	1970-01-01		10.7914/SN/SS	SINGLE STATION
+ST	1981-01-01		10.7914/SN/ST	Trentino Seismic Network
+SV	2004-01-01			Servicio Nacional de Estudios Territoriales (SNET), El Salvador
 SX	2001-01-01		10.7914/SN/SX	SXNET Saxon Seismic Network
+TA	2003-01-01		10.7914/SN/TA	USArray Transportable Array
+TC	1973-01-01		10.15517/TC	Red Sismológica Nacional de Costa Rica
+TD	2013-01-01			TransAlta Monitoring Network
+TH	2009-01-01		10.7914/SN/TH	Thüringer Seismologisches Netz
 TJ	2009-01-01		10.7914/SN/TJ	Tajikistan National Seismic Network
 TM	2008-01-01		10.1186/s40562-023-00278-7	Thai Seismic Monitoring Network
+TO	2004-01-01		10.7909/C3RN35SP	Tectonic Observatory - MASE, VEOX , PeruSE, CCSE
+TQ	2016-01-01		10.14470/GD993669	Taiwan multi-parametric environmental seismic monitoring network
+TT	2008-01-01			Seismic Network of Tunisia
 TU	1990-01-01		10.7914/SN/TU	Turkish National Seismic Network
+TV	2008-01-01			INGV experiments network
 TW	1996-03-15		10.7914/SN/TW	Broadband Array in Taiwan for Seismology
+TX	2016-01-01		10.7914/SN/TX	Texas Seismological Network
+UD	2010-01-01		10.7914/SN/UD	Seismic Network Main Center of Special Monitoring
+UK	2005-01-01			UK Schools Seismic Network
+UO	1990-01-01		10.7914/SN/UO	Pacific Northwest Seismic Network - University of Oregon
+UP	1904-01-01		10.18159/SNSN	Swedish National Seismic Network
 US	1990-01-01		10.7914/SN/US	United States National Seismic Network
+UT	2023-01-01		10.7914/jcvs-1309	Ukrainian National Seismic Network
+UU	1962-01-01		10.7914/SN/UU	University of Utah Regional Seismic Network
+UW	1963-01-01		10.7914/SN/UW	Pacific Northwest Seismic Network - University of Washington
+VE	2000-01-01		10.7914/SN/VE	Red Sismológica Satelital Nacional
+VI	1992-01-01		10.7914/zkjm-tj71	Icelandic National Digital Seismograph Network
 WA	1958-01-01			West Central Argentina Network
+WE	2023-01-01			Western Ionian Sea Network
+WI	2008-01-01		10.18715/antilles.WI	West Indies French Seismic Network
+WM	2009-01-01		10.14470/JZ581150	Western Mediterranean Seismic Network
+WR	1900-01-01			California Division of Water Resources
+WU	1991-01-01			The Southern Ontario Seismic Network
+WY	1983-01-01		10.7914/SN/WY	Yellowstone National Park Seismograph Network
+X1	2004-01-01	2005-12-31		Development and Testing of a Deep-Water, Acoustically-Linked, Moored- Buoy Seafloor Observatory
+X1	2007-01-01	2008-12-31		Aysen Chile Aftershock Deployment
+X1	2013-01-01	2016-12-31	10.14470/K67568473685	Réunion Hotspot and Upper Mantle Project
+X2	2005-01-01	2006-12-31	10.7914/SN/X2_2005	NCISP4
+X2	2009-01-01	2010-12-31	10.7914/SN/X2_2009	Seismic  Analysis of the HiKurangi Experimentm Wellington Geophysical Transect
+X4	2007-01-01	2009-12-31	10.7914/SN/X4_2007	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV
 X5	2007-01-01	2011-12-31		Hudson Bay Lithospheric Experiment
+X6	2005-01-01	2006-12-31	10.13127/sd/f705_maix3	Val d'Agri Seismic Network
+X6	2007-01-01	2009-12-31	10.7914/SN/X6_2007	SLIP - Seismic Lithospheric Imaging of the Puna Plateau
+X6	2014-01-01	2016-12-31	10.7914/SN/X6_2014	Homestake Gold Mine Three-dimensional, Broadband Array
+X6	2021-01-01	2023-12-31	10.7914/SN/X6_2021	Temporary deployments on Mt. Zugspitze (Germany) for permafrost investigations
+X7	2010-01-01	2014-12-31	10.15778/RESIF.X72010	PYRenean Observational Portable Experiment
+X8	2018-01-01	2030-12-31	10.14470/K37563128245	SMARTIE
+X9	2008-01-01	2011-12-31	10.7914/SN/X9_2008	Dallas Earthquake Swarm
+X9	2015-01-01	2016-12-31	10.14470/K47560642124	Klyuchevskoy volcanic group experiment
+XA	2002-01-01	2003-12-31	10.7914/SN/XA_2002	Bhutan Pilot Experiment
+XA	2008-01-01	2009-12-31	10.7914/SN/XA_2008	Central Oregon Locked Zone Array, Monitoring seismicity associated with a possible asperity on the Cascadia megathrust
+XA	2013-01-01	2016-12-31	10.12686/sed/networks/xa	GANSSER: Swiss BB seismic experiment in Bhutan
 XA	2017-01-01	2023-12-31	10.7914/SN/XA_2017	The Caucasus Seismic Network: The Uplift and Structure of the Greater and Lesser Caucasus
+XB	2000-01-01	2002-12-31	10.7914/SN/XB_2000	Array studies of anisotropy and converted phases in the Marlborough Fault Zone of New Zealand
+XB	2003-01-01	2004-12-31	10.7914/SN/XB_2003	Magdalena Ridge Observatory site noise study
+XB	2005-01-01	2007-12-31	10.7914/SN/XB_2005	Broadband Seismic Investigation of the Cameroon Volcanic Line
+XC	2000-01-01	2001-12-31	10.7914/SN/XC_2000	Geodynamics of the Yellowstone Hotspot from Seismic and GPS imaging
+XC	2006-01-01	2010-12-31	10.7914/SN/XC_2006	Collaborative Research: Understanding the causes of continental intraplate tectonomagmatism: A case study in the Pacific Northwest
+XC	2016-01-01	2024-12-31	10.7914/8scf-yd39	Pantanal, Chaco and Paraná (PCPB) structural studies network
+XD	1999-01-01	2000-12-31	10.7914/SN/XD_1999	Natural Seismicity Investigation of Active Continental Breakup in the Woodlark Basin
+XD	2002-01-01	2006-12-31	10.7914/SN/XD_2002	Broadband Seismic Experiment in Various Regions in China
+XD	2007-01-01	2010-12-31	10.7914/SN/XD_2007	Development of A Power and Communication for Remote Autonomous GPS and Seismic Stations in Antarctica
+XD	2011-01-01	2013-12-31	10.7914/SN/XD_2011	Passive seismic study of a magma-dominated rift: the Salton Trough
+XD	2014-01-01	2016-12-31	10.7914/SN/XD_2014	Collaborative Research: Illuminating the architecture of the greater Mount St. Helens magmatic systems from slab to surface
+XE	1999-01-01	2001-12-31	10.7914/SN/XE_1999	Broadband Experiment Across the Alaska Range
+XE	2002-01-01	2002-12-31		Torfajokull 2002
+XE	2003-01-01	2004-12-31	10.7914/SN/XE_2003	Geodynamics of Indentor Corners
+XE	2005-01-01	2007-12-31	10.7914/SN/XE_2005	Sierra Nevada EarthScope Project
+XE	2009-01-01	2011-12-31	10.7914/SN/XE_2009	Sierra Negra Array Galapagos
+XE	2018-01-01	2019-12-31	10.7914/1yaj-fm53	Pacific Array - Young ORCA
+XE	2022-01-01	2033-12-31	10.13127/sd/ns6hb3q8ve	Pollino Broad-Band Near Fault Observatory (2022-2033), Southern Italy
+XF	2000-01-01	2001-12-31	10.7914/SN/XF_2000	Laramie Telemetered Broad-band Array
+XF	2002-01-01	2005-12-31	10.7914/SN/XF_2002	Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone
+XF	2006-01-01	2007-12-31	10.7914/SN/XF_2006	Mapping the Rivera Subduction Zone
+XF	2009-01-01	2011-12-31	10.7914/SN/XF_2009	Collaborative Research: Relating glacier-generated seismicity to ice motion, basal processes and iceberg calving.
+XF	2012-01-01	2013-12-31	10.7914/SN/XF_2012	Mantle serpentinization and water cycling through the Mariana Trench and Forearc
+XF	2018-01-01	2019-12-31	10.15778/RESIF.XF2018	Hazard in Tanzanian Rift
+XF	2024-01-01	2027-12-31	10.15778/RESIF.XF2024	MACIV profiles (Multiscale seismic imaging of Massif Central)
+XG	1999-01-01	2001-12-31	10.7914/SN/XG_1999	Eastern Turkey Seismic Experiment: Lithospheric Structure in an Active Continental Collision Zone
+XG	2002-01-01	2008-12-31	10.7914/SN/XG_2002	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area
+XH	2001-01-01	2001-12-31		START
+XH	2002-01-01	2003-12-31	10.7914/SN/XH_2002	Integrated Seismological Studies of Crust and Upper Mantle Structure in Western Anatolia
+XH	2004-01-01	2004-12-31	10.7914/SN/XH_2004	Seismic Array Studies of Cascadia Deep Tremor
+XH	2007-01-01	2007-12-31	10.7914/SN/XH_2007	Hawaiian South Flank Slow EQ Project
+XH	2011-01-01	2011-12-31	10.12686/sed/networks/xh	Seismic Survey of Greeland Icesheet Margins
 XH	2014-01-01	2017-12-31	10.7914/SN/XH_2014	Collaborative Research: Collaborative Research: Dynamic Response of the Ross Ice Shelf to Ocean Waves and Structure and Dynamics of the Ross Sea from a Passive Seismic Deployment on the Ross Ice Shelf
+XH	2018-01-01	2019-12-31	10.15778/RESIF.XH2018	PREST in Cuba
+XI	2000-01-01	2002-12-31	10.7914/SN/XI_2000	Seismic Investigation of Deep Structure Beneath the Ethiopian Plateau and Afar Depression
+XI	2007-01-01	2010-12-31	10.7914/SN/XI_2007	Collision of the Burma Arc accretionary prism and foldbelt with the Ganges-Brahmaputra Delta in Bangladesh
+XJ	2000-01-01	2001-12-31	10.7914/SN/XJ_2000	Eastern Snake River Plain Experiment, Shear-wave Splitting in the Snake River Plain
+XJ	2004-01-01	2006-12-31		Seismic Experiment in the Aisen Region of Chile
+XK	1999-01-01	2000-12-31	10.7914/SN/XK_1999	Lithospheric Structure and Evolution of the Rocky Mountain Transect
+XK	2001-01-01	2003-12-31	10.7914/SN/XK_2001	Reflections Under the Scottish Highlands: A Broadband Investigation of Upper Mantle Reflectors in Scotland
+XK	2004-01-01	2006-12-31	10.7914/SN/XK_2004	RISTRA 1.5 -- Colorado Plateau Extension
 XK	2007-01-01	2009-12-31	10.15778/RESIF.XK2007	POLENET/LAPNET
+XL	2002-01-01	2007-12-31		COnsortium for Arizona Reconnaissance Seismic Experiment
+XL	2008-01-01	2011-12-31	10.7914/SN/XL_2008	Collaborative Research: Dynamic controls on tidewater glacier retreat
+XL	2012-01-01	2016-12-31	10.7914/SN/XL_2012	Central Mongolia Seismic Experiment
+XL	2017-01-01	2030-12-31	10.7914/fj0y-da31	McGill Dawson-Septimus Induced Seismicity Study
+XM	1999-01-01	2001-12-31	10.7914/SN/XM_1999	Colorado Plateau/Rio Grand Rift/Great Plains Seismic Transect
+XM	2005-01-01	2006-12-31		ALPASS
+XM	2012-01-01	2014-12-31	10.7914/SN/XM_2012	ARGOS - Alutu and Regional Geophysical Observation Study
+XN	2000-01-01	2002-12-31	10.7914/SN/XN_2000	Parkfield Passive Seismic Array
+XN	2003-01-01	2005-12-31	10.7914/SN/XN_2003	Collaborative Research: Canadian Northwest Seismic Experiment
+XN	2010-01-01	2010-12-31	10.7914/SN/XN_2010	Monitgoring seismicity associated with a possible asperity on the Cascadia megathrust
 XN	2015-01-01	2021-12-31	10.14470/KA7560056170	Gorkha Earthquake 2015
+XO	2003-01-01	2004-12-31	10.7914/SN/XO_2003	US-Japan Collaborative Research: Multi-scale seismic imaging of the Mariana Subduction Factory
+XO	2005-01-01	2005-12-31		Eastern Black Sea Seismic Experiment
+XO	2007-01-01	2009-12-31	10.14470/KB005295	INDEPTH IV
 XO	2018-01-01	2019-12-31	10.7914/SN/XO_2018	AACSE: Alaska Amphibious Community seismic Experiment
+XO	2021-01-01	2022-12-31	10.15778/RESIF.XO2021	Vuache
+XP	2000-01-01	2004-12-31	10.7914/SN/XP_2000	A Broadband Seismic Investigation of Deep Continental Structure Across the East-West Antarctic Boundary
+XP	2005-01-01	2007-12-31	10.7914/SN/XP_2005	Discrete vs. Continuous Continental Deformation and the Role of the Lower Crust in the Tien Shan
+XP	2008-01-01	2009-12-31	10.7914/SN/XP_2008	Colorado Rockies Experiment and Seismic Transect
+XP	2015-01-01	2019-12-31	10.7914/SN/XP_2015	Seismic Experiment for Imaging Structure beneath Connecticut
+XP	2023-01-01	2027-12-31	10.15778/RESIF.XP2023	AdriaArray Temporary Network: France - MACIV backbone (Multiscale seismic imaging of Massif Central)
+XQ	1999-01-01	2000-12-31	10.7914/SN/XQ_1999	RUSH-I Reflectors Under Scottish Highlands, phase I
+XQ	2001-01-01	2002-12-31	10.7914/SN/XQ_2001	Hikurangi Subduction System (New Zealand) Seismic Transects, North Island Geophysical Transect Passive
+XQ	2006-01-01	2006-12-31	10.7914/SN/XQ_2006	Collaborative Research: Understanding Fault Zone Compliance by Seismic Probing of InSAR Anomalies, Mojave Fault-Zone Compliance
+XQ	2007-01-01	2009-12-31	10.7914/SN/XQ_2007	Seismic and Geodetic Investigations of Mendocino Triple Junction Dynamics
+XR	2001-01-01	2002-12-31	10.7914/SN/XR_2001	The Florida to Edmonton Broadband Experiment
+XR	2004-01-01	2007-12-31	10.7914/SN/XR_2004	CSEDI: Observational and Theoretical Constraints on the Structure and Rotation of the Inner Core
+XR	2008-01-01	2011-12-31	10.7914/SN/XR_2008	Seismic Investigation of Edge Driven Convection Associated with the Rio Grande Rift.
 XR	2018-01-01	2022-12-31	10.7914/SN/XR_2018	Tripartite-BIMA (Bangladesh-India-Myanmar Array)
+XS	1999-01-01	2001-12-31	10.7914/SN/XS_1999	Montana BB Array
 XS	2006-01-01	2009-12-31	10.7914/SN/XS_2006	Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea
+XS	2010-01-01	2011-12-31	10.15778/RESIF.XS2010	Maule Earthquake (Chile) Aftershock Experiment
+XT	2001-01-01	2002-12-31	10.7914/SN/XT_2001	Tonga-Fiji Dual Array Experiment
+XT	2014-01-01	2017-12-31	10.12686/alparray/xt_2014	EASI - Eastern Alpine Seismic Investigation
+XT	2018-01-01	2020-12-31	10.15778/RESIF.XT2018	Cifalps (China-Italy-France Alps seismic transect) - 2
+XU	2006-01-01	2012-12-31	10.7914/SN/XU_2006	Collaborative Research: Earthscope integrated investigations of Cascadia subduction zone tremor, structure and process
+XV	2003-01-01	2006-12-31	10.7914/SN/XV_2003	Collaborative research of the Earth's largest icebergs
+XV	2009-01-01	2010-12-31	10.7914/SN/XV_2009	Bighorn Arch Seismic Experiment
+XV	2011-01-01	2013-12-31	10.7914/SN/XV_2011	INVESTIGATION OF SOURCES OF INTRAPLATE VOLCANISM USING PASSCAL BROADBAND INSTRUMENTS IN MADAGASCAR, THE COMORES, AND MOZAMBIQUE
+XV	2021-01-01	2023-12-31		Guyana Aftershock Study Network
+XW	1997-01-01	2001-12-31	10.7914/SN/XW_1997	Multidisciplinary Investigation of the Mountain Building in the Tien Shan
 XW	2007-01-01	2008-12-31	10.15778/RESIF.XW2007	Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain
+XW	2009-01-01	2011-12-31	10.7914/SN/XW_2009	Young Conjugate Margins Lab in the Gulf of Aden
+XY	2005-01-01	2006-12-31	10.7914/SN/XY_2005	Magma Accretion and the Formation of Batholiths
 XY	2007-01-01	2009-12-31	10.15778/RESIF.XY2007	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain
+XZ	2003-01-01	2004-12-31	10.7914/SN/XZ_2003	DHOFAR Seismic Experiment
+XZ	2005-01-01	2012-12-31	10.7914/SN/XZ_2005	Collaborative Research: St. Elias Erosion/Tectonics Project
+XZ	2020-01-01	2024-12-31	10.15778/RESIF.XZ2020	DeepTrigger Chile deployment
 Y1	2007-01-01	2009-12-31		SCANLIPS2
+Y2	2007-01-01	2011-12-31	10.7914/SN/Y2_2007	Collaborative Research: Imaging the Upper Mantle Beneath the Western Tibetan Plateau
+Y3	2008-01-01	2008-12-31	10.7914/SN/Y3_2008	Wells, Nevada Aftershock Recording
+Y3	2009-01-01	2010-12-31	10.7914/SN/Y3_2009	Collaborative Research: Constraining Mantle Rheology, Mantle Flow, and Crust/Mantle coupling Beneath New Zealand
+Y4	2004-01-01	2007-12-31	10.15778/RESIF.Y42004	W-ALPS 2004-2007 temporary experiment
+Y4	2014-01-01	2015-12-31	10.14470/L9180569	Extended Pollino Seismic Experiment, 2014-2015
 Y5	2006-01-01	2018-12-31		Canadian Rockies and Alberta Network
+Y5	2022-01-01	2026-12-31	10.12686/SED/NETWORKS/Y5	Swiss Contribution to AdriaArray Temporary Network
+Y6	2020-01-01	2022-12-31	10.14470/L17575324477	Anillo
+Y7	2009-01-01	2010-12-31	10.7914/SN/Y7_2009	Geothermal Exploration Arkansas Valley, Mt. Princeton Geothermal System
+Y7	2011-01-01	2012-12-31		Deep OCean Test ARray experiment
+Y7	2020-01-01	2021-12-31	10.14470/L27575187372	DARE: Dense ARray for seismic site effect Estimation
+Y8	2009-01-01	2011-12-31	10.7914/SN/Y8_2009	Detection and location of non-volcanic tremor in the New Madrid Seismic Zone
+Y8	2022-01-01	2026-12-31	10.7914/b1sc-0n71	AdriaArray Temporary Network: Bulgaria, Moldova, Poland, Romania, Ukraine
+Y9	2007-01-01	2008-12-31	10.14470/L47552843299	Tocopilla
+Y9	2009-01-01	2014-12-31	10.15778/RESIF.Y92009	Guerrero Gap Experiment (Mexico)
+Y9	2020-01-01	2021-12-31	10.14470/L4326155	Vestnesa Ridge
+YA	1998-01-01	2000-12-31	10.7914/SN/YA_1998	Crustal Structure of Coso Geothermal Field, California
+YA	2003-01-01	2004-12-31	10.7914/SN/YA_2003	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.
+YA	2005-01-01	2005-12-31		Torfajokull 2005
+YA	2009-01-01	2011-12-31	10.15778/RESIF.YA2009	Undervolc
+YA	2012-01-01	2013-12-31	10.7914/SN/YA_2012	Dynamics of the Lake Kivu System
 YA	2017-01-01	2019-12-31	10.7914/SN/YA_2017	Back-arc rifting in New Zealand
+YB	2000-01-01	2001-12-31	10.15778/RESIF.YB2000	Central Zagros 2001 transect
+YB	2003-01-01	2003-12-31	10.7914/SN/YB_2003	Puerto Plata, Dominican Republic Aftershock Study - RAMP
+YB	2004-01-01	2004-12-31	10.7914/SN/YB_2004	Cavola a Broadband Dense Array on a Landslide
+YB	2005-01-01	2006-12-31	10.7914/SN/YB_2005	Mount Saint Helens Dense Array
+YB	2010-01-01	2010-12-31	10.15778/RESIF.YB2010	Haiti Earthquake Aftershock Experiment
+YC	2000-01-01	2002-12-31	10.7914/SN/YC_2000	Slab Geometry in the Southern Andes
+YC	2003-01-01	2003-12-31	10.7914/SN/YC_2003	Eastern Oregon Mantle Experiment
 YC	2006-01-01	2010-12-31	10.7914/SN/YC_2006	Partnership in Research and Education in Volcanology
+YC	2013-01-01	2017-12-31		Texas Brine Corporation Louisiana Seismic Network
+YC	2018-01-01	2020-12-31	10.7914/SN/YC_2018	Northern Borneo Orogeny Seismic Survey
+YD	2003-01-01	2006-12-31	10.7914/SN/YD_2003	Calabria-Appennine-Tyrrhenian/Subduction-Collision-Accretion Network
+YD	2009-01-01	2011-12-31		South Carpathian Project
+YF	1999-01-01	2002-12-31	10.7914/SN/YF_1999	Midsea - Mantle Investigation of the Deep Suture between Eurasia and Africa
+YF	2003-01-01	2003-12-31	10.7914/SN/YF_2003	Yellowstone RAMP
+YG	2005-01-01	2007-12-31		Carpathian Basins Project Regional Array
+YG	2010-01-01	2010-12-31		San Andreas Virtual Earthquake Experiment Los Angeles
+YG	2019-01-01	2019-12-31	10.14470/LT7563229248	DESTRESS monitoring network in Iceland
+YG	2020-01-01	2023-12-31	10.7914/SN/YG_2020	Passive Seismic Observations of a glacier surge: Turner Glacier, Alaska, USA
+YH	1999-01-01	2003-12-31	10.7914/8t8q-5r03	Imaging Galapagos Upwelling & Neotectonics of the Archipelago
+YH	2004-01-01	2007-12-31	10.7914/SN/YH_2004	Seismic tomography and location calibration around the SAFOD site
+YH	2008-01-01	2009-12-31	10.7914/SN/YH_2008	LaBarge Experiment
+YI	1997-01-01	2002-12-31	10.7914/SN/YI_1997	Antarctic Network of Unattended Broadband Seismometers
+YI	2003-01-01	2006-12-31	10.7914/SN/YI_2003	Retreating-Trench, Extension, and Accretion LTectonics: A Multidisciplinary Study of the Northern Apennines
+YI	2008-01-01	2009-12-31	10.15778/RESIF.YI2008	SIMBAAD-Etransect (Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain)
+YI	2015-01-01	2016-12-31	10.15778/RESIF.YI2015	St Guérin dam experiment
+YJ	2001-01-01	2003-12-31		Ethiopia-Afar Geoscientific Lithospheric Experiment
+YJ	2004-01-01	2006-12-31	10.7914/SN/YJ_2004	Studies of crust and upper mantle structure, mantle flow and geodynamics of the Chile Ridge subduction zone
+YK	2000-01-01	2002-12-31		Coordinated Seismic Experiment in the Azores
+YL	2001-01-01	2002-12-31	10.7914/SN/YL_2001	Himalayan Seismotectonics, Nepal and Tibet
+YL	2005-01-01	2008-12-31	10.7914/SN/YL_2005	Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey
+YL	2009-01-01	2011-12-31		Lau Basin OBS Experiment
+YM	2002-01-01	2003-12-31	10.7914/SN/YM_2002	Denali Fault Aftershocks RAMP
+YM	2004-01-01	2005-12-31	10.7914/SN/YM_2004	Columbia Glacier Passive Seismic Experiment
+YM	2006-01-01	2009-12-31	10.7914/SN/YM_2006	Taiwan Supplement #2 to TAIGER project
+YN	1999-01-01	2004-12-31		Seismic Experiment in Patagonia and Antarctica
+YN	2005-01-01	2007-12-31	10.7914/SN/YN_2005	Socorro Magma Body BB Experiment
+YN	2010-01-01	2026-12-31	10.7914/SN/YN_2010	San Jacinto Fault Zone Experiment
+YO	2001-01-01	2002-12-31		Taranaki
+YO	2003-01-01	2006-12-31	10.7914/SN/YO_2003	Broadband Tomography Under Costa Rica and Nicaragua
+YO	2010-01-01	2011-12-31	10.7914/SN/YO_2010	Tidewater glacier and ice marginal dynamic behavior
+YP	2009-01-01	2011-12-31	10.7914/SN/YP_2009	Collaborative Research: Northeast China Extended Seismic Array: Deep subduction, mantle dynamics and lithospheric evolution beneath Northeast China
+YP	2012-01-01	2013-12-31	10.15778/RESIF.YP2012	CIFALPS
+YQ	2003-01-01	2003-12-31		Katla 2003
+YR	1999-01-01	2002-12-31	10.15778/RESIF.YR1999	Horn of Africa (Ethiopa, Yemen) broad-band experiment
+YR	2003-01-01	2003-12-31		Petrophysical and Seismic Properties of Faroes Basalts
+YR	2005-01-01	2007-12-31		Dhofar Seismic Experiment II
+YR	2008-01-01	2010-12-31	10.7914/SN/YR_2008	ALFA08
+YR	2013-01-01	2015-12-31	10.15778/RESIF.YR2013	DOMERAPI
+YS	2004-01-01	2007-12-31		Plume Lithosphere Undersea Melt Experiment
 YS	2014-01-01	2018-12-31	10.7914/SN/YS_2014	Transitions in the Banda Arc-Australia continental collision
+YT	2001-01-01	2001-12-31	10.15778/RESIF.YT2001	West Kunlun 2001 transect
+YT	2003-01-01	2003-12-31	10.15778/RESIF.YT2003	MOBAL 03
 YT	2007-01-01	2028-12-31	10.7914/SN/YT_2007	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets
+YU	1996-01-01	2002-12-31	10.14470/LH6441260253	Several Greek networks
+YU	2006-01-01	2014-12-31	10.7914/SN/YU_2006	Northern California Delta
+YU	2019-01-01	2026-12-31	10.7914/SN/YU_2019	Cornell University Earth Source Heat seismic network
+YV	2000-01-01	2003-12-31		North East Atlantic Tomography
+YV	2006-01-01	2009-12-31	10.7914/SN/YV_2006	Multidisciplinary Observations Of Subduction
+YV	2011-01-01	2016-12-31	10.15778/RESIF.YV2011	RUM-RHUM
+YV	2024-01-01	2027-12-31	10.7914/brb1-cf34	RUB Observational Geophysics Lab Deployment: Lower Rhine Embayment for project SIEGFRIED
+YW	2005-01-01	2005-12-31	10.7914/SN/YW_2005	Stalking Cascadia episodic tremor and slip with enhanced GPS and seismic arrays
+YW	2007-01-01	2010-12-31	10.7914/SN/YW_2007	Resolving structural control of episodic tremor and slip along the length of Cascadia
+YW	2017-01-01	2020-12-31	10.15778/RESIF.YW2017	Earthquake swarm Maurienne 2017- (French Alps)
+YW	2021-01-01	2025-12-31	10.7914/SN/YW_2021	Muswellbrook
+YX	2010-01-01	2012-12-31	10.7914/SN/YX_2010	Flexarray 3D Passive Seismic Imaging of Core-Complex Extension in the Ruby Range Nevada
+YY	2000-01-01	2001-12-31	10.7914/SN/YY_2000	NCISP1
+YY	2003-01-01	2004-12-31		Mariana Subdction Factory Experiment
+YY	2005-01-01	2007-12-31		Norway 05
+YY	2009-01-01	2011-12-31		KRAFLA-09
+YZ	2005-01-01	2007-12-31		Boina Broadband Network
+YZ	2008-01-01	2008-12-31	10.7914/SN/YZ_2008	Crater Lake 2008
+YZ	2009-01-01	2014-12-31	10.7914/SN/YZ_2009	Nicoya Seismogenic Zone
+YZ	2017-01-01	2021-12-31	10.14470/LM582526	East Pollino Experiment
+Z1	2006-01-01	2007-12-31	10.7914/SN/Z1_2006	Northeast Tibet Plateu Seismic Experiment: Pilot
+Z1	2009-01-01	2010-12-31	10.7914/SN/Z1_2009	Mantle flow and magma supply to the Eastern Lau Spreading Center
+Z2	2006-01-01	2007-12-31		HAMNET
+Z3	2005-01-01	2007-12-31	10.14470/M87550267382	EGELADOS network
+Z3	2015-01-01	2022-12-31	10.12686/alparray/z3_2015	AlpArray
+Z4	2006-01-01	2008-12-31	10.14470/M97551339354	DESIRE
+Z4	2009-01-01	2010-12-31	10.7914/SN/Z4_2009	Appalachian Seismic Transect
+Z6	2004-01-01	2004-12-31		Meramex
+Z6	2022-01-01	2026-12-31	10.7914/2cat-tq59	AdriaArray Temporary Network: Albania, Austria, Czech Rep., Germany, Hungary, Kosovo, Montenegro, Slovakia, Poland
+Z8	2006-01-01	2008-12-31	10.7914/SN/Z8_2006	NCISP5
+Z8	2009-01-01	2011-12-31	10.7914/SN/Z8_2009	Deep Geothermal HADES seismic array
+Z9	2016-01-01	2017-12-31	10.12686/SED/NETWORKS/Z9	Sources of unrest at MOmotombo and MAsaya Volcanoes in NICaragua – MOMANIC Project
+ZA	2002-01-01	2004-12-31	10.14470/MN7557778612	REFUCA
+ZA	2006-01-01	2008-12-31	10.7914/SN/ZA_2006	The Colima Deep Seismic Experiment: Imaging the Magmatic Root of Colima Volcano
+ZB	2005-01-01	2006-12-31		Simeulue
 ZB	2007-01-01	2009-12-31	10.7914/h3xt-a129	Sumatra Segmentation and Aftershocks Deployment
+ZB	2021-01-01	2023-12-31	10.14470/MO7576467356	WW
+ZC	2001-01-01	2004-12-31		TEDESE
 ZC	2006-01-01	2008-12-31	10.7914/SN/ZC_2006	Anatahan and submarine Mariana volcanos
+ZC	2013-01-01	2032-12-31	10.7914/SN/ZC_2013	Greater Antilles Seismic Program
+ZD	2003-01-01	2004-12-31		SEISM Seychelles
+ZD	2007-01-01	2009-12-31		Seismcity of Quebrada-Discovery-gofur- Transforms ( QDG)
 ZE	2007-01-01	2009-12-31	10.7914/SN/ZE_2007	AFAR07
+ZE	2010-01-01	2011-12-31		Maule Aftershock Survey-GFZ
+ZE	2012-01-01	2014-12-31	10.14470/MR7567431421	SELASOMA Project,  Madagascar 2012-2014
+ZF	1999-01-01	2001-12-31		Hawaii Plume
 ZF	2007-01-01	2009-12-31		Afar Consortium Network
+ZF	2015-01-01	2022-12-31	10.15778/RESIF.ZF2015	Riviere des Pluies
+ZG	1999-01-01	2000-12-31		Popcatepetl
+ZG	2006-01-01	2009-12-31	10.7914/SN/ZG_2006	Origin of the Columbia River Basalts and Uplift of the Wallowa Mountains
+ZH	2003-01-01	2003-12-31	10.15778/RESIF.ZH2003	NW Zagros Transet
+ZH	2016-01-01	2019-12-31	10.15778/RESIF.ZH2016	POSA
+ZI	2001-01-01	2005-12-31	10.15778/RESIF.ZI2001	Polynesian Lithosphere and Upper Mantle Experiment (PLUME)
+ZJ	2012-01-01	2015-12-31	10.7914/SN/ZJ_2012	Transantarctic Mountains Northern Network
+ZK	2021-01-01	2023-12-31	10.14470/MX7576871994	The Irpinia seismic Array
+ZL	2003-01-01	2004-12-31		David Glacier 2003-2004
+ZL	2005-01-01	2006-12-31		Sea of Cortez Ocean Bottom Array
+ZL	2007-01-01	2009-12-31	10.7914/SN/ZL_2007	Lithospheric Structure and Deformation of the Flat Slab Region of Argentina
+ZM	2007-01-01	2013-12-31	10.7914/SN/ZM_2007	A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica
+ZN	2006-01-01	2007-12-31		Lithospheric structure of West Greenland
+ZN	2010-01-01	2011-12-31	10.7914/SN/ZN_2010	Papua Peninsula-Woodlark Rift Imaging Experiment
+ZO	2002-01-01	2004-12-31		Transalp II
 ZO	2008-01-01	2009-12-31	10.15778/RESIF.ZO2008	ARC-Vanuatu Seismic Experiment (Volcanoes)
+ZO	2014-01-01	2016-12-31	10.15778/RESIF.ZO2014	HiK-NET temporary experiment (RESIF-SISMOB)
+ZO	2021-01-01	2031-12-31	10.13127/sd/yhcfomcbo_	Dynamic Planet (PD) multiparametric Northern Italy seismic network
+ZP	1999-01-01	2001-12-31		ISSA
 ZP	2007-01-01	2009-12-31	10.7914/SN/ZP_2007	Africa Array- Uganda/Tanzania
+ZQ	2001-01-01	2003-12-31	10.7914/SN/ZQ_2001	NCISP2
+ZQ	2006-01-01	2010-12-31		Africa Array- S.Africa mine network
+ZR	2000-01-01	2004-12-31		DESERT
 ZR	2015-01-01	2018-12-31	10.7914/SN/ZR_2015	Laguna del Maule seismic imaging
+ZS	2002-01-01	2005-12-31		CENMOVE
+ZS	2007-01-01	2008-12-31	10.15778/RESIF.ZS2007	Seismological Network in Northern Tanzania
+ZS	2017-01-01	2020-12-31	10.14470/MF7562601148	The SWATH
+ZT	2012-01-01	2014-12-31	10.7914/SN/ZT_2012	WIsconsin, new Zealand, And Rensselaer Deployment
+ZT	2015-01-01	2020-12-31	10.7914/SN/ZT_2015	REU: Imaging the Bushveld Complex, South Africa
+ZU	2006-01-01	2007-12-31		PASSEQ
+ZU	2009-01-01	2010-12-31	10.7914/SN/ZU_2009	Marine Observations of Anisotropy near Aotearoa
+ZU	2015-01-01	2017-12-31	10.15778/RESIF.ZU2015	OROGEN-X
+ZV	2001-01-01	2005-12-31		BOHEMA
+ZV	2008-01-01	2010-12-31	10.7914/SN/ZV_2008	Northeast Tibet Plateau Seismic Experiment
+ZW	2004-01-01	2005-12-31	10.14470/MJ7559637482	TIPTEQ North
+ZW	2007-01-01	2009-12-31	10.7914/SN/ZW_2007	Erebus Tomography and Source Studies
+ZW	2010-01-01	2012-12-31	10.14470/MJ7565224230	JULS
+ZW	2013-01-01	2024-12-31	10.7914/SN/ZW_2013	North Texas Earthquake Study: Azle and Irving/Dallas
+ZX	2003-01-01	2004-12-31	10.7914/SN/ZX_2003	NCISP3
+ZX	2005-01-01	2007-12-31		Costa Rica Poco Sol
+ZX	2008-01-01	2010-12-31		Boulby Cliffs
+ZX	2011-01-01	2014-12-31	10.7914/SN/ZX_2011	Gisborne-Mahia Seismic Tremor Array
+ZX	2019-01-01	2020-12-31	10.14470/MK678861	Bransfield Strait
+ZZ	2002-01-01	2005-12-31	10.14470/MM7557265463	CYCLADES
+ZZ	2015-01-01	2016-12-31	10.7914/SN/ZZ_2015	USGS Puerto Rico Trence

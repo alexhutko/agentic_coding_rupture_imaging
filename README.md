@@ -7,14 +7,14 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 05:40:06 UTC
-AI dollars, estimated  $258.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.14 h
-Local CPU              114.3317 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 05:43:02 UTC
+AI dollars, estimated  $259.88 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
+Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         2 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           309.91 GB | cap 500 GB
-AI estimate through    2026-12-03 05:39:39 UTC | unpriced or missing 0
+Project disk           310.77 GB | cap 500 GB
+AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
@@ -25,7 +25,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      244/401 earthquakes | 5,423 figures | 990 movies on GitHub
+Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Acquisition            374 federated inventories | 401 event requests finished
@@ -58,6 +58,10 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 ## Results and programs
 
+**[Catalog figures and animations](catalog_results/README.md)** covers all 401 earthquakes. Open an event for the station map, captioned figures, original movies and network credits.
+
+**[Next-session handoff](README_prompt.md)** records the current phase, publication counts, running services, files to read and the next scientific check. It updates on the UTC ten-minute marks.
+
 The catalog origins are from the USGS. The reference observations come from the seismic networks listed for each earthquake. EarthScope supplied the archived backprojections used for comparison. Meng, Bao and Feng supplied the MUSICBP tutorial data and saved Palu solution. [Data, software and scientific references](REFERENCES.md) · [USGS ComCat](https://doi.org/10.5066/F7MS3QZH) · [IRIS DMC BackProjection](https://doi.org/10.17611/dp/bp.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5)
 
 [Reference earthquakes](reference_results/README.md) · [Backprojection guide](guides/backprojection.md) · [EarthScope station lists](validation/earthscope-stations/README.md)
@@ -78,7 +82,7 @@ The catalog uses 50 Hz waveforms and nearest-sample P delays. Each point-source 
 | Sources and acknowledgments | Recording networks, catalog origins, published methods, software and map data | [Markdown](REFERENCES.md) | [PDF](pdfs/REFERENCES.pdf) |
 | Current status | Timestamp, estimated AI usage, CPU, RAM, disk and completed events | [Markdown](STATUS.md) | [PDF](pdfs/STATUS.pdf) |
 | Detailed status | Four levels of detail, from the operating summary to current measurements and decisions | [Markdown](STATUS_detailed.md) | [PDF](pdfs/STATUS_detailed.pdf) |
-| Handoff prompt | Current work, supporting files and instructions for resuming | [Markdown](README_prompt.md) | [PDF](pdfs/README_prompt.pdf) |
+| Next-session handoff | Current phase, published media, unresolved decisions and instructions for resuming | [Markdown](README_prompt.md) | [PDF](pdfs/README_prompt.pdf) |
 | Shared resource limits | Editable project caps and available capacity on a shared host | [Markdown](USAGE_CAP.md) | [PDF](pdfs/USAGE_CAP.pdf) |
 | Scientific specification | Scope, catalog, methods and required outputs | [Markdown](metaprompt.md) | [PDF](pdfs/metaprompt.pdf) |
 | Project instructions | Working directory, resource guard and validation requirements | [Markdown](AGENTS.md) | [PDF](pdfs/AGENTS.pdf) |

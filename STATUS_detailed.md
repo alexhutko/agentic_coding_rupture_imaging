@@ -5,14 +5,14 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 05:40:06 UTC
-AI dollars, estimated  $258.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.14 h
-Local CPU              114.3317 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 05:43:02 UTC
+AI dollars, estimated  $259.88 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
+Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         2 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           309.91 GB | cap 500 GB
-AI estimate through    2026-12-03 05:39:39 UTC | unpriced or missing 0
+Project disk           310.77 GB | cap 500 GB
+AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -25,7 +25,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      244/401 earthquakes | 5,423 figures | 990 movies on GitHub
+Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -53,14 +53,14 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 05:40:06 UTC
-AI dollars, estimated  $258.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.14 h
-Local CPU              114.3317 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 05:43:02 UTC
+AI dollars, estimated  $259.88 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
+Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         2 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           309.91 GB | cap 500 GB
-AI estimate through    2026-12-03 05:39:39 UTC | unpriced or missing 0
+Project disk           310.77 GB | cap 500 GB
+AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -73,7 +73,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      244/401 earthquakes | 5,423 figures | 990 movies on GitHub
+Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -171,14 +171,14 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 05:40:06 UTC
-AI dollars, estimated  $258.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.14 h
-Local CPU              114.3317 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 05:43:02 UTC
+AI dollars, estimated  $259.88 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
+Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         2 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           309.91 GB | cap 500 GB
-AI estimate through    2026-12-03 05:39:39 UTC | unpriced or missing 0
+Project disk           310.77 GB | cap 500 GB
+AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -191,7 +191,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      244/401 earthquakes | 5,423 figures | 990 movies on GitHub
+Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -387,14 +387,14 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 05:40:06 UTC
-AI dollars, estimated  $258.57 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.14 h
-Local CPU              114.3317 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 05:43:02 UTC
+AI dollars, estimated  $259.88 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.19 h
+Local CPU              114.3708 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         2 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           309.91 GB | cap 500 GB
-AI estimate through    2026-12-03 05:39:39 UTC | unpriced or missing 0
+Project disk           310.77 GB | cap 500 GB
+AI estimate through    2026-12-03 05:42:56 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -407,7 +407,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Published BP media      244/401 earthquakes | 5,423 figures | 990 movies on GitHub
+Published BP media      362/401 earthquakes | 7,932 figures | 1,447 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches

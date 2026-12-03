@@ -561,7 +561,7 @@ def download_batches(groups, directory, cache):
                 yield h, batch, results, log
 
 
-def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cache=None):
+def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cache=None, *, cache_only=False):
     """Obtain one usable vertical P record per station, preferring HHZ.
 
     Try the advertised routes for a channel before moving to another location
@@ -574,8 +574,14 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
     directory = Path(directory)
     for sub in ("waveforms", "stations"):
         (directory / sub).mkdir(exist_ok=True, parents=True)
-    cache = cache or archive_cache(ev.get("id", directory.name))
-    alternative_routes(ev, directory, cache)
+    # Recover an interrupted acquisition from the committed waveform/response
+    # pairs without reopening any channel or provider request allowance.
+    if cache_only:
+        if not (directory / "federated_channels.tsv").is_file():
+            raise FileNotFoundError("An offline selection needs the event inventory")
+    else:
+        cache = cache or archive_cache(ev.get("id", directory.name))
+        alternative_routes(ev, directory, cache)
     sta, _ = find_stations(
         ev, dmin, dmax, True, channels, directory, all_routes=True, cache=cache
     )
@@ -650,6 +656,9 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
                 and UTCDateTime(old[0]) <= t1 + 1
                 and UTCDateTime(old[1]) >= t2 - 1
             ):
+                continue
+            if cache_only:
+                errors.add(station)
                 continue
             groups.setdefault(host, []).append(
                 (

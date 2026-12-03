@@ -38,6 +38,10 @@ def wrapped_markdown(source):
         import os
         pdf = os.path.relpath(REPO / "pdfs" / source.relative_to(REPO).with_suffix(".pdf"), source.parent)
     header = f"# {title}\n\n[Plain text]({source.name}) · [PDF]({pdf})\n\n"
+    if source.name == "README_prompt":
+        header += ("[Catalog figures and movies](catalog_results/README.md) · "
+                   "[Open questions](Current_sticking_points.md) · [Detailed status](STATUS_detailed.md) · "
+                   "[Palu MUSIC review](validation/music-reference/README.md)\n\n")
     if source.stem.startswith("stations_"):
         header += "One station per entry. An indented line continues the preceding entry. The plain text retains the original columns.\n\n"
     write(source.with_suffix(".md"), header + "```text\n" + wrap_lines(original) + "```\n", 0o644)
@@ -70,6 +74,10 @@ DOCS += tuple(
         or (p.suffix == ".md" and not p.with_suffix(".txt").is_file())
     )
 )
+catalog_site = REPO / "catalog_results"
+DOCS += tuple(str(p.relative_to(REPO)) for p in
+              [catalog_site / "README.md", *sorted(catalog_site.glob("[0-9][0-9][0-9][0-9]/*/README.md"))]
+              if p.is_file() and p.resolve() == p)
 WEB = "https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/main/"
 STYLE = """
 @page {size:Letter;margin:.7in; @bottom-right {content:counter(page);font:9pt sans-serif;color:#566}}
@@ -112,7 +120,8 @@ def print_docs(names):
         }
 
     for name in names:
-        if name not in DOCS:
+        catalog_page = re.fullmatch(r"catalog_results/(?:[0-9]{4}/[\w.-]+/)?README\.md", name)
+        if name not in DOCS and not (catalog_page and (REPO / name).resolve() == REPO / name):
             raise ValueError("Unknown document")
         if name in TEXT_TITLES or (name.endswith(".txt") and not (REPO / name).is_symlink()):
             wrapped_markdown(REPO / name)

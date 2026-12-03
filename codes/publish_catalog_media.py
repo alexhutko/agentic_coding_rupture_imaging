@@ -1,0 +1,401 @@
+"""Publish the existing catalog figures and movies without rerunning backprojection.
+
+The input is the final event directory installed by run_catalog.py and its
+imaged receipt. Copy the original vector figures and movies, generate one small
+map for the event page, and retain the captions, contributing stations and file
+digests. Only the event files named by the scientific renderer are eligible.
+"""
+
+import argparse
+import csv
+import hashlib
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+from bp_params import event_filename
+from bp_plots import array_name
+from network_credits import active_at
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from resource_monitoring.common import STATE, lock, write
+from resource_monitoring.print_docs import print_docs
+
+SITE = ROOT / "catalog_results"
+PRINT = ROOT / "pdfs/catalog_results"
+RESULTS = ROOT.parent / "results/backprojection"
+REGISTRY = STATE / "fdsn-network-bibliography.json"
+USGS = "https://earthquake.usgs.gov/earthquakes/eventpage/"
+PANELS = (
+    ("fig1_data", "Stations and P seismograms"),
+    ("fig2_summary", "Beam power and source locations"),
+    ("fig3_velocity", "Rupture migration"),
+    ("fig4_arf", "Source snapshots and array response"),
+    ("fig6_linear_vs_root", "Linear and second-root stacks"),
+    ("anim", "Animation"),
+)
+OUTCOMES = {
+    "acquisition failed": "Acquisition failed",
+    "provider-limited acquisition": "Provider-limited acquisition",
+    "no usable array": "No usable array",
+    "awaiting acquisition": "Awaiting acquisition",
+    "imaging": "Imaging",
+    "failed": "Processing failed",
+    "imaged": "Awaiting publication",
+}
+
+
+def receipt(name):
+    p = RESULTS / "progress" / (name + ".tsv")
+    if not p.is_file():
+        return {}
+    with p.open() as f:
+        return {r["field"]: r["value"] for r in csv.DictReader(f, delimiter="\t")}
+
+
+def event_path(name):
+    if not re.fullmatch(r"\d{4}_\d\d_\d\d_[\w.-]+", name):
+        raise ValueError(f"Unexpected catalog event identifier: {name}")
+    return SITE / name[:4] / name
+
+
+def write_table(path, fields, rows):
+    with path.open("w") as f:
+        writer = csv.writer(f, delimiter="\t", lineterminator="\n")
+        writer.writerow(fields)
+        writer.writerows(rows)
+
+
+def copy_media(src, dst, stem, movie, manifest):
+    """Copy bytes intact. The published checksum refers to the original media."""
+    suffix = ".mp4" if movie else ".pdf"
+    path = src / (stem + suffix)
+    if path.is_symlink() or not path.is_file() or not path.stat().st_size:
+        raise ValueError(f"Missing final figure or movie {path.name}")
+    data = path.read_bytes()
+    if (movie and data[4:8] != b"ftyp") or (
+        not movie and not data.startswith(b"%PDF-")
+    ):
+        raise ValueError(f"Invalid media header: {path.name}")
+    dest = dst / path.name
+    digest = hashlib.sha256(data).hexdigest()
+    if not dest.exists() or hashlib.sha256(dest.read_bytes()).hexdigest() != digest:
+        write(dest, data, 0o644)
+    manifest.append((path.name, len(data), digest))
+    caption = " ".join((src / (stem + ".txt")).read_text().split())
+    if not caption or re.search(
+        r"/(?:home|data|tmp)/|PRIVATE KEY|github_pat_|://[^ /]+@", caption
+    ):
+        raise ValueError(f"Missing or unsuitable public caption for {stem}")
+    return dest.name, caption
+
+
+def station_tables(src, dst, arrays, day, registry):
+    stations = []
+    networks = defaultdict(set)
+    for a in arrays:
+        with (src / f"stations_{a['name']}.txt").open() as f:
+            header = f.readline().lstrip("#").split()
+            fields = [
+                header.index(key)
+                for key in ("NET", "STA", "LOC", "CHA", "LAT", "LON", "USED")
+            ]
+            selected = 0
+            for line in f:
+                if not line.strip():
+                    continue
+                values = line.split()
+                net, sta, loc, cha, lat, lon, used = [values[i] for i in fields]
+                if used == "1":
+                    stations.append((a["name"], net, sta, loc, cha, lat, lon))
+                    networks[net].add(sta)
+                    selected += 1
+            if selected != a["n_used"]:
+                raise ValueError(f"Station-count mismatch in {src.name}/{a['name']}")
+    write_table(
+        dst / "stations.tsv",
+        ("array", "network", "station", "location", "channel", "latitude", "longitude"),
+        stations,
+    )
+    credits = []
+    for code, stas in sorted(networks.items()):
+        matches = [r for r in registry.get(code, ()) if active_at(r, day)]
+        if len(matches) == 1:
+            row = matches[0]
+            temporary = code[0] in "0123456789XYZ"
+            key = code + "_" + row["start_date"][:4] if temporary else code
+            details = (
+                row["name"],
+                row["doi"] or "",
+                "https://www.fdsn.org/networks/detail/" + key + "/",
+            )
+        else:
+            details = (
+                "Deployment unverified",
+                "",
+                "https://www.fdsn.org/ws/networks/1/query?fdsn_code=" + code,
+            )
+        credits.append((code, len(stas), *details))
+    write_table(
+        dst / "networks.tsv",
+        (
+            "network",
+            "distinct_stations",
+            "registered_network_name",
+            "dataset_doi",
+            "fdsn_record",
+        ),
+        credits,
+    )
+
+
+def registry_index():
+    entries = defaultdict(list)
+    if REGISTRY.is_file():
+        with REGISTRY.open() as f:
+            records = json.load(f)["networks"]
+    else:
+        with (ROOT / "catalog/network_citations.tsv").open() as f:
+            records = list(csv.DictReader(f, delimiter="\t"))
+    for row in records:
+        entries[row["fdsn_code"]].append(row)
+    return entries
+
+
+def prepare(row):
+    name = row["event_name"]
+    info = receipt(name)
+    if info.get("state") != "imaged":
+        return
+    src = RESULTS / name
+    dst = event_path(name)
+    dst.mkdir(parents=True, exist_ok=True)
+    state = json.loads((src / "render-state.json").read_text())
+    ev, arrays = state["ev"], state["arrays"]
+    if ev["id"] != name or not arrays:
+        raise ValueError(f"Invalid render state for {name}")
+    for a in arrays:
+        if not re.fullmatch(r"[A-Za-z0-9_]+", a["name"]):
+            raise ValueError("Invalid array name")
+    # Only the installed event is read. An event replacement changes its
+    # receipt, so a worker cannot mark an older selection as the new release.
+    manifest = []
+    top = event_filename(ev, "station_arrays")
+    station_fig, caption = copy_media(src, dst, top, False, manifest)
+    preview = top + ".png"
+    with Image.open(src / preview) as img:
+        img.thumbnail((900, 650), Image.Resampling.LANCZOS)
+        img.convert("RGB").save(dst / preview, optimize=True)
+    text = [
+        f"# M{ev['mag']:.1f} {ev['place']} · {row['utc'][:10]}",
+        (
+            f"Origin {ev['time']} at {ev['lat']:.3f}°, {ev['lon']:.3f}°, depth {ev['depth']:.1f} km. "
+            f"[USGS event]({USGS}{row['id']}) · [Catalog index](../../README.md) · "
+            f"[Print page](../../../pdfs/catalog_results/{name[:4]}/{name}/README.pdf)"
+        ),
+        "![Stations retained by each array](" + preview + ")",
+        caption + f" [Full-resolution station map]({station_fig})",
+    ]
+    if (ROOT / "reference_results" / name / "README.md").is_file():
+        text.append(
+            f"[Development arrays and independent comparisons](../../../reference_results/{name}/README.md)"
+        )
+    for study, tag in (("Palu", "palu-indonesia"), ("Tohoku", "tohoku-japan")):
+        if ev["place"].split(",")[0] == study:
+            report = "../../../validation/music-reference/"
+            note = (
+                "The independent 26-station Palu alignment is under review. "
+                "Both source windows are withdrawn from interpretation. "
+                if study == "Palu"
+                else ""
+            )
+            text.append(
+                note + f"[MUSIC reference results]({report}README.md#{tag}) · "
+                f"[MUSIC source windows]({report}{study}_MUSIC_source_windows.pdf) · "
+                f"[MUSIC station map and P seismograms]({report}{study}_MUSIC_stations_and_P.pdf)"
+            )
+    if len(arrays) > 1:
+        fn, cap = copy_media(
+            src, dst, event_filename(ev, "fig5_arrays"), False, manifest
+        )
+        text.append(cap + f" [All-array comparison]({fn})")
+    text.append(
+        "Each row links the original figure or movie. The station lists and network "
+        "datasets identify the recording networks that contributed to these images. "
+        "[Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · "
+        "[Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)"
+    )
+    for a in arrays:
+        title = a.get("region") or array_name(a["name"])
+        section = [
+            f"## {title}",
+            f"N stations = {a['n_used']}. P-wave passband {a['fmin']:g}–{a['fmax']:g} Hz.",
+        ]
+        for key, label in PANELS:
+            stem = event_filename(ev, key + "_" + a["name"])
+            fn, cap = copy_media(src, dst, stem, key == "anim", manifest)
+            section.append(f"**[{label}]({fn})**\n\n{cap}")
+        text.extend(section)
+    copied = {m[0] for m in manifest}
+    for p in sorted(src.glob("*.png")):
+        if p.with_suffix(".pdf").name in copied:
+            continue
+        prefix = event_filename(ev, "EarthScope_comparison_")
+        if not p.stem.startswith(prefix) or not re.fullmatch(r"[A-Za-z0-9_]+", p.stem):
+            raise ValueError(f"Unrecognized figure: {p.name}")
+        fn, cap = copy_media(src, dst, p.stem, False, manifest)
+        text.append(cap + f" [EarthScope comparison]({fn})")
+    source_count = len(list(src.glob("*.png"))) + len(list(src.glob("*.mp4")))
+    if len(manifest) != source_count:
+        raise ValueError(
+            f"Media inventory mismatch for {name}: {len(manifest)}/{source_count}"
+        )
+    station_tables(src, dst, arrays, row["utc"][:10], registry_index())
+    write_table(dst / "media.tsv", ("filename", "bytes", "sha256"), sorted(manifest))
+    write(dst / "README.md", "\n\n".join(text) + "\n", 0o644)
+    print_docs([str((dst / "README.md").relative_to(ROOT))])
+    if receipt(name) != info:
+        raise RuntimeError(f"Event changed during publication: {name}")
+    # Remove superseded generated panels only after the replacement set exists.
+    keep = {m[0] for m in manifest} | {preview}
+    for old in dst.iterdir():
+        if old.suffix in {".png", ".pdf", ".mp4"} and old.name not in keep:
+            old.unlink()
+    return name
+
+
+def input_stamp(row, info):
+    src = RESULTS / row["event_name"]
+    # A completed catalog result is installed by renaming the whole event
+    # directory. Include file stamps to notice a subsequent figure-only redraw.
+    digest = hashlib.sha256(info.get("utc", "").encode())
+    for p in sorted(src.iterdir()):
+        if p.suffix in {".txt", ".pdf", ".mp4", ".png", ".json"} and p.is_file():
+            st = p.stat()
+            digest.update(f"{p.name} {st.st_size} {st.st_mtime_ns}\n".encode())
+    return digest.hexdigest()
+
+
+def public_outcome(info):
+    """Summarize the final receipt without publishing host paths or raw HTTP errors."""
+    state = info.get("state", "")
+    why = info.get("reason", "").lower()
+    if state == "provider-limited acquisition":
+        return "Too few usable stations for an array"
+    if state == "acquisition failed":
+        if "503" in why and "preflight" in why:
+            return "EarthScope waveform control returned HTTP 503"
+        if "timeout" in why and "preflight" in why:
+            return "EarthScope waveform control timed out"
+        if "60 s" in why:
+            return "60 s without data during " + (
+                "the waveform control" if "preflight" in why else "routing"
+            )
+    return OUTCOMES.get(state, "No completed processing receipt")
+
+
+def catalog_index(rows):
+    lines = ["# Catalog backprojection figures and animations"]
+    table = [
+        "| Earthquake (UTC) | Magnitude | Area | Figures | Movies |",
+        "|---|---:|---|---:|---:|",
+    ]
+    counts = Counter()
+    for row in rows:
+        name = row["event_name"]
+        dst = event_path(name)
+        link = f"{name[:4]}/{name}/README.md"
+        date, mag = row["utc"][:10], row["mag"]
+        place = name.split("_", 4)[4].removesuffix("_" + row["id"]).replace("_", " ")
+        if (dst / "README.md").exists() and (dst / "media.tsv").exists():
+            with (dst / "media.tsv").open() as f:
+                files = [r["filename"] for r in csv.DictReader(f, delimiter="\t")]
+            nf = sum(s.endswith(".pdf") for s in files)
+            nm = sum(s.endswith(".mp4") for s in files)
+            counts.update(events=1, figures=nf, movies=nm)
+            latest = receipt(name)
+            if latest.get("state") != "imaged":
+                place += " · Earlier images. Latest outcome — " + public_outcome(latest)
+            table.append(
+                f"| [{date}]({link}) | {mag} | [{place}]({link}) | {nf} | {nm} |"
+            )
+        else:
+            reason = public_outcome(receipt(name))
+            table.append(
+                f"| [{date}]({USGS}{row['id']}) | {mag} | {place} · {reason} | — | — |"
+            )
+    lines.extend(
+        [
+            (
+                f"**{counts['events']} of {len(rows)} earthquakes have published images**, with "
+                f"{counts['figures']:,} figures and {counts['movies']:,} animations. Each event page "
+                "includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. "
+                "The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response."
+            ),
+            (
+                "The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies "
+                "the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. "
+                "[ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · "
+                "[Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)"
+            ),
+            "\n".join(table),
+        ]
+    )
+    write(SITE / "README.md", "\n\n".join(lines) + "\n", 0o644)
+    print_docs(["catalog_results/README.md"])
+    return counts
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--jobs", type=int, default=1)
+    parser.add_argument("--year")
+    parser.add_argument("--event", help="Exact frozen event name")
+    parser.add_argument("--index-only", action="store_true")
+    args = parser.parse_args()
+    with (ROOT / "catalog/events.csv").open() as f:
+        rows = list(csv.DictReader(f))
+    SITE.mkdir(exist_ok=True)
+    with lock(STATE / "catalog-media.lock"):
+        ledger_path = STATE / "catalog-media-stamps.json"
+        ledger = json.loads(ledger_path.read_text()) if ledger_path.exists() else {}
+        pending = {}
+        for row in rows:
+            name = row["event_name"]
+            if (
+                args.index_only
+                or args.year
+                and name[:4] != args.year
+                or args.event
+                and name != args.event
+            ):
+                continue
+            info = receipt(name)
+            if info.get("state") == "imaged":
+                stamp = input_stamp(row, info)
+                page = event_path(name) / "README.md"
+                if (
+                    ledger.get(name) != stamp
+                    or not page.exists()
+                    or not (PRINT / name[:4] / name / "README.pdf").is_file()
+                ):
+                    pending[name] = stamp
+        if pending:
+            with ProcessPoolExecutor(max_workers=args.jobs) as pool:
+                for name in pool.map(
+                    prepare, (r for r in rows if r["event_name"] in pending)
+                ):
+                    if name:
+                        ledger[name] = pending[name]
+            write(ledger_path, json.dumps(ledger))
+        counts = catalog_index(rows)
+        print(dict(counts), f"{len(pending)} event pages updated", flush=True)
+
+
+if __name__ == "__main__":
+    main()
