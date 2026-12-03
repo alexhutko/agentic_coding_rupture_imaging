@@ -16,7 +16,7 @@ N stations = 83. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tobelo_Indonesia_fig1_data_AS_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Tobelo Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 83 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 83. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tobelo Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 83 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 83. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tobelo_Indonesia_fig2_summary_AS_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 28. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tobelo_Indonesia_fig1_data_AK_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Tobelo Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tobelo Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tobelo_Indonesia_fig2_summary_AK_az010.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tobelo_Indonesia_fig1_data_AF_az270.pdf)**
 
-Figure 1. Vertical P seismograms for Tobelo Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 270°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tobelo Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 270°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tobelo_Indonesia_fig2_summary_AF_az270.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 36. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Tobelo_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Tobelo Indonesia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 36 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 36. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tobelo Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 36 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 36. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tobelo_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 

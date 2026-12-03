@@ -16,7 +16,7 @@ N stations = 93. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tadine_New_Caledonia_fig1_data_JP_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Tadine New Caledonia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 93 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 320°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 93 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 320°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_JP_az320.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tadine_New_Caledonia_fig1_data_AK_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Tadine New Caledonia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 35°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 35°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_AK_az035.pdf)**
 

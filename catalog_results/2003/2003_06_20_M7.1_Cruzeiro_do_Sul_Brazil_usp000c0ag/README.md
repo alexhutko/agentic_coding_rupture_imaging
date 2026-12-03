@@ -16,7 +16,7 @@ N stations = 107. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Cruzeiro_do_Sul_Brazil_fig1_data_NA_az335.pdf)**
 
-Figure 1. Vertical P seismograms for Cruzeiro do Sul Brazil. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 107 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 335°). N stations = 107. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Cruzeiro do Sul Brazil. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 107 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 335°). N stations = 107. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Cruzeiro_do_Sul_Brazil_fig2_summary_NA_az335.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 97. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Cruzeiro_do_Sul_Brazil_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Cruzeiro do Sul Brazil. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 97 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 97. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Cruzeiro do Sul Brazil. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 97 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 97. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Cruzeiro_do_Sul_Brazil_fig2_summary_EU_az030.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 26. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Cruzeiro_do_Sul_Brazil_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Cruzeiro do Sul Brazil. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 26. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Cruzeiro do Sul Brazil. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 26. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Cruzeiro_do_Sul_Brazil_fig2_summary_GLOBAL_LF.pdf)**
 
