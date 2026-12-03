@@ -3,20 +3,20 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-03 05:45:38 UTC
-AI dollars, estimated  $261.13 cumulative | cap $1000
-AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.24 h
-Local CPU              114.4687 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 05:50:00 UTC
+AI dollars, estimated  $262.50 cumulative | cap $1000
+AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 4.27 h
+Local CPU              114.4697 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         0 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           310.80 GB | cap 500 GB
-AI estimate through    2026-12-03 05:45:38 UTC | unpriced or missing 0
+AI estimate through    2026-12-03 05:49:32 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection catalog published; MUSIC first-arrival validation
-                       pending
+Phase                  Backprojection catalog published. MUSIC first-arrival validation
+                       pending.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
