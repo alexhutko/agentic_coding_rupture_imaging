@@ -1,0 +1,289 @@
+"""Exercise the actual admission database and HTTP client, with local servers only."""
+
+import multiprocessing
+import threading
+import time
+import unittest
+from concurrent.futures import ThreadPoolExecutor
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+
+import requests
+import federated
+from download_queue import DownloadRun, DownloadStopped, RequestQueue, center_name
+
+
+def send_one(args):
+    folder, url, i = args
+    q = RequestQueue(Path(folder) / "state", Path(folder) / "current_download_requests")
+    run = DownloadRun(f"quake-{i}", q)
+    return federated.exchange(url, run=run, kind="waveform").content
+
+
+class Fixture(BaseHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+    def do_GET(self):
+        self.reply()
+
+    def do_POST(self):
+        self.rfile.read(int(self.headers.get("Content-Length", 0)))
+        self.reply()
+
+    def reply(self):
+        s = self.server
+        with s.lock:
+            s.times.append((self.path, time.monotonic()))
+            s.active += 1
+            s.peak = max(s.peak, s.active)
+        try:
+            if self.path == "/busy":
+                time.sleep(0.45)
+            if self.path == "/wait":
+                time.sleep(1.0)
+            status = {
+                "/limited": 429,
+                "/error": 503,
+                "/empty": 204,
+                "/redirect": 302,
+            }.get(self.path, 200)
+            self.send_response(status)
+            if status == 302:
+                self.send_header("Location", "/busy")
+            if status == 429:
+                self.send_header("Retry-After", "350")
+            self.end_headers()
+            if self.path == "/drip":
+                for _ in range(80):
+                    self.wfile.write(b"x")
+                    self.wfile.flush()
+                    time.sleep(0.03)
+            elif status == 200:
+                self.wfile.write(b"sample")
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+        finally:
+            with s.lock:
+                s.active -= 1
+
+
+class DownloadTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.folder = Path(self.temp.name)
+        self.q = RequestQueue(
+            self.folder / "state", self.folder / "current_download_requests"
+        )
+        self.run_ = DownloadRun("test", self.q)
+        self.server = ThreadingHTTPServer(("127.0.0.1", 0), Fixture)
+        self.server.lock = threading.Lock()
+        self.server.times = []
+        self.server.active = self.server.peak = 0
+        self.url = "http://127.0.0.1:" + str(self.server.server_port)
+        self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
+        self.thread.start()
+        self.addCleanup(self.server.server_close)
+        self.addCleanup(self.server.shutdown)
+
+    def send(self, path, run=None, kind="waveform"):
+        return federated.exchange(self.url + path, run=run or self.run_, kind=kind)
+
+    def test_workers_share_pacing_and_slots(self):
+        # Separate event processes use the same file on disk.
+        with multiprocessing.get_context("spawn").Pool(4) as pool:
+            result = pool.map_async(
+                send_one, [(str(self.folder), self.url + "/busy", i) for i in range(8)]
+            )
+            deadline = time.monotonic() + 25
+            states = set()
+            while not result.ready() and time.monotonic() < deadline:
+                states.update(
+                    line.split("\t")[0]
+                    for line in self.q.display.read_text().splitlines()[2:]
+                )
+                time.sleep(0.02)
+            self.assertEqual(result.get(2), [b"sample"] * 8)
+        self.assertIn("waiting", states)
+        self.assertIn("active", states)
+        self.assertGreaterEqual(self.server.peak, 2)
+        self.assertLessEqual(self.server.peak, 3)
+        starts = [t for _, t in self.server.times]
+        # Server timestamps include loopback delivery jitter. The database clock
+        # gates application starts by the full 0.1 s.
+        self.assertGreaterEqual(min(b - a for a, b in zip(starts, starts[1:])), 0.085)
+        self.assertNotIn("quake-", self.q.display.read_text())
+
+    def test_dispatch_and_transmission_spacing_after_delayed_admissions(self):
+        # Multiple threads are released at once *after* obtaining provider slots.
+        # Under CPU load, the earlier reservation times alone cannot pace HTTP.
+        from contextlib import contextmanager
+
+        barrier = threading.Barrier(3)
+        normal_slot = self.q.slot
+
+        @contextmanager
+        def delayed(run, center, kind, count):
+            with normal_slot(run, center, kind, count):
+                barrier.wait(timeout=5)
+                yield
+
+        with patch.object(self.q, "slot", delayed), ThreadPoolExecutor(3) as pool:
+            list(pool.map(lambda _: self.send("/ok"), range(3)))
+        from datetime import datetime
+
+        for key in ["started_utc", "headers_utc"]:
+            stamps = sorted(
+                datetime.fromisoformat(r[key]).timestamp() for r in self.run_.history
+            )
+            self.assertGreaterEqual(
+                min(b - a for a, b in zip(stamps, stamps[1:])), 0.09999
+            )
+        self.assertEqual(
+            center_name("https://ws.resif.fr"),
+            center_name("https://seisdata.epos-france.fr"),
+        )
+        self.assertEqual(
+            center_name("https://eida.koeri.boun.edu.tr"),
+            center_name("https://eida-service.koeri.boun.edu.tr"),
+        )
+
+    def test_429_is_global_and_immediate(self):
+        other = DownloadRun("overlapping", self.q)
+        with self.assertRaises(DownloadStopped):
+            self.send("/limited")
+        with self.assertRaises(DownloadStopped):
+            self.send("/busy", other)
+        with self.assertRaises(DownloadStopped):
+            self.send("/busy", DownloadRun("next", self.q))
+        self.assertEqual([p for p, _ in self.server.times], ["/limited"])
+
+    def test_retired_provider_persists_for_later_catalog_events(self):
+        with patch.dict("os.environ", {"RUPTURE_DOWNLOAD_RUN": "same-catalog"}):
+            run = DownloadRun("first", self.q)
+            with self.assertRaises(DownloadStopped):
+                self.send("/limited", run)
+            with self.q.transaction() as db:
+                db.execute("UPDATE blocks SET until=0")  # Retry-After has expired
+            with self.assertRaisesRegex(DownloadStopped, "retired"):
+                self.send("/busy", DownloadRun("queued-later", self.q))
+        self.assertEqual(
+            self.send("/ok", DownloadRun("independent", self.q)).status_code, 200
+        )
+
+    def test_local_work_does_not_consume_event_network_budget(self):
+        run = DownloadRun("uncached-depth", self.q, stall=0.04, budget=0.09)
+        time.sleep(0.10)
+        run.check()
+        self.assertEqual(run.receipt()["download_elapsed_s"], 0)
+        self.assertEqual(self.send("/ok", run).status_code, 200)
+        self.assertEqual(run.receipt()["http_request_starts"], 1)
+
+    def test_empty_or_indeterminate_preflight_suppresses_data(self):
+        for result in ["empty", "invalid"]:
+            with self.subTest(result=result):
+                calls = []
+
+                def reply(url, *args, kind, **kwargs):
+                    calls.append(kind)
+                    response = requests.Response()
+                    response.status_code = 204 if result == "empty" else 200
+                    response.url = url
+                    response._content = b"" if result == "empty" else b"invalid mseed"
+                    return response
+
+                q = RequestQueue(self.folder / result, self.folder / (result + ".txt"))
+                c = federated.Cache(
+                    self.folder / "cache", event=result, run=DownloadRun(result, q)
+                )
+                with patch.object(federated, "exchange", reply):
+                    for suffix in ["first", "second"]:
+                        with self.assertRaises(DownloadStopped):
+                            c.fetch(self.url + "/" + suffix, kind="archive")
+                self.assertEqual(
+                    calls,
+                    ["control", "availability"] if result == "empty" else ["control"],
+                )
+                self.assertEqual(q.waiting_time("earthscope") > 329, result == "empty")
+                c.write_receipts(self.folder)
+                self.assertIn(
+                    "IU MAJO 00 BHZ", (self.folder / "download_checks.tsv").read_text()
+                )
+
+    def test_errors_stop_at_three_and_empty_replies_are_separate(self):
+        self.send("/empty")
+        for _ in range(3):
+            with self.assertRaises(requests.HTTPError):
+                self.send("/error")
+        with self.assertRaises(DownloadStopped):
+            self.send("/busy")
+        self.assertEqual(len(self.server.times), 4)
+        self.assertEqual(self.run_.errors[center_name(self.url)], 3)
+
+    def test_deadline_and_read_before_the_first_byte(self):
+        with (
+            patch.object(federated, "REQUEST_DEADLINE", 0.32),
+            patch.object(federated, "READ_TIMEOUT", 0.10),
+        ):
+            with self.assertRaises(requests.RequestException):
+                self.send("/wait")
+            with self.assertRaises(requests.RequestException):
+                self.send("/drip")
+        self.assertGreater(self.run_.bytes, 0)
+        self.assertEqual(self.run_.errors[center_name(self.url)], 2)
+
+    def test_event_stall_budget_and_redirect(self):
+        self.assertEqual(self.send("/redirect").content, b"sample")
+        self.assertEqual(self.run_.starts, 2)
+        with self.assertRaisesRegex(DownloadStopped, "no data"):
+            self.send("/wait", DownloadRun("quiet", self.q, stall=0.24))
+        budget = DownloadRun("busy", self.q, stall=3, budget=0.2, grace=0.15)
+        with self.assertRaisesRegex(DownloadStopped, "budget"):
+            self.send("/drip", budget)
+        with self.assertRaisesRegex(DownloadStopped, "budget"):
+            self.send("/busy", budget)
+
+    def test_fresh_preflight_once_per_live_event(self):
+        from io import BytesIO
+        from obspy import Trace, UTCDateTime
+        import numpy as np
+
+        tr = Trace(
+            np.arange(1200, dtype=np.int32),
+            header=dict(
+                network="IU",
+                station="MAJO",
+                location="00",
+                channel="BHZ",
+                sampling_rate=20,
+                starttime=UTCDateTime("2025-06-01T00:00:00"),
+            ),
+        )
+        raw = BytesIO()
+        tr.write(raw, format="MSEED")
+        calls = []
+
+        def fake(url, params=None, payload=None, **kw):
+            calls.append(kw["kind"])
+            reply = requests.Response()
+            reply.status_code = 200
+            reply.url = url
+            reply._content = raw.getvalue() if kw["kind"] == "control" else b"public"
+            return reply
+
+        with patch.object(federated, "exchange", fake):
+            for event in ("first", "second"):
+                c = federated.Cache(
+                    self.folder / "cache", event=event, run=DownloadRun(event, self.q)
+                )
+                c.fetch(self.url + "/a" + event, kind="archive")
+                c.fetch(self.url + "/b" + event, kind="archive")
+                self.assertEqual(c.preflight, "verified")
+            c = federated.Cache(self.folder / "cache", event="cached", run=self.run_)
+            c.fetch(self.url + "/afirst", kind="archive")
+        self.assertEqual(
+            calls, ["control", "archive", "archive", "control", "archive", "archive"]
+        )

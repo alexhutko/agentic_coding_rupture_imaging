@@ -279,18 +279,14 @@ def read_command_line():
     return p.parse_args()
 
 
-def lookup_magnitude(ev):
+def lookup_magnitude(ev,cache):
     """
     Largest magnitude in the USGS ComCat catalog within 60 s and 100 km of
     the given hypocenter.  Returns (magnitude, text describing the source),
     or (None, reason) if the lookup fails.
     """
-    from federated import Cache
-    from pathlib import Path
-
     url = "https://earthquake.usgs.gov/fdsnws/event/1/query"
     try:
-        cache = Cache(Path(__file__).resolve().parents[2] / "data/restart/fdsn")
         payload = cache.fetch(
             url,
             params=dict(
@@ -866,10 +862,11 @@ def main():
         "depth": args.depth,
         "time": UTCDateTime(args.time),
     }
+    download_cache = bp_data.archive_cache(args.id or str(ev["time"]))
     if args.mag is not None:
         mag, mag_source = args.mag, "given"
     else:
-        mag, mag_source = lookup_magnitude(ev)
+        mag, mag_source = lookup_magnitude(ev, download_cache)
         if mag is None:
             print("WARNING: %s" % mag_source)
             mag, mag_source = 7.5, "not known; M 7.5 assumed for scaling"
@@ -1031,8 +1028,13 @@ def main():
         raise FileNotFoundError(
             "Prepared event is missing its federated channel inventory"
         )
+    # Finish local TauP work before using the network stall allowance for routing.
+    travel_start = time.monotonic()
+    tab_dist, tab_time = bp_stack.tt_table(ev["depth"], par["ttmodel"], cache_dir)
+    stage_time["travel-time tables"] = time.monotonic() - travel_start
+    t1 = time.time()
     sta, messages = bp_data.find_stations(
-        ev, par["dmin"], par["dmax"], clients, chans, cache_dir
+        ev, par["dmin"], par["dmax"], clients, chans, cache_dir, cache=download_cache
     )
     for text in messages:
         print("  WARNING: %s" % text)
@@ -1065,12 +1067,9 @@ def main():
         raise SystemExit("STOP: too few stations found.")
 
     # Predicted P travel time to every station (also used for the download windows).
-    t1 = time.time()
-    tab_dist, tab_time = bp_stack.tt_table(ev["depth"], par["ttmodel"], cache_dir)
     sta["tt_p"] = np.interp(sta["dist"], tab_dist, tab_time)
     phase_dist = np.arange(par["dmin"], par["dmax"] + 2.5, 2.5)
     phase_delay = {}
-    stage_time["travel-time tables"] = time.time() - t1
 
     # ==================================================================
     # All routed channels are considered before waveform quality checks.
@@ -1087,7 +1086,9 @@ def main():
             cache_dir,
             (tab_dist, tab_time),
             par["t_end"],
+            download_cache,
         )
+        download_cache.write_receipts(cache_dir)
     if clients:
         sta, _ = bp_data.find_stations(
             ev, par["dmin"], par["dmax"], clients, chans, cache_dir, available_only=True

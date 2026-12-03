@@ -1,10 +1,22 @@
-"""Serial, cached FDSN input for the EarthScope reference run.
+"""Federated, cached input with shared request limits across concurrent earthquakes.
 
 The imaging program sees ordinary ObsPy streams and instrument responses.
 Store successful HTTP replies verbatim. A repeat can run offline against the
 same bytes. Federated discovery replies give channel epochs and provider routes.
 """
 
+from collections import defaultdict
+from threading import Lock
+from download_queue import (
+    DownloadRun,
+    DownloadStopped,
+    center_name,
+    utc,
+    CONNECT_TIMEOUT,
+    READ_TIMEOUT,
+    REQUEST_DEADLINE,
+    ROUTE_READ_TIMEOUT,
+)
 import fcntl
 import hashlib
 import json
@@ -12,15 +24,18 @@ import os
 import tempfile
 import time
 from contextlib import contextmanager
-from io import BytesIO
+from io import BytesIO, StringIO
+import csv
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 import requests
+import numpy as np
 from obspy import Stream, UTCDateTime, read, read_inventory
 
 FED = "https://service.earthscope.org/irisws/fedcatalog/1/query"
 EIDA = "https://www.orfeus-eu.org/eidaws/routing/1/query"
+EARTHSCOPE_WAVEFORM = "https://service.earthscope.org/fdsnws/dataselect/1/query"
 CONTROL = "IU MAJO 00 BHZ 2025-06-01T00:00:00 2025-06-01T00:01:00"
 
 
@@ -45,26 +60,156 @@ def exclusive(path):
         yield
 
 
-def exchange(url, params=None, payload=None):
-    """Pace each physical request, including each redirect. No implicit retries."""
+def retry_seconds(header):
+    """Honor either Retry-After spelling. A new event waits at least 330 s on a 429."""
+    from email.utils import parsedate_to_datetime
+
+    try:
+        return max(330.0, float(header))
+    except (ValueError, TypeError):
+        try:
+            return max(330.0, parsedate_to_datetime(header).timestamp() - time.time())
+        except (ValueError, TypeError, OverflowError):
+            return 330.0
+
+
+async def transfer(url, params, payload, kind, run, count):
+    """Bound DNS/connection, idle reads (including the first byte), and total time."""
+    import asyncio
+    import aiohttp
+    from requests.structures import CaseInsensitiveDict
+
+    center = center_name(url)
+    routing = kind == "routes"
+    read_limit = ROUTE_READ_TIMEOUT if routing else READ_TIMEOUT
+    duration = CONNECT_TIMEOUT + read_limit if routing else REQUEST_DEADLINE
+    timeout = aiohttp.ClientTimeout(
+        connect=CONNECT_TIMEOUT,
+        sock_connect=CONNECT_TIMEOUT,
+        sock_read=read_limit,
+        total=duration,
+        ceil_threshold=float("inf"),
+    )
+
+    queued = time.monotonic()
+    record = dict(
+        center=center, service=kind, channels=count, status="no headers", bytes=0
+    )
+
+    tracing = aiohttp.TraceConfig()
+    began = None
+
+    async def on_start(session, context, params):
+        nonlocal began
+        async with run.queue.pace(run, center, kind, "dispatch"):
+            began = time.monotonic()
+            record.update(started_utc=utc(time.time()), wait_s=round(began - queued, 3))
+            run.admitted(center, kind)
+
+    async def on_headers(session, context, params):
+        if "headers_utc" in record:
+            raise DownloadStopped(f"{center}: suppressed an automatic HTTP retry")
+        async with run.queue.pace(run, center, kind, "headers"):
+            record["headers_utc"] = utc(time.time())
+
+    tracing.on_request_start.append(on_start)
+    tracing.on_request_headers_sent.append(on_headers)
+
+    async def read_reply():
+        async with aiohttp.ClientSession(
+            timeout=timeout, trust_env=True, trace_configs=[tracing]
+        ) as session:
+            headers = {"Content-Type": "text/plain"} if payload is not None else {}
+            async with session.request(
+                "POST" if payload is not None else "GET",
+                url,
+                params=params,
+                data=payload,
+                headers=headers,
+                allow_redirects=False,
+            ) as incoming:
+                reply = requests.Response()
+                record["status"] = reply.status_code = incoming.status
+                reply.url = str(incoming.url)
+                reply.headers = CaseInsensitiveDict(incoming.headers)
+                reply.reason = incoming.reason
+                if incoming.status == 429:
+                    run.queue.block(
+                        center,
+                        "HTTP 429",
+                        retry_seconds(incoming.headers.get("Retry-After")),
+                        run.campaign,
+                    )
+                    raise DownloadStopped(f"{center}: HTTP 429")
+                if 300 <= incoming.status < 400:
+                    reply._content = b""
+                    return reply
+                buf = BytesIO()
+                async for chunk in incoming.content.iter_any():
+                    record["bytes"] += len(chunk)
+                    if 200 <= incoming.status < 300 and kind not in (
+                        "control",
+                        "availability",
+                    ):
+                        run.received(len(chunk))
+                    buf.write(chunk)
+                reply._content = buf.getvalue()
+                return reply
+
+    with run.queue.slot(run, center, kind, count):
+        request = asyncio.create_task(read_reply())
+        try:
+            while not request.done():
+                await asyncio.wait({request}, timeout=0.25)
+                if not request.done():
+                    run.check(center, active=True)
+                    # A 429 in a different event stops in-flight requests as well.
+                    run.queue.check_block(center, run, kind)
+            reply = request.result()
+            record["outcome"] = "received"
+            return reply
+        except Exception as exc:
+            record["outcome"] = str(exc) or type(exc).__name__
+            raise
+        finally:
+            if not request.done():
+                request.cancel()
+            await asyncio.gather(request, return_exceptions=True)
+            if began is not None:
+                record.update(
+                    finished_utc=utc(time.time()),
+                    elapsed_s=round(time.monotonic() - began, 3),
+                )
+                run.finished_request(record)
+
+
+def exchange(url, params=None, payload=None, *, run, kind, count=0):
+    """Every redirect acquires another shared slot. Never retry inside the HTTP library."""
+    import asyncio
+    import aiohttp
+
     for _ in range(6):
-        time.sleep(0.05)
-        response = requests.request(
-            "GET" if payload is None else "POST",
-            url,
-            params=params,
-            data=payload,
-            timeout=(7, 35),
-            allow_redirects=False,
-            headers={"Content-Type": "text/plain"} if payload is not None else {},
-        )
+        center = center_name(url)
+        try:
+            response = asyncio.run(transfer(url, params, payload, kind, run, count))
+        except DownloadStopped:
+            raise
+        except (aiohttp.ClientError, TimeoutError, OSError) as exc:
+            run.error(center)
+            raise requests.RequestException(
+                f"{center}: {type(exc).__name__} {exc}"
+            ) from exc
         if not response.is_redirect:
+            if response.status_code >= 400 and not empty(response, kind):
+                run.error(center)
+                response.raise_for_status()
             return response
         url = urljoin(response.url, response.headers["Location"])
         params = None
         if response.status_code == 303:
             payload = None
-    raise RuntimeError("Redirect limit exceeded")
+    run.error(center)
+    raise requests.RequestException("Redirect limit exceeded")
 
 
 def empty(response, kind):
@@ -72,8 +217,10 @@ def empty(response, kind):
         return True
     if response.status_code not in (200, 404):
         return False
-    body = response.content.strip()
-    if not body or body[:500].lower().startswith((b"no data", b"error 404: no data")):
+    body = response.content
+    if not body or body[:500].strip().lower().startswith(
+        (b"no data", b"error 404: no data")
+    ):
         return True
     if response.status_code == 200 and kind == "station":
         from xml.etree import ElementTree
@@ -81,22 +228,16 @@ def empty(response, kind):
         return ElementTree.fromstring(body).find(".//{*}Channel") is None
     if response.status_code == 200 and kind == "routes":
         return all(
-            not line.strip() or line.lstrip().startswith(("#", "http")) or "=" in line.split()[0]
+            not line.strip()
+            or line.lstrip().startswith(("#", "http"))
+            or "=" in line.split()[0]
             for line in response.text.splitlines()
         )
     return False
 
 
-class ConfirmedCooldown(RuntimeError):
-    """A one-minute waveform known to exist was empty at this provider."""
-
-    def __init__(self, provider, deadline):
-        self.deadline = deadline
-        super().__init__(f"Confirmed empty control at {provider}; retry after 330 s")
-
-
 class Cache:
-    def __init__(self, root, offline=False, snapshot=None):
+    def __init__(self, root, offline=False, snapshot=None, *, event=None, run=None):
         self.root = Path(root)
         self.root.mkdir(parents=True, exist_ok=True)
         self.offline = offline
@@ -104,140 +245,247 @@ class Cache:
         self.snapshot = snapshot
         self.missing = set()
         self.probes = []
-        self.suspended = set()
+        self.run = run if run is not None else DownloadRun(event or "public-archive")
+        self.preflight = None
+        self.preflight_lock = Lock()
+        self.routing_errors = []
+        self.unavailable = {}
+        self.probe_locks = defaultdict(Lock)
+        self.last_probe = {}
+
+    def probe(self, provider, control, *, preflight=False):
+        """Require full, contiguous coverage of the known minute from this actual center."""
+        when = time.monotonic()
+        with self.probe_locks[provider]:
+            # Concurrent empty results need one live control, not a burst of copies.
+            if self.last_probe.get(provider, 0) >= when and not preflight:
+                return
+            url, row = control
+            report = dict(
+                utc=utc(time.time()),
+                provider=provider,
+                control=row,
+                purpose="event preflight" if preflight else "unexpected empty reply",
+            )
+            self.probes.append(report)
+            try:
+                r = exchange(
+                    url,
+                    payload=(row + "\n").encode(),
+                    run=self.run,
+                    kind="control",
+                    count=1,
+                )
+                report["waveform_http"] = r.status_code
+                if empty(r, "waveform"):
+                    # Availability is supplementary. Only an empty, known waveform minute
+                    # establishes a cooldown. Never send a diagnostic after HTTP 429.
+                    self.run.queue.block(provider, "empty known waveform minute", 330)
+                    if provider == "earthscope":
+                        n, s, l, c, b, e = row.split()
+                        try:
+                            availability = exchange(
+                                "https://service.earthscope.org/fdsnws/availability/1/query",
+                                params=dict(
+                                    net=n,
+                                    sta=s,
+                                    loc=l,
+                                    cha=c,
+                                    starttime=b,
+                                    endtime=e,
+                                    format="text",
+                                ),
+                                run=self.run,
+                                kind="availability",
+                                count=1,
+                            )
+                            report["availability_http"] = availability.status_code
+                            report["availability_rows"] = sum(
+                                1
+                                for line in availability.text.splitlines()
+                                if line.strip() and not line.startswith("#")
+                            )
+                        except requests.RequestException as exc:
+                            report["availability_error"] = str(exc)
+                    raise DownloadStopped(f"{provider}: empty known waveform minute")
+                n, s, l, c, begin, end = row.split()
+                try:
+                    st = read(BytesIO(r.content), format="MSEED").select(
+                        network=n, station=s, location="" if l == "--" else l, channel=c
+                    )
+                except Exception as exc:
+                    raise ValueError("known waveform minute is unreadable") from exc
+                spans = sorted(
+                    (t.stats.starttime, t.stats.endtime, t.stats.delta)
+                    for t in st
+                    if t.stats.npts > 1
+                )
+                boundary = UTCDateTime(begin)
+                for a, b, dt in spans:
+                    if a > boundary + 1.01 * dt:
+                        break
+                    boundary = max(boundary, b)
+                if (
+                    not spans
+                    or not all(np.isfinite(t.data).all() for t in st)
+                    or boundary < UTCDateTime(end) - 1.01 * spans[-1][2]
+                ):
+                    raise ValueError("missing or discontinuous control channel")
+                self.last_probe[provider] = time.monotonic()
+                report["result"] = "verified"
+            except Exception as exc:
+                report["result"] = str(exc)
+                raise
+
+    def verify_earthscope(self):
+        """First live exchange for each earthquake. Never serve this minute from cache."""
+        with self.preflight_lock:
+            if self.preflight is None:
+                self.run.begin()
+                try:
+                    self.probe(
+                        "earthscope", (EARTHSCOPE_WAVEFORM, CONTROL), preflight=True
+                    )
+                    self.preflight = "verified"
+                except (requests.RequestException, ValueError, OSError) as exc:
+                    self.preflight = str(exc)
+                    self.unavailable["earthscope"] = "EarthScope preflight: " + str(exc)
+                    # A timeout is indeterminate. Pace the next unstarted events
+                    # without identifying it as an empty control or imposing 330 s.
+                    if not isinstance(
+                        exc, DownloadStopped
+                    ) and not self.run.queue.waiting_time("earthscope"):
+                        self.run.queue.block(
+                            "earthscope-preflight", "preflight inconclusive", 20
+                        )
+            if self.preflight != "verified":
+                raise DownloadStopped(self.unavailable["earthscope"])
+
+    def write_receipts(self, directory):
+        """List actual exchanges and diagnostic waveform minutes for this earthquake."""
+        tables = [
+            (
+                "download_checks.tsv",
+                "utc purpose provider control waveform_http result availability_http availability_rows availability_error",
+                self.probes,
+            ),
+            (
+                "download_requests.tsv",
+                "started_utc headers_utc finished_utc center service channels status bytes wait_s elapsed_s outcome",
+                sorted(self.run.history, key=lambda row: row["started_utc"]),
+            ),
+        ]
+        for name, fields, rows in tables:
+            buf = StringIO()
+            writer = csv.DictWriter(
+                buf,
+                fieldnames=fields.split(),
+                delimiter="\t",
+                restval="-",
+                lineterminator="\n",
+            )
+            writer.writeheader()
+            writer.writerows(rows)
+            atomic(Path(directory) / name, buf.getvalue().encode())
 
     def fetch(self, url, *, params=None, body=None, kind, optional=False):
-        """Allow one retry after a confirmed waveform outage, releasing the shared request lock while idle."""
         signature = json.dumps([url, params, body], sort_keys=True).encode()
         key = hashlib.sha256(signature).hexdigest()
-        provider = urlsplit(url).hostname
-        try:
-            if provider in self.suspended and not self.offline:
-                raise requests.RequestException(f"Provider suspended for this run: {provider}")
-            for attempt in (1, 2):
-                try:
-                    return self._fetch_once(key, url, params, body, kind, optional)
-                except ConfirmedCooldown as exc:
-                    if attempt == 2:
-                        self.suspended.add(provider)
-                        raise requests.RequestException(str(exc)) from exc
-                    time.sleep(max(0, exc.deadline - time.time()))
-        except Exception as exc:
-            # Some upstream waveform batch failures are recoverable. Preserve
-            # their outcomes so a fixed-input replay can repeat that decision.
-            self.inputs.setdefault(key, dict(url=url, kind=kind, error=str(exc)))
-            raise
-
-    def _fetch_once(self, key, url, params, body, kind, optional):
-        payload = None if body is None else body.encode()
         path = self.root / (key + ".bin")
-        provider = urlsplit(url).hostname
-        with exclusive(self.root / "request.lock"):
-            prior = self.snapshot.get(key) if self.snapshot is not None else None
+        provider = center_name(url)
+        prior = self.snapshot.get(key) if self.snapshot is not None else None
+        try:
             if self.snapshot is not None and prior is None:
                 self.missing.add(key)
-                raise FileNotFoundError("Input absent from the selected replay manifest: " + key)
+                raise FileNotFoundError(
+                    "Input absent from the selected replay manifest: " + key
+                )
             if prior and "error" in prior:
-                self.inputs[key] = prior
                 raise requests.RequestException(prior["error"])
             if prior and prior["bytes"] == 0:
                 self.inputs[key] = prior
                 return b""
+            if not path.exists() and self.offline:
+                self.missing.add(key)
+                raise FileNotFoundError(f"Missing cached {kind} from {provider}: {key}")
             if path.exists():
                 data = path.read_bytes()
             else:
-                if self.offline:
-                    self.missing.add(key)
-                    raise FileNotFoundError(f"Missing cached {kind} from {provider}: {key}")
-                control_file = self.root / ("control-" + provider + ".json")
-                cooldown = self.root / ("cooldown-" + provider)
-                if cooldown.exists() and (deadline := float(cooldown.read_text())) > time.time():
-                    raise ConfirmedCooldown(provider, deadline)
+                self.verify_earthscope()
+                if provider in self.unavailable:
+                    raise DownloadStopped(self.unavailable[provider])
+                # Only identical uncached requests serialize. The lock file is permanent;
+                # unlinking a held file could admit a second writer to the same key.
+                with self.key_lock(key):
+                    if path.exists():
+                        data = path.read_bytes()
+                    else:
+                        data = self.download(
+                            url, params, body, kind, optional, provider
+                        )
+                        if data:
+                            atomic(path, data)
+            digest = hashlib.sha256(data).hexdigest()
+            if prior and prior["sha256"] != digest:
+                self.missing.add(key)
+                raise ValueError(
+                    "Cached response differs from its recorded checksum: " + key
+                )
+            self.inputs[key] = dict(url=url, kind=kind, sha256=digest, bytes=len(data))
+            return data
+        except Exception as exc:
+            self.inputs.setdefault(key, dict(url=url, kind=kind, error=str(exc)))
+            raise
+
+    @contextmanager
+    def key_lock(self, key):
+        folder = self.root / "request-keys"
+        folder.mkdir(exist_ok=True)
+        with (folder / key).open("a") as handle:
+            while True:
+                self.run.check()
                 try:
-                    response = exchange(url, params, payload)
-                except requests.RequestException as exc:
-                    self.inputs[key] = dict(url=url, kind=kind, error=str(exc))
-                    raise
-                missing = empty(response, kind)
-                if (missing and not optional) or response.status_code == 429:
-                    control = (
-                        json.loads(control_file.read_text()) if control_file.exists() else None
+                    fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    break
+                except BlockingIOError:
+                    time.sleep(0.1)
+            yield
+
+    def download(self, url, params, body, kind, optional, provider):
+        payload = None if body is None else body.encode()
+        count = sum(len(line.split()) == 6 for line in body.splitlines()) if body else 0
+        if kind in ("waveform", "station") and count > 200:
+            raise ValueError("More than 200 channel/time rows in bulk POST")
+        r = exchange(url, params, payload, run=self.run, kind=kind, count=count)
+        actual = center_name(r.url)
+        control_file = self.root / ("control-" + urlsplit(r.url).hostname + ".json")
+        try:
+            missing = empty(r, kind)
+        except (ValueError, SyntaxError) as exc:
+            self.run.error(actual)
+            raise ValueError(f"{actual}: malformed {kind} response") from exc
+        if missing:
+            if not optional:
+                control = (
+                    (EARTHSCOPE_WAVEFORM, CONTROL)
+                    if actual == "earthscope"
+                    else (
+                        json.loads(control_file.read_text())
+                        if control_file.exists()
+                        else None
                     )
-                    if provider == "service.earthscope.org":
-                        control = [
-                            "https://service.earthscope.org/fdsnws/dataselect/1/query",
-                            CONTROL,
-                        ]
-                    if control:
-                        probe = exchange(control[0], payload=(control[1] + "\n").encode())
-                        report = {
-                            "provider": provider,
-                            "waveform_http": probe.status_code,
-                            "control": control[1],
-                        }
-                        self.probes.append(report)
-                        if empty(probe, "waveform"):
-                            # Availability is an independent diagnostic. Only the
-                            # known-data waveform probe above authorizes cooldown.
-                            deadline = time.time() + 330
-                            atomic(cooldown, str(deadline).encode())
-                            if provider == "service.earthscope.org":
-                                n, s, l, c, start, end = control[1].split()
-                                try:
-                                    available = exchange(
-                                        "https://service.earthscope.org/fdsnws/availability/1/query",
-                                        params=dict(
-                                            net=n,
-                                            sta=s,
-                                            loc=l,
-                                            cha=c,
-                                            starttime=start,
-                                            endtime=end,
-                                            format="text",
-                                        ),
-                                    )
-                                    report.update(
-                                        availability_http=available.status_code,
-                                        availability_rows=sum(
-                                            1
-                                            for line in available.text.splitlines()
-                                            if line.strip() and not line.startswith("#")
-                                        ),
-                                    )
-                                except requests.RequestException as exc:
-                                    report["availability_error"] = str(exc)
-                            raise ConfirmedCooldown(provider, deadline)
-                        probe.raise_for_status()
-                        traces = read(BytesIO(probe.content), format="MSEED", headonly=True)
-                        n, s, l, c, start, end = control[1].split()
-                        selected = traces.select(
-                            network=n, station=s, location="" if l == "--" else l, channel=c
-                        )
-                        if not any(
-                            t.stats.starttime <= UTCDateTime(start) + 1
-                            and t.stats.endtime >= UTCDateTime(end) - 1
-                            for t in selected
-                        ):
-                            raise RuntimeError(f"Indeterminate control waveform at {provider}")
-                    if response.status_code == 429:
-                        self.suspended.add(provider)
-                        raise requests.RequestException(
-                            f"Rate-limited by {provider}; data acquisition stopped"
-                        )
-                if not missing:
-                    try:
-                        response.raise_for_status()
-                    except requests.HTTPError as exc:
-                        self.inputs[key] = dict(url=url, kind=kind, error=str(exc))
-                        raise
-                data = b"" if missing else response.content
-                if data and kind == "station":
-                    read_inventory(BytesIO(data), format="STATIONXML")
-                if data and kind == "waveform":
-                    headers = read(BytesIO(data), format="MSEED", headonly=True)
+                )
+                if control:
+                    self.probe(actual, control)
+            return b""
+        data = r.content
+        try:
+            if kind == "station":
+                read_inventory(BytesIO(data), format="STATIONXML")
+            if kind == "waveform":
+                headers = read(BytesIO(data), format="MSEED", headonly=True)
+                if not control_file.exists():
                     for tr in headers:
-                        if control_file.exists():
-                            break
                         if tr.stats.endtime - tr.stats.starttime >= 62:
                             start = tr.stats.starttime + 1
                             row = " ".join(
@@ -250,17 +498,12 @@ class Cache:
                                     str(start + 60),
                                 ]
                             )
-                            atomic(control_file, json.dumps([url, row]).encode())
+                            atomic(control_file, json.dumps([r.url, row]).encode())
                             break
-                # An empty data response can be transient. Keep it out of the reusable cache.
-                if data:
-                    atomic(path, data)
-            digest = hashlib.sha256(data).hexdigest()
-            if prior and prior["sha256"] != digest:
-                self.missing.add(key)
-                raise ValueError("Cached response differs from its recorded checksum: " + key)
-            self.inputs[key] = dict(url=url, kind=kind, sha256=digest, bytes=len(data))
-            return data
+        except Exception:
+            self.run.error(actual)
+            raise
+        return data
 
 
 def channel_key(row):
@@ -279,7 +522,9 @@ def read_fixed_inputs(path):
 
     result = {}
     with path.open() as source:
-        rows = csv.DictReader((line for line in source if not line.startswith("#")), delimiter="\t")
+        rows = csv.DictReader(
+            (line for line in source if not line.startswith("#")), delimiter="\t"
+        )
         for row in rows:
             key = row["field"].split(".")
             if len(key) == 3 and key[0] == "inputs":
@@ -314,7 +559,70 @@ class Federation:
             includeoverlaps="false",
             includerestricted="false",
         )
-        catalog = self.cache.fetch(FED, params=params, kind="routes").decode()
+        try:
+            catalog = self.cache.fetch(FED, params=params, kind="routes").decode()
+            routes = self.cache.fetch(
+                FED, params={**params, "format": "request"}, kind="routes"
+            ).decode()
+        except requests.RequestException as exc:
+            self.failures.append(f"EarthScope routing: {exc}")
+            catalog, routes = "", ""
+        self.european_routes(start, end, net)
+        # EarthScope's text response supplies coordinates. Its request response
+        # supplies the provider service URLs for the same selection.
+        dc = None
+        for line in routes.splitlines():
+            if line.startswith("DATACENTER="):
+                dc = line.split("=", 1)[1].split(",")[0]
+            elif dc and line.startswith("DATASELECTSERVICE="):
+                self.providers[dc] = (
+                    line.split("=", 1)[1]
+                    .strip()
+                    .replace("http://", "https://")
+                    .rstrip("/")
+                )
+        if not catalog and self.eida_routes:
+            from concurrent.futures import ThreadPoolExecutor
+
+            # EIDA provides network routes. Ask each advertised data center for
+            # the channel coordinates in the same direct-P annulus and epoch.
+            def coordinates(host):
+                key = center_name(host)
+                try:
+                    reply = self.cache.fetch(
+                        host + "/fdsnws/station/1/query",
+                        kind="station-channels",
+                        params={
+                            k: v
+                            for k, v in params.items()
+                            if k not in ("includeoverlaps",)
+                        },
+                        optional=True,
+                    ).decode()
+                    rows = [
+                        line
+                        for line in reply.splitlines()
+                        if "|" in line
+                        and not line.startswith("#")
+                        and len(line.split("|")) >= 6
+                    ]
+                    return key, host, rows
+                except requests.RequestException as exc:
+                    self.failures.append(f"{key} station coordinates: {exc}")
+                    return key, host, []
+
+            hosts = sorted({host for host, _ in self.eida_routes})
+            with ThreadPoolExecutor(max_workers=6) as pool:
+                for key, host, rows in pool.map(coordinates, hosts):
+                    if rows:
+                        self.providers[key] = host + "/fdsnws/dataselect/1"
+                        catalog += "\n".join(["#DATACENTER=" + key, *rows]) + "\n"
+        self.cache.routing_errors.extend(self.failures)
+        if not catalog.strip() and self.failures:
+            raise requests.RequestException("; ".join(self.failures))
+        return catalog
+
+    def european_routes(self, start, end, net="*"):
         try:
             eida = self.cache.fetch(
                 EIDA,
@@ -338,20 +646,6 @@ class Federation:
                 endpoint = line.replace("http://", "https://").split("/fdsnws/")[0]
             elif endpoint and len(line.split()) == 6:
                 self.eida_routes.append((endpoint, tuple(line.split()[:4])))
-        # EarthScope's text response supplies coordinates. Its request response
-        # supplies the provider service URLs for the same selection.
-        routes = self.cache.fetch(
-            FED, params={**params, "format": "request"}, kind="routes"
-        ).decode()
-        dc = None
-        for line in routes.splitlines():
-            if line.startswith("DATACENTER="):
-                dc = line.split("=", 1)[1].split(",")[0]
-            elif dc and line.startswith("DATASELECTSERVICE="):
-                self.providers[dc] = (
-                    line.split("=", 1)[1].strip().replace("http://", "https://").rstrip("/")
-                )
-        return catalog
 
     def service(self, start, end, net, sta, loc, chan, dc, **unused):
         if dc in self.providers:
@@ -362,7 +656,9 @@ class Federation:
         for host, pattern in self.eida_routes:
             if all(fnmatchcase(v, p) for v, p in zip(key, pattern)):
                 return host + "/fdsnws/dataselect/1"
-        self.failures.append(f"{dc}: no waveform service routed for {net}.{sta}.{loc}.{chan}")
+        self.failures.append(
+            f"{dc}: no waveform service routed for {net}.{sta}.{loc}.{chan}"
+        )
         return None
 
     def client(self, address):
@@ -384,7 +680,8 @@ class BulkProvider:
         endpoints = [self.base]
         for host, pattern in self.federation.eida_routes:
             if host not in endpoints and any(
-                all(fnmatchcase(v, p) for v, p in zip(key, pattern)) for key in remaining
+                all(fnmatchcase(v, p) for v, p in zip(key, pattern))
+                for key in remaining
             ):
                 endpoints.append(host)
         for host in endpoints:
@@ -396,7 +693,8 @@ class BulkProvider:
                     r
                     for key, r in remaining.items()
                     if any(
-                        all(fnmatchcase(v, p) for v, p in zip(key, pattern)) for pattern in patterns
+                        all(fnmatchcase(v, p) for v, p in zip(key, pattern))
+                        for pattern in patterns
                     )
                 ]
             for i in range(0, len(offered), 200):
@@ -431,7 +729,9 @@ class BulkProvider:
                         if key not in {channel_key(r) for r in batch}:
                             continue
                         try:
-                            tr.stats.response = inventory.get_response(tr.id, tr.stats.starttime)
+                            tr.stats.response = inventory.get_response(
+                                tr.id, tr.stats.starttime
+                            )
                         except Exception as exc:
                             self.federation.failures.append(f"{tr.id} response: {exc}")
                             continue
@@ -448,9 +748,12 @@ class BulkProvider:
                     self.federation.failures.append(f"{host}: {exc}")
         if remaining:
             self.federation.failures.append(
-                "No waveform and response for " + ", ".join(".".join(k) for k in remaining)
+                "No waveform and response for "
+                + ", ".join(".".join(k) for k in remaining)
             )
         return streams
 
     def get_stations(self, network, station, location, channel, **unused):
-        return self.federation.inventories[".".join([network, station, location, channel])]
+        return self.federation.inventories[
+            ".".join([network, station, location, channel])
+        ]

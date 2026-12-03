@@ -3,7 +3,7 @@
 
 import argparse
 import csv
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 import subprocess
 import sys
@@ -46,59 +46,100 @@ def prepare(job):
     directory.mkdir(exist_ok=True, parents=True)
     finished = directory / "acquisition.tsv"
     previous = directory / "acquisition-attempt.tsv"
-    if stage == "prepare" and finished.exists() and attempt == 1:
-        fields = dict(
-            line.split("\t", 1) for line in finished.read_text().splitlines()[1:]
-        )
+    # Hold one event lock through publication. A waiting duplicate checks the
+    # finished receipt before starting its own clock or contacting any center.
+    with exclusive(directory / "acquisition.lock"):
+        if stage == "prepare" and finished.is_file():
+            return True
         if (
-            fields.get("search_version") == "3"
-            and fields.get("coverage") == "search complete"
+            stage == "prepare"
+            and previous.is_file()
+            and (directory / "selected_channels.tsv").is_file()
         ):
-            return True
-    try:
-        channels = ("HHZ", "BHZ")
-        sta, _ = bp_data.find_stations(ev, 30, 90, True, channels, directory)
-        print(ev["id"], len(sta["net"]), "stations identified", flush=True)
-        if stage == "inventory":
-            return True
-        par = bp_params.event_parameters(ev)
-        distance, tt = bp_stack.tt_table(ev["depth"], cache_dir=directory)
-        # Failed providers get a second opportunity after all other events have
-        # had their first attempt. A pending provider is reported separately.
-        with exclusive(directory / "acquisition.lock"):
-            totals, rounds = bp_data.acquire_observations(
-                ev, 30, 90, channels, directory, (distance, tt), par["t_end"]
+            prior = dict(
+                line.split("\t", 1) for line in previous.read_text().splitlines()[1:]
             )
-        print(ev["id"], totals, flush=True)
-        fields = {
-            "utc": datetime.now(timezone.utc).isoformat(),
-            "search_version": 3,
-            "attempt": attempt,
-            "waveforms_on_disk": len(list((directory / "waveforms").glob("*.mseed"))),
-            "rounds": rounds,
-            "coverage": "provider failures outstanding"
-            if totals["unresolved_stations"]
-            else "search complete",
-            **totals,
-        }
-        status(previous, **fields)
-        if not totals["unresolved_stations"] or attempt == 2:
-            status(finished, **fields)
-        return not totals["unresolved_stations"] or attempt == 2
-    except Exception as err:
-        traceback.print_exc()
-        fields = dict(
-            utc=datetime.now(timezone.utc).isoformat(),
-            search_version=3,
-            attempt=attempt,
-            coverage="acquisition failed",
-            reason=str(err).split("\n")[0][:240],
+            if (
+                prior.get("search_version") == "3"
+                and int(prior.get("usable_stations") or 0) > 0
+            ):
+                status(
+                    finished,
+                    **prior,
+                    release="completed previous search; outstanding providers recorded",
+                )
+                return True
+        from download_queue import RequestQueue, DownloadRun
+        from federated import Cache
+
+        queue = RequestQueue()
+        # A catalog event waiting for a known IP block has not begun its acquisition.
+        # Existing ready station sets above are released even while EarthScope is closed.
+        campaign = os.environ.get("RUPTURE_DOWNLOAD_RUN")
+        if queue.retired(campaign, "earthscope"):
+            print(
+                ev["id"],
+                "pending: EarthScope returned 429 in this catalog run",
+                flush=True,
+            )
+            return False
+        while remaining := max(
+            queue.waiting_time("earthscope"), queue.waiting_time("earthscope-preflight")
+        ):
+            time.sleep(min(remaining, 5.0))
+        cache = Cache(
+            ROOT.parent / "data/restart/fdsn",
+            event=ev["id"],
+            run=DownloadRun(ev["id"], queue),
         )
+        try:
+            channels = ("HHZ", "BHZ")
+            # Compute direct P before the network clock starts. A previously
+            # unseen focal depth can take longer than the entire stall allowance.
+            if stage == "prepare":
+                par = bp_params.event_parameters(ev)
+                distance, tt = bp_stack.tt_table(ev["depth"], cache_dir=directory)
+            sta, _ = bp_data.find_stations(
+                ev, 30, 90, True, channels, directory, cache=cache
+            )
+            print(ev["id"], len(sta["net"]), "stations identified", flush=True)
+            if stage == "inventory":
+                cache.write_receipts(directory)
+                return True
+            totals, rounds = bp_data.acquire_observations(
+                ev, 30, 90, channels, directory, (distance, tt), par["t_end"], cache
+            )
+            fields = dict(
+                search_version=4,
+                attempt=attempt,
+                waveforms_on_disk=len(list((directory / "waveforms").glob("*.mseed"))),
+                rounds=rounds,
+                coverage="provider failures outstanding"
+                if totals["unresolved_stations"] or cache.routing_errors
+                else "search complete",
+                **totals,
+            )
+            if cache.routing_errors:
+                fields["routing_notes"] = " | ".join(
+                    dict.fromkeys(cache.routing_errors)
+                )
+            print(ev["id"], totals, flush=True)
+        except Exception as err:
+            traceback.print_exc()
+            fields = dict(
+                search_version=4,
+                attempt=attempt,
+                coverage="acquisition failed",
+                reason=str(err).splitlines()[0][:240],
+                earthscope_preflight=cache.preflight or "no live request",
+                **cache.run.receipt(),
+            )
+        cache.write_receipts(directory)
+        fields["utc"] = datetime.now(timezone.utc).isoformat()
         status(previous, **fields)
-        if attempt == 2:
+        if stage == "prepare":
             status(finished, **fields)
-        print("Acquisition incomplete", ev["id"], flush=True)
-        return False
+        return fields["coverage"] != "acquisition failed"
 
 
 def status(path, **values):
@@ -129,17 +170,32 @@ def image(job):
         if mode != "snapshot" and not (src / "acquisition.tsv").exists():
             status(report, event=case, state="awaiting acquisition")
             return False
-        if (
-            mode != "snapshot"
-            and "coverage\tacquisition failed" in (src / "acquisition.tsv").read_text()
-        ):
-            status(
-                report,
-                event=case,
-                state="acquisition failed",
-                reason="Federated inventory or waveform search failed after two attempts",
-            )
-            return False
+        coverage = {}
+        if mode != "snapshot":
+            with (src / "acquisition.tsv").open() as handle:
+                coverage = {
+                    r["field"]: r["value"]
+                    for r in csv.DictReader(handle, delimiter="\t")
+                }
+            if coverage.get("coverage") == "acquisition failed":
+                status(
+                    report,
+                    event=case,
+                    state="acquisition failed",
+                    reason=coverage.get("reason", "See the event acquisition receipt."),
+                )
+                return False
+            if (
+                coverage.get("usable_stations") == "0"
+                and coverage.get("coverage") == "provider failures outstanding"
+            ):
+                status(
+                    report,
+                    event=case,
+                    state="provider-limited acquisition",
+                    reason="No usable records in hand when the bounded search ended. See acquisition.tsv.",
+                )
+                return True
         if mode == "snapshot":
             if not (src / "federated_channels.tsv").exists():
                 return False
@@ -250,6 +306,11 @@ def image(job):
                     )
                 )
                 state = "no usable array" if inadequate else "failed"
+                if (
+                    inadequate
+                    and coverage.get("coverage") == "provider failures outstanding"
+                ):
+                    state = "provider-limited acquisition"
                 description = next(
                     (v.strip() for v in reversed(content.splitlines()) if v.strip()),
                     "worker exited",
@@ -274,12 +335,18 @@ def image(job):
                     shutil.rmtree(prior)
             settings = {}
             if state == "imaged":
-                products = json.loads((results / case / "render-state.json").read_text())
+                products = json.loads(
+                    (results / case / "render-state.json").read_text()
+                )
                 params = products["par"]
-                settings = {"waveform_sample_hz": params["sample_rate"],
-                            "trace_delay_method": params.get("sampling", "interpolated")}
+                settings = {
+                    "waveform_sample_hz": params["sample_rate"],
+                    "trace_delay_method": params.get("sampling", "interpolated"),
+                }
                 if "station_min_spacing_km" in params:
-                    settings["station_min_spacing_km"] = params["station_min_spacing_km"]
+                    settings["station_min_spacing_km"] = params[
+                        "station_min_spacing_km"
+                    ]
                 if "beam_period_fraction" in params:
                     settings["beam_period_fraction"] = params["beam_period_fraction"]
                     settings["regional_beam_interval_s"] = params["dt_beam"]
@@ -297,7 +364,7 @@ def image(job):
                 utc=datetime.now(timezone.utc).isoformat(),
             )
             print(case, state, round(time.time() - start, 1), "s", flush=True)
-        return state in ("imaged", "no usable array")
+        return state in ("imaged", "no usable array", "provider-limited acquisition")
 
 
 def main():
@@ -318,9 +385,25 @@ def main():
         action="store_true",
         help="start event imaging when its federated acquisition finishes",
     )
-    p.add_argument("--guard-events", action="store_true",
-                   help="on the shared reporting host, reserve CPU and RAM for each ready event")
+    p.add_argument(
+        "--guard-events",
+        action="store_true",
+        help="on the shared reporting host, reserve CPU and RAM for each ready event",
+    )
+    p.add_argument(
+        "--adaptive-cpus",
+        action="store_true",
+        help="give a ready BP event up to four CPUs when few earthquakes await imaging",
+    )
     args = p.parse_args()
+    if args.stage in ("inventory", "prepare"):
+        from uuid import uuid4
+
+        os.environ.setdefault("RUPTURE_DOWNLOAD_RUN", uuid4().hex)
+    if args.adaptive_cpus and args.cpus_per_event > 4:
+        p.error("Choose one to four CPUs per event with --adaptive-cpus")
+    if args.adaptive_cpus and not args.guard_events:
+        p.error("--adaptive-cpus requires --guard-events")
     if args.guard_events and args.stage != "backprojection":
         p.error("--guard-events applies to local backprojection")
     if min(args.workers, args.cpus_per_event) < 1 or (
@@ -360,10 +443,21 @@ def main():
         sys.path.insert(0, str(ROOT))
         from resource_monitoring.catalog_queue import run_ready_events
 
-        success = run_ready_events(rows, CACHE, args.workers, args.cpus_per_event, args.wait)
+        success = run_ready_events(
+            rows,
+            CACHE,
+            args.workers,
+            args.cpus_per_event,
+            args.wait,
+            adaptive=args.adaptive_cpus,
+        )
         raise SystemExit(0 if success else 1)
-    if (args.stage == "backprojection" and len(rows) == 1 and not args.wait
-            and (CACHE / rows[0]["event_name"] / "acquisition.tsv").exists()):
+    if (
+        args.stage == "backprojection"
+        and len(rows) == 1
+        and not args.wait
+        and (CACHE / rows[0]["event_name"] / "acquisition.tsv").exists()
+    ):
         raise SystemExit(0 if image((rows[0], args.cpus_per_event, args.stage)) else 1)
     if args.stage in ("backprojection", "snapshot"):
         ok = []
@@ -398,15 +492,37 @@ def main():
                         ok.append(False)
                         break
                     time.sleep(15)
+    elif args.workers == 1 or len(rows) == 1:
+        ok = [prepare((row, args.stage, 1)) for row in rows]
     else:
-        with ProcessPoolExecutor(max_workers=args.workers) as pool:
-            ok = list(pool.map(prepare, [(r, args.stage, 1) for r in rows]))
-            if args.stage == "prepare":
-                retry = [(i, row) for i, row in enumerate(rows) if not ok[i]]
-                for (i, _), complete in zip(
-                    retry, pool.map(prepare, [(row, args.stage, 2) for _, row in retry])
-                ):
-                    ok[i] = complete
+        # A fresh process for each earthquake releases ObsPy memory and picks up
+        # code updates without interrupting the other events' acquisition budgets.
+        if args.stage == "prepare":
+            rows = [
+                row
+                for row in rows
+                if not (CACHE / row["event_name"] / "acquisition.tsv").is_file()
+            ]
+
+        def acquire_one(row):
+            return (
+                subprocess.run(
+                    [
+                        sys.executable,
+                        __file__,
+                        "--stage",
+                        args.stage,
+                        "--set",
+                        "all",
+                        "--event",
+                        row["event_name"],
+                    ]
+                ).returncode
+                == 0
+            )
+
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            ok = list(pool.map(acquire_one, rows))
     raise SystemExit(0 if all(ok) else 1)
 
 

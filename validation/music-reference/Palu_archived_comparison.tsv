@@ -1,0 +1,3 @@
+method	aligned_window_start_s	stations	latitude_deg	longitude_deg	archive_stations	archive_latitude_deg	archive_longitude_deg	separation_km
+MUSIC	20	26	-2.57615	120.74553	50	-0.82207	119.72983	224.2
+conventional	20	26	-2.52219	120.70956	50	-0.82207	119.72983	217.1

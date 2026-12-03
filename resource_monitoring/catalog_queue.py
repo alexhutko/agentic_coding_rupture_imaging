@@ -16,7 +16,7 @@ def ram_gb(row, cpus):
     return per_array * min(cpus, 2 if magnitude >= 8.5 else 4)
 
 
-def run_ready_events(rows, cache, workers, cpus, wait_for_data):
+def run_ready_events(rows, cache, workers, cpus, wait_for_data, adaptive=False):
     """Fill available slots with ready events, releasing the reservation when each exits.
 
     The estimate here avoids starting guards for work that cannot yet fit. The
@@ -49,10 +49,18 @@ def run_ready_events(rows, cache, workers, cpus, wait_for_data):
             booked = active_reservations()
             available_cpus -= sum(j["cpus"] for j in booked)
             ram -= sum(j["reserved_memory"] for j in booked)
-            for row in ready:
+            for index, row in enumerate(ready):
                 if len(running) >= workers or available_cpus < cpus:
                     break
-                gb = ram_gb(row, cpus)
+                # Give independent earthquakes first claim. When only a few are
+                # ready, use spare CPUs on arrays and grid points within each one.
+                slots = cpus
+                if adaptive:
+                    share = int(available_cpus) // (len(ready) - index)
+                    slots = max(cpus, min(4, share))
+                    while slots > cpus and ram_gb(row, slots) * 1e9 > ram:
+                        slots -= 1
+                gb = ram_gb(row, slots)
                 if gb * 1e9 > ram:
                     continue
                 name = row["event_name"]
@@ -61,7 +69,7 @@ def run_ready_events(rows, cache, workers, cpus, wait_for_data):
                         sys.executable,
                         str(REPO / "resource_monitoring/resources.py"),
                         "--cpus",
-                        str(cpus),
+                        str(slots),
                         "--ram-gb",
                         str(gb),
                         "--",
@@ -74,14 +82,14 @@ def run_ready_events(rows, cache, workers, cpus, wait_for_data):
                         "--event",
                         name,
                         "--cpus-per-event",
-                        str(cpus),
+                        str(slots),
                     ]
                 )
                 running[child] = row
                 pending.remove(row)
-                available_cpus -= cpus
+                available_cpus -= slots
                 ram -= gb * 1e9
-                print("Requested", name, cpus, "CPU,", gb, "GB", flush=True)
+                print("Requested", name, slots, "CPU,", gb, "GB", flush=True)
         if not wait_for_data and not running and pending and not ready:
             return False
         if pending or running:

@@ -1,0 +1,4 @@
+M7.5 Palu, Australia. Each symbol represents a ten-second window for the same 50
+stations and the archived P alignment. The black line follows the published 0.5–2 Hz
+conventional maxima. Open circles and crosses use the archived 0.5–1 Hz alignment
+records. Separations compare maxima at identical window starts.

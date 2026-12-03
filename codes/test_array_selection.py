@@ -90,6 +90,38 @@ class ArrayTests(unittest.TestCase):
             self.assertEqual(len(lines), 4)
             self.assertEqual(len(calls), expected)
 
+    def test_legacy_cached_records_still_need_a_coverage_check(self):
+        with TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            (d / "waveforms").mkdir()
+            (d / "waveforms/index.txt").write_text(
+                "X.A..BHZ 2010-01-01 2010-01-02 ok https://first\n"
+                "X.B..BHZ 2010-01-01 2010-01-02 ok https://second continuous-P\n"
+                "X.B..BHZ 2010-01-01 2010-01-02 nodata https://third\n"
+            )
+            _, origin, checked = bp_data.read_index(d)
+            self.assertNotIn("X.A..BHZ", checked)
+            self.assertIn("X.B..BHZ", checked)
+            self.assertEqual(origin["X.B..BHZ"], "https://second")
+
+    def test_only_missing_channels_enter_the_smaller_retry(self):
+        rows = [("XX", f"S{i}", "", "HHZ", 0, 1) for i in range(6)]
+        calls = []
+
+        def fetch(host, batch, folder, cache):
+            calls.append([r[1] for r in batch])
+            return [
+                f"{n}.{sta}..{cha} 0 1 {'ok' if sta in ('S0', 'S4') else 'nodata'} {host}"
+                for n, sta, loc, cha, _, _ in batch
+            ], []
+
+        with patch.object(bp_data, "fetch_once", fetch):
+            out, _ = bp_data.fetch_chunk("https://center", rows, ".", object())
+        self.assertEqual(
+            calls, [["S0", "S1", "S2", "S3", "S4", "S5"], ["S1", "S2", "S3"], ["S5"]]
+        )
+        self.assertEqual(len(out), 6)
+
     def test_direct_p_shadow_cannot_generate_a_peak(self):
         import bp_stack
 

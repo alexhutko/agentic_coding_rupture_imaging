@@ -54,6 +54,31 @@ class CatalogQueueTests(unittest.TestCase):
             self.assertEqual(seen.count("case0"), 2)
             self.assertEqual(sum(c.poll.called for c in children), 21)
 
+    def test_spare_cpus_go_to_ready_events_only_within_ram(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            rows = [{"event_name": s, "mag": "7.8"} for s in ["one", "two"]]
+            for row in rows:
+                d = root / row["event_name"]
+                d.mkdir()
+                (d / "acquisition.tsv").touch()
+            with (
+                patch.object(queue, "reading"),
+                patch.object(queue.time, "sleep"),
+                patch.object(queue, "headroom", return_value=(12, 36e9)),
+                patch.object(queue, "caps"),
+                patch.object(queue, "active_reservations", return_value=[]),
+                patch.object(queue.subprocess, "Popen") as launch,
+            ):
+                launch.side_effect = lambda *args: Mock(poll=Mock(return_value=0))
+                self.assertTrue(
+                    queue.run_ready_events(rows, root, 50, 1, False, adaptive=True)
+                )
+            commands = [call.args[0] for call in launch.call_args_list]
+            self.assertEqual(
+                [cmd[cmd.index("--cpus-per-event") + 1] for cmd in commands], ["4", "2"]
+            )
+
     def test_event_without_acquisition_is_left_for_the_collector(self):
         with (
             TemporaryDirectory() as folder,

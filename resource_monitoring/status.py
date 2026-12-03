@@ -5,7 +5,7 @@ are published at :00, :10, :20, :30, :40 and :50. Only the four fixed reports an
 be included in an automatic commit. Repository content changes are reviewed separately.
 """
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 import csv
 from datetime import datetime, timezone
 import hashlib
@@ -325,10 +325,7 @@ def refresh():
     rest = {r["event_name"] for r in catalog} - dev
     acquired = list((root / "data/backprojection").glob("*/acquisition.tsv"))
     searched = list((root / "data/backprojection").glob("*/federated_channels.tsv"))
-    counts = {
-        s: sum(v == s for v in records.values())
-        for s in ("imaging", "no usable array", "failed")
-    }
+    counts = Counter(records.values())
     snapshots = {}
     for path in (root / "results/qualification/progress").glob("*.tsv"):
         with path.open() as stream:
@@ -339,8 +336,8 @@ def refresh():
     phase = info.get("phase", "Backprojection development")
     constraint = info["hold_reason"]
     if any(n in rest for n in records):
-        phase = "Backprojection catalog execution"
-        constraint = "Ready events share available CPU and RAM. Other events await federated input."
+        phase = info.get("catalog_phase", "Backprojection catalog execution")
+        constraint = info.get("hold_reason", "Ready events share CPU and RAM. Other events await federated inputs.")
     elif current_sampling:
         phase = "Backprojection reference comparisons at 50 Hz"
     elif done(dev):
@@ -364,7 +361,7 @@ def refresh():
         f"0.26 of shortest period {len(dev & scaled_beams)}/{development} reference events | {len(rest & scaled_beams)}/{production} catalog-only",
         f"Development subsets    {sum(v == 'imaged' for v in snapshots.values())} frozen event images | {sum(v == 'imaging' for v in snapshots.values())} imaging | separate from final event-wide searches",
         f"Acquisition            {len(searched)} federated inventories | {len(acquired)} event requests finished",
-        f"Other event outcomes   {counts['imaging']} imaging | {counts['no usable array']} insufficient data | {counts['failed']} execution errors",
+        f"Other event outcomes   {counts['imaging']} imaging | {counts['no usable array']} insufficient data | {counts['provider-limited acquisition'] + counts['acquisition failed']} provider-limited or failed acquisition | {counts['failed']} execution errors",
         "Current constraint     " + constraint,
         "Questions for operator  "
         + info["operator_questions"]
@@ -465,6 +462,9 @@ if __name__ == "__main__":
             ):
                 sys.exit()
             schedule()
+            if (STATE/"downloads/queue.sqlite3").is_file():
+                from codes.download_queue import RequestQueue
+                RequestQueue()  # Refresh the local display and drop dead workers, including while idle.
             record = STATE / "reference-report.json"
             prior = json.loads(record.read_text()) if record.exists() else {}
             digest = hashlib.sha256(LIMITS.read_bytes()).hexdigest()

@@ -120,7 +120,7 @@ def station_coordinates(roster, cache):
 def acquire(row):
     dest = ROOT.parent / "data/earthscope" / row["event_name"]
     dest.mkdir(parents=True, exist_ok=True)
-    cache = Cache(ROOT.parent / "data/earthscope/http")
+    cache = Cache(ROOT.parent / "data/earthscope/http",event=row["event_name"])
     when = datetime.fromisoformat(row["utc"]).replace(tzinfo=None)
     base = BASE + str(when.year) + "/"
     year = directory(base, cache)

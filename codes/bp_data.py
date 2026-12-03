@@ -7,6 +7,10 @@ stations after the SNR and aligned P-wave correlation checks.
 """
 
 from pathlib import Path
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from collections import deque
+from threading import Event
+from download_queue import DownloadStopped, center_name
 import csv
 from fnmatch import fnmatchcase
 from io import BytesIO
@@ -45,13 +49,21 @@ def location_rank(loc):
     return 3
 
 
-def archive_cache():
+def archive_cache(event):
     """All workers share pacing, known-data probes and successful HTTP replies."""
-    return Cache(Path(__file__).resolve().parents[2] / "data/restart/fdsn")
+    return Cache(Path(__file__).resolve().parents[2] / "data/restart/fdsn", event=event)
 
 
 def find_stations(
-    ev, dmin, dmax, clients, chans, cache_dir, available_only=False, all_routes=False
+    ev,
+    dmin,
+    dmax,
+    clients,
+    chans,
+    cache_dir,
+    available_only=False,
+    all_routes=False,
+    cache=None,
 ):
     """Read the federated inventory for the whole direct-P annulus at origin time.
 
@@ -67,7 +79,7 @@ def find_stations(
     directory.mkdir(parents=True, exist_ok=True)
     table = directory / "federated_channels.tsv"
     if clients and not table.exists():
-        federation = Federation(archive_cache())
+        federation = Federation(cache or archive_cache(ev.get("id", "earthquake")))
         catalog = federation.catalog(
             ev["time"], ev["time"] + 60, ev["lat"], ev["lon"], 30, 90
         )
@@ -120,6 +132,7 @@ def find_stations(
                         ("HHZ", "BHZ").index(row["cha"]),
                         location_rank(row["loc"]),
                         row["loc"],
+                        center_name(row["provider"]) != "earthscope",
                         row["provider"],
                     )
                     if all_routes:
@@ -252,13 +265,14 @@ def fixed_arrays(sta, available, ev, names, az_halfwidth, min_n):
     return arrays
 
 
-def alternative_routes(ev, directory):
+def alternative_routes(ev, directory, cache=None):
     """Keep additional EIDA dataselect routes for the identified channel epochs."""
     table = directory / "alternative_routes.tsv"
     if table.exists():
         return
-    federation = Federation(archive_cache())
-    federation.catalog(ev["time"], ev["time"] + 60, ev["lat"], ev["lon"], 30, 90)
+    federation = Federation(cache or archive_cache(ev.get("id", "earthquake")))
+    federation.european_routes(ev["time"], ev["time"] + 60)
+    federation.cache.routing_errors.extend(federation.failures)
     by_network = {}
     for address, pattern in federation.eida_routes:
         by_network.setdefault(
@@ -279,19 +293,35 @@ def alternative_routes(ev, directory):
                     lines.append(
                         "\t".join(row[k] if k != "provider" else address for k in names)
                     )
-    atomic(table, ("\n".join(dict.fromkeys(lines)) + "\n").encode())
+    if not federation.failures:
+        atomic(table, ("\n".join(dict.fromkeys(lines)) + "\n").encode())
 
 
 def read_index(cache_dir):
-    """Past requests keyed by channel and data center, including the requested dates."""
-    index = {}
+    """Read attempted routes and the source of each cached record.
+
+    Older ledgers include seeded MiniSEED whose endpoints were recorded
+    without checking for interior gaps. Only a marked successful download
+    can stand in for a new inspection of continuous P coverage.
+    """
+    from obspy import UTCDateTime
+
+    index, sources, checked = {}, {}, {}
     path = Path(cache_dir) / "waveforms/index.txt"
     if path.exists():
         for line in path.read_text().splitlines():
-            c = line.split()
-            if len(c) >= 5:
-                index[c[0], c[4]] = (c[1], c[2], c[3])
-    return index
+            fields = line.split()
+            if len(fields) < 5:
+                continue
+            sid, begin, end, result, route = fields[:5]
+            index[sid, route] = (begin, end, result)
+            if result == "ok":
+                sources[sid] = route
+                if fields[5:] == ["continuous-P"]:
+                    checked[sid] = (UTCDateTime(begin), UTCDateTime(end))
+                else:
+                    checked.pop(sid, None)
+    return index, sources, checked
 
 
 def covered(stream, start, end):
@@ -330,7 +360,7 @@ def cached_p(directory, sid, start, end):
         return False
 
 
-def fetch_chunk(client_name, bulk, cache_dir, cache=None):
+def fetch_once(client_name, bulk, cache_dir, cache):
     """
     One bulk request for up to CHUNK stations: waveforms, then responses.
     bulk is a list of (net, sta, loc, cha, start, end).
@@ -338,7 +368,7 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
     """
     from obspy import read, read_inventory, Stream
 
-    cache = cache or archive_cache()
+    cache = cache or archive_cache(Path(cache_dir).name)
     stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     index_lines, log_lines, status = [], [], {}
     try:
@@ -425,21 +455,6 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
             atomic(Path(cache_dir) / "waveforms" / (sid + ".mseed"), wave.getvalue())
             status[sid] = ("ok", "%d bytes" % len(wave.getbuffer()))
     except Exception as err:
-        http = getattr(getattr(err, "response", None), "status_code", None)
-        damaged_bulk = (
-            type(err).__module__.startswith("obspy.io.mseed")
-            or "MiniSEED integrity" in str(err)
-            or "readMSEEDBuffer" in str(err)
-        )
-        if len(bulk) > 1 and (http == 413 or damaged_bulk):
-            middle = len(bulk) // 2
-            left, first_log = fetch_chunk(client_name, bulk[:middle], cache_dir, cache)
-            right, second_log = fetch_chunk(
-                client_name, bulk[middle:], cache_dir, cache
-            )
-            return left + right, first_log + second_log
-        # Timeout, refused connection, server error: nothing is recorded in
-        # the index, so these stations are asked for again in the next run.
         text = "ERROR " + str(err).strip().split("\n")[0]
         for net, code, loc, cha, t1, t2 in bulk:
             sid = "%s.%s.%s.%s" % (net, code, loc, cha)
@@ -462,12 +477,91 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
             )
         )
         index_lines.append(
-            "%s %s %s %s %s\n" % (sid, t1, t2, status[sid][0], client_name)
+            f"{sid} {t1} {t2} {status[sid][0]} {client_name}"
+            + (" continuous-P" if status[sid][0] == "ok" else "")
+            + "\n"
         )
     return index_lines, log_lines
 
 
-def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end):
+def fetch_chunk(client_name, bulk, cache_dir, cache=None):
+    """Try each channel twice at most. Only missing rows enter the smaller second POST."""
+    cache = cache or archive_cache(Path(cache_dir).name)
+    index, log = fetch_once(client_name, bulk, cache_dir, cache)
+    missing = [i for i, line in enumerate(index) if line.split()[3] != "ok"]
+    if not missing or any("429" in line and "ERROR" in line for line in log):
+        return index, log
+    # A normal empty reply becomes final after its second request. A stopped
+    # provider stays outstanding, so the receipt distinguishes it from no data.
+    if hasattr(cache, "run"):
+        try:
+            cache.run.check(center_name(client_name))
+            cache.run.queue.check_block(center_name(client_name), cache.run)
+            if center_name(client_name) in cache.unavailable:
+                return index, log
+        except DownloadStopped:
+            return index, log
+    size = max(1, len(bulk) // 2)
+    for j in range(0, len(missing), size):
+        which = missing[j : j + size]
+        retry, details = fetch_once(
+            client_name, [bulk[k] for k in which], cache_dir, cache
+        )
+        log.extend(details)
+        for k, line in zip(which, retry, strict=True):
+            index[k] = line
+    return index, log
+
+
+def download_batches(groups, directory, cache):
+    """Dispatch provider batches in round-robin order; at most three workers per center.
+
+    The on-disk queue enforces actual admissions across every event. Balancing
+    the local thread pool lets another center run while a busy one is waiting.
+    """
+    hosts = sorted(groups, key=lambda h: (center_name(h) != "earthscope", h))
+    batches = {
+        h: deque(groups[h][i : i + CHUNK] for i in range(0, len(groups[h]), CHUNK))
+        for h in hosts
+    }
+    running = {}
+    capacity = {h: 0 for h in hosts}
+    with ThreadPoolExecutor(max_workers=6) as pool:
+
+        def submit(h):
+            batch = batches[h].popleft()
+            fut = pool.submit(
+                fetch_chunk, h, [r for _, _, r in batch], directory, cache
+            )
+            running[fut] = (h, batch)
+            capacity[h] += 1
+            return fut
+
+        if hosts and center_name(hosts[0]) == "earthscope" and hasattr(cache, "run"):
+            cache.run._first_earthscope = Event()
+            first = submit(hosts[0])
+            while not first.done() and not cache.run._first_earthscope.wait(0.1):
+                try:
+                    cache.run.check("earthscope")
+                except DownloadStopped:
+                    break
+            cache.run._first_earthscope = None
+        while running or any(batches.values()):
+            for _ in range(3):
+                for h in hosts:
+                    if len(running) < 6 and capacity[h] < 3 and batches[h]:
+                        submit(h)
+            if not running:
+                break
+            done, _ = wait(running, return_when=FIRST_COMPLETED)
+            for fut in done:
+                h, batch = running.pop(fut)
+                capacity[h] -= 1
+                results, log = fut.result()
+                yield h, batch, results, log
+
+
+def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cache=None):
     """Obtain one usable vertical P record per station, preferring HHZ.
 
     Try the advertised routes for a channel before moving to another location
@@ -480,8 +574,11 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end):
     directory = Path(directory)
     for sub in ("waveforms", "stations"):
         (directory / sub).mkdir(exist_ok=True, parents=True)
-    alternative_routes(ev, directory)
-    sta, _ = find_stations(ev, dmin, dmax, True, channels, directory, all_routes=True)
+    cache = cache or archive_cache(ev.get("id", directory.name))
+    alternative_routes(ev, directory, cache)
+    sta, _ = find_stations(
+        ev, dmin, dmax, True, channels, directory, all_routes=True, cache=cache
+    )
     pred = np.interp(sta["dist"], *table)
     options, usable, selected = {}, {}, {}
     for i in range(len(pred)):
@@ -492,14 +589,26 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end):
                 ("HHZ", "BHZ").index(sta["cha"][i]),
                 location_rank(sta["loc"][i]),
                 sta["loc"][i],
+                center_name(sta["client"][i]) != "earthscope",
                 sta["client"][i],
             )
         )
-    past = read_index(directory)
+    # A datacenter redirect or alias is one route for the two-attempt allowance.
+    for site, choices in options.items():
+        unique = {}
+        for i in choices:
+            unique.setdefault((station_id(sta, i), center_name(sta["client"][i])), i)
+        options[site] = list(unique.values())
+    past, sources, verified_windows = read_index(directory)
     counts = dict(
-        wanted=len(options), in_cache=0, requested=0, received=0, nodata=0, errors=0
+        wanted=len(options),
+        in_cache=0,
+        requested=0,
+        received=0,
+        nodata=0,
+        errors=0,
+        deferred=0,
     )
-    cache = archive_cache()
     rounds = 0
     errors = set()
     # At each pass try the next choice at every station still missing data.
@@ -513,7 +622,18 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end):
             arrival = ev["time"] + float(pred[i])
             t1, t2 = arrival - T_BEFORE_P, arrival + t_end + T_AFTER_END
             if sid not in usable:
-                usable[sid] = cached_p(
+                # A successful FDSN index entry records coverage and response already
+                # checked before the two files were committed. Older unindexed
+                # inputs still need their MiniSEED epochs inspected.
+                known = verified_windows.get(sid)
+                retained = (known and known[0] <= t1 and known[1] >= t2) and all(
+                    p.is_file() and p.stat().st_size
+                    for p in (
+                        directory / "waveforms" / (sid + ".mseed"),
+                        directory / "stations" / (sid + ".xml"),
+                    )
+                )
+                usable[sid] = retained or cached_p(
                     directory,
                     sid,
                     arrival - T_GAP_BEFORE,
@@ -547,32 +667,37 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end):
             )
         if groups:
             rounds += 1
-        for host, rows in groups.items():
-            for j in range(0, len(rows), CHUNK):
-                batch = rows[j : j + CHUNK]
-                results, log = fetch_chunk(
-                    host, [line for _, _, line in batch], directory, cache
-                )
-                with exclusive(directory / "index.lock"):
-                    with (directory / "waveforms/index.txt").open("a") as out:
-                        out.writelines(results)
-                    with (directory / "request_log.txt").open("a") as out:
-                        out.writelines(log)
-                for (station, i, _), line in zip(batch, results, strict=True):
-                    sid, t1, t2, outcome, route = line.split()
-                    past[sid, route] = (t1, t2, outcome)
-                    counts["requested"] += 1
-                    counts[
-                        {"ok": "received", "nodata": "nodata", "error": "errors"}[
-                            outcome
-                        ]
-                    ] += 1
-                    if outcome == "ok":
-                        usable[sid] = True
-                        selected[station] = i
-                    elif outcome == "error":
-                        errors.add(station)
-    lines = ["net\tsta\tloc\tcha\tlat\tlon\tprovider"]
+        if hasattr(cache, "run"):
+            for host in list(groups):
+                try:
+                    cache.run.check(center_name(host))
+                    if cache.preflight not in (None, "verified"):
+                        raise DownloadStopped(cache.preflight)
+                    cache.run.queue.check_block(center_name(host), cache.run)
+                except DownloadStopped:
+                    deferred = groups.pop(host)
+                    counts["deferred"] += len(deferred)
+                    errors.update(site for site, _, _ in deferred)
+        for host, batch, results, log in download_batches(groups, directory, cache):
+            with exclusive(directory / "index.lock"):
+                with (directory / "waveforms/index.txt").open("a") as out:
+                    out.writelines(results)
+                with (directory / "request_log.txt").open("a") as out:
+                    out.writelines(log)
+            for (station, i, _), line in zip(batch, results, strict=True):
+                sid, t1, t2, outcome, route = line.split()[:5]
+                past[sid, route] = (t1, t2, outcome)
+                counts["requested"] += 1
+                counts[
+                    {"ok": "received", "nodata": "nodata", "error": "errors"}[outcome]
+                ] += 1
+                if outcome == "ok":
+                    usable[sid] = True
+                    sources[sid] = route
+                    selected[station] = i
+                elif outcome == "error":
+                    errors.add(station)
+    lines = ["net\tsta\tloc\tcha\tlat\tlon\tprovider\twaveform_source"]
     for station, i in sorted(selected.items()):
         lines.append(
             "\t".join(
@@ -586,6 +711,7 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end):
                         sta["lat"][i],
                         sta["lon"][i],
                         sta["client"][i],
+                        sources.get(station_id(sta, i), "unrecorded local cache"),
                     ),
                 )
             )
@@ -593,6 +719,9 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end):
     atomic(directory / "selected_channels.tsv", ("\n".join(lines) + "\n").encode())
     counts["unresolved_stations"] = len(errors - selected.keys())
     counts["usable_stations"] = len(selected)
+    if cache is not None:
+        counts.update(cache.run.receipt())
+        counts["earthscope_preflight"] = cache.preflight or "all inputs local"
     return counts, rounds
 
 
@@ -731,8 +860,19 @@ def snr_ratio(x, t0, dt):
     return float(np.abs(x[s1:s2]).max() / noise)
 
 
-def preprocess(sta, idx, ev, cache_dir, t_end, fmin, fmax, snr_min, first_band=None,
-               *, correct_response=True):
+def preprocess(
+    sta,
+    idx,
+    ev,
+    cache_dir,
+    t_end,
+    fmin,
+    fmax,
+    snr_min,
+    first_band=None,
+    *,
+    correct_response=True,
+):
     """
     Read the cached waveforms of the stations idx and turn them into
     filtered traces on a common time axis.
@@ -900,16 +1040,18 @@ def spaced_stations(lat, lon, station, keep, stack_cc, snr, spacing_km):
     """
     from scipy.spatial import cKDTree
 
-    if not np.isfinite(spacing_km) or not 0 <= spacing_km <= np.pi * 6371.:
+    if not np.isfinite(spacing_km) or not 0 <= spacing_km <= np.pi * 6371.0:
         raise ValueError("Station spacing must be a finite great-circle distance in km")
     accepted = np.flatnonzero(keep)
     if spacing_km == 0 or len(accepted) < 2:
         return keep.copy()
     phi = np.radians(bp_stack.geocentric_lat(lat[accepted]))
     lam = np.radians(lon[accepted])
-    xyz = np.column_stack((np.cos(phi) * np.cos(lam), np.cos(phi) * np.sin(lam), np.sin(phi)))
+    xyz = np.column_stack(
+        (np.cos(phi) * np.cos(lam), np.cos(phi) * np.sin(lam), np.sin(phi))
+    )
     tree = cKDTree(xyz)
-    chord = 2 * np.sin(spacing_km / (2 * 6371.))
+    chord = 2 * np.sin(spacing_km / (2 * 6371.0))
     order = np.lexsort((station[accepted], -snr[accepted], -stack_cc[accepted]))
     retained = np.zeros_like(keep)
     covered = np.zeros(len(accepted), dtype=bool)

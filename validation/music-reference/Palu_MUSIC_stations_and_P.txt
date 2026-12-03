@@ -1,0 +1,3 @@
+M7.5 Palu, Indonesia  ·  Australia. Triangles mark all 26 accepted stations. Circles lie
+30°, 60° and 90° from the epicenter. P seismograms are shifted by their station
+corrections and normalized by peak amplitude in the displayed window.
