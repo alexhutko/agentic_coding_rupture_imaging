@@ -5,14 +5,14 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 18:30:00 UTC
-AI dollars, estimated  $326.34 cumulative | cap $1000
-AI time, estimated     max/standard 9.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              122.0003 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 18:40:00 UTC
+AI dollars, estimated  $328.69 cumulative | cap $1000
+AI time, estimated     max/standard 9.23 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              122.0030 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.97 GB | cap 500 GB
-AI estimate through    2026-12-03 18:29:55 UTC | unpriced or missing 0
+Project disk           231.01 GB | cap 500 GB
+AI estimate through    2026-12-03 18:36:32 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -58,14 +58,14 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 18:30:00 UTC
-AI dollars, estimated  $326.34 cumulative | cap $1000
-AI time, estimated     max/standard 9.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              122.0003 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 18:40:00 UTC
+AI dollars, estimated  $328.69 cumulative | cap $1000
+AI time, estimated     max/standard 9.23 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              122.0030 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.97 GB | cap 500 GB
-AI estimate through    2026-12-03 18:29:55 UTC | unpriced or missing 0
+Project disk           231.01 GB | cap 500 GB
+AI estimate through    2026-12-03 18:36:32 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -133,14 +133,14 @@ audit found zero production NPZ files.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 18:30:00 UTC
-AI dollars, estimated  $326.34 cumulative | cap $1000
-AI time, estimated     max/standard 9.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              122.0003 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 18:40:00 UTC
+AI dollars, estimated  $328.69 cumulative | cap $1000
+AI time, estimated     max/standard 9.23 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              122.0030 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.97 GB | cap 500 GB
-AI estimate through    2026-12-03 18:29:55 UTC | unpriced or missing 0
+Project disk           231.01 GB | cap 500 GB
+AI estimate through    2026-12-03 18:36:32 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -319,14 +319,14 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 18:30:00 UTC
-AI dollars, estimated  $326.34 cumulative | cap $1000
-AI time, estimated     max/standard 9.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              122.0003 core-h | now 0.0 busy | peak 48.9 | cap 50
+RUPTURE IMAGING   2026-12-03 18:40:00 UTC
+AI dollars, estimated  $328.69 cumulative | cap $1000
+AI time, estimated     max/standard 9.23 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              122.0030 core-h | now 0.0 busy | peak 48.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.97 GB | cap 500 GB
-AI estimate through    2026-12-03 18:29:55 UTC | unpriced or missing 0
+Project disk           231.01 GB | cap 500 GB
+AI estimate through    2026-12-03 18:36:32 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -502,6 +502,13 @@ separate counts.
 The one- and four-CPU runs using the same cached travel times have identical observed
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
+
+The 395-station Tohoku stationary-pulse test separates reference windowing from the
+MUSIC estimator. On the array-azimuth transect, the absolute-window conventional
+maximum moved from −12 to +12 km while both reference-window methods remained at 0 km.
+Independent checks matched BP and MUSIC station rosters for four real arrays. The
+upstream SEBP calibration routine ran with the three Maduo example aftershocks. The
+project continues to use uncalibrated travel times.
 
 The original Meng, Bao and Feng MATLAB-language solver ran in GNU Octave 9.4.0. Each
 program filtered the same input, estimated its spectra and computed its own delays.
