@@ -16,7 +16,7 @@ N stations = 553. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Offshore_Cape_Mendocino_California_fig1_data_EU_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 40°). N stations = 553. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 553 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 40°). N stations = 553. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Offshore_Cape_Mendocino_California_fig2_summary_EU_az040.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 68. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Offshore_Cape_Mendocino_California_fig1_data_AK_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 325°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 68 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 325°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Offshore_Cape_Mendocino_California_fig2_summary_AK_az325.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 45. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Offshore_Cape_Mendocino_California_fig1_data_SA_az115.pdf)**
 
-Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 115°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 115°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Offshore_Cape_Mendocino_California_fig2_summary_SA_az115.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Offshore_Cape_Mendocino_California_fig1_data_PAC_az220.pdf)**
 
-Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 220°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 220°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Offshore_Cape_Mendocino_California_fig2_summary_PAC_az220.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 25. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Offshore_Cape_Mendocino_California_fig1_data_NA_az065.pdf)**
 
-Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 65°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 65°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Offshore_Cape_Mendocino_California_fig2_summary_NA_az065.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 23. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Offshore_Cape_Mendocino_California_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 0°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Offshore Cape Mendocino California. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Offshore_Cape_Mendocino_California_fig2_summary_EU_az000.pdf)**
 

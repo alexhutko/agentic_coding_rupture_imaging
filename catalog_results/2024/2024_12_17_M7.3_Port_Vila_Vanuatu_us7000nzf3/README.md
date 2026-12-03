@@ -16,7 +16,7 @@ N stations = 174. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_AK_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Port Vila Vanuatu. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 30°). N stations = 174. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Port Vila Vanuatu. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 174 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 30°). N stations = 174. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Port_Vila_Vanuatu_fig2_summary_AK_az030.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_AU_az240.pdf)**
 
-Figure 1. Vertical P seismograms for Port Vila Vanuatu. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 240°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Port Vila Vanuatu. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 240°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Port_Vila_Vanuatu_fig2_summary_AU_az240.pdf)**
 
