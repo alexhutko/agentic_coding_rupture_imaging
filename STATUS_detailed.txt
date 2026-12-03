@@ -1,18 +1,18 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 15:20:00 UTC
-AI dollars, estimated  $282.38 cumulative | cap $1000
-AI time, estimated     max/standard 7.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              116.5763 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 15:23:16 UTC
+AI dollars, estimated  $283.38 cumulative | cap $1000
+AI time, estimated     max/standard 7.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              116.5829 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         1 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           311.57 GB | cap 500 GB
-AI estimate through    2026-12-03 15:19:43 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           311.58 GB | cap 500 GB
+AI estimate through    2026-12-03 15:23:16 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection figures in publication. MUSIC first-P validation
-                       active on Palu.
+Phase                  Backprojection catalog and figure revisions complete. MUSIC in
+                       reference validation.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -25,37 +25,39 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Palu timing validation is active at max. The original 26-station maps
-                       are withdrawn pending the check.
-Questions for operator  None. The investigator authorized the window comparison. |
+Current constraint     Aperture sensitivity limits interpretation of Palu’s later 20–30 s
+                       window. Withholding three eastern stations moves its MUSIC maximum
+                       192 km.
+Questions for operator  None. The next validation uses the existing authorization. |
                        Current_sticking_points.md
-At verified max effort, assessing the two groups in the 26 Palu MUSIC seismograms with
-                       fixed-station MCCC windows. The catalog backprojection figure release
-                       is running.
-7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The other
-                       37 catalog rows give their acquisition or station-coverage outcome.
-Next milestone         Measure first-P timing by station, compare the MCCC windows with the
-                       published alignment and re-image the two fixed Australian-array
-                       windows. Verify the catalog figure release.
+Validated the Palu MUSIC first-P alignment and matched 20 archived source windows. The
+                       catalog backprojection figure revisions are verified.
+M7.5 Palu, same 26 stations: a 30 s first MCCC window reduces the P crest split from 4.35 s
+                       to 0.01 s. On 44 stations the median MUSIC separation from the
+                       archived conventional maximum is 10.0 km over 20 matched windows.
+Next milestone         Check MUSIC source positions against an independent array and its
+                       point-source response before interpreting rupture migration or
+                       scaling MUSIC to the catalog. See
+                       validation/music-reference/palu-mccc/README.md.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 15:20:00 UTC
-AI dollars, estimated  $282.38 cumulative | cap $1000
-AI time, estimated     max/standard 7.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              116.5763 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 15:23:16 UTC
+AI dollars, estimated  $283.38 cumulative | cap $1000
+AI time, estimated     max/standard 7.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              116.5829 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         1 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           311.57 GB | cap 500 GB
-AI estimate through    2026-12-03 15:19:43 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           311.58 GB | cap 500 GB
+AI estimate through    2026-12-03 15:23:16 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection figures in publication. MUSIC first-P validation
-                       active on Palu.
+Phase                  Backprojection catalog and figure revisions complete. MUSIC in
+                       reference validation.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -68,18 +70,20 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Palu timing validation is active at max. The original 26-station maps
-                       are withdrawn pending the check.
-Questions for operator  None. The investigator authorized the window comparison. |
+Current constraint     Aperture sensitivity limits interpretation of Palu’s later 20–30 s
+                       window. Withholding three eastern stations moves its MUSIC maximum
+                       192 km.
+Questions for operator  None. The next validation uses the existing authorization. |
                        Current_sticking_points.md
-At verified max effort, assessing the two groups in the 26 Palu MUSIC seismograms with
-                       fixed-station MCCC windows. The catalog backprojection figure release
-                       is running.
-7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The other
-                       37 catalog rows give their acquisition or station-coverage outcome.
-Next milestone         Measure first-P timing by station, compare the MCCC windows with the
-                       published alignment and re-image the two fixed Australian-array
-                       windows. Verify the catalog figure release.
+Validated the Palu MUSIC first-P alignment and matched 20 archived source windows. The
+                       catalog backprojection figure revisions are verified.
+M7.5 Palu, same 26 stations: a 30 s first MCCC window reduces the P crest split from 4.35 s
+                       to 0.01 s. On 44 stations the median MUSIC separation from the
+                       archived conventional maximum is 10.0 km over 20 matched windows.
+Next milestone         Check MUSIC source positions against an independent array and its
+                       point-source response before interpreting rupture migration or
+                       scaling MUSIC to the catalog. See
+                       validation/music-reference/palu-mccc/README.md.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -94,10 +98,9 @@ MP4 with its original caption. Separate station and network tables identify the
 contributing observations. The catalog index retains outcomes even if an event
 produced no image.
 
-The original two-window, 26-station Palu solution is withdrawn. The apparent second P
-group reported by the investigator requires first-break measurements before
-interpreting rupture migration. The authors’ independent archived alignment remains
-available for comparison.
+The window comparison kept the same 26 Palu stations. The short first MCCC window
+missed a shared early P crest at 14 of 15 more distant stations. A 30 s window
+recovers the crest across the array.
 
 After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
 shared service check. A verified minute reopens admission; the next earthquake still
@@ -115,9 +118,9 @@ acquisition.md.
 share the 50-CPU ceiling. With few events ready, each may take up to four CPUs. All
 401 earthquake travel-time tables are on disk.
 
-The independent MUSIC reduction used 26 Australian stations for Palu and 103 North
-American stations for Tohoku. A second experiment used the authors’ 50-station Palu
-alignment.
+The revised Australian and New Caledonian array retains 44 of 70 public Palu SAC
+inputs. Tohoku retains the same 103 North American stations and reproduces its two
+reference-window locations.
 
 At Wenchuan, repeating alignment and station selection on filtered counts shifted the
 two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
@@ -156,24 +159,25 @@ reservations.
 Reference results include Wenchuan, Palu and the seven-array Kaikōura run. Each array
 has a six-column peak file, with station lists where EarthScope published them.
 
-The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
-observed local maxima, with the same times for the point-source tests.
+Across all 364 imaged earthquakes, Figures 2–4 were redrawn and verified on 1,456
+arrays. Observed and point-source snapshots are selected independently. Radial fits
+use accepted locations strictly after 10 s.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 15:20:00 UTC
-AI dollars, estimated  $282.38 cumulative | cap $1000
-AI time, estimated     max/standard 7.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              116.5763 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 15:23:16 UTC
+AI dollars, estimated  $283.38 cumulative | cap $1000
+AI time, estimated     max/standard 7.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              116.5829 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         1 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           311.57 GB | cap 500 GB
-AI estimate through    2026-12-03 15:19:43 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           311.58 GB | cap 500 GB
+AI estimate through    2026-12-03 15:23:16 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection figures in publication. MUSIC first-P validation
-                       active on Palu.
+Phase                  Backprojection catalog and figure revisions complete. MUSIC in
+                       reference validation.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -186,18 +190,20 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Palu timing validation is active at max. The original 26-station maps
-                       are withdrawn pending the check.
-Questions for operator  None. The investigator authorized the window comparison. |
+Current constraint     Aperture sensitivity limits interpretation of Palu’s later 20–30 s
+                       window. Withholding three eastern stations moves its MUSIC maximum
+                       192 km.
+Questions for operator  None. The next validation uses the existing authorization. |
                        Current_sticking_points.md
-At verified max effort, assessing the two groups in the 26 Palu MUSIC seismograms with
-                       fixed-station MCCC windows. The catalog backprojection figure release
-                       is running.
-7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The other
-                       37 catalog rows give their acquisition or station-coverage outcome.
-Next milestone         Measure first-P timing by station, compare the MCCC windows with the
-                       published alignment and re-image the two fixed Australian-array
-                       windows. Verify the catalog figure release.
+Validated the Palu MUSIC first-P alignment and matched 20 archived source windows. The
+                       catalog backprojection figure revisions are verified.
+M7.5 Palu, same 26 stations: a 30 s first MCCC window reduces the P crest split from 4.35 s
+                       to 0.01 s. On 44 stations the median MUSIC separation from the
+                       archived conventional maximum is 10.0 km over 20 matched windows.
+Next milestone         Check MUSIC source positions against an independent array and its
+                       point-source response before interpreting rupture migration or
+                       scaling MUSIC to the catalog. See
+                       validation/music-reference/palu-mccc/README.md.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -212,10 +218,9 @@ MP4 with its original caption. Separate station and network tables identify the
 contributing observations. The catalog index retains outcomes even if an event
 produced no image.
 
-The original two-window, 26-station Palu solution is withdrawn. The apparent second P
-group reported by the investigator requires first-break measurements before
-interpreting rupture migration. The authors’ independent archived alignment remains
-available for comparison.
+The window comparison kept the same 26 Palu stations. The short first MCCC window
+missed a shared early P crest at 14 of 15 more distant stations. A 30 s window
+recovers the crest across the array.
 
 After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
 shared service check. A verified minute reopens admission; the next earthquake still
@@ -233,9 +238,9 @@ acquisition.md.
 share the 50-CPU ceiling. With few events ready, each may take up to four CPUs. All
 401 earthquake travel-time tables are on disk.
 
-The independent MUSIC reduction used 26 Australian stations for Palu and 103 North
-American stations for Tohoku. A second experiment used the authors’ 50-station Palu
-alignment.
+The revised Australian and New Caledonian array retains 44 of 70 public Palu SAC
+inputs. Tohoku retains the same 103 North American stations and reproduces its two
+reference-window locations.
 
 At Wenchuan, repeating alignment and station selection on filtered counts shifted the
 two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
@@ -274,8 +279,14 @@ reservations.
 Reference results include Wenchuan, Palu and the seven-array Kaikōura run. Each array
 has a six-column peak file, with station lists where EarthScope published them.
 
-The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
-observed local maxima, with the same times for the point-source tests.
+Across all 364 imaged earthquakes, Figures 2–4 were redrawn and verified on 1,456
+arrays. Observed and point-source snapshots are selected independently. Radial fits
+use accepted locations strictly after 10 s.
+
+The definitive publication check matched 4,368 revised source PDFs against the public
+copies and SHA-256 manifests, checked 5,661 observed and 1,755 synthetic snapshot
+choices, and confirmed 204 eligible radial fits. The catalog contains 7,981 figures
+and 1,456 movies for 364 earthquakes.
 
 The complete catalog archive contains 7,981 original vector figures and 1,456 original
 MP4s, as well as the event station maps, captions, channel rosters and event-epoch
@@ -293,11 +304,9 @@ inventory had 7,862 figures and 1,435 movies for 357 events. Seven interrupted
 acquisitions were recovered from locally cached waveform/response pairs and released
 to the existing imaging scheduler.
 
-Fifteen of the retained Palu channels belong to the Australian National Seismograph
-Network. Eleven match Australian Seismometers in Schools (S1) in the event-epoch
-federated inventory by station, location, BHZ and coordinates. Timing has yet to be
-measured for those groups. See validation/music-
-reference/Palu_station_identifiers.tsv.
+The 44 Palu stations comprise AU 23, S1 18, and one each from IU, II and ND. Both AU
+and S1 occur on each side of the original P timing split. The 19 S1 channels used
+across both station sets match event-date federated coordinates and identifiers.
 
 EarthScope responded HTTP 503 on multiple controls after 01:00 UTC. The queue holds
 new catalog starts after three consecutive inconclusive controls and permits only one
@@ -324,10 +333,10 @@ In commissioning, bounded searches acquired 206 previously missing stations for 
 289 for Banjar and 539 for Bamboo Flat. Some advertised stations still had unresolved
 provider errors or had to be deferred.
 
-For Palu the independently selected 0.25–1 Hz, 26-station MUSIC location at the 20 s
-window start lay 224 km from the archived 0.5–2 Hz conventional maximum. Using the
-archived 50-station alignment and 0.5–1 Hz records reduced the separation to 5.1 km at
-that start. Across 20 window starts the median was 14.6 km and maximum 32.0 km.
+Comparing aligned time axes by matching SAC timestamps and archive samples gives
+offsets of −4.314 s (26 stations) and −4.383 s (44 stations). For the authors’ 20–30 s
+window the corrected MUSIC peaks lie 8.58 and 5.82 km from their conventional maximum,
+respectively.
 
 Wenchuan counts retained 66 of 70 stations. On the fixed 70-station set, the 7 and 57
 s peaks moved 1.12 and 2.48 km and peak power fell about 29%. Maule retained 13
@@ -382,19 +391,19 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 15:20:00 UTC
-AI dollars, estimated  $282.38 cumulative | cap $1000
-AI time, estimated     max/standard 7.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              116.5763 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved | 50.0 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 15:23:16 UTC
+AI dollars, estimated  $283.38 cumulative | cap $1000
+AI time, estimated     max/standard 7.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              116.5829 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         1 reserved | 50.0 available to project incl. reservations
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           311.57 GB | cap 500 GB
-AI estimate through    2026-12-03 15:19:43 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           311.58 GB | cap 500 GB
+AI estimate through    2026-12-03 15:23:16 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Backprojection figures in publication. MUSIC first-P validation
-                       active on Palu.
+Phase                  Backprojection catalog and figure revisions complete. MUSIC in
+                       reference validation.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -407,18 +416,20 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Palu timing validation is active at max. The original 26-station maps
-                       are withdrawn pending the check.
-Questions for operator  None. The investigator authorized the window comparison. |
+Current constraint     Aperture sensitivity limits interpretation of Palu’s later 20–30 s
+                       window. Withholding three eastern stations moves its MUSIC maximum
+                       192 km.
+Questions for operator  None. The next validation uses the existing authorization. |
                        Current_sticking_points.md
-At verified max effort, assessing the two groups in the 26 Palu MUSIC seismograms with
-                       fixed-station MCCC windows. The catalog backprojection figure release
-                       is running.
-7,981 vector figures and 1,456 movies from 364 earthquakes are verified on GitHub. The other
-                       37 catalog rows give their acquisition or station-coverage outcome.
-Next milestone         Measure first-P timing by station, compare the MCCC windows with the
-                       published alignment and re-image the two fixed Australian-array
-                       windows. Verify the catalog figure release.
+Validated the Palu MUSIC first-P alignment and matched 20 archived source windows. The
+                       catalog backprojection figure revisions are verified.
+M7.5 Palu, same 26 stations: a 30 s first MCCC window reduces the P crest split from 4.35 s
+                       to 0.01 s. On 44 stations the median MUSIC separation from the
+                       archived conventional maximum is 10.0 km over 20 matched windows.
+Next milestone         Check MUSIC source positions against an independent array and its
+                       point-source response before interpreting rupture migration or
+                       scaling MUSIC to the catalog. See
+                       validation/music-reference/palu-mccc/README.md.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -433,10 +444,9 @@ MP4 with its original caption. Separate station and network tables identify the
 contributing observations. The catalog index retains outcomes even if an event
 produced no image.
 
-The original two-window, 26-station Palu solution is withdrawn. The apparent second P
-group reported by the investigator requires first-break measurements before
-interpreting rupture migration. The authors’ independent archived alignment remains
-available for comparison.
+The window comparison kept the same 26 Palu stations. The short first MCCC window
+missed a shared early P crest at 14 of 15 more distant stations. A 30 s window
+recovers the crest across the array.
 
 After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
 shared service check. A verified minute reopens admission; the next earthquake still
@@ -454,9 +464,9 @@ acquisition.md.
 share the 50-CPU ceiling. With few events ready, each may take up to four CPUs. All
 401 earthquake travel-time tables are on disk.
 
-The independent MUSIC reduction used 26 Australian stations for Palu and 103 North
-American stations for Tohoku. A second experiment used the authors’ 50-station Palu
-alignment.
+The revised Australian and New Caledonian array retains 44 of 70 public Palu SAC
+inputs. Tohoku retains the same 103 North American stations and reproduces its two
+reference-window locations.
 
 At Wenchuan, repeating alignment and station selection on filtered counts shifted the
 two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
@@ -495,8 +505,14 @@ reservations.
 Reference results include Wenchuan, Palu and the seven-array Kaikōura run. Each array
 has a six-column peak file, with station lists where EarthScope published them.
 
-The M7.9 Wenchuan European stack has its largest peak at 57 s. Figure 4 uses actual
-observed local maxima, with the same times for the point-source tests.
+Across all 364 imaged earthquakes, Figures 2–4 were redrawn and verified on 1,456
+arrays. Observed and point-source snapshots are selected independently. Radial fits
+use accepted locations strictly after 10 s.
+
+The definitive publication check matched 4,368 revised source PDFs against the public
+copies and SHA-256 manifests, checked 5,661 observed and 1,755 synthetic snapshot
+choices, and confirmed 204 eligible radial fits. The catalog contains 7,981 figures
+and 1,456 movies for 364 earthquakes.
 
 The complete catalog archive contains 7,981 original vector figures and 1,456 original
 MP4s, as well as the event station maps, captions, channel rosters and event-epoch
@@ -514,11 +530,9 @@ inventory had 7,862 figures and 1,435 movies for 357 events. Seven interrupted
 acquisitions were recovered from locally cached waveform/response pairs and released
 to the existing imaging scheduler.
 
-Fifteen of the retained Palu channels belong to the Australian National Seismograph
-Network. Eleven match Australian Seismometers in Schools (S1) in the event-epoch
-federated inventory by station, location, BHZ and coordinates. Timing has yet to be
-measured for those groups. See validation/music-
-reference/Palu_station_identifiers.tsv.
+The 44 Palu stations comprise AU 23, S1 18, and one each from IU, II and ND. Both AU
+and S1 occur on each side of the original P timing split. The 19 S1 channels used
+across both station sets match event-date federated coordinates and identifiers.
 
 EarthScope responded HTTP 503 on multiple controls after 01:00 UTC. The queue holds
 new catalog starts after three consecutive inconclusive controls and permits only one
@@ -545,10 +559,10 @@ In commissioning, bounded searches acquired 206 previously missing stations for 
 289 for Banjar and 539 for Bamboo Flat. Some advertised stations still had unresolved
 provider errors or had to be deferred.
 
-For Palu the independently selected 0.25–1 Hz, 26-station MUSIC location at the 20 s
-window start lay 224 km from the archived 0.5–2 Hz conventional maximum. Using the
-archived 50-station alignment and 0.5–1 Hz records reduced the separation to 5.1 km at
-that start. Across 20 window starts the median was 14.6 km and maximum 32.0 km.
+Comparing aligned time axes by matching SAC timestamps and archive samples gives
+offsets of −4.314 s (26 stations) and −4.383 s (44 stations). For the authors’ 20–30 s
+window the corrected MUSIC peaks lie 8.58 and 5.82 km from their conventional maximum,
+respectively.
 
 Wenchuan counts retained 66 of 70 stations. On the fixed 70-station set, the 7 and 57
 s peaks moved 1.12 and 2.48 km and peak power fell about 29%. Maule retained 13
@@ -620,11 +634,12 @@ catalog archive. Source waveform caches and machine-specific execution logs stay
 the processing host. Git pushes are split by year. The media record advances after the
 remote main tip is confirmed.
 
-The current turn is recorded at xhigh. The 5–6 s separation is an investigator
-observation. The timing cause and membership of each arrival group remain unmeasured.
-Source positions from both independent Palu windows are withheld. The archived
-50-station control uses separate corrections. Network attribution alone does not
-identify an arrival or a timing error.
+This scientific validation turn was verified at gpt-6.2-astra max. Ten first-window
+lengths from 8 to 40 s were tested on the same 325 station pairs. The 25–40 s trials
+each retain 44 stations after screening the 70 SAC inputs. One station differs between
+the 30 s choice and each of the other three. All original 26 revised relative shifts
+are within 0.09 s of the published station corrections. The 30 s window applies to
+this Palu array.
 
 At 01:02 UTC, seven commissioning earthquakes had one recorded HTTP 503 control and no
 earthquake-data request. Their acquisition receipts preserve the upstream failure. The
@@ -647,13 +662,13 @@ acquisitions and seven stall-affected acquisitions were requeued with their cach
 intact, with some earthquakes in both groups. Original commissioning receipts remain
 in private operating state.
 
-Palu and Tohoku use 2 km grids, one taper, ten-second windows and four Fourier bins in
-the regional band. Palu’s late maximum reached the original southern map edge.
-Extending the grid 320 km south placed the peak in the interior but left an elongated
-lobe far from the published position. The 50-station comparison changes aperture,
-alignment, band, depth and grid together. A single cause and a catalog rupture speed
-cannot be inferred. Tohoku’s 0–10 s MUSIC and conventional maxima coincide; their
-60–70 s maxima are 51 km apart. See validation/music-reference.
+Each matched location uses the SAC time reference and the authors’ one-based sample
+index. Correlation with reconstructed archive waveforms exceeds 0.9999 on all 40
+unique matches. On 44 stations the 20 overlapping MUSIC windows have median separation
+10.0 km and maximum 42.3 km. Removing the three eastern records with the lowest signed
+OOD correlations moves the onset 0 km, the archive-matched late maximum 4.5 km, and
+the later project maximum 192 km. Tohoku’s two independent records of peak locations
+are unchanged.
 
 The effective effort for the 23:35 UTC validation turn was max. Both response branches
 used identical cached verticals. Source locations were first measured with fixed
