@@ -6,6 +6,8 @@ The dated notes document successive implementations, including the withdrawn Pal
 
 I finished publishing the conventional backprojection catalog and ended the turn with the direct MUSIC solver comparison listed as future work. The investigator had already authorized it. At 10:10 a.m. Pacific, no scientific job or data request was running. I resumed the comparison at 10:12 a.m. Pacific under verified max reasoning.
 
+On Tohoku, the first direct comparison moved the 60–70 s MUSIC maximum by 17.9 km. One program included the 0.2 Hz bin and the other started at 0.3 Hz. Matching the Fourier frequencies recovered the same grid maximum in all 23 Palu and Tohoku windows. [Source maps, station sets and numerical comparison](validation/music-solver/README.md)
+
 ## December 3, 2026 UTC · catalog station selection
 
 The investigator identified late scatter among the European records from Mandalay and excessive overlap in its Alaskan record section. Figure 1 samples stations by epicentral distance and by their correlation with the first-P stack. The catalog review shows four first-pass window choices and prints each displayed station's signed correlation. In the revised Mandalay European stack, 1,369 stations passed. The early lower tail improved, while 20% still had a correlation below 0.70 between +20 and +30 s. The strongest beam moved 7.2 km and one second. [Mandalay before and after](validation/mandalay-selection/README.md) · [Review the catalog first arrivals](validation/mccc-review/README.md)

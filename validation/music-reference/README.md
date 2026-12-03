@@ -1,5 +1,7 @@
 # MUSIC reference results for Palu and Tohoku
 
+The direct comparison of the original MUSICBP program with Python now covers 21 Palu and two Tohoku windows. After matching the Fourier frequencies, all grid maxima agree. [Solver comparison and source maps](../music-solver/README.md)
+
 MUSIC is in reference development. At M7.5 Palu, a 30 s low-frequency alignment window recovered the same early P pulse across the Australian array. On 44 independently selected stations, the median separation between our MUSIC maximum and the authors’ conventional maximum was 10.0 km across 20 matched window starts. At M9.1 Tohoku the onset maxima from MUSIC and conventional beamforming coincide, while their 60–70 s maxima differ by 51 km. [Palu timing experiment](palu-mccc/README.md) · [Method and reproduction](../../guides/music.md)
 
 Meng, Bao and Feng distribute the public SAC records and conventional Palu comparison in MUSICBP. We used the vertical records as distributed, with independent station selection and alignment, a 0.25–1 Hz imaging band, a 2 km grid and catalog depths of 20 km for Palu and 29 km for Tohoku. No additional StationXML deconvolution was applied. Separate numerical tests recover an injected source and reproduce a full covariance calculation for two simulated sources. [MUSICBP release](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Numerical tests](../../codes/test_music.py)
