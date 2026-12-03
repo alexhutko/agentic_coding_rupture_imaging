@@ -16,7 +16,7 @@ N stations = 144. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aguililla_Mexico_fig1_data_EU_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Aguililla Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 40°). N stations = 144. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aguililla Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 144 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 40°). N stations = 144. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aguililla_Mexico_fig2_summary_EU_az040.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 75. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aguililla_Mexico_fig1_data_SA_az120.pdf)**
 
-Figure 1. Vertical P seismograms for Aguililla Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 120°). N stations = 75. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Aguililla Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 75 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 120°). N stations = 75. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aguililla_Mexico_fig2_summary_SA_az120.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aguililla_Mexico_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Aguililla Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aguililla Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aguililla_Mexico_fig2_summary_EU_az000.pdf)**
 
