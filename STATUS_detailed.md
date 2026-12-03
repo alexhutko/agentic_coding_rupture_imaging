@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 18:40:00 UTC
+RUPTURE IMAGING   2026-12-03 18:50:00 UTC
 AI dollars, estimated  $328.69 cumulative | cap $1000
 AI time, estimated     max/standard 9.23 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              122.0030 core-h | now 0.0 busy | peak 48.9 | cap 50
@@ -58,7 +58,7 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 18:40:00 UTC
+RUPTURE IMAGING   2026-12-03 18:50:00 UTC
 AI dollars, estimated  $328.69 cumulative | cap $1000
 AI time, estimated     max/standard 9.23 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              122.0030 core-h | now 0.0 busy | peak 48.9 | cap 50
@@ -133,7 +133,7 @@ audit found zero production NPZ files.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 18:40:00 UTC
+RUPTURE IMAGING   2026-12-03 18:50:00 UTC
 AI dollars, estimated  $328.69 cumulative | cap $1000
 AI time, estimated     max/standard 9.23 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              122.0030 core-h | now 0.0 busy | peak 48.9 | cap 50
@@ -319,7 +319,7 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 18:40:00 UTC
+RUPTURE IMAGING   2026-12-03 18:50:00 UTC
 AI dollars, estimated  $328.69 cumulative | cap $1000
 AI time, estimated     max/standard 9.23 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              122.0030 core-h | now 0.0 busy | peak 48.9 | cap 50
