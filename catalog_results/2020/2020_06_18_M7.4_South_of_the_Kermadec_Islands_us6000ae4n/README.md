@@ -16,7 +16,7 @@ N stations = 65. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Kermadec_Islands_fig1_data_AK_az025.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Kermadec Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 25°). N stations = 65. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Kermadec Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 65 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 25°). N stations = 65. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Kermadec_Islands_fig2_summary_AK_az025.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 98. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Kermadec_Islands_fig1_data_SA_az135.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Kermadec Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 135°). N stations = 98. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Kermadec Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 98 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 135°). N stations = 98. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Kermadec_Islands_fig2_summary_SA_az135.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Kermadec_Islands_fig1_data_AU_az275.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Kermadec Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 275°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Kermadec Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 275°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Kermadec_Islands_fig2_summary_AU_az275.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Kermadec_Islands_fig1_data_NA_az080.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Kermadec Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 80°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Kermadec Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 80°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Kermadec_Islands_fig2_summary_NA_az080.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Kermadec_Islands_fig1_data_ANT_az195.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Kermadec Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Antarctica (azimuth 195°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Kermadec Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 195°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Kermadec_Islands_fig2_summary_ANT_az195.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](South_of_the_Kermadec_Islands_fig1_data_AK_az335.pdf)**
 
-Figure 1. Vertical P seismograms for South of the Kermadec Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 335°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for South of the Kermadec Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 335°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](South_of_the_Kermadec_Islands_fig2_summary_AK_az335.pdf)**
 

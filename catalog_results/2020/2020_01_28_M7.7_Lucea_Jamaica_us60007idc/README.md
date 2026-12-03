@@ -16,7 +16,7 @@ N stations = 316. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lucea_Jamaica_fig1_data_EU_az045.pdf)**
 
-Figure 1. Vertical P seismograms for Lucea Jamaica. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 45°). N stations = 316. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lucea Jamaica. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 316 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 45°). N stations = 316. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lucea_Jamaica_fig2_summary_EU_az045.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 157. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lucea_Jamaica_fig1_data_AK_az315.pdf)**
 
-Figure 1. Vertical P seismograms for Lucea Jamaica. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 315°). N stations = 157. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lucea Jamaica. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 157 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 315°). N stations = 157. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lucea_Jamaica_fig2_summary_AK_az315.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Lucea_Jamaica_fig1_data_PAC_az215.pdf)**
 
-Figure 1. Vertical P seismograms for Lucea Jamaica. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 215°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Lucea Jamaica. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 215°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Lucea_Jamaica_fig2_summary_PAC_az215.pdf)**
 
