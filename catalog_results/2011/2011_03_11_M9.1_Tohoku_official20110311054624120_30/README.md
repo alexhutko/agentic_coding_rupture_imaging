@@ -18,7 +18,7 @@ N stations = 620. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tohoku_fig1_data_EU_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Tohoku, Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 330°). N stations = 620. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tohoku, Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 620 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 330°). N stations = 620. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tohoku_fig2_summary_EU_az330.pdf)**
 
@@ -46,7 +46,7 @@ N stations = 395. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tohoku_fig1_data_NA_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Tohoku, Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 40°). N stations = 395. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Tohoku, Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 395 peak-normalized traces (black). All four panels span −5 to +90 s. North America (azimuth 40°). N stations = 395. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tohoku_fig2_summary_NA_az040.pdf)**
 
@@ -74,7 +74,7 @@ N stations = 29. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tohoku_fig1_data_AS_az280.pdf)**
 
-Figure 1. Vertical P seismograms for Tohoku, Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 280°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tohoku, Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 29 peak-normalized traces (black). All four panels span −5 to +45 s. Asia (azimuth 280°). N stations = 29. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tohoku_fig2_summary_AS_az280.pdf)**
 
@@ -102,7 +102,7 @@ N stations = 50. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tohoku_fig1_data_AU_az180.pdf)**
 
-Figure 1. Vertical P seismograms for Tohoku, Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 180°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tohoku, Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 50 peak-normalized traces (black). All four panels span −5 to +75 s. Australia (azimuth 180°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tohoku_fig2_summary_AU_az180.pdf)**
 
@@ -130,7 +130,7 @@ N stations = 30. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tohoku_fig1_data_AU_az230.pdf)**
 
-Figure 1. Vertical P seismograms for Tohoku, Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 230°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tohoku, Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak-normalized traces (black). All four panels span −5 to +45 s. Australia (azimuth 230°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tohoku_fig2_summary_AU_az230.pdf)**
 
@@ -158,7 +158,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tohoku_fig1_data_AK_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Tohoku, Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 0°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tohoku, Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tohoku_fig2_summary_AK_az000.pdf)**
 
@@ -186,7 +186,7 @@ N stations = 45. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Tohoku_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Tohoku, Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 45. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tohoku, Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 45. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tohoku_fig2_summary_GLOBAL_LF.pdf)**
 
