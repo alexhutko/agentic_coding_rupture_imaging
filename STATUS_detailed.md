@@ -5,20 +5,20 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 16:50:02 UTC
-AI dollars, estimated  $295.74 cumulative | cap $1000
-AI time, estimated     max/standard 8.10 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              118.3671 core-h | now 16.9 busy | peak 48.9 | cap 50
-CPU allocation         23 reserved | 39.8 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 16:52:21 UTC
+AI dollars, estimated  $297.12 cumulative | cap $1000
+AI time, estimated     max/standard 8.14 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              118.5258 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 39.1 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.04 GB | cap 500 GB
-AI estimate through    2026-12-03 16:49:52 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           230.19 GB | cap 500 GB
+AI estimate through    2026-12-03 16:52:21 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection data-selection review. MUSIC development on
-    Tohoku.
+Phase                  Backprojection alignment review and Mandalay reprocessing. MUSIC
+                       validation on Gorkha and Tohoku.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -40,38 +40,38 @@ Questions for operator  None required to begin. Ambiguous event and array alignm
     will
                        appear first on the visual review page. |
     Current_sticking_points.md
-Reviewing first-P alignment across the catalog, testing Mandalay Europe and developing
-    MUSIC
-                       on Tohoku.
-M7.5 Palu, same 26 stations: a 30 s first MCCC window reduces the P crest split from
-    4.35 s
-                       to 0.01 s. On 44 stations the median MUSIC separation from the
-                       archived conventional maximum is 10.0 km over 20 matched windows.
-Next milestone         Compare Mandalay Europe before and after station selection,
-    inspect
-                       the catalog alignment gallery and test Tohoku against two
-    published
-                       arrays.
+All 401 frozen events have an acquisition outcome. The requested Mandalay
+    station-selection
+                       rerun is in progress.
+Released 79.93 GB of production BP plotting files after preserving the figure redraws
+    and
+                       station correlation measurements. All 1,767 original event
+    archives
+                       have been removed.
+Next milestone         Verify the new Mandalay European selection, publish the compact
+                       first-P gallery and compare independent MUSIC arrays for Gorkha
+    and
+                       Tohoku.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 16:50:02 UTC
-AI dollars, estimated  $295.74 cumulative | cap $1000
-AI time, estimated     max/standard 8.10 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              118.3671 core-h | now 16.9 busy | peak 48.9 | cap 50
-CPU allocation         23 reserved | 39.8 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 16:52:21 UTC
+AI dollars, estimated  $297.12 cumulative | cap $1000
+AI time, estimated     max/standard 8.14 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              118.5258 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 39.1 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.04 GB | cap 500 GB
-AI estimate through    2026-12-03 16:49:52 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           230.19 GB | cap 500 GB
+AI estimate through    2026-12-03 16:52:21 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection data-selection review. MUSIC development on
-    Tohoku.
+Phase                  Backprojection alignment review and Mandalay reprocessing. MUSIC
+                       validation on Gorkha and Tohoku.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -93,113 +93,53 @@ Questions for operator  None required to begin. Ambiguous event and array alignm
     will
                        appear first on the visual review page. |
     Current_sticking_points.md
-Reviewing first-P alignment across the catalog, testing Mandalay Europe and developing
-    MUSIC
-                       on Tohoku.
-M7.5 Palu, same 26 stations: a 30 s first MCCC window reduces the P crest split from
-    4.35 s
-                       to 0.01 s. On 44 stations the median MUSIC separation from the
-                       archived conventional maximum is 10.0 km over 20 matched windows.
-Next milestone         Compare Mandalay Europe before and after station selection,
-    inspect
-                       the catalog alignment gallery and test Tohoku against two
-    published
-                       arrays.
+All 401 frozen events have an acquisition outcome. The requested Mandalay
+    station-selection
+                       rerun is in progress.
+Released 79.93 GB of production BP plotting files after preserving the figure redraws
+    and
+                       station correlation measurements. All 1,767 original event
+    archives
+                       have been removed.
+Next milestone         Verify the new Mandalay European selection, publish the compact
+                       first-P gallery and compare independent MUSIC arrays for Gorkha
+    and
+                       Tohoku.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
-GitHub contains 364 production event pages and 364 print pages. The independent
-verification matched every public figure and MP4 to the source by SHA-256 and checked
-the video stream and frame count for every movie. The main catalog lists 27
-acquisition failures and ten events with no usable array.
+CPU allocation counts reserved cores once per job. A nice reservation has only worker
+threads with positive Linux niceness. A scope with any zero- or negative-nice thread
+counts as non-nice. Capacity includes the reservations; the busy-CPU line is measured
+separately.
 
-Each production event page carries a station map and every rendered vector figure and
-MP4 with its original caption. Separate station and network tables identify the
-contributing observations. The catalog index retains outcomes even if an event
-produced no image.
+364 catalog earthquakes have BP figures. One of those, Mandalay, is being reprocessed.
+Gorkha and Tohoku provide independent arrays for MUSIC development.
 
-The window comparison kept the same 26 Palu stations. The short first MCCC window
-missed a shared early P crest at 14 of 15 more distant stations. A 30 s window
-recovers the crest across the array.
+Released 79.93 GB of production BP plotting files after preserving the figure redraws
+and station correlation measurements. All 1,767 original event archives have been
+removed.
 
-After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
-shared service check. A verified minute reopens admission; the next earthquake still
-performs its fresh preflight. Already prepared BPs continue.
-
-Six event acquisitions share three requests per data center and a host-wide 0.1 s
-interval. Each event needing the network must verify a known EarthScope waveform
-minute. A 429 retires that center for the catalog run.
-
-The first six concurrent events on the revised pacing code finished with 341–618
-available stations apiece. Their request receipts are summarized in guides/data-
-acquisition.md.
-
-119 previously held station selections became available to imaging. Ready BP events
-share the 50-CPU ceiling. With few events ready, each may take up to four CPUs. All
-401 earthquake travel-time tables are on disk.
-
-The revised Australian and New Caledonian array retains 44 of 70 public Palu SAC
-inputs. Tohoku retains the same 103 North American stations and reproduces its two
-reference-window locations.
-
-At Wenchuan, repeating alignment and station selection on filtered counts shifted the
-two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
-passed the first-P checks and a different source lobe became strongest. See
-validation/instrument-response.
-
-The event now saves native peak tables, integrated maps, selected snapshots,
-seismograms and movies. Maule’s earlier six array archives and combined grid occupied
-7.76 GB. See validation/timing/compact-output.md.
-
-Wenchuan was imaged with 100 and 25 stations in Europe and Alaska, varying each
-temporal taper and both together. Four cutoffs and untrimmed controls gave 52 full-
-grid comparisons. All fits on the same compact sources changed by less than 0.014
-km/s.
-
-The investigator selected 0.26 of the shortest period for both regional and global
-arrays. The Wenchuan comparison used fixed seismograms, station corrections, grid and
-temporal averaging. Earlier catalog images are retained as controls before each event
-is rerun.
-
-Wenchuan was tested at seven station densities, with 399 to 25 stations in Europe and
-100 to 25 in Alaska. The 5 s and 10 s Hann windows, 2 km grid, 50 Hz traces and one-
-second images were fixed at every beam interval.
-
-Palu took 317 s with the original solver and 172 s with 50 Hz sampling and the shared
-point-source pulse on four CPUs, including the figures and movies.
-
-The European arrays for Wenchuan and Mandalay have compact observed peaks consistent
-with the point-source response at the paired times. The Australian Palu peaks at 19
-and 20 s split into two lobes.
-
-The live report separates current busy CPUs, reserved CPUs, the historical peak and
-the allowance after other users. Ready events obtain individual CPU and RAM
-reservations.
-
-Reference results include Wenchuan, Palu and the seven-array Kaikōura run. Each array
-has a six-column peak file, with station lists where EarthScope published them.
-
-Across all 364 imaged earthquakes, Figures 2–4 were redrawn and verified on 1,456
-arrays. Observed and point-source snapshots are selected independently. Radial fits
-use accepted locations strictly after 10 s.
+Verify the new Mandalay European selection, publish the compact first-P gallery and
+compare independent MUSIC arrays for Gorkha and Tohoku.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 16:50:02 UTC
-AI dollars, estimated  $295.74 cumulative | cap $1000
-AI time, estimated     max/standard 8.10 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              118.3671 core-h | now 16.9 busy | peak 48.9 | cap 50
-CPU allocation         23 reserved | 39.8 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 16:52:21 UTC
+AI dollars, estimated  $297.12 cumulative | cap $1000
+AI time, estimated     max/standard 8.14 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              118.5258 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 39.1 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.04 GB | cap 500 GB
-AI estimate through    2026-12-03 16:49:52 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           230.19 GB | cap 500 GB
+AI estimate through    2026-12-03 16:52:21 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection data-selection review. MUSIC development on
-    Tohoku.
+Phase                  Backprojection alignment review and Mandalay reprocessing. MUSIC
+                       validation on Gorkha and Tohoku.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -221,96 +161,36 @@ Questions for operator  None required to begin. Ambiguous event and array alignm
     will
                        appear first on the visual review page. |
     Current_sticking_points.md
-Reviewing first-P alignment across the catalog, testing Mandalay Europe and developing
-    MUSIC
-                       on Tohoku.
-M7.5 Palu, same 26 stations: a 30 s first MCCC window reduces the P crest split from
-    4.35 s
-                       to 0.01 s. On 44 stations the median MUSIC separation from the
-                       archived conventional maximum is 10.0 km over 20 matched windows.
-Next milestone         Compare Mandalay Europe before and after station selection,
-    inspect
-                       the catalog alignment gallery and test Tohoku against two
-    published
-                       arrays.
+All 401 frozen events have an acquisition outcome. The requested Mandalay
+    station-selection
+                       rerun is in progress.
+Released 79.93 GB of production BP plotting files after preserving the figure redraws
+    and
+                       station correlation measurements. All 1,767 original event
+    archives
+                       have been removed.
+Next milestone         Verify the new Mandalay European selection, publish the compact
+                       first-P gallery and compare independent MUSIC arrays for Gorkha
+    and
+                       Tohoku.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
-GitHub contains 364 production event pages and 364 print pages. The independent
-verification matched every public figure and MP4 to the source by SHA-256 and checked
-the video stream and frame count for every movie. The main catalog lists 27
-acquisition failures and ten events with no usable array.
+CPU allocation counts reserved cores once per job. A nice reservation has only worker
+threads with positive Linux niceness. A scope with any zero- or negative-nice thread
+counts as non-nice. Capacity includes the reservations; the busy-CPU line is measured
+separately.
 
-Each production event page carries a station map and every rendered vector figure and
-MP4 with its original caption. Separate station and network tables identify the
-contributing observations. The catalog index retains outcomes even if an event
-produced no image.
+364 catalog earthquakes have BP figures. One of those, Mandalay, is being reprocessed.
+Gorkha and Tohoku provide independent arrays for MUSIC development.
 
-The window comparison kept the same 26 Palu stations. The short first MCCC window
-missed a shared early P crest at 14 of 15 more distant stations. A 30 s window
-recovers the crest across the array.
+Released 79.93 GB of production BP plotting files after preserving the figure redraws
+and station correlation measurements. All 1,767 original event archives have been
+removed.
 
-After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
-shared service check. A verified minute reopens admission; the next earthquake still
-performs its fresh preflight. Already prepared BPs continue.
-
-Six event acquisitions share three requests per data center and a host-wide 0.1 s
-interval. Each event needing the network must verify a known EarthScope waveform
-minute. A 429 retires that center for the catalog run.
-
-The first six concurrent events on the revised pacing code finished with 341–618
-available stations apiece. Their request receipts are summarized in guides/data-
-acquisition.md.
-
-119 previously held station selections became available to imaging. Ready BP events
-share the 50-CPU ceiling. With few events ready, each may take up to four CPUs. All
-401 earthquake travel-time tables are on disk.
-
-The revised Australian and New Caledonian array retains 44 of 70 public Palu SAC
-inputs. Tohoku retains the same 103 North American stations and reproduces its two
-reference-window locations.
-
-At Wenchuan, repeating alignment and station selection on filtered counts shifted the
-two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
-passed the first-P checks and a different source lobe became strongest. See
-validation/instrument-response.
-
-The event now saves native peak tables, integrated maps, selected snapshots,
-seismograms and movies. Maule’s earlier six array archives and combined grid occupied
-7.76 GB. See validation/timing/compact-output.md.
-
-Wenchuan was imaged with 100 and 25 stations in Europe and Alaska, varying each
-temporal taper and both together. Four cutoffs and untrimmed controls gave 52 full-
-grid comparisons. All fits on the same compact sources changed by less than 0.014
-km/s.
-
-The investigator selected 0.26 of the shortest period for both regional and global
-arrays. The Wenchuan comparison used fixed seismograms, station corrections, grid and
-temporal averaging. Earlier catalog images are retained as controls before each event
-is rerun.
-
-Wenchuan was tested at seven station densities, with 399 to 25 stations in Europe and
-100 to 25 in Alaska. The 5 s and 10 s Hann windows, 2 km grid, 50 Hz traces and one-
-second images were fixed at every beam interval.
-
-Palu took 317 s with the original solver and 172 s with 50 Hz sampling and the shared
-point-source pulse on four CPUs, including the figures and movies.
-
-The European arrays for Wenchuan and Mandalay have compact observed peaks consistent
-with the point-source response at the paired times. The Australian Palu peaks at 19
-and 20 s split into two lobes.
-
-The live report separates current busy CPUs, reserved CPUs, the historical peak and
-the allowance after other users. Ready events obtain individual CPU and RAM
-reservations.
-
-Reference results include Wenchuan, Palu and the seven-array Kaikōura run. Each array
-has a six-column peak file, with station lists where EarthScope published them.
-
-Across all 364 imaged earthquakes, Figures 2–4 were redrawn and verified on 1,456
-arrays. Observed and point-source snapshots are selected independently. Radial fits
-use accepted locations strictly after 10 s.
+Verify the new Mandalay European selection, publish the compact first-P gallery and
+compare independent MUSIC arrays for Gorkha and Tohoku.
 
 The definitive publication check matched 4,368 revised source PDFs against the public
 copies and SHA-256 manifests, checked 5,661 observed and 1,755 synthetic snapshot
@@ -420,20 +300,20 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 16:50:02 UTC
-AI dollars, estimated  $295.74 cumulative | cap $1000
-AI time, estimated     max/standard 8.10 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              118.3671 core-h | now 16.9 busy | peak 48.9 | cap 50
-CPU allocation         23 reserved | 39.8 available to project incl. reservations
+RUPTURE IMAGING   2026-12-03 16:52:21 UTC
+AI dollars, estimated  $297.12 cumulative | cap $1000
+AI time, estimated     max/standard 8.14 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              118.5258 core-h | now 1.0 busy | peak 48.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 39.1 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.04 GB | cap 500 GB
-AI estimate through    2026-12-03 16:49:52 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           230.19 GB | cap 500 GB
+AI estimate through    2026-12-03 16:52:21 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection data-selection review. MUSIC development on
-    Tohoku.
+Phase                  Backprojection alignment review and Mandalay reprocessing. MUSIC
+                       validation on Gorkha and Tohoku.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -455,96 +335,36 @@ Questions for operator  None required to begin. Ambiguous event and array alignm
     will
                        appear first on the visual review page. |
     Current_sticking_points.md
-Reviewing first-P alignment across the catalog, testing Mandalay Europe and developing
-    MUSIC
-                       on Tohoku.
-M7.5 Palu, same 26 stations: a 30 s first MCCC window reduces the P crest split from
-    4.35 s
-                       to 0.01 s. On 44 stations the median MUSIC separation from the
-                       archived conventional maximum is 10.0 km over 20 matched windows.
-Next milestone         Compare Mandalay Europe before and after station selection,
-    inspect
-                       the catalog alignment gallery and test Tohoku against two
-    published
-                       arrays.
+All 401 frozen events have an acquisition outcome. The requested Mandalay
+    station-selection
+                       rerun is in progress.
+Released 79.93 GB of production BP plotting files after preserving the figure redraws
+    and
+                       station correlation measurements. All 1,767 original event
+    archives
+                       have been removed.
+Next milestone         Verify the new Mandalay European selection, publish the compact
+                       first-P gallery and compare independent MUSIC arrays for Gorkha
+    and
+                       Tohoku.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
-GitHub contains 364 production event pages and 364 print pages. The independent
-verification matched every public figure and MP4 to the source by SHA-256 and checked
-the video stream and frame count for every movie. The main catalog lists 27
-acquisition failures and ten events with no usable array.
+CPU allocation counts reserved cores once per job. A nice reservation has only worker
+threads with positive Linux niceness. A scope with any zero- or negative-nice thread
+counts as non-nice. Capacity includes the reservations; the busy-CPU line is measured
+separately.
 
-Each production event page carries a station map and every rendered vector figure and
-MP4 with its original caption. Separate station and network tables identify the
-contributing observations. The catalog index retains outcomes even if an event
-produced no image.
+364 catalog earthquakes have BP figures. One of those, Mandalay, is being reprocessed.
+Gorkha and Tohoku provide independent arrays for MUSIC development.
 
-The window comparison kept the same 26 Palu stations. The short first MCCC window
-missed a shared early P crest at 14 of 15 more distant stations. A 30 s window
-recovers the crest across the array.
+Released 79.93 GB of production BP plotting files after preserving the figure redraws
+and station correlation measurements. All 1,767 original event archives have been
+removed.
 
-After three consecutive failed EarthScope controls, unstarted earthquakes wait for one
-shared service check. A verified minute reopens admission; the next earthquake still
-performs its fresh preflight. Already prepared BPs continue.
-
-Six event acquisitions share three requests per data center and a host-wide 0.1 s
-interval. Each event needing the network must verify a known EarthScope waveform
-minute. A 429 retires that center for the catalog run.
-
-The first six concurrent events on the revised pacing code finished with 341–618
-available stations apiece. Their request receipts are summarized in guides/data-
-acquisition.md.
-
-119 previously held station selections became available to imaging. Ready BP events
-share the 50-CPU ceiling. With few events ready, each may take up to four CPUs. All
-401 earthquake travel-time tables are on disk.
-
-The revised Australian and New Caledonian array retains 44 of 70 public Palu SAC
-inputs. Tohoku retains the same 103 North American stations and reproduces its two
-reference-window locations.
-
-At Wenchuan, repeating alignment and station selection on filtered counts shifted the
-two European peaks by 1.5 and 1.6 km. At Maule, counts changed which GSN stations
-passed the first-P checks and a different source lobe became strongest. See
-validation/instrument-response.
-
-The event now saves native peak tables, integrated maps, selected snapshots,
-seismograms and movies. Maule’s earlier six array archives and combined grid occupied
-7.76 GB. See validation/timing/compact-output.md.
-
-Wenchuan was imaged with 100 and 25 stations in Europe and Alaska, varying each
-temporal taper and both together. Four cutoffs and untrimmed controls gave 52 full-
-grid comparisons. All fits on the same compact sources changed by less than 0.014
-km/s.
-
-The investigator selected 0.26 of the shortest period for both regional and global
-arrays. The Wenchuan comparison used fixed seismograms, station corrections, grid and
-temporal averaging. Earlier catalog images are retained as controls before each event
-is rerun.
-
-Wenchuan was tested at seven station densities, with 399 to 25 stations in Europe and
-100 to 25 in Alaska. The 5 s and 10 s Hann windows, 2 km grid, 50 Hz traces and one-
-second images were fixed at every beam interval.
-
-Palu took 317 s with the original solver and 172 s with 50 Hz sampling and the shared
-point-source pulse on four CPUs, including the figures and movies.
-
-The European arrays for Wenchuan and Mandalay have compact observed peaks consistent
-with the point-source response at the paired times. The Australian Palu peaks at 19
-and 20 s split into two lobes.
-
-The live report separates current busy CPUs, reserved CPUs, the historical peak and
-the allowance after other users. Ready events obtain individual CPU and RAM
-reservations.
-
-Reference results include Wenchuan, Palu and the seven-array Kaikōura run. Each array
-has a six-column peak file, with station lists where EarthScope published them.
-
-Across all 364 imaged earthquakes, Figures 2–4 were redrawn and verified on 1,456
-arrays. Observed and point-source snapshots are selected independently. Radial fits
-use accepted locations strictly after 10 s.
+Verify the new Mandalay European selection, publish the compact first-P gallery and
+compare independent MUSIC arrays for Gorkha and Tohoku.
 
 The definitive publication check matched 4,368 revised source PDFs against the public
 copies and SHA-256 manifests, checked 5,661 observed and 1,755 synthetic snapshot
