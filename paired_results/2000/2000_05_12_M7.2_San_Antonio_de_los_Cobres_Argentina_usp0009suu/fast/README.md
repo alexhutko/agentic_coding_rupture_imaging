@@ -1,0 +1,13 @@
+# San Antonio de los Cobres Argentina · M7.2 · fast
+
+2000-05-12. Signed second-root BP (N = 2) and MUSIC use identical aligned P seismograms.
+
+[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/README.md)
+
+![Station arrays for San Antonio de los Cobres Argentina](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_station_arrays.png)
+
+Rupture migration by array · [BP](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_BP_fig5_arrays.pdf) · [MUSIC](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_MUSIC_fig5_arrays.pdf)
+
+| Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
+|---|---:|---|---|---|---|---|---|
+| North America (azimuth 335°) | 146 | 0.25–1 | Ordinary 1-D P times | [P records](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_stations_and_P.pdf) · [roster](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_stations.tsv) | [BP](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_BP_fig2_summary.pdf) · [MUSIC](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_MUSIC_fig2_summary.pdf) | [BP](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_BP_fig4_resolution.pdf) · [MUSIC](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_MUSIC_fig4_resolution.pdf) | [BP](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_BP.mp4) · [MUSIC](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_MUSIC.mp4) · [paired](NA_az335/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_NA_az335_comparison.mp4) |
