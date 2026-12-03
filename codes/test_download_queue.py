@@ -213,6 +213,47 @@ class DownloadTests(unittest.TestCase):
                     "IU MAJO 00 BHZ", (self.folder / "download_checks.tsv").read_text()
                 )
 
+    def test_repeated_failed_health_checks_hold_new_earthquakes(self):
+        for _ in range(3):
+            self.q.control_result(False)
+        failure = requests.Response()
+        failure.status_code = 503
+        with (
+            patch.object(federated, "RECOVERY_BACKOFF", 0.01),
+            patch.object(
+                federated.Cache,
+                "probe",
+                side_effect=[requests.HTTPError("503", response=failure), None],
+            ) as probe,
+        ):
+            self.assertTrue(
+                federated.wait_for_catalog_service(self.folder, self.q, "catalog-A")
+            )
+            self.assertEqual(probe.call_count, 2)
+            self.assertEqual(self.q.control_failures(), 0)
+            self.assertTrue(
+                federated.wait_for_catalog_service(self.folder, self.q, "catalog-A")
+            )
+            self.assertEqual(probe.call_count, 2)
+
+    def test_temporary_preflight_outage_retries_only_the_control(self):
+        cache = federated.Cache(self.folder / "cache", event="outage", run=self.run_)
+        failure = requests.Response()
+        failure.status_code = 503
+        with (
+            patch.object(federated, "PREFLIGHT_BACKOFF", 0.02),
+            patch.object(
+                cache,
+                "probe",
+                side_effect=[requests.HTTPError("503", response=failure), None],
+            ) as probe,
+        ):
+            cache.verify_earthscope()
+            cache.verify_earthscope()
+        self.assertEqual(probe.call_count, 2)
+        self.assertEqual(cache.preflight, "verified")
+        self.assertEqual(self.q.waiting_time("earthscope"), 0)
+
     def test_errors_stop_at_three_and_empty_replies_are_separate(self):
         self.send("/empty")
         for _ in range(3):

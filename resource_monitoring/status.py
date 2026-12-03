@@ -342,6 +342,11 @@ def refresh():
         phase = "Backprojection reference comparisons at 50 Hz"
     elif done(dev):
         phase = "Backprojection reference comparisons and validation"
+    if (STATE/"downloads/queue.sqlite3").is_file():
+        from codes.download_queue import RequestQueue
+        if RequestQueue().control_failures() >= 3:
+            constraint = ("EarthScope preflights failed. New acquisitions wait for one shared known-minute "
+                          "service check. Prepared earthquakes can still be imaged.")
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
         f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g}",

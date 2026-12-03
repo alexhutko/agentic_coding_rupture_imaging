@@ -106,6 +106,9 @@ class RequestQueue:
                 db.execute("ALTER TABLE requests ADD COLUMN campaign TEXT")
             db.execute("""CREATE TABLE IF NOT EXISTS retired (
                        campaign TEXT, center TEXT, PRIMARY KEY (campaign, center))""")
+            db.execute(
+                "CREATE TABLE IF NOT EXISTS health (center TEXT PRIMARY KEY, failures INTEGER)"
+            )
             self.prune(db)
             self.show(db)
 
@@ -151,6 +154,14 @@ class RequestQueue:
                     "| global starts >= 0.1 s apart | <= 3 active per center",
                     file=f,
                 )
+                health = db.execute(
+                    "SELECT failures FROM health WHERE center='earthscope'"
+                ).fetchone()
+                if health and health[0] >= 3:
+                    print(
+                        "# EarthScope controls inconclusive; new earthquakes await a shared service check.",
+                        file=f,
+                    )
                 for center, until, reason in paused:
                     print(
                         "#",
@@ -265,6 +276,38 @@ class RequestQueue:
                 "SELECT until FROM blocks WHERE center=?", (center,)
             ).fetchone()
         return max(0, row[0] - time.time()) if row else 0.0
+
+    def control_result(self, verified):
+        """Consecutive failed earthquake preflights across this host; a success clears them."""
+        with self.transaction() as db:
+            db.execute(
+                """INSERT INTO health VALUES('earthscope',?) ON CONFLICT(center)
+                       DO UPDATE SET failures=CASE WHEN excluded.failures=0 THEN 0 ELSE failures+1 END""",
+                (0 if verified else 1,),
+            )
+
+    def control_failures(self):
+        with closing(sqlite3.connect(self.db, timeout=3)) as db:
+            row = db.execute(
+                "SELECT failures FROM health WHERE center='earthscope'"
+            ).fetchone()
+        return row[0] if row else 0
+
+    @contextmanager
+    def preflight_turn(self, run):
+        """Allow one fresh earthquake preflight during recovery from an EarthScope outage."""
+        with self.mutex.with_name("earthscope-preflight.lock").open("a") as handle:
+            while True:
+                run.check("earthscope")
+                try:
+                    fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    break
+                except BlockingIOError:
+                    time.sleep(0.1)
+            while delay := self.waiting_time("earthscope-preflight"):
+                run.check("earthscope")
+                time.sleep(min(delay, 0.25))
+            yield
 
     @asynccontextmanager
     async def pace(self, run, center, service, phase):

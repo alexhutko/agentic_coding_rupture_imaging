@@ -70,7 +70,7 @@ def prepare(job):
                 )
                 return True
         from download_queue import RequestQueue, DownloadRun
-        from federated import Cache
+        from federated import Cache, wait_for_catalog_service
 
         queue = RequestQueue()
         # A catalog event waiting for a known IP block has not begun its acquisition.
@@ -87,6 +87,15 @@ def prepare(job):
             queue.waiting_time("earthscope"), queue.waiting_time("earthscope-preflight")
         ):
             time.sleep(min(remaining, 5.0))
+        if not wait_for_catalog_service(
+            ROOT.parent / "data/restart/fdsn", queue, campaign
+        ):
+            print(
+                ev["id"],
+                "pending: EarthScope is retired for this catalog run",
+                flush=True,
+            )
+            return False
         cache = Cache(
             ROOT.parent / "data/restart/fdsn",
             event=ev["id"],

@@ -36,6 +36,8 @@ from obspy import Stream, UTCDateTime, read, read_inventory
 FED = "https://service.earthscope.org/irisws/fedcatalog/1/query"
 EIDA = "https://www.orfeus-eu.org/eidaws/routing/1/query"
 EARTHSCOPE_WAVEFORM = "https://service.earthscope.org/fdsnws/dataselect/1/query"
+PREFLIGHT_BACKOFF = 20.0
+RECOVERY_BACKOFF = 60.0
 CONTROL = "IU MAJO 00 BHZ 2025-06-01T00:00:00 2025-06-01T00:01:00"
 
 
@@ -60,17 +62,17 @@ def exclusive(path):
         yield
 
 
-def retry_seconds(header):
+def retry_seconds(header, minimum=330.0):
     """Honor either Retry-After spelling. A new event waits at least 330 s on a 429."""
     from email.utils import parsedate_to_datetime
 
     try:
-        return max(330.0, float(header))
+        return max(minimum, float(header))
     except (ValueError, TypeError):
         try:
-            return max(330.0, parsedate_to_datetime(header).timestamp() - time.time())
+            return max(minimum, parsedate_to_datetime(header).timestamp() - time.time())
         except (ValueError, TypeError, OverflowError):
-            return 330.0
+            return minimum
 
 
 async def transfer(url, params, payload, kind, run, count):
@@ -334,32 +336,58 @@ class Cache:
                 self.last_probe[provider] = time.monotonic()
                 report["result"] = "verified"
             except Exception as exc:
+                if isinstance(exc, requests.HTTPError) and exc.response is not None:
+                    report["waveform_http"] = exc.response.status_code
                 report["result"] = str(exc)
                 raise
 
     def verify_earthscope(self):
         """First live exchange for each earthquake. Never serve this minute from cache."""
         with self.preflight_lock:
-            if self.preflight is None:
-                self.run.begin()
+            if self.preflight == "verified":
+                return
+            if self.preflight is not None:
+                raise DownloadStopped(self.unavailable["earthscope"])
+            for attempt in (1, 2):
                 try:
-                    self.probe(
-                        "earthscope", (EARTHSCOPE_WAVEFORM, CONTROL), preflight=True
-                    )
-                    self.preflight = "verified"
+                    with self.run.queue.preflight_turn(self.run):
+                        self.run.begin()
+                        try:
+                            self.probe(
+                                "earthscope",
+                                (EARTHSCOPE_WAVEFORM, CONTROL),
+                                preflight=True,
+                            )
+                        except (requests.RequestException, ValueError, OSError) as exc:
+                            if isinstance(exc, DownloadStopped):
+                                raise
+                            self.run.queue.control_result(False)
+                            response = getattr(exc, "response", None)
+                            header = (
+                                response.headers.get("Retry-After")
+                                if response is not None
+                                else None
+                            )
+                            delay = retry_seconds(header, PREFLIGHT_BACKOFF)
+                            self.run.queue.block(
+                                "earthscope-preflight", "preflight inconclusive", delay
+                            )
+                            # A singleton can retry once on a transient network/server error.
+                            # Decode failures, explicit no-data and 429 never enter this retry.
+                            transient = isinstance(exc, requests.RequestException) and (
+                                response is None
+                                or response.status_code in (500, 502, 503, 504)
+                            )
+                            if attempt == 1 and transient:
+                                continue
+                            raise
+                        self.run.queue.control_result(True)
+                        self.preflight = "verified"
+                        return
                 except (requests.RequestException, ValueError, OSError) as exc:
                     self.preflight = str(exc)
                     self.unavailable["earthscope"] = "EarthScope preflight: " + str(exc)
-                    # A timeout is indeterminate. Pace the next unstarted events
-                    # without identifying it as an empty control or imposing 330 s.
-                    if not isinstance(
-                        exc, DownloadStopped
-                    ) and not self.run.queue.waiting_time("earthscope"):
-                        self.run.queue.block(
-                            "earthscope-preflight", "preflight inconclusive", 20
-                        )
-            if self.preflight != "verified":
-                raise DownloadStopped(self.unavailable["earthscope"])
+                    raise DownloadStopped(self.unavailable["earthscope"]) from exc
 
     def write_receipts(self, directory):
         """List actual exchanges and diagnostic waveform minutes for this earthquake."""
@@ -504,6 +532,57 @@ class Cache:
             self.run.error(actual)
             raise
         return data
+
+
+def wait_for_catalog_service(root, queue, campaign):
+    """Hold unstarted earthquakes after three inconclusive EarthScope controls.
+
+    One host-wide health check can reopen catalog admission. It uses its own
+    bounded network clock. Every earthquake still makes its own fresh preflight.
+    """
+    while queue.control_failures() >= 3:
+        if queue.retired(campaign, "earthscope"):
+            return False
+        if remaining := queue.waiting_time("earthscope"):
+            time.sleep(min(remaining, 2.0))
+            continue
+        run = DownloadRun("EarthScope service check", queue)
+        run.campaign = campaign or run.campaign
+        with queue.preflight_turn(run):
+            if queue.retired(campaign, "earthscope"):
+                return False
+            if queue.control_failures() < 3 or queue.waiting_time("earthscope"):
+                continue
+            probe = Cache(root, run=run)
+            try:
+                probe.probe(
+                    "earthscope", (EARTHSCOPE_WAVEFORM, CONTROL), preflight=True
+                )
+            except (requests.RequestException, ValueError, OSError) as exc:
+                if queue.retired(campaign, "earthscope"):
+                    return False
+                response = getattr(exc, "response", None)
+                header = (
+                    response.headers.get("Retry-After")
+                    if response is not None
+                    else None
+                )
+                queue.block(
+                    "earthscope-preflight",
+                    "waiting for EarthScope service recovery",
+                    retry_seconds(header, RECOVERY_BACKOFF),
+                )
+                print(
+                    utc(time.time()), "EarthScope service check:", str(exc), flush=True
+                )
+            else:
+                queue.control_result(True)
+                print(
+                    utc(time.time()),
+                    "EarthScope known minute verified; catalog admission reopened",
+                    flush=True,
+                )
+    return not queue.retired(campaign, "earthscope")
 
 
 def channel_key(row):
