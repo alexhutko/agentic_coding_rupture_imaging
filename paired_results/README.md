@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 335/401 · Full 0/401
+Completed outcomes · Fast 351/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -166,6 +166,7 @@ Completed outcomes · Fast 335/401 · Full 0/401
 | 2010-07-18 · M 7.3 - New Britain region, Papua New Guinea | [5 arrays](2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/fast/README.md) | Pending |
 | 2010-07-23 · M 7.3 - 68 km W of Gadung, Philippines | [5 arrays](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/fast/README.md) | Pending |
 | 2010-07-23 · M 7.6 - 61 km W of Bantogon, Philippines | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/fast/README.md) | Pending |
+| 2010-07-23 · M 7.5 - 72 km S of Panubigan, Philippines | [4 arrays](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/fast/README.md) | Pending |
 | 2010-08-10 · M 7.3 - 33 km NW of Port-Vila, Vanuatu | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/fast/README.md) | Pending |
 | 2010-12-25 · M 7.3 - 141 km W of Isangel, Vanuatu | [1 arrays](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/fast/README.md) | Pending |
 | 2011-03-09 · M 7.3 - 120 km SE of ?funato, Japan | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/fast/README.md) | Pending |
@@ -296,8 +297,10 @@ Completed outcomes · Fast 335/401 · Full 0/401
 | 2020-10-30 · M 7.0 - 13 km NNE of Néon Karlovásion, Greece | [3 arrays](2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/fast/README.md) | Pending |
 | 2021-01-21 · M 7.0 - 211 km SE of Pondaguitan, Philippines | [4 arrays](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/fast/README.md) | Pending |
 | 2021-02-10 · M 7.7 - southeast of the Loyalty Islands | [1 arrays](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/fast/README.md) | Pending |
+| 2021-02-13 · M 7.1 - 73 km ENE of Namie, Japan | [3 arrays](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/fast/README.md) | Pending |
 | 2021-03-04 · M 7.4 - Kermadec Islands, New Zealand | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/fast/README.md) | Pending |
 | 2021-03-04 · M 8.1 - 2021 Kermadec Islands, New Zealand Earthquake | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/fast/README.md) | Pending |
+| 2021-03-20 · M 7.0 - 30 km E of Ishinomaki, Japan | [4 arrays](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/fast/README.md) | Pending |
 | 2021-05-21 · M 7.3 - Southern Qinghai, China | [3 arrays](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/fast/README.md) | Pending |
 | 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | Pending |
 | 2021-08-11 · M 7.1 - 60 km ENE of Pondaguitan, Philippines | [4 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/fast/README.md) | Pending |
@@ -318,10 +321,13 @@ Completed outcomes · Fast 335/401 · Full 0/401
 | 2022-11-12 · M 7.0 - Fiji region | [1 arrays](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/fast/README.md) | Pending |
 | 2023-01-08 · M 7.0 - 23 km WNW of Port-Olry, Vanuatu | [1 arrays](2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/fast/README.md) | Pending |
 | 2023-01-09 · M 7.6 - Pulau Pulau Tanimbar, Indonesia | [1 arrays](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/fast/README.md) | Pending |
+| 2023-01-18 · M 7.0 - 156 km NW of Tobelo, Indonesia | [1 arrays](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/fast/README.md) | Pending |
 | 2023-02-06 · M 7.8 - Pazarcik earthquake, Kahramanmaras earthquake sequence | [3 arrays](2023/2023_02_06_M7.8_Pazarcik_us6000jllz/fast/README.md) | Pending |
+| 2023-03-16 · M 7.0 - Kermadec Islands region | [2 arrays](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/fast/README.md) | Pending |
 | 2023-04-02 · M 7.0 - 40 km ESE of Ambunti, Papua New Guinea | [1 arrays](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/fast/README.md) | Pending |
 | 2023-04-14 · M 7.0 - Java, Indonesia | [2 arrays](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/fast/README.md) | Pending |
 | 2023-04-24 · M 7.1 - Kermadec Islands, New Zealand | [2 arrays](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/fast/README.md) | Pending |
+| 2023-04-24 · M 7.1 - 171 km SSE of Teluk Dalam, Indonesia | [1 arrays](2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/fast/README.md) | Pending |
 | 2023-05-10 · M 7.6 - 82 km WNW of Hihifo, Tonga | [1 arrays](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/fast/README.md) | Pending |
 | 2023-05-19 · M 7.7 - southeast of the Loyalty Islands | [5 arrays](2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/fast/README.md) | Pending |
 | 2023-05-20 · M 7.1 - southeast of the Loyalty Islands | [3 arrays](2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/fast/README.md) | Pending |
@@ -331,15 +337,25 @@ Completed outcomes · Fast 335/401 · Full 0/401
 | 2023-11-08 · M 7.1 - Banda Sea | [1 arrays](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/fast/README.md) | Pending |
 | 2023-12-02 · M 7.6 - 19 km E of Gamut, Philippines | [4 arrays](2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/fast/README.md) | Pending |
 | 2023-12-07 · M 7.1 - 118 km S of Isangel, Vanuatu | [4 arrays](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/fast/README.md) | Pending |
+| 2024-01-01 · M 7.5 - 2024 Noto Peninsula, Japan Earthquake | [2 arrays](2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/fast/README.md) | Pending |
+| 2024-01-22 · M 7.0 - 128 km WNW of Aykol, China | [5 arrays](2024/2024_01_22_M7.0_Aykol_China_us7000lsze/fast/README.md) | Pending |
+| 2024-04-02 · M 7.4 - 15 km S of Hualien City, Taiwan | [3 arrays](2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/fast/README.md) | Pending |
 | 2024-06-28 · M 7.2 - 10 km WSW of Atiquipa, Peru | [3 arrays](2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/fast/README.md) | Pending |
 | 2024-07-19 · M 7.4 - 41 km ESE of San Pedro de Atacama, Chile | [4 arrays](2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/fast/README.md) | Pending |
+| 2024-12-05 · M 7.0 - 2024 Offshore Cape Mendocino, California Earthquake | [6 arrays](2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/fast/README.md) | Pending |
+| 2025-01-07 · M 7.1 - 2025 Southern Tibetan Plateau Earthquake | [4 arrays](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/fast/README.md) | Pending |
 | 2025-03-30 · M 7.0 - 61 km SSE of Pangai, Tonga | [3 arrays](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/fast/README.md) | Pending |
 | 2025-05-02 · M 7.4 - 2025 Drake Passage Earthquake | [5 arrays](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/fast/README.md) | Pending |
 | 2025-07-28 · M 7.0 - Macquarie Island region | [3 arrays](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/fast/README.md) | Pending |
 | 2025-08-22 · M 7.5 - 2025 Southern Drake Passage Earthquake | [5 arrays](2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/fast/README.md) | Pending |
+| 2025-09-13 · M 7.4 - 105 km E of Petropavlovsk-Kamchatsky, Russia | [3 arrays](2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/fast/README.md) | Pending |
+| 2025-09-18 · M 7.8 - 140 km E of Petropavlovsk-Kamchatsky, Russia | [3 arrays](2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/fast/README.md) | Pending |
 | 2025-10-10 · M 7.4 - 12 km E of Santiago, Philippines | [3 arrays](2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/fast/README.md) | Pending |
+| 2025-12-06 · M 7.0 - 2025 Hubbard Glacier Earthquake | [4 arrays](2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/fast/README.md) | Pending |
 | 2026-02-22 · M 7.1 - 57 km NNW of Kota Belud, Malaysia | [4 arrays](2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/fast/README.md) | Pending |
 | 2026-03-24 · M 7.5 - 158 km W of Neiafu, Tonga | [3 arrays](2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/fast/README.md) | Pending |
 | 2026-03-30 · M 7.3 - 51 km ENE of Luganville, Vanuatu | [2 arrays](2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/fast/README.md) | Pending |
+| 2026-04-20 · M 7.4 - 102 km ENE of Miyako, Japan | [3 arrays](2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/fast/README.md) | Pending |
 | 2026-06-07 · M 7.8 - 25 km SW of Kablalan, Philippines | [4 arrays](2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/fast/README.md) | Pending |
 | 2026-07-17 · M 7.3 - 60 km WSW of Puerto Madero, Mexico | [3 arrays](2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/fast/README.md) | Pending |
+| 2026-08-10 · M 7.4 - 4 km SSW of San José del Palmar, Colombia | [3 arrays](2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/fast/README.md) | Pending |
