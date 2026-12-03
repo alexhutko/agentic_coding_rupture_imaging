@@ -38,7 +38,7 @@ Luwuk Indonesia. Figure 6. Linear (left) and signed Nth-root (right) beam power 
 
 Movie. Luwuk Indonesia. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Asia (azimuth 305°). N stations = 39. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Japan (azimuth 10°)
+## East Asia (azimuth 10°)
 
 N stations = 20. P-wave passband 0.25–1 Hz.
 
