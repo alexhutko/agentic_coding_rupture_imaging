@@ -16,7 +16,7 @@ N stations = 729. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_NA_az045.pdf)**
 
-Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 45°). N stations = 729. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 729 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 45°). N stations = 729. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_NA_az045.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 120. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 320°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 120 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 120. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_EU_az320.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 68. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AS_az270.pdf)**
 
-Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 270°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 68 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 270°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_AS_az270.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 44. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AU_az185.pdf)**
 
-Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 185°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 44 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 185°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_AU_az185.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AU_az220.pdf)**
 
-Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 220°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 220°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_AU_az220.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 33. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for East of the Kuril Islands. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for East of the Kuril Islands. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 33 peak- normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 33. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](East_of_the_Kuril_Islands_fig2_summary_GLOBAL_LF.pdf)**
 
