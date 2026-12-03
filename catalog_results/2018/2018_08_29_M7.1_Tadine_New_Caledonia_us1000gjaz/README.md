@@ -38,7 +38,7 @@ Tadine New Caledonia. Figure 6. Linear (left) and signed Nth-root (right) beam p
 
 Movie. Tadine New Caledonia. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Alaska (azimuth 30°). N stations = 157. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Japan (azimuth 315°)
+## East Asia (azimuth 315°)
 
 N stations = 57. P-wave passband 0.25–1 Hz.
 
