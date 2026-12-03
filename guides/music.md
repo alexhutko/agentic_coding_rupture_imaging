@@ -1,5 +1,7 @@
 # MUSIC imaging of teleseismic P waves
 
+Compare the same Gorkha seismograms with the native MUSIC and BP trace policies, equal and density weights, and ordinary and aftershock-calibrated P times. Each comparison includes maps, rupture trajectories and a synchronized movie. [Trace policies](../validation/station-treatments/README.md#music-trace-policy) · [Station weights](../validation/station-treatments/README.md#station-weights) · [Aftershock correction](../validation/station-treatments/README.md#aftershock-slowness-correction)
+
 ## MUSIC, reference windows and slowness corrections
 
 **Does MUSIC amplitude measure moment or slip?** Its pseudospectrum measures how well predicted phases across the stations match a coherent signal. Its height changes with coherence, interference and noise. There is no physical calibration in metres of slip or newton metres. A multiple-CMT inversion can recover a scalar moment for each resolved subevent from calibrated, long-period waveforms and Green functions. [Meng et al., interpretation of MUSIC amplitude](https://doi.org/10.1029/2011JB008702) · [Tsai et al., multiple CMT](https://doi.org/10.1029/2005GL023813)

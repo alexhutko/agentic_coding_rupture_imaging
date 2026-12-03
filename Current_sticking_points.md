@@ -6,6 +6,8 @@
 
 The two MUSIC solvers select the same grid point in all 23 tested windows when they sum the same Fourier frequencies. Tohoku’s 0.25 Hz lower corner exposed a difference in default bin selection. [Direct solver comparison](validation/music-solver/README.md)
 
+For the Gorkha Alaska array, eight nearby earthquakes returned data at 34–36 mainshock stations each. Only one yielded enough coherent P arrivals for relocation. Full-resolution imaging therefore retains ordinary P times for this array. [Aftershock counts and location](validation/sebp/README.md#measuring-new-aftershock-records-in-the-full-preset)
+
 | Issue | Measured effect and action |
 |---|---|
 | Catalog first arrivals | Review begins with 285 imaged arrays whose first-P alignment or waveform coherence changes across the station or window tests. The 97 small arrays are shown separately. [Visual review](validation/mccc-review/README.md) |

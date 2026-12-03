@@ -964,21 +964,7 @@ def main():
     if row:
         ev["place"] = " ".join(ev_id.removesuffix("_" + row["id"]).split("_")[4:])
     # Familiar earthquake names can differ from the closest town in ComCat.
-    names = {
-        "2016-11-13T11:02": "Kaikōura, New Zealand",
-        "2011-03-11T05:46": "Tohoku, Japan",
-        "2010-02-27T06:34": "Maule, Chile",
-        "2008-05-12T06:28": "Wenchuan, China",
-        "2002-11-03T22:12": "Denali, Alaska",
-        "2018-09-28T10:02": "Palu, Indonesia",
-        "2015-04-25T06:11": "Gorkha, Nepal",
-        "2004-12-26T00:58": "Sumatra–Andaman",
-        "2015-09-16T22:54": "Illapel, Chile",
-        "2012-04-11T08:38": "Wharton Basin",
-        "2025-03-28T06:20": "Mandalay, Myanmar",
-        "2023-02-06T10:24": "Elbistan, Türkiye",
-    }
-    ev["place"] = names.get(str(ev["time"])[:16], ev["place"])
+    ev["place"] = bp_params.event_place(ev["time"], ev["place"])
     out_dir = os.path.join(args.outdir, ev_id)
     cache_dir = os.path.join(args.cachedir, ev_id)
     os.makedirs(out_dir, exist_ok=True)

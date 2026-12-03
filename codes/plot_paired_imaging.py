@@ -20,6 +20,11 @@ def footer(fig, caption):
 
 
 def save(fig, out, name):
+    heading = fig._suptitle
+    if heading is not None:
+        width = heading.get_window_extent(fig.canvas.get_renderer()).width
+        if width > .95 * fig.bbox.width:
+            heading.set_fontsize(heading.get_fontsize() * .95 * fig.bbox.width / width)
     fig.savefig(out / (name + ".png"), dpi=185)
     fig.savefig(out / (name + ".pdf"))
     plt.close(fig)
@@ -46,7 +51,7 @@ def products(
     cc,
     band,
     correction,
-    names=None, make_movie=True, footprint=None,
+    names=None, make_movie=True, footprint=None, region=None,
 ):
     from compare_imaging import LABELS, METHODS
 
@@ -62,9 +67,11 @@ def products(
     if prefix.startswith(("Gorkha_", "Tohoku_", "Wharton_", "Wenchuan_")):
         event = prefix.split("_")[0]
     event = "Wharton Basin" if event == "Wharton" else event
-    region = bp_plots.array_name(array)
+    region = region or bp_plots.array_name(array)
     title = f"M{ev['mag']:.1f} {event}   ·   {region}   ·   N stations = {len(ids)}"
-    height = [np.maximum(v - floor, 0) for v, floor in zip(fields, [nfreq if name == "MUSIC" else 0 for name in names], strict=True)]
+    height = [np.where(valid, np.maximum(v - floor, 0), 0) for v, floor in zip(fields, [nfreq if name == "MUSIC" else 0 for name in names], strict=True)]
+    if correction:
+        title += "  ·  aftershock calibration"
     preferred = names.index("second_root_BP") if "second_root_BP" in names else names.index("MUSIC")
     j = int(np.argmax(height[preferred][:, valid].max(axis=1)))
     caption = (
@@ -78,7 +85,8 @@ def products(
             ax, np.ma.array(values.reshape(shape), mask=~valid.reshape(shape)), grid
         )
         bp_plots.draw_base(ax, grid, ev, ticks=True, scale=scale)
-        bp_plots.array_arrow(ax, az, label="")
+        if array != "GLOBAL_LF":
+            bp_plots.array_arrow(ax, az, label="")
         ax.xaxis.set_major_locator(MaxNLocator(3))
         ax.yaxis.set_major_locator(MaxNLocator(3))
         ax.tick_params(labelsize=7, pad=2)

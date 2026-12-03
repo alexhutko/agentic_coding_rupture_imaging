@@ -78,6 +78,9 @@ catalog_site = REPO / "catalog_results"
 DOCS += tuple(str(p.relative_to(REPO)) for p in
               [catalog_site / "README.md", *sorted(catalog_site.glob("[0-9][0-9][0-9][0-9]/*/README.md"))]
               if p.is_file() and p.resolve() == p)
+paired_site = REPO / "paired_results"
+DOCS += tuple(str(p.relative_to(REPO)) for p in [paired_site/"README.md",
+              *sorted(paired_site.glob("[0-9][0-9][0-9][0-9]/*/*/README.md"))] if p.is_file() and p.resolve()==p)
 WEB = "https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/main/"
 STYLE = """
 @page {size:Letter;margin:.7in; @bottom-right {content:counter(page);font:9pt sans-serif;color:#566}}
@@ -120,7 +123,7 @@ def print_docs(names):
         }
 
     for name in names:
-        catalog_page = re.fullmatch(r"catalog_results/(?:[0-9]{4}/[\w.-]+/)?README\.md", name)
+        catalog_page = re.fullmatch(r"(?:catalog_results/(?:[0-9]{4}/[\w.-]+/)?|paired_results/(?:[0-9]{4}/[\w.-]+/(?:fast|full)/)?)README\.md", name)
         if name not in DOCS and not (catalog_page and (REPO / name).resolve() == REPO / name):
             raise ValueError("Unknown document")
         if name in TEXT_TITLES or (name.endswith(".txt") and not (REPO / name).is_symlink()):

@@ -187,6 +187,8 @@ def main(argv=None):
         help="compare normalization, density weights and first-P correlation on the same earthquake",
     )
     parser.add_argument("--cpus", type=int, default=1)
+    parser.add_argument("--option-media", action="store_true",
+                        help="with --matrix, draw paired figures and movies for trace policy, station weights and calibration")
     parser.add_argument(
         "--offline",
         action="store_true",
@@ -204,6 +206,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     if args.matrix and args.method != "compare":
         parser.error("Use --matrix with --method compare.")
+    if args.option_media and (not args.matrix or args.trace_policy == "music" or args.station_weights == "equal"):
+        parser.error("Use --option-media with --method compare --matrix --trace-policy bp.")
     params = (args.origin, args.latitude, args.longitude, args.depth, args.magnitude)
     if (args.example or args.event) and (
         any(x is not None for x in params) or args.name
@@ -267,6 +271,7 @@ def main(argv=None):
     if args.sebp_table and args.corrections == "auto":
         parser.error("Choose --slowness-table for one array or --corrections auto for all arrays.")
     automatic = not fast and not args.sebp_table and args.corrections in (None, "auto")
+    calibration_dir = (args.calibration_dir or args.work / "calibrations").resolve()
     corrected = args.corrections == "slowness" or (
         args.corrections is None and bool(args.sebp_table)
     )
@@ -309,6 +314,8 @@ def main(argv=None):
         dest /= args.array
     if table:
         dest /= "slowness" if corrected else "uncorrected-matched"
+    elif not fast and args.corrections == "none":
+        dest /= "uncorrected"
     if args.trace_policy or args.station_weights:
         dest /= "-".join(x for x in (args.trace_policy, args.station_weights) if x)
     if args.matrix:
@@ -355,14 +362,14 @@ def main(argv=None):
         MKL_NUM_THREADS="1",
         NUMBA_NUM_THREADS=str(args.cpus),
     )
-    policy = args.trace_policy or ("bp" if args.method == "bp" else "music")
+    policy = args.trace_policy or ("bp" if args.method == "bp" or args.option_media else "music")
     shared = ["--trace-policy", policy]
     if args.station_weights:
         shared += ["--station-weights", args.station_weights]
     if corrected:
         shared += ["--sebp-table", str(table.resolve())]
     elif automatic:
-        shared += ["--auto-sebp-dir", str((args.calibration_dir or args.work / "calibrations").resolve())]
+        shared += ["--auto-sebp-dir", str(calibration_dir)]
     bp = [
         sys.executable,
         str(HERE / "run_BP.py"),
@@ -410,11 +417,24 @@ def main(argv=None):
         bp.append("-nolf")
     if not args.movie:
         bp.append("-noanim")
-    if args.method != "bp":
+    if args.method != "bp" or automatic:
         bp.append("-align-only")
     result = subprocess.run(bp, env=env)
     if result.returncode:
         raise SystemExit(result.returncode)
+    if automatic:
+        calibrate = [sys.executable, str(HERE / "calibrate_aftershocks.py"), str(dest / name),
+                     "--out", str(calibration_dir), "--data-cache", str(args.work.resolve() / "data/restart/fdsn")]
+        if args.offline:
+            calibrate.append("--offline")
+        subprocess.run(calibrate, env=env, check=True)
+        if args.method == "bp":
+            # The first pass supplies the accepted channels before selecting a calibration.
+            # Reuse the same records and MCCC settings for the full native BP figures.
+            science = [part for part in bp if part != "-align-only"]
+            if "-prepared" not in science:
+                science.append("-prepared")
+            subprocess.run(science, env=env, check=True)
     if args.method != "bp":
         scan = [
             sys.executable,
@@ -439,6 +459,8 @@ def main(argv=None):
             scan += ["--end", str(args.end)]
         if args.matrix:
             scan.append("--matrix")
+        if args.option_media:
+            scan.append("--option-media")
         if not args.movie:
             scan.append("--no-movie")
         if args.method == "music":

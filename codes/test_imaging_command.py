@@ -22,7 +22,10 @@ class ImagingCommand(unittest.TestCase):
             for preset in ("fast", "full"):
                 run.reset_mock()
                 main(["--method", "compare", "--event", "Gorkha", "--preset", preset, "--work", folder])
-                prep, scan = [call.args[0] for call in run.call_args_list]
+                commands = [call.args[0] for call in run.call_args_list]
+                prep, scan = commands[0], commands[-1]
+                self.assertEqual(any(any("calibrate_aftershocks.py" in x for x in cmd) for cmd in commands),
+                                 preset == "full")
                 for command in (prep, scan):
                     self.assertEqual("--auto-sebp-dir" in command, preset == "full")
                     self.assertNotIn("--sebp-table", command)

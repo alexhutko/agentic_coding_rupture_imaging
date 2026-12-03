@@ -4,16 +4,16 @@ import csv
 from pathlib import Path
 
 import matplotlib
+
 matplotlib.use("Agg")
+import bp_params
+import bp_plots
 import matplotlib.pyplot as plt
+import numpy as np
 from matplotlib.colors import Normalize
 from matplotlib.ticker import MaxNLocator
-import numpy as np
-from scipy.signal import find_peaks
-
-import bp_plots
-import bp_stack
 from plot_paired_imaging import footer, save
+from scipy.signal import find_peaks
 
 LABELS = {"second_root_BP": "Second-root BP (N = 2)", "MUSIC": "MUSIC"}
 SHORT = {"second_root_BP": "BP", "MUSIC": "MUSIC"}
@@ -22,7 +22,9 @@ SHORT = {"second_root_BP": "BP", "MUSIC": "MUSIC"}
 def panel(ax, grid, ev, field, valid, az, scale=False):
     """Draw all maps of a comparison on the same geographical axes."""
     shape = (len(grid["lat_vec"]), len(grid["lon_vec"]))
-    im = bp_plots.draw_image(ax, np.ma.array(field.reshape(shape), mask=~valid.reshape(shape)), grid)
+    im = bp_plots.draw_image(
+        ax, np.ma.array(field.reshape(shape), mask=~valid.reshape(shape)), grid
+    )
     bp_plots.draw_base(ax, grid, ev, ticks=True, scale=scale)
     if np.isfinite(az):
         bp_plots.array_arrow(ax, az, "")
@@ -37,8 +39,25 @@ def relative(x):
     return x / max(float(np.max(x)), np.finfo(float).tiny)
 
 
-def report(out, prefix, title, ev, geometry, valid, az, band, times, fields, positions,
-           footprint, labels, filenames, movie, paired_name, snapshots=True):
+def report(
+    out,
+    prefix,
+    title,
+    ev,
+    geometry,
+    valid,
+    az,
+    band,
+    times,
+    fields,
+    positions,
+    footprint,
+    labels,
+    filenames,
+    movie,
+    paired_name,
+    snapshots=True,
+):
     """One summary and movie per solution, plus a common-axis movie for two solutions.
 
     A solution can be a method or a processing choice for one method. MUSIC fields
@@ -50,142 +69,423 @@ def report(out, prefix, title, ev, geometry, valid, az, band, times, fields, pos
     peaks = [f.max(axis=1) for f in fields]
     kernels = [relative(np.where(valid, f, 0)) for f in footprint]
     sums = [relative(f.sum(axis=0)) for f in fields]
-    selected = [(pk[1] >= .05) & pk[2] & ~pk[3] for pk in positions]
+    selected = [(pk[1] >= 0.05) & pk[2] & ~pk[3] for pk in positions]
     shown = times[np.logical_or.reduce(selected)]
-    norm_time = Normalize(float(shown.min()) if len(shown) > 1 else 0,
-                          max(1, float(shown.max()) if len(shown) else times[-1]))
+    norm_time = Normalize(
+        float(shown.min()) if len(shown) > 1 else 0,
+        max(1, float(shown.max()) if len(shown) else times[-1]),
+    )
     for i, label in enumerate(labels):
-        fig, (ax, curve) = plt.subplots(1, 2, figsize=(8.0, 4.4), gridspec_kw={"width_ratios":[1.05,1]})
-        fig.subplots_adjust(left=.07, right=.97, bottom=.31, top=.79, wspace=.32)
-        fig.suptitle(title + "\n" + label, fontsize=12, y=.97)
+        fig, (ax, curve) = plt.subplots(
+            1, 2, figsize=(8.0, 4.4), gridspec_kw={"width_ratios": [1.05, 1]}
+        )
+        fig.subplots_adjust(left=0.07, right=0.97, bottom=0.31, top=0.79, wspace=0.32)
+        fig.suptitle(title + "\n" + label, fontsize=12, y=0.97)
         im = panel(ax, grid, ev, sums[i], valid, az, True)
         pk = positions[i]
         glat, glon = geometry[:2]
         mask = selected[i]
-        dots = ax.scatter(glon[pk[0][mask]], glat[pk[0][mask]], c=times[mask], cmap="viridis",
-                          norm=norm_time, s=10+22*pk[1][mask], edgecolor="white", linewidth=.5, zorder=10)
+        dots = ax.scatter(
+            glon[pk[0][mask]],
+            glat[pk[0][mask]],
+            c=times[mask],
+            cmap="viridis",
+            norm=norm_time,
+            s=10 + 22 * pk[1][mask],
+            edgecolor="white",
+            linewidth=0.5,
+            zorder=10,
+        )
         ax.set_title("Time-integrated radiation", fontsize=10)
-        curve.plot(times,relative(peaks[i]),color="#262c35",lw=1.3)
-        curve.scatter(times[mask],pk[1][mask],c=times[mask],cmap="viridis",norm=norm_time,s=14,zorder=3)
-        curve.set(xlim=(0,max(1,times[-1])),ylim=(0,1.05),xlabel="Time after origin (s)",
-                  ylabel="Relative peak height" if "MUSIC" in label else "Relative peak beam power")
-        curve.set_title("Peak through time",fontsize=10)
-        for artist, left, text in ((im,.10,"Relative time integral"),(dots,.57,"Time after origin (s)")):
-            cb=fig.colorbar(artist,cax=fig.add_axes([left,.205,.30,.022]),orientation="horizontal")
-            cb.ax.tick_params(labelsize=7); cb.set_label(text,fontsize=8)
-        footer(fig,f"{title}. {band[0]:g}–{band[1]:g} Hz. Each map is scaled by its own largest time integral. Colored circles mark isolated interior maxima above 5% of the event peak. The star marks the hypocenter. MUSIC height is measured above its noise-subspace background.")
-        save(fig,out,prefix+"_"+filenames[i]+"_fig2_summary")
+        curve.plot(times, relative(peaks[i]), color="#262c35", lw=1.3)
+        curve.scatter(
+            times[mask], pk[1][mask], c=times[mask], cmap="viridis", norm=norm_time, s=14, zorder=3
+        )
+        curve.set(
+            xlim=(0, max(1, times[-1])),
+            ylim=(0, 1.05),
+            xlabel="Time after origin (s)",
+            ylabel="Relative peak height" if "MUSIC" in label else "Relative peak beam power",
+        )
+        curve.set_title("Peak through time", fontsize=10)
+        for artist, left, text in (
+            (im, 0.10, "Relative time integral"),
+            (dots, 0.57, "Time after origin (s)"),
+        ):
+            cb = fig.colorbar(
+                artist, cax=fig.add_axes([left, 0.205, 0.30, 0.022]), orientation="horizontal"
+            )
+            cb.ax.tick_params(labelsize=7)
+            cb.set_label(text, fontsize=8)
+        footer(
+            fig,
+            f"{title}. {band[0]:g}–{band[1]:g} Hz. Each map is scaled by its own largest time integral. Colored circles mark isolated interior maxima above 5% of the event peak. The star marks the hypocenter. MUSIC height is measured above its noise-subspace background.",
+        )
+        save(fig, out, prefix + "_" + filenames[i] + "_fig2_summary")
         if snapshots:
-            idx,_=find_peaks(peaks[i])
-            rank=sorted(set(idx)|{int(peaks[i].argmax())},key=lambda j:peaks[i][j],reverse=True)
-            chosen=sorted(rank[:2])
-            fig,axs=plt.subplots(1,1+len(chosen),figsize=(3.15*(1+len(chosen)),4.3),squeeze=False)
-            fig.subplots_adjust(left=.075,right=.975,top=.76,bottom=.29,wspace=.25)
-            fig.suptitle(title+"\n"+label,fontsize=12,y=.97)
-            maps=[kernels[i],*[relative(fields[i][j]) for j in chosen]]
-            titles=["Point-source response",*[f"{times[j]:g} s  ·  {relative(peaks[i])[j]:.0%} of peak" for j in chosen]]
-            for k,(a,v,t) in enumerate(zip(axs.flat,maps,titles,strict=True)):
-                im=panel(a,grid,ev,v,valid,az,k==len(maps)-1);a.set_title(t,fontsize=9)
-                if k==0 and kernels[i][valid].min()<.5:
-                    a.contour(lon,lat,kernels[i].reshape(len(lat),len(lon)),levels=[.5],colors="black",linewidths=.8)
-            cb=fig.colorbar(im,cax=fig.add_axes([.30,.195,.40,.018]),orientation="horizontal")
-            cb.set_label("Fraction of each map maximum",fontsize=8);cb.ax.tick_params(labelsize=7)
-            footer(fig,f"{title}. The first map shows the time-integrated second-root point-source response on the same stations and weights. Its black contour is half power. Observed snapshots show the strongest pulse and, when present, the next strongest local peak. Each snapshot uses its own maximum.")
-            save(fig,out,prefix+"_"+filenames[i]+"_fig4_resolution")
+            idx, _ = find_peaks(peaks[i])
+            rank = sorted(
+                set(idx) | {int(peaks[i].argmax())}, key=lambda j: peaks[i][j], reverse=True
+            )
+            chosen = sorted(rank[:2])
+            fig, axs = plt.subplots(
+                1, 1 + len(chosen), figsize=(3.15 * (1 + len(chosen)), 4.3), squeeze=False
+            )
+            fig.subplots_adjust(left=0.075, right=0.975, top=0.76, bottom=0.29, wspace=0.25)
+            fig.suptitle(title + "\n" + label, fontsize=12, y=0.97)
+            maps = [kernels[i], *[relative(fields[i][j]) for j in chosen]]
+            titles = [
+                "Point-source response",
+                *[f"{times[j]:g} s  ·  {relative(peaks[i])[j]:.0%} of peak" for j in chosen],
+            ]
+            for k, (a, v, t) in enumerate(zip(axs.flat, maps, titles, strict=True)):
+                im = panel(a, grid, ev, v, valid, az, k == len(maps) - 1)
+                a.set_title(t, fontsize=9)
+                if k == 0 and kernels[i][valid].min() < 0.5:
+                    a.contour(
+                        lon,
+                        lat,
+                        kernels[i].reshape(len(lat), len(lon)),
+                        levels=[0.5],
+                        colors="black",
+                        linewidths=0.8,
+                    )
+            cb = fig.colorbar(
+                im, cax=fig.add_axes([0.30, 0.195, 0.40, 0.018]), orientation="horizontal"
+            )
+            cb.set_label("Fraction of each map maximum", fontsize=8)
+            cb.ax.tick_params(labelsize=7)
+            footer(
+                fig,
+                f"{title}. The first map shows the time-integrated second-root point-source response on the same stations and weights. Its black contour is half power. Observed snapshots show the strongest pulse and, when present, the next strongest local peak. Each snapshot uses its own maximum.",
+            )
+            save(fig, out, prefix + "_" + filenames[i] + "_fig4_resolution")
     if movie:
-        for i,label in enumerate(labels):
-            animate(out/(prefix+"_"+filenames[i]+".mp4"),title,ev,grid,valid,az,band,times,
-                    [fields[i]],[positions[i]],[sums[i]],[label])
-        if len(labels)>1:
-            animate(out/(prefix+"_"+paired_name+".mp4"),title,ev,grid,valid,az,band,times,
-                    fields,positions,sums,labels)
+        for i, label in enumerate(labels):
+            animate(
+                out / (prefix + "_" + filenames[i] + ".mp4"),
+                title,
+                ev,
+                grid,
+                valid,
+                az,
+                band,
+                times,
+                [fields[i]],
+                [positions[i]],
+                [sums[i]],
+                [label],
+            )
+        if len(labels) > 1:
+            animate(
+                out / (prefix + "_" + paired_name + ".mp4"),
+                title,
+                ev,
+                grid,
+                valid,
+                az,
+                band,
+                times,
+                fields,
+                positions,
+                sums,
+                labels,
+            )
 
 
-def animate(path,title,ev,grid,valid,az,band,times,fields,positions,integrals,labels):
+def animate(path, title, ev, grid, valid, az, band, times, fields, positions, integrals, labels):
     """Reuse the catalog's cached coastlines while FFmpeg receives each frame."""
     from movie_frames import BeamMovieWriter
-    n=len(labels)
-    fig,axs=plt.subplots(1,n,figsize=(8 if n==2 else 5.6,5.0),dpi=100,squeeze=False)
-    fig.subplots_adjust(left=.10,right=.95,top=.77,bottom=.26,wspace=.27)
-    fig.suptitle(title,fontsize=12,y=.975)
-    clock=fig.text(.52,.903,"",ha="center",fontsize=10)
-    images=[];marks=[];maxima=[float(f.max()) for f in fields]
-    for i,ax in enumerate(axs.flat):
-        images.append(panel(ax,grid,ev,integrals[i],valid,az,i==n-1))
-        ax.set_title(labels[i],fontsize=9)
-        marks.append(ax.plot([],[],"o",ms=6,mec="black",zorder=10)[0])
-    cb=fig.colorbar(images[0],cax=fig.add_axes([.33,.185,.34,.02]),orientation="horizontal")
-    cb.set_label("Fraction of event maximum",fontsize=8);cb.ax.tick_params(labelsize=7)
-    footer(fig,f"{band[0]:g}–{band[1]:g} Hz. Open circles mark isolated interior maxima above 5% and dots mark other maxima. First and last frames show the time integral scaled by its own maximum. The star is the hypocenter.")
+
+    n = len(labels)
+    fig, axs = plt.subplots(1, n, figsize=(8 if n == 2 else 5.6, 5.0), dpi=100, squeeze=False)
+    fig.subplots_adjust(left=0.10, right=0.95, top=0.77, bottom=0.26, wspace=0.27)
+    first, dot, rest = title.partition("·")
+    heading = first.strip() + "\n" + rest.strip() if dot else title
+    artist = fig.suptitle(heading, fontsize=12, y=0.987, linespacing=1.05)
+    width = artist.get_window_extent(fig.canvas.get_renderer()).width
+    artist.set_fontsize(min(12, 12 * 0.94 * fig.bbox.width / max(width, 1)))
+    clock = fig.text(0.5, 0.869, "", ha="center", fontsize=10)
+    images = []
+    marks = []
+    maxima = [float(f.max()) for f in fields]
+    for i, ax in enumerate(axs.flat):
+        images.append(panel(ax, grid, ev, integrals[i], valid, az, i == n - 1))
+        ax.set_title(labels[i], fontsize=9)
+        marks.append(ax.plot([], [], "o", ms=6, mec="black", zorder=10)[0])
+    cb = fig.colorbar(
+        images[0], cax=fig.add_axes([0.33, 0.185, 0.34, 0.02]), orientation="horizontal"
+    )
+    cb.set_label("Fraction of event maximum", fontsize=8)
+    cb.ax.tick_params(labelsize=7)
+    footer(
+        fig,
+        f"{band[0]:g}–{band[1]:g} Hz. Open circles mark isolated interior maxima above 5% and dots mark other maxima. First and last frames show the time integral scaled by its own maximum. The star is the hypocenter.",
+    )
     # The writer draws static geography separately from the moving power maps.
-    placeholder=fig.text(0,0,"")
-    writer=BeamMovieWriter(maps=images,markers=marks,time_label=clock,cursor=placeholder,
-                           legend=placeholder,fps=4,codec="libx264",extra_args=["-threads","1","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-movflags","+faststart"])
-    shape=(len(grid["lat_vec"]),len(grid["lon_vec"]))
+    placeholder = fig.text(0, 0, "")
+    writer = BeamMovieWriter(
+        maps=images,
+        markers=marks,
+        time_label=clock,
+        cursor=placeholder,
+        legend=placeholder,
+        fps=4,
+        codec="libx264",
+        extra_args=[
+            "-threads",
+            "1",
+            "-preset",
+            "veryfast",
+            "-crf",
+            "20",
+            "-pix_fmt",
+            "yuv420p",
+            "-movflags",
+            "+faststart",
+        ],
+    )
+    shape = (len(grid["lat_vec"]), len(grid["lon_vec"]))
     try:
-        with writer.saving(fig,str(path),100):
-            for j in [None,*range(len(times)),None]:
-                clock.set_text("Time-integrated image" if j is None else f"{times[j]:g} s after origin")
-                for k,im in enumerate(images):
-                    v=integrals[k] if j is None else fields[k][j]/max(maxima[k],1e-30)
-                    im.set_data(np.ma.array(v.reshape(shape),mask=~valid.reshape(shape)))
-                    dot=marks[k];dot.set_visible(j is not None)
+        with writer.saving(fig, str(path), 100):
+            for j in [None, *range(len(times)), None]:
+                clock.set_text(
+                    "Time-integrated image" if j is None else f"{times[j]:g} s after origin"
+                )
+                for k, im in enumerate(images):
+                    v = integrals[k] if j is None else fields[k][j] / max(maxima[k], 1e-30)
+                    im.set_data(np.ma.array(v.reshape(shape), mask=~valid.reshape(shape)))
+                    dot = marks[k]
+                    dot.set_visible(j is not None)
                     if j is not None:
-                        loc,amp,clean,edge=positions[k]
-                        y,x=np.unravel_index(loc[j],shape);good=amp[j]>=.05 and clean[j] and not edge[j]
-                        dot.set_data([grid["lon_vec"][x]],[grid["lat_vec"][y]])
-                        dot.set_markersize(6 if good else 2.6);dot.set_markerfacecolor("none" if good else "black")
+                        loc, amp, clean, edge = positions[k]
+                        y, x = np.unravel_index(loc[j], shape)
+                        good = amp[j] >= 0.05 and clean[j] and not edge[j]
+                        dot.set_data([grid["lon_vec"][x]], [grid["lat_vec"][y]])
+                        dot.set_markersize(6 if good else 2.6)
+                        dot.set_markerfacecolor("none" if good else "black")
                 writer.grab_frame()
     finally:
         plt.close(fig)
 
 
+def option_pair(
+    out,
+    slug,
+    ev,
+    array,
+    method,
+    geometry,
+    valid,
+    band,
+    times,
+    treatments,
+    station_count,
+    movie=True,
+):
+    """Two processing choices on exactly the same channels, source grid and clock."""
+    glat, glon, lat, lon = geometry
+    grid = dict(lat_vec=lat, lon_vec=lon)
+    title = f"M{ev['mag']:.1f} {ev['place']}  ·  {bp_plots.array_name(array)}  ·  {LABELS[method]}  ·  N stations = {station_count}"
+    fig, axes = plt.subplots(2, 2, figsize=(8.2, 7.8), height_ratios=(1.25, 1))
+    fig.subplots_adjust(left=0.10, right=0.96, top=0.87, bottom=0.265, hspace=0.46, wspace=0.30)
+    fig.suptitle(
+        title.replace("  ·  " + LABELS[method], "\n" + LABELS[method]), fontsize=12, y=0.975
+    )
+    labels, fields, positions, sums = [], [], [], []
+    histories = []
+    azimuth = np.nan
+    for i, (label, field, position, lobes, azimuth) in enumerate(treatments):
+        labels.append(label)
+        fields.append(field)
+        positions.append(position)
+        sums.append(relative(field.sum(axis=0)))
+        a = axes[0, i]
+        im = panel(a, grid, ev, sums[i], valid, azimuth, scale=i == 1)
+        a.set_title(label, fontsize=11)
+        index, amplitude, isolated, boundary = position
+        include = (amplitude >= 0.05) & isolated & ~boundary
+        histories.append((index, include))
+        t, x, y, h, ok = lobes
+        color = ("#13667b", "#ae4828")[i]
+        axes[1, 0].plot(
+            np.where(ok, x, np.nan),
+            np.where(ok, y, np.nan),
+            ".-",
+            lw=1.1,
+            ms=4,
+            color=color,
+            label=label,
+        )
+        axes[1, 1].plot(t, h, ("-", "--")[i], lw=1.3, color=color, label=label)
+    shown = times[histories[0][1] | histories[1][1]]
+    clock = Normalize(
+        float(shown[0]) if len(shown) > 1 else 0,
+        max(1, float(shown[-1]) if len(shown) else times[-1]),
+    )
+    for a, (idx, ok) in zip(axes[0], histories, strict=True):
+        pos = a.scatter(
+            glon[idx[ok]],
+            glat[idx[ok]],
+            c=times[ok],
+            cmap="viridis",
+            norm=clock,
+            s=13,
+            edgecolor="white",
+            lw=0.4,
+            zorder=10,
+        )
+    axes[1, 0].plot(0, 0, "k*", ms=8)
+    axes[1, 0].set(
+        aspect="equal",
+        xlabel="East of hypocenter (km)",
+        ylabel="North of hypocenter (km)",
+        title="Trajectory of the half-height lobe",
+    )
+    axes[1, 1].set(
+        xlabel="Time after origin (s)",
+        ylabel="Relative MUSIC height" if method == "MUSIC" else "Relative beam power",
+        title="Peak through time",
+        ylim=(0, 1.05),
+    )
+    axes[1, 1].legend(frameon=False, fontsize=8)
+    for artist, left, label in [
+        (im, 0.13, "Relative time integral"),
+        (pos, 0.60, "Time after origin (s)"),
+    ]:
+        cb = fig.colorbar(
+            artist, cax=fig.add_axes([left, 0.16, 0.27, 0.015]), orientation="horizontal"
+        )
+        cb.set_label(label, fontsize=8)
+        cb.ax.tick_params(labelsize=7)
+    footer(
+        fig,
+        f"Each map shows its own normalized time integral at {band[0]:g}–{band[1]:g} Hz. "
+        "Dots mark isolated interior peaks above 5%. Tracks join consecutive half-height centroids when the next lobe is below 80% of the largest. "
+        "Both treatments use the same stations, map and source times. Peak height is normalized separately.",
+    )
+    save(fig, out, slug)
+    if movie:
+        animate(
+            out / (slug + ".mp4"),
+            title,
+            ev,
+            grid,
+            valid,
+            azimuth,
+            band,
+            times,
+            fields,
+            positions,
+            sums,
+            labels,
+        )
+
+
 def event_figures(out, event, arrays, methods):
     """Figure 5 compares all arrays using measurements retained after the grid was released."""
     from matplotlib.lines import Line2D
-    out=Path(out)
-    name=event.get("place",event["id"])
+
+    out = Path(out)
+    name = bp_params.event_place(event["time"], event.get("place", event["id"]))
     fig, ax = plt.subplots(figsize=(8.4, 5.1))
-    fig.subplots_adjust(left=.08, right=.97, top=.89, bottom=.27)
+    fig.subplots_adjust(left=0.08, right=0.97, top=0.89, bottom=0.27)
     mid = event["lon"]
     coast, y = bp_plots.read_lines("coast_110m.txt")
-    x = (coast-mid+180) % 360 - 180 + mid
+    x = (coast - mid + 180) % 360 - 180 + mid
     x[1:][np.abs(np.diff(x)) > 180] = np.nan
-    ax.plot(x, y, color=".45", lw=.4)
+    ax.plot(x, y, color=".45", lw=0.4)
     for i, (array, folder) in enumerate(arrays):
         with next(Path(folder).glob("*_stations.tsv")).open() as stream:
             rows = [r for r in csv.DictReader(stream, delimiter="\t") if r["trial"] == "common"]
         slon = np.array([float(r["longitude"]) for r in rows])
         slat = [float(r["latitude"]) for r in rows]
-        ax.scatter((slon-mid+180)%360-180+mid, slat, s=13, marker="^", lw=.25, edgecolor="white",
-                   color=plt.get_cmap("tab20")(2*i%20), label=f"{array} ({len(rows)})")
+        ax.scatter(
+            (slon - mid + 180) % 360 - 180 + mid,
+            slat,
+            s=13,
+            marker="^",
+            lw=0.25,
+            edgecolor="white",
+            color=plt.get_cmap("tab20")(2 * i % 20),
+            label=f"{array} ({len(rows)})",
+        )
     ax.scatter(mid, event["lat"], marker="*", color="#24282c", s=100, zorder=5)
-    ax.set(xlim=(mid-180, mid+180), ylim=(-86,86), xlabel="Longitude", ylabel="Latitude",
-           title=f"M{event['mag']:.1f} {name}  ·  Station arrays")
+    ax.set(
+        xlim=(mid - 180, mid + 180),
+        ylim=(-86, 86),
+        xlabel="Longitude",
+        ylabel="Latitude",
+        title=f"M{event['mag']:.1f} {name}  ·  Station arrays",
+    )
     from matplotlib.ticker import FuncFormatter
-    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{(v+180)%360-180:g}°"))
+
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{(v + 180) % 360 - 180:g}°"))
     ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}°"))
-    ax.legend(loc="upper center",bbox_to_anchor=(.5,-.17),ncol=min(5,len(arrays)),fontsize=7,frameon=False)
-    footer(fig,"Triangles show stations retained after first-P alignment. Each color identifies one array and the numbers in parentheses give the station counts. The star marks the epicenter. A station can contribute to a regional and a low-frequency global array.")
-    save(fig,out,event["id"]+"_station_arrays")
+    ax.legend(
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.17),
+        ncol=min(5, len(arrays)),
+        fontsize=7,
+        frameon=False,
+    )
+    footer(
+        fig,
+        "Triangles show stations retained after first-P alignment. Each color identifies one array and the numbers in parentheses give the station counts. The star marks the epicenter. A station can contribute to a regional and a low-frequency global array.",
+    )
+    save(fig, out, event["id"] + "_station_arrays")
     for method in methods:
-        fig,(ax,bx)=plt.subplots(1,2,figsize=(8.8,5.2),gridspec_kw={"width_ratios":(1,1.12)})
-        fig.subplots_adjust(left=.09,right=.97,top=.82,bottom=.32,wspace=.31)
-        recorded=[]
-        for i,(array,folder) in enumerate(arrays):
-            file=next(Path(folder).glob("*_lobes.tsv"))
+        fig, (ax, bx) = plt.subplots(
+            1, 2, figsize=(8.8, 5.2), gridspec_kw={"width_ratios": (1, 1.12)}
+        )
+        fig.subplots_adjust(left=0.09, right=0.97, top=0.82, bottom=0.32, wspace=0.31)
+        recorded = []
+        for i, (array, folder) in enumerate(arrays):
+            file = next(Path(folder).glob("*_lobes.tsv"))
             with file.open() as f:
-                rows=[r for r in csv.DictReader(f,delimiter="\t") if r["method"]==method and r["trial"]=="common" and float(r["contour_fraction"])==.50]
-            t,x,y,h=np.array([[float(r[c]) for r in rows] for c in ("source_time_s","east_km","north_km","relative_height")])
-            ok=np.array([r["touches_boundary"]=="0" and float(r["rival_fraction"])<.8 for r in rows])&(h>=.05)
-            color=plt.get_cmap("tab20")(2*i%20)
-            ax.plot(np.where(ok,x,np.nan),np.where(ok,y,np.nan),".-",ms=4,lw=1,color=color)
-            bx.plot(t,h,color=color,lw=1.1)
-            recorded.append(Line2D([],[],color=color,label=array,lw=1.6))
-        ax.plot(0,0,"*",color="#24282c",ms=10);ax.set_aspect("equal",adjustable="datalim")
-        ax.set(xlabel="East of hypocenter (km)",ylabel="North of hypocenter (km)",title="Migration of coherent radiation")
-        bx.set(xlabel="Time after origin (s)",ylabel="Relative peak height",title="Peak through time",ylim=(0,1.06))
-        fig.suptitle(f"M{event['mag']:.1f} {name}   ·   {LABELS[method]}",fontsize=13)
-        fig.legend(handles=recorded,loc="lower center",bbox_to_anchor=(.5,.135),ncol=min(5,len(recorded)),fontsize=8)
-        footer(fig,"Figure 5. Each color identifies one array. Positions are the centroids of connected half-height lobes. A track breaks at map edges, below 5% height or when another lobe reaches 80% of the largest. Curves use each array’s own event maximum. The star marks the hypocenter.")
-        save(fig,out,event["id"]+"_"+SHORT[method]+"_fig5_arrays")
+                rows = [
+                    r
+                    for r in csv.DictReader(f, delimiter="\t")
+                    if r["method"] == method
+                    and r["trial"] == "common"
+                    and float(r["contour_fraction"]) == 0.50
+                ]
+            t, x, y, h = np.array(
+                [
+                    [float(r[c]) for r in rows]
+                    for c in ("source_time_s", "east_km", "north_km", "relative_height")
+                ]
+            )
+            ok = np.array(
+                [r["touches_boundary"] == "0" and float(r["rival_fraction"]) < 0.8 for r in rows]
+            ) & (h >= 0.05)
+            color = plt.get_cmap("tab20")(2 * i % 20)
+            ax.plot(np.where(ok, x, np.nan), np.where(ok, y, np.nan), ".-", ms=4, lw=1, color=color)
+            bx.plot(t, h, color=color, lw=1.1)
+            recorded.append(Line2D([], [], color=color, label=array, lw=1.6))
+        ax.plot(0, 0, "*", color="#24282c", ms=10)
+        ax.set_aspect("equal", adjustable="datalim")
+        ax.set(
+            xlabel="East of hypocenter (km)",
+            ylabel="North of hypocenter (km)",
+            title="Migration of coherent radiation",
+        )
+        bx.set(
+            xlabel="Time after origin (s)",
+            ylabel="Relative peak height",
+            title="Peak through time",
+            ylim=(0, 1.06),
+        )
+        fig.suptitle(f"M{event['mag']:.1f} {name}   ·   {LABELS[method]}", fontsize=13)
+        fig.legend(
+            handles=recorded,
+            loc="lower center",
+            bbox_to_anchor=(0.5, 0.135),
+            ncol=min(5, len(recorded)),
+            fontsize=8,
+        )
+        footer(
+            fig,
+            "Figure 5. Each color identifies one array. Positions are the centroids of connected half-height lobes. A track breaks at map edges, below 5% height or when another lobe reaches 80% of the largest. Curves use each array’s own event maximum. The star marks the hypocenter.",
+        )
+        save(fig, out, event["id"] + "_" + SHORT[method] + "_fig5_arrays")

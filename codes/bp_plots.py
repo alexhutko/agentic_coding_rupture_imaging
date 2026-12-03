@@ -501,7 +501,7 @@ def caption_tail(res, par):
             res["fmax"],
             res["nroot"],
         )
-    )
+    ) + (" Aftershock-calibrated P travel times." if res.get("travel_times") == "SEBP" else "")
 
 
 def save_figure(fig, ev, out_dir, base, caption, make_pdf):

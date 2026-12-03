@@ -256,9 +256,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cpus", type=int, required=True)
     parser.add_argument("--ram-gb", type=float, required=True)
+    parser.add_argument("--wait", action="store_true", help="wait for shared CPU and RAM headroom")
     parser.add_argument("command", nargs=argparse.REMAINDER)
-    try:
-        sys.exit(run(parser.parse_args()))
-    except CapacityUnavailable as error:
-        print(error, file=sys.stderr)
-        sys.exit(os.EX_TEMPFAIL)
+    options = parser.parse_args()
+    while True:
+        try:
+            sys.exit(run(options))
+        except CapacityUnavailable as error:
+            if not options.wait:
+                print(error, file=sys.stderr)
+                sys.exit(os.EX_TEMPFAIL)
+            time.sleep(12)

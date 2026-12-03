@@ -44,6 +44,8 @@ def add_options(parser, default):
 
 def settings(args):
     """Resolve the two independent choices, preserving each method's native defaults."""
+    if args.sebp_table and getattr(args, "auto_sebp_dir", None):
+        raise ValueError("Choose one explicit correction table or automatic aftershock selection")
     if not np.isfinite(args.weight_radius_km) or args.weight_radius_km <= 0:
         raise ValueError("The neighbor radius must be positive and finite")
     for name in ("weight_file", "sebp_table"):

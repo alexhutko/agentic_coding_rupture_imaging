@@ -54,6 +54,13 @@ def tested_table(event, array, stations, band, directory, model="iasp91"):
         candidates.append((root / f"{study}_Europe_transfer_SEBP.tsv",
                            root / f"{study}_Europe_withheld.tsv", "Published European BP picks"))
     reason = "No tested correction for this event, array and band"
+    assessment = folder.parent / "assessment.tsv"
+    if assessment.is_file():
+        with assessment.open() as stream:
+            previous = next((r["assessment"] for r in csv.DictReader(stream, delimiter="\t")
+                             if r["array_or_aftershock"] == array), "")
+        if previous and not previous.startswith(("Published European BP picks,", "Aftershock waveforms,")):
+            reason = previous
     for table, holdouts, source in candidates:
         with holdouts.open() as stream:
             rows = list(csv.DictReader(stream, delimiter="\t"))

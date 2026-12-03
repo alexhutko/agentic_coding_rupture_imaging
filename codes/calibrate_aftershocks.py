@@ -1,0 +1,459 @@
+"""Measure and test an aftershock slowness calibration for a mainshock array.
+
+Cross-correlate the first P pulse of each smaller earthquake. Subtract the
+mainshock's measured station statics and locate that pulse with ordinary P
+times at the independently reported depth. The differences between apparent
+and catalog epicenters give the station slowness corrections of Meng et al.
+(2016). Locate each withheld earthquake again using only the other earthquakes
+to fit the correction. All location tests use the observed differential times.
+"""
+
+import argparse
+import csv
+import json
+from datetime import timedelta
+from io import StringIO
+from pathlib import Path
+
+import bp_align
+import bp_data
+import bp_stack
+import numpy as np
+import sebp
+from federated import Cache, atomic, exclusive
+from fit_sebp import fit
+from obspy import UTCDateTime
+from requests import RequestException
+from scipy.optimize import least_squares
+
+COMCAT = "https://earthquake.usgs.gov/fdsnws/event/1/query"
+
+
+def read_rows(path):
+    with path.open() as stream:
+        return list(csv.DictReader(stream, delimiter="\t"))
+
+
+def table(path, keys, rows):
+    buf = StringIO()
+    writer = csv.DictWriter(buf, keys, delimiter="\t", lineterminator="\n", extrasaction="ignore")
+    writer.writeheader()
+    writer.writerows(rows)
+    atomic(path, buf.getvalue().encode())
+
+
+def distributed(lat, lon, count, start=0):
+    """Spread the retained stations or calibration earthquakes over their full aperture."""
+    chosen = [start]
+    nearest = np.full(len(lat), np.inf)
+    while len(chosen) < min(count, len(lat)):
+        last = chosen[-1]
+        nearest = np.minimum(nearest, bp_stack.dist_az(lat[last], lon[last], lat, lon)[0])
+        nearest[chosen] = -1
+        chosen.append(int(nearest.argmax()))
+    return chosen
+
+
+def candidates(ev, root, cache):
+    """Select up to eight spatially distributed, reviewed M5.0–6.2 aftershocks."""
+    path = root / "candidate_origins.tsv"
+    t = UTCDateTime(ev["time"])
+    radius = float(np.clip(100 * 10 ** (0.5 * (ev["mag"] - 7.3)), 90, 550))
+    span = max(20, 0.15 * ev["depth"])
+    query = dict(
+        format="csv",
+        eventtype="earthquake",
+        latitude=ev["lat"],
+        longitude=ev["lon"],
+        maxradiuskm=round(radius),
+        minmagnitude=5.0,
+        maxmagnitude=6.2,
+        mindepth=max(-5, ev["depth"] - span),
+        maxdepth=ev["depth"] + span,
+        starttime=(t.datetime + timedelta(hours=2)).isoformat(),
+        endtime=(t.datetime + timedelta(days=90)).isoformat(),
+        orderby="magnitude",
+    )
+    selection = root / "origin_query.tsv"
+    query_rows = [dict(parameter=k, value=str(v)) for k, v in sorted(query.items())]
+    if path.is_file() and selection.is_file() and read_rows(selection) == query_rows:
+        return read_rows(path)
+    body = cache.fetch(COMCAT, params=query, kind="event", optional=True)
+    rows = [
+        r
+        for r in csv.DictReader(StringIO(body.decode()))
+        if r.get("status") == "reviewed" and r.get("id") and r.get("depth")
+    ]
+    if rows:
+        rows = rows[
+            :32
+        ]  # favor well-recorded aftershocks before spreading the sample over the rupture
+        lat, lon = np.array([[float(r["latitude"]), float(r["longitude"])] for r in rows]).T
+        rows = [rows[i] for i in distributed(lat, lon, 8)]
+    table(
+        path,
+        ("id", "time", "latitude", "longitude", "depth", "mag", "horizontalError", "status"),
+        rows,
+    )
+    table(selection, ("parameter", "value"), query_rows)
+    return rows
+
+
+def station_roster(source, array):
+    path = source / ("stations_" + array + ".txt")
+    rows = []
+    with path.open() as stream:
+        header = stream.readline().lstrip("#").split()
+        for line in stream:
+            r = dict(zip(header, line.split()))
+            if r["USED"] == "1":
+                sid = ".".join((r["NET"], r["STA"], r["LOC"].replace("--", ""), r["CHA"]))
+                rows.append(
+                    dict(
+                        station=sid,
+                        latitude=float(r["LAT"]),
+                        longitude=float(r["LON"]),
+                        main_shift_s=float(r["SHIFT"]),
+                        first_P_CCC=float(r["CC_LO"]),
+                    )
+                )
+    return rows
+
+
+def observations(ev, directory, ids, data_cache, model_cache, offline):
+    """Intersect a fresh federated inventory with mainshock channels before fetching P windows."""
+    directory.mkdir(parents=True, exist_ok=True)
+    saved = directory / "all_routes"
+    saved.mkdir(exist_ok=True)
+    cache = Cache(data_cache, offline=offline, event=ev["id"])
+    travel = bp_stack.tt_table(ev["depth"], cache_dir=model_cache)
+    if not offline:
+        cache.verify_earthscope()
+    if not (saved / "federated_channels.tsv").exists() and offline:
+        raise FileNotFoundError("No local aftershock inventory")
+    bp_data.find_stations(ev, 30, 90, True, ("HHZ", "BHZ"), saved, cache=cache)
+    if not offline:
+        bp_data.alternative_routes(ev, saved, cache)
+    for name in ("federated_channels.tsv", "alternative_routes.tsv"):
+        path = saved / name
+        rows = read_rows(path) if path.is_file() else []
+        keys = ("net", "sta", "loc", "cha", "lat", "lon", "provider")
+        wanted = [
+            r
+            for r in rows
+            if ".".join((r["net"], r["sta"], r["loc"].replace("--", ""), r["cha"])) in ids
+        ]
+        table(directory / name, keys, wanted)
+    # Acquisition checks both continuous P and StationXML coverage at the aftershock epoch.
+    try:
+        bp_data.acquire_observations(
+            ev, 30, 90, ("HHZ", "BHZ"), directory, travel, 10.0, cache, cache_only=offline
+        )
+    finally:
+        cache.write_receipts(directory)
+    sta, _ = bp_data.find_stations(
+        ev, 30, 90, True, ("HHZ", "BHZ"), directory, cache=cache, available_only=True
+    )
+    sta["tt_p"] = np.interp(sta["dist"], *travel)
+    return sta, travel
+
+
+def measure(sta, ev, directory, anchor, band, global_array):
+    """Measure P times on the same channels used to determine mainshock station statics."""
+    lookup = {r["station"]: r for r in anchor}
+    idx = [i for i in range(len(sta["lat"])) if bp_data.station_id(sta, i) in lookup]
+    counts = dict(
+        aftershock=ev["id"],
+        reference_stations=len(anchor),
+        records=len(idx),
+        passing_SNR=0,
+        passing_MCCC=0,
+        consistent_first_P=0,
+        passing_stack_CCC=0,
+    )
+    if len(idx) < 8:
+        return [], counts
+    lo, hi, broad, t0, dt, keep, _, snr, _ = bp_data.preprocess(
+        sta, np.array(idx), ev, directory, 10.0, *band, 2.0, sample_rate=25.0
+    )
+    win = 10 / band[1]
+    par = dict(
+        xc_win_lo=max(15.0, win),
+        xc_win_hi=max(6.0, win / 2),
+        xc_maxlag=5.0,
+        ccmin=0.50 if global_array else 0.55,
+        fmin=band[0],
+        fmax=band[1],
+    )
+    shifts = bp_align.align_array(lo, hi, t0, dt, keep, par, global_array)
+    counts.update(passing_SNR=int(keep.sum()), passing_MCCC=int(shifts["keep"].sum()))
+    arrival, good, _, onset = bp_align.check_first_arrivals(
+        broad, t0, dt, shifts["shift"], shifts["pol"], shifts["keep"], global_array
+    )
+    counts["consistent_first_P"] = int(good.sum())
+    # Confirm the early pulse remains coherent in the imaging band after the low-band alignment.
+    ccc = bp_align.correlation_with_p_stack(
+        hi, t0, dt, arrival, shifts["pol"], good, onset, global_array
+    )
+    rows = []
+    for j in np.flatnonzero(good & (ccc >= 0.6)):
+        i = idx[j]
+        sid = bp_data.station_id(sta, i)
+        residual = float(arrival[j]) - lookup[sid]["main_shift_s"]
+        rows.append(
+            dict(
+                station=sid,
+                latitude=sta["lat"][i],
+                longitude=sta["lon"][i],
+                observed_P_s=sta["tt_p"][i] + residual,
+                main_shift_s=lookup[sid]["main_shift_s"],
+                aftershock_shift_s=arrival[j],
+                CCC=ccc[j],
+                SNR=snr[j],
+            )
+        )
+    counts["passing_stack_CCC"] = len(rows)
+    return rows, counts
+
+
+def locate(origin, observed, travel, correction=None):
+    """Locate one first-P pulse from relative arrival times at fixed depth. Origin time is free."""
+    lat, lon, arrivals = np.array(
+        [[float(r[k]) for k in ("latitude", "longitude", "observed_P_s")] for r in observed]
+    ).T
+    if correction:
+        center, lookup = correction
+        coeff = np.array([lookup[r["station"]] for r in observed])
+
+    def position(xy):
+        return bp_stack.point_at(
+            float(origin["latitude"]),
+            float(origin["longitude"]),
+            np.hypot(*xy) / bp_stack.KM_PER_DEG,
+            np.degrees(np.arctan2(*xy)),
+        )
+
+    def residual(xy):
+        y, x = position(xy)
+        d = bp_stack.dist_az(y, x, lat, lon)[0]
+        times = np.interp(d, *travel)[None, :]
+        if correction:
+            sebp.correct(times, np.array([y]), np.array([x]), center, coeff)
+        err = times[0] - arrivals
+        return err - err.mean()
+
+    result = least_squares(
+        residual, [0.0, 0.0], bounds=(-150.0, 150.0), diff_step=0.001, loss="soft_l1", f_scale=0.20
+    )
+    if not result.success or np.linalg.matrix_rank(result.jac) != 2:
+        raise ValueError("Differential P times do not resolve two horizontal coordinates")
+    # A narrow array can fit times while constraining only one direction. A
+    # 0.1 s picking uncertainty is a lower bound when this residual is very small.
+    sigma = max(0.1, 1.4826 * np.median(np.abs(result.fun - np.median(result.fun))))
+    if sigma / np.linalg.svd(result.jac, compute_uv=False)[-1] > 20:
+        raise ValueError(
+            "Differential P times do not resolve the weaker horizontal direction within 20 km"
+        )
+    y, x = position(result.x)
+    return float(y), float(x), float(np.hypot(*result.x)), int(max(abs(result.x)) > 149.5)
+
+
+def validate(event, array, roster, band, records, directory, model_cache):
+    """Withhold an entire earthquake, including every P time recorded for it."""
+    # The coefficient table is written last. A failed remeasurement must not
+    # leave an earlier set of coefficients beside the new location evidence.
+    (directory / "sebp.tsv").unlink(missing_ok=True)
+    pairs = []
+    for origin, picks, travel in records:
+        if len(picks) < 8:
+            continue
+        try:
+            y, x, error, edge = locate(origin, picks, travel)
+        except ValueError as exc:
+            if "do not resolve" in str(exc):
+                continue
+            raise
+        if not edge:
+            pairs.append(
+                dict(
+                    event=origin["id"],
+                    apparent_lat=y,
+                    apparent_lon=x,
+                    catalog_lat=origin["latitude"],
+                    catalog_lon=origin["longitude"],
+                    depth_km=origin["depth"],
+                    uncorrected_offset_km=error,
+                )
+            )
+    if pairs:
+        table(directory / "locations.tsv", tuple(pairs[0]), pairs)
+    if len(pairs) < 4:
+        return f"Usable relative P times for {len(pairs)} of {len(records)} measured aftershocks. Four usable locations required."
+    data = {o["id"]: (o, picks, t) for o, picks, t in records}
+    ids = [r["station"] for r in roster]
+    holdouts = []
+    for held in pairs:
+        train = [r for r in pairs if r is not held]
+        center, coeff, design, _ = fit(
+            train, roster, float(held["depth_km"]), None, cache=model_cache
+        )
+        # Nearly collinear epicenters constrain only one horizontal slowness gradient.
+        if np.linalg.cond(design[:, 1:]) > 30:
+            return "Withholding one aftershock leaves a nearly collinear calibration geometry"
+        o, picks, travel = data[held["event"]]
+        y, x, err, edge = locate(o, picks, travel, (center, dict(zip(ids, coeff, strict=True))))
+        holdouts.append(
+            dict(
+                withheld_event=held["event"],
+                stations=len(picks),
+                training_events=len(train),
+                catalog_horizontal_error_km=o.get("horizontalError", ""),
+                uncorrected_offset_km=held["uncorrected_offset_km"],
+                withheld_corrected_offset_km=err,
+                predicted_lat=y,
+                predicted_lon=x,
+                search_boundary=edge,
+            )
+        )
+    table(directory / "withheld.tsv", tuple(holdouts[0]), holdouts)
+    center, coeff, _, _ = fit(pairs, roster, float(pairs[0]["depth_km"]), None, cache=model_cache)
+    rows = [
+        dict(zip(sebp.COLUMNS, [event, array, sid, *center, *c], strict=True))
+        for sid, c in zip(ids, coeff, strict=True)
+    ]
+    atomic(directory / "band.tsv", f"{band[0]}\t{band[1]}\n".encode())
+    table(directory / "sebp.tsv", sebp.COLUMNS, rows)
+    _, reason = sebp.tested_table(event, array, ids, band, directory.parent.parent)
+    return reason
+
+
+def run(sources, output, data_cache, offline=False, remeasure=False):
+    states = []
+    for directory in sources:
+        path = directory / "alignment.json"
+        states.append(
+            (
+                directory,
+                json.loads(
+                    (path if path.is_file() else directory / "render-state.json").read_text()
+                ),
+            )
+        )
+    main = states[0][1]["ev"]
+    event = main["id"]
+    root = output / event
+    root.mkdir(parents=True, exist_ok=True)
+    models = output / "travel_times"
+    receipts = []
+    with exclusive(root / "selection.lock"):
+        arrays = {}
+        for directory, state in states:
+            if state["ev"]["id"] != event:
+                raise ValueError("Aftershock calibration received two different mainshocks")
+            for a in state["arrays"]:
+                if a.get("dropped") or a["kind"] == "combined":
+                    continue
+                array = a["name"]
+                dest = root / array
+                dest.mkdir(exist_ok=True)
+                roster = station_roster(directory, array)
+                shifts = a.get("mccc_shifts_s", {})
+                for station in roster:
+                    station["main_shift_s"] = shifts.get(
+                        station["station"], station["main_shift_s"]
+                    )
+                ids = [r["station"] for r in roster]
+                band = (a["fmin"], a["fmax"])
+                existing, note = sebp.tested_table(event, array, ids, band, output)
+                if existing and not (remeasure and Path(existing).name == "sebp.tsv"):
+                    receipts.append((array, note))
+                    continue
+                lat, lon = np.array([[r["latitude"], r["longitude"]] for r in roster]).T
+                anchor = [
+                    roster[i]
+                    for i in distributed(
+                        lat, lon, 72, int(np.argmax([r["first_P_CCC"] for r in roster]))
+                    )
+                ]
+                table(dest / "mainshock_stations.tsv", tuple(anchor[0]), anchor)
+                arrays[array] = (roster, anchor, band, a["kind"] == "global", dest)
+        if arrays:
+            cache = Cache(data_cache, offline=offline, event=event + "-aftershock-origins")
+            try:
+                origins = candidates(main, root, cache)
+            except (FileNotFoundError, RequestException) as exc:
+                reason = "Aftershock origin catalog unavailable (" + type(exc).__name__ + ")"
+                origins = []
+            else:
+                reason = f"{len(origins)} eligible nearby earthquakes"
+            selected = {r["station"] for _, anchor, *_ in arrays.values() for r in anchor}
+            records = {name: [] for name in arrays}
+            selection_counts = {name: [] for name in arrays}
+            for origin in origins if len(origins) >= 4 else []:
+                ev = dict(
+                    id=origin["id"],
+                    time=UTCDateTime(origin["time"]),
+                    lat=float(origin["latitude"]),
+                    lon=float(origin["longitude"]),
+                    depth=float(origin["depth"]),
+                    mag=float(origin["mag"]),
+                )
+                directory = root / "observations" / ev["id"]
+                try:
+                    sta, travel = observations(ev, directory, selected, data_cache, models, offline)
+                except (FileNotFoundError, RequestException) as exc:
+                    receipts.append(
+                        (ev["id"], "Aftershock records unavailable (" + type(exc).__name__ + ")")
+                    )
+                    continue
+                for name, (_, anchor, band, world, dest) in arrays.items():
+                    picks, counts = measure(sta, ev, directory, anchor, band, world)
+                    selection_counts[name].append(counts)
+                    if picks:
+                        table(dest / (ev["id"] + "_P.tsv"), tuple(picks[0]), picks)
+                    records[name].append((origin, picks, travel))
+            for name, (roster, _, band, _, dest) in arrays.items():
+                if selection_counts[name]:
+                    table(
+                        dest / "aftershock_selection.tsv",
+                        tuple(selection_counts[name][0]),
+                        selection_counts[name],
+                    )
+                if len(origins) >= 4:
+                    try:
+                        note = validate(event, name, roster, band, records[name], dest, models)
+                    except ValueError as exc:
+                        if not any(
+                            s in str(exc) for s in ("do not constrain", "do not resolve", "outside")
+                        ):
+                            raise
+                        note = str(exc)
+                else:
+                    note = reason
+                receipts.append((name, note))
+        table(
+            root / "assessment.tsv",
+            ("array_or_aftershock", "assessment"),
+            [dict(array_or_aftershock=n, assessment=s) for n, s in receipts],
+        )
+    return receipts
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "source", nargs="+", type=Path, help="mainshock alignment or render-state directories"
+    )
+    parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument(
+        "--data-cache", required=True, type=Path, help="shared federated HTTP cache"
+    )
+    parser.add_argument("--offline", action="store_true")
+    parser.add_argument(
+        "--remeasure",
+        action="store_true",
+        help="repeat the first-P measurements on cached aftershocks",
+    )
+    args = parser.parse_args()
+    for name, result in run(args.source, args.out, args.data_cache, args.offline, args.remeasure):
+        print(name, result)

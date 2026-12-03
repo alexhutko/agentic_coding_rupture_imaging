@@ -17,6 +17,7 @@ from scipy.stats import rankdata
 from scipy.ndimage import binary_erosion
 
 import bp_metrics
+import bp_params
 import bp_stack
 import imaging_options
 import radiation_lobes
@@ -232,6 +233,7 @@ def run(args):
     state = json.loads((alignment if alignment.is_file() else event / "render-state.json").read_text())
     cache_dir = args.data_dir or project / "data/backprojection" / directory
     ev = state["ev"]
+    ev["place"] = bp_params.event_place(ev["time"], ev.get("place", directory))
     ev["id"] = directory
     par = state["par"]
     if args.array == "all":
@@ -286,6 +288,9 @@ def run(args):
         cache_dir=cache_dir,
     )
     opt = imaging_options.settings(args)
+    if getattr(args, "option_media", False) and (not args.matrix or args.spectral_only
+            or opt["normalization"] != "peak" or opt["station_weights"] != "density"):
+        raise ValueError("Use --option-media with --matrix --trace-policy bp and both methods")
     calibration_note = "Explicit station calibration" if opt["sebp_table"] else "Ordinary 1-D P times"
     if opt["auto_sebp_dir"]:
         opt["sebp_table"], calibration_note = sebp.tested_table(
@@ -354,6 +359,7 @@ def run(args):
     skipped = []
     names = ("MUSIC",) if args.spectral_only else METHODS
     footprints = {}
+    option_trials = {}
     for trial, norm, wt, keep, correction in trials:
         if keep.sum() < 4:
             if trial == "common":
@@ -441,6 +447,32 @@ def run(args):
         lobes.extend(lobe_rows)
         outlines.extend(paths)
         point_response.extend(response)
+        if getattr(args, "option_media", False) and trial != "high_CCC":
+            from comparison_figures import option_pair
+            az = array.get("az_center", np.nan) if array["kind"] != "global" else np.nan
+            treatments = {}
+            for i, method in enumerate(names):
+                rows = [dict(zip(radiation_lobes.HEADER,r,strict=True)) for r in lobe_rows
+                        if r[1] == method and r[3] == .5]
+                t,x,y,h = np.array([[float(r[k]) for r in rows] for k in
+                                    ("source_time_s","east_km","north_km","relative_height")])
+                ok = (h >= .05) & np.array([not int(r["touches_boundary"]) and r["rival_fraction"] < .8 for r in rows])
+                excess = np.where(valid, np.maximum(fields[i]-floors[i],0),0)
+                treatments[method] = (excess,peaks[method],(t,x,y,h,ok),az)
+            contrasts = {
+                "std_equal": [("BP_trace_policy","second_root_BP","common","BP trace policy","MUSIC trace policy"),
+                              ("MUSIC_trace_policy","MUSIC","common","BP trace policy","MUSIC trace policy")],
+                "std_density": [("MUSIC_station_weights","MUSIC","std_equal","Equal weights","Density weights")],
+                "peak_equal": [("BP_station_weights","second_root_BP","common","Density weights","Equal weights")],
+                "calibrated": [("BP_slowness","second_root_BP","common","Ordinary P times","Aftershock calibration"),
+                               ("MUSIC_slowness","MUSIC","common","Ordinary P times","Aftershock calibration")],
+            }
+            for key,method,other,first,second in contrasts.get(trial, []):
+                option_pair(out, f"{prefix}_{key}", ev, args.array, method, geometry, valid, band, times,
+                            [(first,*option_trials[other][method]),(second,*treatments[method])],
+                            len(sid), not args.no_movie)
+            if trial in {"common","std_equal"}:
+                option_trials[trial] = treatments
         peaks_rows.extend((trial, *r) for r in peakrows)
         counts.extend((trial, *r) for r in dots)
         if not args.spectral_only:
@@ -481,7 +513,7 @@ def run(args):
                     cc[keep],
                     band,
                     correction,
-                    names=names, make_movie=not args.no_movie, footprint=arf,
+                    names=names, make_movie=not args.no_movie, footprint=arf, region=array.get("region"),
                 )
         else:
             for i, name in enumerate(names):
@@ -599,6 +631,7 @@ def run(args):
             ("neighbor_radius_km", opt["weight_radius_km"]),
             ("skipped_trials", " | ".join(skipped) or "none"),
             ("sebp_input", Path(opt["sebp_table"]).name if opt["sebp_table"] else "none"),
+            ("primary_travel_times", "Aftershock-calibrated" if opt["sebp_table"] and not args.matrix else "Ordinary 1-D P times"),
             ("calibration_assessment", calibration_note),
         ],
     )
@@ -657,5 +690,7 @@ if __name__ == "__main__":
     )
     p.add_argument("--end", type=float, help="Last source time in seconds")
     p.add_argument("--no-media", action="store_true", help="Write numerical results only")
+    p.add_argument("--option-media", action="store_true",
+                   help="draw paired figures and movies for each station treatment and the supplied correction")
     imaging_options.add_options(p, "music")
     run(p.parse_args())

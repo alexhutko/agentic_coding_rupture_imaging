@@ -7,6 +7,24 @@ are epicentral distances on the travel-time sphere.
 
 import math
 
+
+def event_place(origin, default):
+    """Use the established earthquake name when the catalog gives the nearest town."""
+    return {
+        "2016-11-13T11:02": "Kaikōura, New Zealand",
+        "2011-03-11T05:46": "Tohoku, Japan",
+        "2010-02-27T06:34": "Maule, Chile",
+        "2008-05-12T06:28": "Wenchuan, China",
+        "2002-11-03T22:12": "Denali, Alaska",
+        "2018-09-28T10:02": "Palu, Indonesia",
+        "2015-04-25T06:11": "Gorkha, Nepal",
+        "2004-12-26T00:58": "Sumatra–Andaman",
+        "2015-09-16T22:54": "Illapel, Chile",
+        "2012-04-11T08:38": "Wharton Basin",
+        "2025-03-28T06:20": "Mandalay, Myanmar",
+        "2023-02-06T10:24": "Elbistan, Türkiye",
+    }.get(str(origin)[:16], default)
+
 # ----------------------------------------------------------------------
 # Fixed constants
 # ----------------------------------------------------------------------

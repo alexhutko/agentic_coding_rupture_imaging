@@ -1,0 +1,4 @@
+window	frequency_Hz	lambda_over_max	withheld_relative_error	relative_dual_gap	nonzero_sources
+Two prescribed sources	0.5	0.08	0.1414360828801513	0.0017283670070727052	11
+P window centered at 30 s	0.5	0.08	0.5363928931180298	0.0010709758827710818	22
+P window centered at 60 s	0.5	0.08	0.3831097200970715	0.0016674890378776273	32

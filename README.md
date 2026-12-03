@@ -7,15 +7,15 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 23:10:08 UTC
-AI dollars, estimated  $391.98 cumulative | cap $1000
-AI time, estimated     max/standard 11.65 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              127.9052 core-h | now 13.0 busy | peak 48.9 | cap 50
-CPU allocation         15 reserved (15 nice + 0 non-nice) | 34.1 available incl. reserved
+RUPTURE IMAGING   2026-12-03 23:24:48 UTC
+AI dollars, estimated  $397.40 cumulative | cap $1000
+AI time, estimated     max/standard 11.89 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              131.0142 core-h | now 21.2 busy | peak 48.9 | cap 50
+CPU allocation         35 reserved (35 nice + 0 non-nice) | 37.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           234.84 GB | cap 500 GB
-Phase                  Paired BP (N=2) and MUSIC catalog in progress. Fast runs precede
-                       full-resolution runs with array-specific aftershock checks.
+Project disk           237.23 GB | cap 500 GB
+Phase                  Paired BP and MUSIC catalog execution. Fast precedes full. The first
+                       compressive-sensing test is complete.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Current constraint     Proceed on available shared host capacity with catalog work at nice
                        +10. Full catalog imaging follows the last fast event outcome.
@@ -38,7 +38,7 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 | Run a backprojection or MUSIC, or compare them on the same stations | [First run with run_rupture_imaging](guides/README.md) · [Open Asian arrays](guides/asian-arrays.md) |
 | Read what changes a rupture image | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
 | Compare the four reference earthquakes | [Tohoku, Gorkha, Wenchuan and Wharton Basin](paper/comparisons/README.md) |
-| Find the figures, movies and station lists for an earthquake | [Catalog results](catalog_results/README.md) · [Reference events](reference_results/README.md) |
+| Find the figures, movies and station lists for an earthquake | [Paired BP and MUSIC catalog](paired_results/README.md) · [Original BP catalog](catalog_results/README.md) · [Reference events](reference_results/README.md) |
 | Check station selection or a BP parameter | [Mandalay alignment before and after](validation/mandalay-selection/README.md) · [Data selection and BP parameter tuning](validation/README.md) |
 | Find the implementation | [MUSIC and the slowness correction](guides/music.md#music-reference-windows-and-slowness-corrections) · [Time-domain stacking](codes/bp_stack.py) · [MUSIC](codes/music.py) · [Calibration](codes/sebp.py) |
 | Resume work or administer the project | [Session handoff](README_prompt.md) · [Questions for the investigator](Current_sticking_points.md) · [Project documents and PDFs](#project-documents) |

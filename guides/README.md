@@ -6,11 +6,11 @@
 
 **Compare** runs BP and MUSIC side by side on identical stations, P shifts, polarities, weights, travel times and grid. Use it to see which portions of a rupture path survive a change of method. Both methods can also use **slowness corrections** from independently located aftershocks. These correct the way each station’s predicted P time changes as the source moves. Ordinary runs already align the first P arrivals by multichannel cross-correlation (MCCC). [Aftershock calibration](../validation/sebp/README.md) · [Four published comparisons](../paper/comparisons/README.md)
 
-Compressive sensing and multiple-CMT inversion are planned methods.
+**Compressive sensing** estimates a sparse distribution of sources that fits the observed complex P-wave spectra. The Tohoku pilot includes a two-source resolution test and predictions at withheld stations. Multiple-CMT inversion is planned. [Tohoku pilot](../validation/compressive-sensing/README.md)
 
 ## Install and make a first image
 
-You need Python 3.11 or later and Git. Full runs also use FFmpeg for the movie. This checkout downloads the code, maps, catalog and calibrated examples. The full figure archive stays on GitHub.
+Install Python 3.11 or later, Git and FFmpeg. Use `--no-movie` for figures alone. This checkout downloads the code, maps, catalog and calibrated examples. The full figure archive stays on GitHub.
 
 ```sh
 git clone --depth 1 --filter=blob:none --sparse https://github.com/alexhutko/agentic_coding_rupture_imaging.git
@@ -36,11 +36,11 @@ run_rupture_imaging --method MUSIC   --example --preset full
 run_rupture_imaging --method compare --example --preset full
 ```
 
-For MUSIC and Compare, open the figures ending in `stations_and_P` and `source_maps`. Source positions, lobe outlines and station weights are tabulated alongside them. Use `--offline` to reuse cached observations and `--cpus 2` to assign two cores. On sermeq, prefix the command with `python3 resource_monitoring/resources.py --cpus 2 --ram-gb 6 -- nice -n 10` and give the same CPU count to the imaging command. [Tillicum and Slurm](../TILLICUM.md)
+For every accepted array, Compare writes the P records, source maps, separate BP and MUSIC summary and resolution figures, and three movies covering BP, MUSIC and both side by side. At event level, the station map and Figure 5 compare the arrays. The catalog uses `--trace-policy bp` for both methods and both presets. Use `--offline` to reuse local observations. On sermeq, prefix a two-core run with `nice -n 10 python3 resource_monitoring/resources.py --cpus 2 --ram-gb 6 --` and give the imaging command `--cpus 2`. [Paired catalog](../paired_results/README.md) · [Tillicum and Slurm](../TILLICUM.md)
 
 ## Choose your earthquake and array
 
-Use a catalog name or USGS ID. The program supplies the origin, magnitude and focal depth. For an earthquake outside the catalog, enter its origin time in UTC, latitude, longitude, depth in km and magnitude. Azimuth is measured clockwise from north at the epicenter. `--azimuth 320 --azimuth-width 20` selects bearings from 300° through 340°. A search crosses 0° normally. With no bearing specified, the program selects a populated azimuth range at 30°–90° epicentral distance across all routed networks.
+Use a catalog name or USGS ID. The program supplies the origin, magnitude and focal depth. For an earthquake outside the catalog, enter its origin time in UTC, latitude, longitude, depth in km and magnitude. Azimuth is measured clockwise from north at the epicenter. `--azimuth 320 --azimuth-width 20` selects bearings from 300° through 340°. With no bearing specified, the program tries every populated azimuth range at 30°–90° across routed networks and a separate low-frequency global array. The bundled Vanuatu tutorial has one regional roster.
 
 ```sh
 run_rupture_imaging --method MUSIC --event Palu
@@ -72,7 +72,7 @@ run_rupture_imaging --method compare --preset full --event Gorkha --azimuth 315 
   --corrections none --slowness-table validation/sebp/Gorkha_Europe_transfer_SEBP.tsv
 ```
 
-Add `--matrix` to a Compare run to test both trace normalizations, both weightings and a stricter first-P correlation cutoff on the same records.
+Add `--matrix` to test both trace normalizations, both weightings and a stricter first-P correlation cutoff on the same records. [Compare maps and movies for each processing choice](../validation/station-treatments/README.md)
 
 The Gorkha table transfers published aftershock picks to the European geometry. In leave-one-out tests the median error fell from 21.8 to 11.8 km, and one of four aftershocks moved farther from its catalog location. Use an event’s own calibration when available. [Calibration data and limitations](../validation/sebp/README.md) · [Custom station lists, weights and calibration tables](comparing-methods.md)
 
@@ -86,7 +86,7 @@ The Gorkha table transfers published aftershock picks to the European geometry. 
 | Aftershock calibration | Ordinary iasp91 travel times for every array | Aftershock correction wherever checked on withheld locations |
 | Figures and movies | Station map and P records, source maps, summaries and movies | Same products at finer spatial and temporal sampling |
 
-With 46 stations, 150 s of source time and a 490 km search area, two cores took about **10/19 s for BP, 11/13 s for MUSIC and 11/16 s for Compare** (fast/full). These processing times include alignment and output, with warm compiled code. The tutorial download took 7–12 s in two fresh requests. Across 230 wide catalog acquisitions returning new records, median download time was **4.7 min** (middle half 4.4–4.8 min). Large events and additional arrays can take much longer. [Catalog timing measurements](../validation/timing/README.md)
+With 46 stations, 150 s of source time and a 490 km search area, allow **about half a minute** for either paired preset on two cores with cached records. Including the figures and three movies, we measured 34 s fast and 31 s full on a shared host under different loads. A live search for new aftershock records adds time. For the Gorkha Alaska array, eight aftershocks took 3.2 min with some records already cached. The tutorial mainshock download took 7–12 s in two fresh requests. Across 230 wide catalog acquisitions returning new records, median download time was 4.7 min. [Catalog timing measurements](../validation/timing/README.md)
 
 On the Vanuatu 4 km grid, evaluating the regional BP beam every 1.04 s displaced the strongest pulse by 13 km and shifted it by 1 s. The fast preset therefore keeps 0.26 s at the 1 Hz high corner. For native global-network BP at a 0.25 Hz high corner the same frequency-scaled rule gives 1.04 s. [Wenchuan beam-interval tests](../validation/beam-interval/README.md)
 

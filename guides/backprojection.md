@@ -1,5 +1,7 @@
 # Teleseismic P-wave backprojection
 
+To judge how trace normalization, station weights and aftershock calibration affect the rupture path, compare the Gorkha maps and synchronized movies on identical stations. [Trace policy](../validation/station-treatments/README.md#bp-trace-policy) · [Station weights](../validation/station-treatments/README.md#station-weights) · [Aftershock correction](../validation/station-treatments/README.md#aftershock-slowness-correction)
+
 For a first run, use the [fast and full examples](README.md). New BP images use signed second-root stacking (N = 2). The historical catalog and parameter experiments document the settings in use when they were produced.
 
 
