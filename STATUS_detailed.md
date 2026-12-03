@@ -5,20 +5,22 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 17:10:00 UTC
-AI dollars, estimated  $304.93 cumulative | cap $1000
-AI time, estimated     max/standard 8.40 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              119.0292 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 17:20:00 UTC
+AI dollars, estimated  $309.86 cumulative | cap $1000
+AI time, estimated     max/standard 8.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              120.1813 core-h | now 8.3 busy | peak 48.9 | cap 50
+CPU allocation         25 reserved (25 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.31 GB | cap 500 GB
-AI estimate through    2026-12-03 17:08:19 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           230.65 GB | cap 500 GB
+AI estimate through    2026-12-03 17:20:00 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection alignment review and Mandalay reprocessing. MUSIC
-                       validation on Gorkha and Tohoku.
+Phase                  Catalog backprojection completed. Reviewing first-P alignments
+    and
+                       validating the Tohoku Alaska array.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -33,45 +35,40 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Checking which published station corrections are sensitive to the
-                       first-window length and the 0.30 or 0.50 stack-amplitude
-    criterion.
-Questions for operator  None required to begin. Ambiguous event and array alignments
-    will
-                       appear first on the visual review page. |
-    Current_sticking_points.md
-All 401 frozen events have an acquisition outcome. The requested Mandalay
-    station-selection
-                       rerun is in progress.
-Released 79.93 GB of production BP plotting files after preserving the figure redraws
-    and
-                       station correlation measurements. All 1,767 original event
-    archives
-                       have been removed.
-Next milestone         Verify the new Mandalay European selection, publish the compact
-                       first-P gallery and compare independent MUSIC arrays for Gorkha
-    and
-                       Tohoku.
+Current constraint     No operator hold. Alaska frequency checks and accepted-station
+    map
+                       redraws are running.
+Questions for operator  No decision pending. The gallery puts 285 imaged arrays with
+                       ambiguous first P arrivals first. | Current_sticking_points.md
+Mandalay reprocessing finished. Two independent Tohoku Alaska passbands are being imaged
+                       from archived seismograms.
+364 of 401 earthquakes imaged. Released 79.93 GB of BP plotting archives. The catalog
+                       first-P review covers 1,553 arrays.
+Next milestone         Compare Alaska source locations and point-source resolution
+    across
+                       frequency, and verify corrected station maps.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 17:10:00 UTC
-AI dollars, estimated  $304.93 cumulative | cap $1000
-AI time, estimated     max/standard 8.40 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              119.0292 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 17:20:00 UTC
+AI dollars, estimated  $309.86 cumulative | cap $1000
+AI time, estimated     max/standard 8.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              120.1813 core-h | now 8.3 busy | peak 48.9 | cap 50
+CPU allocation         25 reserved (25 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.31 GB | cap 500 GB
-AI estimate through    2026-12-03 17:08:19 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           230.65 GB | cap 500 GB
+AI estimate through    2026-12-03 17:20:00 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection alignment review and Mandalay reprocessing. MUSIC
-                       validation on Gorkha and Tohoku.
+Phase                  Catalog backprojection completed. Reviewing first-P alignments
+    and
+                       validating the Tohoku Alaska array.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -86,25 +83,18 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Checking which published station corrections are sensitive to the
-                       first-window length and the 0.30 or 0.50 stack-amplitude
-    criterion.
-Questions for operator  None required to begin. Ambiguous event and array alignments
-    will
-                       appear first on the visual review page. |
-    Current_sticking_points.md
-All 401 frozen events have an acquisition outcome. The requested Mandalay
-    station-selection
-                       rerun is in progress.
-Released 79.93 GB of production BP plotting files after preserving the figure redraws
-    and
-                       station correlation measurements. All 1,767 original event
-    archives
-                       have been removed.
-Next milestone         Verify the new Mandalay European selection, publish the compact
-                       first-P gallery and compare independent MUSIC arrays for Gorkha
-    and
-                       Tohoku.
+Current constraint     No operator hold. Alaska frequency checks and accepted-station
+    map
+                       redraws are running.
+Questions for operator  No decision pending. The gallery puts 285 imaged arrays with
+                       ambiguous first P arrivals first. | Current_sticking_points.md
+Mandalay reprocessing finished. Two independent Tohoku Alaska passbands are being imaged
+                       from archived seismograms.
+364 of 401 earthquakes imaged. Released 79.93 GB of BP plotting archives. The catalog
+                       first-P review covers 1,553 arrays.
+Next milestone         Compare Alaska source locations and point-source resolution
+    across
+                       frequency, and verify corrected station maps.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -126,20 +116,22 @@ compare independent MUSIC arrays for Gorkha and Tohoku.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 17:10:00 UTC
-AI dollars, estimated  $304.93 cumulative | cap $1000
-AI time, estimated     max/standard 8.40 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              119.0292 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 17:20:00 UTC
+AI dollars, estimated  $309.86 cumulative | cap $1000
+AI time, estimated     max/standard 8.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              120.1813 core-h | now 8.3 busy | peak 48.9 | cap 50
+CPU allocation         25 reserved (25 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.31 GB | cap 500 GB
-AI estimate through    2026-12-03 17:08:19 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           230.65 GB | cap 500 GB
+AI estimate through    2026-12-03 17:20:00 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection alignment review and Mandalay reprocessing. MUSIC
-                       validation on Gorkha and Tohoku.
+Phase                  Catalog backprojection completed. Reviewing first-P alignments
+    and
+                       validating the Tohoku Alaska array.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -154,25 +146,18 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Checking which published station corrections are sensitive to the
-                       first-window length and the 0.30 or 0.50 stack-amplitude
-    criterion.
-Questions for operator  None required to begin. Ambiguous event and array alignments
-    will
-                       appear first on the visual review page. |
-    Current_sticking_points.md
-All 401 frozen events have an acquisition outcome. The requested Mandalay
-    station-selection
-                       rerun is in progress.
-Released 79.93 GB of production BP plotting files after preserving the figure redraws
-    and
-                       station correlation measurements. All 1,767 original event
-    archives
-                       have been removed.
-Next milestone         Verify the new Mandalay European selection, publish the compact
-                       first-P gallery and compare independent MUSIC arrays for Gorkha
-    and
-                       Tohoku.
+Current constraint     No operator hold. Alaska frequency checks and accepted-station
+    map
+                       redraws are running.
+Questions for operator  No decision pending. The gallery puts 285 imaged arrays with
+                       ambiguous first P arrivals first. | Current_sticking_points.md
+Mandalay reprocessing finished. Two independent Tohoku Alaska passbands are being imaged
+                       from archived seismograms.
+364 of 401 earthquakes imaged. Released 79.93 GB of BP plotting archives. The catalog
+                       first-P review covers 1,553 arrays.
+Next milestone         Compare Alaska source locations and point-source resolution
+    across
+                       frequency, and verify corrected station maps.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -300,20 +285,22 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 17:10:00 UTC
-AI dollars, estimated  $304.93 cumulative | cap $1000
-AI time, estimated     max/standard 8.40 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              119.0292 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 17:20:00 UTC
+AI dollars, estimated  $309.86 cumulative | cap $1000
+AI time, estimated     max/standard 8.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              120.1813 core-h | now 8.3 busy | peak 48.9 | cap 50
+CPU allocation         25 reserved (25 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.31 GB | cap 500 GB
-AI estimate through    2026-12-03 17:08:19 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           230.65 GB | cap 500 GB
+AI estimate through    2026-12-03 17:20:00 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Backprojection alignment review and Mandalay reprocessing. MUSIC
-                       validation on Gorkha and Tohoku.
+Phase                  Catalog backprojection completed. Reviewing first-P alignments
+    and
+                       validating the Tohoku Alaska array.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -328,25 +315,18 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Checking which published station corrections are sensitive to the
-                       first-window length and the 0.30 or 0.50 stack-amplitude
-    criterion.
-Questions for operator  None required to begin. Ambiguous event and array alignments
-    will
-                       appear first on the visual review page. |
-    Current_sticking_points.md
-All 401 frozen events have an acquisition outcome. The requested Mandalay
-    station-selection
-                       rerun is in progress.
-Released 79.93 GB of production BP plotting files after preserving the figure redraws
-    and
-                       station correlation measurements. All 1,767 original event
-    archives
-                       have been removed.
-Next milestone         Verify the new Mandalay European selection, publish the compact
-                       first-P gallery and compare independent MUSIC arrays for Gorkha
-    and
-                       Tohoku.
+Current constraint     No operator hold. Alaska frequency checks and accepted-station
+    map
+                       redraws are running.
+Questions for operator  No decision pending. The gallery puts 285 imaged arrays with
+                       ambiguous first P arrivals first. | Current_sticking_points.md
+Mandalay reprocessing finished. Two independent Tohoku Alaska passbands are being imaged
+                       from archived seismograms.
+364 of 401 earthquakes imaged. Released 79.93 GB of BP plotting archives. The catalog
+                       first-P review covers 1,553 arrays.
+Next milestone         Compare Alaska source locations and point-source resolution
+    across
+                       frequency, and verify corrected station maps.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -471,6 +451,20 @@ separate counts.
 The one- and four-CPU runs using the same cached travel times have identical observed
 and point-source linear and Nth-root power fields. Both retained 36 one-second
 positions and peaked at +66 s.
+
+The Tohoku North American stack contains 395 stations (first-P CCC 0.642 or higher).
+The old azimuth-zero array comprises 20 Greenland and Arctic Canada stations. A 1,500
+km circle about 63°N, 150°W contains 103 available vertical records in the direct-P
+annulus. Alaska stacks at 0.25–1 and 0.4–1.5 Hz use the prepared observations.
+
+Mandalay Europe retained 1,369 stations. With 1,327 in common, the original and
+revised strongest beams were 7.2 km and one second apart. The first-P gallery covers
+1,553 arrays across 401 outcomes. The compact print gallery contains the waveform and
+all four window comparisons.
+
+Static-scene reuse cut the complete 283-frame Maule North America movie from 52.77 to
+33.56 seconds. Avoiding just this much encoding time across six similar arrays would
+save about 5% of the full Maule run.
 
 Mandalay EU azimuth 320° has accepted locations at 4–55 s. The radial fit uses 26
 positions from 16–55 s. The data and point-source maxima are at 29 and 0 s,
