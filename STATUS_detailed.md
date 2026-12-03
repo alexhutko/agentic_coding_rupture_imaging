@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 04:40:00 UTC
+RUPTURE IMAGING   2026-12-03 04:50:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
 Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
@@ -52,7 +52,7 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 04:40:00 UTC
+RUPTURE IMAGING   2026-12-03 04:50:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
 Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
@@ -159,7 +159,7 @@ observed local maxima, with the same times for the point-source tests.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 04:40:00 UTC
+RUPTURE IMAGING   2026-12-03 04:50:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
 Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
@@ -347,7 +347,7 @@ positions and peaked at +66 s.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 04:40:00 UTC
+RUPTURE IMAGING   2026-12-03 04:50:00 UTC
 AI dollars, estimated  $245.35 cumulative | cap $1000
 AI time, estimated     max/standard 7.26 h | xhigh/fast 0.08 h | xhigh/standard 3.68 h
 Local CPU              113.4257 core-h | now 0.0 busy | peak 48.9 | cap 50
