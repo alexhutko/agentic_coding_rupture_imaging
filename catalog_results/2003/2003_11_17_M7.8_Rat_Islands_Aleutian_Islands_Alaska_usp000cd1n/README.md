@@ -16,7 +16,7 @@ N stations = 138. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_EU_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 340°). N stations = 138. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 138 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 340°). N stations = 138. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Rat_Islands_Aleutian_Islands_Alaska_fig2_summary_EU_az340.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 80. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_NA_az065.pdf)**
 
-Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 65°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 80 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 65°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Rat_Islands_Aleutian_Islands_Alaska_fig2_summary_NA_az065.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 135. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_AS_az285.pdf)**
 
-Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 285°). N stations = 135. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 135 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 285°). N stations = 135. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Rat_Islands_Aleutian_Islands_Alaska_fig2_summary_AS_az285.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 28. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_JP_az235.pdf)**
 
-Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 235°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 28 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 235°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Rat_Islands_Aleutian_Islands_Alaska_fig2_summary_JP_az235.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 24. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 24. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Rat Islands Aleutian Islands Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 24. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Rat_Islands_Aleutian_Islands_Alaska_fig2_summary_GLOBAL_LF.pdf)**
 

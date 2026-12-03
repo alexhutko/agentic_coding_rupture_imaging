@@ -16,7 +16,7 @@ N stations = 54. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Shizunai_furukawach_Japan_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Shizunai furukawach Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 325°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Shizunai furukawach Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 54 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Shizunai_furukawach_Japan_fig2_summary_EU_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 43. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Shizunai_furukawach_Japan_fig1_data_NA_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Shizunai furukawach Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 40°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Shizunai furukawach Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Shizunai_furukawach_Japan_fig2_summary_NA_az040.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 40. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Shizunai_furukawach_Japan_fig1_data_AS_az275.pdf)**
 
-Figure 1. Vertical P seismograms for Shizunai furukawach Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 275°). N stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Shizunai furukawach Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 40 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 275°). N stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Shizunai_furukawach_Japan_fig2_summary_AS_az275.pdf)**
 

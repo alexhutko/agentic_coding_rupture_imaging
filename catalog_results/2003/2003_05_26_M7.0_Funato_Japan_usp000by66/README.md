@@ -16,7 +16,7 @@ N stations = 192. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_EU_az320.pdf)**
 
-Figure 1. Vertical P seismograms for Funato Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 320°). N stations = 192. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Funato Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 192 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 320°). N stations = 192. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_EU_az320.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 128. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_NA_az035.pdf)**
 
-Figure 1. Vertical P seismograms for Funato Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 35°). N stations = 128. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Funato Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 128 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 35°). N stations = 128. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_NA_az035.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 38. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_AS_az270.pdf)**
 
-Figure 1. Vertical P seismograms for Funato Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 270°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Funato Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 38 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 270°). N stations = 38. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_AS_az270.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Funato Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Funato Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_EU_az000.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 30. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Funato Japan. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Funato Japan. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Funato_Japan_fig2_summary_GLOBAL_LF.pdf)**
 
