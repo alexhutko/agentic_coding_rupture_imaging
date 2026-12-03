@@ -1,6 +1,5 @@
 """Maps, P seismograms and source-time movie for a common-station comparison."""
 
-import subprocess
 from textwrap import fill
 
 import matplotlib
@@ -47,7 +46,7 @@ def products(
     cc,
     band,
     correction,
-    names=None, make_movie=True,
+    names=None, make_movie=True, footprint=None,
 ):
     from compare_imaging import LABELS, METHODS
 
@@ -167,91 +166,9 @@ def products(
         f"{event}. Red triangles show accepted stations. Seismograms ({band[0]:g}–{band[1]:g} Hz) are scaled to peak amplitude in −5 to 30 s. CCC is the signed 0.02–1 Hz first-P correlation with the other stations.",
     )
     save(fig, out, prefix + "_stations_and_P")
-    # Both source maps use event-wide peak scaling. A small dot remains visible
-    # in frames which fail the common half-power isolation criterion.
-    if not make_movie:
-        return
-    fig, axs = plt.subplots(1, n, figsize=(7.2 if n == 2 else 5.7, 5.3), dpi=105, squeeze=False)
-    fig.subplots_adjust(left=0.11, right=0.96, top=0.795, bottom=0.28, wspace=0.20)
-    fig.suptitle(title, y=0.967, fontsize=12)
-    clock = fig.text(0.5, 0.918, "", ha="center", fontsize=11)
-    images = []
-    marks = []
-    for i, ax in enumerate(axs.flat):
-        im = draw(ax, np.zeros(len(valid)), i % 2, i == n - 1)
-        images.append(im)
-        ax.set_title(labels[names[i]], fontsize=9)
-        marks.append(ax.plot([], [], "o", mec="black", ms=6, zorder=9)[0])
-    cb = fig.colorbar(
-        images[0], cax=fig.add_axes([0.30, 0.19, 0.40, 0.019]), orientation="horizontal"
-    )
-    cb.set_label("Fraction of each estimator’s event peak", fontsize=8)
-    footer(
-        fig,
-        f"{event}, {band[0]:g}–{band[1]:g} Hz. Open circles mark isolated peaks above 5% and dots mark other maxima. Stars mark the epicenter. First and last frames show the time integral, scaled to its own maximum.",
-    )
-    width, h = fig.canvas.get_width_height()
-    cmd = [
-        "ffmpeg",
-        "-nostdin",
-        "-loglevel",
-        "error",
-        "-y",
-        "-f",
-        "rawvideo",
-        "-pix_fmt",
-        "rgba",
-        "-s",
-        f"{width}x{h}",
-        "-r",
-        "4",
-        "-i",
-        "-",
-        "-an",
-        "-vf",
-        "pad=ceil(iw/2)*2:ceil(ih/2)*2",
-        "-vcodec",
-        "libx264",
-        "-threads",
-        "1",
-        "-preset",
-        "veryfast",
-        "-crf",
-        "20",
-        "-pix_fmt",
-        "yuv420p",
-        "-movflags",
-        "+faststart",
-        str(out / (prefix + "_comparison.mp4")),
-    ]
-    totals = [v.sum(axis=0) for v in height]
-    maxima = [v.max() for v in height]
-    with subprocess.Popen(cmd, stdin=subprocess.PIPE) as proc:
-        try:
-            for frame in [None, *range(len(times)), None]:
-                clock.set_text(
-                    "Time-integrated image" if frame is None else f"{times[frame]:g} s after origin"
-                )
-                for i, name in enumerate(names):
-                    field = (
-                        totals[i] / max(totals[i].max(), 1e-30)
-                        if frame is None
-                        else height[i][frame] / max(maxima[i], 1e-30)
-                    )
-                    images[i].set_data(
-                        np.ma.array(field.reshape(shape), mask=~valid.reshape(shape))
-                    )
-                    marks[i].set_visible(frame is not None)
-                    if frame is not None:
-                        y, x = np.unravel_index(peaks[name][0][frame], shape)
-                        good = peaks[name][2][frame] and peaks[name][1][frame] >= 0.05
-                        marks[i].set_data([lon[x]], [lat[y]])
-                        marks[i].set_markersize(6 if good else 2.5)
-                        marks[i].set_markerfacecolor("none" if good else "black")
-                fig.canvas.draw()
-                proc.stdin.write(memoryview(fig.canvas.buffer_rgba()))
-        finally:
-            proc.stdin.close()
-        if proc.wait():
-            raise RuntimeError("FFmpeg did not complete the comparison movie")
-    plt.close(fig)
+    from comparison_figures import report, SHORT
+
+    report(out, prefix, title, ev, geometry, valid, az if array != "GLOBAL_LF" else np.nan,
+           band, times, height, [peaks[name] for name in names], [footprint] * n,
+           [labels[name] for name in names], [SHORT[name] for name in names],
+           make_movie, "comparison")

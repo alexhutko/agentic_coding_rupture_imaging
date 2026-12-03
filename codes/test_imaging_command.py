@@ -12,9 +12,36 @@ import bp_data
 import bp_stack
 from compare_imaging import METHODS
 from run_rupture_imaging import calibration_stations, catalog_event, main
+import sebp
 
 
 class ImagingCommand(unittest.TestCase):
+    def test_fast_never_calibrates_and_full_searches_all_arrays(self):
+        with TemporaryDirectory() as folder, patch("run_rupture_imaging.subprocess.run") as run:
+            run.return_value.returncode = 0
+            for preset in ("fast", "full"):
+                run.reset_mock()
+                main(["--method", "compare", "--event", "Gorkha", "--preset", preset, "--work", folder])
+                prep, scan = [call.args[0] for call in run.call_args_list]
+                for command in (prep, scan):
+                    self.assertEqual("--auto-sebp-dir" in command, preset == "full")
+                    self.assertNotIn("--sebp-table", command)
+                self.assertIn("all", scan)
+                self.assertNotIn("-nolf", prep)
+            with self.assertRaises(SystemExit):
+                main(["--method", "bp", "--event", "Gorkha", "--preset", "fast", "--corrections", "slowness"])
+
+    def test_checked_corrections_are_specific_to_band_array_and_station(self):
+        with TemporaryDirectory() as empty:
+            for (event, array), study in sebp.EUROPEAN_TRANSFERS.items():
+                data = Path(__file__).resolve().parents[1] / "validation/sebp"
+                with (data / (study + "_Europe_stations.tsv")).open() as stream:
+                    ids = [row["station"] for row in csv.DictReader(stream, delimiter="\t")]
+                self.assertTrue(sebp.tested_table(event, array, ids, (.25, 1.), empty)[0])
+                self.assertIsNone(sebp.tested_table(event, array, ids, (.05, .25), empty)[0])
+                self.assertIsNone(sebp.tested_table(event, "another", ids, (.25, 1.), empty)[0])
+                self.assertIsNone(sebp.tested_table(event, array, ids + ["ZZ.EXTRA..HHZ"], (.25, 1.), empty)[0])
+
     def test_catalog_names_and_ambiguous_places(self):
         self.assertEqual(catalog_event("Gorkha")["id"], "us20002926")
         self.assertEqual(catalog_event("pALu")["id"], "us1000h3p4")

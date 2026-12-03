@@ -14,11 +14,11 @@ run_rupture_imaging = "run_rupture_imaging:main"
 
 [tool.setuptools]
 package-dir = {"" = "codes", "resource_monitoring" = "resource_monitoring", "map_data" = "map_data", "rupture_imaging_catalog" = "catalog", "rupture_imaging_examples" = "examples", "rupture_imaging_calibrations" = "validation/sebp"}
-py-modules = ["run_rupture_imaging", "bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "movie_frames", "p_wave_sections", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events", "plot_event", "federated", "download_queue", "music", "imaging_options", "sebp", "fit_sebp", "compare_imaging", "radiation_lobes", "plot_paired_imaging", "run_MUSIC", "check_music_reference", "prepare_catalog_travel_times", "earthscope_archive", "publish_reference", "seed_observations"]
+py-modules = ["run_rupture_imaging", "bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "movie_frames", "p_wave_sections", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events", "plot_event", "federated", "download_queue", "music", "imaging_options", "sebp", "fit_sebp", "compare_imaging", "radiation_lobes", "plot_paired_imaging", "comparison_figures", "run_MUSIC", "check_music_reference", "prepare_catalog_travel_times", "earthscope_archive", "publish_reference", "seed_observations"]
 packages = ["resource_monitoring", "map_data", "rupture_imaging_catalog", "rupture_imaging_examples", "rupture_imaging_calibrations"]
 
 [tool.setuptools.package-data]
 map_data = ["*.txt"]
 rupture_imaging_catalog = ["array_alignment.tsv", "events.csv"]
 rupture_imaging_examples = ["Vanuatu_routes.tsv"]
-rupture_imaging_calibrations = ["*_Europe_transfer_SEBP.tsv"]
+rupture_imaging_calibrations = ["*_Europe_transfer_SEBP.tsv", "*_Europe_withheld.tsv"]

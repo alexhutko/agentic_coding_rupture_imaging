@@ -2,7 +2,7 @@
 
 **Gorkha, European array.** Aftershock slowness corrections reduced the median location error from **21.8 to 11.8 km**. Three of four withheld aftershocks improved. The strongest second-root mainshock BP peak shifted **15.6 km at 30 s**. Its true location is unknown. [Aftershock results](validation/sebp/README.md#withholding-published-locations) · [Mainshock measurements](validation/sebp/mainshock_calibration_transfer.tsv)
 
-**Calibration question for the investigator.** Published tables cover Gorkha–Europe and Noto–Europe. For the other arrays, should we try nearby earthquakes and use a correction only where independent, withheld locations improve, or run ordinary full-resolution imaging? The proposed choice is to try nearby earthquakes. The fast catalog can proceed in either case.
+**Calibration decision.** The fast catalog uses ordinary P travel times for every array. In the full catalog, use aftershock calibration for BP and MUSIC where withheld earthquakes support it. Published European-array picks are available for Gorkha and Noto. For other arrays, try nearby earthquakes recorded on the mainshock stations. Keep the ordinary full-resolution result if the calibration cannot be checked. No investigator decision is pending. [Calibration and withheld locations](validation/sebp/README.md)
 
 The two MUSIC solvers select the same grid point in all 23 tested windows when they sum the same Fourier frequencies. Tohoku’s 0.25 Hz lower corner exposed a difference in default bin selection. [Direct solver comparison](validation/music-solver/README.md)
 

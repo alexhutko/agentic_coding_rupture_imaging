@@ -7,6 +7,7 @@ times across the array are observed; retain the 1-D array mean as the clock.
 """
 
 import csv
+from importlib.resources import files
 from pathlib import Path
 
 import numpy as np
@@ -21,6 +22,59 @@ COLUMNS = (
     "north_s_per_km",
     "east_s_per_km",
 )
+
+
+EUROPEAN_TRANSFERS = {
+    ("2015_04_25_M7.8_Bharatpur_Nepal_us20002926", "EU_az315"): "Gorkha",
+    ("2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl", "EU_az325"): "Noto",
+}
+
+
+def tested_table(event, array, stations, band, directory, model="iasp91"):
+    """Choose a calibration checked against withheld epicenters for this array.
+
+    Prefer aftershocks measured on the mainshock stations. Two European studies
+    also provide apparent BP locations for a transfer test. Every accepted mainshock
+    channel must have coefficients. An array without coverage retains its full
+    station roster and the original travel times.
+    """
+    if model != "iasp91":
+        return None, f"No aftershock check for {model}"
+    folder = Path(directory) / event / array
+    candidates = []
+    if (folder / "sebp.tsv").is_file():
+        measured_band = tuple(map(float, (folder / "band.tsv").read_text().split()))
+        if np.allclose(band, measured_band):
+            candidates.append((folder / "sebp.tsv", folder / "withheld.tsv", "Aftershock waveforms"))
+    study = EUROPEAN_TRANSFERS.get((event, array))
+    if study and np.allclose(band, (0.25, 1.0)):
+        root = Path(__file__).resolve().parents[1] / "validation/sebp"
+        if not root.is_dir():
+            root = Path(str(files("rupture_imaging_calibrations")))
+        candidates.append((root / f"{study}_Europe_transfer_SEBP.tsv",
+                           root / f"{study}_Europe_withheld.tsv", "Published European BP picks"))
+    reason = "No tested correction for this event, array and band"
+    for table, holdouts, source in candidates:
+        with holdouts.open() as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t"))
+        before = np.array([float(r["uncorrected_offset_km"]) for r in rows])
+        after = np.array([float(r["withheld_corrected_offset_km"]) for r in rows])
+        if (len(rows) < 4 or len({r["withheld_event"] for r in rows}) != len(rows)
+                or not np.all(np.isfinite([before, after])) or min(before.min(), after.min()) < 0
+                or any(int(r["search_boundary"]) for r in rows)
+                or np.median(after) >= np.median(before) or sum(after < before) <= len(rows)/2):
+            reason = "Withheld locations do not establish an improvement"
+            continue
+        with table.open() as stream:
+            coverage = {r["station"] for r in csv.DictReader(stream, delimiter="\t")
+                        if r["event_id"] == event and r["array"] == array}
+        if not set(stations) <= coverage:
+            reason = f"Aftershock coefficients cover {len(set(stations) & coverage)} of {len(stations)} stations"
+            continue
+        coefficients(table, event, array, stations)
+        return str(table.resolve()), (f"{source}, {len(rows)} withheld locations, median error "
+                                      f"{np.median(before):.1f} to {np.median(after):.1f} km")
+    return None, reason
 
 
 def offsets(lat, lon, center_lat, center_lon):

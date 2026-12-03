@@ -765,13 +765,20 @@ def image_array(job, res, wave, sta_info):
         job["tab_time"],
     )
     hypocenter_delays = np.zeros(len(shift))
-    if par.get("sebp_table"):
+    table = par.get("sebp_table")
+    assessment = "Explicit station calibration" if table else "Ordinary 1-D P times"
+    if par.get("auto_sebp_dir"):
+        table, assessment = sebp.tested_table(ev["id"], name, wave["used_id"], (fmin, fmax),
+                                              par["auto_sebp_dir"], par["ttmodel"])
+    if table:
         # Store the small station table with the plotting inputs so another
         # workstation can rebuild the corrected travel times and point source.
-        center, coeff = sebp.coefficients(par["sebp_table"], ev["id"], name, wave["used_id"])
+        center, coeff = sebp.coefficients(table, ev["id"], name, wave["used_id"])
         wave.update(calibration_center=center, calibration_coefficients=coeff)
         hypocenter_delays = sebp.apply_coefficients(dT, glat, glon, ev, center, coeff)
-    res["travel_times"] = "SEBP" if par.get("sebp_table") else "1-D"
+    res["travel_times"] = "SEBP" if table else "1-D"
+    res["calibration_assessment"] = assessment
+    res["calibration_file"] = os.path.basename(table) if table else "none"
     res["grid_sta_dist"] = [float(d_near), float(d_far)]
     observed_start = time.time()
     timing["grid_delays"] = observed_start - t1

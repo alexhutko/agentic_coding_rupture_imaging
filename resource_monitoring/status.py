@@ -398,6 +398,12 @@ def refresh():
         "Forecast               " + info["forecast"],
     ]
     gallery = STATE / "catalog-media-published.json"
+    paired_progress = STATE / "paired-catalog/progress.json"
+    if paired_progress.is_file():
+        paired = json.loads(paired_progress.read_text())
+        lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
+                     f"Paired BP and MUSIC     Fast {paired['fast']}/{len(catalog)} event outcomes | "
+                     f"full {paired['full']}/{len(catalog)} | aftershock calibration only in full")
     if gallery.is_file():
         published = json.loads(gallery.read_text())
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),

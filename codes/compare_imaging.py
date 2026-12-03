@@ -7,6 +7,7 @@ for a particular trial. Source coordinates and times are shared by all maps.
 """
 
 import argparse
+from copy import copy
 import csv
 import json
 from pathlib import Path
@@ -227,17 +228,38 @@ def run(args):
     directory, bounds, end = (args.event, None, None) if args.event_dir else REFERENCES.get(args.event, (args.event, None, None))
     project = args.project.resolve()
     event = args.event_dir or project / "results/backprojection" / directory
-    state = json.loads((event / ("alignment.json" if args.event_dir else "render-state.json")).read_text())
+    alignment = event / "alignment.json"
+    state = json.loads((alignment if alignment.is_file() else event / "render-state.json").read_text())
     cache_dir = args.data_dir or project / "data/backprojection" / directory
     ev = state["ev"]
     ev["id"] = directory
     par = state["par"]
+    if args.array == "all":
+        from comparison_figures import event_figures
+
+        completed = []
+        for selected in state["arrays"]:
+            if selected.get("dropped") or selected["kind"] == "combined":
+                continue
+            one = copy(args)
+            one.array = selected["name"]
+            one.out = args.out / one.array
+            run(one)
+            completed.append((one.array, one.out))
+        if not completed:
+            raise ValueError("No array passed first-P selection")
+        if not args.no_media:
+            event_figures(args.out, ev, completed, ("MUSIC",) if args.spectral_only else METHODS)
+        return
     if args.array == "auto" and state["arrays"]:
         args.array = max(state["arrays"], key=lambda a: a["n_used"])["name"]
     array = next((a for a in state["arrays"] if a["name"] == args.array), None)
     if not array:
         raise ValueError("Choose a published array from the event station map")
     band = (array["fmin"], array["fmax"])
+    if args.window is None:
+        args.window = 10.0 / band[1]  # ten shortest periods, also for the low-frequency GSN
+
     end = args.end if args.end is not None else (end or par["t_end"])
     if (
         not np.isfinite(args.spacing_km) or args.spacing_km <= 0 or end <= 0
@@ -253,7 +275,7 @@ def run(args):
         ev["lon"],
         par["grid_hw"],
         args.spacing_km / bp_stack.KM_PER_DEG,
-        args.bounds or bounds or par["grid_bounds_km"],
+        args.bounds or bounds or par.get("grid_bounds_km"),
     )
     tr, t0, dt, ids, slat, slon, shift, cc, pol = observations(
         project, directory, array, state, args.input_cache, event, cache_dir
@@ -264,6 +286,11 @@ def run(args):
         cache_dir=cache_dir,
     )
     opt = imaging_options.settings(args)
+    calibration_note = "Explicit station calibration" if opt["sebp_table"] else "Ordinary 1-D P times"
+    if opt["auto_sebp_dir"]:
+        opt["sebp_table"], calibration_note = sebp.tested_table(
+            directory, args.array, ids, band, opt["auto_sebp_dir"], par.get("ttmodel", "iasp91")
+        )
     out = args.out
     out.mkdir(parents=True, exist_ok=True)
     prefix = f"{args.event}_{args.array}"
@@ -312,6 +339,18 @@ def run(args):
     if not valid.any():
         raise ValueError("No source grid point has direct P at every station")
     mean_delay = np.mean(all_delays, axis=1, dtype=float)
+    # A source east or west of the hypocenter arrives in a different fixed
+    # reference window. Use only windows supported by the measured records,
+    # including the MCCC shifts and the two reference times used to interpolate.
+    first_reference = np.ceil((t0 - shift.min() + args.window / 2) / args.ref_step) * args.ref_step
+    last_sample = t0 + (tr.shape[1] - 1) * dt
+    last_reference = np.floor((last_sample - shift.max() - args.window / 2) / args.ref_step) * args.ref_step
+    valid &= mean_delay + times[0] >= first_reference
+    if not np.any(valid):
+        raise ValueError("First reference windows fall outside the recorded P waves")
+    times = times[times + mean_delay[valid].max() <= last_reference - args.ref_step]
+    if len(times) < 2:
+        raise ValueError("Recorded P waves support fewer than two source times")
     skipped = []
     names = ("MUSIC",) if args.spectral_only else METHODS
     footprints = {}
@@ -442,7 +481,7 @@ def run(args):
                     cc[keep],
                     band,
                     correction,
-                    names=names, make_movie=not args.no_movie,
+                    names=names, make_movie=not args.no_movie, footprint=arf,
                 )
         else:
             for i, name in enumerate(names):
@@ -556,9 +595,11 @@ def run(args):
             ("source_step_s", args.step),
             ("reference_window_step_s", args.ref_step),
             ("source_end_s", times[-1]),
+            ("requested_source_end_s", end),
             ("neighbor_radius_km", opt["weight_radius_km"]),
             ("skipped_trials", " | ".join(skipped) or "none"),
             ("sebp_input", Path(opt["sebp_table"]).name if opt["sebp_table"] else "none"),
+            ("calibration_assessment", calibration_note),
         ],
     )
 
@@ -605,7 +646,7 @@ if __name__ == "__main__":
         help="Spacing of spectral windows before conversion to source time",
     )
     p.add_argument(
-        "--window", type=float, default=10.0, help="Length of the analysis window in seconds"
+        "--window", type=float, default=None, help="Length of the analysis window in seconds"
     )
     p.add_argument(
         "--bounds",

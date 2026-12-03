@@ -38,6 +38,8 @@ def add_options(parser, default):
     parser.add_argument(
         "--sebp-table", type=Path, help="station slowness corrections from fit_sebp.py"
     )
+    parser.add_argument("--auto-sebp-dir", type=Path,
+                        help="look for a checked aftershock calibration for each accepted array")
 
 
 def settings(args):
@@ -59,6 +61,7 @@ def settings(args):
         weight_radius_km=args.weight_radius_km,
         weight_file=str(args.weight_file.resolve()) if args.weight_file else None,
         sebp_table=str(args.sebp_table.resolve()) if args.sebp_table else None,
+        auto_sebp_dir=str(args.auto_sebp_dir.resolve()) if getattr(args, "auto_sebp_dir", None) else None,
     )
 
 

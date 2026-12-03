@@ -101,6 +101,8 @@ def main(argv=None):
         required=True,
         help="BP (signed second root, N=2), MUSIC, or both on identical input",
     )
+    parser.add_argument("--movie", action=argparse.BooleanOptionalAction, default=True,
+                        help="write a movie for each method and array (use --no-movie for static figures)")
     parser.add_argument("--preset", choices=("fast", "full"), default="fast")
     source = parser.add_mutually_exclusive_group()
     source.add_argument(
@@ -161,8 +163,8 @@ def main(argv=None):
     )
     parser.add_argument(
         "--corrections",
-        choices=("none", "slowness"),
-        help="use 1-D P times or an aftershock slowness calibration; first-P MCCC applies to both",
+        choices=("auto", "none", "slowness"),
+        help="fast uses ordinary P times. Full automatically uses tested aftershock corrections where available",
     )
     parser.add_argument(
         "--slowness-table",
@@ -174,6 +176,8 @@ def main(argv=None):
     parser.add_argument(
         "--work", type=Path, default=Path("work"), help="local observations and results"
     )
+    parser.add_argument("--calibration-dir", type=Path,
+                        help="event and array folders containing measured aftershock calibrations (default WORK/calibrations)")
     parser.add_argument(
         "--out", type=Path, help="write this run into an explicit result directory"
     )
@@ -257,6 +261,12 @@ def main(argv=None):
         parser.error(
             "Azimuth is 0–360°, with a half-width greater than 0° and at most 180°."
         )
+    fast = args.preset == "fast"
+    if fast and (args.corrections in {"auto", "slowness"} or args.sebp_table):
+        parser.error("Aftershock calibration requires --preset full. Fast always uses ordinary P times.")
+    if args.sebp_table and args.corrections == "auto":
+        parser.error("Choose --slowness-table for one array or --corrections auto for all arrays.")
+    automatic = not fast and not args.sebp_table and args.corrections in (None, "auto")
     corrected = args.corrections == "slowness" or (
         args.corrections is None and bool(args.sebp_table)
     )
@@ -291,7 +301,6 @@ def main(argv=None):
             parser.error(
                 "The calibration array must name a supported region or use REGION_azNNN."
             )
-    fast = args.preset == "fast"
     cache = args.work.resolve() / "data/backprojection" / name
     dest = args.work.resolve() / "results" / name / args.preset / args.method
     if args.azimuth is not None:
@@ -352,6 +361,8 @@ def main(argv=None):
         shared += ["--station-weights", args.station_weights]
     if corrected:
         shared += ["--sebp-table", str(table.resolve())]
+    elif automatic:
+        shared += ["--auto-sebp-dir", str((args.calibration_dir or args.work / "calibrations").resolve())]
     bp = [
         sys.executable,
         str(HERE / "run_BP.py"),
@@ -376,8 +387,7 @@ def main(argv=None):
         "-arrays",
         args.array or "auto",
         "-narrays",
-        "1",
-        "-nolf",
+        "72",  # one possible center per 5 degrees, stopping after the candidates are exhausted
         "-discard-plot-files",
         "-gridstep",
         str((4 if fast else 2) / 111.195),
@@ -396,8 +406,10 @@ def main(argv=None):
         bp += ["-tend", str(args.end)]
     if args.offline:
         bp.append("-prepared")
-    if fast:
-        bp += ["-fast", "-noanim"]
+    if args.array or args.azimuth is not None or calibrated:
+        bp.append("-nolf")
+    if not args.movie:
+        bp.append("-noanim")
     if args.method != "bp":
         bp.append("-align-only")
     result = subprocess.run(bp, env=env)
@@ -408,7 +420,7 @@ def main(argv=None):
             sys.executable,
             str(HERE / "compare_imaging.py"),
             name,
-            "auto",
+            "all",
             "--event-dir",
             str(dest / name),
             "--data-dir",
@@ -427,7 +439,7 @@ def main(argv=None):
             scan += ["--end", str(args.end)]
         if args.matrix:
             scan.append("--matrix")
-        if fast:
+        if not args.movie:
             scan.append("--no-movie")
         if args.method == "music":
             scan.append("--spectral-only")

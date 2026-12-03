@@ -57,7 +57,8 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 
 | Option | When to use it |
 |---|---|
-| `--corrections none` (default) | Use iasp91 P travel times and measured first-P MCCC shifts. Use this for a new event without aftershock calibration. |
+| `--corrections none` | Use ordinary iasp91 P travel times. This is the fast preset. Use it with full resolution for an uncalibrated control. First-P MCCC is applied in both presets. |
+| `--corrections auto` (full default) | Look for a tested correction on each array independently. Apply it to both methods on the same stations. The other arrays keep ordinary P times. Each array records the table and the withheld-event evidence in its settings. |
 | `--corrections slowness` | Apply an event- and array-specific slowness correction to BP, MUSIC or both. The European Gorkha and Noto examples include tables derived from published aftershock locations. Other cases require a measured `--slowness-table`. |
 | `--trace-policy bp` | Normalize at the early P peak and downweight dense clusters. Default for standalone BP. |
 | `--trace-policy music` | Normalize by the first 30 s standard deviation and weight stations equally. Default for MUSIC and Compare. |
@@ -66,8 +67,8 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 This pair compares the Gorkha European array with and without its published slowness correction. Both commands restrict selection to stations covered by the same table. The first run fetches the data. The second uses the same local records. Each writes to its own directory. In the worked Gorkha test, both used identical shifts, weights and trace divisors for all 362 accepted channels.
 
 ```sh
-run_rupture_imaging --method compare --event Gorkha --azimuth 315 --corrections slowness
-run_rupture_imaging --method compare --event Gorkha --azimuth 315 --offline \
+run_rupture_imaging --method compare --preset full --event Gorkha --azimuth 315 --corrections slowness
+run_rupture_imaging --method compare --preset full --event Gorkha --azimuth 315 --offline \
   --corrections none --slowness-table validation/sebp/Gorkha_Europe_transfer_SEBP.tsv
 ```
 
@@ -82,7 +83,8 @@ The Gorkha table transfers published aftershock picks to the European geometry. 
 | Grid spacing at the same search extent | 4 km | 2 km |
 | Regional BP, 0.25–1 Hz | Evaluate beam every 0.26 s, report every 1 s | Same |
 | MUSIC and Compare | Fixed windows every 2 s, report every 10 s | Fixed windows every 1 s, report every 5 s |
-| Figures | Static | Static and movie |
+| Aftershock calibration | Ordinary iasp91 travel times for every array | Aftershock correction wherever checked on withheld locations |
+| Figures and movies | Station map and P records, source maps, summaries and movies | Same products at finer spatial and temporal sampling |
 
 With 46 stations, 150 s of source time and a 490 km search area, two cores took about **10/19 s for BP, 11/13 s for MUSIC and 11/16 s for Compare** (fast/full). These processing times include alignment and output, with warm compiled code. The tutorial download took 7–12 s in two fresh requests. Across 230 wide catalog acquisitions returning new records, median download time was **4.7 min** (middle half 4.4–4.8 min). Large events and additional arrays can take much longer. [Catalog timing measurements](../validation/timing/README.md)
 
