@@ -16,7 +16,7 @@ N stations = 68. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Sulangan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 68 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 68 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 68. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_EU_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 88. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_AK_az050.pdf)**
 
-Figure 1. Vertical P seismograms for Sulangan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 88 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 50°). N stations = 88. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 88 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 50°). N stations = 88. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_AK_az050.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 52. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_AF_az260.pdf)**
 
-Figure 1. Vertical P seismograms for Sulangan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 52 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 52 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_AF_az260.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 24. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_AU_az170.pdf)**
 
-Figure 1. Vertical P seismograms for Sulangan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 170°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 170°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_AU_az170.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_AK_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Sulangan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 0°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_AK_az000.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 21. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Sulangan Philippines. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Sulangan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 21 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 21. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Sulangan_Philippines_fig2_summary_GLOBAL_LF.pdf)**
 

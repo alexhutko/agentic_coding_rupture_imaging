@@ -16,7 +16,7 @@ N stations = 190. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wharton_Basin_Aftershock_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Wharton Basin Aftershock. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 190 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 190. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wharton Basin Aftershock. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 36 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 190 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 190. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wharton_Basin_Aftershock_fig2_summary_EU_az325.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 11. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wharton_Basin_Aftershock_fig1_data_AF_az265.pdf)**
 
-Figure 1. Vertical P seismograms for Wharton Basin Aftershock. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 265°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wharton Basin Aftershock. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 265°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wharton_Basin_Aftershock_fig2_summary_AF_az265.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wharton_Basin_Aftershock_fig1_data_AU_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Wharton Basin Aftershock. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wharton Basin Aftershock. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wharton_Basin_Aftershock_fig2_summary_AU_az125.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wharton_Basin_Aftershock_fig1_data_AS_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Wharton Basin Aftershock. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 20°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wharton Basin Aftershock. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 20°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wharton_Basin_Aftershock_fig2_summary_AS_az020.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 12. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Wharton_Basin_Aftershock_fig1_data_AF_az215.pdf)**
 
-Figure 1. Vertical P seismograms for Wharton Basin Aftershock. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 215°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Wharton Basin Aftershock. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 215°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Wharton_Basin_Aftershock_fig2_summary_AF_az215.pdf)**
 

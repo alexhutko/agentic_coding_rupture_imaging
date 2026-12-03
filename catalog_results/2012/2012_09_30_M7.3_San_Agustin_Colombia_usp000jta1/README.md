@@ -16,7 +16,7 @@ N stations = 346. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Agustin_Colombia_fig1_data_EU_az035.pdf)**
 
-Figure 1. Vertical P seismograms for San Agustin Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 346 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 35°). N stations = 346. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Agustin Colombia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 346 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 35°). N stations = 346. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Agustin_Colombia_fig2_summary_EU_az035.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 161. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Agustin_Colombia_fig1_data_AK_az335.pdf)**
 
-Figure 1. Vertical P seismograms for San Agustin Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 161 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 335°). N stations = 161. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Agustin Colombia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 161 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 335°). N stations = 161. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Agustin_Colombia_fig2_summary_AK_az335.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Agustin_Colombia_fig1_data_SA_az125.pdf)**
 
-Figure 1. Vertical P seismograms for San Agustin Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 125°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Agustin Colombia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 125°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Agustin_Colombia_fig2_summary_SA_az125.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 17. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](San_Agustin_Colombia_fig1_data_NA_az000.pdf)**
 
-Figure 1. Vertical P seismograms for San Agustin Colombia. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 0°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for San Agustin Colombia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 0°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](San_Agustin_Colombia_fig2_summary_NA_az000.pdf)**
 
