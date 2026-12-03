@@ -7,19 +7,19 @@ This AI-developed project images teleseismic P waves from large earthquakes usin
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-03 17:40:01 UTC
-AI dollars, estimated  $321.13 cumulative | cap $1000
-AI time, estimated     max/standard 8.90 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              121.9360 core-h | now 0.0 busy | peak 48.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-03 17:50:00 UTC
+AI dollars, estimated  $322.66 cumulative | cap $1000
+AI time, estimated     max/standard 8.95 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              121.9626 core-h | now 0.0 busy | peak 48.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 40.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           230.88 GB | cap 500 GB
-AI estimate through    2026-12-03 17:40:01 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           230.85 GB | cap 500 GB
+AI estimate through    2026-12-03 17:43:48 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Catalog backprojection and Tohoku Alaska validation complete.
-                       Publishing the revised station figures. MUSIC remains in reference
+Phase                  Conventional catalog imaging, Tohoku Alaska validation and the Figure
+                       1 publication audit are complete. MUSIC remains in reference
                        validation.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
@@ -33,17 +33,20 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Acquisition            374 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator hold. Public copies of the revised catalog PDFs are
-                       being checksummed.
+Current constraint     No investigator decision is pending. MUSIC remains in reference
+                       validation.
 Questions for operator  No decision pending. For the ambiguous first P arrivals see
                        validation/mccc-review/README.md. | Current_sticking_points.md
-All 1,456 station color bars have been checked against the accepted-station tables. Annual
-                       GitHub releases are in progress.
-Tohoku Alaska retained 82, 77 and 75 stations in three passbands. On 72 common stations the
-                       fixed-time 101 s maxima shift 119 km and split into several lobes.
-Next milestone         Finish remote checks of the catalog PDFs and keep the ten-minute
-                       handoff current. The next MUSIC solver comparison uses matched input
-                       seismograms.
+All 1,456 conventional catalog station figures are published on GitHub. The release audit
+                       matched every Figure 1 with its local source and publication
+                       manifest.
+The Alaska-centered Tohoku stacks retained 82, 77 and 75 stations at 0.25–1, 0.4–1.5 and
+                       0.4–2 Hz. The 72 common stations place the 22 s pulse within 6 km in
+                       all bands. At 101 s the higher bands split into several lobes, 119 km
+                       from the standard-band maximum.
+Next milestone         The open MUSIC validation is a comparison of the authors’ MATLAB and
+                       project Python pseudospectra on identical aligned seismograms,
+                       delays, frequencies and time windows.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
