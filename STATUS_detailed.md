@@ -5,16 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-03 23:40:04 UTC
+RUPTURE IMAGING   2026-12-03 23:50:04 UTC
 AI dollars, estimated  $400.84 cumulative | cap $1000
 AI time, estimated     max/standard 12.00 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              135.8413 core-h | now 18.2 busy | peak 48.9 | cap 50
-CPU allocation         24 reserved (24 nice + 0 non-nice) | 30.3 available incl.
+Local CPU              138.1592 core-h | now 13.2 busy | peak 48.9 | cap 50
+CPU allocation         20 reserved (20 nice + 0 non-nice) | 32.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.14 GB | cap 500 GB
+Project disk           241.53 GB | cap 500 GB
 AI estimate through    2026-12-03 23:31:35 UTC | unpriced or missing 0
-Active worker groups   24 | within limits | reasoning floor xhigh; validation and
+Active worker groups   20 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -27,14 +27,14 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 285/401 event outcomes | full 0/401 | aftershock
+Paired BP and MUSIC     Fast 351/401 event outcomes | full 0/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            379 federated inventories | 401 event requests finished
+Acquisition            381 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Proceed on available shared host capacity with catalog work at
@@ -57,16 +57,16 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-03 23:40:04 UTC
+RUPTURE IMAGING   2026-12-03 23:50:04 UTC
 AI dollars, estimated  $400.84 cumulative | cap $1000
 AI time, estimated     max/standard 12.00 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              135.8413 core-h | now 18.2 busy | peak 48.9 | cap 50
-CPU allocation         24 reserved (24 nice + 0 non-nice) | 30.3 available incl.
+Local CPU              138.1592 core-h | now 13.2 busy | peak 48.9 | cap 50
+CPU allocation         20 reserved (20 nice + 0 non-nice) | 32.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.14 GB | cap 500 GB
+Project disk           241.53 GB | cap 500 GB
 AI estimate through    2026-12-03 23:31:35 UTC | unpriced or missing 0
-Active worker groups   24 | within limits | reasoning floor xhigh; validation and
+Active worker groups   20 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -79,14 +79,14 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 285/401 event outcomes | full 0/401 | aftershock
+Paired BP and MUSIC     Fast 351/401 event outcomes | full 0/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            379 federated inventories | 401 event requests finished
+Acquisition            381 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Proceed on available shared host capacity with catalog work at
@@ -131,16 +131,16 @@ within every trial.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-03 23:40:04 UTC
+RUPTURE IMAGING   2026-12-03 23:50:04 UTC
 AI dollars, estimated  $400.84 cumulative | cap $1000
 AI time, estimated     max/standard 12.00 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              135.8413 core-h | now 18.2 busy | peak 48.9 | cap 50
-CPU allocation         24 reserved (24 nice + 0 non-nice) | 30.3 available incl.
+Local CPU              138.1592 core-h | now 13.2 busy | peak 48.9 | cap 50
+CPU allocation         20 reserved (20 nice + 0 non-nice) | 32.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.14 GB | cap 500 GB
+Project disk           241.53 GB | cap 500 GB
 AI estimate through    2026-12-03 23:31:35 UTC | unpriced or missing 0
-Active worker groups   24 | within limits | reasoning floor xhigh; validation and
+Active worker groups   20 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -153,14 +153,14 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 285/401 event outcomes | full 0/401 | aftershock
+Paired BP and MUSIC     Fast 351/401 event outcomes | full 0/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            379 federated inventories | 401 event requests finished
+Acquisition            381 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Proceed on available shared host capacity with catalog work at
@@ -243,16 +243,16 @@ no qualifying array on the available waveforms.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-03 23:40:04 UTC
+RUPTURE IMAGING   2026-12-03 23:50:04 UTC
 AI dollars, estimated  $400.84 cumulative | cap $1000
 AI time, estimated     max/standard 12.00 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              135.8413 core-h | now 18.2 busy | peak 48.9 | cap 50
-CPU allocation         24 reserved (24 nice + 0 non-nice) | 30.3 available incl.
+Local CPU              138.1592 core-h | now 13.2 busy | peak 48.9 | cap 50
+CPU allocation         20 reserved (20 nice + 0 non-nice) | 32.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           240.14 GB | cap 500 GB
+Project disk           241.53 GB | cap 500 GB
 AI estimate through    2026-12-03 23:31:35 UTC | unpriced or missing 0
-Active worker groups   24 | within limits | reasoning floor xhigh; validation and
+Active worker groups   20 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -265,14 +265,14 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 285/401 event outcomes | full 0/401 | aftershock
+Paired BP and MUSIC     Fast 351/401 event outcomes | full 0/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            379 federated inventories | 401 event requests finished
+Acquisition            381 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Proceed on available shared host capacity with catalog work at
