@@ -16,7 +16,7 @@ N stations = 113. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Iquique_Chile_fig1_data_NA_az340.pdf)**
 
-Figure 1. Vertical P seismograms for Iquique Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 113 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 340°). N stations = 113. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Iquique Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 113 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 340°). N stations = 113. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Iquique_Chile_fig2_summary_NA_az340.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 80. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Iquique_Chile_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Iquique Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 80 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Iquique Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 80 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Iquique_Chile_fig2_summary_EU_az030.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 17. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Iquique_Chile_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Iquique Chile. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 17. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Iquique Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 17. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Iquique_Chile_fig2_summary_GLOBAL_LF.pdf)**
 
