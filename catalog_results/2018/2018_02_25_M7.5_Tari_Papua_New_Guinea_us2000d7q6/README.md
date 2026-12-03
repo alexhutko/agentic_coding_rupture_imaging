@@ -16,7 +16,7 @@ N stations = 240. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tari_Papua_New_Guinea_fig1_data_AK_az005.pdf)**
 
-Figure 1. Vertical P seismograms for Tari Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 5°). N stations = 240. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tari Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 240 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 5°). N stations = 240. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tari_Papua_New_Guinea_fig2_summary_AK_az005.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 72. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tari_Papua_New_Guinea_fig1_data_AS_az315.pdf)**
 
-Figure 1. Vertical P seismograms for Tari Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 315°). N stations = 72. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tari Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 72 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 315°). N stations = 72. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tari_Papua_New_Guinea_fig2_summary_AS_az315.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 14. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tari_Papua_New_Guinea_fig1_data_AU_az160.pdf)**
 
-Figure 1. Vertical P seismograms for Tari Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Australia (azimuth 160°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tari Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 160°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tari_Papua_New_Guinea_fig2_summary_AU_az160.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tari_Papua_New_Guinea_fig1_data_AF_az240.pdf)**
 
-Figure 1. Vertical P seismograms for Tari Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 240°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tari Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 240°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tari_Papua_New_Guinea_fig2_summary_AF_az240.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 18. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tari_Papua_New_Guinea_fig1_data_PAC_az085.pdf)**
 
-Figure 1. Vertical P seismograms for Tari Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 85°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tari Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 85°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tari_Papua_New_Guinea_fig2_summary_PAC_az085.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 30. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Tari_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Tari Papua New Guinea. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Tari Papua New Guinea. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 30. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tari_Papua_New_Guinea_fig2_summary_GLOBAL_LF.pdf)**
 

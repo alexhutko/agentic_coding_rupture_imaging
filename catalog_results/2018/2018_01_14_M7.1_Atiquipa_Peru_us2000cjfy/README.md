@@ -16,7 +16,7 @@ N stations = 282. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Atiquipa_Peru_fig1_data_NA_az345.pdf)**
 
-Figure 1. Vertical P seismograms for Atiquipa Peru. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 345°). N stations = 282. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Atiquipa Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 282 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 345°). N stations = 282. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_NA_az345.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 121. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Atiquipa_Peru_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Atiquipa Peru. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 30°). N stations = 121. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Atiquipa Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 121 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 121. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_EU_az030.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 26. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Atiquipa_Peru_fig1_data_ANT_az170.pdf)**
 
-Figure 1. Vertical P seismograms for Atiquipa Peru. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Antarctica and southern South America. N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Atiquipa Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica and southern South America. N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_ANT_az170.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Atiquipa_Peru_fig1_data_PAC_az270.pdf)**
 
-Figure 1. Vertical P seismograms for Atiquipa Peru. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 270°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Atiquipa Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 3 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 270°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_PAC_az270.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 23. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Atiquipa_Peru_fig1_data_AF_az100.pdf)**
 
-Figure 1. Vertical P seismograms for Atiquipa Peru. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Africa (azimuth 100°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Atiquipa Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 23 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 100°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_AF_az100.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 25. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Atiquipa_Peru_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Atiquipa Peru. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Atiquipa Peru. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 25 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_GLOBAL_LF.pdf)**
 

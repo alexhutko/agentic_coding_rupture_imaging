@@ -16,7 +16,7 @@ N stations = 773. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_EU_az020.pdf)**
 
-Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 20°). N stations = 773. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 21 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 773 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 20°). N stations = 773. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Point_MacKenzie_Alaska_fig2_summary_EU_az020.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 157. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_NA_az105.pdf)**
 
-Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 105°). N stations = 157. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 157 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 105°). N stations = 157. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Point_MacKenzie_Alaska_fig2_summary_NA_az105.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 44. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_JP_az285.pdf)**
 
-Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. East Asia (azimuth 285°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 44 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 285°). N stations = 44. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Point_MacKenzie_Alaska_fig2_summary_JP_az285.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 54. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_NA_az055.pdf)**
 
-Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. North America (azimuth 55°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 54 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 55°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Point_MacKenzie_Alaska_fig2_summary_NA_az055.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_PAC_az210.pdf)**
 
-Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 210°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 210°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Point_MacKenzie_Alaska_fig2_summary_PAC_az210.pdf)**
 
@@ -156,7 +156,7 @@ N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_AS_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Asia (azimuth 330°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 330°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Point_MacKenzie_Alaska_fig2_summary_AS_az330.pdf)**
 
@@ -184,7 +184,7 @@ N stations = 63. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Global (GSN). N stations = 63. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Point MacKenzie Alaska. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 63 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 63. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Point_MacKenzie_Alaska_fig2_summary_GLOBAL_LF.pdf)**
 

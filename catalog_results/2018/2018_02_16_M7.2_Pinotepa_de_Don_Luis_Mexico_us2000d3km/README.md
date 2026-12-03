@@ -16,7 +16,7 @@ N stations = 511. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pinotepa_de_Don_Luis_Mexico_fig1_data_EU_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Europe (azimuth 40°). N stations = 511. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 511 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 40°). N stations = 511. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pinotepa_de_Don_Luis_Mexico_fig2_summary_EU_az040.pdf)**
 
@@ -44,7 +44,7 @@ N stations = 229. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pinotepa_de_Don_Luis_Mexico_fig1_data_AK_az345.pdf)**
 
-Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Alaska (azimuth 345°). N stations = 229. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 229 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 345°). N stations = 229. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pinotepa_de_Don_Luis_Mexico_fig2_summary_AK_az345.pdf)**
 
@@ -72,7 +72,7 @@ N stations = 149. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pinotepa_de_Don_Luis_Mexico_fig1_data_SA_az140.pdf)**
 
-Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 140°). N stations = 149. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 149 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 140°). N stations = 149. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pinotepa_de_Don_Luis_Mexico_fig2_summary_SA_az140.pdf)**
 
@@ -100,7 +100,7 @@ N stations = 20. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pinotepa_de_Don_Luis_Mexico_fig1_data_SA_az090.pdf)**
 
-Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. South America (azimuth 90°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 20 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 90°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pinotepa_de_Don_Luis_Mexico_fig2_summary_SA_az090.pdf)**
 
@@ -128,7 +128,7 @@ N stations = 22. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Pinotepa_de_Don_Luis_Mexico_fig1_data_PAC_az260.pdf)**
 
-Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Red stations enter the stack. Gray stations were excluded. Panels b and c show the same records at their epicentral distances before and after the static corrections. Traces are normalized by peak amplitude. Panels d and e show the shifted broadband and imaging-band seismograms and their mean (black). All four seismogram panels span −5 to +30 s relative to P. Pacific (azimuth 260°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Pinotepa de Don Luis Mexico. Accepted stations are colored by signed first-P correlation with the stack of the other accepted stations at 0.02–1 Hz. Gray stations were excluded. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak- normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 260°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Pinotepa_de_Don_Luis_Mexico_fig2_summary_PAC_az260.pdf)**
 
