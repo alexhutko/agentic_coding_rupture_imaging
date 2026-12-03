@@ -1,0 +1,41 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1E	4	GSC-BCOGC Induced Seismicity Study	10.7914/fz33-f679	https://www.fdsn.org/networks/detail/1E_2018/
+1N	1	French Landslide Observatory – OMIV (Temporary data)	10.15778/RESIF.1N2015	https://www.fdsn.org/networks/detail/1N_2015/
+2Z	1	Seismological experiment at Strokkur from 2020	10.14470/7M341834	https://www.fdsn.org/networks/detail/2Z_2020/
+3Y	10	Along-Dip Influence of the Challenger Fault Zone on Slip Behavior and Rheology, Chile	10.7914/t185-ha39	https://www.fdsn.org/networks/detail/3Y_2020/
+5T	7	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
+6J	8	RAPID: Response to the 29 July 2021 Chignik Earthquake	10.7914/SN/6J_2021	https://www.fdsn.org/networks/detail/6J_2021/
+7O	1	New England Seismic Transect	10.7914/SN/7O_2018	https://www.fdsn.org/networks/detail/7O_2018/
+8C	2	Mont-Blanc	10.15778/RESIF.8C2019	https://www.fdsn.org/networks/detail/8C_2019/
+8D	1	Swiss Seismological Service Aftershock Deployments	10.12686/sed/networks/8d	https://www.fdsn.org/networks/detail/8D_1980/
+8R	1	Bedretto Underground  Laboratory for Geosciences and Geoenergies (BULGG) Seismic Network, Switzerland	10.12686/SED/NETWORKS/8R	https://www.fdsn.org/networks/detail/8R_2018/
+9F	1	2-year seismological experiment near Fagradalsfjall, Reykjanes peninsula in 2021/22	10.14470/4S7576570845	https://www.fdsn.org/networks/detail/9F_2021/
+AK	172	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	6	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	71	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+BL	18	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+BQ	1	Bensberg Earthquake Network	10.7914/SN/BQ	https://www.fdsn.org/networks/detail/BQ/
+BR	14	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
+BW	1	BayernNetz	10.7914/SN/BW	https://www.fdsn.org/networks/detail/BW/
+C4	1	CERN Seismic Network	10.12686/sed/networks/c4	https://www.fdsn.org/networks/detail/C4/
+CH	30	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CX	16	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
+DK	6	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+ES	72	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+FR	22	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+GE	7	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GR	18	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+GX	1	GFZ Affiliated Stations		https://www.fdsn.org/networks/detail/GX/
+HE	1	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+HS	4	Hessischer Erdbebendienst	10.7914/SN/HS	https://www.fdsn.org/networks/detail/HS/
+KQ	3	Kiel University Earthquake Monitoring	10.7914/SN/KQ	https://www.fdsn.org/networks/detail/KQ/
+LE	14	Erdbebendienst Südwest	10.7914/SN/LE	https://www.fdsn.org/networks/detail/LE/
+LU	8	Luxembourg National Seismic Network	10.7914/haet-1d18	https://www.fdsn.org/networks/detail/LU/
+NO	9	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NS	24	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+SX	4	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
+TH	8	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/
+XC	7	Pantanal, Chaco and Paraná (PCPB) structural studies network	10.7914/8scf-yd39	https://www.fdsn.org/networks/detail/XC_2016/
+XV	2	Guyana Aftershock Study Network		https://www.fdsn.org/networks/detail/XV_2021/
+Z3	10	AlpArray	10.12686/alparray/z3_2015	https://www.fdsn.org/networks/detail/Z3_2015/
+ZB	2	WW	10.14470/MO7576467356	https://www.fdsn.org/networks/detail/ZB_2021/
