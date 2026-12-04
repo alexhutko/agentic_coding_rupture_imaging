@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 135/401
+Completed outcomes · Fast 401/401 · Full 138/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -110,14 +110,14 @@ Completed outcomes · Fast 401/401 · Full 135/401
 | 2007-04-01 · M 8.1 - 2007 Solomon Islands Earthquake | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/fast/README.md) | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) |
 | 2007-08-01 · M 7.2 - 56 km E of Luganville, Vanuatu | [4 arrays](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/fast/README.md) | [4 arrays](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md) |
 | 2007-08-08 · M 7.5 - 35 km NNE of Rengasdengklok, Indonesia | [4 arrays](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/fast/README.md) | [4 arrays](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/full/README.md) |
-| 2007-08-15 · M 8.0 - 41 km SW of San Vicente de Cañete, Peru | [4 arrays](2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/fast/README.md) | Pending |
+| 2007-08-15 · M 8.0 - 41 km SW of San Vicente de Cañete, Peru | [4 arrays](2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/fast/README.md) | [4 arrays](2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/full/README.md) |
 | 2007-09-02 · M 7.2 - 97 km S of Lata, Solomon Islands | [4 arrays](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/fast/README.md) | [4 arrays](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) |
 | 2007-09-12 · M 8.4 - 122 km SW of Bengkulu, Indonesia | [5 arrays](2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/fast/README.md) | [5 arrays](2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.md) |
 | 2007-09-12 · M 7.9 - 87 km SW of Sungai Penuh, Indonesia | [5 arrays](2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/fast/README.md) | Pending |
 | 2007-09-13 · M 7.0 - 153 km SSW of Padang, Indonesia | [5 arrays](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/fast/README.md) | [5 arrays](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) |
 | 2007-09-28 · M 7.5 - Volcano Islands, Japan region | [6 arrays](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/fast/README.md) | [6 arrays](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/full/README.md) |
-| 2007-09-30 · M 7.4 - Auckland Islands, New Zealand region | [2 arrays](2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/fast/README.md) | Pending |
-| 2007-10-31 · M 7.2 - Pagan region, Northern Mariana Islands | [6 arrays](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/fast/README.md) | Pending |
+| 2007-09-30 · M 7.4 - Auckland Islands, New Zealand region | [2 arrays](2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/fast/README.md) | [2 arrays](2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/full/README.md) |
+| 2007-10-31 · M 7.2 - Pagan region, Northern Mariana Islands | [6 arrays](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/fast/README.md) | [6 arrays](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/full/README.md) |
 | 2007-11-14 · M 7.7 - 36 km ESE of Tocopilla, Chile | [4 arrays](2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/fast/README.md) | Pending |
 | 2007-11-29 · M 7.4 - 18 km WNW of Basse-Pointe, Martinique | [6 arrays](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/fast/README.md) | Pending |
 | 2007-12-09 · M 7.8 - south of the Fiji Islands | [7 arrays](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/fast/README.md) | Pending |
