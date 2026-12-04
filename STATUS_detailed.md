@@ -5,37 +5,36 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 20:30:00 UTC
-AI dollars, estimated  $543.51 cumulative | cap $1000
-AI time, estimated     max/standard 16.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              257.1489 core-h | now 41.9 busy | peak 50.9 | cap 50
+RUPTURE IMAGING   2026-12-04 20:40:00 UTC
+AI dollars, estimated  $545.70 cumulative | cap $1000
+AI time, estimated     max/standard 16.56 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              262.1242 core-h | now 35.0 busy | peak 50.9 | cap 50
 CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           320.46 GB | cap 500 GB
-AI estimate through    2026-12-04 20:29:49 UTC | unpriced or missing 0
+Project disk           321.40 GB | cap 500 GB
+AI estimate through    2026-12-04 20:39:34 UTC | unpriced or missing 0
 Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full catalog with revised station selection and figures, 19/401
+Phase                  Full catalog with revised station selection and figures, 67/401
                        earthquakes complete.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      4/401 completed | 4 imaged | 0 insufficient recordings | 0
-    execution
-                       errors
-50 Hz nearest sample   11/11 reference events | 347/390 catalog-only
-10 km station spacing  11/11 reference events | 347/390 catalog-only
-0.26 of shortest period 11/11 reference events | 347/390 catalog-only
-BP, MUSIC and CS        Current full-resolution catalog: 19/401 outcomes
+Native BP rebuild      29/401 completed | 29 imaged | 0 insufficient recordings | 0
+                       execution errors
+50 Hz nearest sample   11/11 reference events | 348/390 catalog-only
+10 km station spacing  11/11 reference events | 348/390 catalog-only
+0.26 of shortest period 11/11 reference events | 348/390 catalog-only
+BP, MUSIC and CS        Full-resolution catalog 67/401 outcomes | 19 verified on GitHub
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Other event outcomes   6 imaging | 0 insufficient data | 37 provider-limited or failed
+Other event outcomes   5 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     No decision pending. The full catalog uses the cached waveform
     and
@@ -59,43 +58,42 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    16.51              429.28                 3,756
+max/standard                    16.56              431.48                 3,783
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 20:30:00 UTC
-AI dollars, estimated  $543.51 cumulative | cap $1000
-AI time, estimated     max/standard 16.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              257.1489 core-h | now 41.9 busy | peak 50.9 | cap 50
+RUPTURE IMAGING   2026-12-04 20:40:00 UTC
+AI dollars, estimated  $545.70 cumulative | cap $1000
+AI time, estimated     max/standard 16.56 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              262.1242 core-h | now 35.0 busy | peak 50.9 | cap 50
 CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           320.46 GB | cap 500 GB
-AI estimate through    2026-12-04 20:29:49 UTC | unpriced or missing 0
+Project disk           321.40 GB | cap 500 GB
+AI estimate through    2026-12-04 20:39:34 UTC | unpriced or missing 0
 Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full catalog with revised station selection and figures, 19/401
+Phase                  Full catalog with revised station selection and figures, 67/401
                        earthquakes complete.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      4/401 completed | 4 imaged | 0 insufficient recordings | 0
-    execution
-                       errors
-50 Hz nearest sample   11/11 reference events | 347/390 catalog-only
-10 km station spacing  11/11 reference events | 347/390 catalog-only
-0.26 of shortest period 11/11 reference events | 347/390 catalog-only
-BP, MUSIC and CS        Current full-resolution catalog: 19/401 outcomes
+Native BP rebuild      29/401 completed | 29 imaged | 0 insufficient recordings | 0
+                       execution errors
+50 Hz nearest sample   11/11 reference events | 348/390 catalog-only
+10 km station spacing  11/11 reference events | 348/390 catalog-only
+0.26 of shortest period 11/11 reference events | 348/390 catalog-only
+BP, MUSIC and CS        Full-resolution catalog 67/401 outcomes | 19 verified on GitHub
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Other event outcomes   6 imaging | 0 insufficient data | 37 provider-limited or failed
+Other event outcomes   5 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     No decision pending. The full catalog uses the cached waveform
     and
@@ -119,7 +117,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    16.51              429.28                 3,756
+max/standard                    16.56              431.48                 3,783
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -139,37 +137,36 @@ calibration test.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 20:30:00 UTC
-AI dollars, estimated  $543.51 cumulative | cap $1000
-AI time, estimated     max/standard 16.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              257.1489 core-h | now 41.9 busy | peak 50.9 | cap 50
+RUPTURE IMAGING   2026-12-04 20:40:00 UTC
+AI dollars, estimated  $545.70 cumulative | cap $1000
+AI time, estimated     max/standard 16.56 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              262.1242 core-h | now 35.0 busy | peak 50.9 | cap 50
 CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           320.46 GB | cap 500 GB
-AI estimate through    2026-12-04 20:29:49 UTC | unpriced or missing 0
+Project disk           321.40 GB | cap 500 GB
+AI estimate through    2026-12-04 20:39:34 UTC | unpriced or missing 0
 Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full catalog with revised station selection and figures, 19/401
+Phase                  Full catalog with revised station selection and figures, 67/401
                        earthquakes complete.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      4/401 completed | 4 imaged | 0 insufficient recordings | 0
-    execution
-                       errors
-50 Hz nearest sample   11/11 reference events | 347/390 catalog-only
-10 km station spacing  11/11 reference events | 347/390 catalog-only
-0.26 of shortest period 11/11 reference events | 347/390 catalog-only
-BP, MUSIC and CS        Current full-resolution catalog: 19/401 outcomes
+Native BP rebuild      29/401 completed | 29 imaged | 0 insufficient recordings | 0
+                       execution errors
+50 Hz nearest sample   11/11 reference events | 348/390 catalog-only
+10 km station spacing  11/11 reference events | 348/390 catalog-only
+0.26 of shortest period 11/11 reference events | 348/390 catalog-only
+BP, MUSIC and CS        Full-resolution catalog 67/401 outcomes | 19 verified on GitHub
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Other event outcomes   6 imaging | 0 insufficient data | 37 provider-limited or failed
+Other event outcomes   5 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     No decision pending. The full catalog uses the cached waveform
     and
@@ -193,7 +190,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    16.51              429.28                 3,756
+max/standard                    16.56              431.48                 3,783
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -222,37 +219,36 @@ and 11.8 km.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 20:30:00 UTC
-AI dollars, estimated  $543.51 cumulative | cap $1000
-AI time, estimated     max/standard 16.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              257.1489 core-h | now 41.9 busy | peak 50.9 | cap 50
+RUPTURE IMAGING   2026-12-04 20:40:00 UTC
+AI dollars, estimated  $545.70 cumulative | cap $1000
+AI time, estimated     max/standard 16.56 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              262.1242 core-h | now 35.0 busy | peak 50.9 | cap 50
 CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           320.46 GB | cap 500 GB
-AI estimate through    2026-12-04 20:29:49 UTC | unpriced or missing 0
+Project disk           321.40 GB | cap 500 GB
+AI estimate through    2026-12-04 20:39:34 UTC | unpriced or missing 0
 Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full catalog with revised station selection and figures, 19/401
+Phase                  Full catalog with revised station selection and figures, 67/401
                        earthquakes complete.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      4/401 completed | 4 imaged | 0 insufficient recordings | 0
-    execution
-                       errors
-50 Hz nearest sample   11/11 reference events | 347/390 catalog-only
-10 km station spacing  11/11 reference events | 347/390 catalog-only
-0.26 of shortest period 11/11 reference events | 347/390 catalog-only
-BP, MUSIC and CS        Current full-resolution catalog: 19/401 outcomes
+Native BP rebuild      29/401 completed | 29 imaged | 0 insufficient recordings | 0
+                       execution errors
+50 Hz nearest sample   11/11 reference events | 348/390 catalog-only
+10 km station spacing  11/11 reference events | 348/390 catalog-only
+0.26 of shortest period 11/11 reference events | 348/390 catalog-only
+BP, MUSIC and CS        Full-resolution catalog 67/401 outcomes | 19 verified on GitHub
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Other event outcomes   6 imaging | 0 insufficient data | 37 provider-limited or failed
+Other event outcomes   5 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     No decision pending. The full catalog uses the cached waveform
     and
@@ -276,7 +272,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    16.51              429.28                 3,756
+max/standard                    16.56              431.48                 3,783
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
