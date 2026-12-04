@@ -1,0 +1,8 @@
+array_or_aftershock	assessment
+usp0008z0g	Earthquake records unavailable (FileNotFoundError)
+usp0009sbx	Earthquake records unavailable (FileNotFoundError)
+AS_az305	Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
+NEC_az010	Usable relative P times for 2 of 5 nearby earthquakes. At least four locations are needed to test a correction.
+PAC_az085	Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
+WA_az307	Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
+GLOBAL_LF	Usable relative P times for 2 of 5 nearby earthquakes. At least four locations are needed to test a correction.

@@ -1,0 +1,8 @@
+array_or_aftershock	assessment
+usp00083zr	Earthquake records unavailable (FileNotFoundError)
+usp0008zy6	Earthquake records unavailable (FileNotFoundError)
+usp0009jkz	Earthquake records unavailable (FileNotFoundError)
+EU_az320	Differential P times do not resolve the weaker horizontal direction within 20 km
+NEC_az015	Usable relative P times for 2 of 5 nearby earthquakes. At least four locations are needed to test a correction.
+WA_az308	Usable relative P times for 2 of 5 nearby earthquakes. At least four locations are needed to test a correction.
+GLOBAL_LF	Usable relative P times for 2 of 5 nearby earthquakes. At least four locations are needed to test a correction.
