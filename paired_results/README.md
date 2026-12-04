@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 399/401 · Full 0/401
+Completed outcomes · Fast 400/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -349,6 +349,7 @@ Completed outcomes · Fast 399/401 · Full 0/401
 | 2022-11-09 · M 7.0 - south of the Fiji Islands | [1 arrays](2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/fast/README.md) | Pending |
 | 2022-11-11 · M 7.3 - 205 km ESE of Neiafu, Tonga | [1 arrays](2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/fast/README.md) | Pending |
 | 2022-11-12 · M 7.0 - Fiji region | [1 arrays](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/fast/README.md) | Pending |
+| 2022-11-22 · M 7.0 - 18 km SW of Malango, Solomon Islands | [2 arrays](2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/fast/README.md) | Pending |
 | 2023-01-08 · M 7.0 - 23 km WNW of Port-Olry, Vanuatu | [1 arrays](2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/fast/README.md) | Pending |
 | 2023-01-09 · M 7.6 - Pulau Pulau Tanimbar, Indonesia | [1 arrays](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/fast/README.md) | Pending |
 | 2023-01-18 · M 7.0 - 156 km NW of Tobelo, Indonesia | [1 arrays](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/fast/README.md) | Pending |
