@@ -7,9 +7,11 @@ fourier_bins_Hz	0.3,0.5,0.7,0.9
 observed_first_P_from_aligned_prediction_s	3.7
 clock	catalog origin and full-array mean differential P time
 depth_km	10.0
-spacing_km	4.0
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	2.9 10.7
 travel_time_model	iasp91
-bounds_lon_lat	93.53053176358358 98.34206823641642 19.78058359564709 24.241416404352908
+bounds_lon_lat	93.54993312032887 98.32266687967113 19.798570824714453 24.223429175285546
 point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
 point_source_triangle_width_s	4.46683592150963
 waveform_dt_s	0.02
@@ -26,4 +28,4 @@ neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
-calibration_assessment	Ordinary 1-D P times
+calibration_assessment	No tested correction for this event, array and band

@@ -1,3 +1,3 @@
 array	stations	windows	interior_power_ge_20pct	grid_edge_windows	common_windows	minimum_source_center_s	maximum_source_center_s	common_eastward_slope_km_s	median_between_array_km	largest_between_array_km	all_independent_windows_east_km_s
-NA_az040	386	171	97	0	79	28.0	147.0	nan	86.50413689934364	227.57066204603504	nan
-EU_az330	607	171	107	0	79	28.0	147.0	nan	86.50413689934364	227.57066204603504	nan
+NA_az040	386	171	92	0	69	24.0	144.0	nan	63.940259519437156	193.83258415899633	nan
+EU_az330	607	171	104	0	69	24.0	144.0	nan	63.940259519437156	193.83258415899633	nan

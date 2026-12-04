@@ -8,7 +8,7 @@ At M7.5 Palu, the original first MCCC window ended 5.64 s after predicted P. An 
 
 ## What was measured
 
-The initial comparison retains all 325 pairs among the original 26 stations. It varies only the length of the first 0.05–0.25 Hz MCCC window, starting at −5 s, with a ±4 s pairwise lag search. A second pass measures residual delays on traces shifted by the first pass. To measure the crest independently, we matched the signed, unshifted −1 to +7 s waveform at OOD against each station at 0.25–1 Hz, then read the nearest positive crest. All 26 template correlations exceeded 0.93. The crest is a timing landmark several seconds into the P wave. [Reproduction code](../../../codes/check_palu_mccc_windows.py) · [VanDecar and Crosson (1990), MCCC](https://pubs.geoscienceworld.org/bssa/article-lookup/80/1/150)
+The initial comparison retains all 325 pairs among the original 26 stations. It varies only the length of the first 0.05–0.25 Hz MCCC window, starting at −5 s, with a ±4 s pairwise lag search. A second pass measures residual delays on traces shifted by the first pass. To measure the crest independently, we matched the signed, unshifted −1 to +7 s waveform at OOD against each station at 0.25–1 Hz, then read the nearest positive crest. All 26 template correlations exceeded 0.93. The crest is a timing landmark several seconds into the P wave. [Reproduction code](../../../codes/check_palu_mccc_windows.py) · [VanDecar and Crosson (1990), MCCC](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39)
 
 | First window (s) | Largest relative timing error after low-frequency MCCC, fixed 26 (s) | Stations retained from 70 after all checks |
 |---:|---:|---:|
