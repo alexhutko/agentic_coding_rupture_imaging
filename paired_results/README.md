@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 69/401
+Completed outcomes · Fast 401/401 · Full 70/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -300,7 +300,7 @@ Completed outcomes · Fast 401/401 · Full 69/401
 | 2018-12-05 · M 7.5 - 166 km ESE of Tadine, New Caledonia | [7 arrays](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/fast/README.md) | Pending |
 | 2018-12-11 · M 7.1 - South Sandwich Islands region | [5 arrays](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/fast/README.md) | Pending |
 | 2018-12-20 · M 7.3 - 187 km SE of Ust’-Kamchatsk Staryy, Russia | [6 arrays](2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/fast/README.md) | Pending |
-| 2018-12-29 · M 7.0 - 96 km ESE of Pondaguitan, Philippines | [6 arrays](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/fast/README.md) | Pending |
+| 2018-12-29 · M 7.0 - 96 km ESE of Pondaguitan, Philippines | [6 arrays](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/fast/README.md) | [6 arrays](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) |
 | 2019-02-22 · M 7.5 - 115 km ESE of Palora, Ecuador | [6 arrays](2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/fast/README.md) | Pending |
 | 2019-03-01 · M 7.0 - 22 km NNE of Azángaro, Peru | [7 arrays](2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/fast/README.md) | Pending |
 | 2019-05-06 · M 7.1 - 32 km NW of Bulolo, Papua New Guinea | [5 arrays](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/fast/README.md) | Pending |
