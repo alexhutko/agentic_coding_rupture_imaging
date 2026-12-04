@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 41/401
+Completed outcomes · Fast 401/401 · Full 44/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -71,7 +71,7 @@ Completed outcomes · Fast 401/401 · Full 41/401
 | 2004-02-07 · M 7.3 - Near the south coast of Papua, Indonesia | [3 arrays](2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/fast/README.md) | Pending |
 | 2004-07-15 · M 7.1 - 208 km ENE of Levuka, Fiji | [4 arrays](2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/fast/README.md) | Pending |
 | 2004-07-25 · M 7.3 - 100 km SSE of Jambi City, Indonesia | [3 arrays](2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/fast/README.md) | [3 arrays](2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/full/README.md) |
-| 2004-09-05 · M 7.2 - 94 km SE of Shing?, Japan | [7 arrays](2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/fast/README.md) | Pending |
+| 2004-09-05 · M 7.2 - 94 km SE of Shing?, Japan | [7 arrays](2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/fast/README.md) | [7 arrays](2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md) |
 | 2004-09-05 · M 7.4 - 118 km ESE of Shing?, Japan | [6 arrays](2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/fast/README.md) | Pending |
 | 2004-10-09 · M 7.0 - 43 km SSW of Masachapa, Nicaragua | [4 arrays](2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/fast/README.md) | Pending |
 | 2004-11-11 · M 7.5 - 63 km NW of Maubara, Timor Leste | [3 arrays](2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/fast/README.md) | Pending |
@@ -101,9 +101,9 @@ Completed outcomes · Fast 401/401 · Full 41/401
 | 2006-05-03 · M 8.0 - 2006 Tonga Earthquake | [6 arrays](2006/2006_05_03_M8.0_Tonga_usp000eg5g/fast/README.md) | [6 arrays](2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.md) |
 | 2006-05-16 · M 7.4 - Kermadec Islands region | [6 arrays](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/fast/README.md) | [6 arrays](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/full/README.md) |
 | 2006-07-17 · M 7.7 - 226 km SSW of Singaparna, Indonesia | [4 arrays](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/fast/README.md) | Pending |
-| 2006-08-20 · M 7.0 - Scotia Sea | [2 arrays](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/fast/README.md) | Pending |
+| 2006-08-20 · M 7.0 - Scotia Sea | [2 arrays](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/fast/README.md) | [2 arrays](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) |
 | 2006-11-15 · M 8.3 - 2006 Kuril Islands Earthquake | [7 arrays](2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/fast/README.md) | Pending |
-| 2006-12-26 · M 7.1 - 30 km SW of Hengchun, Taiwan | [6 arrays](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/fast/README.md) | Pending |
+| 2006-12-26 · M 7.1 - 30 km SW of Hengchun, Taiwan | [6 arrays](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/fast/README.md) | [6 arrays](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md) |
 | 2007-01-13 · M 8.1 - 2007 Kuril Islands Earthquake | [8 arrays](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/fast/README.md) | Pending |
 | 2007-01-21 · M 7.5 - 126 km WNW of Ternate, Indonesia | [5 arrays](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/fast/README.md) | [5 arrays](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.md) |
 | 2007-03-25 · M 7.1 - 119 km S of Isangel, Vanuatu | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/fast/README.md) | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) |
