@@ -14,5 +14,3 @@ Rupture migration by array · [BP](2011_09_15_M7.3_Fiji_region_usp000j83e_BP_fig
 | Australia (azimuth 270°) | 16 | 0.25–1 | Ordinary iasp91. 1 eligible nearby earthquakes | [P records](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_stations_and_P.pdf) · [roster](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_stations.tsv) | [BP](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_BP_fig2_summary.pdf) · [MUSIC](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_MUSIC_fig2_summary.pdf) | [BP](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_BP_fig4_resolution.pdf) · [MUSIC](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_MUSIC_fig4_resolution.pdf) | [BP](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_BP.mp4) · [MUSIC](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_MUSIC.mp4) · [paired](AU_az270/2011_09_15_M7.3_Fiji_region_usp000j83e_AU_az270_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
-
-[Print event page](../../../../pdfs/paired_results/2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.pdf)
