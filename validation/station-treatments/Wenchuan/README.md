@@ -1,6 +1,6 @@
 # Station selection, weights and travel times at Wenchuan
 
-2008 M7.9 Wenchuan, China, Europe. Both runs in each panel use the same 634 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Wenchuan_EU_az320_stations.tsv) · [Lobe measurements](Wenchuan_EU_az320_lobes.tsv) · [Settings](Wenchuan_EU_az320_settings.tsv)
+2008-05-12 M7.9 Wenchuan, China, Europe. Both runs in each panel use the same 634 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Wenchuan_EU_az320_stations.tsv) · [Lobe measurements](Wenchuan_EU_az320_lobes.tsv) · [Settings](Wenchuan_EU_az320_settings.tsv)
 
 ## MUSIC trace policy
 

@@ -1,6 +1,6 @@
 # Station selection, weights and travel times at Tohoku
 
-2011 M9.1 Tohoku, Japan, North America. Both runs in each panel use the same 395 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Tohoku_NA_az040_stations.tsv) · [Lobe measurements](Tohoku_NA_az040_lobes.tsv) · [Settings](Tohoku_NA_az040_settings.tsv)
+2011-03-11 M9.1 Tohoku, Japan, North America. Both runs in each panel use the same 395 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Tohoku_NA_az040_stations.tsv) · [Lobe measurements](Tohoku_NA_az040_lobes.tsv) · [Settings](Tohoku_NA_az040_settings.tsv)
 
 ## MUSIC trace policy
 

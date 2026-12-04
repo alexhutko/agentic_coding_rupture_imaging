@@ -1,6 +1,6 @@
 # Station selection, weights and travel times at Illapel
 
-2015 M8.3 Illapel, Chile, North America. Both runs in each panel use the same 707 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Illapel_NA_az345_stations.tsv) · [Lobe measurements](Illapel_NA_az345_lobes.tsv) · [Settings](Illapel_NA_az345_settings.tsv)
+2015-09-16 M8.3 Illapel, Chile, North America. Both runs in each panel use the same 707 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Illapel_NA_az345_stations.tsv) · [Lobe measurements](Illapel_NA_az345_lobes.tsv) · [Settings](Illapel_NA_az345_settings.tsv)
 
 ## MUSIC trace policy
 

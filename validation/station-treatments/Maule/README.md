@@ -1,6 +1,6 @@
 # Station selection, weights and travel times at Maule
 
-2010 M8.8 Maule, Chile, North America. Both runs in each panel use the same 800 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Maule_NA_az345_stations.tsv) · [Lobe measurements](Maule_NA_az345_lobes.tsv) · [Settings](Maule_NA_az345_settings.tsv)
+2010-02-27 M8.8 Maule, Chile, North America. Both runs in each panel use the same 800 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Maule_NA_az345_stations.tsv) · [Lobe measurements](Maule_NA_az345_lobes.tsv) · [Settings](Maule_NA_az345_settings.tsv)
 
 ## MUSIC trace policy
 

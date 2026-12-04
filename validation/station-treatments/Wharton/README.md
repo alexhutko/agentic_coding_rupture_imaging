@@ -1,6 +1,6 @@
 # Station selection, weights and travel times at Wharton
 
-2012 M8.6 Wharton Basin, Indian Ocean, Europe. Both runs in each panel use the same 747 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Wharton_EU_az325_stations.tsv) · [Lobe measurements](Wharton_EU_az325_lobes.tsv) · [Settings](Wharton_EU_az325_settings.tsv)
+2012-04-11 M8.6 Wharton Basin, Indian Ocean, Europe. Both runs in each panel use the same 747 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Wharton_EU_az325_stations.tsv) · [Lobe measurements](Wharton_EU_az325_lobes.tsv) · [Settings](Wharton_EU_az325_settings.tsv)
 
 ## MUSIC trace policy
 
