@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 21/401
+Completed outcomes · Fast 401/401 · Full 23/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -38,7 +38,7 @@ Completed outcomes · Fast 401/401 · Full 21/401
 | 2001-10-31 · M 7.0 - 40 km S of Kimbe, Papua New Guinea | [2 arrays](2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/fast/README.md) | Pending |
 | 2001-11-14 · M 7.8 - Southern Qinghai, China | [3 arrays](2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/fast/README.md) | Pending |
 | 2001-12-12 · M 7.1 - south of Australia | [3 arrays](2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/fast/README.md) | Pending |
-| 2002-01-02 · M 7.2 - 50 km WNW of Port-Vila, Vanuatu | [4 arrays](2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/fast/README.md) | Pending |
+| 2002-01-02 · M 7.2 - 50 km WNW of Port-Vila, Vanuatu | [4 arrays](2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/fast/README.md) | [4 arrays](2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/full/README.md) |
 | 2002-03-03 · M 7.4 - 51 km SW of Jurm, Afghanistan | [5 arrays](2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/fast/README.md) | [5 arrays](2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/full/README.md) |
 | 2002-03-05 · M 7.5 - Mindanao, Philippines | [6 arrays](2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/fast/README.md) | [6 arrays](2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/full/README.md) |
 | 2002-03-31 · M 7.1 - 67 km ENE of Hualien City, Taiwan | [5 arrays](2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/fast/README.md) | [5 arrays](2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md) |
@@ -60,7 +60,7 @@ Completed outcomes · Fast 401/401 · Full 21/401
 | 2003-07-15 · M 7.6 - Carlsberg Ridge | [4 arrays](2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/fast/README.md) | Pending |
 | 2003-08-04 · M 7.6 - Scotia Sea | [2 arrays](2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/fast/README.md) | Pending |
 | 2003-08-21 · M 7.2 - 56 km NW of Te Anau, New Zealand | [2 arrays](2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/fast/README.md) | Pending |
-| 2003-09-25 · M 8.2 - 2003 Tokachi-Oki Earthquake | [5 arrays](2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/fast/README.md) | Pending |
+| 2003-09-25 · M 8.2 - 2003 Tokachi-Oki Earthquake | [5 arrays](2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/fast/README.md) | [5 arrays](2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md) |
 | 2003-09-25 · M 7.4 - 119 km ESE of Shizunai-furukawach?, Japan | [3 arrays](2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/fast/README.md) | Pending |
 | 2003-09-27 · M 7.3 - 29 km S of Aktash, Russia | [5 arrays](2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/fast/README.md) | Pending |
 | 2003-10-31 · M 7.0 - 133 km ESE of Ishinomaki, Japan | [5 arrays](2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/fast/README.md) | Pending |
