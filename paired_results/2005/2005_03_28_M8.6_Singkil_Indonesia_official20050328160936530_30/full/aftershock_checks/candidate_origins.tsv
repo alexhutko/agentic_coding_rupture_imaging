@@ -1,9 +1,0 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000dpeg	2005-04-28T14:07:33.700Z	2.132	96.799	22	6.2		reviewed
-usp000dsvq	2005-06-13T19:59:52.680Z	2.741	94.169	18.6	5.8		reviewed
-usp000dmka	2005-04-08T05:48:37.880Z	-0.215	97.731	20.9	6.1		reviewed
-usp000dkf1	2005-03-29T06:16:15.220Z	1.777	99.207	30	5.5		reviewed
-usp000dkph	2005-03-30T17:29:21.730Z	2.931	95.423	25.2	5.6		reviewed
-usp000dka0	2005-03-28T19:02:19.910Z	1.014	97.821	30.9	5.8		reviewed
-usp000dkck	2005-03-28T23:39:48.110Z	2.914	96.387	28.6	5.4		reviewed
-usp000dm21	2005-04-03T00:59:21.420Z	0.368	98.319	30	6		reviewed

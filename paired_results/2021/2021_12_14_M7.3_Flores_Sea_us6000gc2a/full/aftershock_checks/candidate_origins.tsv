@@ -1,4 +1,0 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status	period
-us6000gc4q	2021-12-14T08:31:31.397Z	-7.6129	122.3166	10	5.6	6	reviewed	after
-us2000a6mh	2017-08-09T21:30:16.360Z	-7.5498	121.8589	8.56	5	5.6	reviewed	prior
-us6000gc3y	2021-12-14T05:46:40.534Z	-7.5496	121.7358	10	5	6	reviewed	after

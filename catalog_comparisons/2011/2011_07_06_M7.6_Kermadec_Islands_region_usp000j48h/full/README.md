@@ -1,9 +1,0 @@
-# Kermadec Islands region · M7.6 · full
-
-2011-07-06. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
-
-[Methods and citations](../../../../guides/README.md)
-
-No array has sufficient archived waveforms.
-
-[Print event page](../../../../pdfs/catalog_comparisons/2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.pdf)

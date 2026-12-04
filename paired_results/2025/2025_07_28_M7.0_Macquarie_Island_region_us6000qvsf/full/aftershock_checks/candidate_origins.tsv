@@ -1,4 +1,0 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status	period
-us6000qvbw	2025-07-26T16:15:04.546Z	-57.7718	157.7252	17	6.2	9.06	reviewed	prior
-us6000qvup	2025-07-29T00:21:16.655Z	-57.9045	157.8263	33.218	5.4	10.95	reviewed	after
-us6000qvuu	2025-07-29T00:44:09.871Z	-57.6969	157.4795	33.873	5.1	4.74	reviewed	after

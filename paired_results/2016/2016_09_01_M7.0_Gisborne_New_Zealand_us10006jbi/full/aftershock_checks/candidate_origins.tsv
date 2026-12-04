@@ -1,9 +1,0 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status	period
-us10006klg	2016-09-05T15:19:03.640Z	-37.127	178.6986	27	5.9	8.8	reviewed	after
-usp000jp8m	2012-07-21T04:54:05.500Z	-37.713	-179.968	11.8	5.6		reviewed	prior
-us10006jfq	2016-09-01T19:48:50.620Z	-37.516	179.3168	10	5	3.8	reviewed	after
-us10006jvi	2016-09-03T04:30:14.570Z	-37.5009	178.7271	21.95	5.3	8.4	reviewed	after
-us10006k9i	2016-09-04T06:19:38.450Z	-37.1763	179.3808	10	5.1	8.2	reviewed	after
-us10006jew	2016-09-01T18:59:17.780Z	-36.9904	179.0773	10	5.3	7.3	reviewed	after
-usp000jb1j	2011-11-18T07:51:24.660Z	-37.806	179.418	12	5.8		reviewed	prior
-usp000jb7k	2011-11-21T19:38:28.630Z	-37.531	179.733	12	5.1		reviewed	prior

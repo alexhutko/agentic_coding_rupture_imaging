@@ -1,6 +1,0 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status	period
-us6000u4ty	2026-10-25T11:25:57.039Z	32.4675	94.0105	7	5.9	8.74	reviewed	after
-us7000ttis	2026-10-27T18:57:52.912Z	32.4692	93.9084	10	5.4	7.73	reviewed	after
-us6000u4lg	2026-10-24T08:39:53.065Z	32.539	94.0081	10	5.3	7.59	reviewed	after
-us6000u45j	2026-10-22T18:06:43.845Z	32.3865	94.0527	10	5	11.05	reviewed	after
-us6000u4tx	2026-10-25T11:24:13.959Z	32.3733	93.863	10	5	9.89	reviewed	after

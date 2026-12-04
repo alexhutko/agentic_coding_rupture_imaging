@@ -1,9 +1,0 @@
-# 2021 South Sandwich Islands Earthquake · M8.1 · full
-
-2021-08-12. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
-
-[Methods and citations](../../../../guides/README.md)
-
-No array passed first-P selection.
-
-[Print event page](../../../../pdfs/catalog_comparisons/2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.pdf)

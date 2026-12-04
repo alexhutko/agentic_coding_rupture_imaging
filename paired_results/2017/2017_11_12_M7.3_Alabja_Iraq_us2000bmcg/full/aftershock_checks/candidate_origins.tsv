@@ -1,8 +1,0 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status	period
-usb000l4lf	2013-11-22T18:30:58.010Z	34.3083	45.6105	14	5.8		reviewed	prior
-usb000l43r	2013-11-22T06:51:25.060Z	34.4574	45.4824	6	5.6		reviewed	prior
-us2000c2ue	2017-12-11T14:09:57.360Z	35.0786	45.7614	17.55	5.4	5.7	reviewed	after
-usb000l5tj	2013-11-24T18:05:41.670Z	34.1765	45.6171	14	5.4		reviewed	prior
-usb000l5em	2013-11-23T23:26:20.600Z	34.2291	45.6639	10.06	5.2		reviewed	prior
-us1000c1fi	2018-01-06T15:22:09.120Z	34.5849	45.7696	10	5	6.1	reviewed	after
-usb000l5tg	2013-11-24T18:03:13.030Z	34.1438	45.6274	10.78	5		reviewed	prior

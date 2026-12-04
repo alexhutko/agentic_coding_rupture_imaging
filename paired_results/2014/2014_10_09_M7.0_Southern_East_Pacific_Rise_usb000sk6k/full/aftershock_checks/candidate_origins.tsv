@@ -1,7 +1,0 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usc000stbw	2014-11-01T10:59:54.610Z	-31.852	-111.2436	10	6	9.3	reviewed
-usb000slgm	2014-10-13T03:21:24.520Z	-32.5587	-111.2883	10	5	11.9	reviewed
-usb000skjd	2014-10-10T04:07:50.630Z	-32.1648	-110.836	10	5.6	4.8	reviewed
-usb000skff	2014-10-09T20:59:59.600Z	-31.9909	-111.1953	10	5.7	5.3	reviewed
-usc000stbk	2014-11-01T10:05:43.540Z	-31.9202	-111.107	10	5.8	10.4	reviewed
-usb000skuc	2014-10-10T18:59:00.610Z	-32.084	-110.7827	10	5.2	9.1	reviewed
