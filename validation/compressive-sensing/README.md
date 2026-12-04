@@ -8,16 +8,16 @@ The same six earthquakes now include independent long-period moment tensors. The
 
 | Earthquake | Common observations on the two arrays |
 |---|---|
-| [2011-03-11 Tohoku](events/Tohoku/README.md) | Europe (N=160, 0.3–1 Hz) has 62 common source times. North America (N=148, 0.3–1 Hz) has 55 common source times. |
-| [2015-09-16 Illapel](events/Illapel/README.md) | Antarctica (N=94, 0.3–1 Hz) has 31 common source times and speeds of -0.80 / -0.76 / — km/s (BP / MUSIC / CS). North America (N=159, 0.3–1 Hz) has 48 common source times. |
-| [2015-04-25 Gorkha](events/Gorkha/README.md) | Alaska (N=36, 0.3–1 Hz) has 17 common source times. Europe (N=160, 0.3–1 Hz) has 31 common source times and speeds of — / 1.88 / 2.60 km/s (BP / MUSIC / CS). |
-| [2012-04-11 Wharton](events/Wharton/README.md) | Australia (N=64, 0.2–0.6 Hz) has 27 common source times. Europe (N=158, 0.3–1 Hz) has 32 common source times. |
-| [2008-05-12 Wenchuan](events/Wenchuan/README.md) | Alaska (N=102, 0.2–0.6 Hz) has 51 common source times and speeds of 2.89 / 2.65 / 2.69 km/s (BP / MUSIC / CS). Europe (N=154, 0.3–1 Hz) has 45 common source times and speeds of 2.73 / 2.81 / 2.95 km/s (BP / MUSIC / CS). |
-| [2010-02-27 Maule](events/Maule/README.md) | Antarctica (N=47, 0.3–1 Hz) has 47 common source times. North America (N=156, 0.3–1 Hz) has 25 common source times. |
+| [2011-03-11 Tohoku](events/Tohoku/README.md) | Europe (N=616, 0.3–1 Hz) has 53 common source times. North America (N=148, 0.3–1 Hz) has 55 common source times. |
+| [2015-09-16 Illapel](events/Illapel/README.md) | Antarctica (N=94, 0.3–1 Hz) has 31 common source times and speeds of -0.80 / -0.76 / — km/s (BP / MUSIC / CS). North America (N=707, 0.3–1 Hz) has 47 common source times. |
+| [2015-04-25 Gorkha](events/Gorkha/README.md) | Alaska (N=36, 0.3–1 Hz) has 17 common source times. Europe (N=362, 0.3–1 Hz) has 29 common source times and speeds of — / 2.06 / 2.44 km/s (BP / MUSIC / CS). |
+| [2012-04-11 Wharton](events/Wharton/README.md) | Australia (N=64, 0.2–0.6 Hz) has 27 common source times. Europe (N=744, 0.3–1 Hz) has 27 common source times. |
+| [2008-05-12 Wenchuan](events/Wenchuan/README.md) | Alaska (N=102, 0.2–0.6 Hz) has 51 common source times and speeds of 2.89 / 2.65 / 2.69 km/s (BP / MUSIC / CS). Europe (N=611, 0.3–1 Hz) has 48 common source times and speeds of 2.79 / 2.89 / 3.02 km/s (BP / MUSIC / CS). |
+| [2010-02-27 Maule](events/Maule/README.md) | Antarctica (N=47, 0.3–1 Hz) has 47 common source times. North America (N=794, 0.3–1 Hz) has 27 common source times. |
 
 ![Illapel rupture on common North American stations](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.png)
 
-**2015-09-16 M8.3 Illapel, North America (N=153), 0.08–0.5 Hz.** On 57 common times from 13 to 100 s, northwestward speeds are BP 2.00, MUSIC 1.40, CS 1.15 km/s. Contours enclose 20%, 50% and 80% of each method’s maximum integrated radiation. [Illapel rupture imaged by BP, MUSIC and CS](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
+**2015-09-16 M8.3 Illapel, North America (N=690), 0.08–0.5 Hz.** On 53 common times from 13 to 99 s, northwestward speeds are BP 2.22, MUSIC 1.43, CS 1.02 km/s. Contours enclose 20%, 50% and 80% of each method’s maximum integrated radiation. [Illapel rupture imaged by BP, MUSIC and CS](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
 ## Reading the tracks
 

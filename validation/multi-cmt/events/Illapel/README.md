@@ -1,4 +1,4 @@
-# 2015 Illapel, M8.3
+# 2015-09-16 Illapel, M8.3
 
 One long-period centroid lies about 82 km north of the hypocenter at 45 s. Its position changes by 33 km in a disjoint station fit. Both P arrays image northward propagation and the details depend on the band. The long-period solution supplies a moment centroid for that distributed radiation.
 

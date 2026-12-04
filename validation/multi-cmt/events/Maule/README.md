@@ -1,4 +1,4 @@
-# 2010 Maule, M8.8
+# 2010-02-27 Maule, M8.8
 
 Two centroids give lower waveform errors on both groups of independent stations. The first lies close to the hypocenter at 41 s and the second lies about 200 km north at 88 s. Changing stations moves the second centroid 80 km. Both station sets put the later centroid to the north. The 80 km difference limits the precision of a speed estimated from these two positions.
 

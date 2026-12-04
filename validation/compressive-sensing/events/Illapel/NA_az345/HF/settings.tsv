@@ -4,7 +4,7 @@ source	Catalog broadband P records, catalog MCCC shifts and polarities
 latitude	-31.5729
 longitude	-71.6744
 depth_km	22.44
-n_stations	159
+n_stations	707
 station_weights	density weighted, 250 km
 minimum_station_spacing_km	10
 normalization_window_s	-5 32.68

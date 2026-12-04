@@ -1,4 +1,4 @@
-# 2008 Wenchuan, M7.9
+# 2008-05-12 Wenchuan, M7.9
 
 Both centroids lie northeast of the hypocenter, at 24 and 68 s. Fitting two lowers residual energy on both independent station sets. The second position moves 90 km with station selection, comparable to the separation between centroids. The two P arrays give a firmer estimate of rupture speed, near 3 km/s, on the portions of the rupture they resolve.
 

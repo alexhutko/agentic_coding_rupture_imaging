@@ -1,4 +1,4 @@
-# 2016 Kaikōura, M7.8
+# 2016-11-13 Kaikōura, M7.8
 
 One freely located centroid lies about 128 km northeast of the hypocenter, at 55 s. Adding three more free centroids worsens the predictions on the eight new stations. Duputel and Rivera fixed four locations from field and satellite observations and calculated three-dimensional Green functions. At their four fixed centroids our refitted tensors improve the original test error from 0.273 to 0.230, but raise the eight-station error from 0.185 to 0.189. The independent records support a northeastward concentration of moment. They give little leverage on four separate mechanisms in our inversion. [Duputel and Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [Supplement, Tables S1–S3](https://ars.els-cdn.com/content/image/1-s2.0-S0031920117300195-mmc1.pdf)
 

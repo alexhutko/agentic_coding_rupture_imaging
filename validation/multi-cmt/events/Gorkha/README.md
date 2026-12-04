@@ -1,4 +1,4 @@
-# 2015 Gorkha, M7.8
+# 2015-04-25 Gorkha, M7.8
 
 One centroid lies 60 km southeast of the hypocenter at 25 s and moves 13 km in a fit to other stations. A second centroid does not improve the prediction on the 15 new stations. The European P records provide finer timing of east-southeastward migration than the single long-period centroid can supply.
 

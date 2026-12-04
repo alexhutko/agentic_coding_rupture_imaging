@@ -2,7 +2,7 @@
 
 Two long-period episodes progress west-southwest. The two P arrays resolve different bursts between them. [Four-method figure and movie](../../../../paper/comparisons/Wharton/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Wharton/README.md)
 
-Australia (N=64, 0.2–0.6 Hz) has 27 common source times. Europe (N=158, 0.3–1 Hz) has 32 common source times.
+Australia (N=64, 0.2–0.6 Hz) has 27 common source times. Europe (N=744, 0.3–1 Hz) has 27 common source times.
 
 ![Wharton, accepted stations and aligned P arrivals](Wharton_station_arrays_and_P.png)
 
@@ -17,21 +17,21 @@ Distances are the 10th to 90th percentiles of positions projected along the indi
 | Array and band | N stations | Shared times | Time after origin (s) | Span, BP / MUSIC / CS (km) | Speed, BP / MUSIC / CS (km/s) |
 |---|---:|---:|---:|---|---|
 | Australia, 0.2–0.6 Hz | 64 | 27 | 15–46 | 68 / 55 / 61 | — / — / — |
-| Europe, 0.3–1 Hz | 158 | 32 | 13–102 | 122 / 57 / 93 | — / — / — |
+| Europe, 0.3–1 Hz | 744 | 27 | 13–102 | 91 / 50 / 58 | — / — / — |
 
 ## Australia (N=64), 0.2–0.6 Hz
 
 ![Wharton, Australia, 0.2–0.6 Hz, rupture extent and migration](AU_az120/HF/Wharton_AU_az120_HF_rupture.png)
 
-**Wharton, Australia, N stations = 64.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](AU_az120/HF/Wharton_AU_az120_HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](AU_az120/HF/Wharton_AU_az120_HF_rupture.mp4) · [Aligned P seismograms](AU_az120/HF/Wharton_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](AU_az120/HF/stations.tsv) · [Rejected stations](AU_az120/HF/rejected_stations.tsv) · [Positions and strength](AU_az120/HF/track.tsv) · [Settings](AU_az120/HF/settings.tsv)
+**2012-04-11 Wharton, Australia (N=64).** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](AU_az120/HF/Wharton_AU_az120_HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](AU_az120/HF/Wharton_AU_az120_HF_rupture.mp4) · [Aligned P seismograms](AU_az120/HF/Wharton_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](AU_az120/HF/stations.tsv) · [Rejected stations](AU_az120/HF/rejected_stations.tsv) · [Positions and strength](AU_az120/HF/track.tsv) · [Settings](AU_az120/HF/settings.tsv)
 
 [Extent](AU_az120/HF/extent.tsv) · [Velocity](AU_az120/HF/migration.tsv) · [Grid coverage](AU_az120/HF/coverage.tsv) · [CS coefficients](AU_az120/HF/sources.tsv) · [Withheld-station error](AU_az120/HF/withheld.tsv)
 
-## Europe (N=158), 0.3–1 Hz
+## Europe (N=744), 0.3–1 Hz
 
 ![Wharton, Europe, 0.3–1 Hz, rupture extent and migration](EU_az325/HF/Wharton_EU_az325_HF_rupture.png)
 
-**Wharton, Europe, N stations = 158.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](EU_az325/HF/Wharton_EU_az325_HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](EU_az325/HF/Wharton_EU_az325_HF_rupture.mp4) · [Aligned P seismograms](EU_az325/HF/Wharton_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](EU_az325/HF/stations.tsv) · [Rejected stations](EU_az325/HF/rejected_stations.tsv) · [Positions and strength](EU_az325/HF/track.tsv) · [Settings](EU_az325/HF/settings.tsv)
+**2012-04-11 Wharton, Europe (N=744).** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](EU_az325/HF/Wharton_EU_az325_HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](EU_az325/HF/Wharton_EU_az325_HF_rupture.mp4) · [Aligned P seismograms](EU_az325/HF/Wharton_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](EU_az325/HF/stations.tsv) · [Rejected stations](EU_az325/HF/rejected_stations.tsv) · [Positions and strength](EU_az325/HF/track.tsv) · [Settings](EU_az325/HF/settings.tsv)
 
 [Extent](EU_az325/HF/extent.tsv) · [Velocity](EU_az325/HF/migration.tsv) · [Grid coverage](EU_az325/HF/coverage.tsv) · [CS coefficients](EU_az325/HF/sources.tsv) · [Withheld-station error](EU_az325/HF/withheld.tsv)
 

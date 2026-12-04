@@ -12,7 +12,7 @@ We compare second-root backprojection, MUSIC and compressive sensing on two arra
 
 **2008-05-12 Wenchuan.** On the 56 source times accepted by both methods on both arrays, Europe (N=634) spans 134 km for BP and 141 km for MUSIC. Alaska (N=101) spans 165 and 150 km. The separate three-method Alaska comparison (N=102, 0.2–0.6 Hz) gives 2.89, 2.65 and 2.69 km/s for BP, MUSIC and CS. [Same-time comparisons](comparisons/Wenchuan/README.md) · [Passband dependence](../validation/compressive-sensing/events/Wenchuan/README.md)
 
-**Illapel and Gorkha.** The North American low-frequency Illapel data give northwestward apparent speeds of 1.17, 2.07 and 1.34 km/s for CS, BP and MUSIC. The published low-frequency estimate is 1–1.5 km/s. At Gorkha European seismograms resolve east-southeastward motion, but the Alaskan aperture does not independently constrain the speed. [Illapel](../validation/compressive-sensing/events/Illapel/README.md) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265) · [Gorkha](comparisons/Gorkha/README.md)
+**2015-09-16 Illapel and 2015-04-25 Gorkha.** Illapel’s North American array (N=690, 0.08–0.5 Hz) gives northwestward speeds of BP 2.22, MUSIC 1.43, CS 1.02 km/s on 53 shared time slices. Yin, Denolle and Yao reported 1–1.5 km/s in this band. At Gorkha the European array (N=361) resolves east-southeastward propagation. The Alaskan aperture gives a weaker constraint on speed. [Illapel](../validation/compressive-sensing/events/Illapel/README.md) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265) · [Gorkha](comparisons/Gorkha/README.md)
 
 **2011-03-11 Tohoku.** Europe and North America both image northward and southward radiation. The low-frequency and high-frequency P waves have different source-time histories. MUSIC measures coherence in a moving window. A large early peak does not by itself establish a large early release of moment. [Timing test](../validation/music-timing/README.md) · [Source maps](../validation/compressive-sensing/events/Tohoku/README.md)
 
@@ -31,3 +31,7 @@ The three P-wave methods use iasp91. Multi-CMT uses PREM. A constant translation
 ## AI effort and cost
 
 The project ledger reports estimated active AI hours, responses and API dollars by model reasoning level and speed. It uses recorded input, cached input and output tokens. Time spent waiting for local computations is counted separately from active AI time. The estimate is refreshed every ten minutes. [Current ledger](../STATUS_detailed.md)
+
+![Cumulative active AI hours and estimated API dollars by reasoning level and service tier](AI_effort.png)
+
+**Project effort.** Each point sums the responses completed by that UTC date. Tool waits are excluded from active hours. The ledger is a token-based estimate. [Daily measurements](AI_effort.tsv) · [Vector figure](AI_effort.pdf)

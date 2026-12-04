@@ -2,7 +2,7 @@
 
 Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. [Four-method figure and movie](../../../../paper/comparisons/Illapel/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Illapel/README.md)
 
-Antarctica (N=94, 0.3–1 Hz) has 31 common source times and speeds of -0.80 / -0.76 / — km/s (BP / MUSIC / CS). North America (N=159, 0.3–1 Hz) has 48 common source times.
+Antarctica (N=94, 0.3–1 Hz) has 31 common source times and speeds of -0.80 / -0.76 / — km/s (BP / MUSIC / CS). North America (N=707, 0.3–1 Hz) has 47 common source times.
 
 ![Illapel, accepted stations and aligned P arrivals](Illapel_station_arrays_and_P.png)
 
@@ -15,37 +15,37 @@ Distances are the 10th to 90th percentiles of positions projected along the indi
 | Array and band | N stations | Shared times | Time after origin (s) | Span, BP / MUSIC / CS (km) | Speed, BP / MUSIC / CS (km/s) |
 |---|---:|---:|---:|---|---|
 | Antarctica, 0.3–1 Hz | 94 | 31 | 21–67 | 32 / 25 / 14 | -0.80 / -0.76 / — |
-| North America, 0.3–1 Hz | 159 | 48 | 10–75 | 48 / 49 / 55 | — / — / — |
+| North America, 0.3–1 Hz | 707 | 47 | 10–74 | 47 / 49 / 53 | — / — / — |
 
 ## Antarctica (N=94), 0.3–1 Hz
 
 ![Illapel, Antarctica, 0.3–1 Hz, rupture extent and migration](ANT_az170/HF/Illapel_ANT_az170_HF_rupture.png)
 
-**Illapel, Antarctica, N stations = 94.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](ANT_az170/HF/Illapel_ANT_az170_HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](ANT_az170/HF/Illapel_ANT_az170_HF_rupture.mp4) · [Aligned P seismograms](ANT_az170/HF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](ANT_az170/HF/stations.tsv) · [Rejected stations](ANT_az170/HF/rejected_stations.tsv) · [Positions and strength](ANT_az170/HF/track.tsv) · [Settings](ANT_az170/HF/settings.tsv)
+**2015-09-16 Illapel, Antarctica (N=94).** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](ANT_az170/HF/Illapel_ANT_az170_HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](ANT_az170/HF/Illapel_ANT_az170_HF_rupture.mp4) · [Aligned P seismograms](ANT_az170/HF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](ANT_az170/HF/stations.tsv) · [Rejected stations](ANT_az170/HF/rejected_stations.tsv) · [Positions and strength](ANT_az170/HF/track.tsv) · [Settings](ANT_az170/HF/settings.tsv)
 
 [Extent](ANT_az170/HF/extent.tsv) · [Velocity](ANT_az170/HF/migration.tsv) · [Grid coverage](ANT_az170/HF/coverage.tsv) · [CS coefficients](ANT_az170/HF/sources.tsv) · [Withheld-station error](ANT_az170/HF/withheld.tsv)
 
-## Antarctica (N=94), 0.08–0.5 Hz
+## Antarctica (N=86), 0.08–0.5 Hz
 
 ![Illapel, Antarctica, 0.08–0.5 Hz, rupture extent and migration](ANT_az170/LF/Illapel_ANT_az170_LF_rupture.png)
 
-**Illapel, Antarctica, N stations = 94.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](ANT_az170/LF/Illapel_ANT_az170_LF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](ANT_az170/LF/Illapel_ANT_az170_LF_rupture.mp4) · [Aligned P seismograms](ANT_az170/LF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](ANT_az170/LF/stations.tsv) · [Rejected stations](ANT_az170/LF/rejected_stations.tsv) · [Positions and strength](ANT_az170/LF/track.tsv) · [Settings](ANT_az170/LF/settings.tsv)
+**2015-09-16 Illapel, Antarctica (N=86).** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](ANT_az170/LF/Illapel_ANT_az170_LF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](ANT_az170/LF/Illapel_ANT_az170_LF_rupture.mp4) · [Aligned P seismograms](ANT_az170/LF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](ANT_az170/LF/stations.tsv) · [Rejected stations](ANT_az170/LF/rejected_stations.tsv) · [Positions and strength](ANT_az170/LF/track.tsv) · [Settings](ANT_az170/LF/settings.tsv)
 
 [Extent](ANT_az170/LF/extent.tsv) · [Velocity](ANT_az170/LF/migration.tsv) · [Grid coverage](ANT_az170/LF/coverage.tsv) · [CS coefficients](ANT_az170/LF/sources.tsv) · [Withheld-station error](ANT_az170/LF/withheld.tsv)
 
-## North America (N=159), 0.3–1 Hz
+## North America (N=707), 0.3–1 Hz
 
 ![Illapel, North America, 0.3–1 Hz, rupture extent and migration](NA_az345/HF/Illapel_NA_az345_HF_rupture.png)
 
-**Illapel, North America, N stations = 159.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](NA_az345/HF/Illapel_NA_az345_HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az345/HF/Illapel_NA_az345_HF_rupture.mp4) · [Aligned P seismograms](NA_az345/HF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az345/HF/stations.tsv) · [Rejected stations](NA_az345/HF/rejected_stations.tsv) · [Positions and strength](NA_az345/HF/track.tsv) · [Settings](NA_az345/HF/settings.tsv)
+**2015-09-16 Illapel, North America (N=707).** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](NA_az345/HF/Illapel_NA_az345_HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az345/HF/Illapel_NA_az345_HF_rupture.mp4) · [Aligned P seismograms](NA_az345/HF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az345/HF/stations.tsv) · [Rejected stations](NA_az345/HF/rejected_stations.tsv) · [Positions and strength](NA_az345/HF/track.tsv) · [Settings](NA_az345/HF/settings.tsv)
 
 [Extent](NA_az345/HF/extent.tsv) · [Velocity](NA_az345/HF/migration.tsv) · [Grid coverage](NA_az345/HF/coverage.tsv) · [CS coefficients](NA_az345/HF/sources.tsv) · [Withheld-station error](NA_az345/HF/withheld.tsv)
 
-## North America (N=159), 0.08–0.5 Hz
+## North America (N=690), 0.08–0.5 Hz
 
 ![Illapel, North America, 0.08–0.5 Hz, rupture extent and migration](NA_az345/LF/Illapel_NA_az345_LF_rupture.png)
 
-**Illapel, North America, N stations = 159.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](NA_az345/LF/Illapel_NA_az345_LF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Aligned P seismograms](NA_az345/LF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az345/LF/stations.tsv) · [Rejected stations](NA_az345/LF/rejected_stations.tsv) · [Positions and strength](NA_az345/LF/track.tsv) · [Settings](NA_az345/LF/settings.tsv)
+**2015-09-16 Illapel, North America (N=690).** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](NA_az345/LF/Illapel_NA_az345_LF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Aligned P seismograms](NA_az345/LF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az345/LF/stations.tsv) · [Rejected stations](NA_az345/LF/rejected_stations.tsv) · [Positions and strength](NA_az345/LF/track.tsv) · [Settings](NA_az345/LF/settings.tsv)
 
 [Extent](NA_az345/LF/extent.tsv) · [Velocity](NA_az345/LF/migration.tsv) · [Grid coverage](NA_az345/LF/coverage.tsv) · [CS coefficients](NA_az345/LF/sources.tsv) · [Withheld-station error](NA_az345/LF/withheld.tsv)
 

@@ -6,7 +6,7 @@ The first three methods are second-root BP, MUSIC and compressive sensing. The m
 
 ![Four methods at Wenchuan](Wenchuan/Wenchuan_four_methods.png)
 
-**2008 M7.9 Wenchuan.** Both P arrays follow northeastward migration. The later long-period centroid is also northeast of the hypocenter, but moves 90 km when different stations are fitted. A centroid pair alone would give a misleading impression of the precision of rupture speed. [Wenchuan movie](Wenchuan/Wenchuan_four_methods.mp4) · [Long-period seismograms](../../validation/multi-cmt/events/Wenchuan/README.md)
+**2008-05-12 M7.9 Wenchuan.** Alaska (N=102) and Europe (N=611) supplied the P waves. Both P arrays follow northeastward migration. The later long-period centroid is also northeast of the hypocenter, but moves 90 km when different stations are fitted. A centroid pair alone would give a misleading impression of the precision of rupture speed. [Wenchuan movie](Wenchuan/Wenchuan_four_methods.mp4) · [Long-period seismograms](../../validation/multi-cmt/events/Wenchuan/README.md)
 
 [Tohoku](Tohoku/README.md) · [Illapel](Illapel/README.md) · [Gorkha](Gorkha/README.md) · [Wharton Basin](Wharton/README.md) · [Wenchuan](Wenchuan/README.md) · [Maule](Maule/README.md) · [Run a comparison](../../guides/multi-cmt.md#compare-with-p-wave-radiation)
 
@@ -30,11 +30,11 @@ Six earthquakes were recorded on two independent arrays each. Within an array, s
 
 | Earthquake | Stations on each array | Result |
 |---|---|---|
-| [2011 M9.1 Tohoku, Japan](Tohoku/README.md) | Europe (N=618), North America (N=395) | Both arrays resolve substantial north–south migration. |
-| [2015 M7.8 Gorkha, Nepal](Gorkha/README.md) | Alaska (N=36), Europe (N=361) | Europe follows east-southeastward radiation. |
-| [2010 M8.8 Maule, Chile](Maule/README.md) | Antarctica (N=51), North America (N=800) | Both methods find an extended rupture. |
-| [2012 M8.6 Wharton Basin, Indian Ocean](Wharton/README.md) | Australia (N=64), Europe (N=747) | Europe has a substantially longer track when either array may contribute times independently. |
-| [2008 M7.9 Wenchuan, China](Wenchuan/README.md) | Alaska (N=101), Europe (N=634) | Both arrays resolve northeastward propagation. |
-| [2015 M8.3 Illapel, Chile](Illapel/README.md) | Antarctica (N=94), North America (N=707) | North America gives about 1.9 km/s toward the northwest over its resolved regional-band sequence. |
+| [2011-03-11 M9.1 Tohoku, Japan](Tohoku/README.md) | Europe (N=618), North America (N=395) | Both arrays resolve substantial north–south migration. |
+| [2015-04-25 M7.8 Gorkha, Nepal](Gorkha/README.md) | Alaska (N=36), Europe (N=361) | Europe follows east-southeastward radiation. |
+| [2010-02-27 M8.8 Maule, Chile](Maule/README.md) | Antarctica (N=51), North America (N=800) | Both methods find an extended rupture. |
+| [2012-04-11 M8.6 Wharton Basin, Indian Ocean](Wharton/README.md) | Australia (N=64), Europe (N=747) | Europe has a substantially longer track when either array may contribute times independently. |
+| [2008-05-12 M7.9 Wenchuan, China](Wenchuan/README.md) | Alaska (N=101), Europe (N=634) | Both arrays resolve northeastward propagation. |
+| [2015-09-16 M8.3 Illapel, Chile](Illapel/README.md) | Antarctica (N=94), North America (N=707) | North America gives about 1.9 km/s toward the northwest over its resolved regional-band sequence. |
 
 [Three-method comparison for the same six earthquakes](../../validation/compressive-sensing/README.md) · [Station and travel-time options](../../validation/station-treatments/README.md) · [Both arrays on identical source times](common_array_tracks.tsv) · [Per-array spans and speeds](rupture_tracks.tsv) · [Point-source model check](relative_travel_times.tsv) · [Threshold sensitivity](dot_counts.tsv) · [Peak diagnostics](Six_earthquakes_peak_diagnostics.pdf) · [Print](../../pdfs/paper/comparisons/README.pdf)

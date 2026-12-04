@@ -1,7 +1,7 @@
 array	method	band_Hz	window_s	stations	stations_shared_by_all_three
-EU_az330	BP	0.3 1.0	10.0	160	160
-EU_az330	MUSIC	0.3 1.0	10.0	160	160
-EU_az330	CS	0.3 1.0	10.0	160	160
+EU_az330	BP	0.3 1.0	10.0	616	616
+EU_az330	MUSIC	0.3 1.0	10.0	616	616
+EU_az330	CS	0.3 1.0	10.0	616	616
 NA_az040	BP	0.3 1.0	10.0	148	148
 NA_az040	MUSIC	0.3 1.0	10.0	148	148
 NA_az040	CS	0.3 1.0	10.0	148	148
