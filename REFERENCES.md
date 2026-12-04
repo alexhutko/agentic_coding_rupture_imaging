@@ -23,6 +23,12 @@ Schmidt (1986) introduced the MUSIC signal-subspace estimator. Meng, Inbal and A
 
 Lingsen Meng, Han Bao and Tian Feng distribute MUSICBP, including the SAC examples, their saved Palu alignment and the conventional beam used for comparison. The observations came from the recording networks. The MUSIC reference page identifies the networks retained in each reference calculation and credits the authors’ archived inputs separately. [Pinned MUSICBP release and tutorial](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Authors’ citation file](https://github.com/lsmeng/MUSICBP/blob/3c415db41fcb7e478e9c440676b8b7936c97afa5/CITATION.cff) · [Reference reductions and station credits](validation/music-reference/README.md)
 
+## Compressive-sensing backprojection
+
+Yao, Gerstoft, Shearer and Mecklenbräuker (2011) introduced the Tohoku spectral inversion. Yin, Denolle and Yao (2018) developed adaptive gridding and tested reference-source adjustment at Illapel. Jiuxun Yin released the MATLAB implementation of adaptive gridding and the Tohoku waveforms. [Original method](https://doi.org/10.1029/2011GL049223) · [Illapel paper](https://doi.org/10.1002/2017JB014265) · [Author’s code and data](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
+
+Yin and Denolle (2019) examined how aperture and frequency affect rupture-front resolution. Their 2021 study gives observed frequency-dependent radiation contours for Tohoku, Gorkha and Illapel. [Kinematic tests](https://doi.org/10.1093/gji/ggz048) · [Observed contours](https://doi.org/10.1029/2021AV000413) · [Reference comparisons and station overlap](validation/compressive-sensing/author-reference.md)
+
 ## Cartography
 
 The station and source maps use Natural Earth coastlines at 1:110 million and 1:10 million. Trench coordinates come from the file distributed with the IRIS DMC backprojection release. The brown-to-purple beam-power palette follows the presentation of Lay, Ye, Ammon, Dunham and Koper (2016). [Natural Earth vectors](https://github.com/nvkelso/natural-earth-vector/tree/ca96624a56bd078437bca8184e78163e5039ad19/geojson) · [IRIS DMC license](map_data/LICENSE-IRIS-DMC) · [IRIS DMC trench file](https://github.com/iris-edu/backprojection/blob/f435643bb1be3387d273dae7b6e7ba22bca16eb2/assets/global_trenches_AV.txt) · [Lay et al. (2016)](https://doi.org/10.1002/2016GL069931)

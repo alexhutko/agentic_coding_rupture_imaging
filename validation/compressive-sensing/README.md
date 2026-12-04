@@ -9,12 +9,14 @@ This first test asks whether a sparse distribution of P-wave sources predicts ob
 | Input | Withheld spectral residual | Nonzero grid coefficients |
 |---|---:|---:|
 | Two prescribed sources plus noise | 0.14 | 11 |
-| P window centered 30 s after the aligned arrival | 0.54 | 22 |
-| P window centered 60 s after the aligned arrival | 0.38 | 32 |
+| P window centered at 30 s | 0.54 | 22 |
+| P window centered at 60 s | 0.38 | 32 |
 
 The residual is the norm of the spectral prediction error divided by the norm of the 79 withheld observations. A zero prediction gives 1. Of the other 316 stations, 79 selected the penalty strength before the final fit. The synthetic solution places strong coefficients at both prescribed sources and at a neighboring grid point. Eleven nonzero coefficients therefore cannot be interpreted as eleven subevents. The two observed windows provide an initial prediction test. A rupture velocity requires a time series and independent array coverage. [Station splits](Tohoku_CS_stations.tsv) · [Penalty selection](Tohoku_CS_tuning.tsv) · [Withheld errors and solver bounds](Tohoku_CS_validation.tsv)
 
-All three tuning splits favored the smallest penalty tried, 0.08 times the value that would suppress every source coefficient. The preferred penalty below that point remains undetermined.
+Window centers are measured from the aligned P arrival. All three tuning splits favored the smallest penalty tried, 0.08 times the value that would suppress every source coefficient. The preferred penalty below that point remains undetermined.
+
+Yin’s published MATLAB inversion and aligned Tohoku seismograms provide an independent reference. We identified 148 channels common to the authors’ archive and this pilot. [Reference implementation, matched stations and published rupture comparisons](author-reference.md)
 
 To repeat this pilot with the prepared Tohoku North America observations, run the following command from the checkout.
 

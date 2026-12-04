@@ -6,7 +6,7 @@
 
 **Compare** runs BP and MUSIC side by side on identical stations, P shifts, polarities, weights, travel times and grid. Use it to see which portions of a rupture path survive a change of method. Both methods can also use **slowness corrections** from independently located aftershocks. These correct the way each station’s predicted P time changes as the source moves. Ordinary runs already align the first P arrivals by multichannel cross-correlation (MCCC). [Aftershock calibration](../validation/sebp/README.md) · [Four published comparisons](../paper/comparisons/README.md)
 
-**Compressive sensing** estimates a sparse distribution of sources that fits the observed complex P-wave spectra. The Tohoku pilot includes a two-source resolution test and predictions at withheld stations. Multiple-CMT inversion is planned. [Tohoku pilot](../validation/compressive-sensing/README.md)
+**Compressive sensing** estimates a sparse distribution of sources that fits the observed complex P-wave spectra. The Tohoku pilot tests two prescribed sources and predicts spectra at withheld stations. Yin’s MATLAB release supplies an independent inversion and aligned Tohoku seismograms. Multiple-CMT inversion is planned. [Project pilot](../validation/compressive-sensing/README.md) · [Published code, matched stations and reference events](../validation/compressive-sensing/author-reference.md)
 
 ## Install and make a first image
 
