@@ -13,3 +13,5 @@ Rupture migration by array · [BP](2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_BP_fi
 | Australia (azimuth 280°) | 20 | 0.25–1 | Ordinary iasp91. 2 eligible nearby earthquakes | [P records](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_stations_and_P.pdf) · [roster](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_stations.tsv) | [BP](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_BP_fig2_summary.pdf) · [MUSIC](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_MUSIC_fig2_summary.pdf) | [BP](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_BP_fig4_resolution.pdf) · [MUSIC](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_MUSIC_fig4_resolution.pdf) | [BP](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_BP.mp4) · [MUSIC](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_MUSIC.mp4) · [paired](AU_az280/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_AU_az280_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.pdf)
