@@ -67,6 +67,7 @@ class ReportTests(unittest.TestCase):
                  if scheduled_report_due(hour + 60 * minute, manual)]
         self.assertEqual(marks, [10, 20, 30, 40, 50, 60])
         self.assertFalse(scheduled_report_due(hour + 601, hour + 600))
+        self.assertFalse(scheduled_report_due(hour + 600, hour + 720))
 
     def test_uncommitted_landing_edit_does_not_hold_the_handoff(self):
         from resource_monitoring.status import LIVE_PATHS, publishable_reports

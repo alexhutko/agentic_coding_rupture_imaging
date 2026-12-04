@@ -1,4 +1,4 @@
-"""Time the observed Palu beam at two waveform rates on identical stations and beam times.
+"""Time the observed Palu beam at two waveform rates on identical stations and time slices.
 
 Supply the 50 Hz and 100 Hz event directories followed by the array name and TSV.
 The recorded waveforms were preprocessed independently at each rate. Use their

@@ -428,10 +428,10 @@ def add_station_times(linear, signed, trace, root_trace, offset, weight, step):
 
     The fractional delay is fixed for this station and source. Here step is
     the number of trace samples per beam sample. A 50 Hz record and
-    0.26 s beam interval give step = 13. Trim the work to times for which the
+    0.26 s stack sampling interval give step = 13. Trim the work to times for which the
     two neighboring trace samples exist. Interpolate between them to obtain one
-    amplitude per station and beam time. Beginning each view at its first valid
-    sample allows the compiler to update adjacent beam times together.
+    amplitude per station and time slice. Beginning each view at its first valid
+    sample allows the compiler to update adjacent time slices together.
     """
     start = int(np.floor(offset))
     fraction = np.float32(offset - start)
@@ -479,7 +479,7 @@ def add_shifted_seismograms(traces, roots, offsets, weights, step, n_time):
 
 
 def trace_phases(traces, step):
-    """Group samples by their position within one beam interval for sequential reads."""
+    """Group samples by their position within one stack sampling interval for sequential reads."""
     padded = np.pad(traces, ((0, 0), (0, -traces.shape[1] % step)))
     phases = padded.reshape(len(traces), -1, step).transpose(0, 2, 1)
     return np.ascontiguousarray(phases)
@@ -487,7 +487,7 @@ def trace_phases(traces, step):
 
 @njit(parallel=True, cache=True)
 def nearest_beams(traces, roots, offsets, weights, step, n_time, root_only=False):
-    """Sum one observed amplitude per station at each trial location and beam time.
+    """Sum one observed amplitude per station at each trial location and time slice.
 
     Round the MCCC-corrected arrival time to the closest trace sample. Exact
     half-sample ties take the later sample. At 50 Hz, successive 0.26 s
@@ -525,7 +525,7 @@ def point_source_beams(pulse, root_pulse, offsets, weights, step, n_time, first,
     """Form a nearest-sample array response from one filtered point-source pulse.
 
     At a trial source, stations with the same rounded P delay read exactly
-    the same synthetic sample at every beam time. Sum their original station
+    the same synthetic sample at every time slice. Sum their original station
     weights, then add one shifted pulse with that total weight. Keep both the
     linear pulse and its signed root. Leading and trailing zeros contribute
     no power. Each grid point has its own distribution of station delays.
@@ -568,7 +568,7 @@ def prepare_stack_traces(tr, dt, weight, tau, nroot, sampling="interpolated"):
     """
     stride = (tau[1] - tau[0]) / dt
     if not np.isclose(stride, round(stride)) or stride < 0.9999:
-        raise ValueError("Choose a beam interval equal to an integer number of trace samples")
+        raise ValueError("Choose a stack sampling interval equal to an integer number of trace samples")
     # One trailing zero preserves an exact observation at the final sample.
     data = np.pad(np.ascontiguousarray(tr, dtype=np.float32), ((0, 0), (0, 1)))
     roots = np.ascontiguousarray(np.sign(data) * abs(data) ** (1.0 / nroot), dtype=np.float32)
@@ -653,7 +653,7 @@ def beam_power(beam, tau, t_start, t_end, dt_out, t_win, t_avg, *, beam_interval
         p_avg = p
     n_out = int(round((t_end - t_start) / dt_out)) + 1
     tau_out = t_start + dt_out * np.arange(n_out)
-    # A labelled output second can fall between beam times. Interpolate the
+    # A labelled output second can fall between time slices. Interpolate the
     # smoothed power so every array reports at the same origin-relative times.
     sample = (tau_out - tau[0]) / dt_beam
     left = np.clip(np.floor(sample).astype(int), 0, len(tau) - 1)

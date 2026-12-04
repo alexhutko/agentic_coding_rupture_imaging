@@ -164,7 +164,7 @@ if __name__ == "__main__":
         for line in receipt_path.read_text().splitlines()[1:]
     )
     if int(receipt["cpus"]) != 1 or s["par"]["sampling"] != "nearest" or s["par"]["dt_beam"] != 0.08:
-        raise ValueError("Use the one-CPU nearest-sample event with the 0.08 s control beam interval")
+        raise ValueError("Use the one-CPU nearest-sample event with the 0.08 s control stack sampling interval")
     arrays = [
         a["name"]
         for a in s["arrays"]

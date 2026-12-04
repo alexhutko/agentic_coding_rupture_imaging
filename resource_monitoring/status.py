@@ -486,13 +486,12 @@ def refresh():
         STATE / "reference-report.json",
         dict(stamp=now, caps=hashlib.sha256(LIMITS.read_bytes()).hexdigest()),
     )
-    publish()
 
 
 def scheduled_report_due(now, previous):
     """Use the wall clock so a manual refresh leaves the next ten-minute mark intact."""
     minute = int(now) // 60
-    return minute % 10 == 0 and int(previous) // 60 != minute
+    return minute % 10 == 0 and int(previous) // 60 < minute
 
 
 def schedule():
@@ -523,36 +522,37 @@ def schedule():
 
 if __name__ == "__main__":
     action = sys.argv[1] if len(sys.argv) > 1 else "refresh"
-    with lock(STATE / "lock"):
-        if action == "tick":
-            if (
-                not SCHEDULE.exists()
-                or int(sys.argv[2]) != json.loads(SCHEDULE.read_text())["due"]
-            ):
-                sys.exit()
+    if action not in {"tick", "start", "refresh"}:
+        raise SystemExit("Use start or refresh")
+    if action in {"tick", "start"}:
+        # A large movie push may span a minute mark. Schedule the next tick
+        # before waiting on either the report writer or the Git publisher.
+        with lock(STATE / "report-schedule.lock"):
+            if action == "tick":
+                scheduled = int(sys.argv[2])
+                if not SCHEDULE.exists() or scheduled != json.loads(SCHEDULE.read_text())["due"]:
+                    sys.exit()
+            else:
+                scheduled = time.time()
+                if SCHEDULE.exists():
+                    subprocess.run(["atrm", str(json.loads(SCHEDULE.read_text())["id"])],
+                                   capture_output=True)
             schedule()
-            if (STATE/"downloads/queue.sqlite3").is_file():
-                from codes.download_queue import RequestQueue
-                RequestQueue()  # Refresh the local display and drop dead workers, including while idle.
+    if action == "tick" and (STATE / "downloads/queue.sqlite3").is_file():
+        from codes.download_queue import RequestQueue
+        RequestQueue()
+    with lock(STATE / "report-write.lock"):
+        if action in {"tick", "start"}:
             record = STATE / "reference-report.json"
             prior = json.loads(record.read_text()) if record.exists() else {}
             digest = hashlib.sha256(LIMITS.read_bytes()).hexdigest()
             if digest != prior.get("last_seen_caps", prior.get("caps")):
                 store(record, {**prior, "last_seen_caps": digest})
-            if not scheduled_report_due(time.time(), prior.get("stamp", 0)):
+            if not scheduled_report_due(scheduled, prior.get("stamp", 0)):
                 sys.exit()
-        elif action == "start":
-            if SCHEDULE.exists():
-                subprocess.run(
-                    ["atrm", str(json.loads(SCHEDULE.read_text())["id"])],
-                    capture_output=True,
-                )
-            schedule()
-            if not scheduled_report_due(time.time(), 0):
-                sys.exit()
-        elif action != "refresh":
-            raise SystemExit("Use start or refresh")
         refresh()
+    with lock(STATE / "lock"):
+        publish()
     if action == "tick" and (STATE / "catalog-media-publish").is_file():
         # The next tick is already scheduled. A transfer cannot hold up the
         # handoff on the next clock boundary or compete with a current upload.

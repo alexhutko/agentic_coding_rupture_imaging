@@ -137,7 +137,7 @@ def main(dest):
             ylim=(-0.3, 13.3),
             xticks=[0.08, 0.16, 0.24, 0.32, 0.40, 0.50],
             yticks=[0, 3, 6, 9, 12],
-            xlabel="Beam interval (s)",
+            xlabel="Stack sampling interval (s)",
             title="Largest displacement among matched peaks",
         )
         if col == 0:
@@ -211,11 +211,11 @@ def main(dest):
         ax.legend(loc="upper left", frameon=False, fontsize=8)
     caption = (
         "M7.9 Wenchuan, China, 12 May 2008. Regional 0.25–1 Hz signed second-root beams, "
-        "2 km source grid and one-second output. Top: maximum power over the entire grid "
+        "2 km source grid and one-second maps. The upper panels show peak beam power "
         "at each second, divided by the 0.08 s run’s maximum for that array. Open circles "
-        "and labels mark the control pulses (time after origin in seconds). Middle: greatest "
-        "distance between matched peak locations for each station count; the dashed line is "
-        "3 km. Bottom: peak locations projected northeast from the epicenter, restricted to "
+        "and labels mark the control pulses (time after origin in seconds). The middle panels give the largest "
+        "distance between matched peak locations for each station count. The dashed line is "
+        "3 km. The lower panels project peak locations northeast from the epicenter on "
         "the same 14 seconds and locations shared by all seven station sets in both regions and "
         "both sampling intervals. Open symbols show 0.08 s and filled symbols 0.26 s. Lines "
         "are the through-origin fits for the densest and sparsest station sets at 0.26 s."
@@ -288,7 +288,7 @@ def main(dest):
         "European and Alaskan azimuthal windows, including stations in Greenland and Canada. "
         "Gray triangles show the densest selection tested in each region and red triangles the "
         "25-station selection. Each selection starts from all stations passing waveform quality "
-        "checks. Maps use regional azimuthal equidistant projections. Coastlines: Natural Earth."
+        "checks. Maps use regional azimuthal equidistant projections. Coastlines from Natural Earth."
     )
     figure_files(fig, dest, "Wenchuan_beam_interval_stations", cap)
 

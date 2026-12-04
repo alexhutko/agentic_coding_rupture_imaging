@@ -157,7 +157,7 @@ def read_command_line():
     p.add_argument("-samplerate", type=float, default=50.,
                    help="waveform sampling rate in Hz (default 50)")
     p.add_argument("-beamfraction", type=float, default=bp_params.BEAM_PERIOD_FRACTION,
-                   help="beam interval as a fraction of the shortest period in each array's band (default %(default)g)")
+                   help="stack sampling interval as a fraction of the shortest period in each array's band (default %(default)g)")
     p.add_argument("-delay", choices=("nearest", "interpolated"), default="nearest",
                    help="read the closest sample or interpolate between adjacent samples")
     p.add_argument(

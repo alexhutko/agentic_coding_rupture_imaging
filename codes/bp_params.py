@@ -36,7 +36,7 @@ BAND_BROAD = (0.02, 2.0)  # only for showing waveforms in figure 1
 FILTER_POLES = 4  # Butterworth, run forward and backward (zero phase)
 
 SAMPLE_RATE = 50.0  # waveform samples per second in a standard catalog run
-BEAM_PERIOD_FRACTION = 0.26  # beam interval as a fraction of the shortest period
+BEAM_PERIOD_FRACTION = 0.26  # stack sampling interval as a fraction of the shortest period
 
 # Signal-to-noise windows, seconds relative to predicted P.  EarthScope values.
 SNR_SIGNAL_WIN = (-5.0, 35.0)
@@ -180,7 +180,7 @@ def power_window(fmin, fmax):
 
 
 def beam_interval(fmax, sample_rate, fraction=BEAM_PERIOD_FRACTION):
-    """Return the beam interval (s) for this array's high-frequency corner (Hz).
+    """Return the stack sampling interval (s) for this array's high-frequency corner (Hz).
 
     Successive stacks read an integer number of waveform samples apart.
     Use the largest such interval at or below fraction / fmax. At 50 Hz
@@ -191,7 +191,7 @@ def beam_interval(fmax, sample_rate, fraction=BEAM_PERIOD_FRACTION):
     samples = fraction * sample_rate / fmax
     stride = math.floor(math.nextafter(samples, math.inf))
     if stride < 1:
-        raise ValueError("The requested beam interval is shorter than one waveform sample")
+        raise ValueError("The requested stack sampling interval is shorter than one waveform sample")
     return stride / sample_rate
 
 

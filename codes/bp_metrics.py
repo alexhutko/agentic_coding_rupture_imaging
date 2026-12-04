@@ -1118,7 +1118,7 @@ def write_summary(filename, ev, par, run, results):
                 res["n_flipped"],
             )
         )
-        add("  beam interval %g s, beam power window %.1f s, frame averaging %g s"
+        add("  stack sampling interval %g s, beam power window %.1f s, frame averaging %g s"
             % (res.get("dt_beam", par["dt_beam"]), res["t_win"], par["t_avg"]))
         if res.get("normalization") == "std":
             add("  standard-deviation window from aligned P to P+%g s" % res["norm_win_end"])
