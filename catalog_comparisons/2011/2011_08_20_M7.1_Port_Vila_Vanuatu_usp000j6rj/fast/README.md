@@ -5,3 +5,5 @@
 [Methods and citations](../../../../guides/README.md)
 
 No array passed first-P selection.
+
+[Print event page](../../../../pdfs/catalog_comparisons/2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/fast/README.pdf)
