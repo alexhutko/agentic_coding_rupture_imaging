@@ -7,13 +7,13 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 12:10:05 UTC
+RUPTURE IMAGING   2026-12-04 12:20:05 UTC
 AI dollars, estimated  $480.35 cumulative | cap $1000
 AI time, estimated     max/standard 14.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              200.6942 core-h | now 1.0 busy | peak 50.9 | cap 50
+Local CPU              200.8886 core-h | now 0.0 busy | peak 50.9 | cap 50
 CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           294.27 GB | cap 500 GB
+Project disk           294.56 GB | cap 500 GB
 Phase                  Four-method reference comparisons complete. Full BP/MUSIC catalog in
                        production.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
