@@ -1,0 +1,5 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status
+usp000ercp	2006-08-20T13:34:59.980Z	-60.913	-34.057	10	5.9		reviewed
+usp000erga	2006-08-22T07:37:05.110Z	-61.004	-34.311	10	5.2		reviewed
+usp000esjz	2006-09-06T11:42:41.450Z	-60.844	-34.166	10	5.7		reviewed
+usp000erfn	2006-08-22T00:09:24.740Z	-60.91	-34.18	10	5		reviewed
