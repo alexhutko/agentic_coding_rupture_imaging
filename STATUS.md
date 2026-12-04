@@ -3,21 +3,20 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-04 19:20:00 UTC
-AI dollars, estimated  $509.44 cumulative | cap $1000
+RUPTURE IMAGING   2026-12-04 19:20:19 UTC
+AI dollars, estimated  $509.63 cumulative | cap $1000
 AI time, estimated     max/standard 15.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              249.4826 core-h | now 0.0 busy | peak 50.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           313.84 GB | cap 500 GB
-AI estimate through    2026-12-04 19:20:01 UTC | unpriced or missing 0
+AI estimate through    2026-12-04 19:20:19 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  BP, MUSIC and CS catalog, full preset. Four-method reference
-    study
-                       published.
+Phase                  Production paused. Revising station selection, source imaging
+                       comparisons and figures.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -59,4 +58,10 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one
     hour
                        of records or 14/127 s with nine hours fitted.
+
+
+AI effort / service       Active hours       Estimated USD      Priced responses
+max/standard                    15.48              395.40                 3,415
+xhigh/fast                       0.08                4.46                    23
+xhigh/standard                   4.50              109.76                 1,015
 ```
