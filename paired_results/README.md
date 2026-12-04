@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 272/401
+Completed outcomes · Fast 401/401 · Full 274/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -275,7 +275,7 @@ Completed outcomes · Fast 401/401 · Full 272/401
 | 2016-09-01 · M 7.0 - 175 km NE of Gisborne, New Zealand | [1 arrays](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/fast/README.md) | Pending |
 | 2016-11-13 · M 7.8 - 53 km NNE of Amberley, New Zealand | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/fast/README.md) | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/README.md) |
 | 2016-12-08 · M 7.8 - 69 km WSW of Kirakira, Solomon Islands | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/fast/README.md) | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) |
-| 2016-12-17 · M 7.9 - 140 km E of Kokopo, Papua New Guinea | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/fast/README.md) | Pending |
+| 2016-12-17 · M 7.9 - 140 km E of Kokopo, Papua New Guinea | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/fast/README.md) | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md) |
 | 2016-12-25 · M 7.6 - 41 km SW of Quellón, Chile | [2 arrays](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/fast/README.md) | Pending |
 | 2017-01-10 · M 7.3 - 189 km SSE of Tabiauan, Philippines | [1 arrays](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/fast/README.md) | Pending |
 | 2017-01-22 · M 7.9 - 35 km WNW of Panguna, Papua New Guinea | [5 arrays](2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/fast/README.md) | Pending |
@@ -284,7 +284,7 @@ Completed outcomes · Fast 401/401 · Full 272/401
 | 2017-09-19 · M 7.1 - 1 km S of Matzaco, Mexico | [4 arrays](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/fast/README.md) | Pending |
 | 2017-11-12 · M 7.3 - 29 km S of ?alabja, Iraq | [5 arrays](2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/fast/README.md) | Pending |
 | 2017-11-19 · M 7.0 - 85 km ENE of Tadine, New Caledonia | [4 arrays](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/fast/README.md) | Pending |
-| 2018-01-10 · M 7.5 - 203 km NNE of Barra Patuca, Honduras | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/fast/README.md) | Pending |
+| 2018-01-10 · M 7.5 - 203 km NNE of Barra Patuca, Honduras | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/fast/README.md) | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) |
 | 2018-01-14 · M 7.1 - 37 km W of Atiquipa, Peru | [6 arrays](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/fast/README.md) | Pending |
 | 2018-01-23 · M 7.9 - 261 km SE of Chiniak, Alaska | [6 arrays](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/fast/README.md) | Pending |
 | 2018-02-16 · M 7.2 - 4 km S of Pinotepa de Don Luis, Mexico | [5 arrays](2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/fast/README.md) | Pending |
