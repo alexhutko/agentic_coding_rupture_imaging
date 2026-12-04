@@ -18,3 +18,5 @@ Rupture migration by array · [BP](2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_BP_
 | South America (azimuth 105°) | 12 | 0.25–1 | Ordinary iasp91. 2 eligible nearby earthquakes | [P records](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_stations_and_P.pdf) · [roster](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_stations.tsv) | [BP](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_BP_fig2_summary.pdf) · [MUSIC](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_MUSIC_fig2_summary.pdf) | [BP](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_BP_fig4_resolution.pdf) · [MUSIC](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_MUSIC_fig4_resolution.pdf) | [BP](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_BP.mp4) · [MUSIC](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_MUSIC.mp4) · [paired](SA_az105/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_SA_az105_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.pdf)

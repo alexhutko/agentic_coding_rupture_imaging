@@ -17,3 +17,5 @@ Rupture migration by array · [BP](2019_05_26_M8.0_Navarro_Peru_us60003sc0_BP_fi
 | Europe (azimuth 65°) | 22 | 0.25–1 | Ordinary iasp91. 3 eligible nearby earthquakes | [P records](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_stations_and_P.pdf) · [roster](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_stations.tsv) | [BP](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_BP_fig2_summary.pdf) · [MUSIC](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_MUSIC_fig2_summary.pdf) | [BP](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_BP_fig4_resolution.pdf) · [MUSIC](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_MUSIC_fig4_resolution.pdf) | [BP](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_BP.mp4) · [MUSIC](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_MUSIC.mp4) · [paired](EU_az065/2019_05_26_M8.0_Navarro_Peru_us60003sc0_EU_az065_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.pdf)
