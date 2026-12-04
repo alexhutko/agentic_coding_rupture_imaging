@@ -7,18 +7,19 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 15:10:00 UTC
-AI dollars, estimated  $486.29 cumulative | cap $1000
-AI time, estimated     max/standard 14.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              201.9537 core-h | now 2.9 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:30:00 UTC
+AI dollars, estimated  $494.90 cumulative | cap $1000
+AI time, estimated     max/standard 15.09 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              203.8487 core-h | now 34.1 busy | peak 50.9 | cap 50
+CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.49 GB | cap 500 GB
-Phase                  Testing multi-CMT record length and source count, regional P coverage
-                       and frequency selection.
+Project disk           296.97 GB | cap 500 GB
+Phase                  BP, MUSIC and CS catalog, fast preset. Four-method reference study
+                       published.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
-Current constraint     Inspect the paired catalog index for event outcomes, figures and
-                       aftershock assessments.
+Current constraint     No investigator decision is pending. Published multi-CMT limits
+                       include the late northern Sumatra rupture and the late Tohoku
+                       centroid.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
@@ -33,19 +34,21 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 ## Where to start
 
+**Method guides** · [Backprojection](guides/backprojection.md) · [MUSIC](guides/music.md) · [Compressive sensing](guides/compressive-sensing.md) · [Multiple centroid moment tensors](guides/multi-cmt.md). Each guide opens with the source papers, code provenance, fast and full runtimes, and the length of record needed. [Choose a method](guides/README.md) · [Four methods on six earthquakes](paper/comparisons/README.md)
+
 | I want to… | Open |
 |---|---|
-| Run a backprojection or MUSIC, or compare them on the same stations | [First run with run_rupture_imaging](guides/README.md) · [Open Asian arrays](guides/asian-arrays.md) |
+| Run BP, MUSIC and CS on the same stations | [First run with run_rupture_imaging](guides/README.md) · [Regional array tests](validation/regional-arrays/README.md) |
 | Estimate moment release and compare it with P radiation | [Run multi-CMT](guides/multi-cmt.md) · [Eight earthquakes and three literature benchmarks](validation/multi-cmt/README.md) · [Four-method figures and movies](paper/comparisons/README.md#four-methods-on-six-earthquakes) |
 | Read what changes a rupture image | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
 | Compare the six reference earthquakes | [Tohoku, Illapel, Gorkha, Wharton Basin, Wenchuan and Maule](paper/comparisons/README.md) |
 | Compare compressive sensing, second-root BP and MUSIC | [Six earthquakes, twelve arrays](validation/compressive-sensing/README.md) · [Run the Tohoku example](guides/compressive-sensing.md) |
-| Find the figures, movies and station lists for an earthquake | [Paired BP and MUSIC catalog](paired_results/README.md) · [Original BP catalog](catalog_results/README.md) · [Reference events](reference_results/README.md) |
+| Find the figures, movies and station lists for an earthquake | [BP, MUSIC and CS catalog](catalog_comparisons/README.md) · [Paired BP and MUSIC catalog](paired_results/README.md) · [Original BP catalog](catalog_results/README.md) · [Reference events](reference_results/README.md) |
 | Check station selection or a BP parameter | [Mandalay alignment before and after](validation/mandalay-selection/README.md) · [Data selection and BP parameter tuning](validation/README.md) |
 | Find the implementation | [MUSIC and the slowness correction](guides/music.md#music-reference-windows-and-slowness-corrections) · [Time-domain stacking](codes/bp_stack.py) · [MUSIC](codes/music.py) · [Calibration](codes/sebp.py) |
 | Resume work or administer the project | [Session handoff](README_prompt.md) · [Questions for the investigator](Current_sticking_points.md) · [Project documents and PDFs](#project-documents) |
 
-The recording networks are credited on each event page. EarthScope supplied the comparison backprojections. Meng, Bao and Feng supplied the MUSICBP examples. [Sources and acknowledgments](REFERENCES.md) · [EarthScope data product](https://doi.org/10.17611/dp/bp.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP)
+The recording networks are credited on each event page. EarthScope supplied the comparison backprojections. Meng, Bao and Feng supplied MUSICBP, and Jiuxun Yin supplied CSBP and the Tohoku records. The multi-CMT inversion follows Tsai, Duputel and colleagues and calculates Green functions with Wang and colleagues’ QSSP. [Sources and acknowledgments](REFERENCES.md) · [EarthScope data product](https://doi.org/10.17611/dp/bp.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP)
 
 ## Project documents
 

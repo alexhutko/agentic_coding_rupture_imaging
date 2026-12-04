@@ -8,6 +8,8 @@ The Australian array resolves early radiation through 45 s at 0.2–0.6 Hz. Euro
 
 **Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Gray shading marks first P. The same traces enter all three images. [Figure PDF](Wharton_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
 
+The European MUSIC calculation also uses Meng and colleagues’ published 0.5–1 Hz band and 10 s window. It retains 157 stations. The matched 0.3–1 Hz comparison retained 158. [Three-method maps](EU_az325/music-HF/Wharton_EU_az325_music-HF_rupture.png) · [One-second movie](EU_az325/music-HF/Wharton_EU_az325_music-HF_rupture.mp4) · [Study parameters](https://tectonics.caltech.edu/slip_history/2012_Sumatra/back_projection/)
+
 ## Migration measured on the same source times
 
 Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as CS / second-root BP / MUSIC. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.

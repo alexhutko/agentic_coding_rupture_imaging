@@ -8,7 +8,16 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from compare_cmt_arrays import rows, settings
-from cmt_figures import bounds, caption, region, save, sensitive_positions
+from cmt_figures import bounds, caption, region, save, sensitive_positions, mechanism_symbols, size_mechanisms
+
+
+def draw_tensors(ax, records, fraction=0.17):
+    """Plot the fitted deviatoric moment tensors, with area proportional to moment."""
+    m = np.array([float(r["scalar_moment_Nm"]) for r in records])
+    xy = [[float(r["east_km"]), float(r["north_km"])] for r in records]
+    mt = [[float(r[k+"_Nm"]) for k in ("Mrr","Mtt","Mpp","Mrt","Mrp","Mtp")] for r in records]
+    symbols = mechanism_symbols(ax, mt, xy, ["#255d84"] * len(m))
+    size_mechanisms(symbols, m / m.max(), np.ptp(ax.get_xlim()) * fraction)
 
 
 def draw(folder):
@@ -84,16 +93,7 @@ def draw(folder):
             zorder=5,
             label="Published centroids",
         )
-        ax.scatter(
-            own[:, 0],
-            own[:, 1],
-            s=48,
-            facecolors=["none" if b else "#255d84" for b in flagged],
-            edgecolors="#255d84",
-            linewidths=1.4,
-            zorder=6,
-            label="This study",
-        )
+        draw_tensors(ax, [r for r in allrows if r["model"] == meta["preferred"]])
         for i, r in enumerate(own):
             ax.annotate(
                 f"{r[2]:.0f} s" + (" †" if flagged[i] else ""),
@@ -148,7 +148,7 @@ def draw(folder):
     )
     caption(
         fig,
-        "Squares mark published centroids. Circles mark this study and are labelled with centroid time after origin. "
+        "Squares mark published positions. Beachballs show our fitted mechanisms with area proportional to moment. Labels give centroid time after origin. "
         "The curves retain absolute moment-rate units for each earthquake. Kaikōura half durations were estimated from the published moments. "
         "An independent station test accompanies each earthquake.",
     )
@@ -201,7 +201,7 @@ def station_maps(folder):
         )
         for a, b in zip(first, other):
             ax.plot([a[0], b[0]], [a[1], b[1]], color="#47545b", lw=1.3, zorder=3)
-        ax.scatter(*first.T, s=35, color="#255d84", zorder=4)
+        draw_tensors(ax, c, .16)
         ax.scatter(
             *other.T,
             s=41,
@@ -227,7 +227,7 @@ def station_maps(folder):
         if i < 4:
             ax.set_xlabel("")
     handles = [
-        Line2D([], [], marker="o", color="#255d84", ls="none", label="Original fit"),
+        Line2D([], [], marker="o", color="#255d84", ls="none", label="Fitted mechanism"),
         Line2D(
             [],
             [],

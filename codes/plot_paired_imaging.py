@@ -56,7 +56,7 @@ def products(
     from compare_imaging import LABELS, METHODS
 
     names = names or METHODS
-    labels = dict(zip(METHODS, LABELS))
+    labels = {**dict(zip(METHODS, LABELS)), "CS": "Compressive sensing"}
     n = len(names)
     _, _, lat, lon = geometry
     shape = (len(lat), len(lon))
@@ -96,7 +96,7 @@ def products(
             ax.tick_params(labelleft=False)
         return im
 
-    fig, axes = plt.subplots(2, n, figsize=(6.8 if n == 2 else 6.1, 6.7), squeeze=False)
+    fig, axes = plt.subplots(2, n, figsize=(max(6.1, 3.4*n), 6.7), squeeze=False)
     fig.subplots_adjust(left=0.07, right=0.985, top=0.83, bottom=0.23, hspace=0.17, wspace=0.14)
     fig.suptitle(
         title + f"\nSource time {times[j]:g} s   ·   {band[0]:g}–{band[1]:g} Hz",
@@ -111,7 +111,8 @@ def products(
         for k, vals in enumerate((row / max(row.max(), 1e-30), ranks)):
             ax = axes[k, i]
             im = draw(ax, vals, i, i == n - 1 and k == 1)
-            ax.plot(lon[x], lat[y], "o", ms=6, mec="black", mfc="none", zorder=9)
+            if row.max() > 0:
+                ax.plot(lon[x], lat[y], "o", ms=6, mec="black", mfc="none", zorder=9)
             if not k:
                 ax.set_title(labels[name], fontsize=9)
                 ax.tick_params(labelbottom=False)

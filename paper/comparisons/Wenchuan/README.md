@@ -6,7 +6,9 @@ Both arrays resolve northeastward propagation. On the 48 times observed by both 
 
 ![Four methods on both P arrays and the global long-period records at Wenchuan](Wenchuan_four_methods.png)
 
-**Relative radiation and absolute moment release.** Both P arrays follow northeastward rupture at about 3 km/s. Moment release also progresses northeastward. The late centroid moves 90 km when the long-period stations change. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Wenchuan_four_methods.pdf) · [One-second movie](Wenchuan_four_methods.mp4) · [Time slices](Wenchuan_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Wenchuan/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Wenchuan/README.md)
+**Relative radiation and absolute moment release.** Both P arrays follow northeastward rupture at about 3 km/s. Moment release also progresses northeastward. The late centroid moves 90 km when the long-period stations change. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Wenchuan_four_methods.pdf) · [One-second movie](Wenchuan_four_methods.mp4) · [Time slices](Wenchuan_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Wenchuan/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Wenchuan/README.md)
+
+The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Wenchuan_band_stations.tsv)
 
 ## Second-root BP and MUSIC
 

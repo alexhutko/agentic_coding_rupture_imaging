@@ -154,9 +154,9 @@ def measure(fields, geometry, times, footprint, valid, floors, names=METHODS):
         values = np.maximum(raw - floor, 0)
         values[:, ~valid] = 0
         high = values.max(axis=1)
-        rel = high / max(high.max(), np.finfo(float).tiny)
+        rel = high / max(float(high.max()), 1.e-30)
         raw_peak = raw[:, valid].max(axis=1)
-        raw_rel = raw_peak / raw_peak.max()
+        raw_rel = raw_peak / max(float(raw_peak.max()), 1.e-30)
         clean, details = bp_metrics.isolated_power_peaks(
             values.T, footprint[:, None], (len(lat), len(lon)), 0.0, valid
         )
@@ -171,8 +171,8 @@ def measure(fields, geometry, times, footprint, valid, floors, names=METHODS):
                 (
                     name,
                     t,
-                    glat[ii[j]],
-                    glon[ii[j]],
+                    glat[ii[j]] if high[j] > 0 else np.nan,
+                    glon[ii[j]] if high[j] > 0 else np.nan,
                     raw_peak[j],
                     high[j],
                     rel[j],
@@ -198,13 +198,17 @@ def measure(fields, geometry, times, footprint, valid, floors, names=METHODS):
 
 
 def compare_pair(f1, f2, p1, p2, geometry, times, valid):
-    """Full-resolution peak offsets and spatial ranks on a fixed 6 km subgrid."""
+    """Peak offsets on the source grid and spatial ranks on every third grid point."""
     glat, glon, lat, lon = geometry
     stencil = np.arange(len(glat)).reshape(len(lat), len(lon))[::3, ::3].ravel()
     stencil = stencil[valid[stencil]]
     dist, _ = bp_stack.dist_az(glat[p1[0]], glon[p1[0]], glat[p2[0]], glon[p2[0]])
     rows = []
     for j, t in enumerate(times):
+        if p1[1][j] <= 0 or p2[1][j] <= 0:
+            # A zero-power field has neither a source location nor a footprint.
+            rows.append((t, np.nan, np.nan, np.nan, p1[1][j], p2[1][j], 0, 0))
+            continue
         a = rankdata(f1[j, stencil])
         b = rankdata(f2[j, stencil])
         a -= a.mean()
@@ -238,6 +242,11 @@ def run(args):
     ev["place"] = bp_params.event_place(ev["time"], ev.get("place", directory))
     ev["id"] = directory
     par = state["par"]
+    names = ("MUSIC",) if args.spectral_only else METHODS
+    include_cs = getattr(args, "include_cs", False)
+    if include_cs:
+        names += ("CS",)
+    cs_diagnostics = []
     if args.array == "all":
         from comparison_figures import event_figures
 
@@ -253,7 +262,7 @@ def run(args):
         if not completed:
             raise ValueError("No array passed first-P selection")
         if not args.no_media:
-            event_figures(args.out, ev, completed, ("MUSIC",) if args.spectral_only else METHODS)
+            event_figures(args.out, ev, completed, names)
         return
     if args.array == "auto" and state["arrays"]:
         args.array = max(state["arrays"], key=lambda a: a["n_used"])["name"]
@@ -396,7 +405,6 @@ def run(args):
     if len(times) < 2:
         raise ValueError("Recorded P waves support fewer than two source times")
     skipped = []
-    names = ("MUSIC",) if args.spectral_only else METHODS
     footprints = {}
     option_trials = {}
     for trial, norm, wt, keep, correction in trials:
@@ -436,8 +444,8 @@ def run(args):
         )
         delay = np.ascontiguousarray(all_delays[:, keep])
         injection = sebp.apply_table(delay, glat, glon, ev, args.array, sid, correction)
-        # One common ten-second aperture. Time BP averages squared beams with
-        # a Hann taper. The spectral estimators use one Tukey taper before FFT.
+        # Use the same time window at every candidate source. BP averages squared
+        # beams with a Hann taper. MUSIC and CS retain their own spectral estimators.
         if not args.spectral_only:
             cube = bp_stack.stack(
                 trace,
@@ -471,6 +479,13 @@ def run(args):
         )
         fields = fixed if args.spectral_only else [cube["root"].T, *fixed]
         floors = (len(freq),) if args.spectral_only else (0, len(freq))
+        if include_cs:
+            from cs_inversion import source_power
+            cs, bins, gap = source_power(trace, t0, dt, sh, weight, delay, mean_delay,
+                                         valid, times, band, args.window, args.ref_step, getattr(args, "cs_penalty", .6))
+            fields.append(cs)
+            floors += (0.,)
+            cs_diagnostics.append((trial, " ".join(f"{f:.5f}" for f in bins), gap))
         # A noiseless MUSIC point source has a singular peak. Use a finite
         # signed second-root point-source beam for both methods' resolution test.
         footprint_key = (keep.tobytes(), weight.tobytes(), correction)
@@ -515,17 +530,11 @@ def run(args):
         peaks_rows.extend((trial, *r) for r in peakrows)
         counts.extend((trial, *r) for r in dots)
         if not args.spectral_only:
-            ia, ib = 0, 1
-            pairs = compare_pair(
-                fields[ia],
-                fields[ib],
-                peaks[names[ia]],
-                peaks[names[ib]],
-                geometry,
-                times,
-                valid,
-            )
-            differences.extend((trial, names[ia], trial, names[ib], *r) for r in pairs)
+            from itertools import combinations
+            for ia, ib in combinations(range(len(names)), 2):
+                pairs = compare_pair(fields[ia], fields[ib], peaks[names[ia]], peaks[names[ib]],
+                                     geometry, times, valid)
+                differences.extend((trial, names[ia], trial, names[ib], *r) for r in pairs)
         if trial == "common":
             base_fields, base_peaks, base_valid = fields, peaks, valid
             if not args.no_media:
@@ -576,6 +585,8 @@ def run(args):
             "source times",
             flush=True,
         )
+    if cs_diagnostics:
+        write_table(out / (prefix + "_CS_solver.tsv"), ("trial", "frequencies_Hz", "maximum_relative_dual_gap"), cs_diagnostics)
     write_table(out / (prefix + "_lobes.tsv"), radiation_lobes.HEADER, lobes)
     write_table(out / (prefix + "_outlines.tsv"), radiation_lobes.OUTLINE, outlines)
     write_table(out / (prefix + "_point_response.tsv"),
@@ -650,6 +661,7 @@ def run(args):
         [
             ("event", directory),
             ("methods", ", ".join(names)),
+            ("cs_penalty_per_station", getattr(args,"cs_penalty",.6) if include_cs else "unused"),
             ("band_Hz", str(band)),
             ("fourier_bins_Hz", ",".join(f"{v:g}" for v in freq)),
             ("observed_first_P_from_aligned_prediction_s", array["first_P_s"]),
@@ -694,6 +706,8 @@ if __name__ == "__main__":
     p.add_argument("--spacing-km", type=float, default=2., help="Horizontal sampling of the source grid in km")
     p.add_argument("--frequency-band", type=float, nargs=2, metavar=("LOW_HZ", "HIGH_HZ"),
                    help="Refilter original records and refine the first-P shifts in this passband")
+    p.add_argument("--cs-penalty", type=float, default=.6, help="CS penalty as a fraction of summed station weights")
+    p.add_argument("--include-cs", action="store_true", help="also solve for sparse P sources on the common station set and source grid")
     p.add_argument("--spectral-only", action="store_true", help="Compute MUSIC only")
     p.add_argument("--no-movie", action="store_true", help="Write the figures and omit the movie")
     p.add_argument("--input-cache", type=Path, help=argparse.SUPPRESS)

@@ -1,14 +1,24 @@
 # Choose a rupture imaging method
 
-**Backprojection (BP, N = 2)** follows bursts of coherent teleseismic P radiation through time. It aligns the seismograms, takes their signed square roots, stacks them and restores the amplitude before measuring beam power. Choose BP for one-second maps of the rupture path and a point-source test of what the array can resolve. Nearby stations can share weight so that a dense cluster has less influence. [BP guide](backprojection.md) · [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
+**[Backprojection (BP)](backprojection.md)** follows coherent teleseismic P radiation on successive source maps. Signed second-root stacking (N = 2) emphasizes arrivals shared across the array. The point-source response shows how precisely the motion can be located. Allow about 15–20 s for the cached Vanuatu example. Our Python stack follows the investigator’s Backprojection implementation and the IRIS DMC algorithm. [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [Koper et al.](https://doi.org/10.1029/2011JB008576)
 
-**MUSIC** locates the source whose predicted P-wave phases best match the phase differences across the stations. It can separate tightly spaced candidate locations when the records are coherent. The analysis window stays fixed during each spatial scan to suppress apparent source motion, sometimes called *swimming*. MUSIC height measures coherence and has no calibration in slip or seismic moment. [MUSIC guide](music.md) · [Meng et al. (2012)](https://doi.org/10.5047/eps.2012.05.010)
+**[MUSIC](music.md)** locates coherent P radiation from the phase differences across an array. A fixed reference window suppresses apparent source motion as the wave train changes. The peak measures coherence. The Vanuatu example takes about 13–17 s. The Python implementation follows Meng, Bao and Feng’s MATLAB MUSICBP. [Authors’ code](https://github.com/lsmeng/MUSICBP) · [Meng et al., reference windows](https://doi.org/10.5047/eps.2012.05.010)
 
-**Compare** runs BP and MUSIC side by side on identical stations, P shifts, polarities, weights, travel times and grid. Use it to see which portions of a rupture path survive a change of method. Both methods can also use **slowness corrections** from independently located nearby earthquakes. These correct the way each station’s predicted P time changes as the source moves. Ordinary runs already align the first P arrivals by multichannel cross-correlation (MCCC). [Aftershock calibration](../validation/sebp/README.md) · [Six published comparisons](../paper/comparisons/README.md)
+**[Compressive sensing (CS)](compressive-sensing.md)** fits a small number of simultaneously radiating sources to the P-wave spectra. The smoothing, passband and sparse-source penalty affect how much of the rupture appears. The Tohoku tutorial takes about 46–60 s including BP, MUSIC and the movie. The Python solver follows Jiuxun Yin’s MATLAB CSBP and the complex sparse inversion of Yao and colleagues. [Released source and observations](https://github.com/yinjiuxun/CSBP) · [Yao et al.](https://doi.org/10.1029/2011GL049223) · [Yin, Denolle & Yao](https://doi.org/10.1002/2017JB014265)
 
-**Compressive sensing (CS)** estimates a sparse distribution of P-wave sources from the station spectra. Choose it to follow compact radiation and compare its timing and migration with second-root BP and MUSIC. The Tohoku tutorial starts with the authors’ released seismograms. [Run CS](compressive-sensing.md) · [Six earthquakes, twelve arrays](../validation/compressive-sensing/README.md)
+**[Multiple centroid moment tensors (multi-CMT)](multi-cmt.md)** estimate when and where seismic moment was released and how the focal mechanism changed. Use long-period, three-component displacement and inspect the fit at withheld stations. Allow about 5–33 s for the shorter reference runs and up to 127 s for nine-hour Sumatra. This independent Python inversion follows the published multiple-centroid and W-phase methods and runs the original Fortran QSSP. [Tsai et al.](https://doi.org/10.1029/2005GL023813) · [Duputel et al.](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera](https://doi.org/10.1016/j.pepi.2017.02.004) · [QSSP](https://doi.org/10.1093/gji/ggx259)
 
-**Multiple centroid moment tensors (multi-CMT)** fit absolute long-period displacement at stations around the source. Choose this method to estimate the moment and mechanism of distinct episodes. A second set of stations tests whether an added centroid improves prediction. Use `--method compare --all-methods` to see the P-wave paths and moment centroids together. [Multi-CMT guide](multi-cmt.md) · [Compare all four methods](../paper/comparisons/README.md#four-methods-on-six-earthquakes)
+| Run with figures and movies | Fast | Full | Data needed after origin |
+|---|---:|---:|---|
+| BP, Vanuatu, 46 stations | 15 s | 20 s | about +15 min |
+| MUSIC, same stations | 13 s | 17 s | about +15 min |
+| Compare BP, MUSIC and CS, same stations | 31 s | 39 s | about +15 min |
+| Tohoku CS tutorial, 148 stations and three methods | 46 s | 60 s | released records, about +17 min for comparable live P data |
+| Multi-CMT, Wharton Basin | 5 s | 13 s | +1 h 25 min |
+| Multi-CMT, Sumatra, first-hour W phase | 10 s | 33 s | +1 h |
+| Multi-CMT, Sumatra, mantle waves | 14 s | 127 s | +9 h 27 min |
+
+The P-wave examples used two CPU cores. Vanuatu starts with raw counts and responses on disk. The Tohoku tutorial starts with the authors’ prepared P records. Multi-CMT uses one core and begins with displacement and Green functions. The data column gives recording time after origin. For historical data add about 5 min to a broad P download or 2½–4 min for long-period records. Full can also search for calibration earthquakes. [Wall times and conditions](../validation/timing/method_wall_time.tsv) · [Full event timings and download measurements](../validation/timing/README.md)
 
 ## Install and make a first image
 
@@ -38,13 +48,13 @@ run_rupture_imaging --method MUSIC   --example --preset full
 run_rupture_imaging --method compare --example --preset full
 ```
 
-For every accepted array, Compare writes the P records, source maps, separate BP and MUSIC summary and resolution figures, and three movies covering BP, MUSIC and both side by side. At event level, the station map and Figure 5 compare the arrays. The catalog uses `--trace-policy bp` for both methods and both presets. Use `--offline` to reuse local observations. On sermeq, prefix a two-core run with `nice -n 10 python3 resource_monitoring/resources.py --cpus 2 --ram-gb 6 --` and give the imaging command `--cpus 2`. [Paired catalog](../paired_results/README.md) · [Tillicum and Slurm](../TILLICUM.md)
+Compare writes station seismograms, a source map and movie for each of BP, MUSIC and CS, plus a synchronized three-method movie. At event level, Figure 5 compares each method across arrays. The current catalog adds CS and the new regional apertures in fast and full passes. The original two-method catalog is complete in both presets. Use `--offline` to work from local observations. [Three-method regional examples](../validation/regional-arrays/README.md) · [Three-method catalog](../catalog_comparisons/README.md) · [BP/MUSIC catalog](../paired_results/README.md) · [Tillicum and Slurm](../TILLICUM.md)
 
-For all four methods on both reference arrays plus the global displacement, run `run_rupture_imaging --method compare --all-methods --example --preset fast`. The example is the 2012 Wharton Basin mainshock. Change `fast` to `full` for the finer P grid and additional centroid tests. [Wharton results](../paper/comparisons/Wharton/README.md)
+For global moment as well, use `run_rupture_imaging --method compare --all-methods --example --preset full`. The example compares two regional P arrays and a global long-period inversion at Wharton Basin. Use `--band-policy common` to hold the three P bands and station lists fixed, or `--band-policy method` for published or empirically supported passbands. [Six four-method comparisons](../paper/comparisons/README.md) · [Wharton results](../paper/comparisons/Wharton/README.md)
 
 ## Choose your earthquake and array
 
-Use a catalog name or USGS ID. The program supplies the origin, magnitude and focal depth. For an earthquake outside the catalog, enter its origin time in UTC, latitude, longitude, depth in km and magnitude. Azimuth is measured clockwise from north at the epicenter. `--azimuth 320 --azimuth-width 20` selects bearings from 300° through 340°. With no bearing specified, the program tries every populated azimuth range at 30°–90° across routed networks and a separate low-frequency global array. The bundled Vanuatu tutorial has one regional roster.
+Use a catalog name or USGS ID. The program supplies the origin, magnitude and focal depth. For an earthquake outside the catalog, enter its origin time in UTC, latitude, longitude, depth in km and magnitude. Azimuth is measured clockwise from north at the epicenter. `--azimuth 320 --azimuth-width 20` selects bearings from 300° through 340°. With no bearing specified, the program tries every populated azimuth range at 30°–90° across routed networks and a separate low-frequency global array. The bundled Vanuatu tutorial has one regional roster. Independent searches also try Japan and Korea (JK), Taiwan (TW), the Caribbean (CAR), Southeast Asia (SEA) and West Asia (WA). Use `--array JK`, for example, to inspect only that footprint. Use `--p-band 0.2 0.6` to repeat regional waveform selection and imaging in a different band. [Station maps and five worked earthquakes](../validation/regional-arrays/README.md)
 
 ```sh
 run_rupture_imaging --method MUSIC --event Palu
@@ -59,15 +69,14 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 
 ## Choose corrections and weights
 
-| Option | When to use it |
-|---|---|
-| `--corrections none` | Use ordinary iasp91 P travel times. This is the fast preset. Use it with full resolution for an uncalibrated control. First-P MCCC is applied in both presets. |
-| `--corrections auto` (full default) | Look for a tested correction on each array independently. Apply it to both methods on the same stations. The other arrays keep ordinary P times. Each array records the table and the withheld-event evidence in its settings. |
-| `--corrections slowness` | Apply an event- and array-specific slowness correction to BP, MUSIC or both. The European Gorkha and Noto examples include tables derived from published aftershock locations. Other cases require a measured `--slowness-table`. |
-| `--calibrators prior`, `after` or `both` | Select the time range for full-preset calibration events. Use prior for a real-time image. |
-| `--trace-policy bp` | Normalize at the early P peak and downweight dense clusters. Default for standalone BP. |
-| `--trace-policy music` | Normalize by the first 30 s standard deviation and weight stations equally. Default for MUSIC and Compare. |
-| `--station-weights equal` or `density` | Override only the weights. With density weighting, each station receives 1/(1 + number of accepted neighbors within 250 km). |
+| Choice | What changes | Compare both choices |
+|---|---|---|
+| `--corrections none` / `auto` | Use ordinary iasp91 P times or apply an independently tested correction when available. First P is aligned in either case. | [Gorkha maps](../validation/station-treatments/README.md#aftershock-slowness-correction) |
+| `--corrections slowness` | Require a slowness table for the specified array. The correction varies across the source grid. | [BP movie](../validation/station-treatments/Gorkha_EU_az315_BP_slowness.mp4) · [MUSIC movie](../validation/station-treatments/Tohoku/Tohoku_NA_az040_MUSIC_slowness.mp4) |
+| `--calibrators prior`, `after` or `both` | Use earlier earthquakes, aftershocks or both to estimate the correction. Use earlier earthquakes for a real-time study. | [Independent location tests](../validation/sebp/README.md) |
+| `--trace-policy bp` / `music` | Normalize by early peak P or by the first 30 s standard deviation. Defaults pair these with density or equal station weights. | [BP maps](../validation/station-treatments/README.md#bp-trace-policy) · [MUSIC maps](../validation/station-treatments/README.md#music-trace-policy) |
+| `--station-weights equal` / `density` | Change only the weights. Density gives each accepted station 1/(1 + neighbors within 250 km). | [BP weights](../validation/station-treatments/README.md#bp-station-weights) · [MUSIC weights](../validation/station-treatments/README.md#station-weights) |
+| `--band-policy method` / `common` | In four-method comparisons, use the band appropriate to each P method or hold the band and roster fixed. | [Wharton](../paper/comparisons/Wharton/README.md#four-methods) · [Illapel](../paper/comparisons/Illapel/README.md#four-methods) |
 
 This pair compares the Gorkha European array with and without its published slowness correction. Both commands restrict selection to stations covered by the same table. The first run fetches the data. The second uses the same local records. Each writes to its own directory. The published comparison uses identical P shifts, weights and normalization for all 361 accepted stations.
 
@@ -83,9 +92,9 @@ The Gorkha table transfers published aftershock picks to the European geometry. 
 
 ## Fast and full settings
 
-Both paired presets use one-second source maps and fixed MUSIC windows every second. Regional BP evaluates the stack every 0.26 s at a 1 Hz upper corner. Fast uses a 4 km grid and ordinary P times. Full uses a 2 km grid, with a slowness correction where it passes independent location tests. CS uses 8 and 4 km grids. [BP time-sampling test](../validation/beam-interval/README.md) · [CS presets](compressive-sensing.md)
+Both P-wave presets use one-second source maps and fixed MUSIC windows every second. Regional BP evaluates the stack every 0.26 s at a 1 Hz upper corner. Fast uses a 4 km grid and ordinary P times. Full uses a 2 km grid, with a slowness correction where it passes independent location tests. The six-event CS reference studies use 8 and 4 km grids. In the general catalog comparison CS shares the 4 or 2 km BP/MUSIC grid. [BP time-sampling test](../validation/beam-interval/README.md) · [CS presets](compressive-sensing.md)
 
-**Measured elapsed time on two CPU cores.** Both paired methods, station and source figures, the point-source response and three movies are included. The clock starts with the aligned waveforms on disk. The rows time the same event, array, passband and duration at each grid spacing.
+**Measured elapsed time on two CPU cores.** The first three rows include BP and MUSIC with station and source figures, the point-source response and three movies. The Tohoku row also includes CS. The clock starts with the aligned waveforms on disk. The rows time the same event, array, passband and duration at each grid spacing.
 
 | Event and array | Stations | Time after origin | Fast | Full |
 |---|---:|---|---:|---:|

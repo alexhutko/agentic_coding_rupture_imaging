@@ -269,7 +269,7 @@ def landing_status(summary, limits):
     lines = summary.splitlines()
     # Leave the full four-level operating report one click from the scientific index.
     selected = lines[:7]
-    for label in ("Phase ", "Published BP media ", "Current constraint "):
+    for label in ("Phase ", "BP, MUSIC and CS ", "Published BP media ", "Current constraint "):
         for i, line in enumerate(lines):
             if line.startswith(label):
                 selected.append(line)
@@ -374,6 +374,13 @@ def refresh():
             phase = "Fast and full paired BP and MUSIC catalog imaging complete."
             constraint = "Inspect the paired catalog index for event outcomes, figures and aftershock assessments."
     phase = info.get("validation_phase") or phase
+    triple_progress = STATE / "three-method-catalog/progress.json"
+    triple = json.loads(triple_progress.read_text()) if triple_progress.is_file() else None
+    if triple:
+        stage = "fast" if triple["fast"] < len(catalog) else "full"
+        phase = ("BP, MUSIC and CS catalog complete in both presets." if triple["full"] == len(catalog)
+                 else f"BP, MUSIC and CS catalog, {stage} preset. Four-method reference study published.")
+        constraint = info["hold_reason"]
     if (STATE/"downloads/queue.sqlite3").is_file():
         from codes.download_queue import RequestQueue
         if RequestQueue().control_failures() >= 3:
@@ -408,6 +415,9 @@ def refresh():
         "Next milestone         " + info["next"],
         "Forecast               " + info["forecast"],
     ]
+    if triple:
+        lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
+                     f"BP, MUSIC and CS        Fast {triple['fast']}/{len(catalog)} | full {triple['full']}/{len(catalog)} event outcomes")
     gallery = STATE / "catalog-media-published.json"
     if paired:
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
@@ -456,7 +466,8 @@ def refresh():
           ".status/restart-handoff.md. Verify max in the current turn before scientific validation "
           "or iteration. Other project work requires xhigh or higher.\n"
           "catalog/events.csv is the frozen event list. catalog_results/README.md locates the "
-          "production figures, movies and data credits. reference_results/README.md contains the "
+          "BP figures, movies and data credits. catalog_comparisons/README.md tracks the BP, MUSIC "
+          "and CS catalog. paired_results/README.md archives the original two-method runs. reference_results/README.md contains the "
           "separate development comparisons. guides/README.md gives worked commands and all shared "
           "station controls. paper/README.md, paper/supporting-information.md and "
           "paper/comparisons/README.md give the interpretation, six-event measurements and movies. "

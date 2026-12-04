@@ -12,11 +12,13 @@ from cs_records import CASES, catalog_origin, prepare
 from scipy.signal.windows import tukey
 
 
-BANDS = ("HF", "LF", "wide", "published-HF", "published-LF")
+BANDS = ("HF", "LF", "wide", "published-HF", "published-LF", "music-HF")
 
 
 def comparison_band(name, array, label, reference=False):
     """Choose the regional P band or reproduce the band used in a published CS study."""
+    if label == "music-HF":
+        return (0.5, 1.), 10.
     published = reference or label.startswith("published-")
     if label.endswith("LF"):
         if name == "Tohoku":
@@ -440,7 +442,9 @@ def suite_command(args, parser):
         solve(p, out, fraction)
         compare(p, out, name, array, args.movie)
         examples.append({k:p[k] for k in ("ev","stations","dt","t0","trace","band","selection_window")})
-    input_figure(name, arrays, project, cache, base, band, examples)
+    # Keep the station overview for both primary arrays when adding a single-band test.
+    if len(arrays) == len(CASES[name][3]) or not (base / (name + "_station_arrays_and_P.png")).is_file():
+        input_figure(name, arrays, project, cache, base, band, examples)
     print(f"Figures, movies and tables: {base}")
     return 0
 

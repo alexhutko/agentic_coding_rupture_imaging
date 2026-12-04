@@ -6,7 +6,9 @@ Both methods find an extended rupture. Among 55 times common to both arrays, the
 
 ![Four methods on both P arrays and the global long-period records at Maule](Maule_four_methods.png)
 
-**Relative radiation and absolute moment release.** Both P arrays resolve along-strike radiation. A second long-period source improves the waveform fit, but moves 80 km when the stations change. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Maule_four_methods.pdf) · [One-second movie](Maule_four_methods.mp4) · [Time slices](Maule_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Maule/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Maule/README.md)
+**Relative radiation and absolute moment release.** Both P arrays resolve along-strike radiation. A second long-period source improves the waveform fit, but moves 80 km when the stations change. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Maule_four_methods.pdf) · [One-second movie](Maule_four_methods.mp4) · [Time slices](Maule_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Maule/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Maule/README.md)
+
+The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Maule_band_stations.tsv)
 
 ## Second-root BP and MUSIC
 

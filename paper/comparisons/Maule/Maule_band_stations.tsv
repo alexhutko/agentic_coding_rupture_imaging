@@ -1,0 +1,7 @@
+array	method	band_Hz	window_s	stations	stations_shared_by_all_three
+ANT_az175	BP	0.3 1.0	10.0	47	47
+ANT_az175	MUSIC	0.3 1.0	10.0	47	47
+ANT_az175	CS	0.3 1.0	10.0	47	47
+NA_az345	BP	0.3 1.0	10.0	156	156
+NA_az345	MUSIC	0.3 1.0	10.0	156	156
+NA_az345	CS	0.3 1.0	10.0	156	156

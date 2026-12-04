@@ -10,6 +10,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.animation import FFMpegWriter
 from matplotlib.ticker import MaxNLocator
+from matplotlib.transforms import Affine2D
 import numpy as np
 from obspy.imaging.beachball import beach
 
@@ -122,6 +123,56 @@ def ball(ax, tensor, xy, width, color):
         zorder=3,
     )
     ax.add_collection(artist)
+
+
+def mechanism_symbols(ax, tensors, centers, colors):
+    """Build lower-hemisphere focal mechanisms once. Scale their area on each movie frame."""
+    symbols = []
+    for mt, xy, color in zip(tensors, centers, colors, strict=True):
+        mt = np.asarray(mt, dtype=float)
+        artist = beach(mt / np.max(np.abs(mt)), xy=(0, 0), width=1, linewidth=0.7,
+                       facecolor=color, bgcolor="white", edgecolor=INK, zorder=7)
+        ax.add_collection(artist, autolim=False)
+        scale = Affine2D()
+        artist.set_transform(scale + Affine2D().translate(*xy) + ax.transData)
+        symbols.append((artist, scale))
+    return symbols
+
+
+def size_mechanisms(symbols, area, max_width):
+    """Area is scalar moment or moment rate divided by its largest value on the map series."""
+    for (artist, scale), value in zip(symbols, area, strict=True):
+        artist.set_visible(value > 0)
+        scale.clear().scale(max_width * np.sqrt(max(value, 0.)))
+
+
+def centroid_labels(ax, centers, times, flagged, relative_area, max_width, fontsize):
+    """Place a centroid time outside its beachball, keeping the label inside the map."""
+    west, east = ax.get_xlim()
+    south, north = ax.get_ylim()
+    span = east - west
+    labels = []
+    occupied = []
+    for (x, y), t, flag, area in zip(centers, times, flagged, relative_area, strict=True):
+        title = f"{t:.0f} s" + (" †" if flag else "")
+        radius = .5 * max_width * np.sqrt(area)
+        right = 1 if x < west + .62 * span else -1
+        up = 1 if y < south + .7 * (north - south) else -1
+        # Try each diagonal. A longer label needs room between its tip and the map edge.
+        for dx, dy in ((right, up), (-right, up), (right, -up), (-right, -up)):
+            lx = x + dx * (.77 * radius + .014 * span)
+            ly = y + dy * (.77 * radius + .015 * span)
+            end = lx + dx * len(title) * .023 * span
+            box = (min(lx, end), max(lx, end), ly - .025 * span, ly + .025 * span)
+            if (west < box[0] and box[1] < east and south < box[2] and box[3] < north
+                    and all(box[1] < a or box[0] > b or box[3] < c or box[2] > d
+                            for a, b, c, d in occupied)):
+                break
+        occupied.append(box)
+        labels.append(ax.text(lx, ly, title, ha="left" if dx > 0 else "right", va="center",
+                              fontsize=fontsize, zorder=9,
+                              bbox=dict(fc="white", ec="none", alpha=.88, pad=.5)))
+    return labels
 
 
 def moment_curves(src, tensors):
@@ -288,7 +339,6 @@ def source_figure(out, models, params, event):
 
 
 def waveform_figure(out, models, fits, data, params, event):
-    tag = params["event"]
     src, x, *_ = models[params["preferred"]]
     fit = fits[2]
     single, first, *_ = models["free_1"]
@@ -310,7 +360,6 @@ def waveform_figure(out, models, fits, data, params, event):
             )
         )
     scores.sort(key=lambda r: r[1])
-    selected = [scores[j][0] for j in (0, len(scores) // 2, -1)]
     with (out / "independent_stations.tsv").open("w") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(
@@ -339,10 +388,28 @@ def waveform_figure(out, models, fits, data, params, event):
             w.writerow(
                 (data.ids[i], "ZNE"[c], f"{t:g}", f"{a:.5g}", f"{b:.5g}", f"{v:.5g}")
             )
+    plot_displacement(out, params, event)
+
+
+def plot_displacement(out, params, event):
+    """Plot observed and predicted displacement from the released station and waveform tables."""
+    def table(name):
+        with (out / name).open() as f:
+            return list(csv.DictReader(f, delimiter="\t"))
+
+    stations = table("stations.tsv")
+    scores = table("independent_stations.tsv")  # ordered by increasing residual energy
+    selected = [scores[i]["station"] for i in (0, len(scores) // 2, -1)]
+    components = {(sid, c): [] for sid in selected for c in "ZNE"}
+    for row in table("test_displacement.tsv"):
+        key = (row["station"], row["component"])
+        if key in components:
+            components[key].append([float(row[k]) for k in
+                                    ("time_after_origin_s", "observed_mm", "one_centroid_mm", "selected_model_mm")])
     fig = plt.figure(figsize=(10.3, 8.6))
     gs = fig.add_gridspec(4, 3, height_ratios=[1.7, 1, 1, 1])
     fig.subplots_adjust(
-        left=0.09, right=0.97, bottom=0.14, top=0.89, hspace=0.80, wspace=0.32
+        left=0.09, right=0.97, bottom=0.17, top=0.89, hspace=0.80, wspace=0.32
     )
     fig.suptitle(event_title(event), fontweight="bold", fontsize=15, y=0.975)
     station = fig.add_subplot(gs[0, :2])
@@ -355,14 +422,15 @@ def waveform_figure(out, models, fits, data, params, event):
         xlabel="Longitude (°)",
         ylabel="Latitude (°)",
     )
-    station.set_title(f"Long-period stations   ·   N = {len(data.ids)}", fontsize=10)
-    for mask, color, label, symbol in (
-        (data.fold >= 2, "#aebbc1", "Fit", "v"),
-        (data.fold == 1, COLORS[0], "Select model", "o"),
-        (data.fold == 0, COLORS[1], "Test", "^"),
+    station.set_title(f"Long-period stations   ·   N = {len(stations)}", fontsize=10)
+    for role, color, label, symbol in (
+        ("fit", "#aebbc1", "Fit", "v"),
+        ("selection", COLORS[0], "Select model", "o"),
+        ("test", COLORS[1], "Test", "^"),
     ):
+        chosen = [r for r in stations if r["role"] == role]
         station.scatter(
-            *data.sites[mask].T[::-1],
+            [float(r["longitude"]) for r in chosen], [float(r["latitude"]) for r in chosen],
             s=15,
             c=color,
             marker=symbol,
@@ -384,24 +452,23 @@ def waveform_figure(out, models, fits, data, params, event):
         fontsize=8,
         transform=info.transAxes,
     )
-    for row, i in enumerate(selected):
+    for row, sid in enumerate(selected):
         for c in range(3):
             a = fig.add_subplot(gs[row + 1, c])
-            mask = (fit.s == i) & (fit.c == c)
-            t = fit.t[mask]
-            a.plot(t, observed[mask], color="black", lw=0.9, label="Observed")
-            if len(src) > 1:
+            t, observed, baseline, pred = np.array(components[sid, "ZNE"[c]]).T
+            a.plot(t, observed, color="black", lw=0.9, label="Observed")
+            if params["preferred"] != "free_1":
                 a.plot(
                     t,
-                    baseline[mask],
+                    baseline,
                     color="#929ca7",
                     ls="--",
                     lw=0.9,
                     label="One centroid",
                 )
-            a.plot(t, pred[mask], color=COLORS[1], lw=0.95, label="Selected model")
+            a.plot(t, pred, color=COLORS[1], lw=0.95, label="Selected model")
             a.set_title(
-                f"{data.ids[i].rstrip('.')}   ·   {'ZNE'[c]}", fontsize=8.5, pad=3
+                f"{sid.rstrip('.')}   ·   {'ZNE'[c]}", fontsize=8.5, pad=3
             )
             if c == 0:
                 a.set_ylabel("Displacement (mm)", fontsize=7.5)
@@ -416,7 +483,7 @@ def waveform_figure(out, models, fits, data, params, event):
         hand,
         lab,
         loc="lower center",
-        bbox_to_anchor=(0.5, 0.084),
+        bbox_to_anchor=(0.5, 0.071),
         ncols=3,
         fontsize=8,
         frameon=False,
@@ -426,25 +493,31 @@ def waveform_figure(out, models, fits, data, params, event):
         "Observed and predicted vertical, north and east displacement at independent stations. From top to bottom the three rows "
         "have the lowest, median and highest residual energy among test stations. All curves in a panel share the same millimetre scale.",
     )
-    save(fig, out, tag + "_stations_and_displacement")
+    save(fig, out, params["event"] + "_stations_and_displacement")
 
 
-def animation(out, models, params, event):
+def animation(out, models, params, event, from_tables=False):
     tag = params["event"]
     src, x, *_ = models[params["preferred"]]
     t, m, rates = moment_curves(src, x)
+    if from_tables:
+        with (out / "moment_rate.tsv").open() as f:
+            rows = list(csv.DictReader(f, delimiter="\t"))
+        t = np.array([int(row["time_after_origin_s"]) for row in rows])
+        rates = np.array([[float(row[f"centroid_{k+1}_Nm_s"]) for row in rows] for k in range(len(src))])
+    else:
+        with (out / "moment_rate.tsv").open("w") as f:
+            w = csv.writer(f, delimiter="\t", lineterminator="\n")
+            w.writerow(
+                [
+                    "time_after_origin_s",
+                    *[f"centroid_{i + 1}_Nm_s" for i in range(len(src))],
+                    "sum_Nm_s",
+                ]
+            )
+            for ti, r in zip(t, rates.T):
+                w.writerow([ti, *[f"{a:.8e}" for a in r], f"{r.sum():.8e}"])
     power = 10.0 ** int(np.floor(np.log10(rates.sum(axis=0).max())))
-    with (out / "moment_rate.tsv").open("w") as f:
-        w = csv.writer(f, delimiter="\t", lineterminator="\n")
-        w.writerow(
-            [
-                "time_after_origin_s",
-                *[f"centroid_{i + 1}_Nm_s" for i in range(len(src))],
-                "sum_Nm_s",
-            ]
-        )
-        for ti, r in zip(t, rates.T):
-            w.writerow([ti, *[f"{a:.8e}" for a in r], f"{r.sum():.8e}"])
     fig, (ax, curve) = plt.subplots(1, 2, figsize=(8, 4.4))
     fig.subplots_adjust(left=0.1, right=0.97, bottom=0.23, top=0.76, wspace=0.34)
     fig.suptitle(event_title(event), y=0.97, fontsize=14, fontweight="bold")
@@ -455,16 +528,9 @@ def animation(out, models, params, event):
     text = fig.text(0.5, 0.85, "", ha="center", fontsize=10)
     color = [COLORS[i % len(COLORS)] for i in range(len(src))]
     flagged = sensitive_positions(out, src[:, :2], params["period_short_s"])
-    ax.scatter(src[:, 0], src[:, 1], s=12, c="gray", marker="+", zorder=4)
-    dots = ax.scatter(
-        src[:, 0],
-        src[:, 1],
-        s=450 * m / m.max(),
-        facecolors=["none" if b else c for b, c in zip(flagged, color)],
-        edgecolors=[c if b else "black" for b, c in zip(flagged, color)],
-        lw=0.6,
-        zorder=3,
-    )
+    symbols = mechanism_symbols(ax, six(x), src[:, :2], color)
+    width = 0.20 * (ext[1] - ext[0])
+    labels = centroid_labels(ax, src[:, :2], src[:, 2], flagged, m / m.max(), width, 7)
     for r, c in zip(rates, color):
         curve.plot(t, r / power, color=c, lw=1.3)
     if len(src) > 1:
@@ -479,7 +545,7 @@ def animation(out, models, params, event):
     fig.text(
         0.5,
         0.055,
-        "Circle area gives moment rate, or total moment on the first and last maps. Open circles mark station-sensitive locations.",
+        "Beachball area scales with moment rate, or with moment on the opening and closing maps. † Location sensitive to station selection.",
         ha="center",
         fontsize=7.4,
     )
@@ -504,15 +570,15 @@ def animation(out, models, params, event):
     fig.set_dpi(110)
     with writer.saving(fig, out / (tag + "_moment_release.mp4"), dpi=110):
         # Cache axes, coastline and curves. Redraw just markers, label and time cursor.
-        for art in (dots, text, cursor):
+        for art in (*[a for a, _ in symbols], *labels, text, cursor):
             art.set_animated(True)
         fig.canvas.draw()
         bg = fig.canvas.copy_from_bbox(fig.bbox)
         for j in [None, *range(len(t)), None]:
             fig.canvas.restore_region(bg)
-            dots.set_sizes(
-                450 * (m / m.max() if j is None else rates[:, j] / rates.max())
-            )
+            size_mechanisms(symbols, m / m.max() if j is None else rates[:, j] / rates.max(), width)
+            for label, (symbol, _) in zip(labels, symbols, strict=True):
+                label.set_visible(symbol.get_visible())
             text.set_text(
                 "Integrated seismic moment"
                 if j is None
@@ -521,7 +587,7 @@ def animation(out, models, params, event):
             cursor.set_visible(j is not None)
             if j is not None:
                 cursor.set_xdata([t[j], t[j]])
-            for art in (dots, text, cursor):
+            for art in (*[a for a, _ in symbols], *labels, text, cursor):
                 if art.get_visible():
                     art.draw(fig.canvas.get_renderer())
             writer._proc.stdin.write(fig.canvas.buffer_rgba())
@@ -581,12 +647,12 @@ def redraw_source(result, event, movie=True):
         models[key] = (src, x, error, float(row["moment_sum_over_net"]))
     source_figure(result, models, params, event)
     if movie:
-        animation(result, models, params, event)
+        animation(result, models, params, event, from_tables=True)
 
 
 if __name__ == "__main__":
     import argparse
-    from run_rupture_imaging import catalog_event
+    from run_multi_cmt import reference_event
 
     p = argparse.ArgumentParser(
         description="Redraw the moment tensors and movie from their text tables."
@@ -594,4 +660,4 @@ if __name__ == "__main__":
     p.add_argument("event")
     p.add_argument("result", type=Path)
     a = p.parse_args()
-    redraw_source(a.result, catalog_event(a.event))
+    redraw_source(a.result, reference_event(a.event))

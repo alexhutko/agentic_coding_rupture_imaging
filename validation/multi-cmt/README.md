@@ -2,6 +2,8 @@
 
 Teleseismic P waves locate coherent high-frequency radiation. Long-period displacement estimates where and when seismic moment was released. The Wharton Basin data support two episodes to the west-southwest. For most of these earthquakes the station tests provide weaker constraints on the location of a second centroid than on the total moment. [How to run an earthquake](../../guides/multi-cmt.md) · [Compare all four methods on six earthquakes](../../paper/comparisons/README.md)
 
+The inversion is an independent implementation of published long-period methods. The five-source Sumatra, two-source Wharton and four-source Kaikōura models give direct tests. [Tsai et al. (2005)](https://doi.org/10.1029/2005GL023813) · [Duputel et al. (2012)](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera (2017)](https://doi.org/10.1016/j.pepi.2017.02.004) · [First-hour Sumatra and five-source searches](source-tests/README.md)
+
 ![Wharton Basin long-period centroids, mechanisms and moment rate](events/Wharton/Wharton_centroids_and_moment.png)
 
 **2012 Wharton Basin, M8.6.** A two-centroid source improves the independent predictions. The late position moves 143 km when the station set changes. Open symbols locate the published centroids. [Waveforms and numbers](events/Wharton/README.md) · [Duputel et al. (2012)](https://doi.org/10.1016/j.epsl.2012.07.017)
@@ -15,7 +17,7 @@ Errors compare one centroid with the waveform-selected model. Smaller is better.
 | [2012 Wharton Basin, M8.6](events/Wharton/README.md) | 55 + 14 | 2 | 0.20 → 0.12 | 0.27 → 0.22 |
 | [2004 Sumatra–Andaman, M9.1](events/Sumatra/README.md) | 46 + 10 | 3 | 0.49 → 0.43 | 0.51 → 0.42 |
 | [2016 Kaikōura, M7.8](events/Kaikoura/README.md) | 31 + 8 | 1 | 0.27 → 0.27 | 0.18 → 0.18 |
-| [2011 Tohoku, M9.1](events/Tohoku/README.md) | 49 + 13 | 2 | 0.19 → 0.20 | 0.14 → 0.12 |
+| [2011 Tohoku, M9.1](events/Tohoku/README.md) | 49 + 13 | 3 | 0.19 → 0.20 | 0.14 → 0.12 |
 | [2015 Gorkha, M7.8](events/Gorkha/README.md) | 33 + 15 | 1 | 0.43 → 0.43 | 0.17 → 0.17 |
 | [2008 Wenchuan, M7.9](events/Wenchuan/README.md) | 42 + 11 | 2 | 0.23 → 0.21 | 0.25 → 0.19 |
 | [2015 Illapel, M8.3](events/Illapel/README.md) | 46 + 11 | 1 | 0.15 → 0.15 | 0.07 → 0.07 |
@@ -25,7 +27,7 @@ Errors compare one centroid with the waveform-selected model. Smaller is better.
 
 ![Locations obtained by repeating the search on separate stations](Wharton_Wenchuan_Maule_Tohoku_Gorkha_Illapel_Kaikoura_Sumatra_station_sensitivity.png)
 
-**Station sensitivity.** Blue circles and open squares are independent fits at the same model order. Lines join corresponding centroids in chronological order. The depth, passband, time sampling, rules for choosing starting positions and the refinement procedure are held fixed. The two groups can differ in station count and azimuthal coverage. At Tohoku the late location moves 382 km. At Wenchuan the centroid times agree within a second even though the late location moves 90 km. [Figure PDF](Wharton_Wenchuan_Maule_Tohoku_Gorkha_Illapel_Kaikoura_Sumatra_station_sensitivity.pdf) · [Fixed-model checks](independent_search_checks.tsv)
+**Station sensitivity.** Blue beachballs show the primary mechanisms. Open squares mark locations from disjoint stations fitted at the same model order. Lines join corresponding centroids in chronological order. The depth, passband, time sampling, rules for choosing starting positions and the refinement procedure are held fixed. The two groups can differ in station count and azimuthal coverage. At Tohoku the two late locations move 251 and 579 km. At Wenchuan the centroid times agree within a second even though the late location moves 90 km. [Figure PDF](Wharton_Wenchuan_Maule_Tohoku_Gorkha_Illapel_Kaikoura_Sumatra_station_sensitivity.pdf) · [Earlier two-source search checks](independent_search_checks.tsv) · [Expanded search](source-tests/README.md)
 
 ## Literature checks
 

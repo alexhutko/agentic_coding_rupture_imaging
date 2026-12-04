@@ -99,7 +99,7 @@ def discover(fed, event, count):
     return station_order(sites.values(), count)
 
 
-def download(event, dest, long_orbit=False, count=84, skip_first=0):
+def download(event, dest, long_orbit=False, count=84, skip_first=0, record_end_s=None):
     """Try EarthScope first, then the other providers advertised for missing stations."""
     import hashlib
 
@@ -113,7 +113,7 @@ def download(event, dest, long_orbit=False, count=84, skip_first=0):
                 "No three-component LH stations returned by the federation"
             )
         origin = UTCDateTime(event["utc"])
-        a, b = str(origin - 1200), str(origin + (34000 if long_orbit else 5100))
+        a, b = str(origin - 1200), str(origin + (record_end_s or (34000 if long_orbit else 5100)))
         missing = {k: set(s["channels"]) for k, s in enumerate(sites)}
 
         def query(job):
@@ -238,7 +238,7 @@ def response_differences(channels, frequencies):
     return gain, direction
 
 
-def prepare(event, folders, filename, long_orbit=False):
+def prepare(event, folders, filename, long_orbit=False, record_end_s=None):
     """Merge only contiguous samples. Rotate to geographic ZNE using the reported dips and azimuths."""
     from obspy import Stream
     from obspy.taup import TauPyModel
@@ -270,7 +270,7 @@ def prepare(event, folders, filename, long_orbit=False):
             stations[(tr.stats.network, tr.stats.station, tr.stats.location)] += tr
     ids, coords, ptravel, observed = [], [], [], []
     dt = 4.0
-    times = np.arange(-1000, (33301 if long_orbit else 4850), dt)
+    times = np.arange(-1000, record_end_s or (33301 if long_orbit else 4850), dt)
     early, late = (-800, 32900) if long_orbit else (-180, 3100)
     taup = TauPyModel("prem")
     used = set()
@@ -304,6 +304,10 @@ def prepare(event, folders, filename, long_orbit=False):
                 max(tr.stats.starttime for tr in parts), origin + times[0] - 180
             )
             end = min(min(tr.stats.endtime for tr in parts), origin + times[-1] + 180)
+            # Cut the raw counts before response removal. Zero-phase filtering must never
+            # import later surface waves into a real-time W-phase estimate.
+            if record_end_s is not None:
+                end = min(end, origin + record_end_s)
             fixed = []
             orientations = []
             for tr in parts:
@@ -389,6 +393,7 @@ def prepare(event, folders, filename, long_orbit=False):
         p_time=ptravel,
         time=times,
         displacement=observed,
+        raw_record_end_s=record_end_s or (34000 if long_orbit else 5100),
     )
     with filename.with_suffix(".channels.tsv").open("w") as fp:
         w = csv.writer(fp, delimiter="\t", lineterminator="\n")

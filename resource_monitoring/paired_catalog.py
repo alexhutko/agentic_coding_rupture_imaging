@@ -1,6 +1,6 @@
-"""Run paired BP and MUSIC on the frozen catalog. All fast outcomes precede full imaging.
+"""Run BP, MUSIC and optionally CS across the frozen catalog. All fast outcomes precede full imaging.
 
-Start with the project science Python: python resource_monitoring/paired_catalog.py run.
+Use run for the historical two-method catalog or run-with-cs for all three P methods.
 Restarting resumes completed arrays. Each event has a low-priority resource reservation.
 Only finished event directories enter the public archive.
 """
@@ -31,8 +31,11 @@ from resource_monitoring.common import (
     write,
 )
 
-RUN = STATE / "paired-catalog"
-PUBLIC = REPO / "paired_results"
+# The historical paired catalog remains independently reproducible. The three-method
+# catalog has separate measurements, station lists, receipts and restart state.
+INCLUDE_CS = os.environ.get("RUPTURE_CATALOG_INCLUDE_CS") == "1"
+RUN = STATE / ("three-method-catalog" if INCLUDE_CS else "paired-catalog")
+PUBLIC = REPO / ("catalog_comparisons" if INCLUDE_CS else "paired_results")
 DATA = PROJECT / "data/backprojection"
 PAST = PROJECT / "results/backprojection"
 PYTHON = str(Path(sys.executable).absolute())
@@ -42,7 +45,7 @@ ENV = dict(
     OPENBLAS_NUM_THREADS="1",
     MKL_NUM_THREADS="1",
     OMP_NUM_THREADS="1",
-    RUPTURE_DOWNLOAD_RUN="paired-catalog",
+    RUPTURE_DOWNLOAD_RUN=RUN.name,
 )
 AFTERSHOCK_SEQUENCES = 3
 NO_ARRAY = (
@@ -90,7 +93,11 @@ def inventory(row):
     matched = RUN / "align" / name
     archive = old / "render-state.json"
     regional = [p for p in old.glob("stations_*.txt") if "GLOBAL" not in p.name]
-    refresh = not archive.is_file() or len(regional) >= 8
+    if INCLUDE_CS and not archive.is_file() and not any((DATA / name / "waveforms").glob("*.mseed")):
+        prior = REPO / "paired_results" / name[:4] / name / "fast/outcome.tsv"
+        if prior.is_file() and settings(prior)["arrays"] == "0":
+            return {}, settings(prior)["assessment"]
+    refresh = INCLUDE_CS or not archive.is_file() or len(regional) >= 8
     if refresh and not (matched / "alignment.json").is_file():
         cmd = [
             PYTHON,
@@ -117,7 +124,7 @@ def inventory(row):
             "-outdir",
             str(matched.parent),
         ]
-        if archive.is_file():
+        if archive.is_file() or INCLUDE_CS:
             cmd += ["-prepared"]
         # Distinct online events share the FDSN queue, control minute and data-center embargoes.
         logfile = RUN / "logs" / (name + "-selection.log")
@@ -131,7 +138,10 @@ def inventory(row):
             if not archive.is_file():
                 return {}, reason.rstrip(".")
     choices = {}
-    paths = [archive, matched / "alignment.json"]
+    paths = [archive]
+    if INCLUDE_CS:
+        paths.append(STATE / "paired-catalog/align" / name / "alignment.json")
+    paths.append(matched / "alignment.json")
     alaska = STATE / "tohoku-alaska/standard" / name / "render-state.json"
     if alaska.is_file():
         paths.append(alaska)
@@ -160,7 +170,7 @@ def verify_array(folder, prefix, preset):
         return False
     if preset == "fast" and info["sebp_input"] != "none":
         raise ValueError("Aftershock correction in a fast result")
-    for suffix in (
+    expected = (
         "stations_and_P.pdf",
         "source_maps.pdf",
         "BP_fig2_summary.pdf",
@@ -173,7 +183,12 @@ def verify_array(folder, prefix, preset):
         "stations.tsv",
         "lobes.tsv",
         "peaks.tsv",
-    ):
+    )
+    if INCLUDE_CS:
+        if "CS" not in info.get("methods", "").split(", "):
+            return False
+        expected += ("CS_fig2_summary.pdf", "CS_fig4_resolution.pdf", "CS.mp4", "CS_solver.tsv")
+    for suffix in expected:
         path = folder / (prefix + "_" + suffix)
         if not path.is_file() or path.stat().st_size == 0:
             return False
@@ -262,6 +277,8 @@ def render_event(row, preset, rebuild=False):
                 "--step",
                 "1",
             ]
+            if INCLUDE_CS:
+                cmd.append("--include-cs")
             if preset == "full":
                 cmd += ["--auto-sebp-dir", str(calibration_dir)]
             cache = STATE / "matched-methods/observations"
@@ -286,12 +303,15 @@ def render_event(row, preset, rebuild=False):
                 note = "Aftershock-calibrated"
             note += ". " + info["calibration_assessment"]
         base = f"{array}/{prefix}"
+        summary_cs = f" · [CS]({base}_CS_fig2_summary.pdf)" if INCLUDE_CS else ""
+        resolution_cs = f" · [CS]({base}_CS_fig4_resolution.pdf)" if INCLUDE_CS else ""
+        movie_cs = f" · [CS]({base}_CS.mp4)" if INCLUDE_CS else ""
         labels.append(
             f"| {label} | {info.get('accepted_stations', a['n_used'])} | {a['fmin']:g}–{a['fmax']:g} | {note} | "
             f"[P records]({base}_stations_and_P.pdf) · [roster]({base}_stations.tsv) | "
-            f"[BP]({base}_BP_fig2_summary.pdf) · [MUSIC]({base}_MUSIC_fig2_summary.pdf) | "
-            f"[BP]({base}_BP_fig4_resolution.pdf) · [MUSIC]({base}_MUSIC_fig4_resolution.pdf) | "
-            f"[BP]({base}_BP.mp4) · [MUSIC]({base}_MUSIC.mp4) · [paired]({base}_comparison.mp4) |"
+            f"[BP]({base}_BP_fig2_summary.pdf) · [MUSIC]({base}_MUSIC_fig2_summary.pdf){summary_cs} | "
+            f"[BP]({base}_BP_fig4_resolution.pdf) · [MUSIC]({base}_MUSIC_fig4_resolution.pdf){resolution_cs} | "
+            f"[BP]({base}_BP.mp4) · [MUSIC]({base}_MUSIC.mp4){movie_cs} · [side by side]({base}_comparison.mp4) |"
         )
     if choices and not usable_arrays:
         reason = "Fewer than four stations in any array passed the signed first-P correlation."
@@ -302,10 +322,11 @@ def render_event(row, preset, rebuild=False):
         row["utc"],
         next(iter(choices.values()))[2]["place"] if choices else row["title"].split(" - ")[-1],
     )
+    names = "BP (N = 2), MUSIC and compressive sensing" if INCLUDE_CS else "Second-root BP and MUSIC"
     lines = [
         f"# {title} · M{float(row['mag']):.1f} · {preset}",
         "",
-        f"{row['utc'][:10]}. Signed second-root BP (N = 2) and MUSIC use identical aligned P seismograms.",
+        f"{row['utc'][:10]}. {names} use identical aligned P seismograms.",
         "",
         "[Methods and citations](../../../../guides/README.md) · "
         f"[Original BP station selection and network credits](../../../../catalog_results/{name[:4]}/{name}/README.md)",
@@ -314,11 +335,11 @@ def render_event(row, preset, rebuild=False):
     if choices:
         ev = next(iter(choices.values()))[2].copy()
         ev["id"] = name
-        event_figures(scratch, ev, [(a, scratch / a) for a in choices], METHODS)
+        event_figures(scratch, ev, [(a, scratch / a) for a in choices], METHODS + (("CS",) if INCLUDE_CS else ()))
         lines += [
             f"![Station arrays for {title}]({name}_station_arrays.png)",
             "",
-            f"Rupture migration by array · [BP]({name}_BP_fig5_arrays.pdf) · [MUSIC]({name}_MUSIC_fig5_arrays.pdf)",
+            f"Rupture migration by array · [BP]({name}_BP_fig5_arrays.pdf) · [MUSIC]({name}_MUSIC_fig5_arrays.pdf)" + (f" · [CS]({name}_CS_fig5_arrays.pdf)" if INCLUDE_CS else ""),
             "",
             "| Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |",
             "|---|---:|---|---|---|---|---|---|",
@@ -330,7 +351,7 @@ def render_event(row, preset, rebuild=False):
                 "[Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)",
             ]
     else:
-        lines += [reason + "."]
+        lines += [reason.rstrip(".") + "."]
         # The historical archive has no scientific event page for some empty acquisitions.
         if not (REPO / "catalog_results" / name[:4] / name / "README.md").is_file():
             lines[4] = "[Methods and citations](../../../../guides/README.md)"
@@ -386,11 +407,11 @@ def guard(row, preset):
 
 def index(catalog):
     lines = [
-        "# Paired BP and MUSIC catalog",
+        "# Catalog comparisons of BP, MUSIC and compressive sensing" if INCLUDE_CS else "# Paired BP and MUSIC catalog",
         "",
         "Each event page compares coherent P radiation on the same stations and source grid. "
         "Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and "
-        "uses checked aftershock corrections where available. Each array links both movies, the "
+        "uses checked aftershock corrections where available. Each array links the individual movies, the "
         "synchronized comparison, P records, point-source response and rupture history.",
         "",
         "[Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)",
@@ -413,7 +434,7 @@ def index(catalog):
             page = path / "README.md"
             if page.is_file():
                 n = settings(path / "outcome.tsv")["arrays"]
-                links.append(f"[{n} arrays]({page.relative_to(PUBLIC)})")
+                links.append(f"[{n} {'array' if int(n) == 1 else 'arrays'}]({page.relative_to(PUBLIC)})")
                 pending.append(str(path.relative_to(REPO)))
             else:
                 links.append("Pending")
@@ -435,10 +456,10 @@ def publish(catalog):
     pending = [p for p in paths if p not in known]
     for i in range(0, len(pending), 5):
         batch = pending[i : i + 5]
-        git_release(batch, "Publish paired BP and MUSIC event figures and movies")
+        git_release(batch, "Publish catalog event figures, movies and station measurements")
         known.update(batch)
         store(published, sorted(known))
-    git_release(["paired_results/README.md"], "Update paired catalog index")
+    git_release([str((PUBLIC / "README.md").relative_to(REPO))], "Update rupture imaging catalog index")
 
 
 def run():
@@ -510,13 +531,17 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="action", required=True)
     sub.add_parser("run")
+    sub.add_parser("run-with-cs", help="include CS; keep the original paired archive and use all supported station regions")
     event = sub.add_parser("event")
     event.add_argument("preset", choices=("fast", "full"))
     event.add_argument("name")
     event.add_argument("--rebuild", action="store_true")
     args = p.parse_args()
     nice_catalog_work()
-    if args.action == "run":
+    if args.action == "run-with-cs" and not INCLUDE_CS:
+        os.environ["RUPTURE_CATALOG_INCLUDE_CS"] = "1"
+        os.execv(PYTHON, [PYTHON, str(Path(__file__).resolve()), "run-with-cs"])
+    if args.action in ("run", "run-with-cs"):
         run()
     else:
         locks = RUN / "events"

@@ -78,9 +78,10 @@ catalog_site = REPO / "catalog_results"
 DOCS += tuple(str(p.relative_to(REPO)) for p in
               [catalog_site / "README.md", *sorted(catalog_site.glob("[0-9][0-9][0-9][0-9]/*/README.md"))]
               if p.is_file() and p.resolve() == p)
-paired_site = REPO / "paired_results"
-DOCS += tuple(str(p.relative_to(REPO)) for p in [paired_site/"README.md",
-              *sorted(paired_site.glob("[0-9][0-9][0-9][0-9]/*/*/README.md"))] if p.is_file() and p.resolve()==p)
+for event_catalog in ("paired_results", "catalog_comparisons"):
+    directory = REPO / event_catalog
+    pages = [directory / "README.md", *sorted(directory.glob("[0-9][0-9][0-9][0-9]/*/*/README.md"))]
+    DOCS += tuple(str(p.relative_to(REPO)) for p in pages if p.is_file() and p.resolve() == p)
 WEB = "https://github.com/alexhutko/agentic_coding_rupture_imaging/blob/main/"
 STYLE = """
 @page {size:Letter;margin:.7in; @bottom-right {content:counter(page);font:9pt sans-serif;color:#566}}

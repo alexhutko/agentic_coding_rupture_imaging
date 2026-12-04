@@ -106,3 +106,42 @@ def sparse_sources(steering_h, data, first_correlation, fraction=0.6, tolerance=
     raise ArithmeticError(
         f"Whole-grid relative optimality gap {gap:g} exceeds {tolerance:g}"
     )
+
+
+def source_power(traces, t0, dt, shifts, weight, delay, mean, valid, times, band,
+                 window, step, fraction=0.6):
+    """Invert fixed P windows on the same stations and travel times as BP and MUSIC.
+
+    At each frequency solve Yin et al.'s complex L1 residual plus sparse-source
+    penalty. A station's weight multiplies its residual. Weights sum to the
+    station count so changing their overall scale leaves the penalty unchanged.
+    Summed squared coefficients are reported at origin time u minus mean dT.
+    """
+    from run_CS import spectra
+    from cs_figures import source_clock
+
+    samples = t0 + dt * np.arange(traces.shape[1])
+    aligned = np.stack([np.interp(samples + shift, samples, tr) for shift, tr in zip(shifts, traces, strict=True)])
+    first = np.floor((times[0] + mean[valid].min()) / step) * step
+    last = np.ceil((times[-1] + mean[valid].max()) / step) * step + step
+    clock = np.arange(first, last + step / 2, step)
+    selected = np.flatnonzero(valid)
+    w = np.asarray(weight, float) / np.mean(weight)
+    p = dict(trace=aligned, dt=dt, t0=t0, width=window, clock=clock,
+             band=band, valid=valid, times=times, mean=mean)
+    frequencies, phases, scale, _ = spectra(p)
+    if not len(frequencies):
+        raise ValueError("No CS frequencies inside the requested passband and window")
+    power = np.zeros((len(clock), len(delay)), dtype="f4")
+    max_gap = 0.
+    for k, freq in enumerate(frequencies):
+        operator = np.ascontiguousarray(np.exp((2j*np.pi*freq)*delay[selected]) * w, dtype="c8")
+        # At the zero-source solution the L1 subgradient is the observed unit phase.
+        phase = np.ascontiguousarray(phases[k])
+        corr = operator @ phase
+        for j in range(len(clock)):
+            idx, x, gap = sparse_sources(operator, w * phase[:, j], corr[:, j], fraction)
+            power[j, selected[idx]] += np.abs(x * scale[k, j])**2
+            max_gap = max(max_gap, gap)
+    field, _ = source_clock(power, p)
+    return field, frequencies, max_gap

@@ -1,5 +1,7 @@
 # Data selection and BP parameter tuning
 
+[Five regional aperture tests, with BP, MUSIC and CS movies](regional-arrays/README.md) · [Multi-CMT source counts and record length](multi-cmt/source-tests/README.md)
+
 [Four methods on six reference earthquakes](../paper/comparisons/README.md#four-methods-on-six-earthquakes) · [Multiple centroids, literature sources and independent predictions](multi-cmt/README.md)
 
 ## Data selection

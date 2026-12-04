@@ -1,5 +1,15 @@
 # Image a rupture with compressive sensing
 
+Use CS to test whether a few compact sources explain the station spectra. The 148-station Tohoku example takes about 46–60 s, including its comparisons with BP and MUSIC.
+
+**Method and code.** Yao, Gerstoft, Shearer and Mecklenbräuker introduced compressive seismic imaging for Tohoku. Yin, Denolle and Yao developed the Illapel method. Jiuxun Yin released the MATLAB CSBP code and Tohoku records. This Python implementation uses their spectral observation and sparse-source objective, with a Clarabel complex L1 solve and a check against the complete grid. [Yao et al. (2011)](https://doi.org/10.1029/2011GL049223) · [Yin et al. (2018)](https://doi.org/10.1002/2017JB014265) · [Author’s MATLAB code and data](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
+
+| Measurement | Fast | Full | Data after origin |
+|---|---:|---:|---|
+| CS + BP + MUSIC, Tohoku | 46 s | 60 s | archived P records, +about 17 min for live equivalents |
+
+The two-CPU Tohoku times start with the released seismograms on disk and include the three-method figures and movie. A historical download adds about 5 min in a broad federated search. Full may also search for calibration events. [Measured times and recording windows](../validation/timing/method_wall_time.tsv) · [Choose a method](README.md)
+
 Compressive sensing (CS) estimates where a small number of P-wave sources can explain the phases recorded across a teleseismic array. Run it alongside second-root BP and MUSIC to compare rupture direction, extent and apparent speed on the same seismograms. Each comparison writes three maps, a migration history, an animation and plain-text tables. [Six earthquakes with worked results](../validation/compressive-sensing/README.md) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
 ## Start with Tohoku
@@ -12,6 +22,12 @@ run_rupture_imaging --method CS --example --work work --preset full
 ```
 
 The Tohoku example uses 148 North American stations. Fast took **46 s** on two cores and an 8 km grid. Full took **60 s** on a 4 km grid. Both include first-P selection, three-method figures and a movie from −10 to 174 s, with one source map per second. The authors’ seismograms were on disk before timing. Open the station figure first, then compare the migration in the three maps. [Tohoku results](../validation/compressive-sensing/events/Tohoku/README.md)
+
+![Illapel source maps and along-strike migration at 0.08–0.5 Hz](../validation/compressive-sensing/events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.png)
+
+**2015 M8.3 Illapel, North America.** The same accepted P records are imaged with each estimator. Compare the direction and span of the rupture and the time spent at each part of the track. Map strengths are normalized within each method. [One-second movie](../validation/compressive-sensing/events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Observed and published results](../validation/compressive-sensing/events/Illapel/README.md)
+
+For another earthquake or a geographic array outside the reference suite, use the ordinary earthquake name or origin. Each viable array receives a CS image and matching BP and MUSIC figures. For example, `run_rupture_imaging --method CS --event Mandalay --array WA --p-band 0.25 1 --preset full` selects West Asia. [Five regional array tests](../validation/regional-arrays/README.md)
 
 ## Change band, array or duration
 

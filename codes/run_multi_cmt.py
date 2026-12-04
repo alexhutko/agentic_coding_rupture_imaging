@@ -28,11 +28,11 @@ REFERENCES = {
     "official20041226005853450_30": ("Sumatra", (200, 500), "orbits", 620, 1400, 25, 5),
     "official20120411083836720_20": ("Wharton", (150, 500), "W", 180, 440, 30, 3),
     "us1000778i": ("Kaikoura", (100, 450), "surface", 145, 320, 20, 4),
-    "us20002926": ("Gorkha", (100, 450), "W", 115, 240, 15, 2),
-    "usp000g650": ("Wenchuan", (100, 450), "W", 155, 360, 20, 2),
-    "us20003k7a": ("Illapel", (120, 500), "W", 165, 350, 25, 2),
-    "official20110311054624120_30": ("Tohoku", (150, 500), "W", 265, 620, 25, 2),
-    "official20100227063411530_30": ("Maule", (150, 500), "W", 245, 650, 30, 2),
+    "us20002926": ("Gorkha", (100, 450), "W", 115, 240, 15, 5),
+    "usp000g650": ("Wenchuan", (100, 450), "W", 155, 360, 20, 5),
+    "us20003k7a": ("Illapel", (120, 500), "W", 165, 350, 25, 5),
+    "official20110311054624120_30": ("Tohoku", (150, 500), "W", 265, 620, 25, 5),
+    "official20100227063411530_30": ("Maule", (150, 500), "W", 245, 650, 30, 5),
 }
 
 
@@ -68,7 +68,7 @@ def settings(event):
         round(duration),
         round(3 * duration),
         depth,
-        2,
+        5,
     )
 
 
@@ -222,11 +222,19 @@ def run(
     max_sources=None,
     movie=True,
     reference_file=None,
+    window=None,
 ):
     tic = time.monotonic()
     tag, periods, mode, duration, radius, depth, default_n = settings(event)
+    if window == "first-hour":
+        mode = "W"
+        with np.load(record_file) as records:
+            if "raw_record_end_s" not in records or records["raw_record_end_s"] > 3600:
+                raise ValueError("First-hour inversion requires raw counts cut at +3600 s before response removal")
     full = preset == "full"
-    max_sources = max_sources or (default_n if full else 2)
+    max_sources = (default_n if full else 2) if max_sources is None else max_sources
+    if max_sources < 1:
+        raise ValueError("The largest number of centroids to test must be at least one")
     data = read_records(record_file, event, periods, mode)
     green = Greens(greens, periods, mode == "orbits")
     out.mkdir(parents=True, exist_ok=True)
@@ -517,6 +525,8 @@ def run(
         period_long_s=periods[1],
         window=mode,
         preferred=chosen,
+        max_sources_tested=max_sources,
+        record_window=window or "event",
         preset=preset,
         search_halfwidth_km=radius,
         search_duration_s=duration,
@@ -547,21 +557,25 @@ def execute(
     greens=None,
     record_file=None,
     qssp=None,
+    window=None,
 ):
     from federated import exclusive
 
     tag, _, mode, _, _, depth, _ = settings(event)
+    if window == "first-hour":
+        mode = "W"
+    cutoff = 3600 if window == "first-hour" else None
     work = Path(work)
     root = work / "long_period" / event["event_name"]
     if record_file is not None and not record_file.is_file():
         raise FileNotFoundError(f"Displacement file does not exist: {record_file}")
-    record_file = record_file or root / "observed.npz"
+    record_file = record_file or root / ("observed_first_hour.npz" if cutoff else "observed.npz")
     if not record_file.is_file():
         with exclusive(root / "records.lock"):
             if not record_file.is_file():
                 if not offline:
-                    download(event, root / "FDSN", mode == "orbits")
-                prepare(event, [root / "FDSN"], record_file, mode == "orbits")
+                    download(event, root / "FDSN", mode == "orbits", record_end_s=cutoff)
+                prepare(event, [root / "FDSN"], record_file, mode == "orbits", cutoff)
     greens = greens or work / "PREM"
     from run_rupture_imaging import distributed_file
 
@@ -598,7 +612,7 @@ def execute(
                 )
             exe = compile_qssp(source_checkout(source), greens / "qssp")
             build(exe, greens, z, mode == "orbits")
-    return run(event, record_file, greens, out, preset, max_sources, movie, ref)
+    return run(event, record_file, greens, out, preset, max_sources, movie, ref, window)
 
 
 if __name__ == "__main__":
@@ -609,7 +623,8 @@ if __name__ == "__main__":
     p.add_argument("--greens", type=Path)
     p.add_argument("--record-file", type=Path)
     p.add_argument("--preset", choices=("fast", "full"), default="full")
-    p.add_argument("--max-sources", type=int)
+    p.add_argument("--max-sources", type=int, metavar="N")
+    p.add_argument("--cmt-window", choices=("event", "first-hour"))
     p.add_argument("--offline", action="store_true")
     p.add_argument("--no-movie", action="store_true")
     a = p.parse_args()
@@ -623,4 +638,5 @@ if __name__ == "__main__":
         a.offline,
         a.greens,
         a.record_file,
+        window=a.cmt_window,
     )

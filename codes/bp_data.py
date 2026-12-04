@@ -276,6 +276,38 @@ def alaska_array(sta, available, min_n, high_corner):
     return [dict(name="Alaska", az_center=float(center), idx=idx)]
 
 
+# Candidate footprints (south, north, west, east). Select by coordinates, across all
+# networks. Taiwan is included as its own aperture and in the wider East Asian search.
+REGIONAL_FOOTPRINTS = {
+    "JK": ((33, 43, 124, 131), (30, 46.5, 129, 147), (24, 30, 122.5, 131)),
+    "TW": ((21.4, 25.7, 119.2, 122.4),),
+    "CAR": ((8, 27, -89, -58),),
+    "SEA": ((-11, 24, 92, 128),),
+    "WA": ((20, 46, 26, 70),),
+}
+
+
+def geographic_arrays(sta, available, names, halfwidth, min_n):
+    """Try the regional apertures even when a denser continent shares their azimuth.
+
+    A broad footprint can supply more than one non-overlapping azimuth window.
+    Retain only direct P records. Waveform selection and the array-response test
+    follow separately for each proposed array.
+    """
+    result = []
+    for name in names:
+        inside = np.zeros(len(available), dtype=bool)
+        for south, north, west, east in REGIONAL_FOOTPRINTS[name]:
+            inside |= ((sta["lat"] >= south) & (sta["lat"] <= north)
+                       & (sta["lon"] >= west) & (sta["lon"] <= east))
+        valid = available & inside & (sta["dist"] >= 30) & (sta["dist"] <= 90)
+        for group in choose_arrays(sta, valid, halfwidth, 72, min_n):
+            idx = group["idx"]
+            bearing = np.degrees(np.angle(np.mean(np.exp(1j * np.radians(sta["az"][idx]))))) % 360
+            result.append(dict(name=f"{name}_az{round(bearing) % 360:03d}", az_center=bearing, idx=idx))
+    return result
+
+
 def fixed_arrays(sta, available, ev, names, az_halfwidth, min_n):
     """
     Arrays as in the EarthScope archive: stations within az_halfwidth of

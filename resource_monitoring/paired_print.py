@@ -172,7 +172,7 @@ def batch(folders):
                 )
             print_docs([str(landing)])
         changes.extend((str(landing), str(pdf)))
-    git_release(changes, "Publish paired event print pages and verified movie headings")
+    git_release(changes, "Publish catalog event print pages and verified movie headings")
 
 
 def monitor():

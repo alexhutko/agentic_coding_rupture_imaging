@@ -15,6 +15,18 @@ import bp_plots
 
 
 class ArrayTests(unittest.TestCase):
+    def test_japan_and_korea_share_an_aperture_only_for_available_direct_p(self):
+        sta = {
+            "lat": np.array([36., 38., 35., 36., 26., 10.]),
+            "lon": np.array([128., 141., 140., 128., 128., 140.]),
+            "az": np.array([358., 2., 359., 3., 1., 2.]),
+            "dist": np.array([50., 60., 29.9, 90.1, 65., 52.]),
+        }
+        returned = np.array([True, True, True, True, False, True])
+        array, = bp_data.geographic_arrays(sta, returned, ["JK"], 10, 2)
+        self.assertEqual(array["name"], "JK_az000")
+        self.assertEqual(array["idx"].tolist(), [0, 1])
+
     def test_alaska_uses_station_coordinates_across_networks(self):
         # All four have similar source azimuth. Only the two available
         # stations in Alaska and the Yukon belong to this comparison.

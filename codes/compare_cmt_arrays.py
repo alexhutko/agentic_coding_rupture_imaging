@@ -18,7 +18,7 @@ from matplotlib.colors import Normalize
 from matplotlib.cm import ScalarMappable
 import numpy as np
 
-from cmt_figures import COLORS, bounds, event_title, region, sensitive_positions
+from cmt_figures import COLORS, bounds, centroid_labels, event_title, region, sensitive_positions, mechanism_symbols, size_mechanisms
 from run_multi_cmt import catalog_event
 
 EVENTS = ("Tohoku", "Illapel", "Gorkha", "Wharton", "Wenchuan", "Maule")
@@ -41,15 +41,29 @@ def settings(file):
     return {list(r.values())[0]: list(r.values())[1] for r in rows(file)}
 
 
-def observations(root, tag, p_results=None, cmt_results=None):
+def passband(tag, array, method, policy):
+    """Preserve the common-band control and use published bands where independently tested."""
+    if policy == "method":
+        if method == "MUSIC" and (tag, array) == ("Wharton", "EU_az325"):
+            return "music-HF"
+        if method == "CS":
+            if (tag, array) == ("Tohoku", "NA_az040"):
+                return "published-HF"
+            if tag == "Illapel":
+                return "LF"
+    return "HF"
+
+
+def observations(root, tag, p_results=None, cmt_results=None, policy="method"):
     arrays = []
     for folder in sorted(
         (p_results or root / "validation/compressive-sensing/events" / tag).glob("*/HF")
     ):
-        par = settings(folder / "settings.tsv")
-        tracks = rows(folder / "track.tsv")
-        series = {}
+        par, series = {}, {}
         for key in METHODS:
+            selected = folder.parent / passband(tag, folder.parent.name, key, policy)
+            par[key] = settings(selected / "settings.tsv")
+            tracks = rows(selected / "track.tsv")
             subset = [r for r in tracks if r["method"] == key]
             series[key] = np.array(
                 [
@@ -86,6 +100,7 @@ def observations(root, tag, p_results=None, cmt_results=None):
                     "centroid_s",
                     "scalar_moment_Nm",
                     "half_duration_s",
+                    "Mrr_Nm", "Mtt_Nm", "Mpp_Nm", "Mrt_Nm", "Mrp_Nm", "Mtp_Nm",
                 )
             ]
             for r in sources
@@ -94,18 +109,38 @@ def observations(root, tag, p_results=None, cmt_results=None):
     return arrays, meta, source
 
 
-def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
-    arrays, par, src = observations(root, tag, p_results, cmt_results)
+def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy="method"):
+    arrays, par, src = observations(root, tag, p_results, cmt_results, policy)
     event = catalog_event(par["catalog_id"])
     lat = float(event["lat"])
     lon = float(event["lon"])
+    # Compare the two passband choices on the same map and color scale when both
+    # sets of tracks are available. A fresh common-band run only needs its own data.
+    scale_arrays = arrays.copy()
+    control = "common" if policy == "method" else "method"
+    p_root = p_results or root / "validation/compressive-sensing/events" / tag
+    choices = {(name, passband(tag, name, m, control)) for name, _, _ in arrays for m in METHODS}
+    if all((p_root / name / selected / "track.tsv").is_file() for name, selected in choices):
+        other, _, _ = observations(root, tag, p_results, cmt_results, control)
+        scale_arrays.extend(other)
     all_xy = [
         s[(s[:, 4] > 0) & np.isfinite(s[:, 1]), 1:3]
-        for _, _, d in arrays
+        for _, _, d in scale_arrays
         for s in d.values()
     ]
     ext = bounds(np.vstack([src[:, :2], *all_xy]))
     out.mkdir(parents=True, exist_ok=True)
+    from compare_imaging import write_table
+    measures = []
+    for name, parameters, _ in arrays:
+        accepted = {method: {r["station"] for r in rows(p_root / name / passband(tag, name, method, policy) / "stations.tsv")}
+                    for method in METHODS}
+        overlap = len(set.intersection(*accepted.values()))
+        for method in METHODS:
+            details = parameters[method]
+            measures.append((name,method,details["band_Hz"],details["window_s"],len(accepted[method]),overlap))
+    write_table(out / (tag + ("_common" if policy == "common" else "") + "_band_stations.tsv"),
+                ("array","method","band_Hz","window_s","stations","stations_shared_by_all_three"),measures)
     # All accepted positions are included. The movie and still use the same scales.
     start = min(
         -10, int(min(d[key][:, 0].min() for _, _, d in arrays for key in METHODS))
@@ -137,7 +172,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
                             src[:, 2].max(),
                             *[
                                 s[s[:, 4] > 0, 0].max()
-                                for _, _, d in arrays
+                                for _, _, d in scale_arrays
                                 for s in d.values()
                                 if np.any(s[:, 4] > 0)
                             ],
@@ -165,7 +200,6 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
     artists = []
     static = []
     for i, (array, a, d) in enumerate(arrays):
-        band = "–".join(f"{float(v):g}" for v in a["band_Hz"].split())
         az = int(array.split("az")[-1])
         for j, key in enumerate(METHODS):
             ax = axes[i, j]
@@ -179,11 +213,11 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
                 ax.set_ylabel("")
             if i == 0:
                 ax.set_xlabel("")
-            if j == 0:
-                ax.text(
+            band = "–".join(f"{float(v):g}" for v in a[key]["band_Hz"].split())
+            ax.text(
                     0.02,
                     0.02,
-                    f"{band} Hz  ·  N = {a['n_stations']}",
+                    f"{band} Hz  ·  N = {a[key]['n_stations']}",
                     fontsize=7,
                     transform=ax.transAxes,
                     bbox=dict(fc="white", ec="none", alpha=0.9, pad=1),
@@ -225,24 +259,10 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
         par["period_short_s"],
     )
     color = cmap(norm(src[:, 2]))
-    cmt = a.scatter(
-        src[:, 0],
-        src[:, 1],
-        s=140 * src[:, 3] / src[:, 3].max(),
-        facecolors=["none" if flag else c for flag, c in zip(flagged, color)],
-        edgecolors=[c if flag else INK for flag, c in zip(flagged, color)],
-        lw=1.2,
-        zorder=7,
-    )
-    for j, source in enumerate(src):
-        a.annotate(
-            f"{source[2]:.0f} s" + (" †" if flagged[j] else ""),
-            source[:2],
-            xytext=(4, 6 if j % 2 == 0 else -10),
-            textcoords="offset points",
-            fontsize=6.5,
-            bbox=dict(fc="white", ec="none", pad=0.4, alpha=0.82),
-        )
+    mechanisms = mechanism_symbols(a, src[:, 5:], src[:, :2], color)
+    width = .22 * (ext[1] - ext[0])
+    size_mechanisms(mechanisms, src[:, 3] / src[:, 3].max(), width)
+    labels = centroid_labels(a, src[:, :2], src[:, 2], flagged, src[:, 3] / src[:, 3].max(), width, 6.5)
     a.text(
         0.02,
         0.02,
@@ -277,11 +297,11 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
         0.5,
         0.025,
         "P-wave panels show centers of compact sources. Arrows point toward each array. The star marks the catalog hypocenter.\n"
-        "CMT circle area gives subevent moment in the still and moment rate in the movie. Open circles (†) mark station-sensitive locations.",
+        "Beachball area gives subevent moment on the integrated maps and moment rate in each time slice. † Location sensitive to station selection.",
         ha="center",
         fontsize=8,
     )
-    stem = tag + "_four_methods"
+    stem = tag + "_four_methods" + ("_common_band" if policy == "common" else "")
     fig.savefig(out / (stem + ".pdf"))
     fig.savefig(out / (stem + ".png"), dpi=190)
     if movie:
@@ -306,7 +326,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
             },
         )
         with writer.saving(fig, out / (stem + ".mp4"), dpi=dpi):
-            for item in [*static, *[a[0] for a in artists], phase, cmt, cur]:
+            for item in [*static, *[a[0] for a in artists], phase, *[artist for artist, _ in mechanisms], *labels, cur]:
                 item.set_animated(True)
             fig.canvas.draw()
             bg = fig.canvas.copy_from_bbox(fig.bbox)
@@ -339,15 +359,11 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
                         dot.set_edgecolor(cmap(norm(times[k])) if good else ".45")
                         dot.set_linewidth(2.0 if good else 0.6)
                         dot.draw(renderer)
-                cmt.set_sizes(
-                    140
-                    * (
-                        src[:, 3] / src[:, 3].max()
-                        if k is None
-                        else rates[:, k] / rates.max()
-                    )
-                )
-                cmt.draw(renderer)
+                size_mechanisms(mechanisms, src[:, 3] / src[:, 3].max() if k is None else rates[:, k] / rates.max(), width)
+                for label, (artist, _) in zip(labels, mechanisms, strict=True):
+                    if artist.get_visible():
+                        artist.draw(renderer)
+                        label.draw(renderer)
                 cur.set_visible(k is not None)
                 if k is not None:
                     cur.set_xdata([times[k], times[k]])
@@ -365,8 +381,9 @@ if __name__ == "__main__":
     p.add_argument("event", choices=EVENTS)
     p.add_argument("--root", type=Path, default=Path("."))
     p.add_argument("--no-movie", action="store_true")
+    p.add_argument("--band-policy", choices=("method", "common"), default="method")
     a = p.parse_args()
-    figure(a.root, a.event, a.root / "paper/comparisons" / a.event, not a.no_movie)
+    figure(a.root, a.event, a.root / "paper/comparisons" / a.event, not a.no_movie, policy=a.band_policy)
 
 
 def suite_command(args, parser):
@@ -425,12 +442,13 @@ def suite_command(args, parser):
         parser.error("Choose a positive CPU count")
     work = args.work.resolve()
     out = (args.out or work / "results" / "four-methods" / tag / args.preset).resolve()
+    policy = args.band_policy or "method"
     if args.from_results:
-        if any((args.max_sources, args.cmt_greens, args.cmt_records)):
+        if any((args.max_sources, args.cmt_greens, args.cmt_records, args.cmt_window)):
             parser.error(
                 "--from-results draws the measured source positions in the saved tables"
             )
-        figure(args.from_results.resolve(), tag, out, args.movie)
+        figure(args.from_results.resolve(), tag, out, args.movie, policy=policy)
         print(out)
         return 0
     event = catalog_event(CASES[tag][0])
@@ -442,7 +460,15 @@ def suite_command(args, parser):
     pa.event = tag
     pa.out = p_out
     p_comparison(pa, parser)
-    observations = args.cmt_records or cmt_record(work, tag, args.offline)
+    # Each new band repeats first-P selection on the original records.
+    for array in CASES[tag][3]:
+        for selected in sorted({passband(tag, array, key, policy) for key in METHODS} - {"HF"}):
+            pa.cs_band = selected
+            pa.array = array.split("_")[0]
+            p_comparison(pa, parser)
+    observations = args.cmt_records
+    if not observations and args.cmt_window != "first-hour":
+        observations = cmt_record(work, tag, args.offline)
     execute(
         event,
         work,
@@ -453,7 +479,8 @@ def suite_command(args, parser):
         args.offline,
         args.cmt_greens,
         observations,
+        window=args.cmt_window,
     )
-    figure(work, tag, out, args.movie, p_out, cmt)
+    figure(work, tag, out, args.movie, p_out, cmt, policy)
     print(out)
     return 0

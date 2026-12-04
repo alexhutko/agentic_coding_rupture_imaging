@@ -6,7 +6,9 @@ North America gives about 1.9 km/s toward the northwest over its resolved region
 
 ![Four methods on both P arrays and the global long-period records at Illapel](Illapel_four_methods.png)
 
-**Relative radiation and absolute moment release.** Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Illapel_four_methods.pdf) · [One-second movie](Illapel_four_methods.mp4) · [Time slices](Illapel_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Illapel/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Illapel/README.md)
+**Relative radiation and absolute moment release.** Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Illapel_four_methods.pdf) · [One-second movie](Illapel_four_methods.mp4) · [Time slices](Illapel_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Illapel/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Illapel/README.md)
+
+CS uses the 0.08–0.5 Hz, 14 s window of Yin, Denolle and Yao. BP and MUSIC use 0.3–1 Hz. Their North American study band is also applied to the Antarctic array here. Each panel gives the actual band and accepted station count. [Study parameters](https://doi.org/10.1002/2017JB014265) · [Same band, identical stations](Illapel_four_methods_common_band.png) · [Common-band movie](Illapel_four_methods_common_band.mp4)
 
 ## Second-root BP and MUSIC
 

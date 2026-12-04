@@ -9,6 +9,8 @@ period_short_s	100
 period_long_s	450
 window	W
 preferred	free_1
+max_sources_tested	5
+record_window	event
 preset	full
 search_halfwidth_km	240
 search_duration_s	115
@@ -16,5 +18,5 @@ fit_stations	19
 selection_stations	7
 test_stations	7
 stations	33
-inversion_seconds	4.8
-inversion_plots_movie_seconds	8.5
+inversion_seconds	14.1
+inversion_plots_movie_seconds	20.4

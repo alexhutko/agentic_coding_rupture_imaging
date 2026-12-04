@@ -6,7 +6,9 @@ Europe follows east-southeastward radiation. In Alaska the apparent extent is co
 
 ![Four methods on both P arrays and the global long-period records at Gorkha](Gorkha_four_methods.png)
 
-**Relative radiation and absolute moment release.** European P waves follow east-southeastward rupture. The global displacement supports one dominant centroid southeast of the hypocenter at 25 s. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Gorkha_four_methods.pdf) · [One-second movie](Gorkha_four_methods.mp4) · [Time slices](Gorkha_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Gorkha/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Gorkha/README.md)
+**Relative radiation and absolute moment release.** European P waves follow east-southeastward rupture. The global displacement supports one dominant centroid southeast of the hypocenter at 25 s. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Gorkha_four_methods.pdf) · [One-second movie](Gorkha_four_methods.mp4) · [Time slices](Gorkha_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Gorkha/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Gorkha/README.md)
+
+The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Gorkha_band_stations.tsv)
 
 ## Second-root BP and MUSIC
 

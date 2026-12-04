@@ -1,5 +1,15 @@
 # Teleseismic P-wave backprojection
 
+Second-root BP tracks coherent P radiation and tests whether the array can resolve the inferred path. Allow about 15–20 s for the cached 46-station Vanuatu example.
+
+**Method and code.** The Python processing follows the investigator-supplied Backprojection code and the IRIS DMC Data Products Team’s EarthScope algorithm. Numba compiles the delay-and-stack loops. Credit Ishii and colleagues for teleseismic rupture tracking and Koper and colleagues for the multi-array application. [Ishii et al. (2005)](https://doi.org/10.1038/nature03675) · [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576) · [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [Pinned EarthScope code](https://github.com/iris-edu/backprojection/tree/f435643bb1be3387d273dae7b6e7ba22bca16eb2)
+
+| Measurement | Fast | Full | Data after origin |
+|---|---:|---:|---|
+| BP, Vanuatu | 15 s | 20 s | through about +15 min |
+
+The two-CPU Vanuatu times include reading cached waveforms, alignment, imaging, figures and movie with ordinary P travel times. A historical download adds about 5 min in a broad federated search. Full may also search for calibration events. [Measured times and recording windows](../validation/timing/method_wall_time.tsv) · [Choose a method](README.md)
+
 To judge how trace normalization, station weights and aftershock calibration affect the rupture path, compare the Gorkha maps and synchronized movies on identical stations. [Trace policy](../validation/station-treatments/README.md#bp-trace-policy) · [Station weights](../validation/station-treatments/README.md#station-weights) · [Aftershock correction](../validation/station-treatments/README.md#aftershock-slowness-correction)
 
 For a first run, use the [fast and full examples](README.md). New BP images use signed second-root stacking (N = 2). The historical catalog and parameter experiments document the settings in use when they were produced.
@@ -18,6 +28,8 @@ The initial travel times follow iasp91. Cross-correlating the beginnings of the 
 After the SNR and onset checks, correlate each aligned first P with the stack of the other stations in the imaging band. Retain correlations of at least 0.55 on regional arrays and 0.45 on the low-frequency global array. In each group of close neighbors, keep the highest correlation first, using SNR to break ties. The catalog default is 10 km minimum station separation. Set `-minspacing KM` to choose it explicitly or `-minspacing 0` for the unthinned quality-passed array. When the automatic default alone would reduce an otherwise usable array below ten stations, the catalog retains the quality-passed set. The array summary records the spacing actually used. At 10 km all six test peaks remained within 3 km and one second of their unthinned positions. Comparing each station set with the next denser set, Mandalay’s weaker source moved 4.07 km from 10 to 5 km. All six sources satisfied the 3 km criterion at every successive step from 5 km through the unthinned control. [Station selections, source maps and timing estimates](../validation/station-spacing/README.md)
 
 Figure 1 shows only accepted stations. Its color scale extends from the lowest mapped 0.02–1 Hz first-P correlation to 1. Each trace is correlated with the stack of the other accepted stations. An accepted station with a negative or undefined broadband coefficient is omitted from the map and identified in the figure count. The station tables retain the signed values. The waveform panels and beam retain the complete accepted set. [Catalog first-P sections and window comparisons](../validation/mccc-review/README.md) · [Mandalay station selection](../validation/mandalay-selection/README.md)
+
+Automatic selection also tests Japan–Korea, Taiwan, the Caribbean, Southeast Asia and West Asia in separate azimuth windows. Mandalay’s West Asian array resolved migration. The other four regional examples retained coherent P waves but yielded weaker constraints on extent. [Actual station maps, seismograms and measured widths](../validation/regional-arrays/README.md)
 
 The Tohoku Alaska comparison selects stations by their geographic distance from central Alaska. A single source-azimuth window from Japan can also contain much of the western United States. Use `-arrays Alaska -nolf` for the independent 1,500 km aperture and repeat the band of interest on the same prepared event. At Tohoku the 0.4–1.5 Hz point-source response is narrower than at 0.25–1 Hz, while some observed maxima have several lobes at the higher frequency. [Stations, seismograms, source times and three movies](../validation/tohoku-alaska/README.md)
 

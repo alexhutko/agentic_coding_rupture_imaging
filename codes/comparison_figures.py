@@ -15,8 +15,8 @@ from matplotlib.ticker import MaxNLocator
 from plot_paired_imaging import footer, save
 from scipy.signal import find_peaks
 
-LABELS = {"second_root_BP": "Second-root BP (N = 2)", "MUSIC": "MUSIC"}
-SHORT = {"second_root_BP": "BP", "MUSIC": "MUSIC"}
+LABELS = {"CS": "Compressive sensing", "second_root_BP": "Second-root BP (N = 2)", "MUSIC": "MUSIC"}
+SHORT = {"CS": "CS", "second_root_BP": "BP", "MUSIC": "MUSIC"}
 
 
 def panel(ax, grid, ev, field, valid, az, scale=False):
@@ -105,7 +105,7 @@ def report(
             xlim=(times[0], max(1, times[-1])),
             ylim=(0, 1.05),
             xlabel="Time after origin (s)",
-            ylabel="Relative peak height" if "MUSIC" in label else "Relative peak beam power",
+            ylabel=("Relative sparse-source power" if label == "Compressive sensing" else "Relative peak height" if "MUSIC" in label else "Relative peak beam power"),
         )
         curve.set_title("Peak through time", fontsize=10)
         for artist, left, text in (
@@ -135,7 +135,7 @@ def report(
             fig.suptitle(title + "\n" + label, fontsize=12, y=0.97)
             maps = [kernels[i], *[relative(fields[i][j]) for j in chosen]]
             titles = [
-                "Point-source response",
+                "BP point-source response",
                 *[f"{times[j]:g} s  ·  {relative(peaks[i])[j]:.0%} of peak" for j in chosen],
             ]
             for k, (a, v, t) in enumerate(zip(axs.flat, maps, titles, strict=True)):
@@ -198,7 +198,7 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
     from movie_frames import BeamMovieWriter
 
     n = len(labels)
-    fig, axs = plt.subplots(1, n, figsize=(8 if n == 2 else 5.6, 5.0), dpi=100, squeeze=False)
+    fig, axs = plt.subplots(1, n, figsize=(max(5.6, 4 * n), 5.0), dpi=100, squeeze=False)
     fig.subplots_adjust(left=0.10, right=0.95, top=0.77, bottom=0.26, wspace=0.27)
     first, dot, rest = title.partition("·")
     heading = first.strip() + "\n" + rest.strip() if dot else title
@@ -256,8 +256,8 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
                     v = integrals[k] if j is None else fields[k][j] / max(maxima[k], 1e-30)
                     im.set_data(np.ma.array(v.reshape(shape), mask=~valid.reshape(shape)))
                     dot = marks[k]
-                    dot.set_visible(j is not None)
-                    if j is not None:
+                    dot.set_visible(j is not None and positions[k][1][j] > 0)
+                    if dot.get_visible():
                         loc, amp, clean, edge = positions[k]
                         y, x = np.unravel_index(loc[j], shape)
                         good = amp[j] >= 0.05 and clean[j] and not edge[j]

@@ -146,7 +146,7 @@ def main(argv=None):
     choice.add_argument(
         "--array",
         type=lambda s: {"alaska": "Alaska"}.get(s.lower(), s.upper()),
-        choices=("NA", "EU", "AU", "Alaska"),
+        choices=("NA", "EU", "AU", "Alaska", "JK", "TW", "CAR", "SEA", "WA"),
         help="named station region",
     )
     choice.add_argument(
@@ -205,6 +205,8 @@ def main(argv=None):
         help="peak/density or standard-deviation/equal",
     )
     parser.add_argument("--station-weights", choices=("equal", "density"))
+    parser.add_argument("--p-band", nargs=2, type=float, metavar=("LOW_HZ", "HIGH_HZ"),
+                        help="regional P passband for waveform selection and imaging; global GSN keeps its low band")
     cs_bands = {band.lower(): band for band in ("HF", "LF", "wide", "published-HF", "published-LF")}
     parser.add_argument(
         "--cs-band", choices=cs_bands.values(), type=lambda text: cs_bands.get(text.lower(), text),
@@ -214,11 +216,12 @@ def main(argv=None):
         "--cs-penalty", type=float,
         help="CS damping divided by station count (published value 0.6)",
     )
+    parser.add_argument("--cmt-window", choices=("event", "first-hour"),
+                        help="use the event benchmark window or stop raw data one hour after origin and fit W phase")
     parser.add_argument(
         "--max-sources",
         type=int,
-        choices=range(1, 7),
-        metavar="1..6",
+        metavar="N",
         help="largest number of subevents to test (multi-CMT)",
     )
     parser.add_argument(
@@ -231,6 +234,8 @@ def main(argv=None):
         type=Path,
         help="prepared three-component displacement records for multi-CMT",
     )
+    parser.add_argument("--band-policy", choices=("method", "common"),
+                        help="reference comparison: study and array passbands, or the same band for all three P methods")
     parser.add_argument(
         "--all-methods",
         action="store_true",
@@ -242,6 +247,10 @@ def main(argv=None):
         help="redraw the four-method comparison from a downloaded reference checkout",
     )
     args = parser.parse_args(argv)
+    if args.p_band and (not 0 < args.p_band[0] < args.p_band[1] or args.method == "multi-cmt" or args.all_methods):
+        parser.error("Choose two increasing positive corners for a regional P-array run")
+    if args.band_policy and not args.all_methods:
+        parser.error("Use --band-policy with --method compare --all-methods")
     if args.from_results and not args.all_methods:
         parser.error("Use --from-results with --method compare --all-methods")
     if args.all_methods:
@@ -253,7 +262,7 @@ def main(argv=None):
 
         return suite_command(args, parser)
     if args.method != "multi-cmt" and (
-        args.max_sources or args.cmt_greens or args.cmt_records
+        args.max_sources or args.cmt_greens or args.cmt_records or args.cmt_window
     ):
         parser.error("Use CMT options with --method multi-cmt")
     if args.method == "multi-cmt":
@@ -329,6 +338,8 @@ def main(argv=None):
             args.out
             or args.work / "results" / event["event_name"] / args.preset / "multi-cmt"
         )
+        if args.cmt_window == "first-hour" and not args.out:
+            dest /= "first-hour"
         execute(
             event,
             args.work,
@@ -339,6 +350,7 @@ def main(argv=None):
             args.offline,
             args.cmt_greens,
             args.cmt_records,
+            window=args.cmt_window,
         )
         print(dest)
         return 0
@@ -348,10 +360,29 @@ def main(argv=None):
         for name in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "NUMBA_NUM_THREADS"):
             os.environ[name] = str(args.cpus)
         from run_CS import suite_command
+        from cs_records import CASES
 
-        return suite_command(args, parser)
-    if args.cs_band or args.cs_penalty is not None:
-        parser.error("Use CS band and penalty options with --method CS")
+        reference = None
+        if args.event:
+            try:
+                event_id = catalog_event(args.event)["event_name"]
+                reference = next((tag for tag, case in CASES.items() if case[0] == event_id), None)
+            except ValueError:
+                pass  # Let the ordinary catalog lookup report an ambiguous or unknown event.
+        if args.example:
+            reference = "Tohoku"
+        archived_array = reference and (not args.array or any(
+            a.split("_")[0] == {"Alaska": "AK"}.get(args.array, args.array) for a in CASES[reference][3]))
+        if (archived_array and not args.p_band and args.corrections in (None, "none")
+                and not args.trace_policy and args.station_weights in (None, "equal")
+                and (args.azimuth is None or args.cs_band)):
+            return suite_command(args, parser)
+        if args.example:
+            args.example, args.event = False, "Tohoku"
+    if args.cs_band:
+        parser.error("Named study bands use the CS reference arrays. Use --p-band LOW HIGH for other arrays.")
+    if args.cs_penalty is not None and (args.method not in ("cs", "compare") or not 0 < args.cs_penalty < 1):
+        parser.error("Use a CS penalty between zero and one with CS or Compare")
     if args.matrix and args.method != "compare":
         parser.error("Use --matrix with --method compare.")
     if args.option_media and (not args.matrix or args.trace_policy == "music" or args.station_weights == "equal"):
@@ -452,7 +483,7 @@ def main(argv=None):
         if "_az" in label:
             args.azimuth = float(label.rsplit("_az", 1)[1])
             args.array = None
-        elif label in {"NA", "EU", "AU", "Alaska"}:
+        elif label in {"NA", "EU", "AU", "Alaska", "JK", "TW", "CAR", "SEA", "WA"}:
             args.array = label
         else:
             parser.error(
@@ -470,6 +501,10 @@ def main(argv=None):
         dest /= "uncorrected"
     if args.trace_policy or args.station_weights:
         dest /= "-".join(x for x in (args.trace_policy, args.station_weights) if x)
+    if args.p_band:
+        dest /= f"{args.p_band[0]:g}-{args.p_band[1]:g}Hz"
+    if args.cs_penalty is not None:
+        dest /= f"cs-penalty-{args.cs_penalty:g}"
     if args.matrix:
         dest /= "station-treatments"
     if args.out:
@@ -495,18 +530,19 @@ def main(argv=None):
         )
         + "\n"
     )
-    if identity.is_file() and identity.read_text() != values:
-        parser.error("This label already has a different origin or roster in --work")
-    identity.write_text(values)
+    from federated import exclusive, atomic
+    with exclusive(cache / "input-event.lock"):
+        if identity.is_file() and identity.read_text() != values:
+            parser.error("This label already has a different origin or roster in --work")
+        if not identity.is_file():
+            atomic(identity, values.encode())
     if args.example:
         routes = distributed_file(
             "examples", "rupture_imaging_examples", "Vanuatu_routes.tsv"
         ).read_bytes()
-        (cache / "federated_channels.tsv").write_bytes(routes)
+        atomic(cache / "federated_channels.tsv", routes)
         # The frozen route table contains all routes advertised for the tutorial sites.
-        (cache / "alternative_routes.tsv").write_bytes(
-            routes.splitlines(keepends=True)[0]
-        )
+        atomic(cache / "alternative_routes.tsv", routes.splitlines(keepends=True)[0])
     env = dict(
         os.environ,
         OPENBLAS_NUM_THREADS="1",
@@ -556,6 +592,8 @@ def main(argv=None):
         "0.26",
         *shared,
     ]
+    if args.p_band:
+        bp += ["-fmin", str(args.p_band[0]), "-fmax", str(args.p_band[1])]
     bp += ["-azwidth", str(args.azimuth_width)]
     if args.azimuth is not None:
         bp += ["-azimuth", str(args.azimuth)]
@@ -620,6 +658,10 @@ def main(argv=None):
             scan.append("--no-movie")
         if args.method == "music":
             scan.append("--spectral-only")
+        elif args.method in ("compare", "cs"):
+            scan.append("--include-cs")
+            if args.cs_penalty is not None:
+                scan += ["--cs-penalty", str(args.cs_penalty)]
         result = subprocess.run(scan, env=env)
         if result.returncode:
             raise SystemExit(result.returncode)

@@ -2,13 +2,17 @@
 
 ## Four methods on six earthquakes
 
-The first three methods use exactly the same MCCC-shifted P records within each array. Multi-CMT uses separate long-period three-component stations and estimates moment in N m. Each earthquake page has maps on the same distance scale, a movie sampled every second, and the observations behind both estimates.
+The first three methods are second-root BP, MUSIC and compressive sensing. The main figures use a published band where it suits the array. An adjacent common-band version holds the MCCC-shifted station set fixed at Tohoku, Illapel and Wharton. At the other three events the choices coincide. Multi-CMT uses separate long-period three-component stations and estimates moment in N m. Each earthquake page has maps on the same distance scale, a movie sampled every second, and the observations behind both estimates.
 
 ![Four methods at Wenchuan](Wenchuan/Wenchuan_four_methods.png)
 
 **2008 M7.9 Wenchuan.** Both P arrays follow northeastward migration. The later long-period centroid is also northeast of the hypocenter, but moves 90 km when different stations are fitted. A centroid pair alone would give a misleading impression of the precision of rupture speed. [Wenchuan movie](Wenchuan/Wenchuan_four_methods.mp4) · [Long-period seismograms](../../validation/multi-cmt/events/Wenchuan/README.md)
 
 [Tohoku](Tohoku/README.md) · [Illapel](Illapel/README.md) · [Gorkha](Gorkha/README.md) · [Wharton Basin](Wharton/README.md) · [Wenchuan](Wenchuan/README.md) · [Maule](Maule/README.md) · [Run a comparison](../../guides/multi-cmt.md#compare-with-p-wave-radiation)
+
+![Three P methods on twelve arrays, with long-period centroid times](Six_earthquakes_BP_MUSIC_CS_and_CMT_times.png)
+
+**Along-strike migration.** The same axis is used for both arrays and all three P methods at each earthquake. At Wharton the gaps between bursts and the changes in direction on the maps limit the interpretation of a single apparent speed. The time of each long-period centroid is marked at the top of the corresponding panels. [Vector figure](Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf)
 
 ## Second-root BP and MUSIC on the full arrays
 

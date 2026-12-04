@@ -1,0 +1,5 @@
+observed_window	model_window	model	N_stations	relative_residual_energy	stations
+W	W	free_4	7	0.13711	AT.SMY.,GE.EIL.,II.LVZ.00,IU.KIEV.00,IU.SBA.00,IU.TATO.00,TW.YHNB.
+W	orbits	free_3	7	0.31406	AT.SMY.,GE.EIL.,II.LVZ.00,IU.KIEV.00,IU.SBA.00,IU.TATO.00,TW.YHNB.
+orbits	W	free_4	7	0.68882	AT.SMY.,GE.EIL.,II.LVZ.00,IU.KIEV.00,IU.SBA.00,IU.TATO.00,TW.YHNB.
+orbits	orbits	free_3	7	0.45420	AT.SMY.,GE.EIL.,II.LVZ.00,IU.KIEV.00,IU.SBA.00,IU.TATO.00,TW.YHNB.

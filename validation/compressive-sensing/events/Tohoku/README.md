@@ -1,6 +1,6 @@
 # 2011 Tohoku, Japan, M9.1
 
-North American MUSIC peaks at 5 s. The largest moment centroid is at 62 s, and the strongest North American BP is at 98 s. The later long-period centroid is poorly located. [Four-method figure and movie](../../../../paper/comparisons/Tohoku/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Tohoku/README.md)
+North American MUSIC peaks at 5 s. The largest moment centroid is at 60 s, and the strongest North American BP is at 98 s. The two late long-period centroids are poorly located. [Four-method figure and movie](../../../../paper/comparisons/Tohoku/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Tohoku/README.md)
 
 North America resolves a similar regional-band span in all three images (175–199 km). At 0.1–0.2 Hz there is no source time at which all three methods resolve an isolated interior patch after 10 s. The published trenchward low-frequency radiation is not recovered on this station set. The authors’ short records also reduce grid coverage late in the rupture. [Original Tohoku CS study](https://doi.org/10.1029/2011GL049223) · [Yin’s released aligned records](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
 

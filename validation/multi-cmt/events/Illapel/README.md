@@ -18,6 +18,9 @@ A value of zero is an exact fit, and 1 is the error from predicting zero displac
 |---|---:|---:|
 | **1 freely fitted (selected)** | 0.152 | 0.067 |
 | 2 freely fitted | 0.210 | 0.072 |
+| 3 freely fitted | 0.187 | 0.068 |
+| 4 freely fitted | 0.170 | 0.069 |
+| 5 freely fitted | 0.164 | 0.066 |
 | Global CMT in PREM | 0.276 | 0.147 |
 
 The new prediction used 11 stations. [New-station errors](new_station_predictions.tsv) · [Depth, duration and damping tests](models.tsv) · [Location changes with station set](station_sensitivity.tsv)

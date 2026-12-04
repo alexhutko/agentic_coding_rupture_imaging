@@ -2,9 +2,11 @@
 
 Start with the [first-run guide](README.md) for a new earthquake. The commands below show how to compare additional station treatments and reproduce the published arrays.
 
+A Vanuatu three-method run with 46 stations took 31 s fast and 39 s full on two CPU cores, plus about 15 min of recordings after origin. The real-time recording window and a historical download measure different parts of a run. [Timings for all methods](README.md#choose-a-rupture-imaging-method) · [Published method and software credits](../REFERENCES.md)
+
 ## Compare the same stations
 
-Start with any catalog earthquake or supply its hypocenter. These commands image Gorkha on a European array centered at azimuth 315°. The first uses equal station weights. The second changes the weighting and amplitude normalization for both methods. The third repeats the five station treatments on the same local observations. Each writes its own results.
+Start with any catalog earthquake or supply its hypocenter. These commands image Gorkha on a European array centered at azimuth 315°. The first uses equal station weights. The second changes the weighting and amplitude normalization for the three P methods. The third repeats the five station treatments on the same local observations. Each writes its own results.
 
 ```sh
 run_rupture_imaging --method compare --event Gorkha --azimuth 315
@@ -62,3 +64,5 @@ python codes/fit_sebp.py --stations validation/sebp/Maduo_stations.tsv \
 On your own event pass the resulting table to either method with `--sebp-table FILE`. Each row names the event, array and full channel ID. In `compare_imaging.py`, adding `--matrix` also retains the uncorrected control. For standalone BP use `-only-array` if the calibration applies to one array. A catalog event ID here is the complete event directory name.
 
 [Full BP options](../codes/run_BP.py) · [MUSIC guide](music.md) · [Supporting tests](../validation/README.md) · [Print this guide](../pdfs/guides/comparing-methods.pdf)
+
+In the three-method catalog, each source map uses one common P band and station set. A blank CS time slice means that the sparse inversion found no source at that penalty. Table entries for location and method separation are missing at such times. The six-event reference comparison also shows method-specific passbands and focal mechanisms. [Catalog](../catalog_comparisons/README.md) · [Six-event comparison and common-band controls](../paper/comparisons/README.md)

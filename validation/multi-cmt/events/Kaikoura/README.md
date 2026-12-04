@@ -20,7 +20,7 @@ A value of zero is an exact fit, and 1 is the error from predicting zero displac
 | 2 freely fitted | 0.332 | 0.302 |
 | 3 freely fitted | 0.290 | 0.345 |
 | 4 freely fitted | 0.297 | 0.348 |
-| Published centroid positions, tensors refitted | 0.230 | 0.189 |
+| Published positions and times, tensors refitted | 0.230 | 0.189 |
 | Published double couples in PREM | 0.391 | 0.255 |
 | Global CMT in PREM | 0.500 | 0.206 |
 

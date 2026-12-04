@@ -1,0 +1,8 @@
+network	station	channel	start_UTC	duration_seconds	data_center	observation
+TW	KMNB	BHZ	2025-07-15T00:00:00Z	60	EarthScope	complete varying samples
+TW	NACB	BHZ	2025-07-15T00:00:00Z	60	EarthScope	complete varying samples
+TW	SSLB	BHZ	2025-07-15T00:00:00Z	60	EarthScope	complete varying samples
+TW	TPUB	BHZ	2025-07-15T00:00:00Z	60	EarthScope	complete varying samples
+TW	TWGB	BHZ	2025-07-15T00:00:00Z	60	EarthScope	complete varying samples
+TW	YHNB	BHZ	2025-07-15T00:00:00Z	60	EarthScope	complete varying samples
+TW	YULB	BHZ	2025-07-15T00:00:00Z	60	EarthScope	complete varying samples

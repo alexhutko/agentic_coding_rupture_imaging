@@ -1,5 +1,7 @@
 # Backprojection wall time
 
+The Vanuatu example on 46 stations and two CPUs took 15/20 s for BP, 13/17 s for MUSIC and 31/39 s for BP + MUSIC + CS (fast/full). Each starts with local raw seismograms. For one-CPU multi-CMT on prepared records, the difference reached 113 s for the long Sumatra test. [Measured times, with required record lengths](method_wall_time.tsv) · [Method and preset guide](../../guides/README.md)
+
 The catalog retains selected maps, station seismograms and peak histories. [Output and retention](compact-output.md)
 
 The earlier catalog timing audit follows Maule from downloading seismograms from FDSN centers to the six finished MP4s and compares the elapsed times of thirteen earthquakes. [Maule and catalog efficiency](catalog-efficiency.md)

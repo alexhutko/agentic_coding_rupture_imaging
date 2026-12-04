@@ -16,6 +16,8 @@ def rows(path):
 
 def test(event, record_file, greens, result):
     tag, periods, mode, *_ = settings(event)
+    fitted = {r["field"]: r["value"] for r in rows(result / "settings.tsv")}
+    mode = fitted["window"]
     d = read_records(record_file, event, periods, mode)
     original = rows(result / "stations.tsv")
     first = np.array([[float(r["latitude"]), float(r["longitude"])] for r in original])

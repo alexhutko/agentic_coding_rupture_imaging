@@ -2,11 +2,11 @@
 
 ## Abstract
 
-We compare second-root backprojection, MUSIC and compressive sensing on two arrays for each of six large earthquakes. Independent long-period moment tensors place those P-wave observations in the context of moment release. We measure the path, extent and apparent velocity of coherent P radiation. Within each P array the three radiation methods share seismograms, alignment, frequency band, source grid and time axis. Wenchuan shows northeastward migration on both arrays. At Wharton Basin the arrays resolve different portions of a multifault rupture. At Tohoku the strongest MUSIC signal occurs early, long before the maximum BP power on the same stations. These examples show why the time or position of one maximum is an inadequate measure of agreement. [Six-earthquake results](comparisons/README.md) · [Three-method images](../validation/compressive-sensing/README.md)
+We compare second-root backprojection, MUSIC and compressive sensing on two arrays for each of six large earthquakes. Independent long-period moment tensors place those P-wave observations in the context of moment release. We measure the path, extent and apparent velocity of coherent P radiation. A common-band run holds the P seismograms and station shifts fixed. A second run permits a published or array-specific band for each method. Both use the same hypocenter, map limits and source clock. Wenchuan shows northeastward migration on both arrays. At Wharton Basin the arrays resolve different portions of a multifault rupture. At Tohoku the strongest MUSIC signal occurs early, long before the maximum BP power on the same stations. These examples show why the time or position of one maximum is an inadequate measure of agreement. [Six-earthquake results](comparisons/README.md) · [Three-method images](../validation/compressive-sensing/README.md)
 
-![Rupture migration relative to the same early pulse on two independent arrays per earthquake](comparisons/Six_earthquakes_rupture_migration.png)
+![BP, MUSIC and CS rupture migration on twelve arrays with the global centroid times](comparisons/Six_earthquakes_BP_MUSIC_CS_and_CMT_times.png)
 
-**Figure 1.** Centroids of the half-height patch of coherent radiation, measured along the direction indicated. BP and MUSIC share a 2 km source grid. Each curve is translated once to its position at an early pulse observed by both arrays. Gaps show where the same patch could not be followed. [Vector figure and one-second movies](comparisons/README.md)
+**Figure 1.** Distance from the hypocenter along the indicated azimuth for compact P sources located by second-root BP, MUSIC and CS. The two arrays for each earthquake share the same time and distance limits. Black ticks mark long-period centroid times. Gaps identify intervals with no accepted P source. The individual maps show where the rupture departs from the projection axis. [Vector figure](comparisons/Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf) · [Source maps, station counts and one-second movies](comparisons/README.md)
 
 ## Paths, extents and speeds
 
@@ -20,7 +20,7 @@ We compare second-root backprojection, MUSIC and compressive sensing on two arra
 
 ## Moment release and rupture extent
 
-At Wharton the W-phase model favors an early and a late centroid 63 s apart. Duputel et al. found 70 s. Our separation is 303 km against their 209 km, and our late centroid moves 143 km when the stations change. Agreement in time and direction supports two episodes. A speed calculated from these centroids would depend strongly on the stations. At Tohoku the principal centroid is at 62 s, between the early MUSIC maximum and the later BP maximum. The second long-period centroid moves 382 km in a separate fit and gives an unreliable rupture endpoint. [Wharton](comparisons/Wharton/README.md#four-methods) · [Duputel et al. (2012)](https://doi.org/10.1016/j.epsl.2012.07.017) · [Tohoku](comparisons/Tohoku/README.md#four-methods)
+At Wharton the W-phase model favors an early and a late centroid 63 s apart. Duputel et al. found 70 s. Our separation is 303 km against their 209 km, and our late centroid moves 143 km when the stations change. Agreement in time and direction supports two episodes. A speed calculated from these centroids would depend strongly on the stations. At Tohoku the main centroid is at 60 s, between the early MUSIC maximum and the later BP maximum. In a search through five sources the two later centroids move 251 and 579 km on separate stations. Their locations give little constraint on the rupture endpoint. [Wharton](comparisons/Wharton/README.md#four-methods) · [Duputel et al. (2012)](https://doi.org/10.1016/j.epsl.2012.07.017) · [Tohoku](comparisons/Tohoku/README.md#four-methods)
 
 ## Station selection and interpretation
 

@@ -18,6 +18,9 @@ A value of zero is an exact fit, and 1 is the error from predicting zero displac
 |---|---:|---:|
 | 1 freely fitted | 0.232 | 0.251 |
 | **2 freely fitted (selected)** | 0.210 | 0.188 |
+| 3 freely fitted | 0.223 | 0.175 |
+| 4 freely fitted | 0.219 | 0.161 |
+| 5 freely fitted | 0.218 | 0.159 |
 | Global CMT in PREM | 0.401 | 0.423 |
 
 The new prediction used 11 stations. [New-station errors](new_station_predictions.tsv) · [Depth, duration and damping tests](models.tsv) · [Location changes with station set](station_sensitivity.tsv)
@@ -31,3 +34,5 @@ Overlapping metadata for GE.WLF differed by up to 3.1% across the passband. This
 Fourier response and orientation were compared across overlapping StationXML epochs. The tables also identify incomplete records and conflicting instrument gains. [Channel response comparison](response_epochs.tsv) · [Original rejected records](Wenchuan_displacement_excluded.tsv) · [New rejected records](Wenchuan_new_stations_displacement_excluded.tsv)
 
 Recording networks: CH, FN, G, GE, IC, II, IU, MY, PS, US, Y2, YC, ZP. [Network operators and citations](../../networks.md) · [How to run multi-CMT](../../../../guides/multi-cmt.md) · [Four-method comparison](../../../../paper/comparisons/Wenchuan/README.md) · [Print](../../../../pdfs/validation/multi-cmt/events/Wenchuan/README.pdf)
+
+A separate search through seven centroids still selects two on these records. The seven-source fit improves prediction on the new stations but has strongly opposing tensors. [Source-count test and comparison with Yue and Lay](../../source-tests/README.md#can-wenchuan-resolve-seven-sources)

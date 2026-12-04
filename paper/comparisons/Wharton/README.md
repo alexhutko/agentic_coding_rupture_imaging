@@ -6,7 +6,9 @@ Europe has a substantially longer track when either array may contribute times i
 
 ![Four methods on both P arrays and the global long-period records at Wharton](Wharton_four_methods.png)
 
-**Relative radiation and absolute moment release.** Two long-period episodes progress west-southwest. The two P arrays resolve different bursts between them. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Wharton_four_methods.pdf) · [One-second movie](Wharton_four_methods.mp4) · [Time slices](Wharton_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Wharton/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Wharton/README.md)
+**Relative radiation and absolute moment release.** Two long-period episodes progress west-southwest. The two P arrays resolve different bursts between them. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Wharton_four_methods.pdf) · [One-second movie](Wharton_four_methods.mp4) · [Time slices](Wharton_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Wharton/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Wharton/README.md)
+
+European MUSIC uses the 0.5–1 Hz, 10 s window of Meng and colleagues. European BP and CS use 0.3–1 Hz. All three retain 0.2–0.6 Hz in Australia. Each panel gives the actual band and accepted station count. [Study parameters](https://tectonics.caltech.edu/slip_history/2012_Sumatra/back_projection/) · [Same band, identical stations](Wharton_four_methods_common_band.png) · [Common-band movie](Wharton_four_methods_common_band.mp4)
 
 ## Second-root BP and MUSIC
 

@@ -1,0 +1,10 @@
+earthquake	array	method	cores	fast_wall_s	full_wall_s	raw_data_needed_after_origin	start_of_timing	finish_of_timing
+Vanuatu	NECESSArray	BP	2	14.89	20.43	about 15 min	cached raw counts and responses; warm software caches; ordinary P times	figures and movie
+Vanuatu	NECESSArray	MUSIC	2	13.12	16.51	about 15 min	cached raw counts and responses; warm software caches; ordinary P times	figures and movie
+Vanuatu	NECESSArray	BP+MUSIC+CS	2	30.60	39.05	about 15 min	cached raw counts and responses; ordinary P times	standard figures, three individual movies and joint movie
+Tohoku	North America	CS+BP+MUSIC	2	46.04	60.08	released records; about 17 min for comparable live P data	released Tohoku records; two-CPU reference benchmark	three-method figures and movie
+Wharton	global W phase	multi-CMT	1	5.2	13.1	85 min	displacement and Green functions ready	figures and movie
+Gorkha	global W phase	multi-CMT	1	4.5	20.4	85 min	displacement and Green functions ready	figures and movie
+Wenchuan	global W phase	multi-CMT	1	5.4	28.8	85 min	displacement and Green functions ready	figures and movie
+Sumatra	global W phase	multi-CMT	1	9.6	32.8	60 min	displacement from raw records cut at +3600 s and Green functions ready	figures and movie
+Sumatra	global mantle-wave orbits	multi-CMT	1	13.8	127.1	567 min	displacement and Green functions ready	figures and movie

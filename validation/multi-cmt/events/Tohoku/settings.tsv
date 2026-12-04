@@ -8,7 +8,9 @@ magnitude	9.1
 period_short_s	150
 period_long_s	500
 window	W
-preferred	free_2
+preferred	free_3
+max_sources_tested	5
+record_window	event
 preset	full
 search_halfwidth_km	620
 search_duration_s	265
@@ -16,5 +18,5 @@ fit_stations	29
 selection_stations	10
 test_stations	10
 stations	49
-inversion_seconds	3.8
-inversion_plots_movie_seconds	10.0
+inversion_seconds	18.3
+inversion_plots_movie_seconds	24.8

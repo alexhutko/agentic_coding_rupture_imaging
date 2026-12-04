@@ -89,7 +89,7 @@ def read_command_line():
         "-arrays",
         type=str,
         default="auto",
-        help="auto, NA/EU/AU azimuth windows, Alaska (stations within 1,500 km of central Alaska), or none",
+        help="auto, NA/EU/AU azimuth windows, Alaska (stations within 1,500 km of central Alaska), JK, TW, CAR, SEA, WA, or none",
     )
     p.add_argument("-azimuth", type=float, help="center of the array in degrees clockwise from source north")
     p.add_argument("-station-list", help="restrict selection to the station column of this TSV")
@@ -373,6 +373,7 @@ def prepare_array(job):
     res = {
         "name": name,
         "kind": job["kind"],
+        "overlaps": job.get("overlaps", False),
         "az_center": job["az_center"],
         "fmin": fmin,
         "fmax": fmax,
@@ -1197,6 +1198,19 @@ def main():
         arrays = bp_data.choose_arrays(
             sta, has_data, par["azwidth"], par["narrays"], args.minarr
         )
+        covered = {tuple(group["idx"]) for group in arrays}
+        occupied = set().union(*(set(group["idx"]) for group in arrays))
+        for group in bp_data.geographic_arrays(sta, has_data, bp_data.REGIONAL_FOOTPRINTS, par["azwidth"], args.minarr):
+            idx = tuple(group["idx"])
+            if idx in covered:
+                continue
+            group["overlaps"] = bool(occupied.intersection(idx))
+            covered.add(idx)
+            if not group["overlaps"]:
+                occupied.update(idx)
+            arrays.append(group)
+    elif args.arrays in bp_data.REGIONAL_FOOTPRINTS:
+        arrays = bp_data.geographic_arrays(sta, has_data, [args.arrays], par["azwidth"], args.minarr)
     elif args.arrays == "none":
         arrays = []
     else:
@@ -1228,6 +1242,7 @@ def main():
             jobs.append(
                 dict(
                     name=name,
+                    overlaps=arr.get("overlaps", False),
                     kind="regional",
                     az_center=az,
                     idx=idx,
@@ -1328,7 +1343,7 @@ def main():
             fields = image_array(job, res, wave, sta_info)
             if (
                 multiple_regional
-                and res["kind"] == "regional"
+                and res["kind"] == "regional" and not res["overlaps"]
                 and res["grade"] in ("A", "B")
             ):
                 bp_metrics.add_regional_power(total, fields)
@@ -1387,8 +1402,8 @@ def main():
     # grade C or D are left out: every array has the same say in the sum,
     # and one noisy image would spoil it.
     combined = None
-    members = [res for res in regional if res["grade"] in ("A", "B")]
-    left_out = [res["name"] for res in regional if res["grade"] not in ("A", "B")]
+    members = [res for res in regional if res["grade"] in ("A", "B") and not res["overlaps"]]
+    left_out = [res["name"] for res in regional if res["grade"] not in ("A", "B") or res["overlaps"]]
     if len(members) >= 2:
         combined = bp_metrics.finish_combined(total, members, ev, out_dir, par)
         combined["left_out"] = left_out
@@ -1396,7 +1411,7 @@ def main():
             "  combined image: %s%s"
             % (
                 ", ".join(combined["members"]),
-                ("; left out (grade C or D): " + ", ".join(left_out))
+                ("; left out (overlap or grade C/D): " + ", ".join(left_out))
                 if left_out
                 else "",
             )

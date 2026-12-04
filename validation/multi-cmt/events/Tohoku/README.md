@@ -1,6 +1,6 @@
 # 2011 Tohoku, M9.1
 
-The largest long-period centroid lies about 108 km east of the hypocenter at 62 s. A second fitted centroid lies near southern Hokkaido at 146 s. With the same search on separate stations, it moves 382 km and its centroid time changes from 146 to 85 s. Its inclusion slightly worsens the first test and improves the new-station test. Treat its plotted position as unresolved. On the North American P records the MUSIC peak comes much earlier and the second-root BP peak later than the principal long-period centroid.
+The main long-period centroid lies 93 km east of the hypocenter at 60 s. Expanding the search from two to five sources selected three. The later two fall at 136 and 138 s. Changing stations moves them 251 and 579 km, and adding the third slightly worsens prediction on both independent groups relative to two. These late positions cannot locate a rupture front. [Source-count experiment](../../source-tests/README.md)
 
 ![Tohoku long-period centroid mechanisms, moment rates and model comparison](Tohoku_centroids_and_moment.png)
 
@@ -17,7 +17,10 @@ A value of zero is an exact fit, and 1 is the error from predicting zero displac
 | Model | Original test | New stations |
 |---|---:|---:|
 | 1 freely fitted | 0.195 | 0.138 |
-| **2 freely fitted (selected)** | 0.201 | 0.115 |
+| 2 freely fitted | 0.201 | 0.115 |
+| **3 freely fitted (selected)** | 0.203 | 0.124 |
+| 4 freely fitted | 0.208 | 0.091 |
+| 5 freely fitted | 0.210 | 0.087 |
 | Global CMT in PREM | 0.209 | 0.080 |
 
 The new prediction used 13 stations. [New-station errors](new_station_predictions.tsv) · [Depth, duration and damping tests](models.tsv) · [Location changes with station set](station_sensitivity.tsv)
