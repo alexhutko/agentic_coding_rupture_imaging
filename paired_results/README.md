@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 145/401
+Completed outcomes · Fast 401/401 · Full 149/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -127,16 +127,16 @@ Completed outcomes · Fast 401/401 · Full 145/401
 | 2008-03-20 · M 7.2 - 226 km SE of Hotan, China | [6 arrays](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/fast/README.md) | [6 arrays](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) |
 | 2008-04-09 · M 7.3 - 71 km SW of Isangel, Vanuatu | [7 arrays](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/fast/README.md) | [7 arrays](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) |
 | 2008-04-12 · M 7.1 - Macquarie Island region | [5 arrays](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/fast/README.md) | [5 arrays](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) |
-| 2008-05-12 · M 7.9 - 58 km W of Tianpeng, China | [7 arrays](2008/2008_05_12_M7.9_Wenchuan_usp000g650/fast/README.md) | Pending |
+| 2008-05-12 · M 7.9 - 58 km W of Tianpeng, China | [7 arrays](2008/2008_05_12_M7.9_Wenchuan_usp000g650/fast/README.md) | [7 arrays](2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/README.md) |
 | 2008-06-30 · M 7.0 - South Sandwich Islands region | [5 arrays](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/fast/README.md) | [5 arrays](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) |
-| 2008-07-05 · M 7.7 - Sea of Okhotsk | [6 arrays](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/fast/README.md) | Pending |
-| 2008-07-19 · M 7.0 - 107 km E of Namie, Japan | [6 arrays](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/fast/README.md) | Pending |
+| 2008-07-05 · M 7.7 - Sea of Okhotsk | [6 arrays](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/fast/README.md) | [6 arrays](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/full/README.md) |
+| 2008-07-19 · M 7.0 - 107 km E of Namie, Japan | [6 arrays](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/fast/README.md) | [6 arrays](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) |
 | 2008-09-29 · M 7.0 - Kermadec Islands, New Zealand | [7 arrays](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/fast/README.md) | Pending |
 | 2008-11-16 · M 7.4 - 135 km NW of Gorontalo, Indonesia | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/fast/README.md) | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md) |
 | 2008-11-24 · M 7.3 - 284 km WSW of Mil’kovo, Russia | [7 arrays](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/fast/README.md) | [7 arrays](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md) |
 | 2009-01-03 · M 7.7 - 140 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/fast/README.md) | Pending |
 | 2009-01-03 · M 7.4 - 86 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/fast/README.md) | [7 arrays](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/full/README.md) |
-| 2009-01-15 · M 7.4 - east of the Kuril Islands | [6 arrays](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/fast/README.md) | Pending |
+| 2009-01-15 · M 7.4 - east of the Kuril Islands | [6 arrays](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/fast/README.md) | [6 arrays](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/full/README.md) |
 | 2009-02-11 · M 7.2 - 196 km SSE of Sarangani, Philippines | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/fast/README.md) | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) |
 | 2009-02-18 · M 7.0 - Kermadec Islands region | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/fast/README.md) | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md) |
 | 2009-03-19 · M 7.6 - 191 km S of ‘Ohonua, Tonga | [4 arrays](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/fast/README.md) | Pending |
