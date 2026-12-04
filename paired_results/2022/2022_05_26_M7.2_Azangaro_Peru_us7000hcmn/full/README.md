@@ -13,3 +13,5 @@ Rupture migration by array · [BP](2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_BP_f
 | Europe (azimuth 30°) | 173 | 0.25–1 | Ordinary iasp91. 1 eligible nearby earthquakes | [P records](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_stations_and_P.pdf) · [roster](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_stations.tsv) | [BP](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_BP_fig2_summary.pdf) · [MUSIC](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_MUSIC_fig2_summary.pdf) | [BP](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_BP_fig4_resolution.pdf) · [MUSIC](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_MUSIC_fig4_resolution.pdf) | [BP](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_BP.mp4) · [MUSIC](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_MUSIC.mp4) · [paired](EU_az030/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_EU_az030_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.pdf)
