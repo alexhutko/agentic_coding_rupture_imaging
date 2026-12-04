@@ -16,3 +16,5 @@ Rupture migration by array · [BP](2010_06_16_M7.0_Biak_Indonesia_usp000he3f_BP_
 | Global (GSN) | 17 | 0.05–0.25 | Ordinary iasp91. 1 eligible nearby earthquakes | [P records](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_stations_and_P.pdf) · [roster](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_stations.tsv) | [BP](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_BP_fig2_summary.pdf) · [MUSIC](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_MUSIC_fig2_summary.pdf) | [BP](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_BP_fig4_resolution.pdf) · [MUSIC](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_MUSIC_fig4_resolution.pdf) | [BP](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_BP.mp4) · [MUSIC](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_MUSIC.mp4) · [paired](GLOBAL_LF/2010_06_16_M7.0_Biak_Indonesia_usp000he3f_GLOBAL_LF_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.pdf)
