@@ -5,3 +5,5 @@
 [Methods and citations](../../../../guides/README.md)
 
 No array passed first-P selection.
+
+[Print event page](../../../../pdfs/paired_results/2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/fast/README.pdf)
