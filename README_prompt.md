@@ -6,13 +6,13 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-04 01:00:00 UTC
+RUPTURE IMAGING   2026-12-04 01:10:00 UTC
 AI dollars, estimated  $408.10 cumulative | cap $1000
 AI time, estimated     max/standard 12.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              140.9858 core-h | now 2.0 busy | peak 48.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 39.8 available incl. reserved
+Local CPU              141.2444 core-h | now 0.1 busy | peak 48.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           245.13 GB | cap 500 GB
+Project disk           245.28 GB | cap 500 GB
 AI estimate through    2026-12-04 00:59:38 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
@@ -27,14 +27,14 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 391/401 event outcomes | full 0/401 | aftershock
+Paired BP and MUSIC     Fast 394/401 event outcomes | full 0/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
-Acquisition            397 federated inventories | 401 event requests finished
+Acquisition            399 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
 Current constraint     Proceed on available shared host capacity with catalog work at
