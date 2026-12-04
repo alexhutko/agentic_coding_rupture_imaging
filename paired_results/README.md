@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 229/401
+Completed outcomes · Fast 401/401 · Full 230/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -223,7 +223,7 @@ Completed outcomes · Fast 401/401 · Full 229/401
 | 2013-05-24 · M 8.3 - 2013 Sea of Okhotsk Earthquake | [4 arrays](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/fast/README.md) | [4 arrays](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md) |
 | 2013-07-07 · M 7.3 - 190 km ENE of Kokopo, Papua New Guinea | [5 arrays](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/fast/README.md) | [5 arrays](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/full/README.md) |
 | 2013-07-15 · M 7.3 - South Sandwich Islands region | [2 arrays](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/fast/README.md) | [2 arrays](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md) |
-| 2013-08-30 · M 7.0 - 101 km SW of Atka, Alaska | [3 arrays](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/fast/README.md) | Pending |
+| 2013-08-30 · M 7.0 - 101 km SW of Atka, Alaska | [3 arrays](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/fast/README.md) | [3 arrays](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md) |
 | 2013-09-24 · M 7.7 - 113 km NW of Bela, Pakistan | [5 arrays](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/fast/README.md) | [5 arrays](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) |
 | 2013-09-25 · M 7.1 - 16 km WSW of Atiquipa, Peru | [3 arrays](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/fast/README.md) | [3 arrays](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) |
 | 2013-10-15 · M 7.1 - 4 km SE of Sagbayan, Philippines | [2 arrays](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/fast/README.md) | [2 arrays](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) |
