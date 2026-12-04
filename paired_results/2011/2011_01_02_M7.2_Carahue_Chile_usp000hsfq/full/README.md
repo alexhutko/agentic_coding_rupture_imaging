@@ -15,5 +15,3 @@ Rupture migration by array · [BP](2011_01_02_M7.2_Carahue_Chile_usp000hsfq_BP_f
 | Africa (azimuth 125°) | 15 | 0.25–1 | Ordinary iasp91. 1 eligible nearby earthquakes | [P records](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_stations_and_P.pdf) · [roster](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_stations.tsv) | [BP](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_BP_fig2_summary.pdf) · [MUSIC](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_MUSIC_fig2_summary.pdf) | [BP](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_BP_fig4_resolution.pdf) · [MUSIC](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_MUSIC_fig4_resolution.pdf) | [BP](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_BP.mp4) · [MUSIC](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_MUSIC.mp4) · [paired](AF_az125/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_AF_az125_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
-
-[Print event page](../../../../pdfs/paired_results/2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.pdf)
