@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 236/401
+Completed outcomes · Fast 401/401 · Full 237/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -240,7 +240,7 @@ Completed outcomes · Fast 401/401 · Full 236/401
 | 2014-06-23 · M 7.9 - Rat Islands, Aleutian Islands, Alaska | [4 arrays](2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/fast/README.md) | Pending |
 | 2014-10-09 · M 7.0 - southern East Pacific Rise | [4 arrays](2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/fast/README.md) | Pending |
 | 2014-10-14 · M 7.3 - 74 km S of Intipucá, El Salvador | [4 arrays](2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/fast/README.md) | Pending |
-| 2014-11-01 · M 7.1 - Fiji region | [3 arrays](2014/2014_11_01_M7.1_Fiji_region_usc000stdc/fast/README.md) | Pending |
+| 2014-11-01 · M 7.1 - Fiji region | [3 arrays](2014/2014_11_01_M7.1_Fiji_region_usc000stdc/fast/README.md) | [3 arrays](2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) |
 | 2014-11-15 · M 7.1 - 155 km NW of Ternate, Indonesia | [6 arrays](2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/fast/README.md) | Pending |
 | 2015-02-13 · M 7.1 - northern Mid-Atlantic Ridge | [5 arrays](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/fast/README.md) | Pending |
 | 2015-02-27 · M 7.0 - 150 km NNE of Maumere, Indonesia | [5 arrays](2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/fast/README.md) | Pending |
