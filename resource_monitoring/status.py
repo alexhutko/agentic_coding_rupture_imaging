@@ -341,6 +341,7 @@ def refresh():
     rebuild_start = STATE / "native-catalog-rerun"
     since = rebuild_start.stat().st_mtime_ns if rebuild_start.exists() else None
     rebuilt = Counter()
+    restored_from_cache = 0
     current_sampling = set()
     spaced_events = set()
     scaled_beams = set()
@@ -352,7 +353,13 @@ def refresh():
         if "event" in item:
             records[item["event"]] = item.get("state", "unknown")
             if since is not None and path.stat().st_mtime_ns >= since:
-                rebuilt[item.get("state", "unknown")] += 1
+                state = item.get("state", "unknown")
+                if state == "acquisition failed":
+                    cached = root / "data/backprojection" / item["event"] / "waveforms"
+                    if next(cached.glob("*.mseed"), None) is not None:
+                        state = "awaiting cached selection"
+                rebuilt[state] += 1
+                restored_from_cache += state == "imaged" and item.get("download_receipt") == "acquisition failed"
             if item.get("waveform_sample_hz") in ("50", "50.0") and item.get("trace_delay_method") == "nearest":
                 current_sampling.add(item["event"])
             if item.get("state") == "imaged" and item.get("station_min_spacing_km") in {"10", "10.0"}:
@@ -455,10 +462,14 @@ def refresh():
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"BP, MUSIC and CS        Fast {triple['fast']}/{len(catalog)} | full {triple['full']}/{len(catalog)} event outcomes")
     if since is not None:
-        finished = sum(n for state, n in rebuilt.items() if state not in ("imaging", "failed", "unknown", "acquiring"))
+        finished = sum(rebuilt[state] for state in ("imaged", "no usable array", "provider-limited acquisition", "acquisition failed"))
         where = next(i for i, line in enumerate(lines) if line.startswith("Backprojection "))
         lines[where] = (f"Native BP rebuild      {finished}/{len(catalog)} completed | {rebuilt['imaged']} imaged | "
                         f"{finished-rebuilt['imaged']} insufficient recordings | {rebuilt['failed']} execution errors")
+        lines = [line for line in lines if not line.startswith(("50 Hz nearest sample", "10 km station spacing", "0.26 of shortest period"))]
+        lines[lines.index(next(line for line in lines if line.startswith("Other event outcomes")))] = (
+            f"Native BP in progress  {rebuilt['imaging']} imaging | {rebuilt['awaiting cached selection']} failed requests awaiting "
+            f"selection from disk | {restored_from_cache} imaged from those cached records")
     gallery = STATE / "catalog-media-published.json"
     if paired and not current_release.exists() and not (STATE/"revision-production-hold").exists():
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
