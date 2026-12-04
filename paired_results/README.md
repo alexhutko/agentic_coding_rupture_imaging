@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 233/401
+Completed outcomes · Fast 401/401 · Full 236/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -232,9 +232,9 @@ Completed outcomes · Fast 401/401 · Full 233/401
 | 2013-11-25 · M 7.0 - Falkland Islands region | [2 arrays](2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/fast/README.md) | [2 arrays](2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md) |
 | 2014-04-01 · M 8.2 - 93 km NW of Iquique, Chile | [2 arrays](2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/fast/README.md) | [2 arrays](2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/full/README.md) |
 | 2014-04-03 · M 7.7 - 53 km SW of Iquique, Chile | [3 arrays](2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/fast/README.md) | [3 arrays](2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/full/README.md) |
-| 2014-04-11 · M 7.1 - 56 km WSW of Panguna, Papua New Guinea | [5 arrays](2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/fast/README.md) | Pending |
-| 2014-04-12 · M 7.6 - 93 km SSE of Kirakira, Solomon Islands | [5 arrays](2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/fast/README.md) | Pending |
-| 2014-04-13 · M 7.4 - 112 km S of Kirakira, Solomon Islands | [4 arrays](2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/fast/README.md) | Pending |
+| 2014-04-11 · M 7.1 - 56 km WSW of Panguna, Papua New Guinea | [5 arrays](2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/fast/README.md) | [5 arrays](2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) |
+| 2014-04-12 · M 7.6 - 93 km SSE of Kirakira, Solomon Islands | [5 arrays](2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/fast/README.md) | [5 arrays](2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/full/README.md) |
+| 2014-04-13 · M 7.4 - 112 km S of Kirakira, Solomon Islands | [4 arrays](2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/fast/README.md) | [4 arrays](2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/full/README.md) |
 | 2014-04-18 · M 7.2 - 9 km ENE of Coyuquilla Norte, Mexico | [3 arrays](2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/fast/README.md) | [3 arrays](2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/full/README.md) |
 | 2014-04-19 · M 7.5 - 70 km SW of Panguna, Papua New Guinea | [4 arrays](2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/fast/README.md) | Pending |
 | 2014-06-23 · M 7.9 - Rat Islands, Aleutian Islands, Alaska | [4 arrays](2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/fast/README.md) | Pending |
