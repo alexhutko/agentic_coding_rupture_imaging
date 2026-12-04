@@ -15,7 +15,7 @@ import csv
 from fnmatch import fnmatchcase
 from io import BytesIO
 import re
-from federated import Cache, Federation, atomic, exclusive
+from federated import Cache, Federation, atomic, exclusive, read_mseed, write_mseed
 import glob
 import os
 import time
@@ -377,14 +377,13 @@ def covered(stream, start, end):
 
 def cached_p(directory, sid, start, end):
     """Check the actual MiniSEED epochs in an older cache before preferring HHZ."""
-    from obspy import read
 
     file = directory / "waveforms" / (sid + ".mseed")
     xml = directory / "stations" / (sid + ".xml")
     if not file.is_file() or not xml.is_file() or not xml.stat().st_size:
         return False
     try:
-        return covered(read(str(file), format="MSEED", headonly=True), start, end)
+        return covered(read_mseed(str(file), headonly=True), start, end)
     except (ValueError, OSError, TypeError):
         return False
 
@@ -395,7 +394,7 @@ def fetch_once(client_name, bulk, cache_dir, cache):
     bulk is a list of (net, sta, loc, cha, start, end).
     Returns (index_lines, log_lines).  Runs in a worker thread.
     """
-    from obspy import read, read_inventory, Stream
+    from obspy import read_inventory, Stream
 
     cache = cache or archive_cache(Path(cache_dir).name)
     stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
@@ -423,7 +422,7 @@ def fetch_once(client_name, bulk, cache_dir, cache):
         damaged = set()
         with warnings.catch_warnings(record=True) as messages:
             warnings.simplefilter("always")
-            stream = read(BytesIO(data), format="MSEED") if data else Stream()
+            stream = read_mseed(BytesIO(data)) if data else Stream()
         for message in messages:
             text = str(message.message)
             if (
@@ -478,7 +477,7 @@ def fetch_once(client_name, bulk, cache_dir, cache):
             wave, response = BytesIO(), BytesIO()
             with warnings.catch_warnings():
                 warnings.simplefilter("ignore")
-                part.write(wave, format="MSEED")
+                write_mseed(part, wave)
                 inv.write(response, format="STATIONXML")
             atomic(Path(cache_dir) / "stations" / (sid + ".xml"), response.getvalue())
             atomic(Path(cache_dir) / "waveforms" / (sid + ".mseed"), wave.getvalue())
@@ -795,7 +794,7 @@ def read_local(local_dir, cache_dir):
         if os.path.isdir(fname):
             continue
         try:
-            st = obspy.read(fname)
+            st = obspy.read(fname)  # Local archives may contain SAC as well as MiniSEED.
         except Exception:
             try:
                 inv = obspy.read_inventory(fname)
@@ -847,7 +846,7 @@ def read_local(local_dir, cache_dir):
             tr.data = np.require(tr.data, dtype=np.float32)
             if hasattr(tr.stats, "mseed"):
                 del tr.stats.mseed
-        st.write(os.path.join(out_dir, sid + ".mseed"), format="MSEED")
+        write_mseed(st, os.path.join(out_dir, sid + ".mseed"))
         rows[net + "." + code] = (net, code, loc, cha, coords[sid][0], coords[sid][1])
         if not has_response:
             print("  local trace %s has no instrument response, used as is" % sid)
@@ -974,7 +973,7 @@ def preprocess(
         need1 = t_p - T_GAP_BEFORE
         need2 = t_p + t_end + T_GAP_AFTER_END
         try:
-            st = obspy.read(wfile)
+            st = read_mseed(wfile)
             # Join segments; a gap leaves a masked stretch, which split()
             # turns back into separate gap-free pieces.
             st.merge(method=0)

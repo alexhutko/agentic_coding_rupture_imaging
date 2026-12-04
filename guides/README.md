@@ -65,7 +65,7 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 | `--trace-policy music` | Normalize by the first 30 s standard deviation and weight stations equally. Default for MUSIC and Compare. |
 | `--station-weights equal` or `density` | Override only the weights. With density weighting, each station receives 1/(1 + number of accepted neighbors within 250 km). |
 
-This pair compares the Gorkha European array with and without its published slowness correction. Both commands restrict selection to stations covered by the same table. The first run fetches the data. The second uses the same local records. Each writes to its own directory. In the worked Gorkha test, both used identical shifts, weights and trace divisors for all 362 accepted channels.
+This pair compares the Gorkha European array with and without its published slowness correction. Both commands restrict selection to stations covered by the same table. The first run fetches the data. The second uses the same local records. Each writes to its own directory. The published comparison uses identical P shifts, weights and normalization for all 361 accepted stations.
 
 ```sh
 run_rupture_imaging --method compare --preset full --event Gorkha --azimuth 315 --corrections slowness

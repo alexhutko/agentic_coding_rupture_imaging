@@ -31,7 +31,7 @@ def wrapped_markdown(source):
     title = TEXT_TITLES.get(source.name)
     if title is None and (source.suffix != ".txt" or max(map(len, original.splitlines()), default=0) <= 100):
         return
-    title = title or source.stem.replace("_", " ")
+    title = title or source.stem.replace("_", " ").replace("beam interval", "stack sampling")
     if source.parent == REPO:
         pdf = f"pdfs/{source.stem}.pdf"
     else:
@@ -160,6 +160,9 @@ def print_docs(names):
         )
         if name == "guides/README.md":
             extra += "pre,table{break-inside:avoid}td:first-child{min-width:23%}"
+        if name == "paper/comparisons/README.md":
+            # Put the six-event portrait figure on the page with its introduction.
+            extra += "p>img{display:block;max-height:6.35in;object-fit:contain;margin:auto}"
         body = re.sub(
             r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>",
             r"<figure>\1<figcaption>\2</figcaption></figure>",

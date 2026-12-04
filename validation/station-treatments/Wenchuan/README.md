@@ -28,6 +28,6 @@
 
 ## Travel-time calibration
 
-Usable relative P times for 3 of 8 measured aftershocks. Four usable locations required.. Ordinary P times were used.
+Usable relative P times for 3 of 8 measured aftershocks. Four usable locations are needed to test the correction. Ordinary P times were used.
 
 [All six earthquakes](../README.md) · [Three-method comparison](../../compressive-sensing/events/Wenchuan/README.md) · [Print](../../../pdfs/validation/station-treatments/Wenchuan/README.pdf)

@@ -205,8 +205,9 @@ def main(argv=None):
         help="peak/density or standard-deviation/equal",
     )
     parser.add_argument("--station-weights", choices=("equal", "density"))
+    cs_bands = {band.lower(): band for band in ("HF", "LF", "wide", "published-HF", "published-LF")}
     parser.add_argument(
-        "--cs-band", choices=("HF", "LF", "wide", "published-HF", "published-LF"),
+        "--cs-band", choices=cs_bands.values(), type=lambda text: cs_bands.get(text.lower(), text),
         help="Regional comparison band (HF), lower frequencies (LF), or published CS reference band",
     )
     parser.add_argument(

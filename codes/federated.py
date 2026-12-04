@@ -41,6 +41,24 @@ RECOVERY_BACKOFF = 60.0
 CONTROL = "IU MAJO 00 BHZ 2025-06-01T00:00:00 2025-06-01T00:01:00"
 
 
+# ObsPy installs process-wide libmseed logging callbacks for each native call.
+# A concurrent header read, decode or write can replace a callback still in use.
+# Only MiniSEED I/O needs serialization. HTTP transfers run concurrently.
+_mseed_io = Lock()
+
+
+def read_mseed(source, **options):
+    """Decode a local MiniSEED file or downloaded buffer under the I/O lock."""
+    with _mseed_io:
+        return read(source, format="MSEED", **options)
+
+
+def write_mseed(stream, destination):
+    """Write a station stream without racing another libmseed call in this process."""
+    with _mseed_io:
+        stream.write(destination, format="MSEED")
+
+
 def atomic(path, data):
     """Publish the complete public seismic record or receipt with mode 0644."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -312,7 +330,7 @@ class Cache:
                     raise DownloadStopped(f"{provider}: empty known waveform minute")
                 n, s, l, c, begin, end = row.split()
                 try:
-                    st = read(BytesIO(r.content), format="MSEED").select(
+                    st = read_mseed(BytesIO(r.content)).select(
                         network=n, station=s, location="" if l == "--" else l, channel=c
                     )
                 except Exception as exc:
@@ -511,7 +529,7 @@ class Cache:
             if kind == "station":
                 read_inventory(BytesIO(data), format="STATIONXML")
             if kind == "waveform":
-                headers = read(BytesIO(data), format="MSEED", headonly=True)
+                headers = read_mseed(BytesIO(data), headonly=True)
                 if not control_file.exists():
                     for tr in headers:
                         if tr.stats.endtime - tr.stats.starttime >= 62:
@@ -793,7 +811,7 @@ class BulkProvider:
                     )
                     if not raw:
                         continue
-                    for tr in read(BytesIO(raw), format="MSEED"):
+                    for tr in read_mseed(BytesIO(raw)):
                         if tr.stats.npts < 2:
                             self.federation.failures.append(
                                 f"{tr.id}: empty or single-sample waveform record"

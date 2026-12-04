@@ -189,8 +189,14 @@ def render_event(row, preset, rebuild=False):
     dest = destination(name, preset)
     scratch = RUN / ("one-second" if rebuild else "work") / preset / name
     scratch.mkdir(parents=True, exist_ok=True)
-    if not rebuild and (dest / "README.md").is_file():
-        return
+    if (dest / "README.md").is_file():
+        if not rebuild:
+            return
+        # Another worker may already have exchanged the completed one-second
+        # images while this event was waiting for its lock.
+        old_settings = list(dest.glob("*/*_settings.tsv"))
+        if old_settings and all(float(settings(f)["source_step_s"]) == 1 for f in old_settings):
+            return
     if preset == "full" and not all(
         (destination(n, "fast") / "README.md").is_file() for n in events()
     ):

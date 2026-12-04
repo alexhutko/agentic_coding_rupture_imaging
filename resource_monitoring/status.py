@@ -459,7 +459,7 @@ def refresh():
           "production figures, movies and data credits. reference_results/README.md contains the "
           "separate development comparisons. guides/README.md gives worked commands and all shared "
           "station controls. paper/README.md, paper/supporting-information.md and "
-          "paper/comparisons/README.md give the interpretation, four-event measurements and movies. "
+          "paper/comparisons/README.md give the interpretation, six-event measurements and movies. "
           "validation/README.md indexes data selection and BP parameter tuning.\n"
           "\nRunning operations\n"
           "The host stores final BP outcomes under results/backprojection/progress in the project "

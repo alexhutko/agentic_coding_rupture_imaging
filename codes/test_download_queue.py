@@ -94,6 +94,23 @@ class DownloadTests(unittest.TestCase):
     def send(self, path, run=None, kind="waveform"):
         return federated.exchange(self.url + path, run=run or self.run_, kind=kind)
 
+    def test_concurrent_miniseed_headers_and_samples_are_preserved(self):
+        from io import BytesIO
+        import numpy as np
+        from obspy import Stream, Trace
+        from federated import read_mseed, write_mseed
+
+        def round_trip(number):
+            wave = np.arange(1600, dtype=np.int32) + number
+            buffer = BytesIO()
+            write_mseed(Stream([Trace(wave)]), buffer)
+            raw = buffer.getvalue()
+            self.assertEqual(read_mseed(BytesIO(raw), headonly=True)[0].stats.npts, len(wave))
+            np.testing.assert_array_equal(read_mseed(BytesIO(raw))[0].data, wave)
+
+        with ThreadPoolExecutor(max_workers=6) as workers:
+            list(workers.map(round_trip, range(18)))
+
     def test_workers_share_pacing_and_slots(self):
         # Separate event processes use the same file on disk.
         with multiprocessing.get_context("spawn").Pool(4) as pool:

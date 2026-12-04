@@ -38,7 +38,7 @@ python codes/plot_peak_thresholds.py paper/comparisons --event Wenchuan \
 
 ## Run MUSIC for a catalog earthquake
 
-This retrieves public waveforms for Palu and aligns the first P before imaging. Add `--preset full` for the 2 km grid and movie. The separately archived comparison with Meng, Bao and Feng’s original MATLAB code documents the solver validation. [Authors’ software and data](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Solver comparison](../validation/music-solver/README.md)
+This retrieves public waveforms for Palu and aligns the first P before imaging. Both presets make a movie. Add `--preset full` for the 2 km grid. The separately archived comparison with Meng, Bao and Feng’s original MATLAB code documents the solver validation. [Authors’ software and data](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Solver comparison](../validation/music-solver/README.md)
 
 ```sh
 run_rupture_imaging --method MUSIC --event Palu
@@ -46,7 +46,7 @@ run_rupture_imaging --method MUSIC --event Palu
 
 ## Apply aftershock slowness corrections
 
-Measure the apparent locations of early aftershock P pulses using the same aperture and passband as the mainshock. Supply those positions alongside independent catalog locations. Three noncollinear events determine an offset and two horizontal gradients at each station. Additional earthquakes allow a withheld-event test. The distributed Maduo example uses its own P table and reference station. [Input tables, units and worked example](../validation/sebp/README.md) · [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
+Locate the first P arrivals from earlier nearby earthquakes, aftershocks, or both, using the mainshock stations and passband. Supply those positions alongside independent catalog locations. Three noncollinear events determine an offset and two horizontal gradients at each station. Additional earthquakes allow a withheld-event test. The distributed Maduo example uses its own P table and reference station. [Input tables, units and worked example](../validation/sebp/README.md) · [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
 
 ```sh
 python codes/fit_sebp.py --stations validation/sebp/Maduo_stations.tsv \
