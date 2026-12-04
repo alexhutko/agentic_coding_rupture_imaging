@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 63/401
+Completed outcomes · Fast 401/401 · Full 67/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -178,7 +178,7 @@ Completed outcomes · Fast 401/401 · Full 63/401
 | 2011-01-01 · M 7.0 - 26 km NNE of El Hoyo, Argentina | [2 arrays](2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/fast/README.md) | Pending |
 | 2011-01-02 · M 7.2 - 42 km NNW of Carahue, Chile | [3 arrays](2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/fast/README.md) | Pending |
 | 2011-01-13 · M 7.0 - 118 km NNE of Tadine, New Caledonia | [2 arrays](2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/fast/README.md) | Pending |
-| 2011-01-18 · M 7.2 - 46 km WSW of Dalbandin, Pakistan | [4 arrays](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/fast/README.md) | Pending |
+| 2011-01-18 · M 7.2 - 46 km WSW of Dalbandin, Pakistan | [4 arrays](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/fast/README.md) | [4 arrays](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md) |
 | 2011-03-09 · M 7.3 - 120 km SE of ?funato, Japan | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/fast/README.md) | Pending |
 | 2011-03-11 · M 9.1 - 2011 Great Tohoku Earthquake, Japan | [8 arrays](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/fast/README.md) | Pending |
 | 2011-03-11 · M 7.9 - 47 km E of ?arai, Japan | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/fast/README.md) | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) |
@@ -235,7 +235,7 @@ Completed outcomes · Fast 401/401 · Full 63/401
 | 2014-04-11 · M 7.1 - 56 km WSW of Panguna, Papua New Guinea | [5 arrays](2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/fast/README.md) | Pending |
 | 2014-04-12 · M 7.6 - 93 km SSE of Kirakira, Solomon Islands | [5 arrays](2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/fast/README.md) | Pending |
 | 2014-04-13 · M 7.4 - 112 km S of Kirakira, Solomon Islands | [4 arrays](2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/fast/README.md) | Pending |
-| 2014-04-18 · M 7.2 - 9 km ENE of Coyuquilla Norte, Mexico | [3 arrays](2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/fast/README.md) | Pending |
+| 2014-04-18 · M 7.2 - 9 km ENE of Coyuquilla Norte, Mexico | [3 arrays](2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/fast/README.md) | [3 arrays](2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/full/README.md) |
 | 2014-04-19 · M 7.5 - 70 km SW of Panguna, Papua New Guinea | [4 arrays](2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/fast/README.md) | Pending |
 | 2014-06-23 · M 7.9 - Rat Islands, Aleutian Islands, Alaska | [4 arrays](2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/fast/README.md) | Pending |
 | 2014-10-09 · M 7.0 - southern East Pacific Rise | [4 arrays](2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/fast/README.md) | Pending |
@@ -331,7 +331,7 @@ Completed outcomes · Fast 401/401 · Full 63/401
 | 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | Pending |
 | 2021-08-11 · M 7.1 - 60 km ENE of Pondaguitan, Philippines | [4 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/fast/README.md) | Pending |
 | 2021-08-12 · M 7.5 - South Sandwich Islands region | [3 arrays](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/fast/README.md) | Pending |
-| 2021-08-12 · M 8.1 - 2021 South Sandwich Islands Earthquake | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/fast/README.md) | Pending |
+| 2021-08-12 · M 8.1 - 2021 South Sandwich Islands Earthquake | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/fast/README.md) | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) |
 | 2021-08-14 · M 7.2 - Nippes, Haiti | [4 arrays](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/fast/README.md) | Pending |
 | 2021-08-22 · M 7.1 - South Sandwich Islands region | [4 arrays](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/fast/README.md) | Pending |
 | 2021-09-08 · M 7.0 - Acapulco, Mexico | [3 arrays](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/fast/README.md) | Pending |
@@ -372,7 +372,7 @@ Completed outcomes · Fast 401/401 · Full 63/401
 | 2024-01-01 · M 7.5 - 2024 Noto Peninsula, Japan Earthquake | [2 arrays](2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/fast/README.md) | Pending |
 | 2024-01-22 · M 7.0 - 128 km WNW of Aykol, China | [5 arrays](2024/2024_01_22_M7.0_Aykol_China_us7000lsze/fast/README.md) | Pending |
 | 2024-04-02 · M 7.4 - 15 km S of Hualien City, Taiwan | [3 arrays](2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/fast/README.md) | Pending |
-| 2024-06-28 · M 7.2 - 10 km WSW of Atiquipa, Peru | [3 arrays](2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/fast/README.md) | Pending |
+| 2024-06-28 · M 7.2 - 10 km WSW of Atiquipa, Peru | [3 arrays](2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/fast/README.md) | [3 arrays](2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) |
 | 2024-07-11 · M 7.1 - 106 km WSW of Sangay, Philippines | [5 arrays](2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/fast/README.md) | Pending |
 | 2024-07-19 · M 7.4 - 41 km ESE of San Pedro de Atacama, Chile | [4 arrays](2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/fast/README.md) | Pending |
 | 2024-08-08 · M 7.1 - 2024 Hyuganada Sea, Japan Earthquake | [3 arrays](2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/fast/README.md) | Pending |
