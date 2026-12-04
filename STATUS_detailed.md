@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 15:10:00 UTC
-AI dollars, estimated  $486.29 cumulative | cap $1000
-AI time, estimated     max/standard 14.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              201.9537 core-h | now 2.9 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:20:00 UTC
+AI dollars, estimated  $490.57 cumulative | cap $1000
+AI time, estimated     max/standard 14.92 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              202.2329 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.49 GB | cap 500 GB
-AI estimate through    2026-12-04 15:09:44 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           296.58 GB | cap 500 GB
+AI estimate through    2026-12-04 15:19:40 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -61,15 +61,15 @@ Forecast               One-CPU multi-CMT on prepared displacement and PREM Green
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 15:10:00 UTC
-AI dollars, estimated  $486.29 cumulative | cap $1000
-AI time, estimated     max/standard 14.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              201.9537 core-h | now 2.9 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:20:00 UTC
+AI dollars, estimated  $490.57 cumulative | cap $1000
+AI time, estimated     max/standard 14.92 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              202.2329 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.49 GB | cap 500 GB
-AI estimate through    2026-12-04 15:09:44 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           296.58 GB | cap 500 GB
+AI estimate through    2026-12-04 15:19:40 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -132,15 +132,15 @@ second, with integrated opening and closing maps.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 15:10:00 UTC
-AI dollars, estimated  $486.29 cumulative | cap $1000
-AI time, estimated     max/standard 14.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              201.9537 core-h | now 2.9 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:20:00 UTC
+AI dollars, estimated  $490.57 cumulative | cap $1000
+AI time, estimated     max/standard 14.92 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              202.2329 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.49 GB | cap 500 GB
-AI estimate through    2026-12-04 15:09:44 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           296.58 GB | cap 500 GB
+AI estimate through    2026-12-04 15:19:40 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -228,15 +228,15 @@ substantially more northern moment than this inversion.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 15:10:00 UTC
-AI dollars, estimated  $486.29 cumulative | cap $1000
-AI time, estimated     max/standard 14.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              201.9537 core-h | now 2.9 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:20:00 UTC
+AI dollars, estimated  $490.57 cumulative | cap $1000
+AI time, estimated     max/standard 14.92 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              202.2329 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.49 GB | cap 500 GB
-AI estimate through    2026-12-04 15:09:44 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           296.58 GB | cap 500 GB
+AI estimate through    2026-12-04 15:19:40 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
