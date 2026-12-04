@@ -16,5 +16,3 @@ Rupture migration by array · [BP](2015_11_24_M7.6_Inapari_Peru_us100040x6_BP_fi
 | Antarctica (azimuth 170°) | 11 | 0.25–1 | Ordinary iasp91. 1 eligible nearby earthquakes | [P records](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_stations_and_P.pdf) · [roster](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_stations.tsv) | [BP](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_BP_fig2_summary.pdf) · [MUSIC](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_MUSIC_fig2_summary.pdf) | [BP](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_BP_fig4_resolution.pdf) · [MUSIC](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_MUSIC_fig4_resolution.pdf) | [BP](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_BP.mp4) · [MUSIC](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_MUSIC.mp4) · [paired](ANT_az170/2015_11_24_M7.6_Inapari_Peru_us100040x6_ANT_az170_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
-
-[Print event page](../../../../pdfs/paired_results/2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.pdf)
