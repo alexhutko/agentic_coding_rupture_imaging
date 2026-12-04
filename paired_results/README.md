@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 107/401
+Completed outcomes · Fast 401/401 · Full 109/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -49,7 +49,7 @@ Completed outcomes · Fast 401/401 · Full 107/401
 | 2002-09-08 · M 7.6 - 68 km ESE of Aitape, Papua New Guinea | [4 arrays](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/fast/README.md) | [4 arrays](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) |
 | 2002-10-10 · M 7.6 - 102 km SSE of Manokwari, Indonesia | [4 arrays](2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/fast/README.md) | [4 arrays](2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/full/README.md) |
 | 2002-11-02 · M 7.4 - 50 km NW of Sinabang, Indonesia | [4 arrays](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/fast/README.md) | [4 arrays](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/full/README.md) |
-| 2002-11-03 · M 7.9 - 2002 Denali Fault, Alaska Earthquake | [6 arrays](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/fast/README.md) | Pending |
+| 2002-11-03 · M 7.9 - 2002 Denali Fault, Alaska Earthquake | [6 arrays](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/fast/README.md) | [6 arrays](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.md) |
 | 2002-11-17 · M 7.3 - 262 km E of Dolinsk, Russia | [5 arrays](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/fast/README.md) | [5 arrays](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/full/README.md) |
 | 2003-01-20 · M 7.3 - 126 km W of Kirakira, Solomon Islands | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/fast/README.md) | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/full/README.md) |
 | 2003-01-22 · M 7.6 - 16 km SSW of Cuyutlán, Mexico | [3 arrays](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/fast/README.md) | [3 arrays](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.md) |
@@ -61,7 +61,7 @@ Completed outcomes · Fast 401/401 · Full 107/401
 | 2003-08-04 · M 7.6 - Scotia Sea | [2 arrays](2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/fast/README.md) | [2 arrays](2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/full/README.md) |
 | 2003-08-21 · M 7.2 - 56 km NW of Te Anau, New Zealand | [2 arrays](2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/fast/README.md) | [2 arrays](2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md) |
 | 2003-09-25 · M 8.2 - 2003 Tokachi-Oki Earthquake | [5 arrays](2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/fast/README.md) | [5 arrays](2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md) |
-| 2003-09-25 · M 7.4 - 119 km ESE of Shizunai-furukawach?, Japan | [3 arrays](2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/fast/README.md) | Pending |
+| 2003-09-25 · M 7.4 - 119 km ESE of Shizunai-furukawach?, Japan | [3 arrays](2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/fast/README.md) | [3 arrays](2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/full/README.md) |
 | 2003-09-27 · M 7.3 - 29 km S of Aktash, Russia | [5 arrays](2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/fast/README.md) | Pending |
 | 2003-10-31 · M 7.0 - 133 km ESE of Ishinomaki, Japan | [5 arrays](2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/fast/README.md) | Pending |
 | 2003-11-17 · M 7.8 - Rat Islands, Aleutian Islands, Alaska | [5 arrays](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/fast/README.md) | [5 arrays](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.md) |
