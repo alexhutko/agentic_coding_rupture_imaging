@@ -6,16 +6,16 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-04 07:10:05 UTC
-AI dollars, estimated  $452.00 cumulative | cap $1000
-AI time, estimated     max/standard 13.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              190.1232 core-h | now 23.8 busy | peak 50.9 | cap 50
-CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 07:20:03 UTC
+AI dollars, estimated  $453.77 cumulative | cap $1000
+AI time, estimated     max/standard 13.80 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              193.4876 core-h | now 14.6 busy | peak 50.9 | cap 50
+CPU allocation         27 reserved (27 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           280.00 GB | cap 500 GB
-AI estimate through    2026-12-04 07:09:53 UTC | unpriced or missing 0
-Active worker groups   50 | within limits | reasoning floor xhigh; validation and
+Project disk           282.37 GB | cap 500 GB
+AI estimate through    2026-12-04 07:20:02 UTC | unpriced or missing 0
+Active worker groups   27 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -29,10 +29,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 285/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 286/401 | aftershock
     calibration
                        only in full
-One-second revisions   562 earlier event/preset runs checked | 434 pushed
+One-second revisions   644 earlier event/preset runs checked | 508 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
