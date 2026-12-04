@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 373/401
+Completed outcomes · Fast 401/401 · Full 374/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -379,7 +379,7 @@ Completed outcomes · Fast 401/401 · Full 373/401
 | 2024-08-17 · M 7.0 - 102 km E of Petropavlovsk-Kamchatsky, Russia | [3 arrays](2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/fast/README.md) | [3 arrays](2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) |
 | 2024-12-05 · M 7.0 - 2024 Offshore Cape Mendocino, California Earthquake | [6 arrays](2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/fast/README.md) | [6 arrays](2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) |
 | 2024-12-17 · M 7.3 - 24 km WNW of Port-Vila, Vanuatu | [2 arrays](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/fast/README.md) | [2 arrays](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) |
-| 2025-01-07 · M 7.1 - 2025 Southern Tibetan Plateau Earthquake | [4 arrays](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/fast/README.md) | Pending |
+| 2025-01-07 · M 7.1 - 2025 Southern Tibetan Plateau Earthquake | [4 arrays](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/fast/README.md) | [4 arrays](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) |
 | 2025-02-08 · M 7.6 - 210 km SSW of George Town, Cayman Islands | [3 arrays](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/fast/README.md) | [3 arrays](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) |
 | 2025-03-28 · M 7.7 - 2025 Mandalay, Burma (Myanmar) Earthquake | [6 arrays](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/fast/README.md) | Pending |
 | 2025-03-30 · M 7.0 - 61 km SSE of Pangai, Tonga | [3 arrays](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/fast/README.md) | Pending |
