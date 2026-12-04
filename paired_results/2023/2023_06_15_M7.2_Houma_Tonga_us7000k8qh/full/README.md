@@ -17,3 +17,5 @@ Rupture migration by array · [BP](2023_06_15_M7.2_Houma_Tonga_us7000k8qh_BP_fig
 | Antarctica and southern South America | 14 | 0.25–1 | Ordinary iasp91. 3 eligible nearby earthquakes | [P records](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_stations_and_P.pdf) · [roster](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_stations.tsv) | [BP](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_BP_fig2_summary.pdf) · [MUSIC](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_MUSIC_fig2_summary.pdf) | [BP](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_BP_fig4_resolution.pdf) · [MUSIC](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_MUSIC_fig4_resolution.pdf) | [BP](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_BP.mp4) · [MUSIC](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_MUSIC.mp4) · [paired](ANT_az160/2023_06_15_M7.2_Houma_Tonga_us7000k8qh_ANT_az160_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/full/README.pdf)
