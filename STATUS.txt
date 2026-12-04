@@ -1,16 +1,16 @@
-RUPTURE IMAGING   2026-12-04 15:00:00 UTC
-AI dollars, estimated  $480.35 cumulative | cap $1000
-AI time, estimated     max/standard 14.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              201.8685 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:10:00 UTC
+AI dollars, estimated  $486.29 cumulative | cap $1000
+AI time, estimated     max/standard 14.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              201.9537 core-h | now 2.9 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.47 GB | cap 500 GB
-AI estimate through    2026-12-04 08:20:56 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           296.49 GB | cap 500 GB
+AI estimate through    2026-12-04 15:09:44 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Four-method reference comparisons complete. Full BP/MUSIC catalog in
-                       production.
+Phase                  Testing multi-CMT record length and source count, regional P coverage
+                       and frequency selection.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
@@ -29,13 +29,13 @@ Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or 
 Current constraint     Inspect the paired catalog index for event outcomes, figures and
                        aftershock assessments.
 Questions for operator  No investigator decision is pending. | Current_sticking_points.md
-Reference validation is complete for second-root BP, MUSIC, compressive sensing and
-                       multi-CMT. The full paired BP/MUSIC catalog continues at nice +10.
+All 401 BP/MUSIC events have outcomes in both presets. Checking the multi-CMT source counts
+                       and record lengths against the literature and assessing additional P
+                       arrays.
 Eight multi-CMT inversions were tested on independently downloaded stations. The same six
                        earthquakes have four-method maps and one-second movies.
-Next milestone         Continue the full paired catalog on the existing resource-limited
-                       controller. Inspect per-array correction evidence and publish
-                       completed figures and movies on the ten-minute cycle.
+Next milestone         Publish the source-count and short-record tests with the regional
+                       station coverage, four-method figures and credited method guides.
 Forecast               One-CPU multi-CMT on prepared displacement and PREM Green functions
                        took 4.5–5.4 s fast on three cases and 7.8–17.2 s full for ordinary
                        reference records. Nine-hour Sumatra took 127 s. Downloads took
