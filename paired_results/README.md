@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 134/401
+Completed outcomes · Fast 401/401 · Full 135/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -97,7 +97,7 @@ Completed outcomes · Fast 401/401 · Full 134/401
 | 2006-01-02 · M 7.2 - Fiji region | [6 arrays](2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/fast/README.md) | [6 arrays](2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/full/README.md) |
 | 2006-01-27 · M 7.6 - 196 km S of Ambon, Indonesia | [5 arrays](2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/fast/README.md) | [5 arrays](2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/full/README.md) |
 | 2006-02-22 · M 7.0 - 160 km SE of Chipinge, Zimbabwe | [6 arrays](2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/fast/README.md) | [6 arrays](2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/full/README.md) |
-| 2006-04-20 · M 7.6 - 80 km NE of Tilichiki, Russia | [7 arrays](2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/fast/README.md) | Pending |
+| 2006-04-20 · M 7.6 - 80 km NE of Tilichiki, Russia | [7 arrays](2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/fast/README.md) | [7 arrays](2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/full/README.md) |
 | 2006-05-03 · M 8.0 - 2006 Tonga Earthquake | [6 arrays](2006/2006_05_03_M8.0_Tonga_usp000eg5g/fast/README.md) | [6 arrays](2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.md) |
 | 2006-05-16 · M 7.4 - Kermadec Islands region | [6 arrays](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/fast/README.md) | [6 arrays](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/full/README.md) |
 | 2006-07-17 · M 7.7 - 226 km SSW of Singaparna, Indonesia | [4 arrays](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/fast/README.md) | [4 arrays](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/full/README.md) |
