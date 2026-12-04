@@ -11,5 +11,3 @@ Rupture migration by array · [BP](2023_11_08_M7.1_Banda_Sea_us7000l9h4_BP_fig5_
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
 |---|---:|---|---|---|---|---|---|
 | Africa (azimuth 270°) | 12 | 0.25–1 | Ordinary iasp91 | [P records](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_stations_and_P.pdf) · [roster](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_stations.tsv) | [BP](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_BP_fig2_summary.pdf) · [MUSIC](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_MUSIC_fig2_summary.pdf) | [BP](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_BP_fig4_resolution.pdf) · [MUSIC](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_MUSIC_fig4_resolution.pdf) | [BP](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_BP.mp4) · [MUSIC](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_MUSIC.mp4) · [paired](AF_az270/2023_11_08_M7.1_Banda_Sea_us7000l9h4_AF_az270_comparison.mp4) |
-
-[Print event page](../../../../pdfs/paired_results/2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/fast/README.pdf)
