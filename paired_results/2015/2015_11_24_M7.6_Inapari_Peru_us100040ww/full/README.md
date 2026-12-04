@@ -16,3 +16,5 @@ Rupture migration by array · [BP](2015_11_24_M7.6_Inapari_Peru_us100040ww_BP_fi
 | Africa (azimuth 90°) | 13 | 0.25–1 | Ordinary iasp91. 1 eligible nearby earthquakes | [P records](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_stations_and_P.pdf) · [roster](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_stations.tsv) | [BP](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_BP_fig2_summary.pdf) · [MUSIC](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_MUSIC_fig2_summary.pdf) | [BP](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_BP_fig4_resolution.pdf) · [MUSIC](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_MUSIC_fig4_resolution.pdf) | [BP](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_BP.mp4) · [MUSIC](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_MUSIC.mp4) · [paired](AF_az090/2015_11_24_M7.6_Inapari_Peru_us100040ww_AF_az090_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/full/README.pdf)
