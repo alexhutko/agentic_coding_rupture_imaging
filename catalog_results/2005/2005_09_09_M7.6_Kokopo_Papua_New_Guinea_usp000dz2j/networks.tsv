@@ -16,9 +16,10 @@ IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org
 IU	16	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 KN	10	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
 KZ	4	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+MY	3	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
 NN	1	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
 PO	8	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
-PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 TA	29	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TW	13	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 UO	1	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
