@@ -16,5 +16,3 @@ Rupture migration by array · [BP](2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_BP_
 | Australia (azimuth 190°) | 19 | 0.25–1 | Ordinary iasp91. 1 eligible nearby earthquakes | [P records](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_stations_and_P.pdf) · [roster](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_stations.tsv) | [BP](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_BP_fig2_summary.pdf) · [MUSIC](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_MUSIC_fig2_summary.pdf) | [BP](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_BP_fig4_resolution.pdf) · [MUSIC](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_MUSIC_fig4_resolution.pdf) | [BP](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_BP.mp4) · [MUSIC](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_MUSIC.mp4) · [paired](AU_az190/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8_AU_az190_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
-
-[Print event page](../../../../pdfs/paired_results/2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/full/README.pdf)
