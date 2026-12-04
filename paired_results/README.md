@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 164/401
+Completed outcomes · Fast 401/401 · Full 166/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -152,10 +152,10 @@ Completed outcomes · Fast 401/401 · Full 164/401
 | 2009-10-07 · M 7.4 - 143 km NW of Sola, Vanuatu | [2 arrays](2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/fast/README.md) | [2 arrays](2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/full/README.md) |
 | 2009-11-09 · M 7.3 - 77 km ENE of Ba, Fiji | [6 arrays](2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/fast/README.md) | [6 arrays](2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/full/README.md) |
 | 2010-01-03 · M 7.1 - 94 km SE of Gizo, Solomon Islands | [2 arrays](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/fast/README.md) | [2 arrays](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) |
-| 2010-01-12 · M 7.0 - 10 km SE of Léogâne, Haiti | [4 arrays](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/fast/README.md) | Pending |
+| 2010-01-12 · M 7.0 - 10 km SE of Léogâne, Haiti | [4 arrays](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/fast/README.md) | [4 arrays](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) |
 | 2010-02-26 · M 7.0 - 70 km SE of Katsuren-haebaru, Japan | [5 arrays](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/fast/README.md) | [5 arrays](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) |
 | 2010-02-27 · M 8.8 - 2010 Maule, Chile Earthquake | [6 arrays](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/fast/README.md) | Pending |
-| 2010-02-27 · M 7.4 - 124 km W of Lebu, Chile | [2 arrays](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/fast/README.md) | Pending |
+| 2010-02-27 · M 7.4 - 124 km W of Lebu, Chile | [2 arrays](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/fast/README.md) | [2 arrays](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) |
 | 2010-03-11 · M 7.0 - 52 km NW of Santa Cruz, Chile | [3 arrays](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/fast/README.md) | Pending |
 | 2010-04-04 · M 7.2 - The 2010 Sierra El Mayor, B.C., Mexico Earthquake | [5 arrays](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/fast/README.md) | Pending |
 | 2010-04-06 · M 7.8 - 75 km E of Sinabang, Indonesia | [5 arrays](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/fast/README.md) | [5 arrays](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.md) |
