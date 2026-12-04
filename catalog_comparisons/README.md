@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links the individual movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 397/401 · Full 0/401
+Completed outcomes · Fast 401/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -343,11 +343,13 @@ Completed outcomes · Fast 397/401 · Full 0/401
 | 2022-03-31 · M 7.0 - southeast of the Loyalty Islands | [3 arrays](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/fast/README.md) | Pending |
 | 2022-05-26 · M 7.2 - 10 km W of Azángaro, Peru | [2 arrays](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/fast/README.md) | Pending |
 | 2022-07-27 · M 7.0 - 11 km NE of Bantay, Philippines | [3 arrays](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/fast/README.md) | Pending |
+| 2022-09-10 · M 7.6 - 70 km E of Kainantu, Papua New Guinea | [1 array](2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/fast/README.md) | Pending |
 | 2022-09-14 · M 7.0 - 209 km SSE of Isangel, Vanuatu | [1 array](2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/fast/README.md) | Pending |
 | 2022-09-19 · M 7.6 - 35 km SSW of Aguililla, Mexico | [3 arrays](2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/fast/README.md) | Pending |
 | 2022-11-09 · M 7.0 - south of the Fiji Islands | [1 array](2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/fast/README.md) | Pending |
 | 2022-11-11 · M 7.3 - 205 km ESE of Neiafu, Tonga | [2 arrays](2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/fast/README.md) | Pending |
 | 2022-11-12 · M 7.0 - Fiji region | [2 arrays](2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/fast/README.md) | Pending |
+| 2022-11-22 · M 7.0 - 18 km SW of Malango, Solomon Islands | [2 arrays](2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/fast/README.md) | Pending |
 | 2023-01-08 · M 7.0 - 23 km WNW of Port-Olry, Vanuatu | [2 arrays](2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/fast/README.md) | Pending |
 | 2023-01-09 · M 7.6 - Pulau Pulau Tanimbar, Indonesia | [1 array](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/fast/README.md) | Pending |
 | 2023-01-18 · M 7.0 - 156 km NW of Tobelo, Indonesia | [1 array](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/fast/README.md) | Pending |
@@ -400,6 +402,7 @@ Completed outcomes · Fast 397/401 · Full 0/401
 | 2026-04-20 · M 7.4 - 102 km ENE of Miyako, Japan | [4 arrays](2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/fast/README.md) | Pending |
 | 2026-06-07 · M 7.8 - 25 km SW of Kablalan, Philippines | [5 arrays](2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/fast/README.md) | Pending |
 | 2026-06-24 · M 7.2 - 20 km E of San Felipe, Venezuela | [3 arrays](2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/fast/README.md) | Pending |
+| 2026-06-24 · M 7.5 - 20 km W of Catia La Mar, Venezuela | [1 array](2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/fast/README.md) | Pending |
 | 2026-07-17 · M 7.3 - 60 km WSW of Puerto Madero, Mexico | [3 arrays](2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/fast/README.md) | Pending |
 | 2026-08-10 · M 7.4 - 4 km SSW of San José del Palmar, Colombia | [3 arrays](2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/fast/README.md) | Pending |
 | 2026-08-14 · M 7.8 - 66 km NNW of Ende, Indonesia | [8 arrays](2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/fast/README.md) | Pending |
