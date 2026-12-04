@@ -260,8 +260,11 @@ def image(job):
                 if rule["event"] == case:
                     stamp.update(repr(sorted(rule.items())).encode())
         digest = stamp.hexdigest()
+        edition_start = ROOT / ".status/native-catalog-rerun"
         if (
             report.exists()
+            and (mode == "snapshot" or not edition_start.exists()
+                 or report.stat().st_mtime_ns >= edition_start.stat().st_mtime_ns)
             and ("signature\t" + digest + "\n") in report.read_text()
             and "state\timaged\n" in report.read_text()
         ):

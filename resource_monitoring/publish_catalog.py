@@ -151,7 +151,7 @@ def sync(jobs, force, if_idle=False):
         if not force and prior.get("progress_stamp") == stamp:
             return
         science = STATE / "science-env/bin/python"
-        guard = [sys.executable, str(REPO / "resource_monitoring/resources.py")]
+        guard = [sys.executable, str(REPO / "resource_monitoring/resources.py"), "--wait"]
         build = [
             *guard,
             "--cpus",

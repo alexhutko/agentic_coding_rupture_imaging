@@ -407,6 +407,8 @@ def main():
         ledger_path = STATE / "catalog-media-stamps.json"
         ledger = json.loads(ledger_path.read_text()) if ledger_path.exists() else {}
         pending = {}
+        edition = STATE / "native-catalog-rerun"
+        since = edition.stat().st_mtime_ns if edition.exists() else None
         for row in rows:
             name = row["event_name"]
             if (
@@ -416,6 +418,9 @@ def main():
                 or args.event
                 and name != args.event
             ):
+                continue
+            report = RESULTS / "progress" / (name + ".tsv")
+            if since is not None and (not report.exists() or report.stat().st_mtime_ns < since):
                 continue
             info = receipt(name)
             if info.get("state") in {"imaged", "no usable array", "provider-limited acquisition", "acquisition failed"}:
