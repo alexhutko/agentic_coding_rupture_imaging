@@ -4,7 +4,7 @@
 
 **[MUSIC](music.md)** locates coherent P radiation from the phase differences across an array. A fixed reference window suppresses apparent source motion as the wave train changes. The peak measures coherence. The Vanuatu example takes about 13–17 s. The Python implementation follows Meng, Bao and Feng’s MATLAB MUSICBP. [Authors’ code](https://github.com/lsmeng/MUSICBP) · [Meng et al., reference windows](https://doi.org/10.5047/eps.2012.05.010)
 
-**[Compressive sensing (CS)](compressive-sensing.md)** fits a small number of simultaneously radiating sources to the P-wave spectra. The smoothing, passband and sparse-source penalty affect how much of the rupture appears. The Tohoku tutorial takes about 46–60 s including BP, MUSIC and the movie. The Python solver follows Jiuxun Yin’s MATLAB CSBP and the complex sparse inversion of Yao and colleagues. [Released source and observations](https://github.com/yinjiuxun/CSBP) · [Yao et al.](https://doi.org/10.1029/2011GL049223) · [Yin, Denolle & Yao](https://doi.org/10.1002/2017JB014265)
+**[Compressive sensing (CS)](compressive-sensing.md)** fits a small number of simultaneously radiating sources to the P-wave spectra. The smoothing, passband and sparse-source penalty affect how much of the rupture appears. The Tohoku tutorial takes about 35–75 s including BP, MUSIC and the movie. The Python solver follows Jiuxun Yin’s MATLAB CSBP and the complex sparse inversion of Yao and colleagues. [Released source and observations](https://github.com/yinjiuxun/CSBP) · [Yao et al.](https://doi.org/10.1029/2011GL049223) · [Yin, Denolle & Yao](https://doi.org/10.1002/2017JB014265)
 
 **[Multiple centroid moment tensors (multi-CMT)](multi-cmt.md)** estimate when and where seismic moment was released and how the focal mechanism changed. Use long-period, three-component displacement and inspect the fit at withheld stations. Allow about 5–33 s for the shorter reference runs and up to 127 s for nine-hour Sumatra. This independent Python inversion follows the published multiple-centroid and W-phase methods and runs the original Fortran QSSP. [Tsai et al.](https://doi.org/10.1029/2005GL023813) · [Duputel et al.](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera](https://doi.org/10.1016/j.pepi.2017.02.004) · [QSSP](https://doi.org/10.1093/gji/ggx259)
 
@@ -13,7 +13,7 @@
 | BP, Vanuatu, 46 stations | 15 s | 20 s | about +15 min |
 | MUSIC, same stations | 13 s | 17 s | about +15 min |
 | Compare BP, MUSIC and CS, same stations | 31 s | 39 s | about +15 min |
-| Tohoku CS tutorial, 148 stations and three methods | 46 s | 60 s | released records, about +17 min for comparable live P data |
+| Tohoku CS tutorial, 148 stations and three methods | 35 s | 75 s | released records, about +17 min for comparable live P data |
 | Multi-CMT, Wharton Basin | 5 s | 13 s | +1 h 25 min |
 | Multi-CMT, Sumatra, first-hour W phase | 10 s | 33 s | +1 h |
 | Multi-CMT, Sumatra, mantle waves | 14 s | 127 s | +9 h 27 min |
@@ -103,7 +103,7 @@ Both P-wave presets use one-second source maps and fixed MUSIC windows every sec
 | Gorkha, Alaska | 36 | −10 to 70 s | 11 s | 16 s |
 | Wharton Basin, Australia | 64 | −10 to 180 s | 18 s | 29 s |
 | Wenchuan, Europe | 634 | −10 to 120 s | 18 s | 42 s |
-| Tohoku, North America (CS, BP and MUSIC) | 148 | −10 to 174 s | 46 s | 60 s |
+| 2011-03-11 Tohoku, North America (BP, MUSIC and CS) | 148 | −10 to 174 s | 35 s | 75 s |
 
 The median mainshock download took **4.7 min** among 230 wide station searches that returned new records. A search for eight Gorkha calibration earthquakes took another 3.2 min with part of the data already on disk. These times vary with the array, data center and host load. [Measured runs](../validation/timing/preset_wall_time.tsv) · [Complete event timings](../validation/timing/README.md)
 

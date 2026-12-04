@@ -60,6 +60,7 @@ def ai_usage(info):
     seen = set()
     hours = defaultdict(float)
     dollars_by_level = defaultdict(float)
+    by_day = {}
     responses = Counter()
     total = 0.0
     latest = 0.0
@@ -169,6 +170,10 @@ def ai_usage(info):
                             group = effort + "." + tier
                             dollars_by_level[group] += price
                             responses[group] += 1
+                            daily = by_day.setdefault(iso(ts)[:10], {}).setdefault(group, {"hours": 0., "dollars": 0., "responses": 0})
+                            daily["hours"] += elapsed / 3600
+                            daily["dollars"] += price
+                            daily["responses"] += 1
                             latest = max(latest, ts)
                         else:
                             missing += 1
@@ -177,7 +182,7 @@ def ai_usage(info):
         raise ValueError("No priced local API usage records")
     return dict(
         dollars=total, hours=dict(hours), dollars_by_level=dict(dollars_by_level),
-        priced_responses=dict(responses), last=latest, unpriced_or_unavailable=missing
+        priced_responses=dict(responses), daily=by_day, last=latest, unpriced_or_unavailable=missing
     )
 
 
@@ -333,6 +338,9 @@ def refresh():
     development = len(dev)
     production = len(catalog) - development
     records = {}
+    rebuild_start = STATE / "native-catalog-rerun"
+    since = rebuild_start.stat().st_mtime_ns if rebuild_start.exists() else None
+    rebuilt = Counter()
     current_sampling = set()
     spaced_events = set()
     scaled_beams = set()
@@ -343,6 +351,8 @@ def refresh():
             )
         if "event" in item:
             records[item["event"]] = item.get("state", "unknown")
+            if since is not None and path.stat().st_mtime_ns >= since:
+                rebuilt[item.get("state", "unknown")] += 1
             if item.get("waveform_sample_hz") in ("50", "50.0") and item.get("trace_delay_method") == "nearest":
                 current_sampling.add(item["event"])
             if item.get("state") == "imaged" and item.get("station_min_spacing_km") in {"10", "10.0"}:
@@ -435,13 +445,18 @@ def refresh():
     elif triple:
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"BP, MUSIC and CS        Fast {triple['fast']}/{len(catalog)} | full {triple['full']}/{len(catalog)} event outcomes")
+    if since is not None:
+        finished = sum(n for state, n in rebuilt.items() if state not in ("imaging", "failed", "unknown", "acquiring"))
+        where = next(i for i, line in enumerate(lines) if line.startswith("Backprojection "))
+        lines[where] = (f"Native BP rebuild      {finished}/{len(catalog)} completed | {rebuilt['imaged']} imaged | "
+                        f"{finished-rebuilt['imaged']} insufficient recordings | {rebuilt['failed']} execution errors")
     gallery = STATE / "catalog-media-published.json"
     if paired and not current_release.exists() and not (STATE/"revision-production-hold").exists():
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"Paired BP and MUSIC     Fast {paired['fast']}/{len(catalog)} event outcomes | "
                      f"full {paired['full']}/{len(catalog)} | aftershock calibration only in full")
     revisions = list((STATE / "one-second-catalog").glob("*/*.json"))
-    if revisions:
+    if revisions and not current_release.exists() and since is None:
         sent = sum(json.loads(file.read_text()).get("published", False) for file in revisions)
         where = next(i for i,line in enumerate(lines) if line.startswith("Development subsets"))
         lines.insert(where, f"One-second revisions   {len(revisions)} earlier event/preset runs checked | {sent} pushed")

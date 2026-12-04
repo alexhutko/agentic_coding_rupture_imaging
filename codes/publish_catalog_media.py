@@ -36,7 +36,6 @@ PANELS = (
     ("fig2_summary", "Beam power and source locations"),
     ("fig3_velocity", "Rupture migration"),
     ("fig4_arf", "Source snapshots and array response"),
-    ("fig6_linear_vs_root", "Linear and second-root stacks"),
     ("anim", "Animation"),
 )
 OUTCOMES = {
@@ -170,6 +169,26 @@ def registry_index():
 def prepare(row):
     name = row["event_name"]
     info = receipt(name)
+    if info.get("state") in {"no usable array", "provider-limited acquisition", "acquisition failed"}:
+        # Keep a citable outcome for every catalog earthquake, including events
+        # that lose a formerly accepted array under the current station tests.
+        dst = event_path(name)
+        dst.mkdir(parents=True, exist_ok=True)
+        place = name.split("_", 4)[4].removesuffix("_" + row["id"]).replace("_", " ")
+        text = (f"# M{row['mag']} {place} · {row['utc'][:10]}\n\n{public_outcome(info)}. "
+                "No array supplied enough accepted direct P waves for a full-preset image. "
+                f"[Earthquake origin]({USGS}{row['id']}) · "
+                "[Station selection](../../../guides/station-selection.md) · [Catalog](../../README.md)\n")
+        station_tables(None, dst, [], row["utc"][:10], {})
+        write_table(dst / "media.tsv", ("filename", "bytes", "sha256"), [])
+        write(dst / "README.md", text, 0o644)
+        print_docs([str((dst / "README.md").relative_to(ROOT))])
+        if receipt(name) != info:
+            raise RuntimeError(f"Event changed during publication: {name}")
+        for file in dst.iterdir():
+            if file.suffix in {".png", ".pdf", ".mp4"}:
+                file.unlink()
+        return name
     if info.get("state") != "imaged":
         return
     src = RESULTS / name
@@ -254,8 +273,6 @@ def prepare(row):
             f"N stations = {a['n_used']}. P-wave passband {a['fmin']:g}–{a['fmax']:g} Hz.",
         ]
         for key, label in PANELS:
-            if key == "fig6_linear_vs_root" and state["par"].get("root_only"):
-                continue
             stem = event_filename(ev, key + "_" + a["name"])
             fn, cap = copy_media(src, dst, stem, key == "anim", manifest)
             section.append(f"**[{label}]({fn})**\n\n{cap}")
@@ -293,6 +310,8 @@ def input_stamp(row, info):
     # A completed catalog result is installed by renaming the whole event
     # directory. Include file stamps to notice a subsequent figure-only redraw.
     digest = hashlib.sha256(info.get("utc", "").encode())
+    if info["state"] != "imaged":
+        return hashlib.sha256(str(sorted(info.items())).encode()).hexdigest()
     for p in sorted(src.iterdir()):
         if p.suffix in {".txt", ".pdf", ".mp4", ".png", ".json"} and p.is_file():
             st = p.stat()
@@ -340,10 +359,10 @@ def catalog_index(rows):
                 files = [r["filename"] for r in csv.DictReader(f, delimiter="\t")]
             nf = sum(s.endswith(".pdf") for s in files)
             nm = sum(s.endswith(".mp4") for s in files)
-            counts.update(events=1, figures=nf, movies=nm)
+            counts.update(events=bool(files), figures=nf, movies=nm)
             latest = receipt(name)
-            if latest.get("state") != "imaged":
-                place += " · Earlier images. Latest outcome — " + public_outcome(latest)
+            if not files:
+                place += " · " + public_outcome(latest)
             table.append(
                 f"| [{date}]({link}) | {mag} | [{place}]({link}) | {nf} | {nm} |"
             )
@@ -399,7 +418,7 @@ def main():
             ):
                 continue
             info = receipt(name)
-            if info.get("state") == "imaged":
+            if info.get("state") in {"imaged", "no usable array", "provider-limited acquisition", "acquisition failed"}:
                 stamp = input_stamp(row, info)
                 page = event_path(name) / "README.md"
                 if (

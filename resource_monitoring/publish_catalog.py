@@ -74,7 +74,7 @@ def published_counts(tip):
         "ls-tree", "-r", "--name-only", tip, "--", "catalog_results"
     ).splitlines()
     return {
-        "events": sum(n.endswith("/media.tsv") for n in names),
+        "events": sum(n.endswith("_station_arrays.pdf") for n in names),
         "figures": sum(n.endswith(".pdf") for n in names),
         "movies": sum(n.endswith(".mp4") for n in names),
         "tip": tip,

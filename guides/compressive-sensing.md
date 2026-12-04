@@ -6,7 +6,7 @@ Use CS to test whether a few compact sources explain the station spectra. The 14
 
 | Measurement | Fast | Full | Data after origin |
 |---|---:|---:|---|
-| CS + BP + MUSIC, Tohoku | 46 s | 60 s | archived P records, +about 17 min for live equivalents |
+| CS + BP + MUSIC, Tohoku | 35 s | 75 s | archived P records, +about 17 min for live equivalents |
 
 The two-CPU Tohoku times start with the released seismograms on disk and include the three-method figures and movie. A historical download adds about 5 min in a broad federated search. Full may also search for calibration events. [Measured times and recording windows](../validation/timing/method_wall_time.tsv) · [Choose a method](README.md)
 
@@ -23,7 +23,7 @@ run_rupture_imaging --method CS --example --work work --preset fast
 run_rupture_imaging --method CS --example --work work --preset full
 ```
 
-The Tohoku example uses 148 North American stations. Fast took **46 s** on two cores and an 8 km grid. Full took **60 s** on a 4 km grid. Both include first-P selection, three-method figures and a movie from −10 to 174 s, with one source map per second. The authors’ seismograms were on disk before timing. Open the station figure first, then compare the migration in the three maps. [Tohoku results](../validation/compressive-sensing/events/Tohoku/README.md)
+The Tohoku example uses 148 North American stations. Fast took **35 s** on a 4 km grid. Full took **75 s** on a 2 km grid. Both measurements used two reserved cores. Both include first-P selection, three-method figures and a movie from −10 to 174 s, with one source map per second. The authors’ seismograms were on disk before timing. Open the station figure first, then compare the migration in the three maps. [Tohoku results](../validation/compressive-sensing/events/Tohoku/README.md)
 
 ![Illapel source maps and along-strike migration at 0.08–0.5 Hz](../validation/compressive-sensing/events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.png)
 
@@ -44,3 +44,5 @@ run_rupture_imaging --method CS --event Wenchuan --array EU --cs-penalty 0.4 \
 ```
 
 In the tables, `sources.tsv` contains the nonzero CS coefficients and their source times. `track.tsv` gives the position, relative strength and acceptance reason at each source time for each method. `extent.tsv` gives the extent at three contour levels. `migration.tsv` measures the common branch. All three methods in this comparison use equal station weights and ordinary iasp91 travel times. Calibrated BP and MUSIC are available through the separate Compare command. [Aftershock calibration](../validation/sebp/README.md) · [Print guide](../pdfs/guides/compressive-sensing.pdf)
+
+A local catalog contributes every station that passes the P-wave tests and 10 km minimum spacing. The named Tohoku example starts with the authors’ North American records. Distributed examples preserve their published station lists. [Station selection](station-selection.md)

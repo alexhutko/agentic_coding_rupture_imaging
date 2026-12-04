@@ -429,7 +429,9 @@ def index(catalog):
              "Second-root BP, MUSIC and compressive sensing use the same accepted stations. "
              "The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, "
              "10 km minimum station separation, and weights based on neighbors within 250 km. "
-             "Slowness corrections are applied where calibration earthquakes support them.", "",
+             "Slowness corrections are applied where calibration earthquakes support them. "
+             "Eight earthquakes also have observed long-period records and a new multi-CMT inversion. "
+             "[Four methods on six common earthquakes](../paper/comparisons/README.md).", "",
              f"Completed {len(finished)} of {len(catalog)} earthquakes.", "",
              "[Methods and settings](../guides/README.md)", "",
              "| Earthquake | Arrays with accepted data |", "|---|---:|"]
