@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 374/401
+Completed outcomes · Fast 401/401 · Full 375/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -382,7 +382,7 @@ Completed outcomes · Fast 401/401 · Full 374/401
 | 2025-01-07 · M 7.1 - 2025 Southern Tibetan Plateau Earthquake | [4 arrays](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/fast/README.md) | [4 arrays](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) |
 | 2025-02-08 · M 7.6 - 210 km SSW of George Town, Cayman Islands | [3 arrays](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/fast/README.md) | [3 arrays](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) |
 | 2025-03-28 · M 7.7 - 2025 Mandalay, Burma (Myanmar) Earthquake | [6 arrays](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/fast/README.md) | Pending |
-| 2025-03-30 · M 7.0 - 61 km SSE of Pangai, Tonga | [3 arrays](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/fast/README.md) | Pending |
+| 2025-03-30 · M 7.0 - 61 km SSE of Pangai, Tonga | [3 arrays](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/fast/README.md) | [3 arrays](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) |
 | 2025-05-02 · M 7.4 - 2025 Drake Passage Earthquake | [5 arrays](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/fast/README.md) | Pending |
 | 2025-07-16 · M 7.3 - 2025 Sand Point, Alaska Earthquake | [3 arrays](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/fast/README.md) | Pending |
 | 2025-07-20 · M 7.4 - 2025 Eastern Kamchatka, Russia Earthquake | [2 arrays](2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/fast/README.md) | Pending |
