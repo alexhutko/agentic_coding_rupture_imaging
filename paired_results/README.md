@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 365/401
+Completed outcomes · Fast 401/401 · Full 366/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -374,7 +374,7 @@ Completed outcomes · Fast 401/401 · Full 365/401
 | 2024-04-02 · M 7.4 - 15 km S of Hualien City, Taiwan | [3 arrays](2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/fast/README.md) | Pending |
 | 2024-06-28 · M 7.2 - 10 km WSW of Atiquipa, Peru | [3 arrays](2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/fast/README.md) | [3 arrays](2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) |
 | 2024-07-11 · M 7.1 - 106 km WSW of Sangay, Philippines | [5 arrays](2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/fast/README.md) | [5 arrays](2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) |
-| 2024-07-19 · M 7.4 - 41 km ESE of San Pedro de Atacama, Chile | [4 arrays](2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/fast/README.md) | Pending |
+| 2024-07-19 · M 7.4 - 41 km ESE of San Pedro de Atacama, Chile | [4 arrays](2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/fast/README.md) | [4 arrays](2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/full/README.md) |
 | 2024-08-08 · M 7.1 - 2024 Hyuganada Sea, Japan Earthquake | [3 arrays](2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/fast/README.md) | Pending |
 | 2024-08-17 · M 7.0 - 102 km E of Petropavlovsk-Kamchatsky, Russia | [3 arrays](2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/fast/README.md) | Pending |
 | 2024-12-05 · M 7.0 - 2024 Offshore Cape Mendocino, California Earthquake | [6 arrays](2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/fast/README.md) | Pending |
