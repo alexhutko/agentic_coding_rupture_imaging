@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 379/401
+Completed outcomes · Fast 401/401 · Full 380/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -385,7 +385,7 @@ Completed outcomes · Fast 401/401 · Full 379/401
 | 2025-03-30 · M 7.0 - 61 km SSE of Pangai, Tonga | [3 arrays](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/fast/README.md) | [3 arrays](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) |
 | 2025-05-02 · M 7.4 - 2025 Drake Passage Earthquake | [5 arrays](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/fast/README.md) | [5 arrays](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) |
 | 2025-07-16 · M 7.3 - 2025 Sand Point, Alaska Earthquake | [3 arrays](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/fast/README.md) | [3 arrays](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) |
-| 2025-07-20 · M 7.4 - 2025 Eastern Kamchatka, Russia Earthquake | [2 arrays](2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/fast/README.md) | Pending |
+| 2025-07-20 · M 7.4 - 2025 Eastern Kamchatka, Russia Earthquake | [2 arrays](2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/fast/README.md) | [2 arrays](2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) |
 | 2025-07-28 · M 7.0 - Macquarie Island region | [3 arrays](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/fast/README.md) | [3 arrays](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) |
 | 2025-07-29 · M 8.8 - 2025 Kamchatka Peninsula, Russia Earthquake | [3 arrays](2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/fast/README.md) | Pending |
 | 2025-08-22 · M 7.5 - 2025 Southern Drake Passage Earthquake | [5 arrays](2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/fast/README.md) | Pending |
