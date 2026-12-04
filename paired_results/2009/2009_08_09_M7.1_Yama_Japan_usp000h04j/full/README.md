@@ -14,3 +14,5 @@ Rupture migration by array · [BP](2009_08_09_M7.1_Yama_Japan_usp000h04j_BP_fig5
 | Alaska (azimuth 30°) | 16 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_stations_and_P.pdf) · [roster](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_stations.tsv) | [BP](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_BP_fig2_summary.pdf) · [MUSIC](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_MUSIC_fig2_summary.pdf) | [BP](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_BP_fig4_resolution.pdf) · [MUSIC](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_MUSIC_fig4_resolution.pdf) | [BP](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_BP.mp4) · [MUSIC](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_MUSIC.mp4) · [paired](AK_az030/2009_08_09_M7.1_Yama_Japan_usp000h04j_AK_az030_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/full/README.pdf)
