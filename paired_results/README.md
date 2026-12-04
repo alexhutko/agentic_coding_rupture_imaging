@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 87/401
+Completed outcomes · Fast 401/401 · Full 89/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -17,13 +17,13 @@ Completed outcomes · Fast 401/401 · Full 87/401
 | 2000-06-04 · M 7.9 - 103 km S of Bengkulu, Indonesia | [3 arrays](2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/fast/README.md) | [3 arrays](2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/full/README.md) |
 | 2000-06-18 · M 7.9 - South Indian Ocean | [3 arrays](2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/fast/README.md) | [3 arrays](2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/full/README.md) |
 | 2000-08-06 · M 7.4 - Bonin Islands, Japan region | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/fast/README.md) | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md) |
-| 2000-10-04 · M 7.0 - 29 km WNW of Luganville, Vanuatu | [3 arrays](2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/fast/README.md) | Pending |
+| 2000-10-04 · M 7.0 - 29 km WNW of Luganville, Vanuatu | [3 arrays](2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/fast/README.md) | [3 arrays](2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/full/README.md) |
 | 2000-10-29 · M 7.0 - 191 km ESE of Kokopo, Papua New Guinea | [3 arrays](2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/fast/README.md) | [3 arrays](2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/full/README.md) |
 | 2000-11-16 · M 8.0 - 2000 New Ireland Earthquake | [2 arrays](2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/fast/README.md) | [2 arrays](2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/full/README.md) |
 | 2000-11-16 · M 7.8 - 135 km SE of Kokopo, Papua New Guinea | [2 arrays](2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/fast/README.md) | [2 arrays](2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/full/README.md) |
 | 2000-11-17 · M 7.8 - 138 km SSW of Kokopo, Papua New Guinea | [3 arrays](2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/fast/README.md) | [3 arrays](2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/full/README.md) |
 | 2000-12-06 · M 7.0 - 37 km E of Balkanabat, Turkmenistan | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/fast/README.md) | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/full/README.md) |
-| 2001-01-01 · M 7.5 - 21 km SE of Lukatan, Philippines | [4 arrays](2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/fast/README.md) | Pending |
+| 2001-01-01 · M 7.5 - 21 km SE of Lukatan, Philippines | [4 arrays](2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/fast/README.md) | [4 arrays](2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/full/README.md) |
 | 2001-01-09 · M 7.1 - 16 km NE of Port-Olry, Vanuatu | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/fast/README.md) | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/full/README.md) |
 | 2001-01-13 · M 7.7 - 28 km SSW of Puerto El Triunfo, El Salvador | [3 arrays](2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/fast/README.md) | Pending |
 | 2001-01-26 · M 7.7 - 17 km NW of Bhach?u, India | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/fast/README.md) | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md) |
