@@ -5,15 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 02:40:00 UTC
-AI dollars, estimated  $415.45 cumulative | cap $1000
-AI time, estimated     max/standard 12.45 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              148.2323 core-h | now 2.5 busy | peak 50.3 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 02:50:00 UTC
+AI dollars, estimated  $419.85 cumulative | cap $1000
+AI time, estimated     max/standard 12.62 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              151.8330 core-h | now 42.6 busy | peak 50.9 | cap 50
+CPU allocation         46 reserved (46 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           251.78 GB | cap 500 GB
-AI estimate through    2026-12-04 02:39:44 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Project disk           252.45 GB | cap 500 GB
+AI estimate through    2026-12-04 02:49:57 UTC | unpriced or missing 0
+Active worker groups   46 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -27,7 +28,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 67/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 70/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -51,26 +52,25 @@ Next milestone         Check paired_results/README.md and
                        .status/paired-catalog/progress.json. If needed resume the paired
                        catalog and print-review services. Full automatically attempts
                        eligible aftershock calibration following all 401 fast outcomes.
-    For
-                       compressive sensing, compare both inversions on the same archived
-                       Tohoku samples.
-    validation/compressive-sensing/author-reference.md
-                       identifies the code, the matched roster and the Illapel controls.
+                       Compressive sensing has six event comparisons. Verify the
+                       common-station results and the Illapel known-rupture test in
+                       validation/compressive-sensing/.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 02:40:00 UTC
-AI dollars, estimated  $415.45 cumulative | cap $1000
-AI time, estimated     max/standard 12.45 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              148.2323 core-h | now 2.5 busy | peak 50.3 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 02:50:00 UTC
+AI dollars, estimated  $419.85 cumulative | cap $1000
+AI time, estimated     max/standard 12.62 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              151.8330 core-h | now 42.6 busy | peak 50.9 | cap 50
+CPU allocation         46 reserved (46 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           251.78 GB | cap 500 GB
-AI estimate through    2026-12-04 02:39:44 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Project disk           252.45 GB | cap 500 GB
+AI estimate through    2026-12-04 02:49:57 UTC | unpriced or missing 0
+Active worker groups   46 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -84,7 +84,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 67/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 70/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -108,11 +108,9 @@ Next milestone         Check paired_results/README.md and
                        .status/paired-catalog/progress.json. If needed resume the paired
                        catalog and print-review services. Full automatically attempts
                        eligible aftershock calibration following all 401 fast outcomes.
-    For
-                       compressive sensing, compare both inversions on the same archived
-                       Tohoku samples.
-    validation/compressive-sensing/author-reference.md
-                       identifies the code, the matched roster and the Illapel controls.
+                       Compressive sensing has six event comparisons. Verify the
+                       common-station results and the Illapel known-rupture test in
+                       validation/compressive-sensing/.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -141,18 +139,23 @@ within every trial.
 
 Compressive sensing remains in development. The published CSBP code and Tohoku
 seismograms are available. The common-station inversion comparison is pending.
+
+Compressive sensing has full rupture histories for six earthquakes on twelve arrays.
+The 16 frequency-band comparisons are being checked and published. The paired catalog
+continues independently.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 02:40:00 UTC
-AI dollars, estimated  $415.45 cumulative | cap $1000
-AI time, estimated     max/standard 12.45 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              148.2323 core-h | now 2.5 busy | peak 50.3 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 02:50:00 UTC
+AI dollars, estimated  $419.85 cumulative | cap $1000
+AI time, estimated     max/standard 12.62 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              151.8330 core-h | now 42.6 busy | peak 50.9 | cap 50
+CPU allocation         46 reserved (46 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           251.78 GB | cap 500 GB
-AI estimate through    2026-12-04 02:39:44 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Project disk           252.45 GB | cap 500 GB
+AI estimate through    2026-12-04 02:49:57 UTC | unpriced or missing 0
+Active worker groups   46 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -166,7 +169,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 67/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 70/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -190,11 +193,9 @@ Next milestone         Check paired_results/README.md and
                        .status/paired-catalog/progress.json. If needed resume the paired
                        catalog and print-review services. Full automatically attempts
                        eligible aftershock calibration following all 401 fast outcomes.
-    For
-                       compressive sensing, compare both inversions on the same archived
-                       Tohoku samples.
-    validation/compressive-sensing/author-reference.md
-                       identifies the code, the matched roster and the Illapel controls.
+                       Compressive sensing has six event comparisons. Verify the
+                       common-station results and the Illapel known-rupture test in
+                       validation/compressive-sensing/.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -223,6 +224,10 @@ within every trial.
 
 Compressive sensing remains in development. The published CSBP code and Tohoku
 seismograms are available. The common-station inversion comparison is pending.
+
+Compressive sensing has full rupture histories for six earthquakes on twelve arrays.
+The 16 frequency-band comparisons are being checked and published. The paired catalog
+continues independently.
 
 Eight Gorkha aftershocks returned records at 34–36 Alaska-array stations. Only one
 gave a usable first-P location. Europe has a tested published four-aftershock
@@ -268,15 +273,16 @@ test windows.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 02:40:00 UTC
-AI dollars, estimated  $415.45 cumulative | cap $1000
-AI time, estimated     max/standard 12.45 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              148.2323 core-h | now 2.5 busy | peak 50.3 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 02:50:00 UTC
+AI dollars, estimated  $419.85 cumulative | cap $1000
+AI time, estimated     max/standard 12.62 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              151.8330 core-h | now 42.6 busy | peak 50.9 | cap 50
+CPU allocation         46 reserved (46 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           251.78 GB | cap 500 GB
-AI estimate through    2026-12-04 02:39:44 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Project disk           252.45 GB | cap 500 GB
+AI estimate through    2026-12-04 02:49:57 UTC | unpriced or missing 0
+Active worker groups   46 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -290,7 +296,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 67/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 70/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -314,11 +320,9 @@ Next milestone         Check paired_results/README.md and
                        .status/paired-catalog/progress.json. If needed resume the paired
                        catalog and print-review services. Full automatically attempts
                        eligible aftershock calibration following all 401 fast outcomes.
-    For
-                       compressive sensing, compare both inversions on the same archived
-                       Tohoku samples.
-    validation/compressive-sensing/author-reference.md
-                       identifies the code, the matched roster and the Illapel controls.
+                       Compressive sensing has six event comparisons. Verify the
+                       common-station results and the Illapel known-rupture test in
+                       validation/compressive-sensing/.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -347,6 +351,10 @@ within every trial.
 
 Compressive sensing remains in development. The published CSBP code and Tohoku
 seismograms are available. The common-station inversion comparison is pending.
+
+Compressive sensing has full rupture histories for six earthquakes on twelve arrays.
+The 16 frequency-band comparisons are being checked and published. The paired catalog
+continues independently.
 
 Eight Gorkha aftershocks returned records at 34–36 Alaska-array stations. Only one
 gave a usable first-P location. Europe has a tested published four-aftershock
