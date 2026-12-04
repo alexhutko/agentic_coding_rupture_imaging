@@ -12,7 +12,12 @@ import requests
 from federated import atomic, exclusive
 
 YIN_REVISION = "a7cd021c9037928c745497a61fd18e399ff7f37a"
-RAW = "https://raw.githubusercontent.com/alexhutko/agentic_coding_rupture_imaging/main/"
+RECORD_REVISION = "4f04dc0d39e335ee39d6d4643daf7682705dea09"
+RAW = (
+    "https://raw.githubusercontent.com/alexhutko/agentic_coding_rupture_imaging/"
+    + RECORD_REVISION
+    + "/"
+)
 
 
 def bundle(guide, package, manifest, event, array, cache, offline):
