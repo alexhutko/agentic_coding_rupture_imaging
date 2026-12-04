@@ -1,0 +1,5 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status
+us10004u8f	2016-03-03T00:10:50.390Z	-4.794	94.4101	10	5.6	7.7	reviewed
+us10004uta	2016-03-04T20:20:54.330Z	-4.1881	94.4205	10	5.4	8.1	reviewed
+us20005l0c	2016-04-22T19:38:11.310Z	-4.5104	94.3709	15.13	5.2	7.6	reviewed
+us10004u2r	2016-03-02T15:12:05.180Z	-4.8224	94.2744	12.33	5.1	7	reviewed
