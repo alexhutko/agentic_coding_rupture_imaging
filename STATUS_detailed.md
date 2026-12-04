@@ -5,51 +5,51 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 20:20:00 UTC
-AI dollars, estimated  $540.78 cumulative | cap $1000
-AI time, estimated     max/standard 16.44 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              254.4120 core-h | now 1.5 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 20:30:00 UTC
+AI dollars, estimated  $543.51 cumulative | cap $1000
+AI time, estimated     max/standard 16.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              257.1489 core-h | now 41.9 busy | peak 50.9 | cap 50
+CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           317.54 GB | cap 500 GB
-AI estimate through    2026-12-04 20:20:00 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           320.46 GB | cap 500 GB
+AI estimate through    2026-12-04 20:29:49 UTC | unpriced or missing 0
+Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Validating the complete P-wave station sets before the 401-event
-                       catalog rerun.
+Phase                  Full catalog with revised station selection and figures, 19/401
+                       earthquakes complete.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
-10 km station spacing  11/11 reference events | 353/390 catalog-only
-0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Current full-resolution catalog: 2/401 outcomes
+Native BP rebuild      4/401 completed | 4 imaged | 0 insufficient recordings | 0
+    execution
+                       errors
+50 Hz nearest sample   11/11 reference events | 347/390 catalog-only
+10 km station spacing  11/11 reference events | 347/390 catalog-only
+0.26 of shortest period 11/11 reference events | 347/390 catalog-only
+BP, MUSIC and CS        Current full-resolution catalog: 19/401 outcomes
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Other event outcomes   6 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Investigator requested code changes and comparison validation
-    before
-                       the catalog restarts.
+Current constraint     No decision pending. The full catalog uses the cached waveform
+    and
+                       response files.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-The six reference earthquakes have matched P-wave and independent moment-tensor results.
-                       Full-station P comparisons are being checked on all 25 array and
-                       frequency choices.
-Sungai Penuh (five arrays) and Pazarcık (three arrays) passed the full-preset checks.
-                       Independent EarthScope comparisons for Wenchuan, Kaikōura and
-    Palu
-                       have been rerun.
-Next milestone         Install the full-station reference comparisons, verify their
-    figures,
-                       then release the cached native BP and matched P-wave catalog
-    jobs.
+Catalog execution, following the six-earthquake four-method comparison and the eight
+                       independent full multi-CMT inversions.
+All 25 reference array and passband runs, 12 BP/MUSIC array studies, eight long-period
+                       inversions, and the two catalog acceptance events passed. All 81
+    code
+                       tests passed.
+Next milestone         Publish the full figures and movies as earthquakes finish. Count
+                       earthquakes with insufficient archived recordings separately.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -59,57 +59,57 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    16.44              426.56                 3,721
+max/standard                    16.51              429.28                 3,756
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 20:20:00 UTC
-AI dollars, estimated  $540.78 cumulative | cap $1000
-AI time, estimated     max/standard 16.44 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              254.4120 core-h | now 1.5 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 20:30:00 UTC
+AI dollars, estimated  $543.51 cumulative | cap $1000
+AI time, estimated     max/standard 16.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              257.1489 core-h | now 41.9 busy | peak 50.9 | cap 50
+CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           317.54 GB | cap 500 GB
-AI estimate through    2026-12-04 20:20:00 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           320.46 GB | cap 500 GB
+AI estimate through    2026-12-04 20:29:49 UTC | unpriced or missing 0
+Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Validating the complete P-wave station sets before the 401-event
-                       catalog rerun.
+Phase                  Full catalog with revised station selection and figures, 19/401
+                       earthquakes complete.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
-10 km station spacing  11/11 reference events | 353/390 catalog-only
-0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Current full-resolution catalog: 2/401 outcomes
+Native BP rebuild      4/401 completed | 4 imaged | 0 insufficient recordings | 0
+    execution
+                       errors
+50 Hz nearest sample   11/11 reference events | 347/390 catalog-only
+10 km station spacing  11/11 reference events | 347/390 catalog-only
+0.26 of shortest period 11/11 reference events | 347/390 catalog-only
+BP, MUSIC and CS        Current full-resolution catalog: 19/401 outcomes
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Other event outcomes   6 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Investigator requested code changes and comparison validation
-    before
-                       the catalog restarts.
+Current constraint     No decision pending. The full catalog uses the cached waveform
+    and
+                       response files.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-The six reference earthquakes have matched P-wave and independent moment-tensor results.
-                       Full-station P comparisons are being checked on all 25 array and
-                       frequency choices.
-Sungai Penuh (five arrays) and Pazarcık (three arrays) passed the full-preset checks.
-                       Independent EarthScope comparisons for Wenchuan, Kaikōura and
-    Palu
-                       have been rerun.
-Next milestone         Install the full-station reference comparisons, verify their
-    figures,
-                       then release the cached native BP and matched P-wave catalog
-    jobs.
+Catalog execution, following the six-earthquake four-method comparison and the eight
+                       independent full multi-CMT inversions.
+All 25 reference array and passband runs, 12 BP/MUSIC array studies, eight long-period
+                       inversions, and the two catalog acceptance events passed. All 81
+    code
+                       tests passed.
+Next milestone         Publish the full figures and movies as earthquakes finish. Count
+                       earthquakes with insufficient archived recordings separately.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -119,16 +119,15 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    16.44              426.56                 3,721
+max/standard                    16.51              429.28                 3,756
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-The six reference earthquakes have matched P-wave and independent moment-tensor
-results. Full-station P comparisons are being checked on all 25 array and frequency
-choices.
+Catalog execution, following the six-earthquake four-method comparison and the eight
+independent full multi-CMT inversions.
 
-Install the full-station reference comparisons, verify their figures, then release the
-cached native BP and matched P-wave catalog jobs.
+Publish the full figures and movies as earthquakes finish. Count earthquakes with
+insufficient archived recordings separately.
 
 Finished 25 P-array/band combinations across the six reference earthquakes and eight
 independent long-period inversions. The ordinary-time and station-weight controls use
@@ -140,51 +139,51 @@ calibration test.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 20:20:00 UTC
-AI dollars, estimated  $540.78 cumulative | cap $1000
-AI time, estimated     max/standard 16.44 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              254.4120 core-h | now 1.5 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 20:30:00 UTC
+AI dollars, estimated  $543.51 cumulative | cap $1000
+AI time, estimated     max/standard 16.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              257.1489 core-h | now 41.9 busy | peak 50.9 | cap 50
+CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           317.54 GB | cap 500 GB
-AI estimate through    2026-12-04 20:20:00 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           320.46 GB | cap 500 GB
+AI estimate through    2026-12-04 20:29:49 UTC | unpriced or missing 0
+Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Validating the complete P-wave station sets before the 401-event
-                       catalog rerun.
+Phase                  Full catalog with revised station selection and figures, 19/401
+                       earthquakes complete.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
-10 km station spacing  11/11 reference events | 353/390 catalog-only
-0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Current full-resolution catalog: 2/401 outcomes
+Native BP rebuild      4/401 completed | 4 imaged | 0 insufficient recordings | 0
+    execution
+                       errors
+50 Hz nearest sample   11/11 reference events | 347/390 catalog-only
+10 km station spacing  11/11 reference events | 347/390 catalog-only
+0.26 of shortest period 11/11 reference events | 347/390 catalog-only
+BP, MUSIC and CS        Current full-resolution catalog: 19/401 outcomes
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Other event outcomes   6 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Investigator requested code changes and comparison validation
-    before
-                       the catalog restarts.
+Current constraint     No decision pending. The full catalog uses the cached waveform
+    and
+                       response files.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-The six reference earthquakes have matched P-wave and independent moment-tensor results.
-                       Full-station P comparisons are being checked on all 25 array and
-                       frequency choices.
-Sungai Penuh (five arrays) and Pazarcık (three arrays) passed the full-preset checks.
-                       Independent EarthScope comparisons for Wenchuan, Kaikōura and
-    Palu
-                       have been rerun.
-Next milestone         Install the full-station reference comparisons, verify their
-    figures,
-                       then release the cached native BP and matched P-wave catalog
-    jobs.
+Catalog execution, following the six-earthquake four-method comparison and the eight
+                       independent full multi-CMT inversions.
+All 25 reference array and passband runs, 12 BP/MUSIC array studies, eight long-period
+                       inversions, and the two catalog acceptance events passed. All 81
+    code
+                       tests passed.
+Next milestone         Publish the full figures and movies as earthquakes finish. Count
+                       earthquakes with insufficient archived recordings separately.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -194,16 +193,15 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    16.44              426.56                 3,721
+max/standard                    16.51              429.28                 3,756
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-The six reference earthquakes have matched P-wave and independent moment-tensor
-results. Full-station P comparisons are being checked on all 25 array and frequency
-choices.
+Catalog execution, following the six-earthquake four-method comparison and the eight
+independent full multi-CMT inversions.
 
-Install the full-station reference comparisons, verify their figures, then release the
-cached native BP and matched P-wave catalog jobs.
+Publish the full figures and movies as earthquakes finish. Count earthquakes with
+insufficient archived recordings separately.
 
 Finished 25 P-array/band combinations across the six reference earthquakes and eight
 independent long-period inversions. The ordinary-time and station-weight controls use
@@ -224,51 +222,51 @@ and 11.8 km.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 20:20:00 UTC
-AI dollars, estimated  $540.78 cumulative | cap $1000
-AI time, estimated     max/standard 16.44 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              254.4120 core-h | now 1.5 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 20:30:00 UTC
+AI dollars, estimated  $543.51 cumulative | cap $1000
+AI time, estimated     max/standard 16.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              257.1489 core-h | now 41.9 busy | peak 50.9 | cap 50
+CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           317.54 GB | cap 500 GB
-AI estimate through    2026-12-04 20:20:00 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           320.46 GB | cap 500 GB
+AI estimate through    2026-12-04 20:29:49 UTC | unpriced or missing 0
+Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Validating the complete P-wave station sets before the 401-event
-                       catalog rerun.
+Phase                  Full catalog with revised station selection and figures, 19/401
+                       earthquakes complete.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Backprojection         11/11 reference images complete | 353/390 catalog-only imaged
-50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
-10 km station spacing  11/11 reference events | 353/390 catalog-only
-0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Current full-resolution catalog: 2/401 outcomes
+Native BP rebuild      4/401 completed | 4 imaged | 0 insufficient recordings | 0
+    execution
+                       errors
+50 Hz nearest sample   11/11 reference events | 347/390 catalog-only
+10 km station spacing  11/11 reference events | 347/390 catalog-only
+0.26 of shortest period 11/11 reference events | 347/390 catalog-only
+BP, MUSIC and CS        Current full-resolution catalog: 19/401 outcomes
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
+Other event outcomes   6 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Investigator requested code changes and comparison validation
-    before
-                       the catalog restarts.
+Current constraint     No decision pending. The full catalog uses the cached waveform
+    and
+                       response files.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-The six reference earthquakes have matched P-wave and independent moment-tensor results.
-                       Full-station P comparisons are being checked on all 25 array and
-                       frequency choices.
-Sungai Penuh (five arrays) and Pazarcık (three arrays) passed the full-preset checks.
-                       Independent EarthScope comparisons for Wenchuan, Kaikōura and
-    Palu
-                       have been rerun.
-Next milestone         Install the full-station reference comparisons, verify their
-    figures,
-                       then release the cached native BP and matched P-wave catalog
-    jobs.
+Catalog execution, following the six-earthquake four-method comparison and the eight
+                       independent full multi-CMT inversions.
+All 25 reference array and passband runs, 12 BP/MUSIC array studies, eight long-period
+                       inversions, and the two catalog acceptance events passed. All 81
+    code
+                       tests passed.
+Next milestone         Publish the full figures and movies as earthquakes finish. Count
+                       earthquakes with insufficient archived recordings separately.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -278,16 +276,15 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    16.44              426.56                 3,721
+max/standard                    16.51              429.28                 3,756
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-The six reference earthquakes have matched P-wave and independent moment-tensor
-results. Full-station P comparisons are being checked on all 25 array and frequency
-choices.
+Catalog execution, following the six-earthquake four-method comparison and the eight
+independent full multi-CMT inversions.
 
-Install the full-station reference comparisons, verify their figures, then release the
-cached native BP and matched P-wave catalog jobs.
+Publish the full figures and movies as earthquakes finish. Count earthquakes with
+insufficient archived recordings separately.
 
 Finished 25 P-array/band combinations across the six reference earthquakes and eight
 independent long-period inversions. The ordinary-time and station-weight controls use
