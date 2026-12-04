@@ -6,20 +6,21 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-04 07:50:00 UTC
-AI dollars, estimated  $464.10 cumulative | cap $1000
-AI time, estimated     max/standard 14.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              195.8121 core-h | now 4.3 busy | peak 50.9 | cap 50
-CPU allocation         7 reserved (7 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 08:20:15 UTC
+AI dollars, estimated  $479.88 cumulative | cap $1000
+AI time, estimated     max/standard 14.62 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              197.5181 core-h | now 1.2 busy | peak 50.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           285.93 GB | cap 500 GB
-AI estimate through    2026-12-04 07:49:48 UTC | unpriced or missing 0
-Active worker groups   7 | within limits | reasoning floor xhigh; validation and
+Project disk           288.38 GB | cap 500 GB
+AI estimate through    2026-12-04 08:20:15 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Developing and validating multiple centroid moment tensors. Full
-                       paired catalog processing continues.
+Phase                  Four-method reference comparisons complete. Full BP/MUSIC catalog
+    in
+                       production.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -27,7 +28,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 305/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 323/401 | aftershock
     calibration
                        only in full
 One-second revisions   656 earlier event/preset runs checked | 656 pushed
@@ -38,34 +39,35 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator decision is pending. Testing tensor Green
-    functions
-                       and independent long-period waveform fits.
+Current constraint     No investigator decision is pending. Published multi-CMT limits
+                       include the late northern Sumatra rupture and the late Tohoku
+                       centroid.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-The six-event BP, MUSIC and CS revision is published. The multi-CMT literature
-    benchmarks
-                       are the 2004 Sumatra–Andaman and 2012 Wharton Basin earthquakes.
-All 9,789 movies in the checked public revision have one-second source times. The
-    multi-CMT
-                       entry estimate was $456.37 against the requested $525 threshold.
-Next milestone         Calibrate synthetic displacement and tensor signs, then fit
-    complete
-                       stations withheld from source selection on the literature cases
-    and
-                       all six comparison events.
-Forecast               For a compact M7.5 case, the measured four-CPU processing time is
-                       about three minutes with prepared waveforms. Larger events have
-                       separate estimates in validation/timing/README.md.
+Reference validation is complete for second-root BP, MUSIC, compressive sensing and
+                       multi-CMT. The full paired BP/MUSIC catalog continues at nice
+    +10.
+Eight multi-CMT inversions were tested on independently downloaded stations. The same
+    six
+                       earthquakes have four-method maps and one-second movies.
+Next milestone         Continue the full paired catalog on the existing resource-limited
+                       controller. Inspect per-array correction evidence and publish
+                       completed figures and movies on the ten-minute cycle.
+Forecast               One-CPU multi-CMT on prepared displacement and PREM Green
+    functions
+                       took 4.5–5.4 s fast on three cases and 7.8–17.2 s full for
+    ordinary
+                       reference records. Nine-hour Sumatra took 127 s. Downloads took
+                       2.5–3.9 minutes.
 
 Resume here
-Calibrate synthetic displacement and tensor signs, then fit complete stations withheld
-    from
-    source selection on the literature cases and all six comparison events.
-Catalog production and replacement of earlier paired movies are active at nice +10. The
-    six
-    reference earthquakes are Tohoku, Illapel, Gorkha, Wharton Basin, Wenchuan and
-    Maule.
+Continue the full paired catalog on the existing resource-limited controller. Inspect
+    per-array correction evidence and publish completed figures and movies on the
+    ten-minute
+    cycle.
+The four-method reference suite is Tohoku, Illapel, Gorkha, Wharton Basin, Wenchuan and
+    Maule. Multi-CMT also covers Sumatra–Andaman and Kaikōura. The catalog run is BP and
+    MUSIC.
 Current_sticking_points.md records open investigator decisions and the evidence needed
     to
     release a result. STATUS_detailed.txt gives the measurements and previous decisions.
