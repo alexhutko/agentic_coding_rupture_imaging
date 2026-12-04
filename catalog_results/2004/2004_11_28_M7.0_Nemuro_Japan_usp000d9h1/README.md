@@ -10,13 +10,13 @@ Nemuro Japan. Figure 5. All arrays for the event of 2004-11-28T18:32:14 (M 7.0).
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## North America (azimuth 40°)
+## North America (azimuth 40°) (N=233)
 
 N stations = 233. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_NA_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 233 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 20 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 233 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Nemuro_Japan_fig2_summary_NA_az040.pdf)**
 
@@ -30,21 +30,17 @@ Nemuro Japan. Figure 3. Rupture speed estimate for the event of 2004-11-28T18:32
 
 Nemuro Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. North America (azimuth 40°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Nemuro_Japan_fig6_linear_vs_root_NA_az040.pdf)**
-
-Nemuro Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. North America (azimuth 40°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Nemuro_Japan_anim_NA_az040.mp4)**
 
 Movie. Nemuro Japan. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. North America (azimuth 40°). N stations = 233. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Europe (azimuth 315°)
+## Europe (azimuth 315°) (N=242)
 
 N stations = 242. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_EU_az315.pdf)**
 
-Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 242 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 315°). N stations = 242. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 242 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 315°). N stations = 242. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Nemuro_Japan_fig2_summary_EU_az315.pdf)**
 
@@ -58,21 +54,17 @@ Nemuro Japan. Figure 3. Rupture speed estimate for the event of 2004-11-28T18:32
 
 Nemuro Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 315°). N stations = 242. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Nemuro_Japan_fig6_linear_vs_root_EU_az315.pdf)**
-
-Nemuro Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 315°). N stations = 242. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Nemuro_Japan_anim_EU_az315.mp4)**
 
 Movie. Nemuro Japan. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 315°). N stations = 242. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Asia (azimuth 260°)
+## Asia (azimuth 260°) (N=52)
 
 N stations = 52. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_AS_az260.pdf)**
 
-Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 52 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 52 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Nemuro_Japan_fig2_summary_AS_az260.pdf)**
 
@@ -86,21 +78,17 @@ Nemuro Japan. Figure 3. Rupture speed estimate for the event of 2004-11-28T18:32
 
 Nemuro Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Asia (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Nemuro_Japan_fig6_linear_vs_root_AS_az260.pdf)**
-
-Nemuro Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Asia (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
-
 **[Animation](Nemuro_Japan_anim_AS_az260.mp4)**
 
 Movie. Nemuro Japan. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Asia (azimuth 260°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Europe (azimuth 0°)
+## Europe (azimuth 0°) (N=16)
 
 N stations = 16. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_EU_az000.pdf)**
 
-Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 16 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Nemuro_Japan_fig2_summary_EU_az000.pdf)**
 
@@ -114,21 +102,17 @@ Nemuro Japan. Figure 3. Rupture speed estimate for the event of 2004-11-28T18:32
 
 Nemuro Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Nemuro_Japan_fig6_linear_vs_root_EU_az000.pdf)**
-
-Nemuro Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
-
 **[Animation](Nemuro_Japan_anim_EU_az000.mp4)**
 
 Movie. Nemuro Japan. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 0°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Pacific (azimuth 120°)
+## Pacific (azimuth 120°) (N=13)
 
 N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_PAC_az120.pdf)**
 
-Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 120°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak- normalized traces (black). All four panels span −5 to +30 s. Pacific (azimuth 120°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Nemuro_Japan_fig2_summary_PAC_az120.pdf)**
 
@@ -142,21 +126,17 @@ Nemuro Japan. Figure 3. Rupture speed estimate for the event of 2004-11-28T18:32
 
 Nemuro Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Pacific (azimuth 120°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Nemuro_Japan_fig6_linear_vs_root_PAC_az120.pdf)**
-
-Nemuro Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Pacific (azimuth 120°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Nemuro_Japan_anim_PAC_az120.mp4)**
 
 Movie. Nemuro Japan. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Pacific (azimuth 120°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Australia (azimuth 180°)
+## Australia (azimuth 180°) (N=15)
 
 N stations = 15. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_AU_az180.pdf)**
 
-Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 180°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 180°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Nemuro_Japan_fig2_summary_AU_az180.pdf)**
 
@@ -170,21 +150,17 @@ Nemuro Japan. Figure 3. Rupture speed estimate for the event of 2004-11-28T18:32
 
 Nemuro Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Australia (azimuth 180°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Nemuro_Japan_fig6_linear_vs_root_AU_az180.pdf)**
-
-Nemuro Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Australia (azimuth 180°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Nemuro_Japan_anim_AU_az180.mp4)**
 
 Movie. Nemuro Japan. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Australia (azimuth 180°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Global (GSN)
+## Global (GSN) (N=53)
 
 N stations = 53. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 53 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 53. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Nemuro Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 53 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 53. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Nemuro_Japan_fig2_summary_GLOBAL_LF.pdf)**
 
@@ -197,10 +173,6 @@ Nemuro Japan. Figure 3. Rupture speed estimate for the event of 2004-11-28T18:32
 **[Source snapshots and array response](Nemuro_Japan_fig4_arf_GLOBAL_LF.pdf)**
 
 Nemuro Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Global (GSN). N stations = 53. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Nemuro_Japan_fig6_linear_vs_root_GLOBAL_LF.pdf)**
-
-Nemuro Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Global (GSN). N stations = 53. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Nemuro_Japan_anim_GLOBAL_LF.mp4)**
 

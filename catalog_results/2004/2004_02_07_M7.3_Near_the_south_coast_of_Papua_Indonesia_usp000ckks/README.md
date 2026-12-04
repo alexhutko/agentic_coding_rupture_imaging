@@ -10,13 +10,13 @@ Near the south coast of Papua Indonesia. Figure 5. All arrays for the event of 2
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Asia (azimuth 325°)
+## Asia (azimuth 325°) (N=139)
 
 N stations = 139. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_AS_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Near the south coast of Papua Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 139 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 139. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Near the south coast of Papua Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 139 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 139. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Near_the_south_coast_of_Papua_Indonesia_fig2_summary_AS_az325.pdf)**
 
@@ -30,21 +30,17 @@ Near the south coast of Papua Indonesia. Figure 3. Rupture speed estimate for th
 
 Near the south coast of Papua Indonesia. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.81838 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Asia (azimuth 325°). N stations = 139. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Near_the_south_coast_of_Papua_Indonesia_fig6_linear_vs_root_AS_az325.pdf)**
-
-Near the south coast of Papua Indonesia. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Asia (azimuth 325°). N stations = 139. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Near_the_south_coast_of_Papua_Indonesia_anim_AS_az325.mp4)**
 
 Movie. Near the south coast of Papua Indonesia. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point- source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Asia (azimuth 325°). N stations = 139. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Alaska (azimuth 10°)
+## Alaska (azimuth 10°) (N=30)
 
 N stations = 30. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_AK_az010.pdf)**
 
-Figure 1. Vertical P seismograms for Near the south coast of Papua Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Near the south coast of Papua Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 30 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 10°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Near_the_south_coast_of_Papua_Indonesia_fig2_summary_AK_az010.pdf)**
 
@@ -58,21 +54,17 @@ Near the south coast of Papua Indonesia. Figure 3. Rupture speed estimate for th
 
 Near the south coast of Papua Indonesia. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.81838 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 10°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Near_the_south_coast_of_Papua_Indonesia_fig6_linear_vs_root_AK_az010.pdf)**
-
-Near the south coast of Papua Indonesia. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 10°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Near_the_south_coast_of_Papua_Indonesia_anim_AK_az010.mp4)**
 
 Movie. Near the south coast of Papua Indonesia. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point- source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Alaska (azimuth 10°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Global (GSN)
+## Global (GSN) (N=32)
 
 N stations = 32. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Near the south coast of Papua Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 32 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 32. Passband 0.05–0.25 Hz. Signed Nth- root stack, N = 2.
+Figure 1. Vertical P seismograms for Near the south coast of Papua Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 32 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 32. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Near_the_south_coast_of_Papua_Indonesia_fig2_summary_GLOBAL_LF.pdf)**
 
@@ -85,10 +77,6 @@ Near the south coast of Papua Indonesia. Figure 3. Rupture speed estimate for th
 **[Source snapshots and array response](Near_the_south_coast_of_Papua_Indonesia_fig4_arf_GLOBAL_LF.pdf)**
 
 Near the south coast of Papua Indonesia. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.81838 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Global (GSN). N stations = 32. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Near_the_south_coast_of_Papua_Indonesia_fig6_linear_vs_root_GLOBAL_LF.pdf)**
-
-Near the south coast of Papua Indonesia. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Global (GSN). N stations = 32. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Near_the_south_coast_of_Papua_Indonesia_anim_GLOBAL_LF.mp4)**
 
