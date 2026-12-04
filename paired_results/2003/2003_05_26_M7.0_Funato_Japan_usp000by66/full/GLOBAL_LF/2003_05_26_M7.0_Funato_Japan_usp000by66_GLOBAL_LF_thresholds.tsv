@@ -1,7 +1,7 @@
 trial	method	threshold	raw_above	above	isolated_above	source_times
-common	second_root_BP	0.05	11	11	0	21
-common	second_root_BP	0.1	10	10	0	21
-common	second_root_BP	0.2	9	9	0	21
-common	MUSIC	0.05	21	14	0	21
-common	MUSIC	0.1	21	11	0	21
-common	MUSIC	0.2	21	9	0	21
+common	second_root_BP	0.05	61	61	0	111
+common	second_root_BP	0.1	55	55	0	111
+common	second_root_BP	0.2	49	49	0	111
+common	MUSIC	0.05	111	68	1	111
+common	MUSIC	0.1	111	60	1	111
+common	MUSIC	0.2	111	53	1	111
