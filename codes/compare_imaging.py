@@ -307,16 +307,17 @@ def run(args):
     tr, t0, dt, ids, slat, slon, shift, cc, pol = observations(
         project, directory, array, state, args.input_cache, event, cache_dir
     )
-    from bp_align import correlation_with_p_stack
+    from bp_align import correlation_with_p_stack, p_correlation_window
 
     original_cc = cc.copy()
     regional = array["kind"] != "global"
+    cc_window = p_correlation_window(array["first_P_s"], not regional)
     threshold = 0.55 if regional else 0.45
     keep_p = np.isfinite(original_cc) & (original_cc >= 0)
     if getattr(args, "frequency_band", None):
         from compare_first_p import select_first_p
 
-        shift, cc, _, keep_p, _ = select_first_p(
+        shift, cc, snr, keep_p, cc_window = select_first_p(
             tr, t0, dt, shift, band, array["first_P_s"], threshold, keep_p
         )
     while not getattr(args, "frequency_band", None) and keep_p.sum() >= 3:
@@ -327,6 +328,10 @@ def run(args):
         if np.array_equal(keep_p, revised):
             break
         keep_p = revised
+    from bp_data import spaced_stations
+    # Cached rosters may predate thinning. Apply the same spacing to all three estimators.
+    snr_for_ties = snr if getattr(args, "frequency_band", None) else np.ones(len(ids))
+    keep_p = spaced_stations(slat, slon, ids, keep_p, cc, snr_for_ties, args.station_spacing_km)
     if keep_p.sum() < 4:
         raise ValueError("Fewer than four stations pass the signed first-P correlation in the imaging band")
     table = bp_stack.tt_table(
@@ -341,7 +346,7 @@ def run(args):
     calibration_note = "Explicit station calibration" if opt["sebp_table"] else "Ordinary 1-D P times"
     if opt["auto_sebp_dir"]:
         opt["sebp_table"], calibration_note = sebp.tested_table(
-            directory, args.array, ids, band, opt["auto_sebp_dir"], par.get("ttmodel", "iasp91"),
+            directory, args.array, ids[keep_p], band, opt["auto_sebp_dir"], par.get("ttmodel", "iasp91"),
             allow_transfer=not opt["measured_calibration_only"]
         )
     out = args.out
@@ -516,8 +521,8 @@ def run(args):
             contrasts = {
                 "std_equal": [("BP_trace_policy","second_root_BP","common","BP trace policy","MUSIC trace policy"),
                               ("MUSIC_trace_policy","MUSIC","common","BP trace policy","MUSIC trace policy")],
-                "std_density": [("MUSIC_station_weights","MUSIC","std_equal","Equal weights","Density weights")],
-                "peak_equal": [("BP_station_weights","second_root_BP","common","Density weights","Equal weights")],
+                "std_density": [("MUSIC_station_weights","MUSIC","std_equal","Equal weights","Density weighted")],
+                "peak_equal": [("BP_station_weights","second_root_BP","common","Density weighted","Equal weights")],
                 "calibrated": [("BP_slowness","second_root_BP","common","Ordinary P times","Aftershock calibration"),
                                ("MUSIC_slowness","MUSIC","common","Ordinary P times","Aftershock calibration")],
             }
@@ -561,7 +566,7 @@ def run(args):
                     cc[keep],
                     band,
                     correction,
-                    names=names, make_movie=not args.no_movie, footprint=arf, region=array.get("region"),
+                    cc_window=cc_window, names=names, make_movie=not args.no_movie, footprint=arf, region=array.get("region"),
                 )
         else:
             for i, name in enumerate(names):
@@ -668,6 +673,8 @@ def run(args):
             ("clock", "catalog origin and full-array mean differential P time"),
             ("depth_km", ev["depth"]),
             ("spacing_km", args.spacing_km),
+            ("minimum_station_spacing_km", args.station_spacing_km),
+            ("first_P_CCC_window_s", " ".join(f"{value:g}" for value in cc_window)),
             ("travel_time_model", par.get("ttmodel", "iasp91")),
             ("bounds_lon_lat", f"{lon[0]} {lon[-1]} {lat[0]} {lat[-1]}"),
             ("point_source_response", "time-integrated signed second-root BP (N = 2), observed station weights"),
@@ -703,6 +710,7 @@ if __name__ == "__main__":
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--event-dir", type=Path, help="Directory containing a new earthquake's alignment.json")
     p.add_argument("--data-dir", type=Path, help="Directory containing this earthquake's waveforms and responses")
+    p.add_argument("--station-spacing-km", type=float, default=bp_params.MIN_STATION_SPACING_KM, help="Minimum separation between accepted stations, in km")
     p.add_argument("--spacing-km", type=float, default=2., help="Horizontal sampling of the source grid in km")
     p.add_argument("--frequency-band", type=float, nargs=2, metavar=("LOW_HZ", "HIGH_HZ"),
                    help="Refilter original records and refine the first-P shifts in this passband")
@@ -751,5 +759,5 @@ if __name__ == "__main__":
     p.add_argument("--no-media", action="store_true", help="Write numerical results only")
     p.add_argument("--option-media", action="store_true",
                    help="draw paired figures and movies for each station treatment and the supplied correction")
-    imaging_options.add_options(p, "music")
+    imaging_options.add_options(p, "bp")
     run(p.parse_args())

@@ -414,7 +414,9 @@ def plot_displacement(out, params, event):
     fig.suptitle(event_title(event), fontweight="bold", fontsize=15, y=0.975)
     station = fig.add_subplot(gs[0, :2])
     coast_x, coast_y = read_lines("coast_110m.txt")
-    station.plot(coast_x, coast_y, color=".65", lw=0.5)
+    from bp_plots import distance_rings
+    distance_rings(station, {k:float(event[k]) for k in ("lat","lon")}, 0., (-180,180), (-88,88))
+    station.plot(coast_x, coast_y, color=".65", lw=0.5, zorder=.7)
     station.set(
         xlim=(-180, 180),
         ylim=(-88, 88),
@@ -436,7 +438,7 @@ def plot_displacement(out, params, event):
             marker=symbol,
             lw=0.25,
             edgecolors=INK,
-            label=label,
+            label=label, zorder=3,
         )
     station.scatter(
         float(event["lon"]), float(event["lat"]), s=55, c="black", marker="*"

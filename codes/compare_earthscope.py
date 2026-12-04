@@ -15,6 +15,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from obspy import UTCDateTime
 from earthscope_archive import station_requests
+from bp_metrics import peak_filename
 import bp_params
 import bp_plots
 import bp_stack
@@ -104,8 +105,10 @@ def pairs(arrays, archived, ev, event_dir, archive):
                 continue
             if len(coordinates):
                 az = bp_stack.dist_az(ev["lat"], ev["lon"], coordinates[:, 0], coordinates[:, 1])[1]
-                with np.load(event_dir / Path(r["npz"]).name) as cube:
-                    local = cube["used_az"]
+                coords = np.asarray(list(read_station_list(event_dir / ("stations_" + r["name"] + ".txt")).values()))
+                if not len(coords):
+                    continue
+                local = bp_stack.dist_az(ev["lat"], ev["lon"], coords[:, 0], coords[:, 1])[1]
                 gap = abs((local[:, None] - az[None, :] + 180) % 360 - 180)
                 matched = (gap.min(axis=1) <= 10).mean() >= 0.5 and (gap.min(axis=0) <= 10).mean() >= 0.2
                 reason = "overlap of measured station bearings"
@@ -172,13 +175,13 @@ def compare(event_dir, archive):
                 lat, lon = local.get(station, external.get(station))
                 present = str(int(station in external)) if external else "unknown"
                 print(f"{station}\t{lat:.5f}\t{lon:.5f}\t{int(station in local)}\t{present}", file=out)
-        with np.load(event_dir / Path(res["npz"]).name) as z:
-            tau = z["tau"]
-            lat = z["lat_vec"]
-            lon = z["lon_vec"]
-            d = dict(lat_vec=lat, lon_vec=lon)
-        powers = np.loadtxt(event_dir / ("peaks_" + name + ".txt"))
-        our = powers[len(tau) :]
+        # Both archives release the peak-power history as text. This also works
+        # after the temporary plotting files have been discarded.
+        our = np.atleast_2d(np.loadtxt(event_dir / peak_filename(ev, name, "root"), skiprows=1))
+        tau = our[:, 0]
+        _, _, lat, lon = bp_stack.make_grid(ev["lat"], ev["lon"], par["grid_hw"],
+                                            par["grid_step"], par.get("grid_bounds_km"))
+        d = dict(lat_vec=lat, lon_vec=lon)
         es = np.atleast_2d(np.loadtxt(files[code], skiprows=1))
         # The old and R2 text formats both place source time, latitude,
         # longitude and DataPeak in the first four columns.

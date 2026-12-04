@@ -258,14 +258,22 @@ class RequestQueue:
             return None
         return row[0] if row else None
 
+    @contextmanager
+    def reader(self):
+        """Keep SQLite's last-reader WAL cleanup clear of a simultaneous queue update."""
+        with self.mutex.open("a") as handle:
+            fcntl.flock(handle, fcntl.LOCK_SH)
+            with closing(sqlite3.connect(self.db, timeout=5)) as db:
+                yield db
+
     def check_block(self, center, run, service=None):
-        with closing(sqlite3.connect(self.db, timeout=3)) as db:
+        with self.reader() as db:
             reason = self.blocked(db, center, run, service)
         if reason:
             raise DownloadStopped(f"{center}: {reason}")
 
     def retired(self, campaign, center):
-        with closing(sqlite3.connect(self.db, timeout=3)) as db:
+        with self.reader() as db:
             return (
                 db.execute(
                     "SELECT 1 FROM retired WHERE campaign=? AND center=?",
@@ -275,7 +283,7 @@ class RequestQueue:
             )
 
     def waiting_time(self, center):
-        with closing(sqlite3.connect(self.db, timeout=3)) as db:
+        with self.reader() as db:
             row = db.execute(
                 "SELECT until FROM blocks WHERE center=?", (center,)
             ).fetchone()
@@ -291,7 +299,7 @@ class RequestQueue:
             )
 
     def control_failures(self):
-        with closing(sqlite3.connect(self.db, timeout=3)) as db:
+        with self.reader() as db:
             row = db.execute(
                 "SELECT failures FROM health WHERE center='earthscope'"
             ).fetchone()

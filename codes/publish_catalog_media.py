@@ -250,7 +250,7 @@ def prepare(row):
     for a in arrays:
         title = a.get("region") or array_name(a["name"])
         section = [
-            f"## {title}",
+            f"## {title} (N={a['n_used']})",
             f"N stations = {a['n_used']}. P-wave passband {a['fmin']:g}–{a['fmax']:g} Hz.",
         ]
         for key, label in PANELS:

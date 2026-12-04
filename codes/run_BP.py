@@ -520,11 +520,6 @@ def prepare_array(job):
     radius = par["station_min_spacing_km"]
     retained = bp_data.spaced_stations(sta["lat"], sta["lon"], station_ids, keep,
                                        stack_cc, snr, radius)
-    # Preserve an otherwise usable sparse array when the catalog default alone
-    # would put it below the existing ten-station processing minimum.
-    if (par["automatic_station_spacing"]
-            and retained.sum() < bp_params.MIN_ARRAY_STA_AFTER_CULL <= keep.sum()):
-        retained, radius = keep.copy(), 0.
     reason[keep & ~retained] = "within %.4g km of a better-ranked station" % radius
     keep = retained
     res["station_min_spacing_km"] = res["density_radius_km"] = radius
@@ -1043,7 +1038,6 @@ def main():
     par["ccmin_global"] = (
         args.ccmin if args.ccmin is not None else bp_params.CC_MIN_GLOBAL
     )
-    par["automatic_station_spacing"] = args.minspacing is None
     if args.minspacing is None:
         args.minspacing = bp_params.MIN_STATION_SPACING_KM
     if not np.isfinite(args.minspacing) or not 0 <= args.minspacing <= np.pi * 6371.:
@@ -1200,7 +1194,13 @@ def main():
         )
         covered = {tuple(group["idx"]) for group in arrays}
         occupied = set().union(*(set(group["idx"]) for group in arrays))
-        for group in bp_data.geographic_arrays(sta, has_data, bp_data.REGIONAL_FOOTPRINTS, par["azwidth"], args.minarr):
+        regional = bp_data.geographic_arrays(sta, has_data, bp_data.REGIONAL_FOOTPRINTS,
+                                             par["azwidth"], args.minarr)
+        # At Tohoku the continental US and Alaska lie along nearly the same
+        # great-circle bearing. Examine Alaska's shorter, coherent aperture separately.
+        if str(ev["time"]).startswith("2011-03-11T05:46"):
+            regional.extend(bp_data.alaska_array(sta, has_data, args.minarr, args.fmax))
+        for group in regional:
             idx = tuple(group["idx"])
             if idx in covered:
                 continue

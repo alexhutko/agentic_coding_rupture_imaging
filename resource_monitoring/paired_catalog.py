@@ -1,4 +1,4 @@
-"""Run BP, MUSIC and optionally CS across the frozen catalog. All fast outcomes precede full imaging.
+"""Run BP, MUSIC and optionally CS across the frozen catalog. The production catalog uses the full preset.
 
 Use run for the historical two-method catalog or run-with-cs for all three P methods.
 Restarting resumes completed arrays. Each event has a low-priority resource reservation.
@@ -34,7 +34,8 @@ from resource_monitoring.common import (
 # The historical paired catalog remains independently reproducible. The three-method
 # catalog has separate measurements, station lists, receipts and restart state.
 INCLUDE_CS = os.environ.get("RUPTURE_CATALOG_INCLUDE_CS") == "1"
-RUN = STATE / ("three-method-catalog" if INCLUDE_CS else "paired-catalog")
+RUN = STATE / ("full-comparison-catalog" if INCLUDE_CS else "paired-catalog")
+EDITION = "full-2026-12-04"
 PUBLIC = REPO / ("catalog_comparisons" if INCLUDE_CS else "paired_results")
 DATA = PROJECT / "data/backprojection"
 PAST = PROJECT / "results/backprojection"
@@ -93,10 +94,8 @@ def inventory(row):
     matched = RUN / "align" / name
     archive = old / "render-state.json"
     regional = [p for p in old.glob("stations_*.txt") if "GLOBAL" not in p.name]
-    if INCLUDE_CS and not archive.is_file() and not any((DATA / name / "waveforms").glob("*.mseed")):
-        prior = REPO / "paired_results" / name[:4] / name / "fast/outcome.tsv"
-        if prior.is_file() and settings(prior)["arrays"] == "0":
-            return {}, settings(prior)["assessment"]
+    if INCLUDE_CS and not any((DATA / name / "waveforms").glob("*.mseed")):
+        return {}, "The event cache contains no waveforms for the direct-P station search"
     refresh = INCLUDE_CS or not archive.is_file() or len(regional) >= 8
     if refresh and not (matched / "alignment.json").is_file():
         cmd = [
@@ -138,13 +137,9 @@ def inventory(row):
             if not archive.is_file():
                 return {}, reason.rstrip(".")
     choices = {}
-    paths = [archive]
-    if INCLUDE_CS:
-        paths.append(STATE / "paired-catalog/align" / name / "alignment.json")
-    paths.append(matched / "alignment.json")
-    alaska = STATE / "tohoku-alaska/standard" / name / "render-state.json"
-    if alaska.is_file():
-        paths.append(alaska)
+    # Production always reruns the P alignment on the archived waveforms.
+    # A station group rejected in this pass must not re-enter from an old catalog.
+    paths = [matched / "alignment.json"] if INCLUDE_CS else [archive, matched / "alignment.json"]
     for path in paths:
         if path.is_file():
             state = json.loads(path.read_text())
@@ -164,7 +159,7 @@ def verify_array(folder, prefix, preset):
     if not receipt.is_file():
         return False
     info = settings(receipt)
-    if float(info.get("source_step_s", 0)) != 1:
+    if float(info.get("minimum_station_spacing_km", -1)) != 10 or float(info.get("source_step_s", 0)) != 1:
         return False
     if float(info["spacing_km"]) != (4 if preset == "fast" else 2):
         return False
@@ -185,7 +180,7 @@ def verify_array(folder, prefix, preset):
         "peaks.tsv",
     )
     if INCLUDE_CS:
-        if "CS" not in info.get("methods", "").split(", "):
+        if info.get("methods") != "second_root_BP, MUSIC, CS":
             return False
         expected += ("CS_fig2_summary.pdf", "CS_fig4_resolution.pdf", "CS.mp4", "CS_solver.tsv")
     for suffix in expected:
@@ -204,26 +199,9 @@ def render_event(row, preset, rebuild=False):
     dest = destination(name, preset)
     scratch = RUN / ("one-second" if rebuild else "work") / preset / name
     scratch.mkdir(parents=True, exist_ok=True)
-    if (dest / "README.md").is_file():
-        if not rebuild:
-            return
-        # Another worker may already have exchanged the completed one-second
-        # images while this event was waiting for its lock.
-        old_settings = list(dest.glob("*/*_settings.tsv"))
-        if old_settings and all(float(settings(f)["source_step_s"]) == 1 for f in old_settings):
-            return
-    if preset == "full" and not all(
-        (destination(n, "fast") / "README.md").is_file() for n in events()
-    ):
-        raise ValueError("Complete the fast catalog before full catalog imaging")
-    if preset == "full" and (destination(name, "fast") / "outcome.tsv").is_file():
-        fast = settings(destination(name, "fast") / "outcome.tsv")
-    else:
-        fast = {}
-    if fast.get("arrays") == "0":
-        choices, reason = {}, fast["assessment"]
-    else:
-        choices, reason = inventory(row)
+    if complete(name, preset) and not rebuild:
+        return
+    choices, reason = inventory(row)
     calibration_dir = PROJECT / "data/calibrations"
     if choices and preset == "full":
         from calibrate_aftershocks import run as calibrate
@@ -231,12 +209,11 @@ def render_event(row, preset, rebuild=False):
         calibration_sources = list(dict.fromkeys(data[0] for data in choices.values()))
         receipt = RUN / "calibration-complete" / (name + ".json")
         if not receipt.is_file():
-            with aftershock_acquisition():
-                outcome = calibrate(
-                    calibration_sources, calibration_dir, PROJECT / "data/restart/fdsn"
-                )
-                receipt.parent.mkdir(exist_ok=True)
-                store(receipt, {"event": name, "arrays": sorted(choices), "assessment": outcome})
+            # Reuse only calibration records and fitted coefficients already on disk.
+            # Each array independently checks band, channel coverage and withheld errors.
+            outcome = calibrate(calibration_sources, calibration_dir, PROJECT / "data/restart/fdsn", offline=True)
+            receipt.parent.mkdir(exist_ok=True)
+            store(receipt, {"event": name, "arrays": sorted(choices), "assessment": outcome})
         event_calibration = calibration_dir / name
         # Publish the origin IDs, differential P picks, fitted tables and withheld tests.
         # MiniSEED, StationXML and request receipts stay in the local input cache.
@@ -307,7 +284,7 @@ def render_event(row, preset, rebuild=False):
         resolution_cs = f" · [CS]({base}_CS_fig4_resolution.pdf)" if INCLUDE_CS else ""
         movie_cs = f" · [CS]({base}_CS.mp4)" if INCLUDE_CS else ""
         labels.append(
-            f"| {label} | {info.get('accepted_stations', a['n_used'])} | {a['fmin']:g}–{a['fmax']:g} | {note} | "
+            f"| {label} (N={info['accepted_stations']}) | {info['accepted_stations']} | {a['fmin']:g}–{a['fmax']:g} | {note} | "
             f"[P records]({base}_stations_and_P.pdf) · [roster]({base}_stations.tsv) | "
             f"[BP]({base}_BP_fig2_summary.pdf) · [MUSIC]({base}_MUSIC_fig2_summary.pdf){summary_cs} | "
             f"[BP]({base}_BP_fig4_resolution.pdf) · [MUSIC]({base}_MUSIC_fig4_resolution.pdf){resolution_cs} | "
@@ -324,7 +301,7 @@ def render_event(row, preset, rebuild=False):
     )
     names = "BP (N = 2), MUSIC and compressive sensing" if INCLUDE_CS else "Second-root BP and MUSIC"
     lines = [
-        f"# {title} · M{float(row['mag']):.1f} · {preset}",
+        f"# {row['utc'][:10]} · M{float(row['mag']):.1f} {title}",
         "",
         f"{row['utc'][:10]}. {names} use identical aligned P seismograms.",
         "",
@@ -355,15 +332,30 @@ def render_event(row, preset, rebuild=False):
         # The historical archive has no scientific event page for some empty acquisitions.
         if not (REPO / "catalog_results" / name[:4] / name / "README.md").is_file():
             lines[4] = "[Methods and citations](../../../../guides/README.md)"
+    if not (REPO / "catalog_results" / name[:4] / name / "README.md").is_file():
+        lines[4] = "[Methods and citations](../../../../guides/README.md)"
+    # Long-period records are independent of the common vertical P seismograms.
+    for settings_file in (REPO / "validation/multi-cmt/events").glob("*/settings.tsv"):
+        with settings_file.open() as stream:
+            inversion = {r["field"]:r["value"] for r in csv.DictReader(stream, delimiter="\t")}
+        if inversion.get("catalog_id") == row["id"]:
+            tag = settings_file.parent.name
+            lines += ["", f"[Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/{tag}/README.md)"]
+            page = REPO / "paper/comparisons" / tag / "README.md"
+            if page.exists():
+                lines.append(f"[BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/{tag}/README.md)")
+            break
     (scratch / "outcome.tsv").write_text(
         "quantity\tvalue\n"
-        + f"preset\t{preset}\narrays\t{len(choices)}\nassessment\t"
+        + f"edition\t{EDITION}\npreset\t{preset}\narrays\t{len(choices)}\nassessment\t"
         + ("Imaged" if choices else reason)
         + "\n"
     )
+    page = (dest / "README.md").relative_to(REPO)
+    lines.extend(["", f"[Print this event page]({os.path.relpath(REPO / 'pdfs' / page.with_suffix('.pdf'), dest)})"])
     (scratch / "README.md").write_text("\n".join(lines) + "\n")
     dest.parent.mkdir(parents=True, exist_ok=True)
-    if rebuild:
+    if dest.exists():
         # Exchange complete event directories on the same Linux filesystem.
         # Readers always see a complete set of maps, movies, tables and links.
         import ctypes
@@ -375,12 +367,19 @@ def render_event(row, preset, rebuild=False):
         shutil.rmtree(scratch)
     else:
         scratch.rename(dest)
+    from resource_monitoring.print_docs import print_docs
+    print_docs([str(page)])
+
+
+def memory_for_event(row):
+    magnitude = float(row["mag"])
+    return 24 if magnitude >= 8.5 else 10 if magnitude >= 7.7 else 5
 
 
 def guard(row, preset):
     """One reserved core per earthquake leaves other independent events free to run."""
     name = row["event_name"]
-    ram = 24 if float(row["mag"]) >= 8.5 else 10 if float(row["mag"]) >= 7.7 else 5
+    ram = memory_for_event(row)
     log = RUN / "logs" / f"{name}-{preset}.log"
     with log.open("a") as stream:
         return subprocess.run(
@@ -418,45 +417,32 @@ def event_in_progress(name, preset):
     return False
 
 
+def complete(name, preset="full"):
+    path = destination(name, preset)
+    return ((path / "README.md").is_file() and (path / "outcome.tsv").is_file()
+            and settings(path / "outcome.tsv").get("edition") == EDITION)
+
+
 def index(catalog):
-    lines = [
-        "# Catalog comparisons of BP, MUSIC and compressive sensing" if INCLUDE_CS else "# Paired BP and MUSIC catalog",
-        "",
-        "Each event page compares coherent P radiation on the same stations and source grid. "
-        "Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and "
-        "uses checked aftershock corrections where available. Each array links the individual movies, the "
-        "synchronized comparison, P records, point-source response and rupture history.",
-        "",
-        "[Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)",
-        "",
-        "| Earthquake | Fast | Full |",
-        "|---|---|---|",
-    ]
-    pending = []
-    counts = {}
-    for preset in ("fast", "full"):
-        counts[preset] = sum((destination(n, preset) / "README.md").is_file() for n in catalog)
-    lines.insert(
-        4,
-        f"Completed outcomes · Fast {counts['fast']}/{len(catalog)} · Full {counts['full']}/{len(catalog)}\n",
-    )
-    for name, row in catalog.items():
-        links = []
-        for p in ("fast", "full"):
-            path = destination(name, p)
-            page = path / "README.md"
-            if page.is_file():
-                n = settings(path / "outcome.tsv")["arrays"]
-                links.append(f"[{n} {'array' if int(n) == 1 else 'arrays'}]({page.relative_to(PUBLIC)})")
-                pending.append(str(path.relative_to(REPO)))
-            else:
-                links.append("Pending")
-        if links != ["Pending", "Pending"]:
-            lines.append(f"| {row['utc'][:10]} · {row['title']} | " + " | ".join(links) + " |")
+    finished = [name for name in catalog if complete(name)]
+    lines = ["# Catalog of earthquake rupture images", "",
+             "Second-root BP, MUSIC and compressive sensing use the same accepted stations. "
+             "The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, "
+             "10 km minimum station separation, and weights based on neighbors within 250 km. "
+             "Slowness corrections are applied where calibration earthquakes support them.", "",
+             f"Completed {len(finished)} of {len(catalog)} earthquakes.", "",
+             "[Methods and settings](../guides/README.md)", "",
+             "| Earthquake | Arrays with accepted data |", "|---|---:|"]
+    paths = []
+    for n in finished:
+        folder=destination(n,"full")
+        count=settings(folder/"outcome.tsv")["arrays"]
+        lines.append(f"| [{catalog[n]['utc'][:10]} · {catalog[n]['title']}]({(folder/'README.md').relative_to(PUBLIC)}) | {count} |")
+        paths.append(str(folder.relative_to(REPO)))
     PUBLIC.mkdir(exist_ok=True)
-    write(PUBLIC / "README.md", "\n".join(lines) + "\n", 0o644)
-    store(RUN / "progress.json", counts)
-    return pending
+    write(PUBLIC/"README.md", "\n".join(lines)+"\n",0o644)
+    store(RUN/"progress.json", {"edition": EDITION, "full":len(finished), "total":len(catalog)})
+    return paths
 
 
 def publish(catalog):
@@ -469,32 +455,30 @@ def publish(catalog):
     pending = [p for p in paths if p not in known]
     for i in range(0, len(pending), 5):
         batch = pending[i : i + 5]
-        git_release(batch, "Publish catalog event figures, movies and station measurements")
+        from resource_monitoring.print_docs import print_docs
+        prints = [str(Path("pdfs") / directory / "README.pdf") for directory in batch]
+        missing = [str(Path(src) / "README.md") for src, pdf in zip(batch, prints) if not (REPO / pdf).is_file()]
+        if missing:
+            print_docs(missing)
+        git_release(batch + prints, "Publish catalog event figures, movies and station measurements")
         known.update(batch)
         store(published, sorted(known))
-    git_release([str((PUBLIC / "README.md").relative_to(REPO))], "Update rupture imaging catalog index")
+    from resource_monitoring.print_docs import print_docs
+    page = (PUBLIC / "README.md").relative_to(REPO)
+    print_docs([str(page)])
+    git_release([str(page), str(Path("pdfs") / page.with_suffix(".pdf"))], "Update rupture imaging catalog index")
 
 
 def run():
+    from resource_monitoring.resources import active_reservations, headroom, reading
     catalog = events()
     (RUN / "logs").mkdir(parents=True, exist_ok=True)
     limit = max(1, min(50, int(caps().get("CPUS", 50))))
     with (lock(RUN / "controller.lock"), ThreadPoolExecutor(max_workers=limit) as pool,
           ThreadPoolExecutor(max_workers=1) as publisher):
-        for preset in ("fast", "full"):
-            # Full events with usable mainshock records first share three aftershock
-            # slots. Keep the rest in this controller until a slot opens, so a queued
-            # earthquake does not start Python, import ObsPy or reserve CPU and RAM.
-            calibration_events = {
-                name for name in catalog
-                if preset == "full"
-                and settings(destination(name, "fast") / "outcome.tsv")["arrays"] != "0"
-            }
-
-            def needs_aftershocks(name):
-                receipt = RUN / "calibration-complete" / (name + ".json")
-                return name in calibration_events and not receipt.is_file()
-
+        for preset in ("full",):
+            if (STATE/"revision-production-hold").exists():
+                raise SystemExit("Catalog paused for reference comparisons")
             active = {}
             retry = {}
             last_publish = 0
@@ -512,26 +496,27 @@ def run():
                     release = publisher.submit(publish, catalog)
                     last_publish = now
                 waiting = [
-                    n for n in catalog if not (destination(n, preset) / "README.md").is_file()
+                    n for n in catalog if not complete(n, preset)
                 ]
                 if not waiting and not active:
                     break
-                live = sum(not (PAST / n / "render-state.json").is_file() for n in active.values())
-                acquiring = sum(needs_aftershocks(n) for n in active.values())
+                sample = reading()
+                time.sleep(.25)
+                capacity, free_ram = headroom(sample, reading(), caps())
+                booked = active_reservations()
+                available = int(capacity - sum(j["cpus"] for j in booked))
+                free_ram -= sum(j["reserved_memory"] for j in booked)
                 for name in waiting:
-                    if len(active) >= limit:
+                    if len(active) >= limit or available < 1:
                         break
                     if name in active.values() or retry.get(name, 0) > now or event_in_progress(name, preset):
                         continue
-                    online = not (PAST / name / "render-state.json").is_file()
-                    if online and live >= 2:
+                    ram = memory_for_event(catalog[name])*1e9
+                    if free_ram < ram:
                         continue
-                    needs_slot = needs_aftershocks(name)
-                    if needs_slot and acquiring >= AFTERSHOCK_SEQUENCES:
-                        continue
-                    live += online
-                    acquiring += needs_slot
                     active[pool.submit(guard, catalog[name], preset)] = name
+                    available -= 1
+                    free_ram -= ram
                 if not active:
                     time.sleep(12)
                     continue

@@ -626,7 +626,7 @@ if __name__ == "__main__":
     )
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--first-window", type=float, help="Length in seconds of the first, 0.05–0.25 Hz MCCC window")
-    imaging_options.add_options(p, "music")
+    imaging_options.add_options(p, "bp")
     p.add_argument(
         "--array-id", help="Array identifier in the calibration table (default: geographic region)"
     )

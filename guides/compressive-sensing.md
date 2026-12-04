@@ -12,6 +12,8 @@ The two-CPU Tohoku times start with the released seismograms on disk and include
 
 Compressive sensing (CS) estimates where a small number of P-wave sources can explain the phases recorded across a teleseismic array. Run it alongside second-root BP and MUSIC to compare rupture direction, extent and apparent speed on the same seismograms. Each comparison writes three maps, a migration history, an animation and plain-text tables. [Six earthquakes with worked results](../validation/compressive-sensing/README.md) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
+**Comparison settings.** Full is the default. The three P methods use the same accepted vertical traces. After signed first-P correlation and SNR screening, we retain the better correlated station when two are within **10 km**. The default trace treatment divides by the early P peak and assigns each station weight **1/(1 + N)**, where N counts other retained stations within **250 km**. A slowness correction is used when a calibration passes the independent location test for that earthquake, array and band. The event settings give the correction actually used. Explicit comparisons with published methods retain the authors’ stated choices. [Station selection](station-selection.md)
+
 ## Start with Tohoku
 
 After installation, the first command downloads the authors’ released P seismograms at the revision used here. Later calls reuse them. [Installation](README.md#install-and-make-a-first-image) · [Authors’ archive](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
@@ -25,7 +27,7 @@ The Tohoku example uses 148 North American stations. Fast took **46 s** on two c
 
 ![Illapel source maps and along-strike migration at 0.08–0.5 Hz](../validation/compressive-sensing/events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.png)
 
-**2015 M8.3 Illapel, North America.** The same accepted P records are imaged with each estimator. Compare the direction and span of the rupture and the time spent at each part of the track. Map strengths are normalized within each method. [One-second movie](../validation/compressive-sensing/events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Observed and published results](../validation/compressive-sensing/events/Illapel/README.md)
+**2015 M8.3 Illapel, North America.** The same accepted P records are imaged with each estimator. Compare the direction and span of the rupture and the time spent at each part of the track. Map strengths are normalized within each method. [Rupture migration from BP, MUSIC and CS](../validation/compressive-sensing/events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Observed and published results](../validation/compressive-sensing/events/Illapel/README.md)
 
 For another earthquake or a geographic array outside the reference suite, use the ordinary earthquake name or origin. Each viable array receives a CS image and matching BP and MUSIC figures. For example, `run_rupture_imaging --method CS --event Mandalay --array WA --p-band 0.25 1 --preset full` selects West Asia. [Five regional array tests](../validation/regional-arrays/README.md)
 

@@ -59,6 +59,8 @@ def ai_usage(info):
         ).fetchall()
     seen = set()
     hours = defaultdict(float)
+    dollars_by_level = defaultdict(float)
+    responses = Counter()
     total = 0.0
     latest = 0.0
     missing = 0
@@ -154,7 +156,7 @@ def ai_usage(info):
                                 if iso(ts)[:10] < "2027-03-01"
                                 else 6
                             )
-                            total += (
+                            price = (
                                 rate
                                 * (
                                     (8 * plain + 0.4 * read + 10 * write_cache)
@@ -163,6 +165,10 @@ def ai_usage(info):
                                 )
                                 / 1e6
                             )
+                            total += price
+                            group = effort + "." + tier
+                            dollars_by_level[group] += price
+                            responses[group] += 1
                             latest = max(latest, ts)
                         else:
                             missing += 1
@@ -170,7 +176,8 @@ def ai_usage(info):
     if not latest:
         raise ValueError("No priced local API usage records")
     return dict(
-        dollars=total, hours=dict(hours), last=latest, unpriced_or_unavailable=missing
+        dollars=total, hours=dict(hours), dollars_by_level=dict(dollars_by_level),
+        priced_responses=dict(responses), last=latest, unpriced_or_unavailable=missing
     )
 
 
@@ -386,6 +393,12 @@ def refresh():
         if RequestQueue().control_failures() >= 3:
             constraint = ("EarthScope preflights failed. New downloads wait for one shared known-minute "
                           "service check. Prepared earthquakes can still be imaged.")
+    current_release = STATE / "full-comparison-catalog/progress.json"
+    if current_release.exists():
+        count = json.loads(current_release.read_text())["full"]
+        phase = f"Full catalog with revised station selection and figures, {count}/{len(catalog)} earthquakes complete."
+    if (STATE / "revision-production-hold").exists():
+        phase, constraint = info["phase"], info["hold_reason"]
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
         f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g}",
@@ -415,11 +428,15 @@ def refresh():
         "Next milestone         " + info["next"],
         "Forecast               " + info["forecast"],
     ]
-    if triple:
+    if current_release.exists() or (STATE/"revision-production-hold").exists():
+        count = json.loads(current_release.read_text())["full"] if current_release.exists() else 0
+        lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
+                     f"BP, MUSIC and CS        Current full-resolution catalog: {count}/{len(catalog)} outcomes")
+    elif triple:
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"BP, MUSIC and CS        Fast {triple['fast']}/{len(catalog)} | full {triple['full']}/{len(catalog)} event outcomes")
     gallery = STATE / "catalog-media-published.json"
-    if paired:
+    if paired and not current_release.exists() and not (STATE/"revision-production-hold").exists():
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"Paired BP and MUSIC     Fast {paired['fast']}/{len(catalog)} event outcomes | "
                      f"full {paired['full']}/{len(catalog)} | aftershock calibration only in full")
@@ -434,7 +451,13 @@ def refresh():
                      f"Published BP media      {published['events']}/{len(catalog)} earthquakes | "
                      f"{published['figures']:,} figures | {published['movies']:,} movies on GitHub")
     simple = wrap_lines("\n".join(lines), width=92, continuation="                       ")
+    usage_rows = ["AI effort / service       Active hours       Estimated USD      Priced responses"]
+    for group in sorted(usage["hours"]):
+        usage_rows.append(f"{group.replace('.', '/'):<26} {usage['hours'][group]:>10.2f} {usage['dollars_by_level'].get(group,0):>19.2f} {usage['priced_responses'].get(group,0):>21,d}")
+    usage_rows.append("Time is estimated from response timestamps, excluding tool waits. Dollar estimates use recorded tokens, cached inputs, model and service tier. Unpriced records are omitted from the dollar total.")
     explain = info["detail"]
+    simple += "\n\n" + "\n".join(usage_rows[:-1]) + "\n"
+    explain = [*explain, usage_rows[-1]]
 
     def paragraphs(items):
         return "\n\n".join(textwrap.fill(x, width=86) for x in items)
@@ -446,7 +469,7 @@ def refresh():
     for heading, items in [
         (
             "2. Project progress",
-            info.get("medium", [info["scope"], info["result"], info["next"]]),
+            [info["stage"], info["next"], *info.get("medium", [])],
         ),
         ("3. Detailed status and measurements", info.get("technical", explain[:5])),
         ("4. Very detailed status, decisions and assumptions", explain),
@@ -467,7 +490,7 @@ def refresh():
           "or iteration. Other project work requires xhigh or higher.\n"
           "catalog/events.csv is the frozen event list. catalog_results/README.md locates the "
           "BP figures, movies and data credits. catalog_comparisons/README.md tracks the BP, MUSIC "
-          "and CS catalog. paired_results/README.md archives the original two-method runs. reference_results/README.md contains the "
+          "and CS catalog. catalog_comparisons/README.md gives full-resolution results and the accepted arrays. reference_results/README.md contains the "
           "separate development comparisons. guides/README.md gives worked commands and all shared "
           "station controls. paper/README.md, paper/supporting-information.md and "
           "paper/comparisons/README.md give the interpretation, six-event measurements and movies. "
@@ -564,6 +587,10 @@ if __name__ == "__main__":
         refresh()
     with lock(STATE / "lock"):
         publish()
+    if action == "tick" and (STATE / "daily-waveform-map").is_file():
+        with (STATE/"daily-station-map.log").open("a") as log:
+            subprocess.Popen([sys.executable, str(REPO/"resource_monitoring/update_station_map.py")],
+                             cwd=REPO, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
     if action == "tick" and (STATE / "catalog-media-publish").is_file():
         # The next tick is already scheduled. A transfer cannot hold up the
         # handoff on the next clock boundary or compete with a current upload.

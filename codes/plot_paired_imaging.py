@@ -51,7 +51,7 @@ def products(
     cc,
     band,
     correction,
-    names=None, make_movie=True, footprint=None, region=None,
+    names=None, make_movie=True, footprint=None, region=None, cc_window=None,
 ):
     from compare_imaging import LABELS, METHODS
 
@@ -68,7 +68,7 @@ def products(
         event = prefix.split("_")[0]
     event = "Wharton Basin" if event == "Wharton" else event
     region = region or bp_plots.array_name(array)
-    title = f"M{ev['mag']:.1f} {event}   ·   {region}   ·   N stations = {len(ids)}"
+    title = f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {event}   ·   {region} (N={len(ids)})"
     height = [np.where(valid, np.maximum(v - floor, 0), 0) for v, floor in zip(fields, [nfreq if name == "MUSIC" else 0 for name in names], strict=True)]
     if correction:
         title += "  ·  aftershock calibration"
@@ -138,8 +138,15 @@ def products(
     visible = (
         (cx >= xl[0] - 1) & (cx <= xl[1] + 1) & (coast_y >= yl[0] - 1) & (coast_y <= yl[1] + 1)
     )
+    bp_plots.distance_rings(ax, ev, mid, xl, yl)
     ax.plot(np.where(visible, cx, np.nan), np.where(visible, coast_y, np.nan), color=".3", lw=0.45)
-    ax.scatter(slon, slat, s=9, marker="^", facecolor="#a32f35", edgecolor="white", linewidth=0.22)
+    points = ax.scatter(slon, slat, s=13, marker="^", c=cc, cmap="viridis",
+                        vmin=min(float(min(cc)), .9999), vmax=1, edgecolor="white", linewidth=.22, zorder=3)
+    bar = fig.colorbar(points, ax=ax, orientation="horizontal", fraction=.05, pad=.17, aspect=28)
+    bar.set_label("First-P correlation (CCC)", fontsize=7)
+    bar.ax.tick_params(labelsize=7)
+    if cc_window is not None:
+        bx.axvspan(*cc_window, color="#f0efeb", zorder=0)
     ax.set(
         xlim=xl,
         ylim=yl,
@@ -172,7 +179,7 @@ def products(
         a.tick_params(labelsize=8)
     footer(
         fig,
-        f"{event}. Red triangles show accepted stations. Seismograms ({band[0]:g}–{band[1]:g} Hz) are scaled to peak amplitude in −5 to 30 s. CCC is the first-P correlation with the stack of the other stations in the displayed band.",
+        f"{event}. Station color gives the accepted first-P correlation. Shading marks its measurement window. Seismograms ({band[0]:g}–{band[1]:g} Hz) are scaled to peak amplitude in the displayed window. CCC is the first-P correlation with the stack of the other stations in the displayed band.",
     )
     save(fig, out, prefix + "_stations_and_P")
     from comparison_figures import report, SHORT

@@ -205,7 +205,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
             ax = axes[i, j]
             region(ax, lat, lon, ext)
             name = "BP (N = 2)" if key == "BP" else key
-            ax.set_title(name + "   ·   " + REGIONS[array.split("_")[0]], fontsize=9)
+            ax.set_title(f"{name}  ·  {REGIONS[array.split('_')[0]]} (N={a[key]['n_stations']})", fontsize=8.5)
             ax.tick_params(labelsize=7)
             ax.xaxis.label.set_fontsize(8)
             ax.yaxis.label.set_fontsize(8)
@@ -217,7 +217,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
             ax.text(
                     0.02,
                     0.02,
-                    f"{band} Hz  ·  N = {a[key]['n_stations']}",
+                    f"{band} Hz",
                     fontsize=7,
                     transform=ax.transAxes,
                     bbox=dict(fc="white", ec="none", alpha=0.9, pad=1),

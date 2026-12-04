@@ -165,7 +165,7 @@ def compare(event, directory):
         )
         wt.writerows(out)
     fig.suptitle(
-        f"M{mag:.1f} {title}  ·  Two-array MUSIC, 0.5–1 Hz", y=0.97, fontsize=12
+        f"{CASES[event][0][:10].replace(chr(95),chr(45))}   M{mag:.1f} {title}  ·  Two-array MUSIC, 0.5–1 Hz", y=0.97, fontsize=12
     )
     for ext in ("png", "pdf"):
         fig.savefig(directory / f"{event}_MUSIC_array_comparison.{ext}", dpi=220)

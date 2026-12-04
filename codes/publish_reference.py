@@ -100,17 +100,14 @@ def publish(src, target, archive, input_dir):
             f"\n| [{area}]({name}/README.md) | {r['n_assigned']} | {r['n_used']} | {r['fmin']:g}–{r['fmax']:g} | {power['t_max']:.0f} | {majors} |"
         )
         page = [
-            f"# {ev['place']} · {area}",
+            f"# {str(ev['time'])[:10]} M{ev['mag']:.1f} {ev['place']} · {area} (N={r['n_used']})",
             f"N stations = {r['n_used']} from {r['n_assigned']} candidates. Retained stations span {r['dist_range'][0]:.1f}°–{r['dist_range'][1]:.1f}°. The source time of the largest signed second-root beam is {power['t_max']:.0f} s after origin. {power['n_track']} one-second samples passed the peak and half-power footprint tests. The point-source response measures {majors} km. Its peak-power history spans {response['dur25']:.0f} s above 25% of maximum.",
             "[All arrays for this earthquake](../README.md)",
             ARRAY_CREDITS,
         ]
-        peak_sections = []
-        for stack, label in (("root", "Signed Nth-root stack"), ("lin", "Linear stack")):
-            filename = peak_filename(ev, name, stack)
-            shutil.copy2(src / filename, folder / filename)
-            peak_sections.append(f"[{label}]({filename})")
-        page.extend(["## Peak power at every source time", " · ".join(peak_sections),
+        filename = peak_filename(ev, name, "root")
+        shutil.copy2(src / filename, folder / filename)
+        page.extend(["## Peak power at every source time", f"[Second-root BP (N = 2)]({filename})",
                      "Each text file has one row per second, including weak arrivals and the pre-origin noise. "
                      "`Time` is seconds from catalog origin. `Lat` and `Lon` give the strongest observed grid cell in degrees north and east. "
                      "`DataPeak` and `DataMedian` are the maximum and median observed beam power over grid cells with direct P coverage. "
@@ -121,10 +118,6 @@ def publish(src, target, archive, input_dir):
             ("fig2_summary", "Time-integrated beam and rupture migration"),
             ("fig4_arf", "Point-source response"),
             ("fig3_velocity", "Rupture migration along the fitted axis"),
-            (
-                "fig6_linear_vs_root",
-                "Comparison of linear and signed second-root beams",
-            ),
         ]:
             page.append(figure(src, folder, ev, key + "_" + name, label))
         movie = event_filename(ev, "anim_" + name)
@@ -186,15 +179,14 @@ def publish(src, target, archive, input_dir):
                 src, dst, ev, "fig5_arrays", "Independent source images from each array"
             )
         )
-    peak_table = ["| Array | Signed Nth-root stack | Linear stack |", "|---|---|---|"]
+    peak_table = ["| Array | Second-root BP (N = 2) |", "|---|---|"]
     for r in arrays:
         name = r["name"]
-        peak_table.append(f"| {array_name(name)} | [Peak amplitudes]({name}/{peak_filename(ev, name, 'root')}) | [Peak amplitudes]({name}/{peak_filename(ev, name, 'lin')}) |")
+        peak_table.append(f"| {array_name(name)} (N={r['n_used']}) | [Peak beam power]({name}/{peak_filename(ev, name, 'root')}) |")
     if state.get("combined"):
-        for stack in ("root", "lin"):
-            filename = peak_filename(ev, "COMBINED", stack)
-            shutil.copy2(src / filename, dst / filename)
-        peak_table.append(f"| Combined regional image | [Peak amplitudes]({peak_filename(ev, 'COMBINED', 'root')}) | [Peak amplitudes]({peak_filename(ev, 'COMBINED', 'lin')}) |")
+        filename = peak_filename(ev, "COMBINED", "root")
+        shutil.copy2(src / filename, dst / filename)
+        peak_table.append(f"| Combined regional image | [Peak beam power]({filename}) |")
     top.extend(["## Peak amplitudes", "One row per source time, in the six-column EarthScope format. Individual array files retain the calculated beam power. The combined image gives equal weight to the normalized regional images.", "\n".join(peak_table)])
     if rows:
         top.extend(
@@ -224,7 +216,7 @@ def publish(src, target, archive, input_dir):
     if (src / "array-results.csv").exists():
         shutil.copy2(src / "array-results.csv", dst / "array-results.csv")
         top.append(
-            "[Measurements for the linear and second-root stacks](array-results.csv)"
+            "[Second-root BP measurements](array-results.csv)"
         )
     notes = dst / "Interpretation.md"
     if notes.exists():

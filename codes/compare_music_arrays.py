@@ -136,7 +136,7 @@ def movie(out, prefix, ev, region, n, lat, lon, az, centers, maps, rows):
     fig, ax = plt.subplots(figsize=(5.2, 5.35), dpi=110)
     fig.subplots_adjust(left=0.15, right=0.93, top=0.83, bottom=0.20)
     fig.suptitle(
-        f"M{ev['mag']:.1f} {ev['place']}  ·  {region}\nMUSIC   ·   N stations = {n}   ·   0.5–1 Hz",
+        f"{str(ev['time'])[:10]}   M{ev['mag']:.1f} {ev['place']}  ·  {region}\nMUSIC   ·   N stations = {n}   ·   0.5–1 Hz",
         y=0.98,
         fontsize=11,
     )
@@ -231,7 +231,10 @@ def run(name, code, root, out, options=None):
     station, slat, slon, shift, t0, tr = raw_observations(event, a, ev, state["par"])
     rate = 10.0
     dt = 1 / rate
-    shift, cc, _, keep, _ = select_first_p(tr, t0, dt, shift, (0.5, 1.0))
+    from bp_data import spaced_stations
+    import bp_params
+    shift, cc, snr, keep, diagnostics = select_first_p(tr, t0, dt, shift, (0.5, 1.0))
+    keep = spaced_stations(slat, slon, station, keep, cc, snr, bp_params.MIN_STATION_SPACING_KM)
     station, slat, slon, shift, tr, cc = (v[keep] for v in (station,slat,slon,shift,tr,cc))
     secs = np.arange(-10, last + 6 + dt / 2, dt)
     if min(secs) + min(shift) < t0 or max(secs) + max(shift) > t0 + dt * (
@@ -342,21 +345,18 @@ def run(name, code, root, out, options=None):
     )
     fig.subplots_adjust(left=0.07, right=0.94, bottom=0.18, top=0.83, wspace=0.24)
     fig.suptitle(
-        f"M{ev['mag']:.1f} {ev['place']}  ·  {region}\nN stations = {len(station)}   ·   0.5–1 Hz",
+        f"{str(ev['time'])[:10]}   M{ev['mag']:.1f} {ev['place']}  ·  {region}\nN stations = {len(station)}   ·   0.5–1 Hz",
         y=0.98,
         fontsize=11,
     )
     bp_plots.station_projection(ax, ev)
     rad = np.radians(sta_az)
-    ax.scatter(
-        dist * np.sin(rad),
-        dist * np.cos(rad),
-        marker="^",
-        s=9,
-        c="#ad3039",
-        edgecolors="white",
-        linewidths=0.2,
-    )
+    dots = ax.scatter(dist*np.sin(rad), dist*np.cos(rad), c=cc, vmin=cc.min(), vmax=1,
+                      cmap="magma_r", marker="^", s=12, edgecolors=".3", linewidths=.2, zorder=4)
+    bar = fig.colorbar(dots, ax=ax, orientation="horizontal", pad=.015, shrink=.75, fraction=.05)
+    bar.set_label("First-P CCC", fontsize=7)
+    bar.ax.tick_params(labelsize=6)
+    bx.axvspan(diagnostics[0], diagnostics[1], color="#8ab1af", alpha=.15)
     ax.set_title("Accepted stations", fontsize=9)
     ids = correlation_comb(cc, 10)
     use = (secs >= -5) & (secs <= 30)
@@ -393,6 +393,6 @@ if __name__ == "__main__":
     p.add_argument("array")
     p.add_argument("project", type=Path)
     p.add_argument("out", type=Path)
-    imaging_options.add_options(p, "music")
+    imaging_options.add_options(p, "bp")
     a = p.parse_args()
     run(a.event, a.array, a.project, a.out, imaging_options.settings(a))

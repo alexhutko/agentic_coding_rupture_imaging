@@ -244,6 +244,7 @@ def draw(root, plots):
     from matplotlib.lines import Line2D
     from matplotlib.ticker import MaxNLocator
 
+    from cs_records import CASES
     regional = {
         "EU": "Europe",
         "AK": "Alaska",
@@ -328,7 +329,7 @@ def draw(root, plots):
             left=0.103, right=0.975, top=0.853, bottom=0.175, hspace=0.47, wspace=0.26
         )
         plate.suptitle(
-            f"M{mags[event]} {titles[event]}  ·  Path of high-frequency radiation",
+            f"{CASES[event][0][:10].replace('_','-')}  M{mags[event]} {titles[event]}  ·  Path of high-frequency radiation",
             y=0.985,
             fontsize=14,
         )
@@ -363,7 +364,9 @@ def draw(root, plots):
                 yy = (min(yy[0], v[:, 1].min() - 10), max(yy[1], v[:, 1].max() + 10))
             show.append((mid, shapes))
         for col, ((arr, p), (mid, shapes)) in enumerate(zip(parts, show, strict=True)):
-            region = regional[arr.split("_")[0]]
+            station_rows = read(p["folder"], "stations")
+            n = sum(r["trial"] == "common" for r in station_rows)
+            region = f"{regional[arr.split('_')[0]]} (N={n})"
             ax = axes[row, col]
             mx, tx = pax[0, col], pax[1, col]
             for k in range(2):
@@ -382,7 +385,7 @@ def draw(root, plots):
                 axis.grid(color="#d9dfe0", lw=0.45, zorder=0)
                 axis.tick_params(labelsize=8)
             ax.set_title(
-                f"M{mags[event]} {titles[event]}   ·   {region}", fontsize=10, pad=4
+                f"{CASES[event][0][:10].replace('_','-')}  M{mags[event]} {titles[event]}   ·   {region}", fontsize=10, pad=4
             )
             if col == 0:
                 ax.set_ylabel(f"Distance {direction} (km)", fontsize=8)

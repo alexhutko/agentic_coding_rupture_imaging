@@ -103,7 +103,7 @@ def main(argv=None):
     )
     parser.add_argument("--movie", action=argparse.BooleanOptionalAction, default=True,
                         help="write a movie for each method and array (use --no-movie for static figures)")
-    parser.add_argument("--preset", choices=("fast", "full"), default="fast")
+    parser.add_argument("--preset", choices=("fast", "full"), default="full")
     source = parser.add_mutually_exclusive_group()
     source.add_argument(
         "--example", action="store_true", help="Vanuatu recorded in northeast China, or the published Tohoku array for CS"
@@ -373,8 +373,8 @@ def main(argv=None):
             reference = "Tohoku"
         archived_array = reference and (not args.array or any(
             a.split("_")[0] == {"Alaska": "AK"}.get(args.array, args.array) for a in CASES[reference][3]))
-        if (archived_array and not args.p_band and args.corrections in (None, "none")
-                and not args.trace_policy and args.station_weights in (None, "equal")
+        if (archived_array and not args.p_band and args.corrections in (None, "none", "auto")
+                and not args.sebp_table
                 and (args.azimuth is None or args.cs_band)):
             return suite_command(args, parser)
         if args.example:
@@ -550,7 +550,7 @@ def main(argv=None):
         MKL_NUM_THREADS="1",
         NUMBA_NUM_THREADS=str(args.cpus),
     )
-    policy = args.trace_policy or ("bp" if args.method == "bp" or args.option_media else "music")
+    policy = args.trace_policy or "bp"
     shared = ["--trace-policy", policy]
     if args.calibrators != "both":
         shared.append("--measured-calibration-only")

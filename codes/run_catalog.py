@@ -300,7 +300,7 @@ def image(job):
                 "-prepared",
             ]
             if mode == "backprojection":
-                command.append("-discard-plot-files")
+                command.extend(["-discard-plot-files", "-narrays", "72", "--auto-sebp-dir", str(ROOT.parent / "data/calibrations")])
             logpath = catalog / (case + ".log")
             with logpath.open("w") as log:
                 runner = subprocess.run(

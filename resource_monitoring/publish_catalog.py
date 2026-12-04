@@ -54,8 +54,8 @@ def git_release(paths, message):
         if git("status", "--porcelain", "--", *paths):
             try:
                 git("add", "-A", "--", *paths)
-                git("diff", "--cached", "--check")
-                git("commit", "-m", message)
+                git("-c", "diff.renames=false", "diff", "--cached", "--check", "--diff-filter=AM")
+                git("commit", "--quiet", "-m", message)
             except subprocess.CalledProcessError as exc:
                 # This publisher entered with an empty index and still holds
                 # the shared lock. Leave its working files ready for retry.

@@ -90,7 +90,11 @@ class ImagingCommand(unittest.TestCase):
                     "--offline",
                 ]
             )
-            first, second = [call.args[0] for call in run.call_args_list]
+            first, calibration, second = [call.args[0] for call in run.call_args_list]
+            self.assertTrue(calibration[1].endswith("calibrate_aftershocks.py"))
+            self.assertIn("--auto-sebp-dir", second)
+            self.assertEqual(second[second.index("--spacing-km")+1], "2")
+            self.assertEqual(second[second.index("--trace-policy")+1], "bp")
             self.assertEqual(first[first.index("-azimuth") + 1], "40.0")
             self.assertIn("-align-only", first)
             self.assertIn("-prepared", first)

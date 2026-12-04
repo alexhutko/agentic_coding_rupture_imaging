@@ -624,6 +624,23 @@ def record_section(ax, t, tr, dist, shift, t1, t2, norm_end):
     ax.set_xlabel("Time after predicted P (s)")
 
 
+def distance_rings(ax, event, meridian, xlim, ylim):
+    """Draw epicentral distance on a longitude/latitude station map, below the station symbols."""
+    bearings = np.arange(0., 360.51, .5)
+    for distance in (30, 60, 90):
+        lat, lon = bp_stack.point_at(event["lat"], event["lon"], distance, bearings)
+        x = meridian + (lon - meridian + 180) % 360 - 180
+        x[1:][np.abs(np.diff(x)) > 180] = np.nan
+        ax.plot(x, lat, color=".59", lw=.65, ls=(0, (3, 3)), zorder=0)
+        dx, dy = np.diff(xlim)[0], np.diff(ylim)[0]
+        inside = np.flatnonzero((x > xlim[0] + .04*dx) & (x < xlim[1] - .04*dx)
+                                & (lat > ylim[0] + .06*dy) & (lat < ylim[1] - .06*dy))
+        if len(inside):
+            j = inside[np.argmin(abs(x[inside] - (xlim[0] + .18*dx)))]
+            ax.text(x[j], lat[j], f"{distance}°", fontsize=7, color=".32", zorder=.8,
+                    ha="center", va="center", bbox=dict(fc="white", ec="none", pad=.3, alpha=.85))
+
+
 def station_projection(ax, ev):
     """Azimuthal equidistant projection centered on the epicenter."""
     lon, lat = read_lines("coast_110m.txt")
@@ -638,7 +655,7 @@ def station_projection(ax, ev):
     )
     az = np.radians(np.arange(361))
     for radius in (30, 60, 90):
-        ax.plot(radius * np.sin(az), radius * np.cos(az), ls=":", color=".65", lw=0.55)
+        ax.plot(radius * np.sin(az), radius * np.cos(az), ls=(0,(3,3)), color=".62", lw=.65, zorder=0)
         ax.text(0, -radius, f"{radius}°", fontsize=6, ha="center", va="top")
     ax.plot(0, 0, marker="*", ms=10, mfc="white", mec="k", mew=0.8, zorder=6)
     ax.set(xlim=(-100, 100), ylim=(-100, 100), aspect="equal", xticks=[], yticks=[])
@@ -662,20 +679,28 @@ def station_map(arrays, ev, out_dir, make_pdf):
         "#a74170",
     ]
     for j, res in enumerate(arrays):
-        if res.get("npz") and os.path.isfile(res["npz"]):
-            with np.load(res["npz"]) as data:
-                az = np.radians(data["used_az"])
-                dist = data["used_dist"]
-        else:
-            # Finished catalog events retain the coordinates and acceptance
-            # flag for each station after their plotting files are released.
-            table = os.path.join(out_dir, "stations_" + res["name"] + ".txt")
-            with open(table) as handle:
-                keys = next(handle).lstrip("#").split()
-                rows = [dict(zip(keys, line.split())) for line in handle if line.strip()]
-            used = [row for row in rows if row["USED"] == "1"]
-            az = np.radians([float(row["AZ"]) for row in used])
-            dist = np.array([float(row["DIST"]) for row in used])
+        # The final roster gives a signed first-P correlation for each accepted station.
+        table = os.path.join(out_dir, "stations_" + res["name"] + ".txt")
+        with open(table) as handle:
+            keys = next(handle).lstrip("#").split()
+            rows = [dict(zip(keys, line.split())) for line in handle if line.strip()]
+        used = [row for row in rows if row["USED"] == "1"]
+        az = np.radians([float(row["AZ"]) for row in used])
+        dist = np.array([float(row["DIST"]) for row in used])
+        if len(arrays) == 1:
+            cc = np.array([float(row["CC_LO"]) for row in used])
+            measured = np.isfinite(cc) & (cc >= 0)
+            if np.any(measured):
+                points = ax.scatter((dist*np.sin(az))[measured], (dist*np.cos(az))[measured],
+                                    c=cc[measured], cmap="magma_r", vmin=cc[measured].min(),
+                                    vmax=1, marker="^", s=18, edgecolors=".35", linewidths=.25,
+                                    label=f"{res.get('region', array_name(res['name']))} (N={len(used)})", zorder=3)
+                bar = fig.colorbar(points, cax=fig.add_axes([.74,.31,.20,.025]), orientation="horizontal")
+                bar.set_label("First-P CCC", fontsize=8)
+                bar.ax.tick_params(labelsize=7)
+                bar.locator = matplotlib.ticker.MaxNLocator(4)
+                bar.update_ticks()
+            continue
         glob = res["kind"] == "global"
         comparison = res.get("overlapping_aperture", False)
         color = "black" if glob else colors[j % len(colors)]
@@ -707,7 +732,8 @@ def station_map(arrays, ev, out_dir, make_pdf):
         out_dir,
         "station_arrays",
         f"Station coverage for the M{ev['mag']:.1f} {ev['place']} earthquake"
-        + ". Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°."
+        + (". Color gives the signed low-frequency first-P CCC." if len(arrays) == 1 else ". Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack.")
+        + " The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°."
         + (" Open triangles identify the independent Alaska-centered stack at 0.25–1 Hz. It overlaps the North American array and is excluded from the regional sum."
            if any(r.get("overlapping_aperture") for r in arrays) else ""),
         make_pdf,
@@ -766,7 +792,7 @@ def station_cc_panels(res, ev, par, dist, azimuth, cc):
 def station_cc_caption(ev, omitted):
     """Explain the map scale and account for any accepted station absent from the map."""
     return (f"Figure 1. Vertical P seismograms for {ev['place']}. The map colors accepted stations by "
-             "0.02–1 Hz first-P correlation with the stack of the other stations."
+             "0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces."
              + (f" {omitted} accepted station{'s' if omitted != 1 else ''} with negative or undefined "
                 "broadband CCC omitted from the map." if omitted else "")
 )
@@ -786,6 +812,8 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
     end = display_end(broad, t0, dt, shifts, par["t_end"])
     seconds = np.arange(-5, end + dt / 2, dt)
     shifted = normalize_rows(shifted_records(band, t0, dt, shifts, seconds))
+    from bp_align import p_correlation_window
+    cc_window = p_correlation_window(res["first_P_s"], res["kind"] == "global")
     stations = distance_comb(dist)
     overlays = correlation_comb(cc, maximum=12)
     fig, gs, omitted = station_cc_panels(res, ev, par, dist, d["used_az"], cc)
@@ -796,6 +824,8 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
     gain = .81 * max(1.,np.ptp(dist))/max(1,24-1)
     for col,(title,waves) in enumerate((("(b) Predicted P",predicted),("(c) MCCC shifted",corrected))):
         ax=fig.add_subplot(gs[1,col])
+        if col == 1:
+            ax.axvspan(*cc_window, color="#f0efeb", zorder=0)
         for i,w in enumerate(waves):
             ax.plot(seconds,dist[stations[i]] + gain*w/max(peak[i],1.e-20),color=".14",lw=.51)
         ax.axvline(0,color=".62",lw=.55,zorder=0)
@@ -805,6 +835,7 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
     for col,(title,waves) in enumerate((("(d) MCCC shifted · 0.02–1 Hz",normalize_rows(shifted_records(broad,t0,dt,shifts,seconds))),
                                     (f"(e) MCCC shifted · {res['fmin']:.2g}–{res['fmax']:.2g} Hz",shifted))):
         ax=fig.add_subplot(gs[2,col])
+        ax.axvspan(*cc_window, color="#f0efeb", zorder=0)
         for w in waves[overlays]:
             ax.plot(seconds,w,color=".53",lw=.53,alpha=.78)
         ax.plot(seconds,waves.mean(axis=0),color="black",lw=1.1)

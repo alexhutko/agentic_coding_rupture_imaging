@@ -32,7 +32,8 @@ def comparison_band(name, array, label, reference=False):
 
 
 def read_case(
-    project, cache, name, array, band_name, reference=False, fast=False, end_s=None
+    project, cache, name, array, band_name, reference=False, fast=False, end_s=None, trace_policy="bp", station_weights=None,
+    corrections="auto", calibration_dir=None
 ):
     """Read the frozen observations, align P once and build iasp91 differential times."""
     event, bounds, end, _ = CASES[name]
@@ -41,8 +42,7 @@ def read_case(
         if not 0 < end_s <= end:
             raise ValueError(f"Choose an end time between 0 and {end} s for {name}")
         end = end_s
-    folder = cache / name / array
-    prepare(project, name, array, cache)
+    folder = prepare(project, name, array, cache, reference=reference)
     with (folder / "input.tsv").open() as f:
         info = next(csv.DictReader(f, delimiter="\t"))
     with (folder / "stations.tsv").open() as f:
@@ -53,7 +53,7 @@ def read_case(
     dt, t0 = float(info["dt_s"]), float(info["start_s"])
     raw = np.load(folder / "records.npy", mmap_mode="r")
     band, width = comparison_band(name, array, band_name, reference)
-    step_x = step_y = 8.0 if fast else 4.0
+    step_x = step_y = 4.0 if fast else 2.0
     if reference and name == "Tohoku":
         ev = dict(ev, lat=38.30, lon=142.50, depth=19.7)
         bounds = (-216, 216, -160, 160)
@@ -75,12 +75,14 @@ def read_case(
         # The P time in Yin's aligned record is already on the corrected archive clock.
         onset = float(info["first_P_s"]) if "first_P_s" in info else None
         state_path = project / "results/backprojection" / event / "render-state.json"
+        bp_norm_end = None
         if state_path.is_file() and not (name == "Tohoku" and array == "NA_az040"):
             import json
 
             for entry in json.loads(state_path.read_text())["arrays"]:
                 if entry["name"] == array:
                     onset = float(entry["first_P_s"])
+                    bp_norm_end = entry.get("norm_win_end")
                     break
         if name == "Tohoku" and array == "NA_az040":
             onset = 0.0
@@ -102,6 +104,11 @@ def read_case(
         final, cc, snr, keep, selection_window = select_first_p(
             trace, t0, dt, shift, band, onset
         )
+        from bp_data import spaced_stations
+        import bp_params
+        station_ids = np.array([r["station"] for r in stations])
+        quality = keep.copy()
+        keep = spaced_stations(slat, slon, station_ids, keep, cc, snr, bp_params.MIN_STATION_SPACING_KM)
         for i, row in enumerate(stations):
             row.update(
                 input_shift_s=float(shift[i]),
@@ -115,6 +122,7 @@ def read_case(
                         row["station"],
                         cc[i],
                         snr[i],
+                        "within 10 km of a better correlated station" if quality[i] else
                         "SNR < 2" if snr[i] < 2 else "first-P CCC < 0.55",
                     )
                 )
@@ -128,8 +136,17 @@ def read_case(
         [np.interp(axis + s, axis, row) for s, row in zip(shift, trace, strict=True)],
         dtype="f4",
     )
-    window = (axis >= -5) & (axis <= end)
-    trace /= np.max(np.abs(trace[:, window]), axis=1)[:, None]
+    # Retain the original CS amplitude convention only for published-code controls.
+    # Catalog BP normalizes to early P. Use the same divisor for all three methods.
+    norm_end = end if reference else (float(bp_norm_end or info.get("norm_win_end") or max(10., onset + 8.)))
+    start_norm = 0. if not reference and trace_policy == "music" else -5.
+    if start_norm == 0:
+        norm_end = 30.
+    window = (axis >= start_norm) & (axis <= norm_end)
+    divisor = np.std(trace[:,window],axis=1) if start_norm == 0 else np.max(np.abs(trace[:,window]),axis=1)
+    if np.any(divisor <= 0):
+        raise ValueError("Accepted P record has zero amplitude in its normalization window")
+    trace /= divisor[:,None]
     west, east, south, north = bounds
     east_km = step_x * np.arange(np.ceil(west / step_x), np.floor(east / step_x) + 1)
     north_km = step_y * np.arange(np.ceil(south / step_y), np.floor(north / step_y) + 1)
@@ -143,9 +160,21 @@ def read_case(
     delay = bp_stack.time_shifts(glat, glon, slat, slon, ev["lat"], ev["lon"], *table)[
         0
     ]
+    import sebp
+    import bp_params
+    ids = [r["station"] for r in stations]
+    scheme = "equal" if reference else station_weights or ("density" if trace_policy=="bp" else "equal")
+    weights = np.ones(len(ids)) if scheme=="equal" else bp_stack.station_weights(slat, slon, bp_params.WEIGHT_DIST_KM)
+    correction, calibration = (None, "Published method control")
+    if not reference and not fast and corrections != "none":
+        correction, calibration = sebp.tested_table(event,array,ids,band,calibration_dir or project / "data/calibrations")
+    elif not reference:
+        calibration = "Ordinary iasp91 P times"
+    # Keep the origin clock of the unperturbed model in both treatments.
     valid = np.isfinite(delay).all(axis=1)
     mean = np.zeros(len(glat))
     mean[valid] = delay[valid].mean(axis=1)
+    sebp.apply_table(delay,glat,glon,ev,array,ids,correction)
     azimuths = bp_stack.dist_az(ev["lat"], ev["lon"], slat, slon)[1]
     az = float(np.degrees(np.angle(np.exp(1j * np.radians(azimuths)).mean())) % 360)
     # Windows whose samples would extend past either record end are unavailable.
@@ -166,6 +195,8 @@ def read_case(
     return {
         "ev": ev,
         "stations": stations,
+        "weights": weights, "reference": reference, "calibration": calibration,
+        "norm_end": norm_end, "norm_start": start_norm, "weight_scheme":scheme,
         "trace": trace,
         "dt": dt,
         "t0": t0,
@@ -226,6 +257,7 @@ def solve(p, out, fraction, only_centers=None):
     good = np.flatnonzero(p["valid"])
     delay = p["delay"][good]
     n = len(p["stations"])
+    weight = p["weights"] / np.mean(p["weights"])
     sources = []
     checks = []
     holdouts = []
@@ -238,14 +270,14 @@ def solve(p, out, fraction, only_centers=None):
         else np.flatnonzero(np.isin(p["clock"], only_centers))
     )
     for fi, f in enumerate(freq):
-        h = np.ascontiguousarray(np.exp((2j * np.pi * f) * delay), dtype="c8")
+        h = np.ascontiguousarray(np.exp((2j * np.pi * f) * delay) * weight, dtype="c8")
         d = np.ascontiguousarray(obs[fi][:, indices])
         corr = h @ d
         fit_h = np.ascontiguousarray(h[:, ~test])
         hold_h = h[:, test]
         for iw, j in enumerate(indices):
             u = p["clock"][j]
-            data = d[:, iw]
+            data = weight * d[:, iw]
             ix, x, gap = sparse_sources(h, data, corr[:, iw], fraction)
             grid = good[ix]
             q = x * scale[fi, j]
@@ -258,7 +290,8 @@ def solve(p, out, fraction, only_centers=None):
             )
             if u in (10, 30, 60, 90):
                 dd = data[~test]
-                ci, xx, _ = sparse_sources(fit_h, dd, fit_h @ dd, fraction)
+                # The L1 residual is weighted; its zero-source subgradient uses unit phase.
+                ci, xx, _ = sparse_sources(fit_h, dd, fit_h @ d[~test, iw], fraction * weight[~test].mean())
                 prediction = hold_h[ci].conj().T @ xx
                 error = np.abs(data[test] - prediction).sum() / np.abs(data[test]).sum()
                 holdouts.append((u, f, len(dd), test.sum(), len(ci), error))
@@ -317,6 +350,10 @@ def solve(p, out, fraction, only_centers=None):
             ("longitude", p["ev"]["lon"]),
             ("depth_km", p["ev"]["depth"]),
             ("n_stations", n),
+            ("station_weights","equal" if p["weight_scheme"]=="equal" else "density weighted, 250 km"),
+            ("minimum_station_spacing_km","published station list" if p["reference"] else 10),
+            ("normalization_window_s",f"{p['norm_start']:g} {p['norm_end']:g}"),
+            ("travel_time_correction",p["calibration"]),
             ("sample_Hz", round(1 / p["dt"])),
             ("band_Hz", " ".join(map(str, p["band"]))),
             ("frequencies_Hz", " ".join(f"{x:.6f}" for x in freq)),
@@ -354,14 +391,11 @@ def suite_command(args, parser):
     if (
         args.matrix
         or args.option_media
-        or args.trace_policy
         or args.sebp_table
-        or args.calibration_dir
-        or args.corrections not in (None, "none")
-        or args.station_weights not in (None, "equal")
+        or args.corrections not in (None, "none", "auto")
     ):
         parser.error(
-            "The CS reference comparison uses equal station weights and ordinary iasp91 P times"
+            "Use --method compare for a treatment matrix or explicit station slowness table"
         )
     if not args.example and not args.event:
         parser.error("Choose --example or --event for CS")
@@ -435,7 +469,8 @@ def suite_command(args, parser):
             array,
             band,
             fast=args.preset == "fast",
-            end_s=args.end,
+            end_s=args.end, trace_policy=args.trace_policy or "bp", station_weights=args.station_weights,
+            corrections=args.corrections or "auto", calibration_dir=args.calibration_dir,
         )
         out = base / array / band
         out.mkdir(parents=True, exist_ok=True)

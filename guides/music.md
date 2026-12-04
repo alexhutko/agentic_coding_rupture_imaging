@@ -14,6 +14,8 @@ MUSIC estimates where the observed phase differences between stations best fit P
 
 The paired catalog uses the same signed first-P correlation cutoff for MUSIC and BP. It is 0.55 on regional arrays and 0.45 on the low-frequency global array. The six-event CS comparison uses 0.55 throughout. Each result publishes the accepted stations and their correlations. [First-P selection](../validation/passband-selection/README.md)
 
+**Comparison settings.** Full is the default. The three P methods use the same accepted vertical traces. After signed first-P correlation and SNR screening, we retain the better correlated station when two are within **10 km**. The default trace treatment divides by the early P peak and assigns each station weight **1/(1 + N)**, where N counts other retained stations within **250 km**. A slowness correction is used when a calibration passes the independent location test for that earthquake, array and band. The event settings give the correction actually used. Explicit comparisons with published methods retain the authors’ stated choices. [Station selection](station-selection.md)
+
 ## Run MUSIC for an earthquake
 
 ```sh
@@ -29,7 +31,7 @@ Each station contributes the same part of its seismogram throughout a spatial sc
 
 ## Common stations and weights
 
-The paired runs start with BP’s MCCC shifts and reject traces with poor signed first-P correlations in the imaging band. This additional check is part of this comparison workflow. The MUSIC estimator itself does not impose a universal CCC cutoff. Use `--trace-policy music` for first-30-s standard-deviation normalization and equal station weights. Use `--trace-policy bp` for early-P peak normalization and lower weights in dense clusters. Override only the weights with `--station-weights equal` or `density`. [Same-station examples and one-second movies](../validation/station-treatments/README.md) · [P arrivals before and after alignment](../validation/music-reference/palu-mccc/README.md)
+The paired runs start with BP’s MCCC shifts and reject traces with poor signed first-P correlations in the imaging band. This additional check is part of this comparison workflow. The MUSIC estimator itself does not impose a universal CCC cutoff. Use `--trace-policy music` for first-30-s standard-deviation normalization and equal station weights. Use `--trace-policy bp` for early-P peak normalization and lower weights in dense clusters. Override only the weights with `--station-weights equal` or `density`. [Same-station examples and rupture movies](../validation/station-treatments/README.md) · [P arrivals before and after alignment](../validation/music-reference/palu-mccc/README.md)
 
 ## Aftershock calibration with SEBP
 

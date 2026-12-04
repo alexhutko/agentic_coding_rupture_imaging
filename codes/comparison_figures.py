@@ -193,7 +193,7 @@ def report(
             )
 
 
-def animate(path, title, ev, grid, valid, az, band, times, fields, positions, integrals, labels):
+def animate(path, title, ev, grid, valid, az, band, times, fields, positions, integrals, labels, option_caption=""):
     """Reuse the catalog's cached coastlines while FFmpeg receives each frame."""
     from movie_frames import BeamMovieWriter
 
@@ -205,28 +205,41 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
     artist = fig.suptitle(heading, fontsize=12, y=0.987, linespacing=1.05)
     width = artist.get_window_extent(fig.canvas.get_renderer()).width
     artist.set_fontsize(min(12, 12 * 0.94 * fig.bbox.width / max(width, 1)))
-    clock = fig.text(0.5, 0.869, "", ha="center", fontsize=10)
+    # Put the clock below the measured title, including a third line naming an option.
+    bottom = artist.get_window_extent(fig.canvas.get_renderer()).transformed(fig.transFigure.inverted()).y0
+    clock = fig.text(.5, bottom-.017, "", ha="center", va="top", fontsize=10)
     images = []
-    marks = []
+    marks, trails = [], []
+    maxt = max((float(times[(pos[1] >= .05) & pos[2] & ~pos[3] & (times >= 0)].max(initial=0)) for pos in positions), default=0)
+    clock_norm = Normalize(0, max(maxt, 1))
     maxima = [float(f.max()) for f in fields]
     for i, ax in enumerate(axs.flat):
         images.append(panel(ax, grid, ev, integrals[i], valid, az, i == n - 1))
         ax.set_title(labels[i], fontsize=9)
         marks.append(ax.plot([], [], "o", ms=6, mec="black", zorder=10)[0])
+        loc, amp, clean, edge = positions[i]
+        ok = (times >= 0) & (amp >= .05) & clean & ~edge
+        iy, ix = np.unravel_index(loc[ok], (len(grid["lat_vec"]), len(grid["lon_vec"])))
+        trails.append(ax.scatter(grid["lon_vec"][ix], grid["lat_vec"][iy], c=times[ok],
+                                 cmap="viridis", norm=clock_norm, s=14, edgecolors="white",
+                                 linewidths=.35, zorder=9))
     cb = fig.colorbar(
-        images[0], cax=fig.add_axes([0.33, 0.185, 0.34, 0.02]), orientation="horizontal"
+        images[0], cax=fig.add_axes([0.11, 0.197, 0.31, 0.016]), orientation="horizontal"
     )
     cb.set_label("Fraction of event maximum", fontsize=8)
     cb.ax.tick_params(labelsize=7)
+    color_time = fig.colorbar(trails[0], cax=fig.add_axes([.56,.197,.31,.016]), orientation="horizontal")
+    color_time.set_label("Time after origin (s)", fontsize=8)
+    color_time.ax.tick_params(labelsize=7)
     footer(
         fig,
-        f"{band[0]:g}–{band[1]:g} Hz. Open circles mark isolated interior maxima above 5% and dots mark other maxima. First and last frames show the time integral scaled by its own maximum. The star is the hypocenter.",
+        f"{band[0]:g}–{band[1]:g} Hz. Integrated maps show the path of isolated peaks above 5%, colored by time. Circles mark these peaks in each time slice; dots mark other maxima. {option_caption}",
     )
     # The writer draws static geography separately from the moving power maps.
     placeholder = fig.text(0, 0, "")
     writer = BeamMovieWriter(
         maps=images,
-        markers=marks,
+        markers=[*trails, *marks],
         time_label=clock,
         cursor=placeholder,
         legend=placeholder,
@@ -255,6 +268,7 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
                 for k, im in enumerate(images):
                     v = integrals[k] if j is None else fields[k][j] / max(maxima[k], 1e-30)
                     im.set_data(np.ma.array(v.reshape(shape), mask=~valid.reshape(shape)))
+                    trails[k].set_visible(j is None)
                     dot = marks[k]
                     dot.set_visible(j is not None and positions[k][1][j] > 0)
                     if dot.get_visible():
@@ -286,11 +300,20 @@ def option_pair(
     """Two processing choices on exactly the same channels, source grid and clock."""
     glat, glon, lat, lon = geometry
     grid = dict(lat_vec=lat, lon_vec=lon)
-    title = f"M{ev['mag']:.1f} {ev['place']}  ·  {bp_plots.array_name(array)}  ·  {LABELS[method]}  ·  N stations = {station_count}"
+    if slug.endswith("_station_weights"):
+        experiment = "Effect of station weighting by N neighbors"
+        explanation = "The MUSIC authors use equal weights. The BP default here weights each station by 1/(1 + number of neighbors within 250 km)."
+    elif slug.endswith("_trace_policy"):
+        experiment = "BP and MUSIC trace treatments"
+        explanation = "BP scales traces by the early P peak and weights by neighbors. MUSIC scales by the first 30 s standard deviation and uses equal weights."
+    else:
+        experiment = "Effect of the slowness correction"
+        explanation = "Both panels use the same traces and station weights. The right panel applies station corrections derived from nearby earthquakes."
+    title = f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {ev['place']}  ·  {bp_plots.array_name(array)} (N={station_count})  ·  {LABELS[method]}\n{experiment}"
     fig, axes = plt.subplots(2, 2, figsize=(8.2, 7.8), height_ratios=(1.25, 1))
     fig.subplots_adjust(left=0.10, right=0.96, top=0.87, bottom=0.265, hspace=0.46, wspace=0.30)
     fig.suptitle(
-        title.replace("  ·  " + LABELS[method], "\n" + LABELS[method]), fontsize=12, y=0.975
+        title, fontsize=12, y=0.975
     )
     labels, fields, positions, sums = [], [], [], []
     histories = []
@@ -362,7 +385,7 @@ def option_pair(
         fig,
         f"Each map shows its own normalized time integral at {band[0]:g}–{band[1]:g} Hz. "
         "Dots mark isolated interior peaks above 5%. Tracks join consecutive half-height centroids when the next lobe is below 80% of the largest. "
-        "Both treatments use the same stations, map and source times. Peak height is normalized separately.",
+        "Peak height is normalized separately. " + explanation,
     )
     save(fig, out, slug)
     if movie:
@@ -378,7 +401,7 @@ def option_pair(
             fields,
             positions,
             sums,
-            labels,
+            labels, option_caption=explanation,
         )
 
 
@@ -394,29 +417,40 @@ def event_figures(out, event, arrays, methods):
     coast, y = bp_plots.read_lines("coast_110m.txt")
     x = (coast - mid + 180) % 360 - 180 + mid
     x[1:][np.abs(np.diff(x)) > 180] = np.nan
-    ax.plot(x, y, color=".45", lw=0.4)
-    for i, (array, folder) in enumerate(arrays):
+    rosters = []
+    for _, folder in arrays:
         with next(Path(folder).glob("*_stations.tsv")).open() as stream:
-            rows = [r for r in csv.DictReader(stream, delimiter="\t") if r["trial"] == "common"]
+            rosters.append([r for r in csv.DictReader(stream, delimiter="\t") if r["trial"] == "common"])
+    longitudes = np.array([mid + ((float(r["longitude"]) - mid + 180) % 360 - 180) for rows in rosters for r in rows] + [mid])
+    latitudes = np.array([float(r["latitude"]) for rows in rosters for r in rows] + [event["lat"]])
+    xl = (max(mid-180, longitudes.min()-10), min(mid+180, longitudes.max()+10))
+    yl = (max(-90, latitudes.min()-8), min(90, latitudes.max()+8))
+    bp_plots.distance_rings(ax, event, mid, xl, yl)
+    ax.plot(x, y, color=".45", lw=0.4, zorder=.5)
+    for i, (array, folder) in enumerate(arrays):
+        rows = rosters[i]
         slon = np.array([float(r["longitude"]) for r in rows])
         slat = [float(r["latitude"]) for r in rows]
-        ax.scatter(
+        points = ax.scatter(
             (slon - mid + 180) % 360 - 180 + mid,
             slat,
             s=13,
             marker="^",
             lw=0.25,
             edgecolor="white",
-            color=plt.get_cmap("tab20")(2 * i % 20),
-            label=f"{array} ({len(rows)})",
+            **(dict(c=[float(r["first_P_CCC"]) for r in rows], cmap="viridis",
+                    vmin=min(.9999, min(float(r["first_P_CCC"]) for r in rows)), vmax=1)
+               if len(arrays)==1 else dict(color=plt.get_cmap("tab20")(2*i%20))),
+            zorder=3, label=f"{bp_plots.array_name(array)} (N={len(rows)})",
         )
+    if len(arrays) == 1:
+        fig.colorbar(points, ax=ax, shrink=.68, label="Accepted first-P CCC")
     ax.scatter(mid, event["lat"], marker="*", color="#24282c", s=100, zorder=5)
     ax.set(
-        xlim=(mid - 180, mid + 180),
-        ylim=(-86, 86),
+        xlim=xl, ylim=yl,
         xlabel="Longitude",
         ylabel="Latitude",
-        title=f"M{event['mag']:.1f} {name}  ·  Station arrays",
+        title=f"{str(event['time'])[:10]}  M{event['mag']:.1f} {name}  ·  Station arrays",
     )
     from matplotlib.ticker import FuncFormatter
 
@@ -431,7 +465,7 @@ def event_figures(out, event, arrays, methods):
     )
     footer(
         fig,
-        "Triangles show stations retained after first-P alignment. Each color identifies one array and the numbers in parentheses give the station counts. The star marks the epicenter. A station can contribute to a regional and a low-frequency global array.",
+        "Triangles show stations retained after first-P alignment. Dashed rings mark 30°, 60° and 90°. Multiple arrays are colored by array, a single array by CCC. The star marks the epicenter. A station can contribute to a regional and a low-frequency global array.",
     )
     save(fig, out, event["id"] + "_station_arrays")
     for method in methods:
@@ -462,7 +496,7 @@ def event_figures(out, event, arrays, methods):
             color = plt.get_cmap("tab20")(2 * i % 20)
             ax.plot(np.where(ok, x, np.nan), np.where(ok, y, np.nan), ".-", ms=4, lw=1, color=color)
             bx.plot(t, h, color=color, lw=1.1)
-            recorded.append(Line2D([], [], color=color, label=array, lw=1.6))
+            recorded.append(Line2D([], [], color=color, label=f"{bp_plots.array_name(array)} (N={len(rosters[i])})", lw=1.6))
         ax.plot(0, 0, "*", color="#24282c", ms=10)
         ax.set_aspect("equal", adjustable="datalim")
         ax.set(
@@ -476,7 +510,7 @@ def event_figures(out, event, arrays, methods):
             title="Peak through time",
             ylim=(0, 1.06),
         )
-        fig.suptitle(f"M{event['mag']:.1f} {name}   ·   {LABELS[method]}", fontsize=13)
+        fig.suptitle(f"{str(event['time'])[:10]}  M{event['mag']:.1f} {name}   ·   {LABELS[method]}", fontsize=13)
         fig.legend(
             handles=recorded,
             loc="lower center",

@@ -124,7 +124,7 @@ def print_docs(names):
         }
 
     for name in names:
-        catalog_page = re.fullmatch(r"(?:catalog_results/(?:[0-9]{4}/[\w.-]+/)?|paired_results/(?:[0-9]{4}/[\w.-]+/(?:fast|full)/)?)README\.md", name)
+        catalog_page = re.fullmatch(r"(?:catalog_results/(?:[0-9]{4}/[\w.-]+/)?|(?:paired_results|catalog_comparisons)/(?:[0-9]{4}/[\w.-]+/(?:fast|full)/)?)README\.md", name)
         if name not in DOCS and not (catalog_page and (REPO / name).resolve() == REPO / name):
             raise ValueError("Unknown document")
         if name in TEXT_TITLES or (name.endswith(".txt") and not (REPO / name).is_symlink()):

@@ -21,9 +21,9 @@ from scipy.ndimage import binary_erosion, gaussian_filter, label
 from scipy.signal import resample_poly
 from scipy.stats import spearmanr, theilslopes
 
-METHODS = ("CS", "BP", "MUSIC")
-LABELS = ("Compressive sensing", "Second-root BP", "MUSIC")
-COLORS = ("#723e8a", "#9b4d19", "#176b88")
+METHODS = ("BP", "MUSIC", "CS")
+LABELS = ("Second-root BP", "MUSIC", "Compressive sensing")
+COLORS = ("#9b4d19", "#176b88", "#723e8a")
 AXES = {
     "Tohoku": 195,
     "Illapel": 50,
@@ -59,7 +59,7 @@ def images(p, out):
     cs, valid = source_clock(ref, p)
     freq, _, _, observed = spectra(p)
     n = len(p["stations"])
-    weight = np.ones(n)
+    weight = p["weights"]
     music, _ = source_maps(
         observed, freq, p["delay"], station_weights=weight, include_conventional=False
     )
@@ -91,7 +91,7 @@ def images(p, out):
     sigma = (0, 6 / p["spacing"][1], 6 / p["spacing"][0])
     den = gaussian_filter(mask.astype("f4"), sigma, mode="constant")
     cubes = []
-    for field in (cs, bp, mu):
+    for field in (bp, mu, cs):
         filtered = gaussian_filter(
             np.where(valid, field, 0).reshape(shape).astype("f4"),
             sigma,
@@ -213,7 +213,7 @@ def record_section(axis, data, region):
     seconds = data["t0"] + dt * np.arange(data["trace"].shape[1])
     window = (seconds >= -10) & (seconds <= 30)
     pc = data["selection_window"]
-    axis.axvspan(*pc, color="#e8e6df", zorder=0)
+    axis.axvspan(*pc, color="#f0efeb", zorder=0)
     axis.axvline(0, color=".5", lw=.65)
     for rank, i in enumerate(shown):
         wave = data["trace"][i,window]
@@ -223,7 +223,7 @@ def record_section(axis, data, region):
                   va="center",fontsize=7)
     axis.set(yticks=range(len(shown)), xlim=(-10,30), ylim=(-1,len(shown)), xlabel="Time from aligned P (s)")
     axis.set_yticklabels([rows[i]["station"].split(".")[1] for i in shown],fontsize=6)
-    axis.set_title(f"{region}  ·  {data['band'][0]:g}–{data['band'][1]:g} Hz", fontsize=10)
+    axis.set_title(f"{region} (N={len(rows)})  ·  {data['band'][0]:g}–{data['band'][1]:g} Hz", fontsize=10)
     axis.text(1.025,1.005,"CCC",transform=axis.transAxes,fontsize=7)
     axis.tick_params(labelsize=7)
 
@@ -247,12 +247,18 @@ def input_figure(name, arrays, project, cache, out, band_name="HF", cases=None):
         y,x=np.array([[float(r["latitude"]),float(r["longitude"])] for r in rows]).T
         dist,az=bp_stack.dist_az(ev["lat"],ev["lon"],y,x)
         region=regions[array.split("_")[0]]
-        ax.scatter(dist*np.sin(np.deg2rad(az)),dist*np.cos(np.deg2rad(az)),s=10,marker="^",
-                   color=("#b33636","#286f9e")[j],edgecolor="white",linewidth=.2,
-                   label=f"{region} ({len(rows)})")
+        mark = ax.scatter(dist*np.sin(np.deg2rad(az)),dist*np.cos(np.deg2rad(az)),s=10,marker="^",
+                   **(dict(c=[float(r["first_P_CCC"]) for r in rows], cmap="viridis",
+                           vmin=min(.9999,min(float(r["first_P_CCC"]) for r in rows)), vmax=1)
+                      if len(arrays)==1 else dict(color=("#b33636","#286f9e")[j])),
+                   edgecolor="white",linewidth=.2,zorder=3,label=f"{region} (N={len(rows)})")
+        if len(arrays)==1:
+            bar=fig.colorbar(mark,ax=ax,orientation="horizontal",fraction=.044,pad=.12)
+            bar.set_label("First-P correlation (CCC)",fontsize=7)
+            bar.ax.tick_params(labelsize=7)
         record_section(fig.add_subplot(gs[j+1]),data,region)
     ax.legend(loc="lower center",bbox_to_anchor=(.5,-.15),ncol=len(arrays),frameon=False,fontsize=7)
-    fig.suptitle(f"{name}  ·  M{ev['mag']:.1f}  ·  Stations and MCCC-shifted P seismograms",fontsize=13,y=.96)
+    fig.suptitle(f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {name}  ·  Stations and MCCC-shifted P seismograms",fontsize=13,y=.96)
     fig.text(.035,.028,fill("Triangles show stations used by BP, MUSIC and CS. Rings are 30°, 60° and 90° from the epicenter. Shading marks the first P used for correlation. Traces are normalized by peak amplitude and span the accepted correlations with the stack of the other stations.",151 if len(arrays)>1 else 105),fontsize=8)
     save(fig,out,name+"_station_arrays_and_P")
 
@@ -264,7 +270,7 @@ def title(p, name, array):
         "ANT": "Antarctica",
         "AU": "Australia",
     }[array.split("_")[0]]
-    return f"{name}  ·  M{p['ev']['mag']:.1f}  ·  {region}  ·  N stations = {len(p['stations'])}  ·  {p['band'][0]:g}–{p['band'][1]:g} Hz"
+    return f"{str(p['ev']['time'])[:10]}  M{p['ev']['mag']:.1f} {name}  ·  {region} (N={len(p['stations'])})  ·  {p['band'][0]:g}–{p['band'][1]:g} Hz"
 
 
 def save(fig, out, stem):
@@ -282,8 +288,8 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
         left=0.068,
         right=0.97,
         top=0.88,
-        bottom=0.22,
-        hspace=0.40,
+        bottom=0.165,
+        hspace=0.75,
         wspace=0.66,
     )
     ts = p["times"]
@@ -341,10 +347,15 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
         ylim=(-0.025, 1.04 * max(1, max(r[2] for rows in series for r in rows))),
     )
     if len(before):
-        ax.scatter(
+        # A separate strip prevents timing marks being read as an along-strike position.
+        ticks = ax.inset_axes([0, 1.035, 1, .06])
+        ticks.set_xlim(ts[0], ts[-1])
+        ticks.set_axis_off()
+        ticks.text(0.,1.04,"Detections shared by all methods",transform=ticks.transAxes,fontsize=7)
+        ticks.scatter(
             before,
             np.full(len(before), 0.02),
-            transform=ax.get_xaxis_transform(),
+            transform=ticks.get_xaxis_transform(),
             marker="|",
             s=18,
             color=".35",
@@ -357,22 +368,26 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
         a.tick_params(labelsize=8)
     a2.legend(fontsize=8, loc="upper right", framealpha=0.8)
     bar = fig.colorbar(
-        im, cax=fig.add_axes((0.12, 0.115, 0.29, 0.014)), orientation="horizontal"
+        im, cax=fig.add_axes((0.12, 0.521, 0.29, 0.011)), orientation="horizontal"
     )
     bar.set_label("Relative time-integrated strength", fontsize=8)
     bar.ax.tick_params(labelsize=7)
     cb = fig.colorbar(
         plt.cm.ScalarMappable(norm=norm, cmap="viridis"),
-        cax=fig.add_axes((0.63, 0.115, 0.25, 0.014)),
+        cax=fig.add_axes((0.63, 0.521, 0.25, 0.011)),
         orientation="horizontal",
     )
     cb.set_label("Time after origin (s)", fontsize=8)
     cb.ax.tick_params(labelsize=7)
+    dist, _ = bp_stack.dist_az(p["ev"]["lat"],p["ev"]["lon"],
+                               np.array([float(r["latitude"]) for r in p["stations"]]),
+                               np.array([float(r["longitude"]) for r in p["stations"]]))
     fig.text(
         0.055,
         0.018,
         fill(
-            "Contours enclose 20, 50 and 80% of each method’s maximum time integral. Colored circles follow isolated half-height lobes. The star is the epicenter and arrows point to the array. Lower ticks mark times accepted by all methods after 10 s. Each strength curve is scaled to its own maximum.",
+            "Contours enclose 20, 50 and 80% of each method’s maximum time integral. Colored circles follow isolated half-height lobes. The star is the epicenter and arrows point to the array. The strip above the distance plot marks shared detections after 10 s. Each strength curve is scaled to its own maximum. "
+            f"Epicentral distances are {dist.min():.1f}°–{dist.max():.1f}°.",
             165,
         ),
         fontsize=8,
@@ -389,7 +404,8 @@ def movie(p, out, name, array, fields, series, mask, tag):
     heading = fig.text(0.5, 0.865, "", ha="center", fontsize=10)
     artists = []
     dots = []
-    strength_labels = []
+    strength_labels, trails = [], []
+    last = max([r[1] for rows in series for r in rows if r[7]] or [1])
     integrated = [f[p["times"] >= 0].sum(axis=0) for f in fields]
     for k, (ax, field, labelname) in enumerate(
         zip(axs, integrated, LABELS, strict=True)
@@ -405,6 +421,11 @@ def movie(p, out, name, array, fields, series, mask, tag):
         )
         ax.set_title(labelname, fontsize=11)
         artists.append(im)
+        keep = [r for r in series[k] if r[7]]
+        x, y = np.array([r[3] for r in keep]), np.array([r[4] for r in keep])
+        lat,lon = bp_stack.point_at(p["ev"]["lat"],p["ev"]["lon"],np.hypot(x,y)/bp_stack.KM_PER_DEG,np.degrees(np.arctan2(x,y)))
+        trails.append(ax.scatter(lon,lat,c=[r[1] for r in keep],norm=Normalize(0,max(last,1)),cmap="viridis",
+                                 s=14,edgecolors="white",linewidths=.35,zorder=7))
         (dot,) = ax.plot([], [], "o", ms=6, mec="black", mfc="none", mew=1)
         dots.append(dot)
         strength_labels.append(
@@ -425,14 +446,17 @@ def movie(p, out, name, array, fields, series, mask, tag):
                 zorder=9,
             )
         )
-    cax = fig.add_axes((0.35, 0.12, 0.3, 0.018))
+    cb = fig.colorbar(trails[0],cax=fig.add_axes((.58,.12,.28,.018)),orientation="horizontal")
+    cb.ax.tick_params(labelsize=7)
+    cb.set_label("Time after origin (s)",fontsize=8)
+    cax = fig.add_axes((0.12, 0.12, 0.28, 0.018))
     bar = fig.colorbar(artists[0], cax=cax, orientation="horizontal")
     bar.ax.tick_params(labelsize=7)
     bar.set_label("Strength relative to this panel and frame", fontsize=8)
     fig.text(
         0.5,
         0.018,
-        "Star marks the epicenter. Circles mark isolated lobes. Small dots mark other nonzero maxima.",
+        "Star marks the epicenter. Circles mark isolated lobes. Small dots mark other maxima. Integrated maps show the accepted path colored by time.",
         ha="center",
         fontsize=8,
     )
@@ -476,6 +500,7 @@ def movie(p, out, name, array, fields, series, mask, tag):
                 else f"Time after origin  {p['times'][j]:.0f} s"
             )
             for k, (im, dot) in enumerate(zip(artists, dots, strict=True)):
+                trails[k].set_visible(j is None)
                 v = integrated[k] if j is None else fields[k][j]
                 maximum = v.max()
                 support = p["valid"].reshape(v.shape) if j is None else mask[j]
@@ -485,7 +510,7 @@ def movie(p, out, name, array, fields, series, mask, tag):
                     if j is None
                     else (
                         "No source at this penalty"
-                        if k == 0 and maximum <= 0
+                        if METHODS[k] == "CS" and maximum <= 0
                         else f"{100 * series[k][j][2]:.1f}% of event peak"
                     )
                 )

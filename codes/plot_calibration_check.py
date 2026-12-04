@@ -203,7 +203,39 @@ def plot_accepted_arrivals(out):
     plt.close(fig)
 
 
+def gorkha_mainshock(out):
+    """Compare mainshock lobe distances with independent errors on four calibration events."""
+    source = out.parent / "station-treatments"
+    lobes = rows(source / "Gorkha_EU_az315_lobes.tsv")
+    n = sum(row["trial"]=="common" for row in rows(source/"Gorkha_EU_az315_stations.tsv"))
+    fig,(ax,bx)=plt.subplots(1,2,figsize=(9.6,4.4),gridspec_kw={"width_ratios":[1.65,1]})
+    fig.subplots_adjust(left=.08,right=.98,bottom=.27,top=.80,wspace=.33)
+    fig.suptitle(f"2015-04-25 M7.8 Gorkha  ·  Europe (N={n})",fontsize=15)
+    for name,label,color in (("common","Ordinary iasp91","#384855"),("calibrated","Slowness corrected","#a23d26")):
+        series=[r for r in lobes if r["trial"]==name and r["method"]=="MUSIC" and float(r["contour_fraction"])==.5]
+        t=np.array([float(r["source_time_s"]) for r in series])
+        d=np.array([np.hypot(float(r["east_km"]),float(r["north_km"])) for r in series])
+        valid=np.array([float(r["relative_height"])>=.05 and float(r["rival_fraction"])<.8 and int(r["touches_boundary"])==0 for r in series])
+        ax.plot(t,np.where(valid & (t>=0),d,np.nan),marker=".",ms=3,color=color,label=label,lw=1.2)
+    ax.set(xlabel="Time after origin (s)",ylabel="Distance from hypocenter (km)",title="Mainshock MUSIC lobe")
+    ax.legend(frameon=False,fontsize=8)
+    checks=rows(out/"Gorkha_Europe_withheld.tsv")
+    for i,row in enumerate(checks):
+        d=[float(row[x]) for x in ("uncorrected_offset_km","withheld_corrected_offset_km")]
+        bx.plot([0,1],d,color=".69",lw=1)
+        bx.scatter([0,1],d,c=["#384855","#a23d26"],s=22,zorder=3)
+        bx.annotate(row["withheld_event"].split("_")[-1],(1,d[1]),xytext=(4,0),textcoords="offset points",fontsize=7)
+    bx.set(xticks=[0,1],xticklabels=["Ordinary","Corrected"],xlim=(-.18,1.34),ylim=(0,39),
+           ylabel="Epicentral error (km)",title="Withheld calibration earthquakes")
+    fig.text(.075,.055,"The mainshock curve follows the center of the isolated half-height lobe. The reference is the catalog hypocenter.\n"
+             "Each line at right joins locations of the same earthquake withheld from the fit. The ordinary and corrected times use the same stations.",fontsize=8)
+    for ext in ("png","pdf"):
+        fig.savefig(out/("Gorkha_MUSIC_mainshock_and_calibration."+ext),dpi=165)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     directory = Path(__file__).resolve().parents[1] / "validation/sebp"
     draw(directory)
+    gorkha_mainshock(directory)
     plot_accepted_arrivals(directory)

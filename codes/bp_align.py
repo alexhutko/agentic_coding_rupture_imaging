@@ -381,6 +381,12 @@ def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=Fal
     return updated, good, result, onset
 
 
+def p_correlation_window(onset, global_array=False):
+    """Limits in seconds relative to the aligned theoretical P arrival."""
+    begin, end = (-1., 10.) if global_array else (-.8, 7.)
+    return onset + begin, onset + end
+
+
 def correlation_with_p_stack(traces, t0, dt, shifts, polarity, keep, onset, global_array=False):
     """Correlate each MCCC-shifted first P wave with the stack of the other stations.
 
@@ -392,8 +398,8 @@ def correlation_with_p_stack(traces, t0, dt, shifts, polarity, keep, onset, glob
     ids = np.flatnonzero(keep)
     if len(ids) < 2 or not np.isfinite(onset):
         return cc
-    begin, end = (-1., 10.) if global_array else (-.8, 7.)
-    seconds = onset + begin + dt * np.arange(round((end - begin) / dt) + 1)
+    begin, end = p_correlation_window(onset, global_array)
+    seconds = begin + dt * np.arange(round((end - begin) / dt) + 1)
     time = t0 + dt * np.arange(traces.shape[1])
     waves = np.array([np.interp(seconds + shifts[i], time, traces[i]) * polarity[i] for i in ids])
     waves -= waves.mean(axis=1, keepdims=True)

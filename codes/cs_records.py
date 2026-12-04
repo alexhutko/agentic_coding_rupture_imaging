@@ -9,7 +9,6 @@ import bp_data
 import bp_params
 import bp_stack
 import numpy as np
-from calibrate_aftershocks import distributed
 from compare_imaging import REFERENCES, write_table
 from obspy import UTCDateTime
 from read_yin_csbp import read_aligned
@@ -76,14 +75,27 @@ def catalog_origin(project, name):
     }
 
 
-def prepare(project, name, array, cache):
-    """Restore accepted polarities and P shifts, then read and filter local waveforms.
+def prepare(project, name, array, cache, reference=False):
+    """Write the input records once, even when two passbands use the same array."""
+    import fcntl
+    event = CASES[name][0]
+    catalog = project / "results/backprojection" / event
+    # A fresh checkout may only have the named example's distributed station list.
+    # A local catalog uses all available accepted stations, in a separate cache.
+    if (not reference and (name, array) != ("Tohoku", "NA_az040")
+            and (catalog / "render-state.json").is_file()
+            and (catalog / f"stations_{array}.txt").is_file()):
+        cache = cache / "all-stations"
+    folder = cache / name / array
+    folder.mkdir(parents=True, exist_ok=True)
+    with (folder / ".prepare.lock").open("a") as stream:
+        fcntl.flock(stream, fcntl.LOCK_EX)
+        _prepare(project, name, array, cache, reference)
+    return folder
 
-    Large catalog arrays are sampled across their full aperture after the archived
-    SNR and correlation cuts. Start at the highest-correlated station and add the
-    most distant from the retained set. The same channels feed all three methods.
-    Store only these input seismograms in the local working directory.
-    """
+
+def _prepare(project, name, array, cache, reference):
+    """Read the complete accepted BP array. Reproduction tests retain their reference roster."""
     folder = cache / name / array
     if (folder / "input.tsv").is_file():
         return
@@ -169,30 +181,24 @@ def prepare(project, name, array, cache):
         ).T
         if review_file.is_file():
             with review_file.open() as f:
-                review = {
-                    r["station"]: r
-                    for r in csv.DictReader(f, delimiter="\t")
-                    if r["array"] == array
-                }
-            cc = [float(review[channel(r)]["production_CCC"]) for r in used]
-            picked = sorted(
-                distributed(lat, lon, min(160, len(used)), int(np.nanargmax(cc)))
-            )
+                review = {r["station"]: r for r in csv.DictReader(f, delimiter="\t")
+                          if r["array"] == array}
         else:
-            # The installed package carries the published subset and exact shifts.
-            frozen = files("rupture_imaging_csbp").joinpath(
-                "events", name, array, "candidate_stations.tsv"
-            )
+            review = {}
+        if reference:
+            # The published benchmark must retain the same seismograms and phase corrections.
+            frozen = files("rupture_imaging_csbp").joinpath("events", name, array, "candidate_stations.tsv")
             with frozen.open() as f:
-                review = {
-                    r["station"]: {"production_shift_s": r["shift_s"]}
-                    for r in csv.DictReader(f, delimiter="\t")
-                }
-            picked = [i for i, r in enumerate(used) if channel(r) in review]
-            if len(picked) != len(review):
-                raise ValueError(
-                    "The local BP station archive differs from the published comparison"
-                )
+                fixed = {r["station"]: r["shift_s"] for r in csv.DictReader(f, delimiter="\t")}
+            picked = [i for i,r in enumerate(used) if channel(r) in fixed]
+            if len(picked) != len(fixed):
+                raise ValueError("The local BP station archive differs from the reference roster")
+            shifts = [float(fixed[channel(used[i])]) for i in picked]
+        else:
+            # Keep all accepted stations. The imaging-band SNR, signed CCC and
+            # 10 km separation are measured after filtering in run_CS.read_case.
+            picked = np.arange(len(used))
+            shifts = [float(review.get(channel(r), {}).get("production_shift_s", r["SHIFT"])) for r in used]
         selected = [used[i] for i in picked]
         sta = {
             k.lower(): np.array([r[k] for r in selected])
@@ -227,10 +233,10 @@ def prepare(project, name, array, cache):
                 channel(r),
                 lat[i],
                 lon[i],
-                float(review[channel(r)]["production_shift_s"]),
+                lag,
                 pol,
             )
-            for r, i, pol in zip(selected, picked, polarities, strict=True)
+            for r, i, pol, lag in zip(selected, picked, polarities, shifts, strict=True)
         ]
         origin = "Catalog broadband P records, catalog MCCC shifts and polarities"
     np.save(folder / "records.npy", waves.astype("f4"))

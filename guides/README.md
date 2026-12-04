@@ -36,19 +36,15 @@ run_rupture_imaging --method BP --example
 
 The example downloads P seismograms of the 2009 M7.7 Vanuatu earthquake recorded in northeast China. It has routes for 48 geographically distributed sites. In our test, 46 stations supplied data and passed selection. Open Figure 1 for the stations and aligned P arrivals, Figure 2 for the rupture track and Figure 4 for the point-source response. The command prints the output directory. If your system lacks Python's venv package, `virtualenv .venv` also works. [Vanuatu catalog event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000h2g9) · [NECESSArray data](https://doi.org/10.7914/SN/YP_2009)
 
-Run any of the three choices on the same observations. Each line includes the settings for a complete run.
+For a full-resolution comparison, use any of these commands on the same observations. The timing table below also compares the optional fast preset.
 
 ```sh
-run_rupture_imaging --method BP      --example --preset fast
-run_rupture_imaging --method MUSIC   --example --preset fast
-run_rupture_imaging --method compare --example --preset fast
-
 run_rupture_imaging --method BP      --example --preset full
 run_rupture_imaging --method MUSIC   --example --preset full
 run_rupture_imaging --method compare --example --preset full
 ```
 
-Compare writes station seismograms, a source map and movie for each of BP, MUSIC and CS, plus a synchronized three-method movie. At event level, Figure 5 compares each method across arrays. The current catalog adds CS and the new regional apertures in fast and full passes. The original two-method catalog is complete in both presets. Use `--offline` to work from local observations. [Three-method regional examples](../validation/regional-arrays/README.md) · [Three-method catalog](../catalog_comparisons/README.md) · [BP/MUSIC catalog](../paired_results/README.md) · [Tillicum and Slurm](../TILLICUM.md)
+Compare writes station seismograms, a source map and movie for each of BP, MUSIC and CS, plus a synchronized three-method movie. At event level, Figure 5 compares each method across arrays. The catalog uses full resolution on every array with sufficient accepted P waves. Use `--offline` to work from local observations. [Three-method regional examples](../validation/regional-arrays/README.md) · [Three-method catalog](../catalog_comparisons/README.md) · [Tillicum and Slurm](../TILLICUM.md)
 
 For global moment as well, use `run_rupture_imaging --method compare --all-methods --example --preset full`. The example compares two regional P arrays and a global long-period inversion at Wharton Basin. Use `--band-policy common` to hold the three P bands and station lists fixed, or `--band-policy method` for published or empirically supported passbands. [Six four-method comparisons](../paper/comparisons/README.md) · [Wharton results](../paper/comparisons/Wharton/README.md)
 
@@ -67,15 +63,21 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 
 `--array Alaska` selects stations within 1,500 km of central Alaska. `--array EU`, `NA` or `AU` selects a bearing toward that region. Use `--end 120` to end at 120 s after origin. By default, magnitude sets the duration and map extent. `--work` sets the waveform cache and results directory. `--out` names a particular result. [Downloading seismograms from FDSN centers](data-acquisition.md) · [Which Asian arrays have usable data?](asian-arrays.md)
 
+![Open broadband stations with returned waveforms on the previous UTC day](figures/available_stations.png)
+
+**Current station availability.** Each triangle returned a vertical broadband waveform during the dated test minute. The display uses 50 km spacing. Earthquake imaging uses 10 km. Crosses mark the North America, Europe, Australia and Alaska centers. [Full map, station list and search details](station-availability.md)
+
 ## Choose corrections and weights
+
+Full is the default. The three P methods use the same accepted vertical traces. After signed first-P correlation and SNR screening, we retain the better correlated station when two are within **10 km**. The default trace treatment divides by the early P peak and assigns each station weight **1/(1 + N)**, where N counts other retained stations within **250 km**. A slowness correction is used when a calibration passes the independent location test for that earthquake, array and band. The event settings give the correction actually used. Explicit comparisons with published methods retain the authors’ stated choices.
 
 | Choice | What changes | Compare both choices |
 |---|---|---|
 | `--corrections none` / `auto` | Use ordinary iasp91 P times or apply an independently tested correction when available. First P is aligned in either case. | [Gorkha maps](../validation/station-treatments/README.md#aftershock-slowness-correction) |
 | `--corrections slowness` | Require a slowness table for the specified array. The correction varies across the source grid. | [BP movie](../validation/station-treatments/Gorkha_EU_az315_BP_slowness.mp4) · [MUSIC movie](../validation/station-treatments/Tohoku/Tohoku_NA_az040_MUSIC_slowness.mp4) |
 | `--calibrators prior`, `after` or `both` | Use earlier earthquakes, aftershocks or both to estimate the correction. Use earlier earthquakes for a real-time study. | [Independent location tests](../validation/sebp/README.md) |
-| `--trace-policy bp` / `music` | Normalize by early peak P or by the first 30 s standard deviation. Defaults pair these with density or equal station weights. | [BP maps](../validation/station-treatments/README.md#bp-trace-policy) · [MUSIC maps](../validation/station-treatments/README.md#music-trace-policy) |
-| `--station-weights equal` / `density` | Change only the weights. Density gives each accepted station 1/(1 + neighbors within 250 km). | [BP weights](../validation/station-treatments/README.md#bp-station-weights) · [MUSIC weights](../validation/station-treatments/README.md#station-weights) |
+| `--trace-policy bp` / `music` | BP divides each trace by its early P peak and uses density weighting. The MUSIC authors divide by the standard deviation in the first 30 s and use equal weights. BP treatment is the default for both imagers. | [BP maps](../validation/station-treatments/README.md#bp-trace-policy) · [MUSIC maps](../validation/station-treatments/README.md#music-trace-policy) |
+| `--station-weights equal` / `density` | Keep the trace normalization fixed. Equal weighting gives each station one vote. Density weighting gives it 1/(1 + the number of other accepted stations within 250 km). | [BP weights](../validation/station-treatments/README.md#bp-station-weights) · [MUSIC weights](../validation/station-treatments/README.md#station-weights) |
 | `--band-policy method` / `common` | In four-method comparisons, use the band appropriate to each P method or hold the band and roster fixed. | [Wharton](../paper/comparisons/Wharton/README.md#four-methods) · [Illapel](../paper/comparisons/Illapel/README.md#four-methods) |
 
 This pair compares the Gorkha European array with and without its published slowness correction. Both commands restrict selection to stations covered by the same table. The first run fetches the data. The second uses the same local records. Each writes to its own directory. The published comparison uses identical P shifts, weights and normalization for all 361 accepted stations.
@@ -105,8 +107,6 @@ Both P-wave presets use one-second source maps and fixed MUSIC windows every sec
 
 The median mainshock download took **4.7 min** among 230 wide station searches that returned new records. A search for eight Gorkha calibration earthquakes took another 3.2 min with part of the data already on disk. These times vary with the array, data center and host load. [Measured runs](../validation/timing/preset_wall_time.tsv) · [Complete event timings](../validation/timing/README.md)
 
-## Inspect the first P before interpreting a track
+## Station selection and P alignment
 
-![Same eight Mandalay station seismograms before and after revising first-P selection](../validation/mandalay-selection/Mandalay_Europe_first_P_before_after.png)
-
-**M7.7 Mandalay, Europe.** The bottom panels compare the same eight stations from −5 to +30 s in the same 0.02–1 Hz band. The lowest accepted first-P correlation rose from −0.79 to 0.55. Scatter later in the records persisted. The top panels reproduce the original production displays. [Full-resolution figure and selection details](../validation/mandalay-selection/README.md) · [Palu alignment before and after](../validation/music-reference/palu-mccc/README.md) · [Print guide](../pdfs/guides/README.pdf)
+The usable aperture depends on the earthquake and the frequency band. Compare the aligned first arrivals, accepted station coverage and array response before interpreting rupture migration. [Station maps and seismograms](station-selection.md) · [Print guide](../pdfs/guides/README.pdf)
