@@ -234,16 +234,23 @@ def run(args):
             with lock(STATE / "reference-admission.lock"):
                 limits = caps()
                 cpu, ram = headroom(before, after, limits)
-                if ram < sum(j["reserved_memory"] for j in active_reservations()):
-                    raise RuntimeError(
-                        "Stopping reference job because host memory headroom fell below reservations"
-                    )
                 # Every scope shares the same parent. Update its quota once per
                 # second across the whole catalog as other users start or finish.
                 stamp = STATE / "slice-checked"
                 if not stamp.exists() or time.time() - stamp.stat().st_mtime >= 0.9:
                     constrain_slice(cpu, ram)
                     stamp.touch()
+                # Retire the most recently admitted jobs first if another user
+                # needs memory. Older jobs can continue inside the reduced slice.
+                booked = active_reservations()
+                reserved = sum(job["reserved_memory"] for job in booked)
+                if reserved > ram:
+                    for job in sorted(booked, key=lambda item: (item["started"], item["unit"]), reverse=True):
+                        if job["unit"] == unit:
+                            raise CapacityUnavailable("Shared host memory fell below the reservation. Retry when capacity returns.")
+                        reserved -= job["reserved_memory"]
+                        if reserved <= ram:
+                            break
             if time.monotonic() >= next_check:
                 if check_totals(limits, usage, json.loads(usage_file.read_text()), periodic_disk_usage()):
                     raise RuntimeError("Project budget reached")

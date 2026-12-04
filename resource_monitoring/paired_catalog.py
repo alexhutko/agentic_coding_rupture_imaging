@@ -187,6 +187,15 @@ def verify_array(folder, prefix, preset):
         path = folder / (prefix + "_" + suffix)
         if not path.is_file() or path.stat().st_size == 0:
             return False
+        if suffix.endswith(".mp4"):
+            # A preempted encoder can leave a nonempty file. Read the movie
+            # index before reusing it. The first and last images are integrated.
+            frames = 3 + round((float(info["source_end_s"]) - float(info["source_start_s"])) / float(info["source_step_s"]))
+            result = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
+                                     "-show_entries", "stream=nb_frames", "-of", "csv=p=0", str(path)],
+                                    capture_output=True, text=True)
+            if result.returncode or result.stdout.strip() != str(frames):
+                return False
     return True
 
 
