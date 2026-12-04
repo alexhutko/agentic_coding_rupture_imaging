@@ -1,0 +1,16 @@
+# Contamana Peru · M7.0 · full
+
+2011-08-24. Signed second-root BP (N = 2) and MUSIC use identical aligned P seismograms.
+
+[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/README.md)
+
+![Station arrays for Contamana Peru](2011_08_24_M7.0_Contamana_Peru_usp000j6z8_station_arrays.png)
+
+Rupture migration by array · [BP](2011_08_24_M7.0_Contamana_Peru_usp000j6z8_BP_fig5_arrays.pdf) · [MUSIC](2011_08_24_M7.0_Contamana_Peru_usp000j6z8_MUSIC_fig5_arrays.pdf)
+
+| Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
+|---|---:|---|---|---|---|---|---|
+| Europe (azimuth 35°) | 297 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_stations_and_P.pdf) · [roster](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_stations.tsv) | [BP](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_BP_fig2_summary.pdf) · [MUSIC](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_MUSIC_fig2_summary.pdf) | [BP](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_BP_fig4_resolution.pdf) · [MUSIC](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_MUSIC_fig4_resolution.pdf) | [BP](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_BP.mp4) · [MUSIC](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_MUSIC.mp4) · [paired](EU_az035/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_EU_az035_comparison.mp4) |
+| Africa (azimuth 120°) | 31 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_stations_and_P.pdf) · [roster](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_stations.tsv) | [BP](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_BP_fig2_summary.pdf) · [MUSIC](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_MUSIC_fig2_summary.pdf) | [BP](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_BP_fig4_resolution.pdf) · [MUSIC](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_MUSIC_fig4_resolution.pdf) | [BP](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_BP.mp4) · [MUSIC](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_MUSIC.mp4) · [paired](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_comparison.mp4) |
+
+[Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
