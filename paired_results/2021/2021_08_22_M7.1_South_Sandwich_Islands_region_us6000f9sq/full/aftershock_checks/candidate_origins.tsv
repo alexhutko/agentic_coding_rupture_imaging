@@ -1,0 +1,9 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+us70007lik	2020-02-08T14:32:58.625Z	-59.9212	-25.5526	16	6	10	reviewed	prior
+us7000ecmx	2021-06-13T07:24:46.852Z	-60.8818	-25.703	10	5	6.8	reviewed	prior
+us10008sif	2017-05-15T08:22:54.500Z	-60.1694	-24.1515	10	5.1	9.2	reviewed	prior
+us7000593s	2019-08-28T09:24:02.341Z	-60.337	-26.4242	10	5.3	5.4	reviewed	prior
+us6000f8yn	2021-08-12T19:02:42.247Z	-59.5507	-24.7278	10	5	6.4	reviewed	prior
+us7000f3c2	2021-08-24T18:48:39.530Z	-60.5455	-24.8989	10	5	10.2	reviewed	after
+us2000gayp	2018-07-21T22:50:57.840Z	-60.624	-26.1912	10	5.1	13.2	reviewed	prior
+us6000f779	2021-08-16T20:50:34.297Z	-60.2481	-24.9283	10	5.5	9.2	reviewed	prior
