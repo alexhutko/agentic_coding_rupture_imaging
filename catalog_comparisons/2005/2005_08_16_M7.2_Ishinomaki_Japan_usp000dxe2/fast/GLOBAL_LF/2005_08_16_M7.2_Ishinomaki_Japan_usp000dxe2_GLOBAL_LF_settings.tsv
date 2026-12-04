@@ -1,0 +1,29 @@
+quantity	value
+event	2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2
+methods	second_root_BP, MUSIC, CS
+cs_penalty_per_station	0.6
+band_Hz	(0.05, 0.25)
+fourier_bins_Hz	0.05,0.1,0.15,0.2,0.25
+observed_first_P_from_aligned_prediction_s	-2.44
+clock	catalog origin and full-array mean differential P time
+depth_km	36.0
+spacing_km	4.0
+travel_time_model	iasp91
+bounds_lon_lat	140.48094188495716 143.5970581150428 37.052868423419376 39.49913157658063
+point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_triangle_width_s	2.5118864315095797
+waveform_dt_s	0.02
+absolute_beam_dt_s	1.04
+window_s	40.0
+source_step_s	1.0
+source_start_s	-10.0
+accepted_stations	31
+minimum_first_P_CCC	0.45
+reference_window_step_s	1.0
+source_end_s	100.0
+requested_source_end_s	100.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	Ordinary 1-D P times
