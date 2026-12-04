@@ -7,7 +7,7 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 13:30:00 UTC
+RUPTURE IMAGING   2026-12-04 13:40:00 UTC
 AI dollars, estimated  $480.35 cumulative | cap $1000
 AI time, estimated     max/standard 14.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              201.8685 core-h | now 0.0 busy | peak 50.9 | cap 50
