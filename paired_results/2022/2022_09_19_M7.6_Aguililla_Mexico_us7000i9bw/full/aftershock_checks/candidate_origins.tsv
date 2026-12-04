@@ -1,0 +1,5 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+us7000i9hm	2022-09-20T08:17:10.977Z	18.3487	-103.6243	16	5.8	7.02	reviewed	after
+us7000iaj5	2022-09-23T18:25:59.283Z	18.5021	-103.6506	41.467	5.2	6.03	reviewed	after
+us2000g6w8	2018-07-17T08:54:41.120Z	18.4075	-103.369	35	5.1	9.7	reviewed	prior
+us7000h3bw	2022-04-19T12:44:08.076Z	17.8597	-101.864	17.55	5	4.6	reviewed	prior
