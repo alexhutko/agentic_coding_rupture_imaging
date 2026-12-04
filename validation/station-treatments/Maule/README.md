@@ -6,25 +6,29 @@
 
 ![Maule, North America, MUSIC trace policy](Maule_NA_az345_MUSIC_trace_policy.png)
 
-**Maule, North America, N stations = 800.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Maule_NA_az345_MUSIC_trace_policy.mp4) · [Figure PDF](Maule_NA_az345_MUSIC_trace_policy.pdf)
+**2010-02-27 Maule, North America, N=800.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weighting. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with BP and MUSIC trace treatments](Maule_NA_az345_MUSIC_trace_policy.mp4) · [Figure PDF](Maule_NA_az345_MUSIC_trace_policy.pdf)
 
 ## BP trace policy
 
 ![Maule, North America, BP trace policy](Maule_NA_az345_BP_trace_policy.png)
 
-**Maule, North America, N stations = 800.** Peak-P normalization and density weights compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Maule_NA_az345_BP_trace_policy.mp4) · [Figure PDF](Maule_NA_az345_BP_trace_policy.pdf)
+**2010-02-27 Maule, North America, N=800.** Peak-P normalization and density weighting compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with BP and MUSIC trace treatments](Maule_NA_az345_BP_trace_policy.mp4) · [Figure PDF](Maule_NA_az345_BP_trace_policy.pdf)
 
 ## Station weights
 
+**Effect of station weighting by N neighbors on MUSIC.**
+
 ![Maule, North America, Station weights](Maule_NA_az345_MUSIC_station_weights.png)
 
-**Maule, North America, N stations = 800.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Maule_NA_az345_MUSIC_station_weights.mp4) · [Figure PDF](Maule_NA_az345_MUSIC_station_weights.pdf)
+**2010-02-27 Maule, North America, N=800.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density weighted. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with equal and density-weighted stations](Maule_NA_az345_MUSIC_station_weights.mp4) · [Figure PDF](Maule_NA_az345_MUSIC_station_weights.pdf)
 
 ## BP station weights
 
+**Effect of station weighting by N neighbors on second-root BP.**
+
 ![Maule, North America, BP station weights](Maule_NA_az345_BP_station_weights.png)
 
-**Maule, North America, N stations = 800.** BP keeps its peak-P normalization while dense station clusters share weight. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Maule_NA_az345_BP_station_weights.mp4) · [Figure PDF](Maule_NA_az345_BP_station_weights.pdf)
+**2010-02-27 Maule, North America, N=800.** BP keeps its peak-P normalization while dense station clusters share weight. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with equal and density-weighted stations](Maule_NA_az345_BP_station_weights.mp4) · [Figure PDF](Maule_NA_az345_BP_station_weights.pdf)
 
 ## Travel-time calibration
 

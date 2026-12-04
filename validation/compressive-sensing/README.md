@@ -6,24 +6,24 @@ Second-root BP, MUSIC and compressive sensing use the same MCCC-shifted stations
 
 The same six earthquakes now include independent long-period moment tensors. The four-method figures have both P arrays on common map limits and the moment-rate history in N m/s. [Four-method figures and movies](../../paper/comparisons/README.md#four-methods-on-six-earthquakes)
 
-| Earthquake | What the two arrays resolve |
+| Earthquake | Common observations on the two arrays |
 |---|---|
-| [Tohoku](events/Tohoku/README.md) | North America spans 175–199 km at 0.3–1 Hz. No common track at 0.1–0.2 Hz. |
-| [Illapel](events/Illapel/README.md) | Northwestward radiation at 0.08–0.5 Hz. North American CS gives 1.17 km/s, Antarctic CS 1.01 km/s. |
-| [Gorkha](events/Gorkha/README.md) | East-southeastward migration in Europe. Alaska has only four well-resolved common times. |
-| [Wharton](events/Wharton/README.md) | Early bursts in Australia, later radiation in Europe. Neither array establishes a continuous path through all fault jumps. |
-| [Wenchuan](events/Wenchuan/README.md) | Alaska gives 2.81–3.06 km/s at 0.2–0.6 Hz. Europe gives 2.81–2.97 km/s independently. |
-| [Maule](events/Maule/README.md) | Both arrays resolve a long along-strike extent. Gaps between bursts preclude one rupture speed. |
+| [2011-03-11 Tohoku](events/Tohoku/README.md) | Europe (N=160, 0.3–1 Hz) has 62 common source times. North America (N=148, 0.3–1 Hz) has 55 common source times. |
+| [2015-09-16 Illapel](events/Illapel/README.md) | Antarctica (N=94, 0.3–1 Hz) has 31 common source times and speeds of -0.80 / -0.76 / — km/s (BP / MUSIC / CS). North America (N=159, 0.3–1 Hz) has 48 common source times. |
+| [2015-04-25 Gorkha](events/Gorkha/README.md) | Alaska (N=36, 0.3–1 Hz) has 17 common source times. Europe (N=160, 0.3–1 Hz) has 31 common source times and speeds of — / 1.88 / 2.60 km/s (BP / MUSIC / CS). |
+| [2012-04-11 Wharton](events/Wharton/README.md) | Australia (N=64, 0.2–0.6 Hz) has 27 common source times. Europe (N=158, 0.3–1 Hz) has 32 common source times. |
+| [2008-05-12 Wenchuan](events/Wenchuan/README.md) | Alaska (N=102, 0.2–0.6 Hz) has 51 common source times and speeds of 2.89 / 2.65 / 2.69 km/s (BP / MUSIC / CS). Europe (N=154, 0.3–1 Hz) has 45 common source times and speeds of 2.73 / 2.81 / 2.95 km/s (BP / MUSIC / CS). |
+| [2010-02-27 Maule](events/Maule/README.md) | Antarctica (N=47, 0.3–1 Hz) has 47 common source times. North America (N=156, 0.3–1 Hz) has 25 common source times. |
 
 ![Illapel rupture on common North American stations](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.png)
 
-**M8.3 Illapel, North America, 153 stations, 0.08–0.5 Hz.** On 57 common times from 12 to 98 s, CS, BP and MUSIC give northwestward speeds of 1.17, 2.07 and 1.34 km/s. Contours enclose 20%, 50% and 80% of each method’s maximum integrated radiation. [Movie](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
+**2015-09-16 M8.3 Illapel, North America (N=153), 0.08–0.5 Hz.** On 57 common times from 13 to 100 s, northwestward speeds are BP 2.00, MUSIC 1.40, CS 1.15 km/s. Contours enclose 20%, 50% and 80% of each method’s maximum integrated radiation. [Illapel rupture imaged by BP, MUSIC and CS](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
 ## Reading the tracks
 
-First P must exceed twice the pre-P noise peak and correlate at least 0.55 with the other accepted stations in the imaging band. The usual regional band is 0.3–1 Hz. Australia at Wharton and Alaska at Wenchuan use 0.2–0.6 Hz. Tohoku also tests 0.1–0.2 Hz. Named literature controls retain the published bands. [Accepted counts and velocities for all 24 runs](common_stations_and_migration.tsv) · [Station selection by frequency](../passband-selection/README.md)
+First P must exceed twice the pre-P noise peak and correlate at least 0.55 with the other accepted stations in the imaging band. The usual regional band is 0.3–1 Hz. Australia at Wharton and Alaska at Wenchuan use 0.2–0.6 Hz. Tohoku also tests 0.1–0.2 Hz. Named literature controls retain the published bands. [Accepted counts and velocities for all 25 runs](common_stations_and_migration.tsv) · [Station selection by frequency](../passband-selection/README.md)
 
-Each map uses the same 4 km grid and 6 km Gaussian spatial smoothing. A time dot requires a half-height patch inside the observed grid, a peak above 5% of the event maximum, and no second patch above 80% of the first. Velocity uses common times after 10 s and a consistently migrating lobe. BP power, MUSIC coherence and CS coefficient strength have different scales. None measures slip. [Tohoku timing test](../music-timing/README.md)
+Each map uses the same 2 km grid and 6 km Gaussian spatial smoothing. A time dot requires a half-height patch inside the observed grid, a peak above 5% of the event maximum, and no second patch above 80% of the first. Velocity uses common times after 10 s and a consistently migrating lobe. BP power, MUSIC coherence and CS coefficient strength have different scales. None measures slip. [Tohoku timing test](../music-timing/README.md)
 
 ## Reference tests
 

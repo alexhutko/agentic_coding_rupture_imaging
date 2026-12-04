@@ -29,3 +29,9 @@ high_CCC	second_root_BP	0.2	96	96	57	211
 high_CCC	MUSIC	0.05	211	151	67	211
 high_CCC	MUSIC	0.1	211	95	61	211
 high_CCC	MUSIC	0.2	208	52	44	211
+calibrated	second_root_BP	0.05	138	138	72	211
+calibrated	second_root_BP	0.1	114	114	68	211
+calibrated	second_root_BP	0.2	71	71	52	211
+calibrated	MUSIC	0.05	211	162	36	211
+calibrated	MUSIC	0.1	211	125	36	211
+calibrated	MUSIC	0.2	211	55	31	211

@@ -1,12 +1,12 @@
-# 2008 M7.9 Wenchuan, China
+# 2008-05-12 M7.9 Wenchuan, China
 
-Both arrays resolve northeastward propagation. On the 48 times observed by both arrays, Europe gives 2.71 km/s for BP and 2.66 km/s for MUSIC. Alaska gives a consistent direction but insufficient migration relative to the point-source width on those same times. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335)
+At the 56 source times accepted by both P methods on both arrays, Alaska (N=101) spans 165 / 150 km and Europe (N=634) spans 134 / 141 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335)
 
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Wenchuan](Wenchuan_four_methods.png)
 
-**Relative radiation and absolute moment release.** Both P arrays follow northeastward rupture at about 3 km/s. Moment release also progresses northeastward. The late centroid moves 90 km when the long-period stations change. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Wenchuan_four_methods.pdf) · [One-second movie](Wenchuan_four_methods.mp4) · [Time slices](Wenchuan_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Wenchuan/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Wenchuan/README.md)
+**Relative radiation and absolute moment release.** Both P arrays follow northeastward rupture at about 3 km/s. Moment release also progresses northeastward. The late centroid moves 90 km when the long-period stations change. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Wenchuan_four_methods.pdf) · [Rupture migration from BP, MUSIC and CS alongside CMT moment release](Wenchuan_four_methods.mp4) · [Time slices](Wenchuan_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Wenchuan/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Wenchuan/README.md)
 
 The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Wenchuan_band_stations.tsv)
 
@@ -22,12 +22,12 @@ The waveform comparisons support the same regional band for all three P methods 
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Alaska | 55 | 188 / 183 | 2.81 / 2.50 |
-| Europe | 62 | 135 / 147 | 2.72 / 2.82 |
+| Alaska (N=101) | 90 | 285 / 271 | 2.84 / 2.81 |
+| Europe (N=634) | 62 | 135 / 147 | 2.72 / 2.82 |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 
-## Alaska · 0.2–0.6 Hz
+## Alaska (N=101) · 0.25–1 Hz
 
 ![MCCC-shifted accepted stations and P seismograms for Wenchuan, Alaska](AK_az020/Wenchuan_AK_az020_stations_and_P.png)
 
@@ -35,9 +35,9 @@ The span is the 5th to 95th percentile of projected positions at times with one 
 
 ![Wenchuan, Alaska, comparisons on the same source grid](AK_az020/Wenchuan_AK_az020_source_maps.png)
 
-**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](AK_az020/Wenchuan_AK_az020_comparison.mp4) · [Image PDF](AK_az020/Wenchuan_AK_az020_source_maps.pdf) · [Point-source response](AK_az020/Wenchuan_AK_az020_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](AK_az020/Wenchuan_AK_az020_peak_thresholds.png) · [Lobe positions and areas](AK_az020/Wenchuan_AK_az020_lobes.tsv)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [Rupture migration through time](AK_az020/Wenchuan_AK_az020_comparison.mp4) · [Image PDF](AK_az020/Wenchuan_AK_az020_source_maps.pdf) · [Point-source response](AK_az020/Wenchuan_AK_az020_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](AK_az020/Wenchuan_AK_az020_peak_thresholds.png) · [Lobe positions and areas](AK_az020/Wenchuan_AK_az020_lobes.tsv)
 
-## Europe · 0.25–1 Hz
+## Europe (N=634) · 0.25–1 Hz
 
 ![MCCC-shifted accepted stations and P seismograms for Wenchuan, Europe](EU_az320/Wenchuan_EU_az320_stations_and_P.png)
 
@@ -45,6 +45,6 @@ The span is the 5th to 95th percentile of projected positions at times with one 
 
 ![Wenchuan, Europe, comparisons on the same source grid](EU_az320/Wenchuan_EU_az320_source_maps.png)
 
-**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](EU_az320/Wenchuan_EU_az320_comparison.mp4) · [Image PDF](EU_az320/Wenchuan_EU_az320_source_maps.pdf) · [Point-source response](EU_az320/Wenchuan_EU_az320_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](EU_az320/Wenchuan_EU_az320_peak_thresholds.png) · [Lobe positions and areas](EU_az320/Wenchuan_EU_az320_lobes.tsv)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [Rupture migration through time](EU_az320/Wenchuan_EU_az320_comparison.mp4) · [Image PDF](EU_az320/Wenchuan_EU_az320_source_maps.pdf) · [Point-source response](EU_az320/Wenchuan_EU_az320_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](EU_az320/Wenchuan_EU_az320_peak_thresholds.png) · [Lobe positions and areas](EU_az320/Wenchuan_EU_az320_lobes.tsv)
 
 [Three methods on two arrays](../../../validation/compressive-sensing/events/Wenchuan/README.md) · [All six earthquakes](../README.md) · [Print](../../../pdfs/paper/comparisons/Wenchuan/README.pdf)

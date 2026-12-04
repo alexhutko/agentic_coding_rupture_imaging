@@ -4,7 +4,7 @@ We thank the operators of the long-period stations and the archives that supplie
 
 | Network | Operator and citation |
 |---|---|
-| 5F | [CASE-IPY](https://www.fdsn.org/networks/detail/5F/2010/) |
+| 5F | [CASE-IPY](https://www.fdsn.org/networks/detail/5F_2010/) |
 | 6E | [Wabash Valley Seismic Zone](https://doi.org/10.7914/SN/6E_2013) |
 | AK | [Alaska Geophysical Network](https://doi.org/10.7914/SN/AK) |
 | AT | [National Tsunami Warning Center Alaska Seismic Network](https://doi.org/10.7914/SN/AT) |

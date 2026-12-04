@@ -1,12 +1,12 @@
-# 2015 M8.3 Illapel, Chile
+# 2015-09-16 M8.3 Illapel, Chile
 
-North America gives about 1.9 km/s toward the northwest over its resolved regional-band sequence. Enforcing the additional Antarctic coverage reduces the projected span so much that the speed is no longer resolved. The low-frequency CS result is shown separately. [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
+At the 34 source times accepted by both P methods on both arrays, Antarctica (N=94) spans 21 / 22 km and North America (N=707) spans 76 / 61 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Illapel](Illapel_four_methods.png)
 
-**Relative radiation and absolute moment release.** Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Illapel_four_methods.pdf) · [One-second movie](Illapel_four_methods.mp4) · [Time slices](Illapel_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Illapel/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Illapel/README.md)
+**Relative radiation and absolute moment release.** Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Illapel_four_methods.pdf) · [Rupture migration from BP, MUSIC and CS alongside CMT moment release](Illapel_four_methods.mp4) · [Time slices](Illapel_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Illapel/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Illapel/README.md)
 
 CS uses the 0.08–0.5 Hz, 14 s window of Yin, Denolle and Yao. BP and MUSIC use 0.3–1 Hz. Their North American study band is also applied to the Antarctic array here. Each panel gives the actual band and accepted station count. [Study parameters](https://doi.org/10.1002/2017JB014265) · [Same band, identical stations](Illapel_four_methods_common_band.png) · [Common-band movie](Illapel_four_methods_common_band.mp4)
 
@@ -22,12 +22,12 @@ CS uses the 0.08–0.5 Hz, 14 s window of Yin, Denolle and Yao. BP and MUSIC use
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Antarctica | 41 | 27 / 22 | — / — |
-| North America | 57 | 127 / 115 | 1.87 / 1.85 |
+| Antarctica (N=94) | 41 | 27 / 22 | — / — |
+| North America (N=707) | 57 | 127 / 115 | 1.87 / 1.85 |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 
-## Antarctica · 0.25–1 Hz
+## Antarctica (N=94) · 0.25–1 Hz
 
 ![MCCC-shifted accepted stations and P seismograms for Illapel, Antarctica](ANT_az170/Illapel_ANT_az170_stations_and_P.png)
 
@@ -35,9 +35,9 @@ The span is the 5th to 95th percentile of projected positions at times with one 
 
 ![Illapel, Antarctica, comparisons on the same source grid](ANT_az170/Illapel_ANT_az170_source_maps.png)
 
-**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](ANT_az170/Illapel_ANT_az170_comparison.mp4) · [Image PDF](ANT_az170/Illapel_ANT_az170_source_maps.pdf) · [Point-source response](ANT_az170/Illapel_ANT_az170_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](ANT_az170/Illapel_ANT_az170_peak_thresholds.png) · [Lobe positions and areas](ANT_az170/Illapel_ANT_az170_lobes.tsv)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [Rupture migration through time](ANT_az170/Illapel_ANT_az170_comparison.mp4) · [Image PDF](ANT_az170/Illapel_ANT_az170_source_maps.pdf) · [Point-source response](ANT_az170/Illapel_ANT_az170_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](ANT_az170/Illapel_ANT_az170_peak_thresholds.png) · [Lobe positions and areas](ANT_az170/Illapel_ANT_az170_lobes.tsv)
 
-## North America · 0.25–1 Hz
+## North America (N=707) · 0.25–1 Hz
 
 ![MCCC-shifted accepted stations and P seismograms for Illapel, North America](NA_az345/Illapel_NA_az345_stations_and_P.png)
 
@@ -45,6 +45,6 @@ The span is the 5th to 95th percentile of projected positions at times with one 
 
 ![Illapel, North America, comparisons on the same source grid](NA_az345/Illapel_NA_az345_source_maps.png)
 
-**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](NA_az345/Illapel_NA_az345_comparison.mp4) · [Image PDF](NA_az345/Illapel_NA_az345_source_maps.pdf) · [Point-source response](NA_az345/Illapel_NA_az345_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](NA_az345/Illapel_NA_az345_peak_thresholds.png) · [Lobe positions and areas](NA_az345/Illapel_NA_az345_lobes.tsv)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [Rupture migration through time](NA_az345/Illapel_NA_az345_comparison.mp4) · [Image PDF](NA_az345/Illapel_NA_az345_source_maps.pdf) · [Point-source response](NA_az345/Illapel_NA_az345_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](NA_az345/Illapel_NA_az345_peak_thresholds.png) · [Lobe positions and areas](NA_az345/Illapel_NA_az345_lobes.tsv)
 
 [Three methods on two arrays](../../../validation/compressive-sensing/events/Illapel/README.md) · [All six earthquakes](../README.md) · [Print](../../../pdfs/paper/comparisons/Illapel/README.pdf)

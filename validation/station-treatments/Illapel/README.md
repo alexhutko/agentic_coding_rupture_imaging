@@ -6,25 +6,29 @@
 
 ![Illapel, North America, MUSIC trace policy](Illapel_NA_az345_MUSIC_trace_policy.png)
 
-**Illapel, North America, N stations = 707.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Illapel_NA_az345_MUSIC_trace_policy.mp4) · [Figure PDF](Illapel_NA_az345_MUSIC_trace_policy.pdf)
+**2015-09-16 Illapel, North America, N=707.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weighting. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with BP and MUSIC trace treatments](Illapel_NA_az345_MUSIC_trace_policy.mp4) · [Figure PDF](Illapel_NA_az345_MUSIC_trace_policy.pdf)
 
 ## BP trace policy
 
 ![Illapel, North America, BP trace policy](Illapel_NA_az345_BP_trace_policy.png)
 
-**Illapel, North America, N stations = 707.** Peak-P normalization and density weights compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Illapel_NA_az345_BP_trace_policy.mp4) · [Figure PDF](Illapel_NA_az345_BP_trace_policy.pdf)
+**2015-09-16 Illapel, North America, N=707.** Peak-P normalization and density weighting compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with BP and MUSIC trace treatments](Illapel_NA_az345_BP_trace_policy.mp4) · [Figure PDF](Illapel_NA_az345_BP_trace_policy.pdf)
 
 ## Station weights
 
+**Effect of station weighting by N neighbors on MUSIC.**
+
 ![Illapel, North America, Station weights](Illapel_NA_az345_MUSIC_station_weights.png)
 
-**Illapel, North America, N stations = 707.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Illapel_NA_az345_MUSIC_station_weights.mp4) · [Figure PDF](Illapel_NA_az345_MUSIC_station_weights.pdf)
+**2015-09-16 Illapel, North America, N=707.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density weighted. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with equal and density-weighted stations](Illapel_NA_az345_MUSIC_station_weights.mp4) · [Figure PDF](Illapel_NA_az345_MUSIC_station_weights.pdf)
 
 ## BP station weights
 
+**Effect of station weighting by N neighbors on second-root BP.**
+
 ![Illapel, North America, BP station weights](Illapel_NA_az345_BP_station_weights.png)
 
-**Illapel, North America, N stations = 707.** BP keeps its peak-P normalization while dense station clusters share weight. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Illapel_NA_az345_BP_station_weights.mp4) · [Figure PDF](Illapel_NA_az345_BP_station_weights.pdf)
+**2015-09-16 Illapel, North America, N=707.** BP keeps its peak-P normalization while dense station clusters share weight. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with equal and density-weighted stations](Illapel_NA_az345_BP_station_weights.mp4) · [Figure PDF](Illapel_NA_az345_BP_station_weights.pdf)
 
 ## Travel-time calibration
 

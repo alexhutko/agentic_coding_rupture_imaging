@@ -14,21 +14,27 @@ The first three methods are second-root BP, MUSIC and compressive sensing. The m
 
 **Along-strike migration.** The same axis is used for both arrays and all three P methods at each earthquake. At Wharton the gaps between bursts and the changes in direction on the maps limit the interpretation of a single apparent speed. The time of each long-period centroid is marked at the top of the corresponding panels. [Vector figure](Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf)
 
-## Second-root BP and MUSIC on the full arrays
+## Distance from a shared early pulse
+
+![The same P-wave observations referred to a common early pulse](Six_earthquakes_migration_relative_to_first_pulse.png)
+
+**Only the distance origin changes between these two figures.** Each method uses its position at the labeled pulse as zero. A panel without a shared, isolated pulse is left blank. Dates, station counts, passbands, detections and source times follow the preceding figure. [Vector figure](Six_earthquakes_migration_relative_to_first_pulse.pdf)
+
+**Why Wenchuan–Alaska previously looked different.** The earlier three-method figure used 0.2–0.6 Hz, 102 stations, a 4 km grid and distance from the hypocenter. The separate BP/MUSIC study used 0.25–1 Hz, 101 stations and a 2 km grid. It set each track to zero at 21 s and displayed only times accepted by both methods. For BP, subtracting the 21 s position alone moves the distance origin about 37 km northeast. Both comparisons found northeastward migration. In the current 2 km, 0.2–0.6 Hz run the same 51 accepted times give BP 2.89, MUSIC 2.65 and CS 2.69 km/s. [Wenchuan, Alaska (N=102), measured tracks](../../validation/compressive-sensing/events/Wenchuan/AK_az020/HF/track.tsv) · [Independent full-station BP/MUSIC study](Six_earthquakes_rupture_migration.pdf)
+
+## Independent BP and MUSIC station-set experiment
 
 Six earthquakes were recorded on two independent arrays each. Within an array, second-root BP and MUSIC share the station list, MCCC shifts, band, weights, iasp91 P times, depth and 2 km grid. The quantity compared here is the path of coherent P radiation. Its strength does not give slip or moment.
-
-![Relative rupture migration for six earthquakes](Six_earthquakes_rupture_migration.png)
 
 **Rupture migration.** Each array and method is referred to its position at the same early pulse. Filled symbols give BP, open symbols MUSIC. Gaps separate the times when the dominant patch could be followed. The same distance limits apply to both arrays of each event. [Vector figure](Six_earthquakes_rupture_migration.pdf) · [Relative coordinates](relative_coordinates.tsv)
 
 | Earthquake | Stations on each array | Result |
 |---|---|---|
-| [2011 M9.1 Tohoku, Japan](Tohoku/README.md) | Europe 618, North America 395 | Both arrays resolve substantial north–south migration. |
-| [2015 M7.8 Gorkha, Nepal](Gorkha/README.md) | Alaska 36, Europe 361 | Europe follows east-southeastward radiation. |
-| [2010 M8.8 Maule, Chile](Maule/README.md) | Antarctica 51, North America 800 | Both methods find an extended rupture. |
-| [2012 M8.6 Wharton Basin, Indian Ocean](Wharton/README.md) | Australia 64, Europe 747 | Europe has a substantially longer track when either array may contribute times independently. |
-| [2008 M7.9 Wenchuan, China](Wenchuan/README.md) | Alaska 101, Europe 634 | Both arrays resolve northeastward propagation. |
-| [2015 M8.3 Illapel, Chile](Illapel/README.md) | Antarctica 94, North America 707 | North America gives about 1.9 km/s toward the northwest over its resolved regional-band sequence. |
+| [2011 M9.1 Tohoku, Japan](Tohoku/README.md) | Europe (N=618), North America (N=395) | Both arrays resolve substantial north–south migration. |
+| [2015 M7.8 Gorkha, Nepal](Gorkha/README.md) | Alaska (N=36), Europe (N=361) | Europe follows east-southeastward radiation. |
+| [2010 M8.8 Maule, Chile](Maule/README.md) | Antarctica (N=51), North America (N=800) | Both methods find an extended rupture. |
+| [2012 M8.6 Wharton Basin, Indian Ocean](Wharton/README.md) | Australia (N=64), Europe (N=747) | Europe has a substantially longer track when either array may contribute times independently. |
+| [2008 M7.9 Wenchuan, China](Wenchuan/README.md) | Alaska (N=101), Europe (N=634) | Both arrays resolve northeastward propagation. |
+| [2015 M8.3 Illapel, Chile](Illapel/README.md) | Antarctica (N=94), North America (N=707) | North America gives about 1.9 km/s toward the northwest over its resolved regional-band sequence. |
 
 [Three-method comparison for the same six earthquakes](../../validation/compressive-sensing/README.md) · [Station and travel-time options](../../validation/station-treatments/README.md) · [Both arrays on identical source times](common_array_tracks.tsv) · [Per-array spans and speeds](rupture_tracks.tsv) · [Point-source model check](relative_travel_times.tsv) · [Threshold sensitivity](dot_counts.tsv) · [Peak diagnostics](Six_earthquakes_peak_diagnostics.pdf) · [Print](../../pdfs/paper/comparisons/README.pdf)

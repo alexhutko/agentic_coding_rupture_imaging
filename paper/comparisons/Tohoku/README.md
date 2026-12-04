@@ -1,12 +1,12 @@
-# 2011 M9.1 Tohoku, Japan
+# 2011-03-11 M9.1 Tohoku, Japan
 
-Both arrays resolve substantial north–south migration. On 102 times common to both arrays, Europe gives a larger extent than North America. The early MUSIC peak has a different physical meaning from the maximum BP power. [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118)
+At the 102 source times accepted by both P methods on both arrays, Europe (N=618) spans 294 / 273 km and North America (N=395) spans 247 / 222 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118)
 
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Tohoku](Tohoku_four_methods.png)
 
-**Relative radiation and absolute moment release.** North American MUSIC peaks at 5 s. The largest moment centroid is at 60 s, and the strongest North American BP is at 98 s. The two late long-period centroids are poorly located. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Tohoku_four_methods.pdf) · [One-second movie](Tohoku_four_methods.mp4) · [Time slices](Tohoku_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Tohoku/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Tohoku/README.md)
+**Relative radiation and absolute moment release.** North American MUSIC peaks at 5 s. The largest moment centroid is at 60 s, and the strongest North American BP is at 98 s. The two late long-period centroids are poorly located. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Tohoku_four_methods.pdf) · [Rupture migration from BP, MUSIC and CS alongside CMT moment release](Tohoku_four_methods.mp4) · [Time slices](Tohoku_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Tohoku/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Tohoku/README.md)
 
 The North American CS panel uses 0.5–1 Hz, the released Tohoku study band. BP and MUSIC use 0.3–1 Hz. Each panel gives the actual band and accepted station count. [Study parameters](https://github.com/yinjiuxun/CSBP) · [Same band, identical stations](Tohoku_four_methods_common_band.png) · [Common-band movie](Tohoku_four_methods_common_band.mp4)
 
@@ -22,12 +22,12 @@ The North American CS panel uses 0.5–1 Hz, the released Tohoku study band. BP 
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Europe | 122 | 313 / 316 | — / — |
-| North America | 122 | 251 / 222 | — / — |
+| Europe (N=618) | 122 | 313 / 316 | — / — |
+| North America (N=395) | 122 | 251 / 222 | — / — |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 
-## Europe · 0.25–1 Hz
+## Europe (N=618) · 0.25–1 Hz
 
 ![MCCC-shifted accepted stations and P seismograms for Tohoku, Europe](EU_az330/Tohoku_EU_az330_stations_and_P.png)
 
@@ -35,9 +35,9 @@ The span is the 5th to 95th percentile of projected positions at times with one 
 
 ![Tohoku, Europe, comparisons on the same source grid](EU_az330/Tohoku_EU_az330_source_maps.png)
 
-**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](EU_az330/Tohoku_EU_az330_comparison.mp4) · [Image PDF](EU_az330/Tohoku_EU_az330_source_maps.pdf) · [Point-source response](EU_az330/Tohoku_EU_az330_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](EU_az330/Tohoku_EU_az330_peak_thresholds.png) · [Lobe positions and areas](EU_az330/Tohoku_EU_az330_lobes.tsv)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [Rupture migration through time](EU_az330/Tohoku_EU_az330_comparison.mp4) · [Image PDF](EU_az330/Tohoku_EU_az330_source_maps.pdf) · [Point-source response](EU_az330/Tohoku_EU_az330_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](EU_az330/Tohoku_EU_az330_peak_thresholds.png) · [Lobe positions and areas](EU_az330/Tohoku_EU_az330_lobes.tsv)
 
-## North America · 0.25–1 Hz
+## North America (N=395) · 0.25–1 Hz
 
 ![MCCC-shifted accepted stations and P seismograms for Tohoku, North America](NA_az040/Tohoku_NA_az040_stations_and_P.png)
 
@@ -45,6 +45,6 @@ The span is the 5th to 95th percentile of projected positions at times with one 
 
 ![Tohoku, North America, comparisons on the same source grid](NA_az040/Tohoku_NA_az040_source_maps.png)
 
-**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](NA_az040/Tohoku_NA_az040_comparison.mp4) · [Image PDF](NA_az040/Tohoku_NA_az040_source_maps.pdf) · [Point-source response](NA_az040/Tohoku_NA_az040_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](NA_az040/Tohoku_NA_az040_peak_thresholds.png) · [Lobe positions and areas](NA_az040/Tohoku_NA_az040_lobes.tsv)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [Rupture migration through time](NA_az040/Tohoku_NA_az040_comparison.mp4) · [Image PDF](NA_az040/Tohoku_NA_az040_source_maps.pdf) · [Point-source response](NA_az040/Tohoku_NA_az040_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](NA_az040/Tohoku_NA_az040_peak_thresholds.png) · [Lobe positions and areas](NA_az040/Tohoku_NA_az040_lobes.tsv)
 
 [Three methods on two arrays](../../../validation/compressive-sensing/events/Tohoku/README.md) · [All six earthquakes](../README.md) · [Print](../../../pdfs/paper/comparisons/Tohoku/README.pdf)

@@ -5,6 +5,10 @@ latitude	-31.5729
 longitude	-71.6744
 depth_km	22.44
 n_stations	94
+station_weights	density weighted, 250 km
+minimum_station_spacing_km	10
+normalization_window_s	-5 34.34
+travel_time_correction	Withheld locations do not establish an improvement
 sample_Hz	20
 band_Hz	0.3 1.0
 frequencies_Hz	0.312500 0.390625 0.468750 0.546875 0.625000 0.703125 0.781250 0.859375 0.937500
@@ -13,6 +17,6 @@ step_s	1.0
 first_source_s	-10.0
 first_P_CCC_window_s	-1.72 7.28
 reported_source_step_s	1.0
-grid_km_east_north	4.0 4.0
+grid_km_east_north	2.0 2.0
 lambda_per_station	0.6
 n_aligned_windows	199

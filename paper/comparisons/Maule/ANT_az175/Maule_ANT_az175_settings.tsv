@@ -1,12 +1,15 @@
 quantity	value
 event	2010_02_27_M8.8_Maule_official20100227063411530_30
 methods	second_root_BP, MUSIC
+cs_penalty_per_station	unused
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
 observed_first_P_from_aligned_prediction_s	1.74
 clock	catalog origin and full-array mean differential P time
 depth_km	22.9
 spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	0.94 8.74
 travel_time_model	iasp91
 bounds_lon_lat	-75.85963567905627 -69.93636432094372 -39.08989279611476 -33.15410720388524
 point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
@@ -25,4 +28,4 @@ neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
-calibration_assessment	Ordinary 1-D P times
+calibration_assessment	Usable relative P times for 3 of 8 measured aftershocks. Four usable locations required.

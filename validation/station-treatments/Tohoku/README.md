@@ -6,36 +6,40 @@
 
 ![Tohoku, North America, MUSIC trace policy](Tohoku_NA_az040_MUSIC_trace_policy.png)
 
-**Tohoku, North America, N stations = 395.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Tohoku_NA_az040_MUSIC_trace_policy.mp4) · [Figure PDF](Tohoku_NA_az040_MUSIC_trace_policy.pdf)
+**2011-03-11 Tohoku, North America, N=395.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weighting. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with BP and MUSIC trace treatments](Tohoku_NA_az040_MUSIC_trace_policy.mp4) · [Figure PDF](Tohoku_NA_az040_MUSIC_trace_policy.pdf)
 
 ## BP trace policy
 
 ![Tohoku, North America, BP trace policy](Tohoku_NA_az040_BP_trace_policy.png)
 
-**Tohoku, North America, N stations = 395.** Peak-P normalization and density weights compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Tohoku_NA_az040_BP_trace_policy.mp4) · [Figure PDF](Tohoku_NA_az040_BP_trace_policy.pdf)
+**2011-03-11 Tohoku, North America, N=395.** Peak-P normalization and density weighting compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with BP and MUSIC trace treatments](Tohoku_NA_az040_BP_trace_policy.mp4) · [Figure PDF](Tohoku_NA_az040_BP_trace_policy.pdf)
 
 ## Station weights
 
+**Effect of station weighting by N neighbors on MUSIC.**
+
 ![Tohoku, North America, Station weights](Tohoku_NA_az040_MUSIC_station_weights.png)
 
-**Tohoku, North America, N stations = 395.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Tohoku_NA_az040_MUSIC_station_weights.mp4) · [Figure PDF](Tohoku_NA_az040_MUSIC_station_weights.pdf)
+**2011-03-11 Tohoku, North America, N=395.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density weighted. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with equal and density-weighted stations](Tohoku_NA_az040_MUSIC_station_weights.mp4) · [Figure PDF](Tohoku_NA_az040_MUSIC_station_weights.pdf)
 
 ## BP station weights
 
+**Effect of station weighting by N neighbors on second-root BP.**
+
 ![Tohoku, North America, BP station weights](Tohoku_NA_az040_BP_station_weights.png)
 
-**Tohoku, North America, N stations = 395.** BP keeps its peak-P normalization while dense station clusters share weight. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Tohoku_NA_az040_BP_station_weights.mp4) · [Figure PDF](Tohoku_NA_az040_BP_station_weights.pdf)
+**2011-03-11 Tohoku, North America, N=395.** BP keeps its peak-P normalization while dense station clusters share weight. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with equal and density-weighted stations](Tohoku_NA_az040_BP_station_weights.mp4) · [Figure PDF](Tohoku_NA_az040_BP_station_weights.pdf)
 
 ## Aftershock slowness correction
 
 ![Tohoku, North America, Aftershock slowness correction](Tohoku_NA_az040_BP_slowness.png)
 
-**Tohoku, North America, N stations = 395.** The same BP records use ordinary or calibrated P times. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Tohoku_NA_az040_BP_slowness.mp4) · [Figure PDF](Tohoku_NA_az040_BP_slowness.pdf)
+**2011-03-11 Tohoku, North America, N=395.** The same BP records use ordinary or calibrated P times. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with and without slowness calibration](Tohoku_NA_az040_BP_slowness.mp4) · [Figure PDF](Tohoku_NA_az040_BP_slowness.pdf)
 
 ## MUSIC slowness correction
 
 ![Tohoku, North America, MUSIC slowness correction](Tohoku_NA_az040_MUSIC_slowness.png)
 
-**Tohoku, North America, N stations = 395.** The same MUSIC records use ordinary or calibrated P times. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [One-second movie](Tohoku_NA_az040_MUSIC_slowness.mp4) · [Figure PDF](Tohoku_NA_az040_MUSIC_slowness.pdf)
+**2011-03-11 Tohoku, North America, N=395.** The same MUSIC records use ordinary or calibrated P times. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with and without slowness calibration](Tohoku_NA_az040_MUSIC_slowness.mp4) · [Figure PDF](Tohoku_NA_az040_MUSIC_slowness.pdf)
 
 [All six earthquakes](../README.md) · [Three-method comparison](../../compressive-sensing/events/Tohoku/README.md) · [Print](../../../pdfs/validation/station-treatments/Tohoku/README.pdf)

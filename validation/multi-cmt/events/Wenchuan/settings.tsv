@@ -18,5 +18,5 @@ fit_stations	24
 selection_stations	9
 test_stations	9
 stations	42
-inversion_seconds	24.2
-inversion_plots_movie_seconds	28.8
+inversion_seconds	16.8
+inversion_plots_movie_seconds	21.6

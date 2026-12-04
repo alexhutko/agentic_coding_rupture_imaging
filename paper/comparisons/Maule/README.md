@@ -1,12 +1,12 @@
-# 2010 M8.8 Maule, Chile
+# 2010-02-27 M8.8 Maule, Chile
 
-Both methods find an extended rupture. Among 55 times common to both arrays, the North American spans are 277 and 279 km. Antarctica gives 343 and 346 km. A single velocity would connect bursts across unobserved intervals. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
+At the 55 source times accepted by both P methods on both arrays, Antarctica (N=51) spans 343 / 346 km and North America (N=800) spans 277 / 279 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
 
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Maule](Maule_four_methods.png)
 
-**Relative radiation and absolute moment release.** Both P arrays resolve along-strike radiation. A second long-period source improves the waveform fit, but moves 80 km when the stations change. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Maule_four_methods.pdf) · [One-second movie](Maule_four_methods.mp4) · [Time slices](Maule_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Maule/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Maule/README.md)
+**Relative radiation and absolute moment release.** Both P arrays resolve along-strike radiation. A second long-period source improves the waveform fit, but moves 80 km when the stations change. Color gives source time after origin. All maps have common limits. Beachballs show focal mechanisms. Their area gives moment on the integrated maps and moment rate in each time slice. A dagger marks a station-sensitive position. [PDF](Maule_four_methods.pdf) · [Rupture migration from BP, MUSIC and CS alongside CMT moment release](Maule_four_methods.mp4) · [Time slices](Maule_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Maule/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Maule/README.md)
 
 The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Maule_band_stations.tsv)
 
@@ -22,12 +22,12 @@ The waveform comparisons support the same regional band for all three P methods 
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Antarctica | 75 | 381 / 331 | — / — |
-| North America | 75 | 274 / 278 | — / — |
+| Antarctica (N=51) | 75 | 381 / 331 | — / — |
+| North America (N=800) | 75 | 274 / 278 | — / — |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 
-## Antarctica · 0.25–1 Hz
+## Antarctica (N=51) · 0.25–1 Hz
 
 ![MCCC-shifted accepted stations and P seismograms for Maule, Antarctica](ANT_az175/Maule_ANT_az175_stations_and_P.png)
 
@@ -35,9 +35,9 @@ The span is the 5th to 95th percentile of projected positions at times with one 
 
 ![Maule, Antarctica, comparisons on the same source grid](ANT_az175/Maule_ANT_az175_source_maps.png)
 
-**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](ANT_az175/Maule_ANT_az175_comparison.mp4) · [Image PDF](ANT_az175/Maule_ANT_az175_source_maps.pdf) · [Point-source response](ANT_az175/Maule_ANT_az175_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](ANT_az175/Maule_ANT_az175_peak_thresholds.png) · [Lobe positions and areas](ANT_az175/Maule_ANT_az175_lobes.tsv)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [Rupture migration through time](ANT_az175/Maule_ANT_az175_comparison.mp4) · [Image PDF](ANT_az175/Maule_ANT_az175_source_maps.pdf) · [Point-source response](ANT_az175/Maule_ANT_az175_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](ANT_az175/Maule_ANT_az175_peak_thresholds.png) · [Lobe positions and areas](ANT_az175/Maule_ANT_az175_lobes.tsv)
 
-## North America · 0.25–1 Hz
+## North America (N=800) · 0.25–1 Hz
 
 ![MCCC-shifted accepted stations and P seismograms for Maule, North America](NA_az345/Maule_NA_az345_stations_and_P.png)
 
@@ -45,6 +45,6 @@ The span is the 5th to 95th percentile of projected positions at times with one 
 
 ![Maule, North America, comparisons on the same source grid](NA_az345/Maule_NA_az345_source_maps.png)
 
-**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](NA_az345/Maule_NA_az345_comparison.mp4) · [Image PDF](NA_az345/Maule_NA_az345_source_maps.pdf) · [Point-source response](NA_az345/Maule_NA_az345_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](NA_az345/Maule_NA_az345_peak_thresholds.png) · [Lobe positions and areas](NA_az345/Maule_NA_az345_lobes.tsv)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [Rupture migration through time](NA_az345/Maule_NA_az345_comparison.mp4) · [Image PDF](NA_az345/Maule_NA_az345_source_maps.pdf) · [Point-source response](NA_az345/Maule_NA_az345_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](NA_az345/Maule_NA_az345_peak_thresholds.png) · [Lobe positions and areas](NA_az345/Maule_NA_az345_lobes.tsv)
 
 [Three methods on two arrays](../../../validation/compressive-sensing/events/Maule/README.md) · [All six earthquakes](../README.md) · [Print](../../../pdfs/paper/comparisons/Maule/README.pdf)
