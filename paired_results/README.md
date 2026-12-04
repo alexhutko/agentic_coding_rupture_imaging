@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 251/401
+Completed outcomes · Fast 401/401 · Full 255/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -247,16 +247,16 @@ Completed outcomes · Fast 401/401 · Full 251/401
 | 2015-03-29 · M 7.5 - 53 km SE of Kokopo, Papua New Guinea | [4 arrays](2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/fast/README.md) | [4 arrays](2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/full/README.md) |
 | 2015-04-25 · M 7.8 - 67 km NNE of Bharatpur, Nepal | [2 arrays](2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/fast/README.md) | [2 arrays](2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) |
 | 2015-05-05 · M 7.5 - 131 km SSW of Kokopo, Papua New Guinea | [3 arrays](2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/fast/README.md) | [3 arrays](2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/full/README.md) |
-| 2015-05-07 · M 7.1 - 143 km SW of Panguna, Papua New Guinea | [3 arrays](2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/fast/README.md) | Pending |
+| 2015-05-07 · M 7.1 - 143 km SW of Panguna, Papua New Guinea | [3 arrays](2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/fast/README.md) | [3 arrays](2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) |
 | 2015-05-12 · M 7.3 - Nepal | [7 arrays](2015/2015_05_12_M7.3_Nepal_us20002ejl/fast/README.md) | [7 arrays](2015/2015_05_12_M7.3_Nepal_us20002ejl/full/README.md) |
 | 2015-05-30 · M 7.8 - Bonin Islands, Japan region | [8 arrays](2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/fast/README.md) | [8 arrays](2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md) |
 | 2015-06-17 · M 7.0 - southern Mid-Atlantic Ridge | [1 arrays](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/fast/README.md) | [1 arrays](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) |
-| 2015-07-18 · M 7.0 - 80 km WNW of Lata, Solomon Islands | [5 arrays](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/fast/README.md) | Pending |
+| 2015-07-18 · M 7.0 - 80 km WNW of Lata, Solomon Islands | [5 arrays](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/fast/README.md) | [5 arrays](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) |
 | 2015-07-27 · M 7.0 - 234 km W of Abepura, Indonesia | [6 arrays](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/fast/README.md) | [6 arrays](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) |
 | 2015-09-16 · M 8.3 - 48 km W of Illapel, Chile | [5 arrays](2015/2015_09_16_M8.3_Illapel_us20003k7a/fast/README.md) | Pending |
 | 2015-09-16 · M 7.0 - 25 km WNW of Illapel, Chile | [1 arrays](2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/fast/README.md) | Pending |
-| 2015-10-20 · M 7.1 - 31 km NE of Port-Olry, Vanuatu | [4 arrays](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/fast/README.md) | Pending |
-| 2015-10-26 · M 7.5 - Hindu Kush region, Afghanistan | [2 arrays](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/fast/README.md) | Pending |
+| 2015-10-20 · M 7.1 - 31 km NE of Port-Olry, Vanuatu | [4 arrays](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/fast/README.md) | [4 arrays](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md) |
+| 2015-10-26 · M 7.5 - Hindu Kush region, Afghanistan | [2 arrays](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/fast/README.md) | [2 arrays](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.md) |
 | 2015-11-24 · M 7.6 - 155 km WNW of Iñapari, Peru | [4 arrays](2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/fast/README.md) | Pending |
 | 2015-11-24 · M 7.6 - 185 km WNW of Iñapari, Peru | [4 arrays](2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/fast/README.md) | Pending |
 | 2015-12-04 · M 7.1 - southeast Indian Ridge | [3 arrays](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/fast/README.md) | Pending |
