@@ -1,0 +1,5 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+us60005kta	2019-09-19T07:06:33.291Z	-6.0708	111.8422	610	6.1	8.8	reviewed	prior
+us60005ku0	2019-09-19T07:32:01.582Z	-6.0586	111.8877	617.56	5.9	9.3	reviewed	prior
+us60005kuc	2019-09-19T07:32:58.793Z	-6.0534	111.8968	636.41	5.6	9.9	reviewed	prior
+us6000di0i	2021-02-16T08:42:11.540Z	-6.0656	112.0975	591.69	5.1	7.7	reviewed	prior
