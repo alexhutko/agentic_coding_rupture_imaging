@@ -2,16 +2,16 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links the individual movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 0/401
+Completed outcomes · Fast 401/401 · Full 7/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
 | Earthquake | Fast | Full |
 |---|---|---|
-| 2000-01-08 · M 7.2 - 117 km SSW of Hihifo, Tonga | [4 arrays](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/fast/README.md) | Pending |
-| 2000-02-25 · M 7.1 - Vanuatu region | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/fast/README.md) | Pending |
+| 2000-01-08 · M 7.2 - 117 km SSW of Hihifo, Tonga | [4 arrays](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/fast/README.md) | [4 arrays](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.md) |
+| 2000-02-25 · M 7.1 - Vanuatu region | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/fast/README.md) | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/full/README.md) |
 | 2000-03-28 · M 7.6 - Volcano Islands, Japan region | [6 arrays](2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/fast/README.md) | Pending |
-| 2000-04-23 · M 7.0 - 22 km NW of Añatuya, Argentina | [2 arrays](2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/fast/README.md) | Pending |
+| 2000-04-23 · M 7.0 - 22 km NW of Añatuya, Argentina | [2 arrays](2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/fast/README.md) | [2 arrays](2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md) |
 | 2000-05-04 · M 7.6 - 89 km E of Luwuk, Indonesia | [6 arrays](2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/fast/README.md) | Pending |
 | 2000-05-12 · M 7.2 - 75 km N of San Antonio de los Cobres, Argentina | [1 array](2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/fast/README.md) | Pending |
 | 2000-06-04 · M 7.9 - 103 km S of Bengkulu, Indonesia | [5 arrays](2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/fast/README.md) | Pending |
@@ -185,10 +185,10 @@ Completed outcomes · Fast 401/401 · Full 0/401
 | 2011-03-11 · M 7.7 - 272 km ESE of Kamaishi, Japan | [2 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/fast/README.md) | Pending |
 | 2011-04-07 · M 7.1 - 29 km ESE of Ishinomaki, Japan | [3 arrays](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/fast/README.md) | Pending |
 | 2011-06-24 · M 7.3 - Fox Islands, Aleutian Islands, Alaska | [3 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/fast/README.md) | Pending |
-| 2011-07-06 · M 7.6 - Kermadec Islands region | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/fast/README.md) | Pending |
+| 2011-07-06 · M 7.6 - Kermadec Islands region | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/fast/README.md) | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.md) |
 | 2011-07-10 · M 7.0 - 177 km ESE of Ishinomaki, Japan | [3 arrays](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/fast/README.md) | Pending |
-| 2011-08-20 · M 7.2 - 71 km SSW of Port-Vila, Vanuatu | [0 arrays](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/fast/README.md) | Pending |
-| 2011-08-20 · M 7.1 - 64 km S of Port-Vila, Vanuatu | [0 arrays](2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/fast/README.md) | Pending |
+| 2011-08-20 · M 7.2 - 71 km SSW of Port-Vila, Vanuatu | [0 arrays](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/fast/README.md) | [0 arrays](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) |
+| 2011-08-20 · M 7.1 - 64 km S of Port-Vila, Vanuatu | [0 arrays](2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/fast/README.md) | [0 arrays](2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) |
 | 2011-08-24 · M 7.0 - 64 km ESE of Contamana, Peru | [2 arrays](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/fast/README.md) | Pending |
 | 2011-09-03 · M 7.0 - 133 km SSE of Isangel, Vanuatu | [1 array](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/fast/README.md) | Pending |
 | 2011-09-15 · M 7.3 - Fiji region | [2 arrays](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/fast/README.md) | Pending |
@@ -331,7 +331,7 @@ Completed outcomes · Fast 401/401 · Full 0/401
 | 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [4 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | Pending |
 | 2021-08-11 · M 7.1 - 60 km ENE of Pondaguitan, Philippines | [5 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/fast/README.md) | Pending |
 | 2021-08-12 · M 7.5 - South Sandwich Islands region | [4 arrays](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/fast/README.md) | Pending |
-| 2021-08-12 · M 8.1 - 2021 South Sandwich Islands Earthquake | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/fast/README.md) | Pending |
+| 2021-08-12 · M 8.1 - 2021 South Sandwich Islands Earthquake | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/fast/README.md) | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) |
 | 2021-08-14 · M 7.2 - Nippes, Haiti | [5 arrays](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/fast/README.md) | Pending |
 | 2021-08-22 · M 7.1 - South Sandwich Islands region | [4 arrays](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/fast/README.md) | Pending |
 | 2021-09-08 · M 7.0 - Acapulco, Mexico | [3 arrays](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/fast/README.md) | Pending |
