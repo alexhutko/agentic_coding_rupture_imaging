@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 29/401
+Completed outcomes · Fast 401/401 · Full 31/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -107,7 +107,7 @@ Completed outcomes · Fast 401/401 · Full 29/401
 | 2007-01-13 · M 8.1 - 2007 Kuril Islands Earthquake | [8 arrays](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/fast/README.md) | Pending |
 | 2007-01-21 · M 7.5 - 126 km WNW of Ternate, Indonesia | [5 arrays](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/fast/README.md) | Pending |
 | 2007-03-25 · M 7.1 - 119 km S of Isangel, Vanuatu | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/fast/README.md) | Pending |
-| 2007-04-01 · M 8.1 - 2007 Solomon Islands Earthquake | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/fast/README.md) | Pending |
+| 2007-04-01 · M 8.1 - 2007 Solomon Islands Earthquake | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/fast/README.md) | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) |
 | 2007-08-01 · M 7.2 - 56 km E of Luganville, Vanuatu | [4 arrays](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/fast/README.md) | Pending |
 | 2007-08-08 · M 7.5 - 35 km NNE of Rengasdengklok, Indonesia | [4 arrays](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/fast/README.md) | Pending |
 | 2007-08-15 · M 8.0 - 41 km SW of San Vicente de Cañete, Peru | [4 arrays](2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/fast/README.md) | Pending |
@@ -121,7 +121,7 @@ Completed outcomes · Fast 401/401 · Full 29/401
 | 2007-11-14 · M 7.7 - 36 km ESE of Tocopilla, Chile | [4 arrays](2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/fast/README.md) | Pending |
 | 2007-11-29 · M 7.4 - 18 km WNW of Basse-Pointe, Martinique | [6 arrays](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/fast/README.md) | Pending |
 | 2007-12-09 · M 7.8 - south of the Fiji Islands | [7 arrays](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/fast/README.md) | Pending |
-| 2007-12-19 · M 7.2 - 207 km WSW of Adak, Alaska | [6 arrays](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/fast/README.md) | Pending |
+| 2007-12-19 · M 7.2 - 207 km WSW of Adak, Alaska | [6 arrays](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/fast/README.md) | [6 arrays](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) |
 | 2008-02-20 · M 7.4 - 56 km NW of Sinabang, Indonesia | [6 arrays](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/fast/README.md) | [6 arrays](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/full/README.md) |
 | 2008-02-25 · M 7.2 - 164 km WSW of Sungai Penuh, Indonesia | [4 arrays](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/fast/README.md) | [4 arrays](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) |
 | 2008-03-20 · M 7.2 - 226 km SE of Hotan, China | [6 arrays](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/fast/README.md) | Pending |
