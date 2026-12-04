@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 324/401
+Completed outcomes · Fast 401/401 · Full 330/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -326,18 +326,18 @@ Completed outcomes · Fast 401/401 · Full 324/401
 | 2021-03-04 · M 7.3 - 182 km NE of Gisborne, New Zealand | [8 arrays](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/fast/README.md) | [8 arrays](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) |
 | 2021-03-04 · M 7.4 - Kermadec Islands, New Zealand | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/fast/README.md) | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) |
 | 2021-03-04 · M 8.1 - 2021 Kermadec Islands, New Zealand Earthquake | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/fast/README.md) | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) |
-| 2021-03-20 · M 7.0 - 30 km E of Ishinomaki, Japan | [4 arrays](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/fast/README.md) | Pending |
+| 2021-03-20 · M 7.0 - 30 km E of Ishinomaki, Japan | [4 arrays](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/fast/README.md) | [4 arrays](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md) |
 | 2021-05-21 · M 7.3 - Southern Qinghai, China | [3 arrays](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/fast/README.md) | [3 arrays](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) |
 | 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) |
-| 2021-08-11 · M 7.1 - 60 km ENE of Pondaguitan, Philippines | [4 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/fast/README.md) | Pending |
+| 2021-08-11 · M 7.1 - 60 km ENE of Pondaguitan, Philippines | [4 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/fast/README.md) | [4 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/full/README.md) |
 | 2021-08-12 · M 7.5 - South Sandwich Islands region | [3 arrays](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/fast/README.md) | Pending |
 | 2021-08-12 · M 8.1 - 2021 South Sandwich Islands Earthquake | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/fast/README.md) | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) |
-| 2021-08-14 · M 7.2 - Nippes, Haiti | [4 arrays](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/fast/README.md) | Pending |
+| 2021-08-14 · M 7.2 - Nippes, Haiti | [4 arrays](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/fast/README.md) | [4 arrays](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) |
 | 2021-08-22 · M 7.1 - South Sandwich Islands region | [4 arrays](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/fast/README.md) | Pending |
-| 2021-09-08 · M 7.0 - Acapulco, Mexico | [3 arrays](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/fast/README.md) | Pending |
-| 2021-10-02 · M 7.3 - Vanuatu region | [2 arrays](2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/fast/README.md) | Pending |
+| 2021-09-08 · M 7.0 - Acapulco, Mexico | [3 arrays](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/fast/README.md) | [3 arrays](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) |
+| 2021-10-02 · M 7.3 - Vanuatu region | [2 arrays](2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/fast/README.md) | [2 arrays](2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) |
 | 2021-11-28 · M 7.5 - 43 km NNW of Barranca, Peru | [3 arrays](2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/fast/README.md) | [3 arrays](2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) |
-| 2021-12-14 · M 7.3 - Flores Sea | [6 arrays](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/fast/README.md) | Pending |
+| 2021-12-14 · M 7.3 - Flores Sea | [6 arrays](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/fast/README.md) | [6 arrays](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) |
 | 2021-12-29 · M 7.3 - 125 km NNE of Lospalos, Timor Leste | [6 arrays](2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/fast/README.md) | Pending |
 | 2022-03-16 · M 7.3 - 57 km ENE of Namie, Japan | [3 arrays](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/fast/README.md) | Pending |
 | 2022-03-31 · M 7.0 - southeast of the Loyalty Islands | [2 arrays](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/fast/README.md) | Pending |
