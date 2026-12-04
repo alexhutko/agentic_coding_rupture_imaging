@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 389/401 · Full 0/401
+Completed outcomes · Fast 390/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -263,6 +263,7 @@ Completed outcomes · Fast 389/401 · Full 0/401
 | 2016-01-24 · M 7.1 - 47 km ESE of Pedro Bay, Alaska | [2 arrays](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/fast/README.md) | Pending |
 | 2016-03-02 · M 7.8 - southwest of Sumatra, Indonesia | [4 arrays](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/fast/README.md) | Pending |
 | 2016-04-15 · M 7.0 - 6 km ESE of Kumamoto, Japan | [2 arrays](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/fast/README.md) | Pending |
+| 2016-04-16 · M 7.8 - 27 km SSE of Muisne, Ecuador | [4 arrays](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/fast/README.md) | Pending |
 | 2016-04-28 · M 7.0 - 3 km NW of Norsup, Vanuatu | [2 arrays](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/fast/README.md) | Pending |
 | 2016-05-28 · M 7.2 - South Sandwich Islands region | [2 arrays](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/fast/README.md) | Pending |
 | 2016-08-12 · M 7.2 - southeast of the Loyalty Islands | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/fast/README.md) | Pending |
