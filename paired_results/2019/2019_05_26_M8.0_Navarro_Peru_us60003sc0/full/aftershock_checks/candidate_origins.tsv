@@ -1,0 +1,4 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+us10006nkg	2016-09-10T10:08:20.020Z	-5.573	-76.9536	121	6.1	5.8	reviewed	prior
+us10007p7n	2017-01-02T13:13:48.710Z	-4.895	-76.3675	106	5.9	7.1	reviewed	prior
+us2000hefr	2018-09-14T04:12:36.440Z	-7.7289	-74.6465	139.68	5.1	7	reviewed	prior
