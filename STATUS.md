@@ -3,16 +3,15 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-04 02:50:00 UTC
-AI dollars, estimated  $419.85 cumulative | cap $1000
-AI time, estimated     max/standard 12.62 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              151.8330 core-h | now 42.6 busy | peak 50.9 | cap 50
-CPU allocation         46 reserved (46 nice + 0 non-nice) | 50.0 available incl.
-    reserved
+RUPTURE IMAGING   2026-12-04 03:00:00 UTC
+AI dollars, estimated  $424.19 cumulative | cap $1000
+AI time, estimated     max/standard 12.77 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              153.1843 core-h | now 0.5 busy | peak 50.9 | cap 50
+CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           252.45 GB | cap 500 GB
-AI estimate through    2026-12-04 02:49:57 UTC | unpriced or missing 0
-Active worker groups   46 | within limits | reasoning floor xhigh; validation and
+Project disk           253.20 GB | cap 500 GB
+AI estimate through    2026-12-04 02:59:55 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -26,7 +25,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 70/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 74/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -36,23 +35,26 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Acquisition            401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Proceed on available shared host capacity with catalog work at
-    nice
-                       +10. Full catalog imaging follows the last fast event outcome.
+Current constraint     Full imaging is active. At most three new aftershock sequences
+    run
+                       concurrently. Events with prepared seismograms and a calibration
+                       decision can image independently within the shared host caps.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Paired catalog running at nice +10 under the shared host guard.
-Eight Gorkha aftershocks returned records at 34–36 Alaska-array stations. Only one gave
-    a
-                       usable first-P location. Europe has a tested published
-                       four-aftershock correction. No investigator decision is pending.
-Next milestone         Check paired_results/README.md and
-                       .status/paired-catalog/progress.json. If needed resume the paired
-                       catalog and print-review services. Full automatically attempts
-                       eligible aftershock calibration following all 401 fast outcomes.
-                       Compressive sensing has six event comparisons. Verify the
-                       common-station results and the Illapel known-rupture test in
-                       validation/compressive-sensing/.
+Full paired BP and MUSIC catalog running at nice +10. Six-event compressive-sensing
+                       comparisons are complete.
+Six events on two arrays each have CS, second-root BP and MUSIC images, animations and
+                       common-station migration tables. Illapel low-frequency CS agrees
+    with
+                       the published northwestward speed. Tohoku low-frequency
+    trenchward
+                       radiation was not recovered on the North American subset.
+Next milestone         Follow the full paired catalog in paired_results/README.md.
+    Inspect
+                       the published CS suite at
+    validation/compressive-sensing/README.md.
+                       The Tohoku low-frequency discrepancy and incomplete Wharton track
+                       bound interpretation. No investigator decision is pending.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
