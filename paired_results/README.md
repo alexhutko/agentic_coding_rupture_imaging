@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 149/401
+Completed outcomes · Fast 401/401 · Full 151/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -139,8 +139,8 @@ Completed outcomes · Fast 401/401 · Full 149/401
 | 2009-01-15 · M 7.4 - east of the Kuril Islands | [6 arrays](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/fast/README.md) | [6 arrays](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/full/README.md) |
 | 2009-02-11 · M 7.2 - 196 km SSE of Sarangani, Philippines | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/fast/README.md) | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) |
 | 2009-02-18 · M 7.0 - Kermadec Islands region | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/fast/README.md) | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md) |
-| 2009-03-19 · M 7.6 - 191 km S of ‘Ohonua, Tonga | [4 arrays](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/fast/README.md) | Pending |
-| 2009-05-28 · M 7.3 - 46 km NW of Guanaja, Honduras | [2 arrays](2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/fast/README.md) | Pending |
+| 2009-03-19 · M 7.6 - 191 km S of ‘Ohonua, Tonga | [4 arrays](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/fast/README.md) | [4 arrays](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/full/README.md) |
+| 2009-05-28 · M 7.3 - 46 km NW of Guanaja, Honduras | [2 arrays](2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/fast/README.md) | [2 arrays](2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/full/README.md) |
 | 2009-07-15 · M 7.8 - 97 km WSW of Te Anau, New Zealand | [1 arrays](2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/fast/README.md) | Pending |
 | 2009-08-09 · M 7.1 - 161 km S of ?yama, Japan | [2 arrays](2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/fast/README.md) | Pending |
 | 2009-08-10 · M 7.5 - 266 km N of Bamboo Flat, India | [5 arrays](2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/fast/README.md) | Pending |
