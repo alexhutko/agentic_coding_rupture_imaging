@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 48/401
+Completed outcomes · Fast 401/401 · Full 50/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -48,7 +48,7 @@ Completed outcomes · Fast 401/401 · Full 48/401
 | 2002-08-19 · M 7.7 - south of the Fiji Islands | [2 arrays](2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/fast/README.md) | [2 arrays](2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md) |
 | 2002-09-08 · M 7.6 - 68 km ESE of Aitape, Papua New Guinea | [4 arrays](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/fast/README.md) | [4 arrays](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) |
 | 2002-10-10 · M 7.6 - 102 km SSE of Manokwari, Indonesia | [4 arrays](2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/fast/README.md) | Pending |
-| 2002-11-02 · M 7.4 - 50 km NW of Sinabang, Indonesia | [4 arrays](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/fast/README.md) | Pending |
+| 2002-11-02 · M 7.4 - 50 km NW of Sinabang, Indonesia | [4 arrays](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/fast/README.md) | [4 arrays](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/full/README.md) |
 | 2002-11-03 · M 7.9 - 2002 Denali Fault, Alaska Earthquake | [6 arrays](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/fast/README.md) | Pending |
 | 2002-11-17 · M 7.3 - 262 km E of Dolinsk, Russia | [5 arrays](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/fast/README.md) | Pending |
 | 2003-01-20 · M 7.3 - 126 km W of Kirakira, Solomon Islands | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/fast/README.md) | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/full/README.md) |
@@ -145,7 +145,7 @@ Completed outcomes · Fast 401/401 · Full 48/401
 | 2009-08-09 · M 7.1 - 161 km S of ?yama, Japan | [2 arrays](2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/fast/README.md) | Pending |
 | 2009-08-10 · M 7.5 - 266 km N of Bamboo Flat, India | [5 arrays](2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/fast/README.md) | Pending |
 | 2009-09-02 · M 7.0 - 66 km SSW of Banjar, Indonesia | [4 arrays](2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/fast/README.md) | Pending |
-| 2009-09-29 · M 8.1 - 2009 Samoa Earthquake | [4 arrays](2009/2009_09_29_M8.1_Samoa_usp000h1ys/fast/README.md) | Pending |
+| 2009-09-29 · M 8.1 - 2009 Samoa Earthquake | [4 arrays](2009/2009_09_29_M8.1_Samoa_usp000h1ys/fast/README.md) | [4 arrays](2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) |
 | 2009-09-30 · M 7.6 - 30 km WSW of Pariaman, Indonesia | [5 arrays](2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/fast/README.md) | Pending |
 | 2009-10-07 · M 7.7 - 148 km NW of Sola, Vanuatu | [6 arrays](2009/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/fast/README.md) | Pending |
 | 2009-10-07 · M 7.8 - 196 km NW of Sola, Vanuatu | [3 arrays](2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/fast/README.md) | Pending |
