@@ -90,7 +90,7 @@ def run(project, out, processed_records=None):
         before = {
             r["station"]
             for r in csv.DictReader(f, delimiter="\t")
-            if r["before_shift_s"]
+            if r["before_shift_s"] and np.isfinite(float(r["before_shift_s"]))
         }
     for label, end in endpoints:
         solution = bp_align.align_array(
