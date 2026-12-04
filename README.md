@@ -7,19 +7,19 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 23:20:00 UTC
-AI dollars, estimated  $585.59 cumulative | cap $1000
-AI time, estimated     max/standard 17.83 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              317.9457 core-h | now 14.9 busy | peak 50.9 | cap 50
-CPU allocation         41 reserved (41 nice + 0 non-nice) | 40.6 available incl. reserved
+RUPTURE IMAGING   2026-12-04 23:30:00 UTC
+AI dollars, estimated  $589.71 cumulative | cap $1000
+AI time, estimated     max/standard 17.94 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              321.0324 core-h | now 19.6 busy | peak 50.9 | cap 50
+CPU allocation         41 reserved (41 nice + 0 non-nice) | 41.1 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           332.09 GB | cap 500 GB
-Phase                  Full catalog with revised station selection and figures, 337/401
+Project disk           333.17 GB | cap 500 GB
+Phase                  Full catalog with revised station selection and figures, 345/401
                        matched event outcomes.
-Native BP rebuild      303/401 completed | 301 imaged | 2 insufficient recordings | 0
+Native BP rebuild      326/401 completed | 324 imaged | 2 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 337/401 outcomes | 124 verified on GitHub
-BP archive on GitHub   374/401 earthquakes imaged | 8,110 figures | 1,573 movies | includes
+BP, MUSIC and CS        Full-resolution catalog 345/401 outcomes | 129 verified on GitHub
+BP archive on GitHub   374/401 earthquakes imaged | 8,112 figures | 1,575 movies | includes
                        earlier pages
 Current constraint     No decision pending. The full catalog uses the cached waveform and
                        response files.
