@@ -7,6 +7,7 @@ from textwrap import fill
 import matplotlib
 
 matplotlib.use("Agg")
+import bp_params
 import bp_plots
 import bp_stack
 import matplotlib.pyplot as plt
@@ -52,7 +53,7 @@ def images(p, out):
     ref = np.zeros((len(p["clock"]), len(p["mean"])), dtype="f4")
     with (out / "sources.tsv").open() as f:
         for r in csv.DictReader(f, delimiter="\t"):
-            j = round((float(r["aligned_P_s"]) - p["clock"][0]) / 2)
+            j = round((float(r["aligned_P_s"]) - p["clock"][0]) / (p["clock"][1] - p["clock"][0]))
             k = int(r["grid_index"])
             ref[j, k] += float(r["real"]) ** 2 + float(r["imag"]) ** 2
     cs, valid = source_clock(ref, p)
@@ -73,9 +74,9 @@ def images(p, out):
         p["delay"],
         np.zeros(n),
         weight,
-        0,
+        p["times"][0],
         p["times"][-1],
-        0.26 / p["band"][1],
+        bp_params.beam_interval(p["band"][1], 50),
         p["times"][1] - p["times"][0],
         2,
         p["width"],
@@ -116,7 +117,7 @@ def tracks(p, fields, mask, name):
     extents = []
     for method, cube in zip(METHODS, fields, strict=True):
         highs = cube.max(axis=(1, 2))
-        event_high = highs.max()
+        event_high = highs[p["times"] >= 0].max()
         rows = []
         for j, (t, frame, peak) in enumerate(zip(p["times"], cube, highs, strict=True)):
             rel = peak / event_high if event_high > 0 else 0.0
@@ -134,7 +135,7 @@ def tracks(p, fields, mask, name):
             second = frame[(lbl > 0) & ~own].max(initial=0) / peak
             dist = np.average(along[own], weights=weights)
             reason = (
-                "below 5%"
+                "before origin" if t < 0 else "below 5%"
                 if rel < 0.05
                 else "search edge"
                 if (own & ~binary_erosion(mask[j])).any()
@@ -147,7 +148,7 @@ def tracks(p, fields, mask, name):
             )
         series.append(rows)
         measures.extend(rows)
-        total = cube.sum(axis=0)
+        total = cube[p["times"] >= 0].sum(axis=0)
         for cut in (0.2, 0.5, 0.8):
             ix = (total >= cut * total.max()) & (total > 0)
             if ix.any():
@@ -201,122 +202,59 @@ def summarize(p, series, name):
     return summary, common
 
 
-def input_figure(name, arrays, project, cache, out):
-    """Plot the input station geometry and a sample spanning the first-P correlations."""
-    from cs_records import catalog_origin
+def record_section(axis, data, region):
+    """Draw only P seismograms that entered all three images, after their final MCCC shift."""
+    from p_wave_sections import correlation_comb
 
-    ev = catalog_origin(project, name)
-    width = 10.2 if len(arrays) == 2 else 8
-    fig = plt.figure(figsize=(width, 4.5))
-    gs = fig.add_gridspec(
-        1,
-        1 + len(arrays),
-        width_ratios=[1.5, *[0.85] * len(arrays)],
-        left=0.035,
-        right=0.935,
-        bottom=0.21,
-        top=0.80,
-        wspace=0.52,
-    )
-    ax = fig.add_subplot(gs[0])
-    bp_plots.station_projection(ax, ev)
-    ax.set_title("Stations used", fontsize=10)
-    labels = {
-        "NA": "North America",
-        "EU": "Europe",
-        "AK": "Alaska",
-        "ANT": "Antarctica",
-        "AU": "Australia",
-    }
-    for j, (array, color) in enumerate(
-        zip(arrays, ("#b33636", "#286f9e")[: len(arrays)], strict=True)
-    ):
-        folder = cache / name / array
-        with (folder / "stations.tsv").open() as f:
-            s = list(csv.DictReader(f, delimiter="\t"))
-        with (folder / "input.tsv").open() as f:
-            info = next(csv.DictReader(f, delimiter="\t"))
-        slat, slon, sh = np.array(
-            [[float(r[k]) for r in s] for k in ("latitude", "longitude", "shift_s")]
-        )
-        dist, az = bp_stack.dist_az(ev["lat"], ev["lon"], slat, slon)
-        az = np.radians(az)
-        region = labels[array.split("_")[0]]
-        ax.scatter(
-            dist * np.sin(az),
-            dist * np.cos(az),
-            s=8,
-            marker="^",
-            color=color,
-            edgecolor="white",
-            linewidth=0.15,
-            label=f"{region} ({len(s)})",
-        )
-        dt = float(info["dt_s"])
-        records = bp_stack.bandpass(
-            np.load(folder / "records.npy"), dt, 0.5, 1.0, poles=2
-        )
-        axis = float(info["start_s"]) + dt * np.arange(records.shape[1])
-        t = np.arange(-5, 30 + dt / 2, dt)
-        y = np.array(
-            [
-                np.interp(t + shift, axis, row)
-                for shift, row in zip(sh, records, strict=True)
-            ]
-        )
-        y /= np.maximum(abs(y).max(axis=1, keepdims=True), 1e-20)
-        onset = (t >= 0) & (t <= 15)
-        sums = y[:, onset].sum(axis=0)
-        ccc = np.array([np.corrcoef(row, sums - row)[0, 1] for row in y[:, onset]])
-        order = np.argsort(ccc)
-        targets = np.linspace(ccc[order[0]], ccc[order[-1]], 10)
-        selected = np.unique([np.argmin(abs(ccc - v)) for v in targets])
-        selected = selected[np.argsort(ccc[selected])]
-        a = fig.add_subplot(gs[j + 1])
-        a.axvline(0, c=".7", lw=0.7)
-        for k, i in enumerate(selected):
-            a.plot(t, k + 0.6 * y[i], lw=0.65, c="#302e2e")
-            a.text(
-                30.8,
-                k,
-                f"{ccc[i]:.2f}",
-                ha="left",
-                va="center",
-                fontsize=7,
-                clip_on=False,
-            )
-        a.set(
-            xlim=(-5, 30),
-            ylim=(-0.8, len(selected) - 0.2),
-            yticks=[],
-            xlabel="Time from aligned P (s)",
-        )
-        a.set_title(region + "  ·  CCC", fontsize=10, color=color)
-        a.tick_params(labelsize=8)
-    ax.legend(
-        loc="lower center",
-        bbox_to_anchor=(0.5, -0.15),
-        ncol=2,
-        frameon=False,
-        fontsize=7,
-    )
-    fig.suptitle(
-        f"{name}  ·  M{ev['mag']:.1f}  ·  Stations and aligned P seismograms",
-        fontsize=14,
-        y=0.96,
-    )
-    fig.text(
-        0.04,
-        0.015,
-        fill(
-            "Map centered on the epicenter (star), with rings at 30°, 60° and 90°. Each array supplies the same stations to all three methods. Each 0.5–1 Hz trace is scaled by its own peak. Traces sample the range of correlations with the other stations’ stack at 0–15 s.",
-            144 if len(arrays) == 2 else 110,
-        ),
-        ha="left",
-        fontsize=8,
-    )
-    save(fig, out, name + "_station_arrays_and_P")
+    rows = data["stations"]
+    coeff = np.array([float(r["first_P_CCC"]) for r in rows])
+    shown = correlation_comb(coeff, 9)
+    dt = data["dt"]
+    seconds = data["t0"] + dt * np.arange(data["trace"].shape[1])
+    window = (seconds >= -10) & (seconds <= 30)
+    pc = data["selection_window"]
+    axis.axvspan(*pc, color="#e8e6df", zorder=0)
+    axis.axvline(0, color=".5", lw=.65)
+    for rank, i in enumerate(shown):
+        wave = data["trace"][i,window]
+        axis.plot(seconds[window], rank + .79 * wave / max(abs(wave).max(),1e-30),
+                  color="#252525", lw=.65)
+        axis.text(1.025,rank,f"{coeff[i]:.2f}",transform=axis.get_yaxis_transform(),
+                  va="center",fontsize=7)
+    axis.set(yticks=range(len(shown)), xlim=(-10,30), ylim=(-1,len(shown)), xlabel="Time from aligned P (s)")
+    axis.set_yticklabels([rows[i]["station"].split(".")[1] for i in shown],fontsize=6)
+    axis.set_title(f"{region}  ·  {data['band'][0]:g}–{data['band'][1]:g} Hz", fontsize=10)
+    axis.text(1.025,1.005,"CCC",transform=axis.transAxes,fontsize=7)
+    axis.tick_params(labelsize=7)
 
+
+def input_figure(name, arrays, project, cache, out, band_name="HF", cases=None):
+    """Plot the accepted stations and the same aligned records used in the inversion."""
+    from run_CS import read_case
+
+    if cases is None:
+        cases = [read_case(project,cache,name,array,band_name) for array in arrays]
+    ev=cases[0]["ev"]
+    fig=plt.figure(figsize=(10.6 if len(arrays)>1 else 7.6,4.9))
+    gs=fig.add_gridspec(1,len(arrays)+1,width_ratios=[1.45]+[.87]*len(arrays),
+                        left=.04,right=.94,bottom=.21,top=.83,wspace=.62)
+    ax=fig.add_subplot(gs[0])
+    bp_plots.station_projection(ax,ev)
+    ax.set_title("Stations used",fontsize=10)
+    regions={"NA":"North America","EU":"Europe","AK":"Alaska","ANT":"Antarctica","AU":"Australia"}
+    for j,(array,data) in enumerate(zip(arrays,cases,strict=True)):
+        rows=data["stations"]
+        y,x=np.array([[float(r["latitude"]),float(r["longitude"])] for r in rows]).T
+        dist,az=bp_stack.dist_az(ev["lat"],ev["lon"],y,x)
+        region=regions[array.split("_")[0]]
+        ax.scatter(dist*np.sin(np.deg2rad(az)),dist*np.cos(np.deg2rad(az)),s=10,marker="^",
+                   color=("#b33636","#286f9e")[j],edgecolor="white",linewidth=.2,
+                   label=f"{region} ({len(rows)})")
+        record_section(fig.add_subplot(gs[j+1]),data,region)
+    ax.legend(loc="lower center",bbox_to_anchor=(.5,-.15),ncol=len(arrays),frameon=False,fontsize=7)
+    fig.suptitle(f"{name}  ·  M{ev['mag']:.1f}  ·  Stations and MCCC-shifted P seismograms",fontsize=13,y=.96)
+    fig.text(.035,.028,fill("Triangles show stations used by BP, MUSIC and CS. Rings are 30°, 60° and 90° from the epicenter. Shading marks the first P used for correlation. Traces are normalized by peak amplitude and span the accepted correlations with the stack of the other stations.",151 if len(arrays)>1 else 105),fontsize=8)
+    save(fig,out,name+"_station_arrays_and_P")
 
 def title(p, name, array):
     region = {
@@ -350,11 +288,11 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
     )
     ts = p["times"]
     maxt = max([r[1] for rows in series for r in rows if r[7]] or [ts[-1]])
-    norm = Normalize(0, max(1, maxt))
+    norm = Normalize(min(0, min((r[1] for rows in series for r in rows if r[7]), default=0)), max(1, maxt))
     fig.suptitle(title(p, name, array), fontsize=15, y=0.975)
     for j, (cube, rows, method) in enumerate(zip(fields, series, LABELS, strict=True)):
         ax = fig.add_subplot(gs[0, 2 * j : 2 * j + 2])
-        total = cube.sum(axis=0)
+        total = cube[p["times"] >= 0].sum(axis=0)
         normed = total / max(total.max(), 1e-30)
         im = panel(ax, p, p["ev"], normed.ravel(), p["valid"], p["az"], j == 2)
         ax.set_title(method, fontsize=12)
@@ -400,7 +338,7 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
     a2.set(
         xlabel="Time after origin (s)",
         ylabel="Relative peak strength",
-        ylim=(-0.025, 1.04),
+        ylim=(-0.025, 1.04 * max(1, max(r[2] for rows in series for r in rows))),
     )
     if len(before):
         ax.scatter(
@@ -412,6 +350,8 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
             color=".35",
         )
     for a in (ax, a2):
+        a.axvspan(ts[0], 0, color=".93", zorder=-1)
+        a.axvline(0, color=".6",lw=.7)
         a.set_xlim(ts[0], ts[-1])
         a.grid(axis="y", alpha=0.2)
         a.tick_params(labelsize=8)
@@ -450,7 +390,7 @@ def movie(p, out, name, array, fields, series, mask, tag):
     artists = []
     dots = []
     strength_labels = []
-    integrated = [f.sum(axis=0) for f in fields]
+    integrated = [f[p["times"] >= 0].sum(axis=0) for f in fields]
     for k, (ax, field, labelname) in enumerate(
         zip(axs, integrated, LABELS, strict=True)
     ):
@@ -619,7 +559,9 @@ def compare(p, out, name, array, write_movie=True):
         ("source_s", "fraction_of_grid_observed"),
         zip(p["times"], mask.mean(axis=(1, 2)), strict=True),
     )
-    tag = f"{name}_{array}_{'HF' if p['band'][1] == 1 else 'LF'}"
+    tag = f"{name}_{array}_{p['band_name']}"
     draw_summary(p, out, name, array, fields, series, angle, common, tag)
+    if p["selection_window"]:
+        input_figure(name, [array], None, None, out, cases=[p])
     if write_movie:
         movie(p, out, name, array, fields, series, mask, tag)

@@ -769,7 +769,8 @@ def image_array(job, res, wave, sta_info):
     assessment = "Explicit station calibration" if table else "Ordinary 1-D P times"
     if par.get("auto_sebp_dir"):
         table, assessment = sebp.tested_table(ev["id"], name, wave["used_id"], (fmin, fmax),
-                                              par["auto_sebp_dir"], par["ttmodel"])
+                                              par["auto_sebp_dir"], par["ttmodel"],
+                                              allow_transfer=not par.get("measured_calibration_only",False))
     if table:
         # Store the small station table with the plotting inputs so another
         # workstation can rebuild the corrected travel times and point source.

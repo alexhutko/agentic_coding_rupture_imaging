@@ -373,10 +373,11 @@ def refresh():
         else:
             phase = "Fast and full paired BP and MUSIC catalog imaging complete."
             constraint = "Inspect the paired catalog index for event outcomes, figures and aftershock assessments."
+    phase = info.get("validation_phase") or phase
     if (STATE/"downloads/queue.sqlite3").is_file():
         from codes.download_queue import RequestQueue
         if RequestQueue().control_failures() >= 3:
-            constraint = ("EarthScope preflights failed. New acquisitions wait for one shared known-minute "
+            constraint = ("EarthScope preflights failed. New downloads wait for one shared known-minute "
                           "service check. Prepared earthquakes can still be imaged.")
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
@@ -396,7 +397,7 @@ def refresh():
         f"10 km station spacing  {len(dev & spaced_events)}/{development} reference events | {len(rest & spaced_events)}/{production} catalog-only",
         f"0.26 of shortest period {len(dev & scaled_beams)}/{development} reference events | {len(rest & scaled_beams)}/{production} catalog-only",
         f"Development subsets    {sum(v == 'imaged' for v in snapshots.values())} frozen event images | {sum(v == 'imaging' for v in snapshots.values())} imaging | separate from final event-wide searches",
-        f"Acquisition            {len(searched)} federated inventories | {len(acquired)} event requests finished",
+        f"Data downloads         {len(searched)} federated inventories | {len(acquired)} event requests finished",
         f"Other event outcomes   {counts['imaging']} imaging | {counts['no usable array']} insufficient data | {counts['provider-limited acquisition'] + counts['acquisition failed']} provider-limited or failed acquisition | {counts['failed']} execution errors",
         "Current constraint     " + constraint,
         "Questions for operator  "
@@ -412,6 +413,11 @@ def refresh():
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"Paired BP and MUSIC     Fast {paired['fast']}/{len(catalog)} event outcomes | "
                      f"full {paired['full']}/{len(catalog)} | aftershock calibration only in full")
+    revisions = list((STATE / "one-second-catalog").glob("*/*.json"))
+    if revisions:
+        sent = sum(json.loads(file.read_text()).get("published", False) for file in revisions)
+        where = next(i for i,line in enumerate(lines) if line.startswith("Development subsets"))
+        lines.insert(where, f"One-second revisions   {len(revisions)} earlier event/preset runs checked | {sent} pushed")
     if gallery.is_file():
         published = json.loads(gallery.read_text())
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),

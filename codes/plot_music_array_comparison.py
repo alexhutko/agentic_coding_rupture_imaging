@@ -6,7 +6,6 @@ import csv
 from pathlib import Path
 import numpy as np
 from scipy.stats import theilslopes
-from scipy.optimize import linear_sum_assignment
 import matplotlib
 
 matplotlib.use("Agg")
@@ -52,7 +51,7 @@ def compare(event, directory):
             if r["method"] == "MUSIC"
         ]
         valid = {
-            float(r["aligned_center_s"]): r
+            float(r["source_center_s"]): r
             for r in raw
             if r["grid_edge"] == "False"
             and float(r["relative_conventional_power_at_peak"]) >= 0.2
@@ -80,7 +79,7 @@ def compare(event, directory):
     bx.set(
         xlabel="Time after origin (s)",
         ylabel=("East" if event == "Gorkha" else "North") + " of epicenter (km)",
-        xlim=(-5, last + 8),
+        xlim=(-10, last + 2),
     )
     bx.set_title(
         "Eastward migration"
@@ -110,19 +109,9 @@ def compare(event, directory):
                 if event != "Gorkha" or 10 <= float(r["source_center_s"]) <= 45
             ]
         )
-    t1, t2 = [
-        np.array([float(r["source_center_s"]) for r in group]) for group in rows_by_time
-    ]
-    difference = np.abs(t1[:, None] - t2)
-    tolerance = 2.0 if event == "Gorkha" else 2.5
-    a_idx, b_idx = linear_sum_assignment(
-        np.where(difference <= tolerance, difference, 1.0e6)
-    )
-    use = difference[a_idx, b_idx] <= tolerance
-    matched = [
-        [group[j] for j in indices[use]]
-        for group, indices in zip(rows_by_time, (a_idx, b_idx), strict=True)
-    ]
+    times = sorted(tracks[0].keys() & tracks[1].keys())
+    times = [t for t in times if (10 <= t <= 45 if event == "Gorkha" else t >= 0)]
+    matched = [[track[t] for t in times] for track in tracks]
     separation = []
     for a, b in zip(*matched, strict=True):
         dx, dy = bp_stack.local_km(

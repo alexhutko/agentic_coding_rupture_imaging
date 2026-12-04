@@ -1,0 +1,5 @@
+event	array	methods	stations	first_s	last_s	fast_wall_s	full_wall_s	cores	excludes
+Gorkha	AK_az035	BP+MUSIC	36	-10.0	70.0	11.42	15.62	2	download, original BP preparation, calibration search
+Wharton	AU_az120	BP+MUSIC	64	-10.0	180.0	17.77	29.17	2	download, original BP preparation, calibration search
+Wenchuan	EU_az320	BP+MUSIC	634	-10.0	120.0	18.47	42.03	2	download, original BP preparation, calibration search
+Tohoku	NA_az040	CS+BP+MUSIC	148	-10	174	46.04	60.08	2	download

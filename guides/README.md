@@ -4,7 +4,7 @@
 
 **MUSIC** locates the source whose predicted P-wave phases best match the phase differences across the stations. It can separate tightly spaced candidate locations when the records are coherent. The analysis window stays fixed during each spatial scan to suppress apparent source motion, sometimes called *swimming*. MUSIC height measures coherence and has no calibration in slip or seismic moment. [MUSIC guide](music.md) · [Meng et al. (2012)](https://doi.org/10.5047/eps.2012.05.010)
 
-**Compare** runs BP and MUSIC side by side on identical stations, P shifts, polarities, weights, travel times and grid. Use it to see which portions of a rupture path survive a change of method. Both methods can also use **slowness corrections** from independently located aftershocks. These correct the way each station’s predicted P time changes as the source moves. Ordinary runs already align the first P arrivals by multichannel cross-correlation (MCCC). [Aftershock calibration](../validation/sebp/README.md) · [Four published comparisons](../paper/comparisons/README.md)
+**Compare** runs BP and MUSIC side by side on identical stations, P shifts, polarities, weights, travel times and grid. Use it to see which portions of a rupture path survive a change of method. Both methods can also use **slowness corrections** from independently located nearby earthquakes. These correct the way each station’s predicted P time changes as the source moves. Ordinary runs already align the first P arrivals by multichannel cross-correlation (MCCC). [Aftershock calibration](../validation/sebp/README.md) · [Six published comparisons](../paper/comparisons/README.md)
 
 **Compressive sensing (CS)** estimates a sparse distribution of P-wave sources from the station spectra. Choose it to follow compact radiation and compare its timing and migration with second-root BP and MUSIC. The Tohoku tutorial starts with the authors’ released seismograms. Multiple-CMT inversion is planned. [Run CS](compressive-sensing.md) · [Six earthquakes, twelve arrays](../validation/compressive-sensing/README.md)
 
@@ -51,7 +51,7 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
   --azimuth 320 --azimuth-width 20 --preset full --cpus 2
 ```
 
-`--array Alaska` selects stations within 1,500 km of central Alaska. `--array EU`, `NA` or `AU` selects a bearing toward that region. Use `--end 120` to end at 120 s after origin. By default, magnitude sets the duration and map extent. `--work` sets the waveform cache and results directory. `--out` names a particular result. [Federated waveform acquisition](data-acquisition.md) · [Which Asian arrays have usable data?](asian-arrays.md)
+`--array Alaska` selects stations within 1,500 km of central Alaska. `--array EU`, `NA` or `AU` selects a bearing toward that region. Use `--end 120` to end at 120 s after origin. By default, magnitude sets the duration and map extent. `--work` sets the waveform cache and results directory. `--out` names a particular result. [Downloading seismograms from FDSN centers](data-acquisition.md) · [Which Asian arrays have usable data?](asian-arrays.md)
 
 ## Choose corrections and weights
 
@@ -60,6 +60,7 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 | `--corrections none` | Use ordinary iasp91 P travel times. This is the fast preset. Use it with full resolution for an uncalibrated control. First-P MCCC is applied in both presets. |
 | `--corrections auto` (full default) | Look for a tested correction on each array independently. Apply it to both methods on the same stations. The other arrays keep ordinary P times. Each array records the table and the withheld-event evidence in its settings. |
 | `--corrections slowness` | Apply an event- and array-specific slowness correction to BP, MUSIC or both. The European Gorkha and Noto examples include tables derived from published aftershock locations. Other cases require a measured `--slowness-table`. |
+| `--calibrators prior`, `after` or `both` | Select the time range for full-preset calibration events. Use prior for a real-time image. |
 | `--trace-policy bp` | Normalize at the early P peak and downweight dense clusters. Default for standalone BP. |
 | `--trace-policy music` | Normalize by the first 30 s standard deviation and weight stations equally. Default for MUSIC and Compare. |
 | `--station-weights equal` or `density` | Override only the weights. With density weighting, each station receives 1/(1 + number of accepted neighbors within 250 km). |
@@ -78,17 +79,18 @@ The Gorkha table transfers published aftershock picks to the European geometry. 
 
 ## Fast and full settings
 
-| Setting | Fast | Full |
-|---|---|---|
-| Grid spacing at the same search extent | 4 km | 2 km |
-| Regional BP, 0.25–1 Hz | Evaluate beam every 0.26 s, report every 1 s | Same |
-| MUSIC and Compare | Fixed windows every 2 s, report every 10 s | Fixed windows every 1 s, report every 5 s |
-| Aftershock calibration | Ordinary iasp91 travel times for every array | Aftershock correction wherever checked on withheld locations |
-| Figures and movies | Station map and P records, source maps, summaries and movies | Same products at finer spatial and temporal sampling |
+Both paired presets use one-second source maps and fixed MUSIC windows every second. Regional BP evaluates the stack every 0.26 s at a 1 Hz upper corner. Fast uses a 4 km grid and ordinary P times. Full uses a 2 km grid, with a slowness correction where it passes independent location tests. CS uses 8 and 4 km grids. [BP time-sampling test](../validation/beam-interval/README.md) · [CS presets](compressive-sensing.md)
 
-With 46 stations, 150 s of source time and a 490 km search area, allow **about half a minute** for either paired preset on two cores with cached records. Including the figures and three movies, we measured 34 s fast and 31 s full on a shared host under different loads. A live search for new aftershock records adds time. For the Gorkha Alaska array, eight aftershocks took 3.2 min with some records already cached. The tutorial mainshock download took 7–12 s in two fresh requests. Across 230 wide catalog acquisitions returning new records, median download time was 4.7 min. [Catalog timing measurements](../validation/timing/README.md)
+**Measured elapsed time on two CPU cores.** Both paired methods, station and source figures, the point-source response and three movies are included. The clock starts with the aligned waveforms on disk. The rows time the same event, array, passband and duration at each grid spacing.
 
-On the Vanuatu 4 km grid, evaluating the regional BP beam every 1.04 s displaced the strongest pulse by 13 km and shifted it by 1 s. The fast preset therefore keeps 0.26 s at the 1 Hz high corner. For native global-network BP at a 0.25 Hz high corner the same frequency-scaled rule gives 1.04 s. [Wenchuan beam-interval tests](../validation/beam-interval/README.md)
+| Event and array | Stations | Time after origin | Fast | Full |
+|---|---:|---|---:|---:|
+| Gorkha, Alaska | 36 | −10 to 70 s | 11 s | 16 s |
+| Wharton Basin, Australia | 64 | −10 to 180 s | 18 s | 29 s |
+| Wenchuan, Europe | 634 | −10 to 120 s | 18 s | 42 s |
+| Tohoku, North America (CS, BP and MUSIC) | 148 | −10 to 174 s | 46 s | 60 s |
+
+The median mainshock download took **4.7 min** among 230 wide station searches that returned new records. A search for eight Gorkha calibration earthquakes took another 3.2 min with part of the data already on disk. These times vary with the array, data center and host load. [Measured runs](../validation/timing/preset_wall_time.tsv) · [Complete event timings](../validation/timing/README.md)
 
 ## Inspect the first P before interpreting a track
 

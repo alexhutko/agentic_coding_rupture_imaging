@@ -169,3 +169,8 @@ The investigator requested publication of the figures and animations for every e
 ## Comparing station influence across methods
 
 The investigator asked whether picking different stations, weighting dense networks, or setting the plotting threshold accounts for disagreements among BP results. The four-event study freezes the station identities, polarities and time corrections. One trial changes the estimator, another its station weights, another the trace divisor, and another the accepted first-P correlations. A companion spectral beam and MUSIC share the same Fourier coefficients. The event pages show every peak before thresholds and the locations surviving a common compactness test. The paper, user guide and two subject indexes provide a short path through the original studies. [Paper draft](paper/README.md) · [Data selection and BP parameter tuning](validation/README.md)
+
+
+## 4 December 2026 · First-P selection and rupture timing
+
+The investigator noted that some published seismograms had negative correlations, questioned the early MUSIC peak at Tohoku, and identified excessive high-frequency scatter at Wharton and Wenchuan. The revised comparisons show only MCCC-shifted stations used by every method in the indicated passband. A prescribed pulse tests absolute source time and response to amplitude. Every movie now requested advances one second per frame. Tohoku, Gorkha, Wenchuan, Wharton Basin, Illapel and Maule are the common comparison earthquakes. Earlier nearby earthquakes may calibrate a real-time image. Figures and measured runtimes replace longer descriptions in the guides. [Timing](validation/music-timing/README.md) · [Passband and data selection](validation/passband-selection/README.md) · [Calibration](validation/sebp/README.md)

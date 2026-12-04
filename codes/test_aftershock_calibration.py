@@ -12,6 +12,22 @@ import sebp
 
 
 class AftershockLocations(unittest.TestCase):
+    def test_prior_search_cannot_admit_a_later_catalog_event(self):
+        from unittest.mock import Mock
+
+        rows = ("id,time,latitude,longitude,depth,mag,status,horizontalError\n"
+                "early,2019-06-01T00:00:00Z,35,140,12,5.3,reviewed,3\n"
+                "later,2020-06-01T00:00:00Z,35,140,12,5.6,reviewed,3\n")
+        service = Mock()
+        service.fetch.return_value = rows.encode()
+        event = dict(time="2020-01-01T00:00:00Z", lat=35., lon=140., depth=12., mag=7.5)
+        with TemporaryDirectory() as directory:
+            selected = calibration.candidates(event, Path(directory), service, "prior")
+            self.assertEqual([r["id"] for r in selected], ["early"])
+            self.assertLess(service.fetch.call_args.kwargs["params"]["endtime"], event["time"])
+            self.assertEqual(calibration.candidates(event, Path(directory), service, "prior")[0]["id"], "early")
+            self.assertEqual(service.fetch.call_count, 1)
+
     def test_withheld_waveform_times_recover_known_displacement(self):
         distances = np.linspace(0, 100, 501)
         model = distances, 6.5 * distances

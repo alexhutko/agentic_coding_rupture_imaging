@@ -6,11 +6,13 @@ longitude	84.7314
 depth_km	8.22
 n_stations	36
 sample_Hz	20
-band_Hz	0.5 1.0
-frequencies_Hz	0.546875 0.625000 0.703125 0.781250 0.859375 0.937500
-window_s	8.0
-step_s	2
+band_Hz	0.3 1.0
+frequencies_Hz	0.312500 0.390625 0.468750 0.546875 0.625000 0.703125 0.781250 0.859375 0.937500
+window_s	10.0
+step_s	1.0
+first_source_s	-10.0
+first_P_CCC_window_s	0.06000000000000005 9.06
+reported_source_step_s	1.0
 grid_km_east_north	4.0 4.0
 lambda_per_station	0.6
-n_aligned_windows	50
-reported_source_step_s	2.0
+n_aligned_windows	107

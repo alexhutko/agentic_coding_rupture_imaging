@@ -1,0 +1,18 @@
+parameter	value
+event	2008_05_12_M7.9_Wenchuan_usp000g650
+source	Catalog broadband P records, catalog MCCC shifts and polarities
+latitude	31.002
+longitude	103.322
+depth_km	19.0
+n_stations	102
+sample_Hz	20
+band_Hz	0.3 1.0
+frequencies_Hz	0.312500 0.390625 0.468750 0.546875 0.625000 0.703125 0.781250 0.859375 0.937500
+window_s	10.0
+step_s	1.0
+first_source_s	-10.0
+first_P_CCC_window_s	-2.3 6.7
+reported_source_step_s	1.0
+grid_km_east_north	4.0 4.0
+lambda_per_station	0.6
+n_aligned_windows	166

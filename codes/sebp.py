@@ -30,7 +30,7 @@ EUROPEAN_TRANSFERS = {
 }
 
 
-def tested_table(event, array, stations, band, directory, model="iasp91"):
+def tested_table(event, array, stations, band, directory, model="iasp91", *, allow_transfer=True):
     """Choose a calibration checked against withheld epicenters for this array.
 
     Prefer aftershocks measured on the mainshock stations. Two European studies
@@ -45,9 +45,9 @@ def tested_table(event, array, stations, band, directory, model="iasp91"):
     if (folder / "sebp.tsv").is_file():
         measured_band = tuple(map(float, (folder / "band.tsv").read_text().split()))
         if np.allclose(band, measured_band):
-            candidates.append((folder / "sebp.tsv", folder / "withheld.tsv", "Aftershock waveforms"))
+            candidates.append((folder / "sebp.tsv", folder / "withheld.tsv", "Calibration earthquakes"))
     study = EUROPEAN_TRANSFERS.get((event, array))
-    if study and np.allclose(band, (0.25, 1.0)):
+    if allow_transfer and study and np.allclose(band, (0.25, 1.0)):
         root = Path(__file__).resolve().parents[1] / "validation/sebp"
         if not root.is_dir():
             root = Path(str(files("rupture_imaging_calibrations")))

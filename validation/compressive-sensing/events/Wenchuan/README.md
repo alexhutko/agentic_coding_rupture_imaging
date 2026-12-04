@@ -1,43 +1,42 @@
 # 2008 Wenchuan, China, M7.9
 
-Europe shows northeastward rupture migration in all three methods. With the published CS damping, the speeds are 2.94, 2.71 and 2.63 km/s for CS, BP and MUSIC. Reducing the damping admits later radiation and gives 2.85, 2.83 and 2.81 km/s on 28 common source times. BP and MUSIC use identical images in the two tests. Their speed estimates change because more times enter the common fit. The Alaskan array supplies seven common times, insufficient for a velocity. [Xu et al., Wenchuan rupture](https://doi.org/10.1029/2008GC002335)
+At 0.2–0.6 Hz Alaska resolves northeastward migration at 2.81–3.06 km/s across the three methods. Europe gives 2.81–2.97 km/s at 0.3–1 Hz. In the wider regional band (0.3–1 Hz), the Alaskan BP estimate rises to 3.29 km/s. [Xu et al., Wenchuan rupture](https://doi.org/10.1029/2008GC002335)
 
-![Station locations and sample P seismograms for Wenchuan](Wenchuan_station_arrays_and_P.png)
+![Wenchuan, accepted stations and aligned P arrivals](Wenchuan_station_arrays_and_P.png)
 
-**Figure 1. Stations and first P.** The map distinguishes the two arrays. Each seismogram is normalized by peak amplitude and displayed with its correlation against the stack of the other stations. All three imaging methods use the same stations and P alignment within each array. [Figure PDF](Wenchuan_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md)
+**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Gray shading marks first P. The same traces enter all three images. [Figure PDF](Wenchuan_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md)
 
-## Migration on common source times
+## Migration measured on the same source times
 
-The span is the 10th to 90th percentile of projected, accepted positions in km. The speed is the signed slope in km/s. The three entries in each column are in the order CS / second-root BP / MUSIC. A dash marks an undetermined estimate.
+Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as CS / second-root BP / MUSIC. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
 
 | Array and band | N stations | Common times | Time after origin (s) | Span (km) | Speed (km/s) |
 |---|---:|---:|---|---|---|
-| Europe · 0.5–1.0 Hz | 160 | 16 | 10–62 | 134 / 128 / 125 | 2.94 / 2.71 / 2.63 |
-| Europe · 0.5–1.0 Hz · reduced damping | 160 | 28 | 10–100 | 217 / 209 / 212 | 2.85 / 2.83 / 2.81 |
-| Alaska · 0.5–1.0 Hz | 102 | 7 | 18–40 | 33 / 91 / 56 | — / — / — |
+| Alaska, 0.2–0.6 Hz | 102 | 49 | 20–106 | 218 / 220 / 212 | 2.83 / 3.06 / 2.81 |
+| Europe, 0.3–1 Hz | 154 | 52 | 10–90 | 151 / 126 / 129 | 2.97 / 2.81 / 2.84 |
 
-## Europe · 0.5–1.0 Hz
+## Alaska, 0.2–0.6 Hz
 
-![Three rupture images and migration histories for Wenchuan, Europe · 0.5–1.0 Hz](EU_az320/HF/Wenchuan_EU_az320_HF_rupture.png)
+![Wenchuan, Alaska, 0.2–0.6 Hz, rupture extent and migration](AK_az020/HF/Wenchuan_AK_az020_HF_rupture.png)
 
-**Figure 2. Wenchuan, Europe, N stations = 160.** Contours enclose 20, 50 and 80% of each method’s peak time-integrated strength. Colored circles give the source times of isolated radiation. The lower panels show their projected positions and the relative strength through time. The movie opens and closes with the integrated image. Each intermediate panel gives its strength as a percentage of the event maximum. [Figure PDF](EU_az320/HF/Wenchuan_EU_az320_HF_rupture.pdf) · [Movie](EU_az320/HF/Wenchuan_EU_az320_HF_rupture.mp4)
+**Wenchuan, Alaska, N stations = 102.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](AK_az020/HF/Wenchuan_AK_az020_HF_rupture.pdf) · [One-second movie](AK_az020/HF/Wenchuan_AK_az020_HF_rupture.mp4) · [Aligned P seismograms](AK_az020/HF/Wenchuan_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](AK_az020/HF/stations.tsv) · [Rejected stations](AK_az020/HF/rejected_stations.tsv) · [Positions and strength](AK_az020/HF/track.tsv) · [Settings](AK_az020/HF/settings.tsv)
 
-[Stations and P shifts](EU_az320/HF/stations.tsv) · [Parameters](EU_az320/HF/settings.tsv) · [Source positions and quality flags](EU_az320/HF/track.tsv) · [Extent at three contours](EU_az320/HF/extent.tsv) · [Migration and velocity](EU_az320/HF/migration.tsv) · [Grid coverage](EU_az320/HF/coverage.tsv) · [Sparse coefficients](EU_az320/HF/sources.tsv) · [Inversion diagnostics](EU_az320/HF/solver.tsv) · [Withheld-station residuals](EU_az320/HF/withheld.tsv)
+[Extent](AK_az020/HF/extent.tsv) · [Velocity](AK_az020/HF/migration.tsv) · [Grid coverage](AK_az020/HF/coverage.tsv) · [CS coefficients](AK_az020/HF/sources.tsv) · [Withheld-station error](AK_az020/HF/withheld.tsv)
 
-## Europe · 0.5–1.0 Hz · reduced damping
+## Europe, 0.3–1 Hz
 
-![Three rupture images and migration histories for Wenchuan, Europe · 0.5–1.0 Hz · reduced damping](EU_az320/HF-lambda04/Wenchuan_EU_az320_HF_rupture.png)
+![Wenchuan, Europe, 0.3–1 Hz, rupture extent and migration](EU_az320/HF/Wenchuan_EU_az320_HF_rupture.png)
 
-**Figure 3. Wenchuan, Europe, N stations = 160.** Contours enclose 20, 50 and 80% of each method’s peak time-integrated strength. Colored circles give the source times of isolated radiation. The lower panels show their projected positions and the relative strength through time. The movie opens and closes with the integrated image. Each intermediate panel gives its strength as a percentage of the event maximum. [Figure PDF](EU_az320/HF-lambda04/Wenchuan_EU_az320_HF_rupture.pdf) · [Movie](EU_az320/HF-lambda04/Wenchuan_EU_az320_HF_rupture.mp4)
+**Wenchuan, Europe, N stations = 154.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](EU_az320/HF/Wenchuan_EU_az320_HF_rupture.pdf) · [One-second movie](EU_az320/HF/Wenchuan_EU_az320_HF_rupture.mp4) · [Aligned P seismograms](EU_az320/HF/Wenchuan_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](EU_az320/HF/stations.tsv) · [Rejected stations](EU_az320/HF/rejected_stations.tsv) · [Positions and strength](EU_az320/HF/track.tsv) · [Settings](EU_az320/HF/settings.tsv)
 
-[Stations and P shifts](EU_az320/HF-lambda04/stations.tsv) · [Parameters](EU_az320/HF-lambda04/settings.tsv) · [Source positions and quality flags](EU_az320/HF-lambda04/track.tsv) · [Extent at three contours](EU_az320/HF-lambda04/extent.tsv) · [Migration and velocity](EU_az320/HF-lambda04/migration.tsv) · [Grid coverage](EU_az320/HF-lambda04/coverage.tsv) · [Sparse coefficients](EU_az320/HF-lambda04/sources.tsv) · [Inversion diagnostics](EU_az320/HF-lambda04/solver.tsv) · [Withheld-station residuals](EU_az320/HF-lambda04/withheld.tsv)
+[Extent](EU_az320/HF/extent.tsv) · [Velocity](EU_az320/HF/migration.tsv) · [Grid coverage](EU_az320/HF/coverage.tsv) · [CS coefficients](EU_az320/HF/sources.tsv) · [Withheld-station error](EU_az320/HF/withheld.tsv)
 
-## Alaska · 0.5–1.0 Hz
+## Frequency and damping tests
 
-![Three rupture images and migration histories for Wenchuan, Alaska · 0.5–1.0 Hz](AK_az020/HF/Wenchuan_AK_az020_HF_rupture.png)
+**Wider regional band, Alaska, 0.3–1 Hz, N stations = 102.** [Map and time histories](AK_az020/wide/Wenchuan_AK_az020_wide_rupture.pdf) · [One-second movie](AK_az020/wide/Wenchuan_AK_az020_wide_rupture.mp4) · [Aligned P seismograms](AK_az020/wide/Wenchuan_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](AK_az020/wide/stations.tsv) · [Rejected stations](AK_az020/wide/rejected_stations.tsv) · [Positions and strength](AK_az020/wide/track.tsv) · [Settings](AK_az020/wide/settings.tsv)
 
-**Figure 4. Wenchuan, Alaska, N stations = 102.** Contours enclose 20, 50 and 80% of each method’s peak time-integrated strength. Colored circles give the source times of isolated radiation. The lower panels show their projected positions and the relative strength through time. The movie opens and closes with the integrated image. Each intermediate panel gives its strength as a percentage of the event maximum. [Figure PDF](AK_az020/HF/Wenchuan_AK_az020_HF_rupture.pdf) · [Movie](AK_az020/HF/Wenchuan_AK_az020_HF_rupture.mp4)
 
-[Stations and P shifts](AK_az020/HF/stations.tsv) · [Parameters](AK_az020/HF/settings.tsv) · [Source positions and quality flags](AK_az020/HF/track.tsv) · [Extent at three contours](AK_az020/HF/extent.tsv) · [Migration and velocity](AK_az020/HF/migration.tsv) · [Grid coverage](AK_az020/HF/coverage.tsv) · [Sparse coefficients](AK_az020/HF/sources.tsv) · [Inversion diagnostics](AK_az020/HF/solver.tsv) · [Withheld-station residuals](AK_az020/HF/withheld.tsv)
+**Reduced CS damping (0.4), Europe, 0.3–1 Hz, N stations = 154.** [Map and time histories](EU_az320/HF-lambda04/Wenchuan_EU_az320_HF_rupture.pdf) · [One-second movie](EU_az320/HF-lambda04/Wenchuan_EU_az320_HF_rupture.mp4) · [Aligned P seismograms](EU_az320/HF-lambda04/Wenchuan_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](EU_az320/HF-lambda04/stations.tsv) · [Rejected stations](EU_az320/HF-lambda04/rejected_stations.tsv) · [Positions and strength](EU_az320/HF-lambda04/track.tsv) · [Settings](EU_az320/HF-lambda04/settings.tsv)
 
-[Six-event comparison](../../README.md) · [Print this page](../../../../pdfs/validation/compressive-sensing/events/Wenchuan/README.pdf)
+
+[Six-earthquake comparison](../../README.md) · [Print this page](../../../../pdfs/validation/compressive-sensing/events/Wenchuan/README.pdf)

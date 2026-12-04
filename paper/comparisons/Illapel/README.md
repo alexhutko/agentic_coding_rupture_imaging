@@ -1,0 +1,40 @@
+# 2015 M8.3 Illapel, Chile
+
+North America gives about 1.9 km/s toward the northwest over its resolved regional-band sequence. Enforcing the additional Antarctic coverage reduces the projected span so much that the speed is no longer resolved. The low-frequency CS result is shown separately. [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
+
+![Relative radiation paths for Illapel](Illapel_relative_radiation_paths.png)
+
+**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Illapel_relative_radiation_paths.pdf)
+
+![Two station arrays recording Illapel](Illapel_station_arrays.png)
+
+**Station coverage.** Colors distinguish the two arrays. Rings are epicentral distances of 30°, 60° and 90°. [Station map](Illapel_station_arrays.pdf)
+
+| Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
+|---|---:|---|---|
+| Antarctica | 41 | 27 / 22 | — / — |
+| North America | 57 | 127 / 115 | 1.87 / 1.85 |
+
+The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
+
+## Antarctica · 0.25–1 Hz
+
+![MCCC-shifted accepted stations and P seismograms for Illapel, Antarctica](ANT_az170/Illapel_ANT_az170_stations_and_P.png)
+
+**N stations = 94.** Both methods use these shifts, polarities, trace divisors and station weights. The seismograms span the accepted first-P correlations in the imaging band. [Stations and CCC](ANT_az170/Illapel_ANT_az170_stations.tsv) · [Settings](ANT_az170/Illapel_ANT_az170_settings.tsv)
+
+![Illapel, Antarctica, comparisons on the same source grid](ANT_az170/Illapel_ANT_az170_source_maps.png)
+
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](ANT_az170/Illapel_ANT_az170_comparison.mp4) · [Image PDF](ANT_az170/Illapel_ANT_az170_source_maps.pdf) · [Point-source response](ANT_az170/Illapel_ANT_az170_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](ANT_az170/Illapel_ANT_az170_peak_thresholds.png) · [Lobe positions and areas](ANT_az170/Illapel_ANT_az170_lobes.tsv)
+
+## North America · 0.25–1 Hz
+
+![MCCC-shifted accepted stations and P seismograms for Illapel, North America](NA_az345/Illapel_NA_az345_stations_and_P.png)
+
+**N stations = 707.** Both methods use these shifts, polarities, trace divisors and station weights. The seismograms span the accepted first-P correlations in the imaging band. [Stations and CCC](NA_az345/Illapel_NA_az345_stations.tsv) · [Settings](NA_az345/Illapel_NA_az345_settings.tsv)
+
+![Illapel, North America, comparisons on the same source grid](NA_az345/Illapel_NA_az345_source_maps.png)
+
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](NA_az345/Illapel_NA_az345_comparison.mp4) · [Image PDF](NA_az345/Illapel_NA_az345_source_maps.pdf) · [Point-source response](NA_az345/Illapel_NA_az345_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](NA_az345/Illapel_NA_az345_peak_thresholds.png) · [Lobe positions and areas](NA_az345/Illapel_NA_az345_lobes.tsv)
+
+[Three methods on two arrays](../../../validation/compressive-sensing/events/Illapel/README.md) · [All six earthquakes](../README.md) · [Print](../../../pdfs/paper/comparisons/Illapel/README.pdf)

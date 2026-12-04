@@ -1,6 +1,6 @@
 # Catalog efficiency and the Maule timing record
 
-Twelve of the thirteen quoted event receipts already use the current beam intervals of 0.26 s regionally and 1.04 s globally. Their summed one-CPU imaging times fell from 4 h 04 min to 2 h 32 min (38%) compared with the preceding 0.08 s runs. The two series used 50 Hz traces, nearest-sample delays, 10 km minimum station spacing and identical retained station IDs on each array. Host load and cache state also varied. These are sums of individual elapsed times. Catalog workers can run concurrently.
+Twelve of the thirteen quoted event receipts already use the current stack sampling intervals of 0.26 s regionally and 1.04 s globally. Their summed one-CPU imaging times fell from 4 h 04 min to 2 h 32 min (38%) compared with the preceding 0.08 s runs. The two series used 50 Hz traces, nearest-sample delays, 10 km minimum station spacing and identical retained station IDs on each array. Host load and cache state also varied. These are sums of individual elapsed times. Catalog workers can run concurrently.
 
 ## M8.8 Maule, Chile
 
@@ -51,7 +51,7 @@ The first two time columns use full Hann tapers. A positive percentage means a s
 | Elbistan | 936.8 | 550.1 | 41% | <1 | 110 |
 | Mandalay | 1,689.6 | 1,360.8 | 20% | 3 | 104 |
 
-Tohoku’s 5,615.7 s receipt used a 0.08 s beam interval. With other stages held fixed, the Maule and Wharton ratios give **about 60 min** at the current intervals. Regional data and point-source beams took 0.38 and 0.32 of their old times. The corresponding global ratios were both about 0.09. Tohoku’s graphics estimate uses recorded times.
+Tohoku’s 5,615.7 s receipt used a 0.08 s stack sampling interval. With other stages held fixed, the Maule and Wharton ratios give **about 60 min** at the current intervals. Regional data and point-source beams took 0.38 and 0.32 of their old times. The corresponding global ratios were both about 0.09. Tohoku’s graphics estimate uses recorded times.
 
 The taper estimates apply six Wenchuan timing pairs to each event’s regional data and point-source beams and take the median saving. Global beams and other stages are held fixed. Wenchuan used 100 and 25 stations and 5 s and 10 s Hann windows. Other arrays have different sizes and windows. The catalog retains the full tapers. [Hann taper experiment](../hann-trimming/README.md)
 

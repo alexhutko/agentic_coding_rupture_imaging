@@ -7,19 +7,19 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 06:30:02 UTC
-AI dollars, estimated  $435.34 cumulative | cap $1000
-AI time, estimated     max/standard 13.18 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              167.5026 core-h | now 33.8 busy | peak 50.9 | cap 50
-CPU allocation         41 reserved (41 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 06:40:07 UTC
+AI dollars, estimated  $439.75 cumulative | cap $1000
+AI time, estimated     max/standard 13.35 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              173.3447 core-h | now 31.4 busy | peak 50.9 | cap 50
+CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           271.74 GB | cap 500 GB
+Project disk           274.45 GB | cap 500 GB
 Phase                  Full paired BP and MUSIC catalog execution, including array-specific
                        aftershock calibration.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
-Current constraint     Full imaging is active. At most three new aftershock sequences run
-                       concurrently. Events with prepared seismograms and a calibration
-                       decision can image independently within the shared host caps.
+Current constraint     Rebuilding older paired movies from the seismograms. Multi-CMT
+                       depends on completion of this revision and the $525 check. No
+                       investigator decision is pending.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
@@ -38,7 +38,7 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 |---|---|
 | Run a backprojection or MUSIC, or compare them on the same stations | [First run with run_rupture_imaging](guides/README.md) · [Open Asian arrays](guides/asian-arrays.md) |
 | Read what changes a rupture image | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
-| Compare the four reference earthquakes | [Tohoku, Gorkha, Wenchuan and Wharton Basin](paper/comparisons/README.md) |
+| Compare the six reference earthquakes | [Tohoku, Illapel, Gorkha, Wharton Basin, Wenchuan and Maule](paper/comparisons/README.md) |
 | Compare compressive sensing, second-root BP and MUSIC | [Six earthquakes, twelve arrays](validation/compressive-sensing/README.md) · [Run the Tohoku example](guides/compressive-sensing.md) |
 | Find the figures, movies and station lists for an earthquake | [Paired BP and MUSIC catalog](paired_results/README.md) · [Original BP catalog](catalog_results/README.md) · [Reference events](reference_results/README.md) |
 | Check station selection or a BP parameter | [Mandalay alignment before and after](validation/mandalay-selection/README.md) · [Data selection and BP parameter tuning](validation/README.md) |

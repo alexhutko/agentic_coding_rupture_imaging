@@ -12,6 +12,23 @@ from cs_records import CASES, catalog_origin, prepare
 from scipy.signal.windows import tukey
 
 
+BANDS = ("HF", "LF", "wide", "published-HF", "published-LF")
+
+
+def comparison_band(name, array, label, reference=False):
+    """Choose the regional P band or reproduce the band used in a published CS study."""
+    published = reference or label.startswith("published-")
+    if label.endswith("LF"):
+        if name == "Tohoku":
+            return ((0.05, 0.2), 20.) if published else ((0.1, 0.2), 30.)
+        return (0.08, 0.5), 14.
+    if published:
+        return (0.5, 1.), 8.
+    if label != "wide" and (name, array) in {("Wharton", "AU_az120"), ("Wenchuan", "AK_az020")}:
+        return (0.2, 0.6), 12.
+    return (0.3, 1.), 10.
+
+
 def read_case(
     project, cache, name, array, band_name, reference=False, fast=False, end_s=None
 ):
@@ -33,11 +50,7 @@ def read_case(
     )
     dt, t0 = float(info["dt_s"]), float(info["start_s"])
     raw = np.load(folder / "records.npy", mmap_mode="r")
-    band, width = (
-        ((0.5, 1.0), 8.0)
-        if band_name == "HF"
-        else (((0.05, 0.2), 20.0) if name == "Tohoku" else ((0.08, 0.5), 14.0))
-    )
+    band, width = comparison_band(name, array, band_name, reference)
     step_x = step_y = 8.0 if fast else 4.0
     if reference and name == "Tohoku":
         ev = dict(ev, lat=38.30, lon=142.50, depth=19.7)
@@ -52,6 +65,30 @@ def read_case(
     )
     trace = bp_stack.bandpass(raw, dt, *limits, poles=2)
     axis = t0 + np.arange(trace.shape[1]) * dt
+    rejected = []
+    selection_window = None
+    if not reference:
+        from compare_first_p import select_first_p
+
+        # The P time in Yin's aligned record is already on the corrected archive clock.
+        onset = 0.
+        state_path = project / "results/backprojection" / event / "render-state.json"
+        if state_path.is_file() and not (name == "Tohoku" and array == "NA_az040"):
+            import json
+            for entry in json.loads(state_path.read_text())["arrays"]:
+                if entry["name"] == array:
+                    onset = float(entry["first_P_s"])
+                    break
+        final, cc, snr, keep, selection_window = select_first_p(trace, t0, dt, shift, band, onset)
+        for i, row in enumerate(stations):
+            row.update(input_shift_s=float(shift[i]), shift_s=float(final[i]),
+                       first_P_CCC=float(cc[i]), peak_SNR=float(snr[i]))
+            if not keep[i]:
+                rejected.append((row["station"], cc[i], snr[i], "SNR < 2" if snr[i] < 2 else "first-P CCC < 0.55"))
+        if keep.sum() < 4:
+            raise ValueError(f"Only {keep.sum()} stations pass SNR and first-P correlation in {band}")
+        stations = [row for i,row in enumerate(stations) if keep[i]]
+        trace, shift, slat, slon = trace[keep], final[keep], slat[keep], slon[keep]
     trace = np.array(
         [np.interp(axis + s, axis, row) for s, row in zip(shift, trace, strict=True)],
         dtype="f4",
@@ -77,16 +114,18 @@ def read_case(
     azimuths = bp_stack.dist_az(ev["lat"], ev["lon"], slat, slon)[1]
     az = float(np.degrees(np.angle(np.exp(1j * np.radians(azimuths)).mean())) % 360)
     # Windows whose samples would extend past either record end are unavailable.
+    time_step = 2. if reference else 1.
+    first = 0. if reference else -10.
     low = max(
-        2 * np.floor(mean[valid].min() / 2) - 2,
-        2 * np.ceil((axis[0] - min(shift) + width / 2) / 2),
+        time_step * np.floor((first + mean[valid].min()) / time_step) - time_step,
+        time_step * np.ceil((axis[0] - min(shift) + width / 2) / time_step),
     )
     high = min(
-        2 * np.ceil((end + mean[valid].max()) / 2) + 2,
-        2 * np.floor((axis[-1] - max(shift) - width / 2) / 2),
+        time_step * np.ceil((end + mean[valid].max()) / time_step) + time_step,
+        time_step * np.floor((axis[-1] - max(shift) - width / 2) / time_step),
     )
-    clock = np.arange(low, high + 0.1, 2.0)
-    times = np.arange(0, end + 0.1, 4.0 if fast else 2.0)
+    clock = np.arange(low, high + 0.1, time_step)
+    times = np.arange(first, end + 0.1, time_step)
     if len(times) < 2:
         raise ValueError("The requested span must contain at least two source times")
     return {
@@ -110,6 +149,9 @@ def read_case(
         "azimuths": azimuths,
         "spacing": (step_x, step_y),
         "origin": info["source"],
+        "band_name": band_name,
+        "rejected": rejected,
+        "selection_window": selection_window,
     }
 
 
@@ -229,6 +271,7 @@ def solve(p, out, fraction, only_centers=None):
         tuple(p["stations"][0]),
         [r.values() for r in p["stations"]],
     )
+    write_table(out / "rejected_stations.tsv", ("station", "first_P_CCC", "peak_SNR", "reason"), p["rejected"])
     write_table(
         out / "settings.tsv",
         ("parameter", "value"),
@@ -243,7 +286,9 @@ def solve(p, out, fraction, only_centers=None):
             ("band_Hz", " ".join(map(str, p["band"]))),
             ("frequencies_Hz", " ".join(f"{x:.6f}" for x in freq)),
             ("window_s", p["width"]),
-            ("step_s", 2),
+            ("step_s", float(p["clock"][1]-p["clock"][0])),
+            ("first_source_s", p["times"][0]),
+            ("first_P_CCC_window_s", " ".join(map(str, p["selection_window"] or []))),
             ("reported_source_step_s", float(p["times"][1] - p["times"][0])),
             ("grid_km_east_north", " ".join(map(str, p["spacing"]))),
             ("lambda_per_station", fraction),
@@ -323,7 +368,7 @@ def suite_command(args, parser):
     fraction = 0.6 if args.cs_penalty is None else args.cs_penalty
     if not 0 < fraction < 1:
         parser.error("CS penalty fraction must be between zero and one")
-    if band == "LF" and name not in ("Tohoku", "Illapel"):
+    if band.endswith("LF") and name not in ("Tohoku", "Illapel"):
         parser.error("The published low-frequency comparison covers Tohoku and Illapel")
     project = args.work.resolve()
     cache = project / "cs-input"
@@ -332,6 +377,7 @@ def suite_command(args, parser):
         if args.out
         else project / "results" / "compressive-sensing" / name / args.preset
     )
+    examples = []
     for array in arrays:
         p = read_case(
             project,
@@ -346,7 +392,8 @@ def suite_command(args, parser):
         out.mkdir(parents=True, exist_ok=True)
         solve(p, out, fraction)
         compare(p, out, name, array, args.movie)
-    input_figure(name, arrays, project, cache, base)
+        examples.append({k:p[k] for k in ("ev","stations","dt","t0","trace","band","selection_window")})
+    input_figure(name, arrays, project, cache, base, band, examples)
     print(f"Figures, movies and tables: {base}")
     return 0
 
@@ -356,7 +403,7 @@ def main():
     parser.add_argument("action", choices=["solve", "compare"])
     parser.add_argument("event", choices=CASES)
     parser.add_argument("array")
-    parser.add_argument("--band", choices=["HF", "LF"], default="HF")
+    parser.add_argument("--band", choices=BANDS, default="HF")
     parser.add_argument("--lambda-fraction", type=float, default=0.6)
     parser.add_argument(
         "--reference",
@@ -380,7 +427,9 @@ def main():
     else:
         from cs_figures import compare
 
-        compare(p, a.out, a.event, a.array)
+        # The native reference reproduces the published two-second numerical test.
+        # All science movies use the one-second comparison grid.
+        compare(p, a.out, a.event, a.array, write_movie=not a.reference)
 
 
 if __name__ == "__main__":

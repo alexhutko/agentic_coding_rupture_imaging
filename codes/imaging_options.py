@@ -38,6 +38,8 @@ def add_options(parser, default):
     parser.add_argument(
         "--sebp-table", type=Path, help="station slowness corrections from fit_sebp.py"
     )
+    parser.add_argument("--measured-calibration-only", action="store_true",
+                        help="use only station corrections fitted in the chosen catalog period")
     parser.add_argument("--auto-sebp-dir", type=Path,
                         help="look for a checked aftershock calibration for each accepted array")
 
@@ -56,6 +58,7 @@ def settings(args):
         raise ValueError("Choose either a station-weight file or a built-in weighting scheme")
     return dict(
         trace_policy=args.trace_policy,
+        measured_calibration_only=getattr(args,"measured_calibration_only",False),
         normalization=args.normalization or ("peak" if args.trace_policy == "bp" else "std"),
         station_weights="file"
         if args.weight_file

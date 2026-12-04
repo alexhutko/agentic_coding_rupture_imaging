@@ -154,6 +154,8 @@ def verify_array(folder, prefix, preset):
     if not receipt.is_file():
         return False
     info = settings(receipt)
+    if float(info.get("source_step_s", 0)) != 1:
+        return False
     if float(info["spacing_km"]) != (4 if preset == "fast" else 2):
         return False
     if preset == "fast" and info["sebp_input"] != "none":
@@ -178,16 +180,16 @@ def verify_array(folder, prefix, preset):
     return True
 
 
-def render_event(row, preset):
+def render_event(row, preset, rebuild=False):
     import bp_plots
     from compare_imaging import METHODS
     from comparison_figures import event_figures
 
     name = row["event_name"]
     dest = destination(name, preset)
-    scratch = RUN / "work" / preset / name
+    scratch = RUN / ("one-second" if rebuild else "work") / preset / name
     scratch.mkdir(parents=True, exist_ok=True)
-    if (dest / "README.md").is_file():
+    if not rebuild and (dest / "README.md").is_file():
         return
     if preset == "full" and not all(
         (destination(n, "fast") / "README.md").is_file() for n in events()
@@ -229,6 +231,7 @@ def render_event(row, preset):
                 copy.parent.mkdir(exist_ok=True)
                 shutil.copyfile(path, copy)
     labels = []
+    usable_arrays = []
     for array, (source, a, ev) in choices.items():
         folder = scratch / array
         prefix = name + "_" + array
@@ -249,18 +252,24 @@ def render_event(row, preset):
                 "--spacing-km",
                 "4" if preset == "fast" else "2",
                 "--ref-step",
-                "2" if preset == "fast" else "1",
+                "1",
                 "--step",
-                "10" if preset == "fast" else "5",
+                "1",
             ]
             if preset == "full":
                 cmd += ["--auto-sebp-dir", str(calibration_dir)]
             cache = STATE / "matched-methods/observations"
             if (cache / name / array / "band.npy").is_file() and source == PAST / name:
                 cmd += ["--input-cache", str(cache)]
-            subprocess.run(cmd, env=ENV, check=True)
+            run = subprocess.run(cmd, env=ENV, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            print(run.stdout, flush=True)
+            if run.returncode and "Fewer than four stations pass the signed first-P" in run.stdout:
+                shutil.rmtree(folder, ignore_errors=True)
+                continue
+            run.check_returncode()
             if not verify_array(folder, prefix, preset):
                 raise RuntimeError(f"Incomplete figures for {name} {array}")
+        usable_arrays.append(array)
         info = settings(folder / (prefix + "_settings.tsv"))
         label = a.get("region") or bp_plots.array_name(array)
         if name.startswith("2011_03_11_") and array == "AK_az000":
@@ -272,12 +281,15 @@ def render_event(row, preset):
             note += ". " + info["calibration_assessment"]
         base = f"{array}/{prefix}"
         labels.append(
-            f"| {label} | {a['n_used']} | {a['fmin']:g}–{a['fmax']:g} | {note} | "
+            f"| {label} | {info.get('accepted_stations', a['n_used'])} | {a['fmin']:g}–{a['fmax']:g} | {note} | "
             f"[P records]({base}_stations_and_P.pdf) · [roster]({base}_stations.tsv) | "
             f"[BP]({base}_BP_fig2_summary.pdf) · [MUSIC]({base}_MUSIC_fig2_summary.pdf) | "
             f"[BP]({base}_BP_fig4_resolution.pdf) · [MUSIC]({base}_MUSIC_fig4_resolution.pdf) | "
             f"[BP]({base}_BP.mp4) · [MUSIC]({base}_MUSIC.mp4) · [paired]({base}_comparison.mp4) |"
         )
+    if choices and not usable_arrays:
+        reason = "Fewer than four stations in any array passed the signed first-P correlation."
+    choices = {key: choices[key] for key in usable_arrays}
     import bp_params
 
     title = bp_params.event_place(
@@ -324,7 +336,18 @@ def render_event(row, preset):
     )
     (scratch / "README.md").write_text("\n".join(lines) + "\n")
     dest.parent.mkdir(parents=True, exist_ok=True)
-    scratch.rename(dest)
+    if rebuild:
+        # Exchange complete event directories on the same Linux filesystem.
+        # Readers always see a complete set of maps, movies, tables and links.
+        import ctypes
+        libc = ctypes.CDLL(None, use_errno=True)
+        with lock(STATE / "lock"):
+            if libc.renameat2(-100, os.fsencode(scratch), -100, os.fsencode(dest), 2):
+                errno = ctypes.get_errno()
+                raise OSError(errno, os.strerror(errno))
+        shutil.rmtree(scratch)
+    else:
+        scratch.rename(dest)
 
 
 def guard(row, preset):
@@ -484,6 +507,7 @@ if __name__ == "__main__":
     event = sub.add_parser("event")
     event.add_argument("preset", choices=("fast", "full"))
     event.add_argument("name")
+    event.add_argument("--rebuild", action="store_true")
     args = p.parse_args()
     nice_catalog_work()
     if args.action == "run":
@@ -492,4 +516,4 @@ if __name__ == "__main__":
         locks = RUN / "events"
         locks.mkdir(exist_ok=True)
         with lock(locks / (args.name+"-"+args.preset+".lock")):
-            render_event(events()[args.name], args.preset)
+            render_event(events()[args.name], args.preset, args.rebuild)

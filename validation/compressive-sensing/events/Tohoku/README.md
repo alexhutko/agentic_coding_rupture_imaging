@@ -1,52 +1,62 @@
 # 2011 Tohoku, Japan, M9.1
 
-The North American 0.5–1 Hz images agree on roughly 190 km of along-strike migration. The same array gives no common low-frequency track. In our low-frequency CS map, much of the strongest radiation falls west of the epicenter. We did not reproduce the trenchward low-frequency radiation in Yao et al. The released North American records also limit the late maps. At 174 s they cover 57% of the high-frequency grid and 29% of the low-frequency grid. Europe provides only six common high-frequency times between 24 and 34 s. [Original Tohoku CS study](https://doi.org/10.1029/2011GL049223) · [Yin’s released aligned records](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
+North America resolves a similar regional-band span in all three images (175–199 km). At 0.1–0.2 Hz there is no source time at which all three methods resolve an isolated interior patch after 10 s. The published trenchward low-frequency radiation is not recovered on this station set. The authors’ short records also reduce grid coverage late in the rupture. [Original Tohoku CS study](https://doi.org/10.1029/2011GL049223) · [Yin’s released aligned records](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
 
-![Station locations and sample P seismograms for Tohoku](Tohoku_station_arrays_and_P.png)
+![Tohoku, accepted stations and aligned P arrivals](Tohoku_station_arrays_and_P.png)
 
-**Figure 1. Stations and first P.** The map distinguishes the two arrays. Each seismogram is normalized by peak amplitude and displayed with its correlation against the stack of the other stations. All three imaging methods use the same stations and P alignment within each array. [Figure PDF](Tohoku_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
+**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Gray shading marks first P. The same traces enter all three images. [Figure PDF](Tohoku_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
 
-## Migration on common source times
+## Migration measured on the same source times
 
-The span is the 10th to 90th percentile of projected, accepted positions in km. The speed is the signed slope in km/s. The three entries in each column are in the order CS / second-root BP / MUSIC. A dash marks an undetermined estimate.
+Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as CS / second-root BP / MUSIC. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
 
 | Array and band | N stations | Common times | Time after origin (s) | Span (km) | Speed (km/s) |
 |---|---:|---:|---|---|---|
-| Europe · 0.5–1.0 Hz | 160 | 6 | 24–34 | 13 / 23 / 11 | — / — / — |
-| Europe · 0.05–0.2 Hz | 160 | 27 | 18–100 | 60 / 175 / 76 | — / — / — |
-| North America · 0.5–1.0 Hz | 148 | 44 | 18–152 | 188 / 191 / 187 | — / — / — |
-| North America · 0.05–0.2 Hz | 148 | 0 | — | — / — / — | — / — / — |
+| Europe, 0.3–1 Hz | 160 | 57 | 13–114 | 87 / 98 / 80 | — / — / — |
+| Europe, 0.1–0.2 Hz | 160 | 66 | 10–106 | 113 / 144 / 108 | — / — / — |
+| North America, 0.3–1 Hz | 148 | 79 | 21–151 | 199 / 175 / 185 | — / — / — |
+| North America, 0.1–0.2 Hz | 144 | 0 | — | — / — / — | — / — / — |
 
-## Europe · 0.5–1.0 Hz
+## Europe, 0.3–1 Hz
 
-![Three rupture images and migration histories for Tohoku, Europe · 0.5–1.0 Hz](EU_az330/HF/Tohoku_EU_az330_HF_rupture.png)
+![Tohoku, Europe, 0.3–1 Hz, rupture extent and migration](EU_az330/HF/Tohoku_EU_az330_HF_rupture.png)
 
-**Figure 2. Tohoku, Europe, N stations = 160.** Contours enclose 20, 50 and 80% of each method’s peak time-integrated strength. Colored circles give the source times of isolated radiation. The lower panels show their projected positions and the relative strength through time. The movie opens and closes with the integrated image. Each intermediate panel gives its strength as a percentage of the event maximum. [Figure PDF](EU_az330/HF/Tohoku_EU_az330_HF_rupture.pdf) · [Movie](EU_az330/HF/Tohoku_EU_az330_HF_rupture.mp4)
+**Tohoku, Europe, N stations = 160.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](EU_az330/HF/Tohoku_EU_az330_HF_rupture.pdf) · [One-second movie](EU_az330/HF/Tohoku_EU_az330_HF_rupture.mp4) · [Aligned P seismograms](EU_az330/HF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](EU_az330/HF/stations.tsv) · [Rejected stations](EU_az330/HF/rejected_stations.tsv) · [Positions and strength](EU_az330/HF/track.tsv) · [Settings](EU_az330/HF/settings.tsv)
 
-[Stations and P shifts](EU_az330/HF/stations.tsv) · [Parameters](EU_az330/HF/settings.tsv) · [Source positions and quality flags](EU_az330/HF/track.tsv) · [Extent at three contours](EU_az330/HF/extent.tsv) · [Migration and velocity](EU_az330/HF/migration.tsv) · [Grid coverage](EU_az330/HF/coverage.tsv) · [Sparse coefficients](EU_az330/HF/sources.tsv) · [Inversion diagnostics](EU_az330/HF/solver.tsv) · [Withheld-station residuals](EU_az330/HF/withheld.tsv)
+[Extent](EU_az330/HF/extent.tsv) · [Velocity](EU_az330/HF/migration.tsv) · [Grid coverage](EU_az330/HF/coverage.tsv) · [CS coefficients](EU_az330/HF/sources.tsv) · [Withheld-station error](EU_az330/HF/withheld.tsv)
 
-## Europe · 0.05–0.2 Hz
+## Europe, 0.1–0.2 Hz
 
-![Three rupture images and migration histories for Tohoku, Europe · 0.05–0.2 Hz](EU_az330/LF/Tohoku_EU_az330_LF_rupture.png)
+![Tohoku, Europe, 0.1–0.2 Hz, rupture extent and migration](EU_az330/LF/Tohoku_EU_az330_LF_rupture.png)
 
-**Figure 3. Tohoku, Europe, N stations = 160.** Contours enclose 20, 50 and 80% of each method’s peak time-integrated strength. Colored circles give the source times of isolated radiation. The lower panels show their projected positions and the relative strength through time. The movie opens and closes with the integrated image. Each intermediate panel gives its strength as a percentage of the event maximum. [Figure PDF](EU_az330/LF/Tohoku_EU_az330_LF_rupture.pdf) · [Movie](EU_az330/LF/Tohoku_EU_az330_LF_rupture.mp4)
+**Tohoku, Europe, N stations = 160.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](EU_az330/LF/Tohoku_EU_az330_LF_rupture.pdf) · [One-second movie](EU_az330/LF/Tohoku_EU_az330_LF_rupture.mp4) · [Aligned P seismograms](EU_az330/LF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](EU_az330/LF/stations.tsv) · [Rejected stations](EU_az330/LF/rejected_stations.tsv) · [Positions and strength](EU_az330/LF/track.tsv) · [Settings](EU_az330/LF/settings.tsv)
 
-[Stations and P shifts](EU_az330/LF/stations.tsv) · [Parameters](EU_az330/LF/settings.tsv) · [Source positions and quality flags](EU_az330/LF/track.tsv) · [Extent at three contours](EU_az330/LF/extent.tsv) · [Migration and velocity](EU_az330/LF/migration.tsv) · [Grid coverage](EU_az330/LF/coverage.tsv) · [Sparse coefficients](EU_az330/LF/sources.tsv) · [Inversion diagnostics](EU_az330/LF/solver.tsv) · [Withheld-station residuals](EU_az330/LF/withheld.tsv)
+[Extent](EU_az330/LF/extent.tsv) · [Velocity](EU_az330/LF/migration.tsv) · [Grid coverage](EU_az330/LF/coverage.tsv) · [CS coefficients](EU_az330/LF/sources.tsv) · [Withheld-station error](EU_az330/LF/withheld.tsv)
 
-## North America · 0.5–1.0 Hz
+## North America, 0.3–1 Hz
 
-![Three rupture images and migration histories for Tohoku, North America · 0.5–1.0 Hz](NA_az040/HF/Tohoku_NA_az040_HF_rupture.png)
+![Tohoku, North America, 0.3–1 Hz, rupture extent and migration](NA_az040/HF/Tohoku_NA_az040_HF_rupture.png)
 
-**Figure 4. Tohoku, North America, N stations = 148.** Contours enclose 20, 50 and 80% of each method’s peak time-integrated strength. Colored circles give the source times of isolated radiation. The lower panels show their projected positions and the relative strength through time. The movie opens and closes with the integrated image. Each intermediate panel gives its strength as a percentage of the event maximum. [Figure PDF](NA_az040/HF/Tohoku_NA_az040_HF_rupture.pdf) · [Movie](NA_az040/HF/Tohoku_NA_az040_HF_rupture.mp4)
+**Tohoku, North America, N stations = 148.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](NA_az040/HF/Tohoku_NA_az040_HF_rupture.pdf) · [One-second movie](NA_az040/HF/Tohoku_NA_az040_HF_rupture.mp4) · [Aligned P seismograms](NA_az040/HF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az040/HF/stations.tsv) · [Rejected stations](NA_az040/HF/rejected_stations.tsv) · [Positions and strength](NA_az040/HF/track.tsv) · [Settings](NA_az040/HF/settings.tsv)
 
-[Stations and P shifts](NA_az040/HF/stations.tsv) · [Parameters](NA_az040/HF/settings.tsv) · [Source positions and quality flags](NA_az040/HF/track.tsv) · [Extent at three contours](NA_az040/HF/extent.tsv) · [Migration and velocity](NA_az040/HF/migration.tsv) · [Grid coverage](NA_az040/HF/coverage.tsv) · [Sparse coefficients](NA_az040/HF/sources.tsv) · [Inversion diagnostics](NA_az040/HF/solver.tsv) · [Withheld-station residuals](NA_az040/HF/withheld.tsv)
+[Extent](NA_az040/HF/extent.tsv) · [Velocity](NA_az040/HF/migration.tsv) · [Grid coverage](NA_az040/HF/coverage.tsv) · [CS coefficients](NA_az040/HF/sources.tsv) · [Withheld-station error](NA_az040/HF/withheld.tsv)
 
-## North America · 0.05–0.2 Hz
+## North America, 0.1–0.2 Hz
 
-![Three rupture images and migration histories for Tohoku, North America · 0.05–0.2 Hz](NA_az040/LF/Tohoku_NA_az040_LF_rupture.png)
+![Tohoku, North America, 0.1–0.2 Hz, rupture extent and migration](NA_az040/LF/Tohoku_NA_az040_LF_rupture.png)
 
-**Figure 5. Tohoku, North America, N stations = 148.** Contours enclose 20, 50 and 80% of each method’s peak time-integrated strength. Colored circles give the source times of isolated radiation. The lower panels show their projected positions and the relative strength through time. The movie opens and closes with the integrated image. Each intermediate panel gives its strength as a percentage of the event maximum. [Figure PDF](NA_az040/LF/Tohoku_NA_az040_LF_rupture.pdf) · [Movie](NA_az040/LF/Tohoku_NA_az040_LF_rupture.mp4)
+**Tohoku, North America, N stations = 144.** Maps show the time-integrated radiation at 20%, 50% and 80% of each method’s peak. Circles locate isolated bursts. The lower panels compare distance along the indicated direction and relative peak strength from ten seconds before origin. [Map and time histories](NA_az040/LF/Tohoku_NA_az040_LF_rupture.pdf) · [One-second movie](NA_az040/LF/Tohoku_NA_az040_LF_rupture.mp4) · [Aligned P seismograms](NA_az040/LF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az040/LF/stations.tsv) · [Rejected stations](NA_az040/LF/rejected_stations.tsv) · [Positions and strength](NA_az040/LF/track.tsv) · [Settings](NA_az040/LF/settings.tsv)
 
-[Stations and P shifts](NA_az040/LF/stations.tsv) · [Parameters](NA_az040/LF/settings.tsv) · [Source positions and quality flags](NA_az040/LF/track.tsv) · [Extent at three contours](NA_az040/LF/extent.tsv) · [Migration and velocity](NA_az040/LF/migration.tsv) · [Grid coverage](NA_az040/LF/coverage.tsv) · [Sparse coefficients](NA_az040/LF/sources.tsv) · [Inversion diagnostics](NA_az040/LF/solver.tsv) · [Withheld-station residuals](NA_az040/LF/withheld.tsv)
+[Extent](NA_az040/LF/extent.tsv) · [Velocity](NA_az040/LF/migration.tsv) · [Grid coverage](NA_az040/LF/coverage.tsv) · [CS coefficients](NA_az040/LF/sources.tsv) · [Withheld-station error](NA_az040/LF/withheld.tsv)
 
-[Six-event comparison](../../README.md) · [Print this page](../../../../pdfs/validation/compressive-sensing/events/Tohoku/README.pdf)
+## Frequency and damping tests
+
+**Published high-frequency band, North America, 0.5–1 Hz, N stations = 147.** [Map and time histories](NA_az040/published-HF/Tohoku_NA_az040_published-HF_rupture.pdf) · [One-second movie](NA_az040/published-HF/Tohoku_NA_az040_published-HF_rupture.mp4) · [Aligned P seismograms](NA_az040/published-HF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az040/published-HF/stations.tsv) · [Rejected stations](NA_az040/published-HF/rejected_stations.tsv) · [Positions and strength](NA_az040/published-HF/track.tsv) · [Settings](NA_az040/published-HF/settings.tsv)
+
+
+**Published low-frequency band, North America, 0.05–0.2 Hz, N stations = 148.** [Map and time histories](NA_az040/published-LF/Tohoku_NA_az040_published-LF_rupture.pdf) · [One-second movie](NA_az040/published-LF/Tohoku_NA_az040_published-LF_rupture.mp4) · [Aligned P seismograms](NA_az040/published-LF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az040/published-LF/stations.tsv) · [Rejected stations](NA_az040/published-LF/rejected_stations.tsv) · [Positions and strength](NA_az040/published-LF/track.tsv) · [Settings](NA_az040/published-LF/settings.tsv)
+
+
+[Why the MUSIC peak occurs early](../../../music-timing/README.md)
+
+[Six-earthquake comparison](../../README.md) · [Print this page](../../../../pdfs/validation/compressive-sensing/events/Tohoku/README.pdf)

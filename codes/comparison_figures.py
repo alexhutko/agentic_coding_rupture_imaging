@@ -102,7 +102,7 @@ def report(
             times[mask], pk[1][mask], c=times[mask], cmap="viridis", norm=norm_time, s=14, zorder=3
         )
         curve.set(
-            xlim=(0, max(1, times[-1])),
+            xlim=(times[0], max(1, times[-1])),
             ylim=(0, 1.05),
             xlabel="Time after origin (s)",
             ylabel="Relative peak height" if "MUSIC" in label else "Relative peak beam power",

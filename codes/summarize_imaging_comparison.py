@@ -19,23 +19,27 @@ CASES = {
     "Wenchuan": ("EU_az320", "AK_az020"),
     "Tohoku": ("NA_az040", "EU_az330"),
     "Wharton": ("EU_az325", "AU_az120"),
+    "Maule": ("NA_az345","ANT_az175"),
+    "Illapel": ("NA_az345","ANT_az170"),
 }
-REGIONS = {"NA": "North America", "EU": "Europe", "AK": "Alaska", "AU": "Australia"}
+REGIONS = {"NA": "North America", "EU": "Europe", "AK": "Alaska", "AU": "Australia","ANT":"Antarctica"}
 EVENTS = {
     "Gorkha": "Gorkha",
     "Wenchuan": "Wenchuan",
     "Tohoku": "Tohoku",
     "Wharton": "Wharton Basin",
+    "Maule":"Maule",
+    "Illapel":"Illapel",
 }
 # Hold every factor except the named change fixed. All seven contrasts share
 # the same interior source times within each array, including the QC trial.
 CONTRASTS = {
     "root_MUSIC": ("common", "second_root_BP", "common", "MUSIC"),
-    "root_density": ("common", "second_root_BP", "std_density", "second_root_BP"),
-    "root_high_CCC": ("common", "second_root_BP", "high_CCC", "second_root_BP"),
-    "MUSIC_density": ("common", "MUSIC", "std_density", "MUSIC"),
-    "MUSIC_peak": ("common", "MUSIC", "peak_equal", "MUSIC"),
-    "MUSIC_high_CCC": ("common", "MUSIC", "high_CCC", "MUSIC"),
+    "root_density": ("common", "second_root_BP", "peak_equal", "second_root_BP"),
+    "root_high_CCC": ("std_equal", "second_root_BP", "high_CCC", "second_root_BP"),
+    "MUSIC_density": ("common", "MUSIC", "peak_equal", "MUSIC"),
+    "MUSIC_peak": ("common", "MUSIC", "std_density", "MUSIC"),
+    "MUSIC_high_CCC": ("std_equal", "MUSIC", "high_CCC", "MUSIC"),
 }
 
 
@@ -81,12 +85,24 @@ def run(root):
                     if (r["first_trial"], r["first_method"], r["second_trial"], r["second_method"])
                     == (t0, m0, t1, m1)
                 }
+                if not grp and t0=="std_equal" and t1=="high_CCC":
+                    # The station cutoff trials share normalization and weights.
+                    # Archived peak coordinates suffice for distance. A map
+                    # correlation would require both full spatial fields.
+                    before={float(r["source_time_s"]):r for r in history if r["trial"]==t0 and r["method"]==m0}
+                    for r in history:
+                        t=float(r["source_time_s"])
+                        if r["trial"]!=t1 or r["method"]!=m1 or t not in before:continue
+                        b=before[t]
+                        grp[t]=dict(both_interior=not(int(b["edge"]) or int(r["edge"])),
+                                    first_relative_height=b["relative_height"],second_relative_height=r["relative_height"],
+                                    separation_km=dist(b,r),spatial_spearman=np.nan,top_decile_jaccard=np.nan)
                 if not grp:
                     raise ValueError(f"Missing {key} comparison for {event} {array}")
                 bright = {
                     t
                     for t, r in grp.items()
-                    if int(r["both_interior"])
+                    if t >= 0 and int(r["both_interior"])
                     and min(
                         float(r[k]) for k in ("first_relative_height", "second_relative_height")
                     )
@@ -207,7 +223,7 @@ def run(root):
         dots,
     )
     groups = [(e, a) for e, arr in CASES.items() for a in arr]
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.6, 5.6), gridspec_kw={"width_ratios": (1.15, 1)})
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.8, 7.1), gridspec_kw={"width_ratios": (1.15, 1)})
     fig.subplots_adjust(left=0.245, right=0.975, top=0.825, bottom=0.30, wspace=0.27)
     fig.suptitle("Rupture locations on common stations", fontsize=15, y=0.97)
     grid = {(e, a, k): (n, x, r, j) for e, a, k, n, x, r, j in stats}
@@ -240,7 +256,7 @@ def run(root):
         label="Top-decile overlap",
     )
     labels = [
-        f"{EVENTS[e]} · {REGIONS[a[:2]]}  ({grid[e, a, 'root_MUSIC'][0]})" for e, a in groups
+        f"{EVENTS[e]} · {REGIONS[a.split('_')[0]]}  ({grid[e, a, 'root_MUSIC'][0]})" for e, a in groups
     ]
     ax.set_yticks(yy, labels)
     bx.set_yticks(yy, [])
@@ -248,7 +264,7 @@ def run(root):
         a.set_ylim(len(yy) - 0.5, -0.5)
         a.grid(axis="x", c="#dfdfdf", linewidth=0.5)
         a.tick_params(labelsize=8)
-        for y in (1.5, 3.5, 5.5):
+        for y in np.arange(1.5,len(yy)-1,2):
             a.axhline(y, color=".84", lw=0.6)
     ax.set_xscale("symlog", linthresh=5)
     ax.set_xlim(-0.2, max(100, max(vals("root_MUSIC", 1)) * 1.2))
@@ -276,11 +292,11 @@ def run(root):
     fig.text(
         0.045,
         0.032,
-        "Tohoku, Gorkha, Wenchuan and Wharton Basin. Parentheses give the number of common source times.\nBoth maxima are interior and exceed 5% of their event maxima in every contrast. Maps have 2 km grid spacing.",
+        "Six earthquakes on independent arrays. Parentheses give the number of common source times.\nBoth maxima are interior and exceed 5% of their event maxima in every contrast. Maps have 2 km grid spacing.",
         fontsize=8,
     )
     for ext in ("pdf", "png"):
-        fig.savefig(root / ("Tohoku_Gorkha_Wenchuan_Wharton_peak_diagnostics." + ext), dpi=200)
+        fig.savefig(root / ("Six_earthquakes_peak_diagnostics." + ext), dpi=200)
     plt.close(fig)
 
 

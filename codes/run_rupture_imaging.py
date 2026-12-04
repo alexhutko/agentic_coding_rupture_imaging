@@ -176,6 +176,8 @@ def main(argv=None):
     parser.add_argument(
         "--work", type=Path, default=Path("work"), help="local observations and results"
     )
+    parser.add_argument("--calibrators", choices=("prior","after","both"), default="both",
+                        help="search before the mainshock, after it, or both (full preset)")
     parser.add_argument("--calibration-dir", type=Path,
                         help="event and array folders containing measured aftershock calibrations (default WORK/calibrations)")
     parser.add_argument(
@@ -204,8 +206,8 @@ def main(argv=None):
     )
     parser.add_argument("--station-weights", choices=("equal", "density"))
     parser.add_argument(
-        "--cs-band", choices=("HF", "LF"), type=str.upper,
-        help="CS reference passband (HF by default)",
+        "--cs-band", choices=("HF", "LF", "wide", "published-HF", "published-LF"),
+        help="Regional comparison band (HF), lower frequencies (LF), or published CS reference band",
     )
     parser.add_argument(
         "--cs-penalty", type=float,
@@ -290,6 +292,10 @@ def main(argv=None):
         parser.error("Choose --slowness-table for one array or --corrections auto for all arrays.")
     automatic = not fast and not args.sebp_table and args.corrections in (None, "auto")
     calibration_dir = (args.calibration_dir or args.work / "calibrations").resolve()
+    if args.calibrators != "both":
+        if not automatic:
+            parser.error("Use --calibrators with full automatic calibration")
+        calibration_dir /= args.calibrators
     corrected = args.corrections == "slowness" or (
         args.corrections is None and bool(args.sebp_table)
     )
@@ -382,6 +388,8 @@ def main(argv=None):
     )
     policy = args.trace_policy or ("bp" if args.method == "bp" or args.option_media else "music")
     shared = ["--trace-policy", policy]
+    if args.calibrators != "both":
+        shared.append("--measured-calibration-only")
     if args.station_weights:
         shared += ["--station-weights", args.station_weights]
     if corrected:
@@ -443,6 +451,7 @@ def main(argv=None):
     if automatic:
         calibrate = [sys.executable, str(HERE / "calibrate_aftershocks.py"), str(dest / name),
                      "--out", str(calibration_dir), "--data-cache", str(args.work.resolve() / "data/restart/fdsn")]
+        calibrate += ["--calibrators",args.calibrators]
         if args.offline:
             calibrate.append("--offline")
         subprocess.run(calibrate, env=env, check=True)
@@ -468,9 +477,9 @@ def main(argv=None):
             "--spacing-km",
             "4" if fast else "2",
             "--ref-step",
-            "2" if fast else "1",
+            "1",
             "--step",
-            "10" if fast else "5",
+            "1",
             *shared,
         ]
         if args.end:

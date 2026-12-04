@@ -22,7 +22,7 @@ An isolated maximum has one half-power lobe, clears the 5% power threshold, and 
 
 ## What changes on the same stations?
 
-Seventy-two stations passed in all three bands. We held their standard-band P corrections, 250 km neighbor weights, −5 to +29.96 s normalization window, 0.12 s beam interval, 5 s power window and 30 s smoothing window fixed. The grid is sampled every 2 km at the 29 km hypocentral depth. In each band the synthetic gives every station the same bandpassed 5 s triangular pulse, with the same station weights as the data. The values below summarize the connected half-power region at the simulated origin time. [Common stations, shifts and weights](Tohoku_Alaska_common_stations.tsv) · [Point-source widths and areas](Tohoku_Alaska_common_point_sources.tsv)
+Seventy-two stations passed in all three bands. We held their standard-band P corrections, 250 km neighbor weights, −5 to +29.96 s normalization window, 0.12 s stack sampling interval, 5 s power window and 30 s smoothing window fixed. The grid is sampled every 2 km at the 29 km hypocentral depth. In each band the synthetic gives every station the same bandpassed 5 s triangular pulse, with the same station weights as the data. The values below summarize the connected half-power region at the simulated origin time. [Common stations, shifts and weights](Tohoku_Alaska_common_stations.tsv) · [Point-source widths and areas](Tohoku_Alaska_common_point_sources.tsv)
 
 | Band | Major × minor half-power width | Half-power area |
 |---|---:|---:|

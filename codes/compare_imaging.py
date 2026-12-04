@@ -28,6 +28,8 @@ from p_wave_sections import catalog_records
 # West, east, south and north extents in km. These cover the published ruptures
 # and are identical for every array, station treatment and estimator of an event.
 REFERENCES = {
+    "Maule": ("2010_02_27_M8.8_Maule_official20100227063411530_30", (-265, 265, -330, 330), 170),
+    "Illapel": ("2015_09_16_M8.3_Illapel_us20003k7a", (-216, 216, -216, 216), 156),
     "Gorkha": ("2015_04_25_M7.8_Bharatpur_Nepal_us20002926", (-280, 280, -280, 280), 70),
     "Wenchuan": ("2008_05_12_M7.9_Wenchuan_usp000g650", (-110, 340, -110, 340), 120),
     "Tohoku": ("2011_03_11_M9.1_Tohoku_official20110311054624120_30", (-240, 240, -340, 300), 200),
@@ -258,6 +260,15 @@ def run(args):
     array = next((a for a in state["arrays"] if a["name"] == args.array), None)
     if not array:
         raise ValueError("Choose a published array from the event station map")
+    if getattr(args, "frequency_band", None):
+        low, high = args.frequency_band
+        if not 0 < low < high:
+            raise ValueError("The P passband requires two increasing, positive frequencies")
+        # Refilter the original records. A cached narrow-band trace cannot
+        # recover energy below its original high-pass corner.
+        args.input_cache = None
+        array = dict(array, fmin=low, fmax=high,
+                     dt_beam=bp_params.beam_interval(high, par.get("sample_rate", 50.)))
     band = (array["fmin"], array["fmax"])
     if args.window is None:
         args.window = 10.0 / band[1]  # ten shortest periods, also for the low-frequency GSN
@@ -271,7 +282,12 @@ def run(args):
         or not 0 <= args.min_ccc <= 1
     ):
         raise ValueError("Invalid time sampling, duration, window or station cutoff")
-    times = np.arange(0, end + 1e-6, args.step)
+    # Each movie frame represents one second of source time. Numerical-only
+    # experiments may request a different sampling interval.
+    if not args.no_media and not args.no_movie:
+        args.step = 1.
+        args.ref_step = min(args.ref_step, 1.)
+    times = np.arange(getattr(args, "start", -10.), end + 1e-6, args.step)
     glat, glon, lat, lon = geometry = bp_stack.make_grid(
         ev["lat"],
         ev["lon"],
@@ -282,6 +298,28 @@ def run(args):
     tr, t0, dt, ids, slat, slon, shift, cc, pol = observations(
         project, directory, array, state, args.input_cache, event, cache_dir
     )
+    from bp_align import correlation_with_p_stack
+
+    original_cc = cc.copy()
+    regional = array["kind"] != "global"
+    threshold = 0.55 if regional else 0.45
+    keep_p = np.isfinite(original_cc) & (original_cc >= 0)
+    if getattr(args, "frequency_band", None):
+        from compare_first_p import select_first_p
+
+        shift, cc, _, keep_p, _ = select_first_p(
+            tr, t0, dt, shift, band, array["first_P_s"], threshold, keep_p
+        )
+    while not getattr(args, "frequency_band", None) and keep_p.sum() >= 3:
+        cc = correlation_with_p_stack(
+            tr, t0, dt, shift, np.ones(len(ids)), keep_p, array["first_P_s"], not regional
+        )
+        revised = keep_p & np.isfinite(cc) & (cc >= threshold)
+        if np.array_equal(keep_p, revised):
+            break
+        keep_p = revised
+    if keep_p.sum() < 4:
+        raise ValueError("Fewer than four stations pass the signed first-P correlation in the imaging band")
     table = bp_stack.tt_table(
         ev["depth"],
         par.get("ttmodel", "iasp91"),
@@ -294,19 +332,20 @@ def run(args):
     calibration_note = "Explicit station calibration" if opt["sebp_table"] else "Ordinary 1-D P times"
     if opt["auto_sebp_dir"]:
         opt["sebp_table"], calibration_note = sebp.tested_table(
-            directory, args.array, ids, band, opt["auto_sebp_dir"], par.get("ttmodel", "iasp91")
+            directory, args.array, ids, band, opt["auto_sebp_dir"], par.get("ttmodel", "iasp91"),
+            allow_transfer=not opt["measured_calibration_only"]
         )
     out = args.out
     out.mkdir(parents=True, exist_ok=True)
     prefix = f"{args.event}_{args.array}"
-    prekeep = np.ones(len(ids), bool)
+    prekeep = keep_p.copy()
     if args.station_list:
         with args.station_list.open() as f:
             station_rows = list(csv.DictReader(f, delimiter="\t"))
         requested = {r["station"] for r in station_rows}
         if not requested.issubset(ids):
             raise ValueError("Station list contains unaccepted or unknown channels")
-        prekeep = np.isin(ids, list(requested))
+        prekeep &= np.isin(ids, list(requested))
     if args.min_ccc > 0:
         prekeep &= cc >= args.min_ccc
     standard = (
@@ -407,7 +446,7 @@ def run(args):
                 delay,
                 sh,
                 weight,
-                0,
+                times[0],
                 times[-1],
                 array["dt_beam"],
                 args.step,
@@ -625,6 +664,9 @@ def run(args):
             ("absolute_beam_dt_s", "unused" if args.spectral_only else array["dt_beam"]),
             ("window_s", args.window),
             ("source_step_s", args.step),
+            ("source_start_s", times[0]),
+            ("accepted_stations", int(prekeep.sum())),
+            ("minimum_first_P_CCC", threshold),
             ("reference_window_step_s", args.ref_step),
             ("source_end_s", times[-1]),
             ("requested_source_end_s", end),
@@ -650,6 +692,8 @@ if __name__ == "__main__":
     p.add_argument("--event-dir", type=Path, help="Directory containing a new earthquake's alignment.json")
     p.add_argument("--data-dir", type=Path, help="Directory containing this earthquake's waveforms and responses")
     p.add_argument("--spacing-km", type=float, default=2., help="Horizontal sampling of the source grid in km")
+    p.add_argument("--frequency-band", type=float, nargs=2, metavar=("LOW_HZ", "HIGH_HZ"),
+                   help="Refilter original records and refine the first-P shifts in this passband")
     p.add_argument("--spectral-only", action="store_true", help="Compute MUSIC only")
     p.add_argument("--no-movie", action="store_true", help="Write the figures and omit the movie")
     p.add_argument("--input-cache", type=Path, help=argparse.SUPPRESS)
@@ -670,7 +714,7 @@ if __name__ == "__main__":
         help="Compare all four weighting/normalization combinations, CCC >= 0.85 and supplied calibration",
     )
     p.add_argument(
-        "--step", type=float, default=5.0, help="Spacing of reported source times in seconds"
+        "--step", type=float, default=1.0, help="Spacing of reported source times in seconds"
     )
     p.add_argument(
         "--ref-step",
@@ -688,6 +732,7 @@ if __name__ == "__main__":
         metavar=("WEST", "EAST", "SOUTH", "NORTH"),
         help="Signed extents from hypocenter in km",
     )
+    p.add_argument("--start", type=float, default=-10., help="First source time relative to origin (s)")
     p.add_argument("--end", type=float, help="Last source time in seconds")
     p.add_argument("--no-media", action="store_true", help="Write numerical results only")
     p.add_argument("--option-media", action="store_true",

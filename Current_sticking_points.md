@@ -1,5 +1,8 @@
 # Current sticking points
 
+**Current work, 4 December 2026.** No investigator decision is pending. Six earthquakes have revised images on common MCCC-shifted stations in both arrays. Earlier paired catalog movies are being replaced with one-second source maps. Multi-CMT follows only after these revisions and the requested cost check. Two scientific limits remain visible in the results: the Tohoku regional low-frequency runs give no common North American track, and the Wharton arrays cannot locate every fault jump. [Six-event results](validation/compressive-sensing/README.md) · [MUSIC clock test](validation/music-timing/README.md) · [Live project status](STATUS.md)
+
+
 **Gorkha, European array.** Aftershock slowness corrections reduced the median location error from **21.8 to 11.8 km**. Three of four withheld aftershocks improved. The strongest second-root mainshock BP peak shifted **15.6 km at 30 s**. Its true location is unknown. [Aftershock results](validation/sebp/README.md#withholding-published-locations) · [Mainshock measurements](validation/sebp/mainshock_calibration_transfer.tsv)
 
 **Calibration decision.** The fast catalog uses ordinary P travel times for every array. In the full catalog, use aftershock calibration for BP and MUSIC where withheld earthquakes support it. Published European-array picks are available for Gorkha and Noto. For other arrays, try nearby earthquakes recorded on the mainshock stations. Keep the ordinary full-resolution result if the calibration cannot be checked. No investigator decision is pending. [Calibration and withheld locations](validation/sebp/README.md)

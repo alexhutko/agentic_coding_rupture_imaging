@@ -171,7 +171,7 @@ def products(
         a.tick_params(labelsize=8)
     footer(
         fig,
-        f"{event}. Red triangles show accepted stations. Seismograms ({band[0]:g}–{band[1]:g} Hz) are scaled to peak amplitude in −5 to 30 s. CCC is the signed 0.02–1 Hz first-P correlation with the other stations.",
+        f"{event}. Red triangles show accepted stations. Seismograms ({band[0]:g}–{band[1]:g} Hz) are scaled to peak amplitude in −5 to 30 s. CCC is the first-P correlation with the stack of the other stations in the displayed band.",
     )
     save(fig, out, prefix + "_stations_and_P")
     from comparison_figures import report, SHORT

@@ -23,13 +23,14 @@ import bp_plots
 import bp_stack
 import imaging_options
 import sebp
-from music import spectral_windows, source_maps
+from music import source_maps
+from compare_imaging import spectral_fields
+from compare_first_p import select_first_p
 from p_wave_sections import (
     catalog_records,
     correlation_comb,
     normalize_rows,
     shifted_records,
-    stack_cc,
 )
 from run_MUSIC import write_table
 
@@ -39,14 +40,14 @@ CASES = {
         ("EU_az315", "AK_az035"),
         (-180, 180, -140, 140),
         70,
-        2,
+        1,
     ),
     "Tohoku": (
         "2011_03_11_M9.1_Tohoku_official20110311054624120_30",
         ("NA_az040", "EU_az330"),
         (-320, 320, -350, 350),
         160,
-        5,
+        1,
     ),
 }
 
@@ -69,7 +70,7 @@ def raw_observations(event, array, ev, par):
                 )
             }
     else:
-        d = catalog_records(event, array, ev, par)
+        d = catalog_records(event, array, ev, par, full_record=True)
     dt = float(d["tr_dt"])
     broad = signal.resample_poly(d["tr_bb"], 1, round(1 / dt / 10), axis=-1)
     traces = bp_stack.bandpass(broad, 0.1, 0.5, 1.0)
@@ -87,7 +88,6 @@ def summarize_maps(
     out, ev, region, prefix, glat, glon, lat, lon, delays, centers, music, beam, weights=None
 ):
     """Tabulate peak coordinates and correct each window for mean differential P time."""
-    fractions = None if weights is None else bp_stack.weight_fractions(weights)
     spectra = (music, beam)
     rows = []
     y0, x0 = ev["lat"], ev["lon"]
@@ -101,8 +101,8 @@ def summarize_maps(
             rows.append(
                 [
                     method,
+                    centers[j] + np.mean(delays[i]),
                     centers[j],
-                    centers[j] - np.average(delays[i], weights=fractions),
                     glat[i],
                     glon[i],
                     float(east[0]),
@@ -201,15 +201,14 @@ def movie(out, prefix, ev, region, n, lat, lon, az, centers, maps, rows):
                 mark.set_data([v[4]], [v[3]])
                 mark.set_marker("o" if v[8] >= 0.2 else ".")
                 ax.set_title(
-                    f"Aligned P window center {centers[j]:g} s   ·   Source center {v[2]:.1f} s",
+                    f"Time after origin  {centers[j]:g} s",
                     fontsize=9,
                 )
             fig.canvas.draw()
             frame = np.ascontiguousarray(
                 np.asarray(fig.canvas.buffer_rgba())[:, :, :3]
             ).tobytes()
-            for _ in range(3 if j is None else 1):
-                encoder.stdin.write(frame)
+            encoder.stdin.write(frame)
         encoder.stdin.close()
         code = encoder.wait()
         if code:
@@ -232,6 +231,8 @@ def run(name, code, root, out, options=None):
     station, slat, slon, shift, t0, tr = raw_observations(event, a, ev, state["par"])
     rate = 10.0
     dt = 1 / rate
+    shift, cc, _, keep, _ = select_first_p(tr, t0, dt, shift, (0.5, 1.0))
+    station, slat, slon, shift, tr, cc = (v[keep] for v in (station,slat,slon,shift,tr,cc))
     secs = np.arange(-10, last + 6 + dt / 2, dt)
     if min(secs) + min(shift) < t0 or max(secs) + max(shift) > t0 + dt * (
         tr.shape[1] - 1
@@ -260,7 +261,6 @@ def run(name, code, root, out, options=None):
         options["weight_radius_km"],
         options.get("weight_file"),
     )
-    cc = stack_cc(tr, t0, dt, shift, 0)
     dist, sta_az = bp_stack.dist_az(ev["lat"], ev["lon"], slat, slon)
     write_table(
         out / (prefix + "_stations.tsv"),
@@ -285,13 +285,15 @@ def run(name, code, root, out, options=None):
         0
     ]
     sebp.apply_table(delays, glat, glon, ev, code, station, options.get("sebp_table"))
-    centers = np.arange(0, last + 0.1, step)
-    specs = []
-    for center in centers:
-        i = round((center - 5 - secs[0]) * rate)
-        freq, x = spectral_windows(aligned[:, i : i + 100], rate, (0.5, 1.0))
-        specs.append(x)
-    music, beam = source_maps(specs, freq, delays, station_weights=weights)
+    centers = np.arange(-10, last + .1, step)
+    # Make every intermediate frame a map at the same source time at every
+    # grid point. The fixed first-P windows precede conversion to this clock.
+    mean_delay = np.mean(delays, axis=1)
+    valid = np.isfinite(mean_delay)
+    (beam, music), freq = spectral_fields(
+        tr / divisor[:, None], t0, dt, shift, weights, delays, centers,
+        (0.5, 1.), 10., 1., mean_delay, valid
+    )
     rows = summarize_maps(
         out, ev, region, prefix, glat, glon, lat, lon, delays, centers, music, beam, weights
     )

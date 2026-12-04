@@ -1,53 +1,40 @@
-# M7.9 Wenchuan, China
+# 2008 M7.9 Wenchuan, China
 
-Both arrays follow northeastward radiation. On their full matched method tracks, Europe gives 2.77 km/s for BP and 3.07 km/s for MUSIC. Alaska gives 2.91 and 2.82 km/s. Those longer Alaskan tracks include late times absent from the European pair. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335) · [Recording networks and dataset DOIs](../../../catalog_results/2008/2008_05_12_M7.9_Wenchuan_usp000g650/networks.tsv)
+Both arrays resolve northeastward propagation. On the 48 times observed by both arrays, Europe gives 2.71 km/s for BP and 2.66 km/s for MUSIC. Alaska gives a consistent direction but insufficient migration relative to the point-source width on those same times. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335)
 
-![Relative P-wave radiation paths for Wenchuan](Wenchuan_relative_radiation_paths.png)
+![Relative radiation paths for Wenchuan](Wenchuan_relative_radiation_paths.png)
 
-**Figure 1.** M7.9 Wenchuan, China. Paths follow the centroids of the connected half-height patches of signed second-root BP (N = 2) and MUSIC on the same 0.25–1 Hz P records. The cross marks the common early reference time. Shading outlines the radiating patch at the time printed in each panel. Below, position is projected N45°E and measured in kilometres from the early centroid. Lines join consecutive accepted windows. [Vector figure](Wenchuan_relative_radiation_paths.pdf) · [Coordinates](../relative_coordinates.tsv)
+**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Wenchuan_relative_radiation_paths.pdf)
 
-![Stations for both arrays at Wenchuan](Wenchuan_station_arrays.png)
+![Two station arrays recording Wenchuan](Wenchuan_station_arrays.png)
 
-**Figure 2.** M7.9 Wenchuan, China. Colors distinguish the two station arrays. Both methods use every station shown for that array. The star is the epicenter. Circles give epicentral distance. [Vector map](Wenchuan_station_arrays.pdf)
+**Station coverage.** Colors distinguish the two arrays. Rings are epicentral distances of 30°, 60° and 90°. [Station map](Wenchuan_station_arrays.pdf)
 
-## Alaska · 102 stations
+| Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
+|---|---:|---|---|
+| Alaska | 55 | 188 / 183 | 2.81 / 2.50 |
+| Europe | 62 | 135 / 147 | 2.72 / 2.82 |
 
-On 15 common source times, the projected radiation spans are 271 and 261 km (BP and MUSIC). The signed second-root point-source width on the same axis is 115 km. Spans measure the 5th–95th percentile range of lobe centroids.
+The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 
-![Accepted stations and first P arrivals for Wenchuan, Alaska](AK_az020/Wenchuan_AK_az020_stations_and_P.png)
+## Alaska · 0.2–0.6 Hz
 
-**Figure 3.** Wenchuan, Alaska. Triangles show accepted broadband stations. The 0.25–1 Hz seismograms are MCCC-shifted and normalized by peak amplitude in the plotted window. The station sample spans the accepted first-P correlations, printed at right. [Vector figure](AK_az020/Wenchuan_AK_az020_stations_and_P.pdf)
+![MCCC-shifted accepted stations and P seismograms for Wenchuan, Alaska](AK_az020/Wenchuan_AK_az020_stations_and_P.png)
 
-![Signed second-root BP and MUSIC source maps for Wenchuan, Alaska](AK_az020/Wenchuan_AK_az020_source_maps.png)
+**N stations = 101.** Both methods use these shifts, polarities, trace divisors and station weights. The seismograms span the accepted first-P correlations in the imaging band. [Stations and CCC](AK_az020/Wenchuan_AK_az020_stations.tsv) · [Settings](AK_az020/Wenchuan_AK_az020_settings.tsv)
 
-**Figure 4.** Wenchuan, Alaska. Both source maps use the time at which second-root BP has its strongest pulse. Upper panels scale height to each map’s peak. Lower panels show the spatial percentile at every grid point. Stars mark the epicenter, circles the maxima and arrows the array direction. [Vector figure](AK_az020/Wenchuan_AK_az020_source_maps.pdf)
+![Wenchuan, Alaska, comparisons on the same source grid](AK_az020/Wenchuan_AK_az020_source_maps.png)
 
-![Effect of peak thresholds on the two methods for Wenchuan, Alaska](AK_az020/Wenchuan_AK_az020_peak_thresholds.png)
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](AK_az020/Wenchuan_AK_az020_comparison.mp4) · [Image PDF](AK_az020/Wenchuan_AK_az020_source_maps.pdf) · [Point-source response](AK_az020/Wenchuan_AK_az020_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](AK_az020/Wenchuan_AK_az020_peak_thresholds.png) · [Lobe positions and areas](AK_az020/Wenchuan_AK_az020_lobes.tsv)
 
-**Figure 5.** Wenchuan, Alaska. Dots show maxima above 5% of the event peak, with rings above 20%. The lower row also requires a compact half-height lobe. Color gives seconds after origin. [Vector figure](AK_az020/Wenchuan_AK_az020_peak_thresholds.pdf)
+## Europe · 0.25–1 Hz
 
-**Movie.** Wenchuan, Alaska, 0.25–1 Hz. BP and MUSIC are each scaled to their own event peak. An open circle marks an isolated peak above 5%, and a small dot locates other maxima. The first and last frames integrate the radiation over time. [Play or download MP4](AK_az020/Wenchuan_AK_az020_comparison.mp4)
+![MCCC-shifted accepted stations and P seismograms for Wenchuan, Europe](EU_az320/Wenchuan_EU_az320_stations_and_P.png)
 
-[Station weights and shifts](AK_az020/Wenchuan_AK_az020_stations.tsv) · [Image settings](AK_az020/Wenchuan_AK_az020_settings.tsv) · [Peak locations](AK_az020/Wenchuan_AK_az020_peaks.tsv) · [Lobe measurements](AK_az020/Wenchuan_AK_az020_lobes.tsv) · [Threshold counts](AK_az020/Wenchuan_AK_az020_thresholds.tsv)
+**N stations = 634.** Both methods use these shifts, polarities, trace divisors and station weights. The seismograms span the accepted first-P correlations in the imaging band. [Stations and CCC](EU_az320/Wenchuan_EU_az320_stations.tsv) · [Settings](EU_az320/Wenchuan_EU_az320_settings.tsv)
 
-## Europe · 634 stations
+![Wenchuan, Europe, comparisons on the same source grid](EU_az320/Wenchuan_EU_az320_source_maps.png)
 
-On 15 common source times, the projected radiation spans are 181 and 182 km (BP and MUSIC). The signed second-root point-source width on the same axis is 62 km. Spans measure the 5th–95th percentile range of lobe centroids.
+**Source maps.** Both methods are shown at the same BP pulse on the same 2 km grid. Compare the positions and widths of the dominant patches before interpreting a difference in relative height. [One-second movie](EU_az320/Wenchuan_EU_az320_comparison.mp4) · [Image PDF](EU_az320/Wenchuan_EU_az320_source_maps.pdf) · [Point-source response](EU_az320/Wenchuan_EU_az320_BP_fig4_resolution.pdf) · [Effect of time-dot thresholds](EU_az320/Wenchuan_EU_az320_peak_thresholds.png) · [Lobe positions and areas](EU_az320/Wenchuan_EU_az320_lobes.tsv)
 
-![Accepted stations and first P arrivals for Wenchuan, Europe](EU_az320/Wenchuan_EU_az320_stations_and_P.png)
-
-**Figure 6.** Wenchuan, Europe. Triangles show accepted broadband stations. The 0.25–1 Hz seismograms are MCCC-shifted and normalized by peak amplitude in the plotted window. The station sample spans the accepted first-P correlations, printed at right. [Vector figure](EU_az320/Wenchuan_EU_az320_stations_and_P.pdf)
-
-![Signed second-root BP and MUSIC source maps for Wenchuan, Europe](EU_az320/Wenchuan_EU_az320_source_maps.png)
-
-**Figure 7.** Wenchuan, Europe. Both source maps use the time at which second-root BP has its strongest pulse. Upper panels scale height to each map’s peak. Lower panels show the spatial percentile at every grid point. Stars mark the epicenter, circles the maxima and arrows the array direction. [Vector figure](EU_az320/Wenchuan_EU_az320_source_maps.pdf)
-
-![Effect of peak thresholds on the two methods for Wenchuan, Europe](EU_az320/Wenchuan_EU_az320_peak_thresholds.png)
-
-**Figure 8.** Wenchuan, Europe. Dots show maxima above 5% of the event peak, with rings above 20%. The lower row also requires a compact half-height lobe. Color gives seconds after origin. [Vector figure](EU_az320/Wenchuan_EU_az320_peak_thresholds.pdf)
-
-**Movie.** Wenchuan, Europe, 0.25–1 Hz. BP and MUSIC are each scaled to their own event peak. An open circle marks an isolated peak above 5%, and a small dot locates other maxima. The first and last frames integrate the radiation over time. [Play or download MP4](EU_az320/Wenchuan_EU_az320_comparison.mp4)
-
-[Station weights and shifts](EU_az320/Wenchuan_EU_az320_stations.tsv) · [Image settings](EU_az320/Wenchuan_EU_az320_settings.tsv) · [Peak locations](EU_az320/Wenchuan_EU_az320_peaks.tsv) · [Lobe measurements](EU_az320/Wenchuan_EU_az320_lobes.tsv) · [Threshold counts](EU_az320/Wenchuan_EU_az320_thresholds.tsv)
-
-[Conventional catalog event](../../../catalog_results/2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) · [All four earthquakes](../README.md) · [Print event comparison](../../../pdfs/paper/comparisons/Wenchuan/README.pdf)
+[Three methods on two arrays](../../../validation/compressive-sensing/events/Wenchuan/README.md) · [All six earthquakes](../README.md) · [Print](../../../pdfs/paper/comparisons/Wenchuan/README.pdf)

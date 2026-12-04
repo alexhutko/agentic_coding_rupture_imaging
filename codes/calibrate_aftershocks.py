@@ -54,48 +54,47 @@ def distributed(lat, lon, count, start=0):
     return chosen
 
 
-def candidates(ev, root, cache):
-    """Select up to eight spatially distributed, reviewed M5.0–6.2 aftershocks."""
+def candidates(ev, root, cache, period="both"):
+    """Choose at most eight well-distributed, similar-depth earthquakes from ComCat.
+
+    Before-only uses records available at the mainshock origin. Keep a separate
+    search on either side so that a productive aftershock sequence cannot bury
+    all earlier events under a limit on the number of catalog rows.
+    """
     path = root / "candidate_origins.tsv"
-    t = UTCDateTime(ev["time"])
+    t = UTCDateTime(ev["time"]).datetime
     radius = float(np.clip(100 * 10 ** (0.5 * (ev["mag"] - 7.3)), 90, 550))
-    span = max(20, 0.15 * ev["depth"])
-    query = dict(
-        format="csv",
-        eventtype="earthquake",
-        latitude=ev["lat"],
-        longitude=ev["lon"],
-        maxradiuskm=round(radius),
-        minmagnitude=5.0,
-        maxmagnitude=6.2,
-        mindepth=max(-5, ev["depth"] - span),
-        maxdepth=ev["depth"] + span,
-        starttime=(t.datetime + timedelta(hours=2)).isoformat(),
-        endtime=(t.datetime + timedelta(days=90)).isoformat(),
-        orderby="magnitude",
-    )
+    span = max(20, .15 * ev["depth"])
+    query = dict(format="csv", eventtype="earthquake", latitude=ev["lat"],
+                 longitude=ev["lon"], maxradiuskm=round(radius), minmagnitude=5.,
+                 maxmagnitude=6.2, mindepth=max(0, ev["depth"]-span),
+                 maxdepth=ev["depth"]+span, orderby="magnitude", limit=32)
+    limits = {"prior": (t-timedelta(days=5*365),t-timedelta(seconds=1)),
+              "after": (t+timedelta(hours=2),t+timedelta(days=90))}
+    intervals = list(limits) if period == "both" else [period]
     selection = root / "origin_query.tsv"
-    query_rows = [dict(parameter=k, value=str(v)) for k, v in sorted(query.items())]
-    if path.is_file() and selection.is_file() and read_rows(selection) == query_rows:
+    parameters = {**query, "period":period, "origin":t.isoformat(),
+                  "lookback_days":5*365, "after_days":90, "maximum_events":8}
+    query_rows = [dict(parameter=k,value=str(v)) for k,v in sorted(parameters.items())]
+    if path.is_file() and selection.is_file() and read_rows(selection)==query_rows:
         return read_rows(path)
-    body = cache.fetch(COMCAT, params=query, kind="event", optional=True)
-    rows = [
-        r
-        for r in csv.DictReader(StringIO(body.decode()))
-        if r.get("status") == "reviewed" and r.get("id") and r.get("depth") and float(r["depth"]) >= 0
-    ]
-    if rows:
-        rows = rows[
-            :32
-        ]  # favor well-recorded aftershocks before spreading the sample over the rupture
-        lat, lon = np.array([[float(r["latitude"]), float(r["longitude"])] for r in rows]).T
-        rows = [rows[i] for i in distributed(lat, lon, 8)]
-    table(
-        path,
-        ("id", "time", "latitude", "longitude", "depth", "mag", "horizontalError", "status"),
-        rows,
-    )
-    table(selection, ("parameter", "value"), query_rows)
+    unique = {}
+    for side in intervals:
+        first,last=limits[side]
+        params={**query, "starttime":first.isoformat(), "endtime":last.isoformat()}
+        body=cache.fetch(COMCAT,params=params,kind="event",optional=True)
+        for row in csv.DictReader(StringIO(body.decode())):
+            if row.get("id") and row.get("status")=="reviewed" and row.get("depth") and float(row["depth"])>=0:
+                if not first <= UTCDateTime(row["time"]).datetime <= last:
+                    continue
+                row["period"]=side
+                unique[row["id"]]=row
+    rows=sorted(unique.values(),key=lambda r:(-float(r["mag"]),r["id"]))
+    if len(rows)>8:
+        lat,lon=np.array([[float(r["latitude"]),float(r["longitude"])] for r in rows]).T
+        rows=[rows[i] for i in distributed(lat,lon,8)]
+    table(path,("id","time","latitude","longitude","depth","mag","horizontalError","status","period"),rows)
+    table(selection,("parameter","value"),query_rows)
     return rows
 
 
@@ -327,7 +326,7 @@ def validate(event, array, roster, band, records, directory, model_cache):
     return reason
 
 
-def run(sources, output, data_cache, offline=False, remeasure=False):
+def run(sources, output, data_cache, offline=False, remeasure=False, period="both"):
     states = []
     for directory in sources:
         path = directory / "alignment.json"
@@ -364,7 +363,12 @@ def run(sources, output, data_cache, offline=False, remeasure=False):
                     )
                 ids = [r["station"] for r in roster]
                 band = (a["fmin"], a["fmax"])
-                existing, note = sebp.tested_table(event, array, ids, band, output)
+                existing, note = sebp.tested_table(event, array, ids, band, output, allow_transfer=period=="both")
+                if existing and period != "both":
+                    selected_period = dest / "calibration_period.txt"
+                    if not selected_period.is_file() or selected_period.read_text().strip() != period:
+                        existing = None
+                        (dest / "sebp.tsv").unlink(missing_ok=True)
                 if existing and not (remeasure and Path(existing).name == "sebp.tsv"):
                     receipts.append((array, note))
                     continue
@@ -380,7 +384,7 @@ def run(sources, output, data_cache, offline=False, remeasure=False):
         if arrays:
             cache = Cache(data_cache, offline=offline, event=event + "-aftershock-origins")
             try:
-                origins = candidates(main, root, cache)
+                origins = candidates(main, root, cache, period)
             except (FileNotFoundError, RequestException) as exc:
                 reason = "Aftershock origin catalog unavailable (" + type(exc).__name__ + ")"
                 origins = []
@@ -429,6 +433,8 @@ def run(sources, output, data_cache, offline=False, remeasure=False):
                 if len(origins) >= 4:
                     try:
                         note = validate(event, name, roster, band, records[name], dest, models)
+                        if (dest / "sebp.tsv").is_file():
+                            atomic(dest / "calibration_period.txt", (period + "\n").encode())
                     except ValueError as exc:
                         if not any(
                             s in str(exc) for s in ("do not constrain", "do not resolve", "outside")
@@ -461,6 +467,7 @@ if __name__ == "__main__":
         action="store_true",
         help="repeat the first-P measurements on cached aftershocks",
     )
+    parser.add_argument("--calibrators", choices=("prior","after","both"), default="both")
     args = parser.parse_args()
-    for name, result in run(args.source, args.out, args.data_cache, args.offline, args.remeasure):
+    for name, result in run(args.source, args.out, args.data_cache, args.offline, args.remeasure, args.calibrators):
         print(name, result)

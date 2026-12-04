@@ -179,7 +179,7 @@ def prepare(project, name, array, cache):
         else:
             # The installed package carries the published subset and exact shifts.
             frozen = files("rupture_imaging_csbp").joinpath(
-                "events", name, array, "HF", "stations.tsv"
+                "events", name, array, "candidate_stations.tsv"
             )
             with frozen.open() as f:
                 review = {

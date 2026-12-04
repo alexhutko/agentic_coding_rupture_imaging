@@ -2,7 +2,7 @@
 
 The catalog retains selected maps, station seismograms and peak histories. [Output and retention](compact-output.md)
 
-The earlier catalog timing audit follows Maule from federated waveform acquisition to the six finished MP4s and compares the elapsed times of thirteen earthquakes. [Maule and catalog efficiency](catalog-efficiency.md)
+The earlier catalog timing audit follows Maule from downloading seismograms from FDSN centers to the six finished MP4s and compares the elapsed times of thirteen earthquakes. [Maule and catalog efficiency](catalog-efficiency.md)
 
 ## Complete Palu processing
 
@@ -22,7 +22,7 @@ The source-time spacing and smoothing windows were identical across runs. Reproc
 
 For the 168-station Asian array, the 9.7 s at 50 Hz and 19.0 s at 100 Hz measure elapsed computer time to calculate the linear and signed second-root beams from the earthquake seismograms, square them, and smooth their power across the source grid. Both runs formed beams every 0.08 s and reported power every second. These times exclude waveform preparation, MCCC, differential travel-time calculation, the synthetic array response and plotting. In the same two event runs, preprocessing took 44.0 and 47.8 s, MCCC took 4.8 and 12.8 s, and the original station-by-station point-source scan took 9.5 and 21.0 s. The six arrays ran concurrently under the same four-CPU event budget. The 44-station Australian array took about 11 s for both scans combined at either rate. [Stage times for each array](Palu-sampling-stage-times.tsv)
 
-A separate one-CPU replay used the same 168 stations, MCCC delays, station weights, 7,833 source locations and 2,441 beam times. We used real seismograms preprocessed at each rate, warmed the compiled code, and reversed the order of the two runs between pairs. In four repeats per rate, the median station summation time increased from 1.54 s at 50 Hz to 2.14 s at 100 Hz. Median power averaging took 0.77 and 0.78 s. Median elapsed scan times were 2.35 and 2.98 s. At each source and time the program read one sample per station at either rate. The arrays holding seismogram amplitudes and their signed roots occupied 12.82 and 25.65 MiB. The larger working set is a plausible cause of the extra time in station summation. Hardware cache misses were not measured. [Alternating timing repeats](Palu-fixed-cadence.tsv) · [Replay program](../../codes/benchmark_sample_rate.py)
+A separate one-CPU replay used the same 168 stations, MCCC delays, station weights, 7,833 source locations and 2,441 time slices. We used real seismograms preprocessed at each rate, warmed the compiled code, and reversed the order of the two runs between pairs. In four repeats per rate, the median station summation time increased from 1.54 s at 50 Hz to 2.14 s at 100 Hz. Median power averaging took 0.77 and 0.78 s. Median elapsed scan times were 2.35 and 2.98 s. At each source and time the program read one sample per station at either rate. The arrays holding seismogram amplitudes and their signed roots occupied 12.82 and 25.65 MiB. The larger working set is a plausible cause of the extra time in station summation. Hardware cache misses were not measured. [Alternating timing repeats](Palu-fixed-cadence.tsv) · [Replay program](../../codes/benchmark_sample_rate.py)
 
 ## Where the original event runtime went
 
@@ -62,7 +62,7 @@ When acquisition is part of the wall-clock interval, add its elapsed time to bot
 
 ## Kaikōura beam calculation on one and four CPUs
 
-The same 48 observed station seismograms were stacked at 10,201 locations, 2 km apart, for 46 one-second output times. Trial positions were distributed among the available CPU threads. The median of three warmed runs was 2.107 s with one CPU and 1.097 s with four, a speedup of 1.92. Both complete power fields matched bit for bit in all six runs. These measurements exclude waveform acquisition, response removal, drawing and movie encoding. The separate fixed-input run took 86 s end to end with six CPUs reserved. [Measurements and checksums](Kaikoura_stack.tsv)
+The same 48 observed station seismograms were stacked at 10,201 locations, 2 km apart, for 46 one-second output times. Trial positions were distributed among the available CPU threads. The median of three warmed runs was 2.107 s with one CPU and 1.097 s with four, a speedup of 1.92. Both complete power fields matched bit for bit in all six runs. These measurements exclude waveform downloads, response removal, drawing and movie encoding. The separate fixed-input run took 86 s end to end with six CPUs reserved. [Measurements and checksums](Kaikoura_stack.tsv)
 
 Four CPUs saved 1.010 s per call and used approximately 3.11 CPU-seconds, compared with 2.11 CPU-seconds on one core. For an isolated call the saving is negligible. The catalog default is one CPU per event, with spare CPUs assigned to other earthquakes. Multiple CPUs within an event can be worthwhile when the same calculation is repeated or several independent arrays dominate elapsed time. Measure the complete event including seismogram processing, point-source tests, figures and movie encoding before reserving additional CPUs.
 

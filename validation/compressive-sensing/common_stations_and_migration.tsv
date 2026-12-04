@@ -1,0 +1,25 @@
+event	array	run	band	stations	common_source_times	time_range_s	CS_km_s	BP_km_s	MUSIC_km_s
+Gorkha	AK_az035	HF	0.3–1 Hz	36	4	21–25	nan	nan	nan
+Gorkha	EU_az315	HF	0.3–1 Hz	160	29	18–47	2.1611802987156272	nan	1.8190560075460276
+Illapel	ANT_az170	HF	0.3–1 Hz	94	47	18–79	nan	-1.4157795677169294	-0.673163855532258
+Illapel	ANT_az170	LF	0.08–0.5 Hz	86	64	14–120	1.0088367763616448	nan	0.73706820595619
+Illapel	NA_az345	HF	0.3–1 Hz	159	41	10–73	nan	nan	nan
+Illapel	NA_az345	HF-lambda04	0.3–1 Hz	159	52	10–75	nan	nan	nan
+Illapel	NA_az345	LF	0.08–0.5 Hz	153	57	12–98	1.16599846403281	2.073612094520678	1.3419465495723824
+Illapel	NA_az345	published-HF	0.5–1 Hz	144	29	10–46	nan	nan	nan
+Illapel	NA_az345	published-LF	0.08–0.5 Hz	153	57	12–98	1.16599846403281	2.073612094520678	1.3419465495723824
+Maule	ANT_az175	HF	0.3–1 Hz	47	55	12–109	nan	nan	nan
+Maule	NA_az345	HF	0.3–1 Hz	156	47	11–102	nan	nan	nan
+Tohoku	EU_az330	HF	0.3–1 Hz	160	57	13–114	nan	nan	nan
+Tohoku	EU_az330	LF	0.1–0.2 Hz	160	66	10–106	nan	nan	nan
+Tohoku	NA_az040	HF	0.3–1 Hz	148	79	21–151	nan	nan	nan
+Tohoku	NA_az040	LF	0.1–0.2 Hz	144	0	—	nan	nan	nan
+Tohoku	NA_az040	published-HF	0.5–1 Hz	147	86	18–152	nan	nan	nan
+Tohoku	NA_az040	published-LF	0.05–0.2 Hz	148	0	—	nan	nan	nan
+Wenchuan	AK_az020	HF	0.2–0.6 Hz	102	49	20–106	2.8338844084750097	3.0572285720004917	2.8062441283151403
+Wenchuan	AK_az020	wide	0.3–1 Hz	102	41	17–91	2.6559376010293567	3.2908550444331253	2.8097780041808713
+Wenchuan	EU_az320	HF	0.3–1 Hz	154	52	10–90	2.9689683881631357	2.8052984526588363	2.840423365700879
+Wenchuan	EU_az320	HF-lambda04	0.3–1 Hz	154	59	10–101	2.902173878652986	2.8562914005682125	2.8499009689946835
+Wharton	AU_az120	HF	0.2–0.6 Hz	64	28	12–45	nan	nan	nan
+Wharton	AU_az120	wide	0.3–1 Hz	60	29	10–38	nan	nan	nan
+Wharton	EU_az325	HF	0.3–1 Hz	158	38	11–103	nan	nan	nan

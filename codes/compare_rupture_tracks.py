@@ -22,6 +22,8 @@ EVENTS = {
     "Gorkha": (105.0, "N105°E", True),
     "Tohoku": (0.0, "north", False),
     "Wharton": (90.0, "east", False),
+    "Illapel": (320.0, "N40°W", True),
+    "Maule": (20.0, "N20°E", False),
 }
 METHODS = ("second_root_BP", "MUSIC")
 COLOR = {"second_root_BP": "#a43d21", "MUSIC": "#14578a"}
@@ -77,7 +79,7 @@ def anchor(series, cut):
     """
     common = set.intersection(*(set(s) for s in series))
     candidates = [
-        t for t in sorted(common) if t <= 30 and all(good(s[t], cut) for s in series)
+        t for t in sorted(common) if 0 <= t <= 30 and all(good(s[t], cut) for s in series)
     ]
     return (
         max(candidates, key=lambda t: min(s[t]["relative_height"] for s in series))
@@ -247,13 +249,16 @@ def draw(root, plots):
         "AK": "Alaska",
         "NA": "North America",
         "AU": "Australia",
+        "ANT": "Antarctica",
     }
-    mags = {"Wenchuan": "7.9", "Gorkha": "7.8", "Tohoku": "9.1", "Wharton": "8.6"}
+    mags = {"Wenchuan": "7.9", "Gorkha": "7.8", "Tohoku": "9.1", "Wharton": "8.6", "Illapel": "8.3", "Maule":"8.8"}
     titles = {
         "Wenchuan": "Wenchuan",
         "Gorkha": "Gorkha",
         "Tohoku": "Tohoku",
         "Wharton": "Wharton Basin",
+        "Illapel": "Illapel",
+        "Maule": "Maule",
     }
 
     def finish(fig, name):
@@ -267,7 +272,7 @@ def draw(root, plots):
         vals = p["projected"][k][:, 0]
         x, y = (z[:, 0], z[:, 1]) if mode == "map" else (t, vals)
         # A line connects only consecutive reported windows. Longer gaps carry no path information.
-        for run in np.split(np.arange(len(t)), np.flatnonzero(np.diff(t) > 5.01) + 1):
+        for run in np.split(np.arange(len(t)), np.flatnonzero(np.diff(t) > 1.01) + 1):
             ax.plot(x[run], y[run], color=COLOR[METHODS[k]], lw=1.1, alpha=0.85)
         ax.scatter(
             x,
@@ -292,7 +297,7 @@ def draw(root, plots):
         )
         for k, m in enumerate(METHODS)
     ]
-    fig, axes = plt.subplots(4, 2, figsize=(8.5, 10.6))
+    fig, axes = plt.subplots(len(EVENTS), 2, figsize=(9, 14.2))
     fig.subplots_adjust(
         left=0.102, right=0.976, top=0.916, bottom=0.10, hspace=0.67, wspace=0.20
     )
@@ -307,9 +312,11 @@ def draw(root, plots):
     for row, (event, (_, direction, _)) in enumerate(EVENTS.items()):
         participants = [(a, p) for (e, a), p in plots.items() if e == event]
         if len(participants) != 2:
-            raise ValueError(
-                "The figure requires one common early pulse for both arrays of " + event
-            )
+            for ax in axes[row]:
+                ax.set_title(event)
+                ax.text(.5,.5,"No early isolated pulse common to both arrays",ha="center",va="center",transform=ax.transAxes,fontsize=8)
+                ax.set_axis_off()
+            continue
         parts = sorted(participants, key=lambda z: (not z[0].startswith("EU"), z[0]))
         allproj = np.concatenate(
             [vec[:, 0] for _, p in parts for vec in p["projected"]]
@@ -368,7 +375,7 @@ def draw(root, plots):
                 mx.plot(*outline.T, color=COLOR[METHODS[k]], lw=0.8, alpha=0.85)
             for axis in (ax, tx):
                 axis.axhline(0, color=".67", lw=0.6, zorder=0)
-                axis.set(xlim=(-2, limit + 2), ylim=ylim)
+                axis.set(xlim=(-10, limit + 2), ylim=ylim)
                 axis.yaxis.set_major_locator(MaxNLocator(5))
                 axis.set_xlabel("Time after origin (s)", fontsize=8)
             for axis in (ax, mx, tx):
@@ -393,7 +400,7 @@ def draw(root, plots):
         plate.text(
             0.095,
             0.036,
-            "Centroids of the interior 50% lobes, 0.25–1 Hz. Each image is translated to its own centroid at the same early pulse (+).\n"
+            "Centroids of the interior 50% lobes. Each image is translated to its own centroid at the same early pulse (+).\n"
             "Shading outlines the half-height radiation patch at the indicated time. Gaps separate unsupported windows.\n"
             "The lower panels project the tracks onto the indicated direction. Distances are kilometres on the source grid.",
             ha="left",
@@ -404,13 +411,13 @@ def draw(root, plots):
     fig.text(
         0.10,
         0.026,
-        "Distances follow the 50% lobe centroids at times admitted by both methods on each array (0.25–1 Hz).\n"
-        "Zero is each series’ position at a common early pulse. Lines join consecutive 5 s windows only.\n"
-        "Wenchuan and Gorkha follow the mapped fault trend. Tohoku and Wharton show signed north and east positions.",
+        "Distances follow the 50% lobe centroids at times resolved by both methods on each array.\n"
+        "Zero is each series’ position at a common early pulse. Lines join consecutive one-second images only.\n"
+        "Projected directions appear beside each row. Each earthquake uses the same distance scale on both arrays.",
         fontsize=8.4,
         linespacing=1.45,
     )
-    finish(fig, root / "Tohoku_Gorkha_Wenchuan_Wharton_method_comparison")
+    finish(fig, root / "Six_earthquakes_rupture_migration")
 
 
 def main():
@@ -428,7 +435,7 @@ def main():
         ("common", 0.5, 0.2),
     ] + [
         (t, 0.5, 0.05)
-        for t in ("peak_density", "std_density", "peak_equal", "high_CCC")
+        for t in ("std_equal", "std_density", "peak_equal", "high_CCC")
     ]:
         stats, samples, plots = analyze(out, trial, level, cut)
         summary.extend(stats)

@@ -1,4 +1,4 @@
 method	accepted_frames	common_frames	first_common_s	last_common_s	common_span_km	common_10_90_span_km	rank_correlation	signed_speed_km_s
-CS	51	0	nan	nan	nan	nan	nan	nan
+CS	112	0	nan	nan	nan	nan	nan	nan
 BP	0	0	nan	nan	nan	nan	nan	nan
-MUSIC	33	0	nan	nan	nan	nan	nan	nan
+MUSIC	119	0	nan	nan	nan	nan	nan	nan
