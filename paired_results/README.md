@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 179/401
+Completed outcomes · Fast 401/401 · Full 187/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -167,10 +167,10 @@ Completed outcomes · Fast 401/401 · Full 179/401
 | 2010-07-23 · M 7.3 - 68 km W of Gadung, Philippines | [5 arrays](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/fast/README.md) | [5 arrays](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/full/README.md) |
 | 2010-07-23 · M 7.6 - 61 km W of Bantogon, Philippines | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/fast/README.md) | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md) |
 | 2010-07-23 · M 7.5 - 72 km S of Panubigan, Philippines | [4 arrays](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/fast/README.md) | [4 arrays](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.md) |
-| 2010-08-04 · M 7.0 - 72 km ESE of Kimbe, Papua New Guinea | [5 arrays](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/fast/README.md) | Pending |
+| 2010-08-04 · M 7.0 - 72 km ESE of Kimbe, Papua New Guinea | [5 arrays](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/fast/README.md) | [5 arrays](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) |
 | 2010-08-10 · M 7.3 - 33 km NW of Port-Vila, Vanuatu | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/fast/README.md) | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/full/README.md) |
-| 2010-08-12 · M 7.1 - Ecuador | [3 arrays](2010/2010_08_12_M7.1_Ecuador_usp000hj05/fast/README.md) | Pending |
-| 2010-09-03 · M 7.0 - 19 km NE of Methven, New Zealand | [1 arrays](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/fast/README.md) | Pending |
+| 2010-08-12 · M 7.1 - Ecuador | [3 arrays](2010/2010_08_12_M7.1_Ecuador_usp000hj05/fast/README.md) | [3 arrays](2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) |
+| 2010-09-03 · M 7.0 - 19 km NE of Methven, New Zealand | [1 arrays](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/fast/README.md) | [1 arrays](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md) |
 | 2010-09-29 · M 7.0 - Near the south coast of Papua, Indonesia | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/fast/README.md) | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/full/README.md) |
 | 2010-10-25 · M 7.8 - 215 km SW of Sungai Penuh, Indonesia | [4 arrays](2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/fast/README.md) | Pending |
 | 2010-12-21 · M 7.4 - Bonin Islands, Japan region | [6 arrays](2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/fast/README.md) | Pending |
@@ -184,14 +184,14 @@ Completed outcomes · Fast 401/401 · Full 179/401
 | 2011-03-11 · M 7.9 - 47 km E of ?arai, Japan | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/fast/README.md) | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) |
 | 2011-03-11 · M 7.7 - 272 km ESE of Kamaishi, Japan | [1 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/fast/README.md) | [1 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md) |
 | 2011-04-07 · M 7.1 - 29 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/fast/README.md) | Pending |
-| 2011-06-24 · M 7.3 - Fox Islands, Aleutian Islands, Alaska | [2 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/fast/README.md) | Pending |
+| 2011-06-24 · M 7.3 - Fox Islands, Aleutian Islands, Alaska | [2 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/fast/README.md) | [2 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) |
 | 2011-07-06 · M 7.6 - Kermadec Islands region | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/fast/README.md) | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.md) |
-| 2011-07-10 · M 7.0 - 177 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/fast/README.md) | Pending |
+| 2011-07-10 · M 7.0 - 177 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/fast/README.md) | [2 arrays](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) |
 | 2011-08-20 · M 7.2 - 71 km SSW of Port-Vila, Vanuatu | [0 arrays](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/fast/README.md) | [0 arrays](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) |
 | 2011-08-20 · M 7.1 - 64 km S of Port-Vila, Vanuatu | [0 arrays](2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/fast/README.md) | [0 arrays](2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) |
-| 2011-08-24 · M 7.0 - 64 km ESE of Contamana, Peru | [2 arrays](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/fast/README.md) | Pending |
-| 2011-09-03 · M 7.0 - 133 km SSE of Isangel, Vanuatu | [1 arrays](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/fast/README.md) | Pending |
-| 2011-09-15 · M 7.3 - Fiji region | [2 arrays](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/fast/README.md) | Pending |
+| 2011-08-24 · M 7.0 - 64 km ESE of Contamana, Peru | [2 arrays](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/fast/README.md) | [2 arrays](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md) |
+| 2011-09-03 · M 7.0 - 133 km SSE of Isangel, Vanuatu | [1 arrays](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/fast/README.md) | [1 arrays](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md) |
+| 2011-09-15 · M 7.3 - Fiji region | [2 arrays](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/fast/README.md) | [2 arrays](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.md) |
 | 2011-10-21 · M 7.4 - Kermadec Islands region | [2 arrays](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/fast/README.md) | Pending |
 | 2011-10-23 · M 7.1 - 27 km NNE of Van, Turkey | [6 arrays](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/fast/README.md) | Pending |
 | 2011-12-14 · M 7.1 - 25 km SSE of Wau, Papua New Guinea | [5 arrays](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/fast/README.md) | Pending |
