@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 157/401
+Completed outcomes · Fast 401/401 · Full 160/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -131,7 +131,7 @@ Completed outcomes · Fast 401/401 · Full 157/401
 | 2008-06-30 · M 7.0 - South Sandwich Islands region | [5 arrays](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/fast/README.md) | [5 arrays](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md) |
 | 2008-07-05 · M 7.7 - Sea of Okhotsk | [6 arrays](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/fast/README.md) | [6 arrays](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/full/README.md) |
 | 2008-07-19 · M 7.0 - 107 km E of Namie, Japan | [6 arrays](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/fast/README.md) | [6 arrays](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/full/README.md) |
-| 2008-09-29 · M 7.0 - Kermadec Islands, New Zealand | [7 arrays](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/fast/README.md) | Pending |
+| 2008-09-29 · M 7.0 - Kermadec Islands, New Zealand | [7 arrays](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/fast/README.md) | [7 arrays](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/full/README.md) |
 | 2008-11-16 · M 7.4 - 135 km NW of Gorontalo, Indonesia | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/fast/README.md) | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md) |
 | 2008-11-24 · M 7.3 - 284 km WSW of Mil’kovo, Russia | [7 arrays](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/fast/README.md) | [7 arrays](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md) |
 | 2009-01-03 · M 7.7 - 140 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/fast/README.md) | [7 arrays](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/full/README.md) |
@@ -148,8 +148,8 @@ Completed outcomes · Fast 401/401 · Full 157/401
 | 2009-09-29 · M 8.1 - 2009 Samoa Earthquake | [4 arrays](2009/2009_09_29_M8.1_Samoa_usp000h1ys/fast/README.md) | [4 arrays](2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) |
 | 2009-09-30 · M 7.6 - 30 km WSW of Pariaman, Indonesia | [5 arrays](2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/fast/README.md) | [5 arrays](2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/full/README.md) |
 | 2009-10-07 · M 7.7 - 148 km NW of Sola, Vanuatu | [6 arrays](2009/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/fast/README.md) | Pending |
-| 2009-10-07 · M 7.8 - 196 km NW of Sola, Vanuatu | [3 arrays](2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/fast/README.md) | Pending |
-| 2009-10-07 · M 7.4 - 143 km NW of Sola, Vanuatu | [2 arrays](2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/fast/README.md) | Pending |
+| 2009-10-07 · M 7.8 - 196 km NW of Sola, Vanuatu | [3 arrays](2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/fast/README.md) | [3 arrays](2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/full/README.md) |
+| 2009-10-07 · M 7.4 - 143 km NW of Sola, Vanuatu | [2 arrays](2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/fast/README.md) | [2 arrays](2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/full/README.md) |
 | 2009-11-09 · M 7.3 - 77 km ENE of Ba, Fiji | [6 arrays](2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/fast/README.md) | Pending |
 | 2010-01-03 · M 7.1 - 94 km SE of Gizo, Solomon Islands | [2 arrays](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/fast/README.md) | Pending |
 | 2010-01-12 · M 7.0 - 10 km SE of Léogâne, Haiti | [4 arrays](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/fast/README.md) | Pending |
