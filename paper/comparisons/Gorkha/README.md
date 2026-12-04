@@ -2,6 +2,14 @@
 
 Europe follows east-southeastward radiation. In Alaska the apparent extent is comparable to the elongated point-source response. Its BP and MUSIC speeds are poorly constrained. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
 
+## Four methods
+
+![Four methods on both P arrays and the global long-period records at Gorkha](Gorkha_four_methods.png)
+
+**Relative radiation and absolute moment release.** European P waves follow east-southeastward rupture. The global displacement supports one dominant centroid southeast of the hypocenter at 25 s. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Gorkha_four_methods.pdf) · [One-second movie](Gorkha_four_methods.mp4) · [Time slices](Gorkha_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Gorkha/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Gorkha/README.md)
+
+## Second-root BP and MUSIC
+
 ![Relative radiation paths for Gorkha](Gorkha_relative_radiation_paths.png)
 
 **Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Gorkha_relative_radiation_paths.pdf)

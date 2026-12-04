@@ -2,6 +2,14 @@
 
 North America gives about 1.9 km/s toward the northwest over its resolved regional-band sequence. Enforcing the additional Antarctic coverage reduces the projected span so much that the speed is no longer resolved. The low-frequency CS result is shown separately. [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
+## Four methods
+
+![Four methods on both P arrays and the global long-period records at Illapel](Illapel_four_methods.png)
+
+**Relative radiation and absolute moment release.** Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Illapel_four_methods.pdf) · [One-second movie](Illapel_four_methods.mp4) · [Time slices](Illapel_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Illapel/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Illapel/README.md)
+
+## Second-root BP and MUSIC
+
 ![Relative radiation paths for Illapel](Illapel_relative_radiation_paths.png)
 
 **Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Illapel_relative_radiation_paths.pdf)

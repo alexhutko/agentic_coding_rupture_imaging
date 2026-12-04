@@ -1,0 +1,9 @@
+model	new_stations	residual_energy
+GCMT	10	0.725022
+free_1	10	0.507640
+free_2	10	0.455762
+free_3	10	0.418635
+free_4	10	0.400361
+free_5	10	0.386517
+published_centroids_refit	10	0.387092
+published_double_couples	10	0.562836

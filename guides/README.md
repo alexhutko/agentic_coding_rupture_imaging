@@ -6,16 +6,18 @@
 
 **Compare** runs BP and MUSIC side by side on identical stations, P shifts, polarities, weights, travel times and grid. Use it to see which portions of a rupture path survive a change of method. Both methods can also use **slowness corrections** from independently located nearby earthquakes. These correct the way each station’s predicted P time changes as the source moves. Ordinary runs already align the first P arrivals by multichannel cross-correlation (MCCC). [Aftershock calibration](../validation/sebp/README.md) · [Six published comparisons](../paper/comparisons/README.md)
 
-**Compressive sensing (CS)** estimates a sparse distribution of P-wave sources from the station spectra. Choose it to follow compact radiation and compare its timing and migration with second-root BP and MUSIC. The Tohoku tutorial starts with the authors’ released seismograms. Multiple-CMT inversion is planned. [Run CS](compressive-sensing.md) · [Six earthquakes, twelve arrays](../validation/compressive-sensing/README.md)
+**Compressive sensing (CS)** estimates a sparse distribution of P-wave sources from the station spectra. Choose it to follow compact radiation and compare its timing and migration with second-root BP and MUSIC. The Tohoku tutorial starts with the authors’ released seismograms. [Run CS](compressive-sensing.md) · [Six earthquakes, twelve arrays](../validation/compressive-sensing/README.md)
+
+**Multiple centroid moment tensors (multi-CMT)** fit absolute long-period displacement at stations around the source. Choose this method to estimate the moment and mechanism of distinct episodes. A second set of stations tests whether an added centroid improves prediction. Use `--method compare --all-methods` to see the P-wave paths and moment centroids together. [Multi-CMT guide](multi-cmt.md) · [Compare all four methods](../paper/comparisons/README.md#four-methods-on-six-earthquakes)
 
 ## Install and make a first image
 
-Install Python 3.11 or later, Git and FFmpeg. Use `--no-movie` for figures alone. This checkout downloads the code, maps, catalog and calibrated examples. The full figure archive stays on GitHub.
+Install Python 3.11 or later, Git and FFmpeg. Multi-CMT also uses gfortran. Use `--no-movie` for figures alone. This checkout downloads the code, maps, catalog and calibrated examples. The full figure archive stays on GitHub.
 
 ```sh
 git clone --depth 1 --filter=blob:none --sparse https://github.com/alexhutko/agentic_coding_rupture_imaging.git
 cd agentic_coding_rupture_imaging
-git sparse-checkout set codes map_data catalog examples guides resource_monitoring validation/sebp validation/compressive-sensing
+git sparse-checkout set codes map_data catalog examples guides resource_monitoring validation/sebp validation/compressive-sensing validation/multi-cmt
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -e .
@@ -37,6 +39,8 @@ run_rupture_imaging --method compare --example --preset full
 ```
 
 For every accepted array, Compare writes the P records, source maps, separate BP and MUSIC summary and resolution figures, and three movies covering BP, MUSIC and both side by side. At event level, the station map and Figure 5 compare the arrays. The catalog uses `--trace-policy bp` for both methods and both presets. Use `--offline` to reuse local observations. On sermeq, prefix a two-core run with `nice -n 10 python3 resource_monitoring/resources.py --cpus 2 --ram-gb 6 --` and give the imaging command `--cpus 2`. [Paired catalog](../paired_results/README.md) · [Tillicum and Slurm](../TILLICUM.md)
+
+For all four methods on both reference arrays plus the global displacement, run `run_rupture_imaging --method compare --all-methods --example --preset fast`. The example is the 2012 Wharton Basin mainshock. Change `fast` to `full` for the finer P grid and additional centroid tests. [Wharton results](../paper/comparisons/Wharton/README.md)
 
 ## Choose your earthquake and array
 

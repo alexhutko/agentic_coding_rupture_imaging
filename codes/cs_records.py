@@ -126,6 +126,7 @@ def prepare(project, name, array, cache):
         # Yin's Step 1 has already applied the station polarity and P shift.
         t0, dt = time[0] + 2, time[1] - time[0]
         origin = "Yin aligned binary, plus 2 s per the Tohoku parameter file"
+        first_p = 0.0
     else:
         state_path = result / "render-state.json"
         if not state_path.exists():
@@ -133,6 +134,7 @@ def prepare(project, name, array, cache):
                 f"This array uses the prepared BP archive in {result}. The stand-alone Tohoku example uses the authors’ released records."
             )
         state = json.loads(state_path.read_text())
+        first_p = next(float(r["first_P_s"]) for r in state["arrays"] if r["name"] == array)
         with (result / f"stations_{array}.txt").open() as f:
             header = f.readline().lstrip("#").split()
             # Accepted rows can have an empty final REASON field.
@@ -237,7 +239,7 @@ def prepare(project, name, array, cache):
         ("station", "latitude", "longitude", "shift_s", "polarity"),
         table,
     )
-    write_table(folder / "input.tsv", ("start_s", "dt_s", "source"), [(t0, dt, origin)])
+    write_table(folder / "input.tsv", ("start_s", "dt_s", "source", "first_P_s"), [(t0, dt, origin, first_p)])
     print(f"{name} {array}: {len(table)} seismograms prepared", flush=True)
 
 

@@ -1,5 +1,7 @@
 # Effects of station weights, normalization and travel-time corrections
 
+The weights and trace selections tested here apply to the P arrays. Each of these six earthquakes also has an independent long-period moment inversion. [Four-method comparison](../../paper/comparisons/README.md#four-methods-on-six-earthquakes)
+
 Choose an earthquake to compare the relative rupture path and timing. Each movie advances one second of source time per frame. The Gorkha European examples are embedded below. All arrays use the same stations within each option pair. [Run these options](../../guides/README.md)
 
 | Earthquake | Array | Stations | Movies |

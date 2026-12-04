@@ -1,5 +1,7 @@
 # 2010 Maule, Chile, M8.8
 
+Both P arrays resolve along-strike radiation. A second long-period source improves the waveform fit, but moves 80 km when the stations change. [Four-method figure and movie](../../../../paper/comparisons/Maule/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Maule/README.md)
+
 North America gives a 238–262 km along-strike span, Antarctica 286–300 km. Bursts occur on different segments. Measuring a single end-to-end velocity would require following the rupture through gaps between the observed bursts. [Koper et al., frequency-dependent rupture imaging](https://doi.org/10.1029/2011JB008576)
 
 ![Maule, accepted stations and aligned P arrivals](Maule_station_arrays_and_P.png)

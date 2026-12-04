@@ -1,5 +1,7 @@
 # 2015 Illapel, Chile, M8.3
 
+Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. [Four-method figure and movie](../../../../paper/comparisons/Illapel/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Illapel/README.md)
+
 The North American 0.08–0.5 Hz images show northwestward migration. On the same 57 source times CS gives 1.17 km/s, BP 2.07 km/s and MUSIC 1.34 km/s. Independent Antarctic CS gives 1.01 km/s. The published low-frequency estimate was 1–1.5 km/s. [Yin, Denolle and Yao, Figures 5 and 7](https://doi.org/10.1002/2017JB014265)
 
 ![Illapel, accepted stations and aligned P arrivals](Illapel_station_arrays_and_P.png)

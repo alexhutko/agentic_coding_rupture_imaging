@@ -1,0 +1,5 @@
+station	reason
+G.FOMA.00	gap or incomplete three-component 1 Hz record
+C1.LR03.	Missing sensor azimuth or dip in StationXML
+C1.LR04.	Missing sensor azimuth or dip in StationXML
+C1.MG04.	Missing sensor azimuth or dip in StationXML

@@ -5,7 +5,7 @@ import csv
 from pathlib import Path
 import tempfile
 import numpy as np
-from cmt_greens import compile_qssp, parameters, run_qssp
+from cmt_greens import parameters, run_qssp
 from cmt_inversion import (
     Greens,
     bandpass,

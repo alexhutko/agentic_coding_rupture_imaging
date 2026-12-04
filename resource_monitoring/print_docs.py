@@ -164,7 +164,7 @@ def print_docs(names):
             # Put the six-event portrait figure on the page with its introduction.
             extra += "p>img{display:block;max-height:6.35in;object-fit:contain;margin:auto}"
         body = re.sub(
-            r"<p>(<img [^>]*>)</p>\s*<p>(<strong>Figure \d+\..*?)</p>",
+            r"<p>(<img [^>]*>)</p>\s*<p>(<strong>[^<]+</strong>.*?)</p>",
             r"<figure>\1<figcaption>\2</figcaption></figure>",
             body,
             flags=re.S,

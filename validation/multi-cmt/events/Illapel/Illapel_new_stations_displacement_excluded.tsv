@@ -1,0 +1,3 @@
+station	reason
+EP.KIDD.	The given directions are not linearly independent, at least within numerical precision. Determinant of the base change matrix: 0
+LX.GGNV.	Conflicting StationXML for LX.GGNV..LHZ, relative response difference 0.76, orientation difference 0 degrees

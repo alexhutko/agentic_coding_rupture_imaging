@@ -2,6 +2,14 @@
 
 Both arrays resolve northeastward propagation. On the 48 times observed by both arrays, Europe gives 2.71 km/s for BP and 2.66 km/s for MUSIC. Alaska gives a consistent direction but insufficient migration relative to the point-source width on those same times. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335)
 
+## Four methods
+
+![Four methods on both P arrays and the global long-period records at Wenchuan](Wenchuan_four_methods.png)
+
+**Relative radiation and absolute moment release.** Both P arrays follow northeastward rupture at about 3 km/s. Moment release also progresses northeastward. The late centroid moves 90 km when the long-period stations change. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Wenchuan_four_methods.pdf) · [One-second movie](Wenchuan_four_methods.mp4) · [Time slices](Wenchuan_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Wenchuan/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Wenchuan/README.md)
+
+## Second-root BP and MUSIC
+
 ![Relative radiation paths for Wenchuan](Wenchuan_relative_radiation_paths.png)
 
 **Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Wenchuan_relative_radiation_paths.pdf)

@@ -1,0 +1,4 @@
+model	new_stations	residual_energy
+GCMT	10	0.356244
+free_1	10	0.218267
+free_2	10	0.174179

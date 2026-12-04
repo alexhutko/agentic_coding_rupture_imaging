@@ -1,19 +1,19 @@
 # Earthquake rupture imaging
 
-We use teleseismic P waves to compare the path, extent and apparent speed of rupture with signed second-root backprojection (N = 2), MUSIC and compressive sensing. This project was developed by AI using publicly available seismic data. The catalog contains 401 earthquakes.
+We use teleseismic P waves to compare the path, extent and apparent speed of rupture with signed second-root backprojection (N = 2), MUSIC and compressive sensing. Long-period multiple centroid moment tensors (multi-CMT) give an independent estimate of moment release. This project was developed by AI using publicly available seismic data. The catalog contains 401 earthquakes.
 
 <!-- live -->
 
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 07:50:00 UTC
-AI dollars, estimated  $464.10 cumulative | cap $1000
-AI time, estimated     max/standard 14.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              195.8121 core-h | now 4.3 busy | peak 50.9 | cap 50
+RUPTURE IMAGING   2026-12-04 08:10:00 UTC
+AI dollars, estimated  $474.14 cumulative | cap $1000
+AI time, estimated     max/standard 14.45 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              197.1471 core-h | now 3.3 busy | peak 50.9 | cap 50
 CPU allocation         7 reserved (7 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           285.93 GB | cap 500 GB
+Project disk           287.72 GB | cap 500 GB
 Phase                  Developing and validating multiple centroid moment tensors. Full
                        paired catalog processing continues.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -36,6 +36,7 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 | I want to… | Open |
 |---|---|
 | Run a backprojection or MUSIC, or compare them on the same stations | [First run with run_rupture_imaging](guides/README.md) · [Open Asian arrays](guides/asian-arrays.md) |
+| Estimate moment release and compare it with P radiation | [Run multi-CMT](guides/multi-cmt.md) · [Eight earthquakes and three literature benchmarks](validation/multi-cmt/README.md) · [Four-method figures and movies](paper/comparisons/README.md#four-methods-on-six-earthquakes) |
 | Read what changes a rupture image | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
 | Compare the six reference earthquakes | [Tohoku, Illapel, Gorkha, Wharton Basin, Wenchuan and Maule](paper/comparisons/README.md) |
 | Compare compressive sensing, second-root BP and MUSIC | [Six earthquakes, twelve arrays](validation/compressive-sensing/README.md) · [Run the Tohoku example](guides/compressive-sensing.md) |

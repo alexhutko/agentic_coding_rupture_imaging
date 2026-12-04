@@ -215,6 +215,29 @@ def download(event, dest, long_orbit=False, count=84, skip_first=0):
         cache.write_receipts(dest)
 
 
+def response_differences(channels, frequencies):
+    """Compare overlapping StationXML epochs in the inversion band and in orientation."""
+    if any(ch.azimuth is None or ch.dip is None for ch in channels):
+        raise ValueError("Missing sensor azimuth or dip in StationXML")
+    if len(channels) == 1:
+        return 0.0, 0.0
+    response = [
+        ch.response.get_evalresp_response_for_frequencies(frequencies, output="DISP")
+        for ch in channels
+    ]
+    first = response[0]
+    gain = max(np.max(abs(a - first) / np.maximum(abs(first), 1e-30)) for a in response)
+    reference = channels[0]
+    direction = max(
+        max(
+            abs((ch.azimuth - reference.azimuth + 180) % 360 - 180),
+            abs(ch.dip - reference.dip),
+        )
+        for ch in channels
+    )
+    return gain, direction
+
+
 def prepare(event, folders, filename, long_orbit=False):
     """Merge only contiguous samples. Rotate to geographic ZNE using the reported dips and azimuths."""
     from obspy import Stream
@@ -225,8 +248,23 @@ def prepare(event, folders, filename, long_orbit=False):
     stations = defaultdict(Stream)
     files = {p.resolve() for folder in folders for p in Path(folder).glob("*.mseed")}
     xml = {p.resolve() for folder in folders for p in Path(folder).glob("*.xml")}
+    # Several centers can return the same channel. Displacement amplitudes
+    # require an unambiguous gain throughout the band used in the inversion.
+    from run_multi_cmt import settings
+
+    periods = settings(event)[1]
+    frequencies = 1 / np.array([periods[0], np.sqrt(np.prod(periods)), periods[1]])
+    epochs = defaultdict(list)
     for p in sorted(xml):
-        inv += read_inventory(str(p))
+        metadata = read_inventory(str(p))
+        inv += metadata
+        for network in metadata:
+            for station in network:
+                for ch in station:
+                    if ch.is_active(time=origin) and ch.response is not None:
+                        epochs[
+                            (network.code, station.code, ch.location_code, ch.code)
+                        ].append(ch)
     for p in sorted(files):
         for tr in read_mseed(str(p)):
             stations[(tr.stats.network, tr.stats.station, tr.stats.location)] += tr
@@ -237,6 +275,7 @@ def prepare(event, folders, filename, long_orbit=False):
     taup = TauPyModel("prem")
     used = set()
     excluded = []
+    channels = []
     for (net, sta, loc), st in sorted(
         stations.items(), key=lambda s: (s[0][2] != "00", s[0][2] != "", s[0])
     ):
@@ -268,8 +307,20 @@ def prepare(event, folders, filename, long_orbit=False):
             fixed = []
             orientations = []
             for tr in parts:
+                matches = epochs[tuple(tr.id.split("."))]
+                if not matches:
+                    raise ValueError(f"No instrument response for {tr.id} at origin")
+                gain_difference, direction_difference = response_differences(
+                    matches, frequencies
+                )
+                if gain_difference > 0.05 or direction_difference > 0.1:
+                    raise ValueError(
+                        f"Conflicting StationXML for {tr.id}, relative response difference {gain_difference:.3g}, orientation difference {direction_difference:.3g} degrees"
+                    )
                 response = inv.get_response(tr.id, origin)
                 orientation = inv.get_orientation(tr.id, origin)
+                if any(orientation[k] is None for k in ("azimuth", "dip")):
+                    raise ValueError(f"Missing sensor azimuth or dip for {tr.id}")
                 tr.trim(start, end)
                 tr.stats.response = response
                 tr.remove_response(
@@ -310,6 +361,18 @@ def prepare(event, folders, filename, long_orbit=False):
             ptravel.append(arrivals[0].time)
             observed.append(zne.astype("float32"))
             used.add((net, sta))
+            for k, tr in enumerate(parts):
+                channels.append(
+                    (
+                        tr.id,
+                        str(tr.stats.starttime),
+                        str(tr.stats.endtime),
+                        pos["latitude"],
+                        pos["longitude"],
+                        orientations[2 * k],
+                        orientations[2 * k + 1],
+                    )
+                )
         except Exception as exc:
             excluded.append((sid, str(exc).splitlines()[0]))
     filename = Path(filename)
@@ -318,18 +381,34 @@ def prepare(event, folders, filename, long_orbit=False):
         raise ValueError(
             f"Only {len(ids)} usable three-component records: {excluded[:5]}"
         )
+    buf = BytesIO()
     np.savez_compressed(
-        filename,
+        buf,
         station=ids,
         coordinates=coords,
         p_time=ptravel,
         time=times,
         displacement=observed,
     )
+    with filename.with_suffix(".channels.tsv").open("w") as fp:
+        w = csv.writer(fp, delimiter="\t", lineterminator="\n")
+        w.writerow(
+            (
+                "FDSN_channel",
+                "start_UTC",
+                "end_UTC",
+                "latitude",
+                "longitude",
+                "azimuth_deg",
+                "dip_deg",
+            )
+        )
+        w.writerows(channels)
     with filename.with_suffix(".excluded.tsv").open("w") as fp:
         w = csv.writer(fp, delimiter="\t", lineterminator="\n")
         w.writerow(("station", "reason"))
         w.writerows(excluded)
+    atomic(filename, buf.getvalue())
     print(event["id"], len(ids), "three-component stations", flush=True)
 
 

@@ -71,22 +71,55 @@ def read_case(
         from compare_first_p import select_first_p
 
         # The P time in Yin's aligned record is already on the corrected archive clock.
-        onset = 0.
+        onset = float(info["first_P_s"]) if "first_P_s" in info else None
         state_path = project / "results/backprojection" / event / "render-state.json"
         if state_path.is_file() and not (name == "Tohoku" and array == "NA_az040"):
             import json
+
             for entry in json.loads(state_path.read_text())["arrays"]:
                 if entry["name"] == array:
                     onset = float(entry["first_P_s"])
                     break
-        final, cc, snr, keep, selection_window = select_first_p(trace, t0, dt, shift, band, onset)
+        if name == "Tohoku" and array == "NA_az040":
+            onset = 0.0
+        elif onset is None:
+            # Older prepared input tables omitted the array's first-P time.
+            from run_rupture_imaging import distributed_file
+
+            roster = distributed_file(
+                "validation/compressive-sensing",
+                "rupture_imaging_csbp",
+                "reference_record_files.tsv",
+            )
+            with roster.open() as f:
+                onset = next(
+                    float(r["first_P_s"])
+                    for r in csv.DictReader(f, delimiter="\t")
+                    if r["event"] == name and r["array"] == array
+                )
+        final, cc, snr, keep, selection_window = select_first_p(
+            trace, t0, dt, shift, band, onset
+        )
         for i, row in enumerate(stations):
-            row.update(input_shift_s=float(shift[i]), shift_s=float(final[i]),
-                       first_P_CCC=float(cc[i]), peak_SNR=float(snr[i]))
+            row.update(
+                input_shift_s=float(shift[i]),
+                shift_s=float(final[i]),
+                first_P_CCC=float(cc[i]),
+                peak_SNR=float(snr[i]),
+            )
             if not keep[i]:
-                rejected.append((row["station"], cc[i], snr[i], "SNR < 2" if snr[i] < 2 else "first-P CCC < 0.55"))
+                rejected.append(
+                    (
+                        row["station"],
+                        cc[i],
+                        snr[i],
+                        "SNR < 2" if snr[i] < 2 else "first-P CCC < 0.55",
+                    )
+                )
         if keep.sum() < 4:
-            raise ValueError(f"Only {keep.sum()} stations pass SNR and first-P correlation in {band}")
+            raise ValueError(
+                f"Only {keep.sum()} stations pass SNR and first-P correlation in {band}"
+            )
         stations = [row for i,row in enumerate(stations) if keep[i]]
         trace, shift, slat, slon = trace[keep], final[keep], slat[keep], slon[keep]
     trace = np.array(
@@ -378,7 +411,21 @@ def suite_command(args, parser):
         else project / "results" / "compressive-sensing" / name / args.preset
     )
     examples = []
+    from reference_records import restore_p
+
     for array in arrays:
+        local = project / "results/backprojection" / CASES[name][0]
+        have_catalog_records = (
+            (local / "render-state.json").is_file()
+            and (local / f"stations_{array}.txt").is_file()
+            and (project / "data/backprojection" / CASES[name][0]).is_dir()
+            and (name, array) != ("Tohoku", "NA_az040")
+        )
+        if (
+            not (cache / name / array / "input.tsv").is_file()
+            and not have_catalog_records
+        ):
+            restore_p(project, name, array, cache, args.offline)
         p = read_case(
             project,
             cache,

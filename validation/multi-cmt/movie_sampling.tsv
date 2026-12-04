@@ -1,0 +1,15 @@
+movie	first_time_s	last_time_s	step_s	time_slices	encoded_frames	examined_time_s	bookend_mean_pixel_difference_0_255	peak_vs_bookend_mean_pixel_difference_0_255
+validation/multi-cmt/events/Gorkha/Gorkha_moment_release.mp4	-10	41	1	52	54	25	0.065	0.718
+validation/multi-cmt/events/Illapel/Illapel_moment_release.mp4	-10	92	1	103	105	45	0.090	0.740
+validation/multi-cmt/events/Kaikoura/Kaikoura_moment_release.mp4	-10	96	1	107	109	55	0.066	0.714
+validation/multi-cmt/events/Maule/Maule_moment_release.mp4	-10	134	1	145	147	41	0.088	0.888
+validation/multi-cmt/events/Sumatra/Sumatra_moment_release.mp4	-10	377	1	388	390	100	0.227	0.822
+validation/multi-cmt/events/Tohoku/Tohoku_moment_release.mp4	-10	173	1	184	186	62	0.128	0.760
+validation/multi-cmt/events/Wenchuan/Wenchuan_moment_release.mp4	-10	85	1	96	98	24	0.084	0.728
+validation/multi-cmt/events/Wharton/Wharton_moment_release.mp4	-10	166	1	177	179	28	0.111	1.043
+paper/comparisons/Gorkha/Gorkha_four_methods.mp4	-10	74	1	85	87	25	0.086	0.945
+paper/comparisons/Illapel/Illapel_four_methods.mp4	-10	156	1	167	169	45	0.116	1.405
+paper/comparisons/Maule/Maule_four_methods.mp4	-10	170	1	181	183	41	0.102	1.121
+paper/comparisons/Tohoku/Tohoku_four_methods.mp4	-10	174	1	185	187	62	0.123	1.294
+paper/comparisons/Wenchuan/Wenchuan_four_methods.mp4	-10	120	1	131	133	24	0.140	1.523
+paper/comparisons/Wharton/Wharton_four_methods.mp4	-10	180	1	191	193	28	0.095	1.009

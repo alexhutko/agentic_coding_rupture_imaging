@@ -52,9 +52,17 @@ def git_release(paths, message):
                     "Local and remote history diverged; inspect before publishing"
                 )
         if git("status", "--porcelain", "--", *paths):
-            git("add", "-A", "--", *paths)
-            git("diff", "--cached", "--check")
-            git("commit", "-m", message)
+            try:
+                git("add", "-A", "--", *paths)
+                git("diff", "--cached", "--check")
+                git("commit", "-m", message)
+            except subprocess.CalledProcessError as exc:
+                # This publisher entered with an empty index and still holds
+                # the shared lock. Leave its working files ready for retry.
+                if git("rev-parse", "HEAD") == head:
+                    git("reset", "-q", "HEAD", "--", *paths)
+                problem = (exc.stderr or exc.output or str(exc)).strip()
+                raise RuntimeError(f"Git publication failed: {problem}") from exc
             head = git("rev-parse", "HEAD")
             write(PENDING, head)
             push(head)

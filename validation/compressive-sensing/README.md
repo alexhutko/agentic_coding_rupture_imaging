@@ -2,6 +2,8 @@
 
 Second-root BP, MUSIC and compressive sensing use the same MCCC-shifted stations, frequency band, source grid and clock within each array. Each event has two arrays. The maps begin 10 s before origin and advance one second per frame. Open an earthquake for the P arrivals, movies, station table and measured rupture path. [Run these comparisons](../../guides/compressive-sensing.md)
 
+The same six earthquakes now include independent long-period moment tensors. The four-method figures have both P arrays on common map limits and the moment-rate history in N m/s. [Four-method figures and movies](../../paper/comparisons/README.md#four-methods-on-six-earthquakes)
+
 | Earthquake | What the two arrays resolve |
 |---|---|
 | [Tohoku](events/Tohoku/README.md) | North America spans 175–199 km at 0.3–1 Hz. No common track at 0.1–0.2 Hz. |

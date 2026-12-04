@@ -1,5 +1,7 @@
 # 2012 Wharton Basin, Indian Ocean, M8.6
 
+Two long-period episodes progress west-southwest. The two P arrays resolve different bursts between them. [Four-method figure and movie](../../../../paper/comparisons/Wharton/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Wharton/README.md)
+
 The Australian array resolves early radiation through 45 s at 0.2–0.6 Hz. Europe records additional pulses as late as 103 s. Gaps and differences between arrays leave the timing of the later fault jumps unresolved. A single speed would obscure the changes in rupture direction. [Published compressive-sensing images](https://doi.org/10.1093/gji/ggw105) · [Meng et al., multifault rupture](https://doi.org/10.1126/science.1224030)
 
 ![Wharton, accepted stations and aligned P arrivals](Wharton_station_arrays_and_P.png)

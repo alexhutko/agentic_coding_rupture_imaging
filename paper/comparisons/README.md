@@ -1,4 +1,16 @@
-# Rupture migration on the same stations
+# Rupture migration and moment release
+
+## Four methods on six earthquakes
+
+The first three methods use exactly the same MCCC-shifted P records within each array. Multi-CMT uses separate long-period three-component stations and estimates moment in N m. Each earthquake page has maps on the same distance scale, a movie sampled every second, and the observations behind both estimates.
+
+![Four methods at Wenchuan](Wenchuan/Wenchuan_four_methods.png)
+
+**2008 M7.9 Wenchuan.** Both P arrays follow northeastward migration. The later long-period centroid is also northeast of the hypocenter, but moves 90 km when different stations are fitted. A centroid pair alone would give a misleading impression of the precision of rupture speed. [Wenchuan movie](Wenchuan/Wenchuan_four_methods.mp4) · [Long-period seismograms](../../validation/multi-cmt/events/Wenchuan/README.md)
+
+[Tohoku](Tohoku/README.md) · [Illapel](Illapel/README.md) · [Gorkha](Gorkha/README.md) · [Wharton Basin](Wharton/README.md) · [Wenchuan](Wenchuan/README.md) · [Maule](Maule/README.md) · [Run a comparison](../../guides/multi-cmt.md#compare-with-p-wave-radiation)
+
+## Second-root BP and MUSIC on the full arrays
 
 Six earthquakes were recorded on two independent arrays each. Within an array, second-root BP and MUSIC share the station list, MCCC shifts, band, weights, iasp91 P times, depth and 2 km grid. The quantity compared here is the path of coherent P radiation. Its strength does not give slip or moment.
 

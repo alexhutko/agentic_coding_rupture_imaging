@@ -2,6 +2,14 @@
 
 Both methods find an extended rupture. Among 55 times common to both arrays, the North American spans are 277 and 279 km. Antarctica gives 343 and 346 km. A single velocity would connect bursts across unobserved intervals. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
 
+## Four methods
+
+![Four methods on both P arrays and the global long-period records at Maule](Maule_four_methods.png)
+
+**Relative radiation and absolute moment release.** Both P arrays resolve along-strike radiation. A second long-period source improves the waveform fit, but moves 80 km when the stations change. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Maule_four_methods.pdf) · [One-second movie](Maule_four_methods.mp4) · [Time slices](Maule_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Maule/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Maule/README.md)
+
+## Second-root BP and MUSIC
+
 ![Relative radiation paths for Maule](Maule_relative_radiation_paths.png)
 
 **Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Maule_relative_radiation_paths.pdf)

@@ -36,6 +36,21 @@ REFERENCES = {
 }
 
 
+def alternate_depths(depth, mode):
+    if mode == "orbits":
+        return (15, 40)
+    if depth > 40:
+        return (max(8, depth - 20), min(720, depth + 20))
+    return sorted((8, 15, 20, 25, 30, 40), key=lambda z: abs(z - depth))[1:3]
+
+
+def reference_event(query):
+    """Recognize the eight named mainshocks, including Kaikōura and the 2004 Sumatra rupture."""
+    aliases = {data[0].casefold(): event_id for event_id, data in REFERENCES.items()}
+    aliases["kaikōura"] = aliases["kaikoura"]
+    return catalog_event(aliases.get(str(query).casefold(), query))
+
+
 def settings(event):
     if event["id"] in REFERENCES:
         return REFERENCES[event["id"]]
@@ -67,25 +82,28 @@ def table(file, fields, rows):
 def source_checkout(folder):
     """Download the published QSSP revision once. Building needs git and gfortran."""
     folder = Path(folder)
-    if not (folder / ".git").is_dir():
-        folder.parent.mkdir(parents=True, exist_ok=True)
-        with tempfile.TemporaryDirectory(dir=folder.parent) as tmp:
-            path = Path(tmp) / "qssp2017"
-            subprocess.run(
-                [
-                    "git",
-                    "clone",
-                    "--quiet",
-                    "https://github.com/pyrocko/fomosto-qssp2017.git",
-                    str(path),
-                ],
-                check=True,
-            )
-            subprocess.run(
-                ["git", "-C", str(path), "checkout", "--quiet", QSSP_REVISION],
-                check=True,
-            )
-            path.rename(folder)
+    from federated import exclusive
+
+    with exclusive(folder.parent / (folder.name + ".checkout.lock")):
+        if not (folder / ".git").is_dir():
+            folder.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.TemporaryDirectory(dir=folder.parent) as tmp:
+                path = Path(tmp) / "qssp2017"
+                subprocess.run(
+                    [
+                        "git",
+                        "clone",
+                        "--quiet",
+                        "https://github.com/pyrocko/fomosto-qssp2017.git",
+                        str(path),
+                    ],
+                    check=True,
+                )
+                subprocess.run(
+                    ["git", "-C", str(path), "checkout", "--quiet", QSSP_REVISION],
+                    check=True,
+                )
+                path.rename(folder)
     rev = subprocess.check_output(
         ["git", "-C", str(folder), "rev-parse", "HEAD"], text=True
     ).strip()
@@ -157,6 +175,44 @@ def subsample(indices, az, count):
     ]
 
 
+def free_sources(search, max_sources, depth, duration, radius, full):
+    """Fit successive model orders with the same search for either set of stations."""
+    base_half = float(max(10, round(duration * 0.16 / 4) * 4))
+    short = float(max(8, round(base_half * 0.67 / 4) * 4))
+    one = previous = None
+    for k in range(1, max_sources + 1):
+        src = solve_order(
+            search,
+            k,
+            depth if k == 1 else one,
+            duration,
+            radius,
+            base_half if k == 1 else short,
+            full,
+            previous,
+        )
+        if full:
+            # Duration and centroid time trade off at long period. Try several
+            # durations at each location, then move all centroids once more.
+            widths = np.unique(
+                np.maximum(
+                    6, np.round(base_half * np.array([0.5, 1.0, 1.5, 2.5]) / 2) * 2
+                )
+            )
+            for j in range(k):
+                candidates = [src.copy()]
+                for width in widths[widths <= src[j, 2]]:
+                    trial = src.copy()
+                    trial[j, 4] = width
+                    candidates.append(trial)
+                src = min(candidates, key=lambda a: search.tensors(a)[1])
+            src = optimize(search, src, duration, radius, 12)
+        previous = src
+        yield src
+        if k == 1:
+            one = src
+
+
 def run(
     event,
     record_file,
@@ -180,12 +236,14 @@ def run(
     val = np.flatnonzero(data.fold == 1)
     test = np.flatnonzero(data.fold == 0)
     step = 32 if mode == "orbits" else 12
+    search_count = 20 if mode == "orbits" else (30 if full else 13)
+    search_step = 40 if mode == "orbits" else (20 if full else 28)
     search = Fit(
         event,
         data,
         green,
-        subsample(train, data.az, 20 if mode == "orbits" else (30 if full else 13)),
-        step=40 if mode == "orbits" else (20 if full else 28),
+        subsample(train, data.az, search_count),
+        step=search_step,
     )
     fits = [Fit(event, data, green, i, step) for i in (train, val, test)]
     table(
@@ -262,39 +320,10 @@ def run(
             flush=True,
         )
 
-    base_half = float(max(10, round(duration * 0.16 / 4) * 4))
-    short = float(max(8, round(base_half * 0.67 / 4) * 4))
-    one = None
-    for k in range(1, max_sources + 1):
-        src = solve_order(
-            search,
-            k,
-            depth if k == 1 else one,
-            duration,
-            radius,
-            base_half if k == 1 else short,
-            full,
-            models["free_" + str(k - 1)][0] if k > 1 else None,
-        )
-        if full:
-            # Duration and centroid time trade off at long period. Try several
-            # durations at each location, then move all centroids once more.
-            widths = np.unique(
-                np.maximum(
-                    6, np.round(base_half * np.array([0.5, 1.0, 1.5, 2.5]) / 2) * 2
-                )
-            )
-            for j in range(k):
-                candidates = [src.copy()]
-                for width in widths[widths <= src[j, 2]]:
-                    trial = src.copy()
-                    trial[j, 4] = width
-                    candidates.append(trial)
-                src = min(candidates, key=lambda a: search.tensors(a)[1])
-            src = optimize(search, src, duration, radius, 12)
+    for k, src in enumerate(
+        free_sources(search, max_sources, depth, duration, radius, full), 1
+    ):
         score("free_" + str(k), src)
-        if k == 1:
-            one = src
     # Sequential selection is blind to the final test stations. A new source
     # must lower selection-station residual energy by 5%. Grossly opposing
     # moments, depth artifacts or a tiny isolated source cannot justify an extra centroid.
@@ -393,17 +422,18 @@ def run(
             event,
             data,
             green,
-            subsample(np.flatnonzero((data.fold == 0) | (data.fold == 1)), data.az, 18),
-            step=40 if mode == "orbits" else 24,
+            subsample(
+                np.flatnonzero((data.fold == 0) | (data.fold == 1)),
+                data.az,
+                search_count,
+            ),
+            step=search_step,
         )
-        # The model order above is frozen before inspecting this diagnostic.
-        alt_one = solve_order(alt, 1, depth, duration, radius, base_half, False)
-        n = len(selected)
-        alt_src = (
-            alt_one
-            if n == 1
-            else solve_order(alt, n, alt_one, duration, radius, short, False)
-        )
+        # Freeze the selected order, then repeat the original location, time and
+        # duration search on separate stations at the same time sampling.
+        alt_src = list(free_sources(alt, len(selected), depth, duration, radius, full))[
+            -1
+        ]
         for j, (a, b) in enumerate(zip(selected, alt_src), 1):
             controls.append(
                 [
@@ -421,11 +451,7 @@ def run(
             test_src = selected.copy()
             test_src[:, 4] = np.maximum(4, np.round(test_src[:, 4] * factor))
             score("half_duration_x" + str(factor), test_src)
-        alternatives = (
-            (15, 40)
-            if mode == "orbits"
-            else sorted((8, 15, 20, 25, 30, 40), key=lambda z: abs(z - depth))[1:3]
-        )
+        alternatives = alternate_depths(depth, mode)
         for z in alternatives:
             name = f"PREM_{z}km" + ("_9h" if mode == "orbits" else "") + ".npz"
             if (Path(greens) / name).is_file():
@@ -524,14 +550,18 @@ def execute(
 ):
     from federated import exclusive
 
-    tag, periods, mode, duration, radius, depth, _ = settings(event)
+    tag, _, mode, _, _, depth, _ = settings(event)
     work = Path(work)
     root = work / "long_period" / event["event_name"]
+    if record_file is not None and not record_file.is_file():
+        raise FileNotFoundError(f"Displacement file does not exist: {record_file}")
     record_file = record_file or root / "observed.npz"
     if not record_file.is_file():
-        if not offline:
-            download(event, root / "FDSN", mode == "orbits")
-        prepare(event, [root / "FDSN"], record_file, mode == "orbits")
+        with exclusive(root / "records.lock"):
+            if not record_file.is_file():
+                if not offline:
+                    download(event, root / "FDSN", mode == "orbits")
+                prepare(event, [root / "FDSN"], record_file, mode == "orbits")
     greens = greens or work / "PREM"
     from run_rupture_imaging import distributed_file
 
@@ -551,7 +581,7 @@ def execute(
         if mode == "orbits":
             required.extend([15, 40])
     if preset == "full" and mode != "orbits":
-        required += sorted((8, 15, 20, 25, 30, 40), key=lambda z: abs(z - depth))[1:3]
+        required.extend(alternate_depths(depth, mode))
     for z in dict.fromkeys(required):
         filename = greens / (
             f"PREM_{z:g}km" + ("_9h" if mode == "orbits" else "") + ".npz"
@@ -584,7 +614,7 @@ if __name__ == "__main__":
     p.add_argument("--no-movie", action="store_true")
     a = p.parse_args()
     execute(
-        catalog_event(a.event),
+        reference_event(a.event),
         a.work,
         a.out,
         a.preset,

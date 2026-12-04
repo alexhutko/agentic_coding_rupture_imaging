@@ -1,0 +1,4 @@
+station	reason
+IU.TARA.00	gap or incomplete three-component 1 Hz record
+GE.VAL.	Conflicting StationXML for GE.VAL..LHZ, relative response difference 38.4, orientation difference 0 degrees
+X8.QM90.	nonfinite or constant seismogram

@@ -13,8 +13,9 @@ dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "pyproj", "request
 run_rupture_imaging = "run_rupture_imaging:main"
 
 [tool.setuptools]
+include-package-data = false
 package-dir = {"" = "codes", "resource_monitoring" = "resource_monitoring", "map_data" = "map_data", "rupture_imaging_catalog" = "catalog", "rupture_imaging_examples" = "examples", "rupture_imaging_calibrations" = "validation/sebp", "rupture_imaging_csbp" = "validation/compressive-sensing", "rupture_imaging_multicmt" = "validation/multi-cmt"}
-py-modules = ["run_rupture_imaging", "run_multi_cmt", "cmt_records", "cmt_greens", "cmt_inversion", "cmt_figures", "bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "movie_frames", "p_wave_sections", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events", "plot_event", "federated", "download_queue", "music", "imaging_options", "sebp", "fit_sebp", "compare_imaging", "radiation_lobes", "plot_paired_imaging", "comparison_figures", "calibrate_aftershocks", "compressive_sensing", "read_yin_csbp", "cs_records", "compare_first_p", "cs_inversion", "cs_figures", "run_CS", "run_MUSIC", "check_music_reference", "prepare_catalog_travel_times", "earthscope_archive", "publish_reference", "seed_observations"]
+py-modules = ["run_rupture_imaging", "run_multi_cmt", "cmt_records", "cmt_greens", "cmt_inversion", "cmt_figures", "compare_cmt_arrays", "reference_records", "bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "movie_frames", "p_wave_sections", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events", "plot_event", "federated", "download_queue", "music", "imaging_options", "sebp", "fit_sebp", "compare_imaging", "radiation_lobes", "plot_paired_imaging", "comparison_figures", "calibrate_aftershocks", "compressive_sensing", "read_yin_csbp", "cs_records", "compare_first_p", "cs_inversion", "cs_figures", "run_CS", "run_MUSIC", "check_music_reference", "prepare_catalog_travel_times", "earthscope_archive", "publish_reference", "seed_observations"]
 packages = ["resource_monitoring", "map_data", "rupture_imaging_catalog", "rupture_imaging_examples", "rupture_imaging_calibrations", "rupture_imaging_csbp", "rupture_imaging_multicmt"]
 
 [tool.setuptools.package-data]
@@ -22,5 +23,5 @@ map_data = ["*.txt"]
 rupture_imaging_catalog = ["array_alignment.tsv", "events.csv"]
 rupture_imaging_examples = ["Vanuatu_routes.tsv"]
 rupture_imaging_calibrations = ["*_Europe_transfer_SEBP.tsv", "*_Europe_withheld.tsv"]
-rupture_imaging_multicmt = ["global_cmt.tsv"]
-rupture_imaging_csbp = ["Tohoku_Yin_common_stations.tsv", "events/*/*/candidate_stations.tsv"]
+rupture_imaging_multicmt = ["global_cmt.tsv", "reference_record_files.tsv"]
+rupture_imaging_csbp = ["reference_record_files.tsv", "Tohoku_Yin_common_stations.tsv", "events/*/*/candidate_stations.tsv"]

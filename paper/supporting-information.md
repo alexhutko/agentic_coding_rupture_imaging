@@ -45,3 +45,7 @@ SEBP fits an offset and two horizontal slowness corrections at each station usin
 For each option we measure centroid displacement at common times after 10 s. Keep the station roster fixed while varying either weights, trace normalization and weights together, or the slowness correction. Weak patches and competing maxima can change the apparent path. [Median and largest centroid changes](../validation/station-treatments/centroid_changes.tsv) · [Movies at one-second source times](../validation/station-treatments/README.md)
 
 [Paper](README.md) · [User guide](../guides/README.md) · [Print supporting information](../pdfs/paper/supporting-information.pdf)
+
+## Multiple centroid moment tensors
+
+The global inversion fits three-component displacement in metres. It preserves the station gains and estimates a separate deviatoric tensor for each source. Residual energy is summed with the same station and window-length weights used in the inversion, then divided by weighted observed energy. Geographic source positions, origin-relative times and absolute tensor components are published for every model order. We repeat the same search on stations excluded from fitting and predict newly downloaded stations with the tensors fixed. Synthetic recovery, depth and duration tests, controls at published locations, and the six comparisons use the same PREM convention. [Independent forward and waveform tests](../validation/multi-cmt/README.md) · [Method and commands](../guides/multi-cmt.md)

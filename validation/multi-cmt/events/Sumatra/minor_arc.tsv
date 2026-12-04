@@ -1,0 +1,5 @@
+model	fit_error	selection_error	test_error	test_error_after_tensor_refit	refitted_summed_moment_Nm
+free_1	0.40772	0.33500	0.39653	0.37512	4.1660758e+22
+free_3	0.30294	0.24629	0.34087	0.34210	5.7766770e+22
+published_centroids_refit	0.27644	0.21586	0.31373	0.29233	8.0142092e+22
+published_double_couples	0.28247	0.19657	0.36642	0.29233	8.0142092e+22

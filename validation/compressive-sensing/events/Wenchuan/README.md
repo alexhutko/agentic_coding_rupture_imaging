@@ -1,5 +1,7 @@
 # 2008 Wenchuan, China, M7.9
 
+Both P arrays follow northeastward rupture at about 3 km/s. Moment release also progresses northeastward. The late centroid moves 90 km when the long-period stations change. [Four-method figure and movie](../../../../paper/comparisons/Wenchuan/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Wenchuan/README.md)
+
 At 0.2–0.6 Hz Alaska resolves northeastward migration at 2.81–3.06 km/s across the three methods. Europe gives 2.81–2.97 km/s at 0.3–1 Hz. In the wider regional band (0.3–1 Hz), the Alaskan BP estimate rises to 3.29 km/s. [Xu et al., Wenchuan rupture](https://doi.org/10.1029/2008GC002335)
 
 ![Wenchuan, accepted stations and aligned P arrivals](Wenchuan_station_arrays_and_P.png)

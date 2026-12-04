@@ -2,6 +2,14 @@
 
 Europe has a substantially longer track when either array may contribute times independently. At 26 times resolved by both arrays, the Australian span is only 39–55 km. Patches separated by time gaps do not establish the route between fault segments. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030)
 
+## Four methods
+
+![Four methods on both P arrays and the global long-period records at Wharton](Wharton_four_methods.png)
+
+**Relative radiation and absolute moment release.** Two long-period episodes progress west-southwest. The two P arrays resolve different bursts between them. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Wharton_four_methods.pdf) · [One-second movie](Wharton_four_methods.mp4) · [Time slices](Wharton_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Wharton/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Wharton/README.md)
+
+## Second-root BP and MUSIC
+
 ![Relative radiation paths for Wharton](Wharton_relative_radiation_paths.png)
 
 **Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Wharton_relative_radiation_paths.pdf)

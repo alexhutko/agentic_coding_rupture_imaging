@@ -142,6 +142,23 @@ def event_title(event):
     return f"{place}   ·   M{float(event['mag']):g}   ·   {event['utc'][:10]}"
 
 
+def sensitive_positions(out, xy, shortest_period):
+    """Flag a centroid that moves appreciably in a fit to disjoint stations.
+
+    Compare the displacement with half the nearest centroid separation and
+    one quarter wavelength at 4 km/s. The flag is a display diagnostic.
+    """
+    with (out / "station_sensitivity.tsv").open() as f:
+        shifts = [float(r["shift_km"]) for r in csv.DictReader(f, delimiter="\t")]
+    flagged = np.zeros(len(xy), dtype=bool)
+    for i, shift in enumerate(shifts):
+        separation = np.linalg.norm(xy - xy[i], axis=1)
+        separation[i] = np.inf
+        limit = min(float(shortest_period), np.min(separation) / 2)
+        flagged[i] = shift > limit
+    return flagged
+
+
 def source_figure(out, models, params, event):
     tag = params["event"]
     preferred = params["preferred"]
@@ -187,6 +204,7 @@ def source_figure(out, models, params, event):
             label=label,
             zorder=4,
         )
+    flagged = sensitive_positions(out, src[:, :2], params["period_short_s"])
     for j, (s, v) in enumerate(zip(src, x)):
         ball(
             ax,
@@ -196,7 +214,7 @@ def source_figure(out, models, params, event):
             COLORS[j % len(COLORS)],
         )
         ax.annotate(
-            f"{s[2]:.0f} s",
+            f"{s[2]:.0f} s" + (" †" if flagged[j] else ""),
             s[:2],
             xytext=(5, 8 if j % 2 == 0 else -14),
             textcoords="offset points",
@@ -263,7 +281,7 @@ def source_figure(out, models, params, event):
     order.grid(axis="y", color=".9")
     caption(
         fig,
-        "Beachball area scales with scalar moment. Triangles in time give each subevent’s fitted moment-rate history. "
+        "Beachball area scales with scalar moment. A dagger marks a location that changes with the station set. "
         "Station groups are independent. A value of 1 on the lower right is the error from predicting zero displacement.",
     )
     save(fig, out, tag + "_centroids_and_moment")
@@ -436,13 +454,14 @@ def animation(out, models, params, event):
     curve.set_title("Moment rate", fontsize=10)
     text = fig.text(0.5, 0.85, "", ha="center", fontsize=10)
     color = [COLORS[i % len(COLORS)] for i in range(len(src))]
+    flagged = sensitive_positions(out, src[:, :2], params["period_short_s"])
     ax.scatter(src[:, 0], src[:, 1], s=12, c="gray", marker="+", zorder=4)
     dots = ax.scatter(
         src[:, 0],
         src[:, 1],
         s=450 * m / m.max(),
-        c=color,
-        edgecolors="black",
+        facecolors=["none" if b else c for b, c in zip(flagged, color)],
+        edgecolors=[c if b else "black" for b, c in zip(flagged, color)],
         lw=0.6,
         zorder=3,
     )
@@ -460,7 +479,7 @@ def animation(out, models, params, event):
     fig.text(
         0.5,
         0.055,
-        "Circle area scales with moment rate at each second. The opening and closing maps show total subevent moment.",
+        "Circle area gives moment rate, or total moment on the first and last maps. Open circles mark station-sensitive locations.",
         ha="center",
         fontsize=7.4,
     )
@@ -514,3 +533,65 @@ def render(out, data, models, fits, params, event, movie=True):
     waveform_figure(out, models, fits, data, params, event)
     if movie:
         animation(out, models, params, event)
+
+
+def redraw_source(result, event, movie=True):
+    """Redraw centroids and the movie from the published moment tensors."""
+
+    def rows(name):
+        with (result / name).open() as f:
+            return list(csv.DictReader(f, delimiter="\t"))
+
+    params = {r["field"]: r["value"] for r in rows("settings.tsv")}
+    sources = rows("centroids.tsv")
+    models = {}
+    for row in rows("models.tsv"):
+        key = row["model"]
+        items = [s for s in sources if s["model"] == key]
+        src = np.array(
+            [
+                [
+                    float(s[k])
+                    for k in (
+                        "east_km",
+                        "north_km",
+                        "centroid_s",
+                        "depth_km",
+                        "half_duration_s",
+                    )
+                ]
+                for s in items
+            ]
+        )
+        x = np.array(
+            [
+                [
+                    float(s[k + "_Nm"]) / UNIT_MOMENT
+                    for k in ("Mrr", "Mtt", "Mrt", "Mrp", "Mtp")
+                ]
+                for s in items
+            ]
+        )
+        error = np.array(
+            [
+                float(row[k + "_residual_energy"])
+                for k in ("training", "selection", "test")
+            ]
+        )
+        models[key] = (src, x, error, float(row["moment_sum_over_net"]))
+    source_figure(result, models, params, event)
+    if movie:
+        animation(result, models, params, event)
+
+
+if __name__ == "__main__":
+    import argparse
+    from run_rupture_imaging import catalog_event
+
+    p = argparse.ArgumentParser(
+        description="Redraw the moment tensors and movie from their text tables."
+    )
+    p.add_argument("event")
+    p.add_argument("result", type=Path)
+    a = p.parse_args()
+    redraw_source(a.result, catalog_event(a.event))

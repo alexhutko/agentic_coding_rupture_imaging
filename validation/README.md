@@ -1,5 +1,7 @@
 # Data selection and BP parameter tuning
 
+[Four methods on six reference earthquakes](../paper/comparisons/README.md#four-methods-on-six-earthquakes) · [Multiple centroids, literature sources and independent predictions](multi-cmt/README.md)
+
 ## Data selection
 
 | Question | Evidence |

@@ -1,0 +1,6 @@
+station	reason
+G.CAN.00	gap or incomplete three-component 1 Hz record
+II.ASCN.00	gap or incomplete three-component 1 Hz record
+GE.MTE.	Conflicting StationXML for GE.MTE..LHZ, relative response difference 0.105, orientation difference 0 degrees
+YT.N140.	gap or incomplete three-component 1 Hz record
+YT.P061.	gap or incomplete three-component 1 Hz record

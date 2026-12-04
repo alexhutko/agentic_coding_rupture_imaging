@@ -2,6 +2,14 @@
 
 Both arrays resolve substantial north–south migration. On 102 times common to both arrays, Europe gives a larger extent than North America. The early MUSIC peak has a different physical meaning from the maximum BP power. [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118)
 
+## Four methods
+
+![Four methods on both P arrays and the global long-period records at Tohoku](Tohoku_four_methods.png)
+
+**Relative radiation and absolute moment release.** North American MUSIC peaks at 5 s. The largest moment centroid is at 62 s, and the strongest North American BP is at 98 s. The later long-period centroid is poorly located. Color gives source time after origin. All maps have common limits. Open circles in the CMT panel identify station-sensitive locations. [PDF](Tohoku_four_methods.pdf) · [One-second movie](Tohoku_four_methods.mp4) · [Time slices](Tohoku_four_methods_times.tsv) · [Long-period stations and waveform fits](../../../validation/multi-cmt/events/Tohoku/README.md) · [P stations and seismograms](../../../validation/compressive-sensing/events/Tohoku/README.md)
+
+## Second-root BP and MUSIC
+
 ![Relative radiation paths for Tohoku](Tohoku_relative_radiation_paths.png)
 
 **Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Tohoku_relative_radiation_paths.pdf)

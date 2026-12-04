@@ -18,7 +18,7 @@ from matplotlib.colors import Normalize
 from matplotlib.cm import ScalarMappable
 import numpy as np
 
-from cmt_figures import COLORS, bounds, event_title, region
+from cmt_figures import COLORS, bounds, event_title, region, sensitive_positions
 from run_multi_cmt import catalog_event
 
 EVENTS = ("Tohoku", "Illapel", "Gorkha", "Wharton", "Wenchuan", "Maule")
@@ -41,10 +41,10 @@ def settings(file):
     return {list(r.values())[0]: list(r.values())[1] for r in rows(file)}
 
 
-def observations(root, tag):
+def observations(root, tag, p_results=None, cmt_results=None):
     arrays = []
     for folder in sorted(
-        (root / "validation/compressive-sensing/events" / tag).glob("*/HF")
+        (p_results or root / "validation/compressive-sensing/events" / tag).glob("*/HF")
     ):
         par = settings(folder / "settings.tsv")
         tracks = rows(folder / "track.tsv")
@@ -71,7 +71,7 @@ def observations(root, tag):
         arrays.append((folder.parent.name, par, series))
     if len(arrays) != 2:
         raise ValueError(tag + " needs both reference arrays")
-    cmt = root / "validation/multi-cmt/events" / tag
+    cmt = cmt_results or root / "validation/multi-cmt/events" / tag
     meta = settings(cmt / "settings.tsv")
     sources = [
         r for r in rows(cmt / "centroids.tsv") if r["model"] == meta["preferred"]
@@ -94,8 +94,8 @@ def observations(root, tag):
     return arrays, meta, source
 
 
-def figure(root, tag, out, movie=True):
-    arrays, par, src = observations(root, tag)
+def figure(root, tag, out, movie=True, p_results=None, cmt_results=None):
+    arrays, par, src = observations(root, tag, p_results, cmt_results)
     event = catalog_event(par["catalog_id"])
     lat = float(event["lat"])
     lon = float(event["lon"])
@@ -110,20 +110,22 @@ def figure(root, tag, out, movie=True):
     start = min(
         -10, int(min(d[key][:, 0].min() for _, _, d in arrays for key in METHODS))
     )
-    end = int(
-        np.ceil(
-            max(
-                src[:, 2].max() + src[:, 4].max(),
-                max(d[key][:, 0].max() for _, _, d in arrays for key in METHODS),
-            )
-        )
+    cmt_folder = cmt_results or root / "validation/multi-cmt/events" / tag
+    model = rows(cmt_folder / "moment_rate.tsv")
+    model_times = np.array([int(r["time_after_origin_s"]) for r in model])
+    if not np.all(np.diff(model_times) == 1):
+        raise ValueError(f"Missing one-second moment-rate samples in {cmt_folder}")
+    end = max(
+        model_times[-1],
+        int(max(d[key][:, 0].max() for _, _, d in arrays for key in METHODS)),
     )
-    times = np.arange(start, end + 1)
-    rates = (
-        src[:, 3, None]
-        / src[:, 4, None]
-        * np.maximum(0, 1 - abs(times - src[:, 2, None]) / src[:, 4, None])
-    )
+    times = np.arange(min(start, model_times[0]), end + 1)
+    rates = np.zeros((len(src), len(times)))
+    for k in range(len(src)):
+        rates[k, model_times - times[0]] = [
+            float(r[f"centroid_{k + 1}_Nm_s"]) for r in model
+        ]
+
     norm = Normalize(
         0,
         max(
@@ -217,17 +219,30 @@ def figure(root, tag, out, movie=True):
     a.set(xlabel="", ylabel="", title="Multi-CMT   ·   global")
     a.title.set_fontsize(9)
     a.tick_params(labelsize=7)
+    flagged = sensitive_positions(
+        cmt_results or root / "validation/multi-cmt/events" / tag,
+        src[:, :2],
+        par["period_short_s"],
+    )
+    color = cmap(norm(src[:, 2]))
     cmt = a.scatter(
         src[:, 0],
         src[:, 1],
         s=140 * src[:, 3] / src[:, 3].max(),
-        c=src[:, 2],
-        norm=norm,
-        cmap=cmap,
-        edgecolors=INK,
-        lw=0.8,
+        facecolors=["none" if flag else c for flag, c in zip(flagged, color)],
+        edgecolors=[c if flag else INK for flag, c in zip(flagged, color)],
+        lw=1.2,
         zorder=7,
     )
+    for j, source in enumerate(src):
+        a.annotate(
+            f"{source[2]:.0f} s" + (" †" if flagged[j] else ""),
+            source[:2],
+            xytext=(4, 6 if j % 2 == 0 else -10),
+            textcoords="offset points",
+            fontsize=6.5,
+            bbox=dict(fc="white", ec="none", pad=0.4, alpha=0.82),
+        )
     a.text(
         0.02,
         0.02,
@@ -262,7 +277,7 @@ def figure(root, tag, out, movie=True):
         0.5,
         0.025,
         "P-wave panels show centers of compact sources. Arrows point toward each array. The star marks the catalog hypocenter.\n"
-        "Long-period circle area scales with subevent moment in the still and with moment rate in each one-second time slice.",
+        "CMT circle area gives subevent moment in the still and moment rate in the movie. Open circles (†) mark station-sensitive locations.",
         ha="center",
         fontsize=8,
     )
@@ -352,3 +367,93 @@ if __name__ == "__main__":
     p.add_argument("--no-movie", action="store_true")
     a = p.parse_args()
     figure(a.root, a.event, a.root / "paper/comparisons" / a.event, not a.no_movie)
+
+
+def suite_command(args, parser):
+    """Run all four estimators, or redraw a completed reference comparison."""
+    import copy
+    from cs_records import CASES
+    from reference_records import cmt_record
+    from run_CS import suite_command as p_comparison
+    from run_multi_cmt import execute
+
+    if args.example:
+        tag = "Wharton"
+    elif args.event:
+        tag = next((k for k in EVENTS if k.lower() == args.event.lower()), None)
+        if tag is None:
+            try:
+                row = catalog_event(args.event)
+                tag = next(
+                    (k for k in EVENTS if CASES[k][0] == row["event_name"]), None
+                )
+            except ValueError as exc:
+                parser.error(str(exc))
+    else:
+        parser.error(
+            "Choose --example or one of the six comparison earthquakes with --event"
+        )
+    if tag not in EVENTS:
+        parser.error("Available four-method comparisons: " + ", ".join(EVENTS))
+    if any(
+        (
+            args.array,
+            args.azimuth is not None,
+            args.end is not None,
+            args.origin,
+            args.latitude is not None,
+            args.longitude is not None,
+            args.magnitude is not None,
+            args.depth is not None,
+            args.name,
+            args.cs_band,
+            args.cs_penalty is not None,
+            args.matrix,
+            args.option_media,
+            args.trace_policy,
+            args.station_weights,
+            args.sebp_table,
+            args.calibration_dir,
+            args.corrections,
+            args.calibrators != "both",
+        )
+    ):
+        parser.error(
+            "The four-method reference comparison uses both published arrays, their common records and the event's primary frequency bands"
+        )
+    if args.cpus < 1:
+        parser.error("Choose a positive CPU count")
+    work = args.work.resolve()
+    out = (args.out or work / "results" / "four-methods" / tag / args.preset).resolve()
+    if args.from_results:
+        if any((args.max_sources, args.cmt_greens, args.cmt_records)):
+            parser.error(
+                "--from-results draws the measured source positions in the saved tables"
+            )
+        figure(args.from_results.resolve(), tag, out, args.movie)
+        print(out)
+        return 0
+    event = catalog_event(CASES[tag][0])
+    p_out = out / "P_arrays"
+    cmt = out / "long_period"
+    pa = copy.copy(args)
+    pa.method = "cs"
+    pa.example = False
+    pa.event = tag
+    pa.out = p_out
+    p_comparison(pa, parser)
+    observations = args.cmt_records or cmt_record(work, tag, args.offline)
+    execute(
+        event,
+        work,
+        cmt,
+        args.preset,
+        args.max_sources,
+        args.movie,
+        args.offline,
+        args.cmt_greens,
+        observations,
+    )
+    figure(work, tag, out, args.movie, p_out, cmt)
+    print(out)
+    return 0

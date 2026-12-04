@@ -4,13 +4,9 @@ Compressive sensing (CS) estimates where a small number of P-wave sources can ex
 
 ## Start with Tohoku
 
-After installing this project and FFmpeg, clone the authors’ aligned P seismograms into your working directory. The checkout contains the records for this example. If you used the sparse checkout in the main guide, include the CS station rosters before installing. [Installation](README.md#install-and-make-a-first-image) · [Authors’ archive](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
+After installation, the first command downloads the authors’ released P seismograms at the revision used here. Later calls reuse them. [Installation](README.md#install-and-make-a-first-image) · [Authors’ archive](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
 
 ```sh
-mkdir -p work/data/sources
-git clone https://github.com/yinjiuxun/CSBP.git work/data/sources/csbp-yin
-git -C work/data/sources/csbp-yin checkout a7cd021c9037928c745497a61fd18e399ff7f37a
-
 run_rupture_imaging --method CS --example --work work --preset fast
 run_rupture_imaging --method CS --example --work work --preset full
 ```
@@ -21,7 +17,7 @@ The Tohoku example uses 148 North American stations. Fast took **46 s** on two c
 
 The default regional band is 0.3–1 Hz. Wharton in Australia and Wenchuan in Alaska use 0.2–0.6 Hz. Use `--cs-band LF` for regional Tohoku at 0.1–0.2 Hz or Illapel at 0.08–0.5 Hz. To reproduce the study passbands select `published-HF` (0.5–1 Hz) or `published-LF` (0.05–0.2 Hz at Tohoku). All methods share the accepted station set within each band. The default CS damping is 0.6 times the station count. At 0.4 weaker bursts may enter the solution. [Passband comparison](../validation/passband-selection/README.md) · [Damping and published settings](../validation/compressive-sensing/README.md#reference-tests)
 
-These examples use a working directory containing the prepared BP event archive. Each event needs its accepted station list and render state under `results/backprojection/<event>/`, and its waveform and instrument files under `data/backprojection/<event>/`. The published suite includes Tohoku, Illapel, Gorkha, Wharton, Wenchuan and Maule. With `--event` alone, CS tries the two reference arrays listed for that earthquake.
+The command reads the prepared P records from the checkout or retrieves the published observations and verifies their checksum. If you already have the original BP archive in your work directory, it can also read the local station and waveform files. The published suite includes Tohoku, Illapel, Gorkha, Wharton, Wenchuan and Maule. With `--event` alone, CS tries the two reference arrays listed for that earthquake.
 
 ```sh
 run_rupture_imaging --method CS --event Illapel --array NA --cs-band LF --work work --preset full

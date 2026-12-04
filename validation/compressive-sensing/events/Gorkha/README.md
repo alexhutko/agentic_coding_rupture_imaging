@@ -1,5 +1,7 @@
 # 2015 Gorkha, Nepal, M7.8
 
+European P waves follow east-southeastward rupture. The global displacement supports one dominant centroid southeast of the hypocenter at 25 s. [Four-method figure and movie](../../../../paper/comparisons/Gorkha/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Gorkha/README.md)
+
 Europe resolves east-southeastward migration. CS gives 2.16 km/s and MUSIC 1.82 km/s. The BP centroid has too much scatter for the same monotonic fit. Alaska supplies only four common times over four seconds. Its apparent speed is undetermined. [Published Gorkha CS study](https://doi.org/10.1007/s11430-016-9006-0) · [Two-band rupture extents](https://doi.org/10.1029/2021AV000413)
 
 ![Gorkha, accepted stations and aligned P arrivals](Gorkha_station_arrays_and_P.png)
