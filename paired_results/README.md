@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 214/401
+Completed outcomes · Fast 401/401 · Full 225/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -209,23 +209,23 @@ Completed outcomes · Fast 401/401 · Full 214/401
 | 2012-09-30 · M 7.3 - 11 km WNW of San Agustín, Colombia | [4 arrays](2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/fast/README.md) | [4 arrays](2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/full/README.md) |
 | 2012-10-28 · M 7.8 - 206 km SW of Prince Rupert, Canada | [4 arrays](2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/fast/README.md) | [4 arrays](2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/full/README.md) |
 | 2012-11-07 · M 7.4 - 33 km S of Champerico, Guatemala | [4 arrays](2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/fast/README.md) | [4 arrays](2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/full/README.md) |
-| 2012-12-07 · M 7.3 - 234 km SE of ?funato, Japan | [4 arrays](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/fast/README.md) | Pending |
+| 2012-12-07 · M 7.3 - 234 km SE of ?funato, Japan | [4 arrays](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/fast/README.md) | [4 arrays](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/full/README.md) |
 | 2012-12-10 · M 7.1 - Banda Sea | [6 arrays](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/fast/README.md) | [6 arrays](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/full/README.md) |
 | 2013-01-05 · M 7.5 - 110 km SW of Edna Bay, Alaska | [4 arrays](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/fast/README.md) | [4 arrays](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md) |
 | 2013-02-06 · M 8.0 - 2013 Santa Cruz Islands Earthquake | [1 arrays](2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/fast/README.md) | [1 arrays](2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) |
-| 2013-02-06 · M 7.1 - 112 km WSW of Lata, Solomon Islands | [3 arrays](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/fast/README.md) | Pending |
+| 2013-02-06 · M 7.1 - 112 km WSW of Lata, Solomon Islands | [3 arrays](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/fast/README.md) | [3 arrays](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md) |
 | 2013-02-06 · M 7.0 - 33 km NW of Lata, Solomon Islands | [1 arrays](2013/2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts/fast/README.md) | [1 arrays](2013/2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts/full/README.md) |
 | 2013-02-08 · M 7.1 - 32 km SE of Lata, Solomon Islands | [3 arrays](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/fast/README.md) | Pending |
-| 2013-04-06 · M 7.0 - 260 km WSW of Abepura, Indonesia | [5 arrays](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/fast/README.md) | Pending |
-| 2013-04-16 · M 7.7 - 79 km ESE of Kh?sh, Iran | [7 arrays](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/fast/README.md) | Pending |
-| 2013-04-19 · M 7.2 - 252 km ENE of Kuril’sk, Russia | [4 arrays](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/fast/README.md) | Pending |
-| 2013-05-23 · M 7.4 - 292 km SW of Vaini, Tonga | [2 arrays](2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/fast/README.md) | Pending |
-| 2013-05-24 · M 8.3 - 2013 Sea of Okhotsk Earthquake | [4 arrays](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/fast/README.md) | Pending |
-| 2013-07-07 · M 7.3 - 190 km ENE of Kokopo, Papua New Guinea | [5 arrays](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/fast/README.md) | Pending |
-| 2013-07-15 · M 7.3 - South Sandwich Islands region | [2 arrays](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/fast/README.md) | Pending |
+| 2013-04-06 · M 7.0 - 260 km WSW of Abepura, Indonesia | [5 arrays](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/fast/README.md) | [5 arrays](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/full/README.md) |
+| 2013-04-16 · M 7.7 - 79 km ESE of Kh?sh, Iran | [7 arrays](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/fast/README.md) | [7 arrays](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/full/README.md) |
+| 2013-04-19 · M 7.2 - 252 km ENE of Kuril’sk, Russia | [4 arrays](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/fast/README.md) | [4 arrays](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/full/README.md) |
+| 2013-05-23 · M 7.4 - 292 km SW of Vaini, Tonga | [2 arrays](2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/fast/README.md) | [2 arrays](2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/full/README.md) |
+| 2013-05-24 · M 8.3 - 2013 Sea of Okhotsk Earthquake | [4 arrays](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/fast/README.md) | [4 arrays](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md) |
+| 2013-07-07 · M 7.3 - 190 km ENE of Kokopo, Papua New Guinea | [5 arrays](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/fast/README.md) | [5 arrays](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/full/README.md) |
+| 2013-07-15 · M 7.3 - South Sandwich Islands region | [2 arrays](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/fast/README.md) | [2 arrays](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md) |
 | 2013-08-30 · M 7.0 - 101 km SW of Atka, Alaska | [3 arrays](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/fast/README.md) | Pending |
-| 2013-09-24 · M 7.7 - 113 km NW of Bela, Pakistan | [5 arrays](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/fast/README.md) | Pending |
-| 2013-09-25 · M 7.1 - 16 km WSW of Atiquipa, Peru | [3 arrays](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/fast/README.md) | Pending |
+| 2013-09-24 · M 7.7 - 113 km NW of Bela, Pakistan | [5 arrays](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/fast/README.md) | [5 arrays](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) |
+| 2013-09-25 · M 7.1 - 16 km WSW of Atiquipa, Peru | [3 arrays](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/fast/README.md) | [3 arrays](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) |
 | 2013-10-15 · M 7.1 - 4 km SE of Sagbayan, Philippines | [2 arrays](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/fast/README.md) | Pending |
 | 2013-10-25 · M 7.1 - off the east coast of Honshu, Japan | [4 arrays](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/fast/README.md) | Pending |
 | 2013-11-17 · M 7.7 - Scotia Sea | [2 arrays](2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/fast/README.md) | Pending |
