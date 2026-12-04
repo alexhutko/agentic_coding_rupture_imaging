@@ -5,16 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 16:50:00 UTC
+RUPTURE IMAGING   2026-12-04 17:10:00 UTC
 AI dollars, estimated  $505.77 cumulative | cap $1000
 AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              231.5260 core-h | now 18.8 busy | peak 50.9 | cap 50
-CPU allocation         41 reserved (41 nice + 0 non-nice) | 39.8 available incl.
+Local CPU              237.2877 core-h | now 12.5 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 39.1 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.23 GB | cap 500 GB
+Project disk           306.43 GB | cap 500 GB
 AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   41 | within limits | reasoning floor xhigh; validation and
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -28,7 +28,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Fast 116/401 | full 0/401 event outcomes
+BP, MUSIC and CS        Fast 280/401 | full 0/401 event outcomes
 Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock
     calibration
                        only in full
@@ -66,16 +66,16 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 16:50:00 UTC
+RUPTURE IMAGING   2026-12-04 17:10:00 UTC
 AI dollars, estimated  $505.77 cumulative | cap $1000
 AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              231.5260 core-h | now 18.8 busy | peak 50.9 | cap 50
-CPU allocation         41 reserved (41 nice + 0 non-nice) | 39.8 available incl.
+Local CPU              237.2877 core-h | now 12.5 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 39.1 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.23 GB | cap 500 GB
+Project disk           306.43 GB | cap 500 GB
 AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   41 | within limits | reasoning floor xhigh; validation and
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -89,7 +89,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Fast 116/401 | full 0/401 event outcomes
+BP, MUSIC and CS        Fast 280/401 | full 0/401 event outcomes
 Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock
     calibration
                        only in full
@@ -139,16 +139,16 @@ five minutes to download.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 16:50:00 UTC
+RUPTURE IMAGING   2026-12-04 17:10:00 UTC
 AI dollars, estimated  $505.77 cumulative | cap $1000
 AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              231.5260 core-h | now 18.8 busy | peak 50.9 | cap 50
-CPU allocation         41 reserved (41 nice + 0 non-nice) | 39.8 available incl.
+Local CPU              237.2877 core-h | now 12.5 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 39.1 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.23 GB | cap 500 GB
+Project disk           306.43 GB | cap 500 GB
 AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   41 | within limits | reasoning floor xhigh; validation and
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -162,7 +162,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Fast 116/401 | full 0/401 event outcomes
+BP, MUSIC and CS        Fast 280/401 | full 0/401 event outcomes
 Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock
     calibration
                        only in full
@@ -227,16 +227,16 @@ migration.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 16:50:00 UTC
+RUPTURE IMAGING   2026-12-04 17:10:00 UTC
 AI dollars, estimated  $505.77 cumulative | cap $1000
 AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              231.5260 core-h | now 18.8 busy | peak 50.9 | cap 50
-CPU allocation         41 reserved (41 nice + 0 non-nice) | 39.8 available incl.
+Local CPU              237.2877 core-h | now 12.5 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 39.1 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           305.23 GB | cap 500 GB
+Project disk           306.43 GB | cap 500 GB
 AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   41 | within limits | reasoning floor xhigh; validation and
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -250,7 +250,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Fast 116/401 | full 0/401 event outcomes
+BP, MUSIC and CS        Fast 280/401 | full 0/401 event outcomes
 Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock
     calibration
                        only in full
