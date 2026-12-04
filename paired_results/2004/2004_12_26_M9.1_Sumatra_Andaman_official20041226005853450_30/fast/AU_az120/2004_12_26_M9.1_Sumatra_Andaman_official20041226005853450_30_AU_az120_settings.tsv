@@ -14,11 +14,15 @@ point_source_triangle_width_s	5.0
 waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0
-source_step_s	10.0
-reference_window_step_s	2.0
-source_end_s	580.0
+source_step_s	1.0
+source_start_s	-10.0
+accepted_stations	11
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	581.0
 requested_source_end_s	600.0
 neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	none
+primary_travel_times	Ordinary 1-D P times
 calibration_assessment	Ordinary 1-D P times
