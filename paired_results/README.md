@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 350/401
+Completed outcomes · Fast 401/401 · Full 353/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -354,13 +354,13 @@ Completed outcomes · Fast 401/401 · Full 350/401
 | 2023-01-09 · M 7.6 - Pulau Pulau Tanimbar, Indonesia | [1 arrays](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/fast/README.md) | [1 arrays](2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/full/README.md) |
 | 2023-01-18 · M 7.0 - 156 km NW of Tobelo, Indonesia | [1 arrays](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/fast/README.md) | [1 arrays](2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/full/README.md) |
 | 2023-02-06 · M 7.8 - Pazarcik earthquake, Kahramanmaras earthquake sequence | [3 arrays](2023/2023_02_06_M7.8_Pazarcik_us6000jllz/fast/README.md) | [3 arrays](2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md) |
-| 2023-02-06 · M 7.5 - Elbistan earthquake, Kahramanmaras earthquake sequence | [7 arrays](2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/fast/README.md) | Pending |
+| 2023-02-06 · M 7.5 - Elbistan earthquake, Kahramanmaras earthquake sequence | [7 arrays](2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/fast/README.md) | [7 arrays](2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) |
 | 2023-03-16 · M 7.0 - Kermadec Islands region | [2 arrays](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/fast/README.md) | [2 arrays](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) |
 | 2023-04-02 · M 7.0 - 40 km ESE of Ambunti, Papua New Guinea | [1 arrays](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/fast/README.md) | [1 arrays](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) |
-| 2023-04-14 · M 7.0 - Java, Indonesia | [2 arrays](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/fast/README.md) | Pending |
+| 2023-04-14 · M 7.0 - Java, Indonesia | [2 arrays](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/fast/README.md) | [2 arrays](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) |
 | 2023-04-24 · M 7.1 - Kermadec Islands, New Zealand | [2 arrays](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/fast/README.md) | Pending |
 | 2023-04-24 · M 7.1 - 171 km SSE of Teluk Dalam, Indonesia | [1 arrays](2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/fast/README.md) | Pending |
-| 2023-05-10 · M 7.6 - 82 km WNW of Hihifo, Tonga | [1 arrays](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/fast/README.md) | Pending |
+| 2023-05-10 · M 7.6 - 82 km WNW of Hihifo, Tonga | [1 arrays](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/fast/README.md) | [1 arrays](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.md) |
 | 2023-05-19 · M 7.7 - southeast of the Loyalty Islands | [5 arrays](2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/fast/README.md) | Pending |
 | 2023-05-20 · M 7.1 - southeast of the Loyalty Islands | [3 arrays](2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/fast/README.md) | Pending |
 | 2023-06-15 · M 7.2 - 274 km SW of Houma, Tonga | [5 arrays](2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/fast/README.md) | Pending |
