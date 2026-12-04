@@ -7,19 +7,19 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 19:10:00 UTC
-AI dollars, estimated  $505.77 cumulative | cap $1000
-AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              249.2018 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 19:20:00 UTC
+AI dollars, estimated  $509.44 cumulative | cap $1000
+AI time, estimated     max/standard 15.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              249.4826 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           313.64 GB | cap 500 GB
-Phase                  BP, MUSIC and CS catalog, fast preset. Four-method reference study
+Project disk           313.84 GB | cap 500 GB
+Phase                  BP, MUSIC and CS catalog, full preset. Four-method reference study
                        published.
-BP, MUSIC and CS        Fast 397/401 | full 0/401 event outcomes
+BP, MUSIC and CS        Fast 401/401 | full 7/401 event outcomes
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
-Current constraint     No investigator decision is pending. The catalog queues work under
-                       the shared host limits.
+Current constraint     Investigator requested code changes and comparison validation before
+                       the catalog restarts.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)

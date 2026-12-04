@@ -6,19 +6,19 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-04 19:10:00 UTC
-AI dollars, estimated  $505.77 cumulative | cap $1000
-AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              249.2018 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 19:20:00 UTC
+AI dollars, estimated  $509.44 cumulative | cap $1000
+AI time, estimated     max/standard 15.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              249.4826 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           313.64 GB | cap 500 GB
-AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           313.84 GB | cap 500 GB
+AI estimate through    2026-12-04 19:20:01 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  BP, MUSIC and CS catalog, fast preset. Four-method reference
+Phase                  BP, MUSIC and CS catalog, full preset. Four-method reference
     study
                        published.
 Catalog                401 events = 9 original references + 2 additional comparisons +
@@ -28,7 +28,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Fast 397/401 | full 0/401 event outcomes
+BP, MUSIC and CS        Fast 401/401 | full 7/401 event outcomes
 Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock
     calibration
                        only in full
@@ -40,23 +40,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator decision is pending. The catalog queues work
-    under
-                       the shared host limits.
-Questions for operator  No investigator decision is pending. |
-    Current_sticking_points.md
-The new three-method catalog is imaging all usable arrays from retained waveforms. Five
-                       additional regional apertures are tested at each eligible
-    earthquake.
+Current constraint     Investigator requested code changes and comparison validation
+    before
+                       the catalog restarts.
+Questions for operator  No decision is pending from the investigator. |
+                       Current_sticking_points.md
+All old catalog workers have been stopped. The comparison defaults and plotting routines
+    are
+                       being revised.
 Eight long-period moment inversions and six four-method comparisons have measured
     station
                        tests, source mechanisms and one-second movies.
-Next milestone         Follow catalog_comparisons/README.md and the three-method
-    controller
-                       and print receipts. Fast runs first. Full follows with aftershock
-                       corrections where independent locations support them. Check
-    failed
-                       event or movie receipts before submitting a duplicate.
+Next milestone         Compare the six reference earthquakes and method controls using
+    the
+                       retained records, inspect the maps and movies, then run the
+    401-event
+                       catalog at full resolution.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -65,10 +64,8 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
                        of records or 14/127 s with nine hours fitted.
 
 Resume here
-Follow catalog_comparisons/README.md and the three-method controller and print receipts.
-    Fast runs first. Full follows with aftershock corrections where independent
-    locations
-    support them. Check failed event or movie receipts before submitting a duplicate.
+Compare the six reference earthquakes and method controls using the retained records,
+    inspect the maps and movies, then run the 401-event catalog at full resolution.
 Tohoku, Illapel, Gorkha, Wharton, Wenchuan and Maule have BP, MUSIC, CS and multi-CMT
     comparisons. Kaikōura and Sumatra extend the long-period literature tests. The
     original
