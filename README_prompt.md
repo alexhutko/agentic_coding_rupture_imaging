@@ -6,15 +6,16 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-04 15:40:03 UTC
-AI dollars, estimated  $499.92 cumulative | cap $1000
-AI time, estimated     max/standard 15.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              207.2491 core-h | now 9.0 busy | peak 50.9 | cap 50
-CPU allocation         9 reserved (9 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:50:00 UTC
+AI dollars, estimated  $504.68 cumulative | cap $1000
+AI time, estimated     max/standard 15.40 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              209.3585 core-h | now 20.8 busy | peak 50.9 | cap 50
+CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           298.45 GB | cap 500 GB
-AI estimate through    2026-12-04 15:39:56 UTC | unpriced or missing 0
-Active worker groups   9 | within limits | reasoning floor xhigh; validation and
+Project disk           300.02 GB | cap 500 GB
+AI estimate through    2026-12-04 15:49:58 UTC | unpriced or missing 0
+Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -28,7 +29,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Fast 61/401 | full 0/401 event outcomes
+BP, MUSIC and CS        Fast 71/401 | full 0/401 event outcomes
 Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock
     calibration
                        only in full
