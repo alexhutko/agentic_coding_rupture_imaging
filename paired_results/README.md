@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 382/401
+Completed outcomes · Fast 401/401 · Full 383/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -389,7 +389,7 @@ Completed outcomes · Fast 401/401 · Full 382/401
 | 2025-07-28 · M 7.0 - Macquarie Island region | [3 arrays](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/fast/README.md) | [3 arrays](2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) |
 | 2025-07-29 · M 8.8 - 2025 Kamchatka Peninsula, Russia Earthquake | [3 arrays](2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/fast/README.md) | [3 arrays](2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.md) |
 | 2025-08-22 · M 7.5 - 2025 Southern Drake Passage Earthquake | [5 arrays](2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/fast/README.md) | [5 arrays](2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md) |
-| 2025-09-13 · M 7.4 - 105 km E of Petropavlovsk-Kamchatsky, Russia | [3 arrays](2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/fast/README.md) | Pending |
+| 2025-09-13 · M 7.4 - 105 km E of Petropavlovsk-Kamchatsky, Russia | [3 arrays](2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/fast/README.md) | [3 arrays](2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/full/README.md) |
 | 2025-09-18 · M 7.8 - 140 km E of Petropavlovsk-Kamchatsky, Russia | [3 arrays](2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/fast/README.md) | Pending |
 | 2025-10-10 · M 7.4 - 12 km E of Santiago, Philippines | [3 arrays](2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/fast/README.md) | Pending |
 | 2025-10-10 · M 7.6 - Drake Passage | [4 arrays](2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/fast/README.md) | Pending |
