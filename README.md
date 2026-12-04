@@ -7,19 +7,19 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 15:30:00 UTC
-AI dollars, estimated  $494.90 cumulative | cap $1000
-AI time, estimated     max/standard 15.09 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              203.8487 core-h | now 34.1 busy | peak 50.9 | cap 50
+RUPTURE IMAGING   2026-12-04 15:50:00 UTC
+AI dollars, estimated  $504.68 cumulative | cap $1000
+AI time, estimated     max/standard 15.40 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              209.3585 core-h | now 20.8 busy | peak 50.9 | cap 50
 CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.97 GB | cap 500 GB
+Project disk           300.02 GB | cap 500 GB
 Phase                  BP, MUSIC and CS catalog, fast preset. Four-method reference study
                        published.
+BP, MUSIC and CS        Fast 71/401 | full 0/401 event outcomes
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
-Current constraint     No investigator decision is pending. Published multi-CMT limits
-                       include the late northern Sumatra rupture and the late Tohoku
-                       centroid.
+Current constraint     No investigator decision is pending. The catalog queues work under
+                       the shared host limits.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
@@ -34,7 +34,9 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 ## Where to start
 
-**Method guides** · [Backprojection](guides/backprojection.md) · [MUSIC](guides/music.md) · [Compressive sensing](guides/compressive-sensing.md) · [Multiple centroid moment tensors](guides/multi-cmt.md). Each guide opens with the source papers, code provenance, fast and full runtimes, and the length of record needed. [Choose a method](guides/README.md) · [Four methods on six earthquakes](paper/comparisons/README.md)
+**Method guides** · [Backprojection](guides/backprojection.md) · [MUSIC](guides/music.md) · [Compressive sensing](guides/compressive-sensing.md) · [Multiple centroid moment tensors](guides/multi-cmt.md). The guide tables give fast and full runtimes and the length of record needed. [Choose a method](guides/README.md) · [Four methods on six earthquakes](paper/comparisons/README.md)
+
+**Scientific and software credit.** The BP code follows the investigator’s Backprojection implementation and the IRIS DMC algorithm. MUSIC follows Meng, Bao and Feng’s MATLAB release. CS follows Yin’s MATLAB implementation and the work of Yao, Gerstoft, Shearer and Mecklenbräuker and of Yin, Denolle and Yao. Multi-CMT is an independent Python implementation of the long-period methods of Tsai and colleagues and Duputel and colleagues, using Wang and colleagues’ Fortran QSSP. [IRIS DMC BP](https://doi.org/10.17611/dp/bp.code.1) · [MUSICBP](https://github.com/lsmeng/MUSICBP) · [CSBP](https://github.com/yinjiuxun/CSBP) · [Multi-CMT sources](guides/multi-cmt.md) · [References and data credits](REFERENCES.md)
 
 | I want to… | Open |
 |---|---|
