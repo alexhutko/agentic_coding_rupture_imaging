@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 67/401
+Completed outcomes · Fast 401/401 · Full 69/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -31,7 +31,7 @@ Completed outcomes · Fast 401/401 · Full 67/401
 | 2001-02-24 · M 7.1 - 137 km WNW of Ternate, Indonesia | [5 arrays](2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/fast/README.md) | Pending |
 | 2001-06-03 · M 7.2 - Kermadec Islands, New Zealand | [3 arrays](2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/fast/README.md) | [3 arrays](2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) |
 | 2001-06-23 · M 8.4 - 6 km SSW of Atico, Peru | [3 arrays](2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/fast/README.md) | [3 arrays](2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) |
-| 2001-07-07 · M 7.6 - 51 km SW of Punta de Bombón, Peru | [3 arrays](2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/fast/README.md) | Pending |
+| 2001-07-07 · M 7.6 - 51 km SW of Punta de Bombón, Peru | [3 arrays](2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/fast/README.md) | [3 arrays](2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) |
 | 2001-08-21 · M 7.1 - 295 km NE of Gisborne, New Zealand | [1 arrays](2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/fast/README.md) | Pending |
 | 2001-10-12 · M 7.0 - 69 km SSE of Inarajan Village, Guam | [5 arrays](2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/fast/README.md) | Pending |
 | 2001-10-19 · M 7.5 - 155 km E of Kendari, Indonesia | [3 arrays](2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/fast/README.md) | Pending |
@@ -137,7 +137,7 @@ Completed outcomes · Fast 401/401 · Full 67/401
 | 2009-01-03 · M 7.7 - 140 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/fast/README.md) | Pending |
 | 2009-01-03 · M 7.4 - 86 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/fast/README.md) | Pending |
 | 2009-01-15 · M 7.4 - east of the Kuril Islands | [6 arrays](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/fast/README.md) | Pending |
-| 2009-02-11 · M 7.2 - 196 km SSE of Sarangani, Philippines | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/fast/README.md) | Pending |
+| 2009-02-11 · M 7.2 - 196 km SSE of Sarangani, Philippines | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/fast/README.md) | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) |
 | 2009-02-18 · M 7.0 - Kermadec Islands region | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/fast/README.md) | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md) |
 | 2009-03-19 · M 7.6 - 191 km S of ‘Ohonua, Tonga | [4 arrays](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/fast/README.md) | Pending |
 | 2009-05-28 · M 7.3 - 46 km NW of Guanaja, Honduras | [2 arrays](2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/fast/README.md) | Pending |
