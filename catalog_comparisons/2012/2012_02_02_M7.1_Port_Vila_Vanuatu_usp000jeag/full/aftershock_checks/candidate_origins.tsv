@@ -1,0 +1,9 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status
+usp000jehw	2012-02-05T16:40:39.160Z	-17.948	167.226	8	6.1		reviewed
+usp000jed1	2012-02-03T03:46:21.150Z	-17.378	167.277	8	6.1		reviewed
+usp000jebu	2012-02-02T19:20:46.930Z	-18.011	167.791	18.5	5		reviewed
+usp000jg6n	2012-03-13T23:16:16.510Z	-17.599	166.983	10	5.1		reviewed
+usp000jebc	2012-02-02T16:11:35.950Z	-17.717	167.429	10	5.1		reviewed
+usp000jegg	2012-02-04T20:10:12.940Z	-18.026	167.423	10	5		reviewed
+usp000jevr	2012-02-13T03:32:05.670Z	-17.552	167.233	22.9	5		reviewed
+usp000jfmk	2012-03-01T00:59:59.990Z	-17.893	167.45	5.4	5.1		reviewed
