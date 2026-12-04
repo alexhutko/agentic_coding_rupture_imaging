@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 177/401
+Completed outcomes · Fast 401/401 · Full 179/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -166,7 +166,7 @@ Completed outcomes · Fast 401/401 · Full 177/401
 | 2010-07-18 · M 7.3 - New Britain region, Papua New Guinea | [5 arrays](2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/fast/README.md) | [5 arrays](2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/full/README.md) |
 | 2010-07-23 · M 7.3 - 68 km W of Gadung, Philippines | [5 arrays](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/fast/README.md) | [5 arrays](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/full/README.md) |
 | 2010-07-23 · M 7.6 - 61 km W of Bantogon, Philippines | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/fast/README.md) | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md) |
-| 2010-07-23 · M 7.5 - 72 km S of Panubigan, Philippines | [4 arrays](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/fast/README.md) | Pending |
+| 2010-07-23 · M 7.5 - 72 km S of Panubigan, Philippines | [4 arrays](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/fast/README.md) | [4 arrays](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.md) |
 | 2010-08-04 · M 7.0 - 72 km ESE of Kimbe, Papua New Guinea | [5 arrays](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/fast/README.md) | Pending |
 | 2010-08-10 · M 7.3 - 33 km NW of Port-Vila, Vanuatu | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/fast/README.md) | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/full/README.md) |
 | 2010-08-12 · M 7.1 - Ecuador | [3 arrays](2010/2010_08_12_M7.1_Ecuador_usp000hj05/fast/README.md) | Pending |
@@ -182,7 +182,7 @@ Completed outcomes · Fast 401/401 · Full 177/401
 | 2011-03-09 · M 7.3 - 120 km SE of ?funato, Japan | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/fast/README.md) | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md) |
 | 2011-03-11 · M 9.1 - 2011 Great Tohoku Earthquake, Japan | [8 arrays](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/fast/README.md) | Pending |
 | 2011-03-11 · M 7.9 - 47 km E of ?arai, Japan | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/fast/README.md) | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) |
-| 2011-03-11 · M 7.7 - 272 km ESE of Kamaishi, Japan | [1 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/fast/README.md) | Pending |
+| 2011-03-11 · M 7.7 - 272 km ESE of Kamaishi, Japan | [1 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/fast/README.md) | [1 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md) |
 | 2011-04-07 · M 7.1 - 29 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/fast/README.md) | Pending |
 | 2011-06-24 · M 7.3 - Fox Islands, Aleutian Islands, Alaska | [2 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/fast/README.md) | Pending |
 | 2011-07-06 · M 7.6 - Kermadec Islands region | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/fast/README.md) | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.md) |
