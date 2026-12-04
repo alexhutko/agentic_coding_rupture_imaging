@@ -1,6 +1,6 @@
 # Wenchuan, China · M7.9 · 2008-05-12
 
-This development comparison used the 719 channel files and responses available at 2026-12-02 09:05:13 UTC. The wider federated search is continuing.
+The all-network federated search identified 1870 stations. A continuous vertical P record and response were available at 1095 stations. Stations still affected by provider errors numbered 75.
 
 [Recording networks and data citations](Network_credits.md) · [Backprojection methods and map sources](../../REFERENCES.md) · [USGS earthquake record](https://earthquake.usgs.gov/earthquakes/eventpage/usp000g650)
 
@@ -14,12 +14,15 @@ Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the re
 
 | Array | Candidate stations | Stations used | Band (Hz) | Strongest beam (s) | Half-power response (km) |
 |---|---:|---:|---|---:|---|
-| [Europe (azimuth 315°)](EU_az315/README.md) | 434 | 215 | 0.25–1 | 57 | 76 × 48 |
-| [Alaska (azimuth 20°)](AK_az020/README.md) | 53 | 37 | 0.25–1 | 53 | 78 × 43 |
-| [Australia (azimuth 165°)](AU_az165/README.md) | 52 | 31 | 0.25–1 | 53 | 68 × 33 |
-| [Africa (azimuth 245°)](AF_az245/README.md) | 28 | 27 | 0.25–1 | 56 | 99 × 35 |
-| [Australia (azimuth 115°)](AU_az115/README.md) | 18 | 15 | 0.25–1 | 54 | 70 × 38 |
-| [Global (GSN)](GLOBAL_LF/README.md) | 51 | 39 | 0.05–0.25 | 30 | 44 × 40 |
+| [Europe (azimuth 320°)](EU_az320/README.md) | 724 | 634 | 0.25–1 | 57 | 76 × 48 |
+| [Alaska (azimuth 20°)](AK_az020/README.md) | 134 | 102 | 0.25–1 | 53 | 74 × 43 |
+| [Australia (azimuth 165°)](AU_az165/README.md) | 86 | 40 | 0.25–1 | 54 | 131 × 32 |
+| [Africa (azimuth 270°)](AF_az270/README.md) | 69 | 66 | 0.25–1 | 54 | 81 × 36 |
+| [Australia (azimuth 115°)](AU_az115/README.md) | 38 | 16 | 0.25–1 | 54 | 63 × 37 |
+| [Europe (azimuth 0°)](EU_az000/README.md) | 18 | 16 | 0.25–1 | 31 | 294 × 109 |
+| [Southeast Asia (azimuth 184°)](SEA_az184/README.md) | 65 | 35 | 0.25–1 | 54 | 547 × 83 |
+| [West Asia (azimuth 299°)](WA_az299/README.md) | 68 | 59 | 0.25–1 | 24 | 138 × 100 |
+| [Global (GSN)](GLOBAL_LF/README.md) | 53 | 49 | 0.05–0.25 | 30 | 43 × 41 |
 
 ![Independent source images from each array](Wenchuan_fig5_arrays.png)
 
@@ -29,15 +32,18 @@ Wenchuan, China. Figure 5. All arrays for the event of 2008-05-12T06:28:01 (M 7.
 
 One row per source time, in the six-column EarthScope format. Individual array files retain the calculated beam power. The combined image gives equal weight to the normalized regional images.
 
-| Array | Signed Nth-root stack | Linear stack |
-|---|---|---|
-| Europe (azimuth 315°) | [Peak amplitudes](EU_az315/Wenchuan_EU_az315_PeakAmps.txt) | [Peak amplitudes](EU_az315/Wenchuan_EU_az315_linear_PeakAmps.txt) |
-| Alaska (azimuth 20°) | [Peak amplitudes](AK_az020/Wenchuan_AK_az020_PeakAmps.txt) | [Peak amplitudes](AK_az020/Wenchuan_AK_az020_linear_PeakAmps.txt) |
-| Australia (azimuth 165°) | [Peak amplitudes](AU_az165/Wenchuan_AU_az165_PeakAmps.txt) | [Peak amplitudes](AU_az165/Wenchuan_AU_az165_linear_PeakAmps.txt) |
-| Africa (azimuth 245°) | [Peak amplitudes](AF_az245/Wenchuan_AF_az245_PeakAmps.txt) | [Peak amplitudes](AF_az245/Wenchuan_AF_az245_linear_PeakAmps.txt) |
-| Australia (azimuth 115°) | [Peak amplitudes](AU_az115/Wenchuan_AU_az115_PeakAmps.txt) | [Peak amplitudes](AU_az115/Wenchuan_AU_az115_linear_PeakAmps.txt) |
-| Global (GSN) | [Peak amplitudes](GLOBAL_LF/Wenchuan_GLOBAL_LF_PeakAmps.txt) | [Peak amplitudes](GLOBAL_LF/Wenchuan_GLOBAL_LF_linear_PeakAmps.txt) |
-| Combined regional image | [Peak amplitudes](Wenchuan_COMBINED_PeakAmps.txt) | [Peak amplitudes](Wenchuan_COMBINED_linear_PeakAmps.txt) |
+| Array | Second-root BP (N = 2) |
+|---|---|
+| Europe (azimuth 320°) (N=634) | [Peak beam power](EU_az320/Wenchuan_EU_az320_PeakAmps.txt) |
+| Alaska (azimuth 20°) (N=102) | [Peak beam power](AK_az020/Wenchuan_AK_az020_PeakAmps.txt) |
+| Australia (azimuth 165°) (N=40) | [Peak beam power](AU_az165/Wenchuan_AU_az165_PeakAmps.txt) |
+| Africa (azimuth 270°) (N=66) | [Peak beam power](AF_az270/Wenchuan_AF_az270_PeakAmps.txt) |
+| Australia (azimuth 115°) (N=16) | [Peak beam power](AU_az115/Wenchuan_AU_az115_PeakAmps.txt) |
+| Europe (azimuth 0°) (N=16) | [Peak beam power](EU_az000/Wenchuan_EU_az000_PeakAmps.txt) |
+| Southeast Asia (azimuth 184°) (N=35) | [Peak beam power](SEA_az184/Wenchuan_SEA_az184_PeakAmps.txt) |
+| West Asia (azimuth 299°) (N=59) | [Peak beam power](WA_az299/Wenchuan_WA_az299_PeakAmps.txt) |
+| Global (GSN) (N=49) | [Peak beam power](GLOBAL_LF/Wenchuan_GLOBAL_LF_PeakAmps.txt) |
+| Combined regional image | [Peak beam power](Wenchuan_COMBINED_PeakAmps.txt) |
 
 ## Comparison with EarthScope
 
@@ -45,15 +51,16 @@ Each pair uses a common catalog time origin. The separation below is between the
 
 | Array used here | EarthScope array | N here | N EarthScope | Peak here (s) | Peak at EarthScope (s) | Separation (km) | Correlation |
 |---|---|---:|---:|---:|---:|---:|---:|
-| [Australia (azimuth 165°)](AU_az165/README.md) | AU | 31 | unreported | 53.0 | 51.4 | 21 | 0.86 |
-| [Australia (azimuth 115°)](AU_az115/README.md) | AU | 15 | unreported | 54.0 | 51.4 | 22 | 0.65 |
-| [Europe (azimuth 315°)](EU_az315/README.md) | EU | 215 | unreported | 57.0 | 26.4 | 86 | 0.79 |
-| [Global (GSN)](GLOBAL_LF/README.md) | GSN | 39 | unreported | 30.0 | 27.4 | 22 | 0.92 |
-| [Alaska (azimuth 20°)](AK_az020/README.md) | NA | 37 | unreported | 53.0 | 32.4 | 61 | 0.78 |
+| [Australia (azimuth 165°)](AU_az165/README.md) | AU | 40 | unreported | 54.0 | 51.4 | 9 | 0.83 |
+| [Australia (azimuth 115°)](AU_az115/README.md) | AU | 16 | unreported | 54.0 | 51.4 | 19 | 0.68 |
+| [Europe (azimuth 320°)](EU_az320/README.md) | EU | 634 | unreported | 57.0 | 26.4 | 83 | 0.80 |
+| [Europe (azimuth 0°)](EU_az000/README.md) | EU | 16 | unreported | 31.0 | 26.4 | 12 | 0.73 |
+| [Global (GSN)](GLOBAL_LF/README.md) | GSN | 49 | unreported | 30.0 | 27.4 | 24 | 0.90 |
+| [Alaska (azimuth 20°)](AK_az020/README.md) | NA | 102 | unreported | 53.0 | 32.4 | 60 | 0.78 |
 
 [Numerical comparison](EarthScope-comparison.tsv) · [EarthScope archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2008/es-dp-bp_eseid-2695921/)
 
-[Measurements for the linear and second-root stacks](array-results.csv)
+[Second-root BP measurements](array-results.csv)
 
 ## What the Wenchuan images resolve
 

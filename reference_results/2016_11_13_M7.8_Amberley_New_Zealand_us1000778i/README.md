@@ -1,6 +1,6 @@
 # Kaikōura, New Zealand · M7.8 · 2016-11-13
 
-The all-network federated search identified 608 stations. A continuous vertical P record and response were available at 431 stations. Stations still affected by provider errors numbered 45.
+The all-network federated search identified 608 stations. A continuous vertical P record and response were available at 431 stations. Stations still affected by provider errors numbered 0.
 
 [Recording networks and data citations](Network_credits.md) · [Backprojection methods and map sources](../../REFERENCES.md) · [USGS earthquake record](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i)
 
@@ -14,13 +14,15 @@ Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Colors identify
 
 | Array | Candidate stations | Stations used | Band (Hz) | Strongest beam (s) | Half-power response (km) |
 |---|---:|---:|---|---:|---|
-| [Australia (azimuth 300°)](AU_az300/README.md) | 157 | 80 | 0.25–1 | 14 | 55 × 50 |
-| [Antarctica (azimuth 155°)](Antarctica_az155/README.md) | 77 | 64 | 0.25–1 | 67 | 112 × 67 |
-| [South America (azimuth 155°)](SA_az155/README.md) | 70 | 38 | 0.25–1 | 63 | 271 × 122 |
-| [East Asia (azimuth 315°)](JP_az315/README.md) | 29 | 22 | 0.25–1 | 13 | 154 × 48 |
-| [Antarctica (azimuth 200°)](ANT_az200/README.md) | 22 | 21 | 0.25–1 | 18 | 90 × 40 |
-| [South America (azimuth 105°)](SA_az105/README.md) | 16 | 14 | 0.25–1 | 78 | 267 × 52 |
-| [Global (GSN)](GLOBAL_LF/README.md) | 35 | 12 | 0.05–0.25 | 68 | 131 × 62 |
+| [Australia (azimuth 300°)](AU_az300/README.md) | 157 | 63 | 0.25–1 | 14 | 76 × 56 |
+| [Antarctica (azimuth 155°)](Antarctica_az155/README.md) | 77 | 64 | 0.25–1 | 66 | 115 × 74 |
+| [South America (azimuth 155°)](SA_az155/README.md) | 70 | 39 | 0.25–1 | 64 | 209 × 103 |
+| [East Asia (azimuth 315°)](JP_az315/README.md) | 29 | 18 | 0.25–1 | 13 | 155 × 49 |
+| [Antarctica (azimuth 200°)](ANT_az200/README.md) | 22 | 19 | 0.25–1 | 18 | 99 × 49 |
+| [South America (azimuth 105°)](SA_az105/README.md) | 16 | 13 | 0.25–1 | 77 | 671 × 202 |
+| [Japan and Korea (azimuth 329°)](JK_az329/README.md) | 24 | 16 | 0.25–1 | 12 | 329 × 110 |
+| [Southeast Asia (azimuth 298°)](SEA_az298/README.md) | 84 | 46 | 0.25–1 | 14 | 84 × 75 |
+| [Global (GSN)](GLOBAL_LF/README.md) | 35 | 12 | 0.05–0.25 | 68 | 132 × 62 |
 
 ![Independent source images from each array](Kaikoura_fig5_arrays.png)
 
@@ -30,16 +32,18 @@ Kaikōura, New Zealand. Figure 5. All arrays for the event of 2016-11-13T11:02:5
 
 One row per source time, in the six-column EarthScope format. Individual array files retain the calculated beam power. The combined image gives equal weight to the normalized regional images.
 
-| Array | Signed Nth-root stack | Linear stack |
-|---|---|---|
-| Australia (azimuth 300°) | [Peak amplitudes](AU_az300/Kaikoura_AU_az300_PeakAmps.txt) | [Peak amplitudes](AU_az300/Kaikoura_AU_az300_linear_PeakAmps.txt) |
-| Antarctica (azimuth 155°) | [Peak amplitudes](Antarctica_az155/Kaikoura_Antarctica_az155_PeakAmps.txt) | [Peak amplitudes](Antarctica_az155/Kaikoura_Antarctica_az155_linear_PeakAmps.txt) |
-| South America (azimuth 155°) | [Peak amplitudes](SA_az155/Kaikoura_SA_az155_PeakAmps.txt) | [Peak amplitudes](SA_az155/Kaikoura_SA_az155_linear_PeakAmps.txt) |
-| East Asia (azimuth 315°) | [Peak amplitudes](JP_az315/Kaikoura_JP_az315_PeakAmps.txt) | [Peak amplitudes](JP_az315/Kaikoura_JP_az315_linear_PeakAmps.txt) |
-| Antarctica (azimuth 200°) | [Peak amplitudes](ANT_az200/Kaikoura_ANT_az200_PeakAmps.txt) | [Peak amplitudes](ANT_az200/Kaikoura_ANT_az200_linear_PeakAmps.txt) |
-| South America (azimuth 105°) | [Peak amplitudes](SA_az105/Kaikoura_SA_az105_PeakAmps.txt) | [Peak amplitudes](SA_az105/Kaikoura_SA_az105_linear_PeakAmps.txt) |
-| Global (GSN) | [Peak amplitudes](GLOBAL_LF/Kaikoura_GLOBAL_LF_PeakAmps.txt) | [Peak amplitudes](GLOBAL_LF/Kaikoura_GLOBAL_LF_linear_PeakAmps.txt) |
-| Combined regional image | [Peak amplitudes](Kaikoura_COMBINED_PeakAmps.txt) | [Peak amplitudes](Kaikoura_COMBINED_linear_PeakAmps.txt) |
+| Array | Second-root BP (N = 2) |
+|---|---|
+| Australia (azimuth 300°) (N=63) | [Peak beam power](AU_az300/Kaikoura_AU_az300_PeakAmps.txt) |
+| Antarctica (azimuth 155°) (N=64) | [Peak beam power](Antarctica_az155/Kaikoura_Antarctica_az155_PeakAmps.txt) |
+| South America (azimuth 155°) (N=39) | [Peak beam power](SA_az155/Kaikoura_SA_az155_PeakAmps.txt) |
+| East Asia (azimuth 315°) (N=18) | [Peak beam power](JP_az315/Kaikoura_JP_az315_PeakAmps.txt) |
+| Antarctica (azimuth 200°) (N=19) | [Peak beam power](ANT_az200/Kaikoura_ANT_az200_PeakAmps.txt) |
+| South America (azimuth 105°) (N=13) | [Peak beam power](SA_az105/Kaikoura_SA_az105_PeakAmps.txt) |
+| Japan and Korea (azimuth 329°) (N=16) | [Peak beam power](JK_az329/Kaikoura_JK_az329_PeakAmps.txt) |
+| Southeast Asia (azimuth 298°) (N=46) | [Peak beam power](SEA_az298/Kaikoura_SEA_az298_PeakAmps.txt) |
+| Global (GSN) (N=12) | [Peak beam power](GLOBAL_LF/Kaikoura_GLOBAL_LF_PeakAmps.txt) |
+| Combined regional image | [Peak beam power](Kaikoura_COMBINED_PeakAmps.txt) |
 
 ## Comparison with EarthScope
 
@@ -47,14 +51,14 @@ Each pair uses a common catalog time origin. The separation below is between the
 
 | Array used here | EarthScope array | N here | N EarthScope | Peak here (s) | Peak at EarthScope (s) | Separation (km) | Correlation |
 |---|---|---:|---:|---:|---:|---:|---:|
-| [Australia (azimuth 300°)](AU_az300/README.md) | AU | 80 | unreported | 14.0 | 14.7 | 14 | 0.91 |
-| [Australia (azimuth 300°)](AU_az300/README.md) | EU | 80 | unreported | 14.0 | 16.7 | 14 | 0.94 |
-| [East Asia (azimuth 315°)](JP_az315/README.md) | EU | 22 | unreported | 13.0 | 16.7 | 14 | 0.82 |
+| [Australia (azimuth 300°)](AU_az300/README.md) | AU | 63 | unreported | 14.0 | 14.7 | 12 | 0.90 |
+| [Australia (azimuth 300°)](AU_az300/README.md) | EU | 63 | unreported | 14.0 | 16.7 | 12 | 0.91 |
+| [East Asia (azimuth 315°)](JP_az315/README.md) | EU | 18 | unreported | 13.0 | 16.7 | 15 | 0.82 |
 | [Global (GSN)](GLOBAL_LF/README.md) | GSN | 12 | unreported | 68.0 | 70.7 | 71 | 0.82 |
 
 [Numerical comparison](EarthScope-comparison.tsv) · [EarthScope archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2016/es-dp-bp_eseid-5197722/)
 
-[Measurements for the linear and second-root stacks](array-results.csv)
+[Second-root BP measurements](array-results.csv)
 
 ## What the Kaikōura images resolve
 

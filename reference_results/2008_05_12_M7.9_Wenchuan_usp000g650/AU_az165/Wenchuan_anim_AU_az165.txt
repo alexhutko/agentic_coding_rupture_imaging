@@ -5,4 +5,4 @@ open circle marks an isolated observed peak above the plotting threshold, or a p
 above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A
 dot in the lower left margin denotes an identically zero field with no unique location. The traces
 below show peak power relative to the maximum over time for each column. Australia (azimuth 165°). N
-stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

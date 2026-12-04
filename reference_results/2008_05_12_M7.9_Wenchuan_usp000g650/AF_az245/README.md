@@ -8,7 +8,7 @@ The station table identifies the vertical channels used in these figures. The ev
 
 ## Peak power at every source time
 
-[Signed Nth-root stack](Wenchuan_AF_az245_PeakAmps.txt) · [Linear stack](Wenchuan_AF_az245_linear_PeakAmps.txt)
+[Signed Nth-root stack](Wenchuan_AF_az245_PeakAmps.txt)
 
 Each text file has one row per second, including weak arrivals and the pre-origin noise. `Time` is seconds from catalog origin. `Lat` and `Lon` give the strongest observed grid cell in degrees north and east. `DataPeak` and `DataMedian` are the maximum and median observed beam power over grid cells with direct P coverage. `ARFPeak` is the maximum point-source beam power at the same time. These three columns retain their calculated scale after trace normalization. Divide each observed column by the largest DataPeak to reproduce relative observed power. Divide ARFPeak by its own maximum for the point-source curve.
 
@@ -27,10 +27,6 @@ Wenchuan, China. Figure 4. Observed beam power (left) and the response to a poin
 ![Rupture migration along the fitted axis](Wenchuan_fig3_velocity_AF_az245.png)
 
 Wenchuan, China. Figure 3. Rupture speed estimate for the event of 2008-05-12T06:28:01, array AF_az245. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Africa (azimuth 245°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2. [Vector figure](Wenchuan_fig3_velocity_AF_az245.pdf)
-
-![Comparison of linear and signed second-root beams](Wenchuan_fig6_linear_vs_root_AF_az245.png)
-
-Wenchuan, China. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Africa (azimuth 245°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2. [Vector figure](Wenchuan_fig6_linear_vs_root_AF_az245.pdf)
 
 **Movie.** Movie. Wenchuan, China. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Africa (azimuth 245°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2. [View movie](Wenchuan_anim_AF_az245.mp4)
 

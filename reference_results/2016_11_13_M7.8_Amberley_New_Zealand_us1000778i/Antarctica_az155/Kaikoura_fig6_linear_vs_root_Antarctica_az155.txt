@@ -1,7 +1,0 @@
-Kaikōura, New Zealand. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same
-stations and time windows. Shading gives time-integrated power, normalized separately for each map.
-Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in
-seconds after origin and marks a local power maximum or the strongest retained sample in a
-continuous interval. Circle area scales with beam power. The lower panel shows peak power across the
-grid for both stacks and the point-source response. Antarctica (azimuth 155°). N stations = 64.
-Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

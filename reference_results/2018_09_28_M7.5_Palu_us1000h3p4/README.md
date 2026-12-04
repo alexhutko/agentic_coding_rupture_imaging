@@ -1,6 +1,6 @@
 # Palu, Indonesia · M7.5 · 2018-09-28
 
-This development comparison used the 370 channel files and responses available at 2026-12-02 09:31:40 UTC. The wider federated search is continuing.
+The all-network federated search identified 1372 stations. A continuous vertical P record and response were available at 921 stations. Stations still affected by provider errors numbered 9.
 
 [Recording networks and data citations](Network_credits.md) · [Backprojection methods and map sources](../../REFERENCES.md) · [USGS earthquake record](https://earthquake.usgs.gov/earthquakes/eventpage/us1000h3p4)
 
@@ -14,10 +14,14 @@ Station coverage for the M7.5 Palu, Indonesia earthquake. Colors identify the re
 
 | Array | Candidate stations | Stations used | Band (Hz) | Strongest beam (s) | Half-power response (km) |
 |---|---:|---:|---|---:|---|
-| [Asia (azimuth 325°)](AS_az325/README.md) | 136 | 86 | 0.25–1 | 17 | 60 × 40 |
-| [Alaska (azimuth 50°)](AK_az050/README.md) | 134 | 23 | 0.25–1 | 9 | 180 × 52 |
-| [Australia (azimuth 150°)](AU_az150/README.md) | 85 | 27 | 0.25–1 | 22 | 162 × 62 |
-| [Global (GSN)](GLOBAL_LF/README.md) | 18 | 12 | 0.05–0.25 | 18 | 72 × 57 |
+| [Alaska (azimuth 15°)](AK_az015/README.md) | 332 | 140 | 0.25–1 | 7 | 75 × 52 |
+| [Asia (azimuth 320°)](AS_az320/README.md) | 317 | 190 | 0.25–1 | 17 | 67 × 45 |
+| [Australia (azimuth 135°)](AU_az135/README.md) | 118 | 23 | 0.25–1 | 7 | 136 × 52 |
+| [Africa (azimuth 260°)](AF_az260/README.md) | 74 | 27 | 0.25–1 | 27 | 88 × 72 |
+| [Pacific (azimuth 85°)](PAC_az085/README.md) | 53 | 20 | 0.25–1 | 31 | 75 × 39 |
+| [Japan and Korea (azimuth 20°)](JK_az020/README.md) | 23 | 13 | 0.25–1 | 12 | 214 × 102 |
+| [West Asia (azimuth 309°)](WA_az309/README.md) | 181 | 137 | 0.25–1 | 17 | 147 × 91 |
+| [Global (GSN)](GLOBAL_LF/README.md) | 63 | 31 | 0.05–0.25 | 17 | 60 × 43 |
 
 ![Independent source images from each array](Palu_fig5_arrays.png)
 
@@ -27,13 +31,17 @@ Palu, Indonesia. Figure 5. All arrays for the event of 2018-09-28T10:02:45 (M 7.
 
 One row per source time, in the six-column EarthScope format. Individual array files retain the calculated beam power. The combined image gives equal weight to the normalized regional images.
 
-| Array | Signed Nth-root stack | Linear stack |
-|---|---|---|
-| Asia (azimuth 325°) | [Peak amplitudes](AS_az325/Palu_AS_az325_PeakAmps.txt) | [Peak amplitudes](AS_az325/Palu_AS_az325_linear_PeakAmps.txt) |
-| Alaska (azimuth 50°) | [Peak amplitudes](AK_az050/Palu_AK_az050_PeakAmps.txt) | [Peak amplitudes](AK_az050/Palu_AK_az050_linear_PeakAmps.txt) |
-| Australia (azimuth 150°) | [Peak amplitudes](AU_az150/Palu_AU_az150_PeakAmps.txt) | [Peak amplitudes](AU_az150/Palu_AU_az150_linear_PeakAmps.txt) |
-| Global (GSN) | [Peak amplitudes](GLOBAL_LF/Palu_GLOBAL_LF_PeakAmps.txt) | [Peak amplitudes](GLOBAL_LF/Palu_GLOBAL_LF_linear_PeakAmps.txt) |
-| Combined regional image | [Peak amplitudes](Palu_COMBINED_PeakAmps.txt) | [Peak amplitudes](Palu_COMBINED_linear_PeakAmps.txt) |
+| Array | Second-root BP (N = 2) |
+|---|---|
+| Alaska (azimuth 15°) (N=140) | [Peak beam power](AK_az015/Palu_AK_az015_PeakAmps.txt) |
+| Asia (azimuth 320°) (N=190) | [Peak beam power](AS_az320/Palu_AS_az320_PeakAmps.txt) |
+| Australia (azimuth 135°) (N=23) | [Peak beam power](AU_az135/Palu_AU_az135_PeakAmps.txt) |
+| Africa (azimuth 260°) (N=27) | [Peak beam power](AF_az260/Palu_AF_az260_PeakAmps.txt) |
+| Pacific (azimuth 85°) (N=20) | [Peak beam power](PAC_az085/Palu_PAC_az085_PeakAmps.txt) |
+| Japan and Korea (azimuth 20°) (N=13) | [Peak beam power](JK_az020/Palu_JK_az020_PeakAmps.txt) |
+| West Asia (azimuth 309°) (N=137) | [Peak beam power](WA_az309/Palu_WA_az309_PeakAmps.txt) |
+| Global (GSN) (N=31) | [Peak beam power](GLOBAL_LF/Palu_GLOBAL_LF_PeakAmps.txt) |
+| Combined regional image | [Peak beam power](Palu_COMBINED_PeakAmps.txt) |
 
 ## Comparison with EarthScope
 
@@ -41,14 +49,14 @@ Each pair uses a common catalog time origin. The separation below is between the
 
 | Array used here | EarthScope array | N here | N EarthScope | Peak here (s) | Peak at EarthScope (s) | Separation (km) | Correlation |
 |---|---|---:|---:|---:|---:|---:|---:|
-| [Australia (azimuth 150°)](AU_az150/README.md) | AU | 27 | unreported | 22.0 | 6.8 | 57 | 0.72 |
-| [Asia (azimuth 325°)](AS_az325/README.md) | EU | 86 | unreported | 17.0 | 14.8 | 23 | 0.72 |
-| [Global (GSN)](GLOBAL_LF/README.md) | GSN | 12 | unreported | 18.0 | 15.8 | 23 | 0.78 |
-| [Alaska (azimuth 50°)](AK_az050/README.md) | NA | 23 | unreported | 9.0 | 15.8 | 13 | 0.73 |
+| [Australia (azimuth 135°)](AU_az135/README.md) | AU | 23 | unreported | 7.0 | 6.8 | 40 | 0.87 |
+| [Asia (azimuth 320°)](AS_az320/README.md) | EU | 190 | unreported | 17.0 | 14.8 | 24 | 0.79 |
+| [Global (GSN)](GLOBAL_LF/README.md) | GSN | 31 | unreported | 17.0 | 15.8 | 18 | 0.84 |
+| [Alaska (azimuth 15°)](AK_az015/README.md) | NA | 140 | unreported | 7.0 | 15.8 | 14 | 0.96 |
 
 [Numerical comparison](EarthScope-comparison.tsv) · [EarthScope archive](https://data.earthscope.org/archive/seismology/products/back_projections/events/2018/es-dp-bp_eseid-10953070/)
 
-[Measurements for the linear and second-root stacks](array-results.csv)
+[Second-root BP measurements](array-results.csv)
 
 ## Which parts of the Palu rupture are resolved?
 

@@ -1,7 +1,9 @@
-time_after_origin_s	observed_peak_fraction	point_source_peak_fraction
-10	0.3708483	0.0372091
-20	0.5189405	0.0197276
-27	0.9695758	0.0055115
-35	0.4197409	0.0005802
-53	1.0000000	0.0000000
-63	0.2655600	0.0000000
+series	time_after_origin_s	peak_fraction
+observed	9	0.3887765
+observed	19	0.4759542
+observed	28	0.5691656
+observed	38	0.3511271
+observed	54	1.0000000
+observed	91	0.2455480
+point_source	0	1.0000000
+point_source	13	0.0558905

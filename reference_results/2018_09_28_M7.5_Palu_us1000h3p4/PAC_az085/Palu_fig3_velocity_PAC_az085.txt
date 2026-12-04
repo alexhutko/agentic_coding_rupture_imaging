@@ -1,0 +1,13 @@
+Palu, Indonesia. Figure 3. Rupture speed estimate for the event of 2018-09-28T10:02:45, array
+PAC_az085. Position of the largest beam power (Nth-root stack) at each second, projected on the
+rupture axis through the epicenter (positive toward the side with more power), against time. Gray
+lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line
+through the origin (the hypocenter at the origin time) for the points on the positive side up to the
+time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with
+a free intercept. On a measurable backward branch, dotted black and dashed purple lines show the
+origin-constrained and free-intercept fits to the same points. A positive backward speed denotes
+motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between
+which 90% of the summed power of the points lies. None of these is drawn if the source is not
+resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a
+stationary point source would show. The slope measures apparent migration along this axis. Pacific
+(azimuth 85°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
