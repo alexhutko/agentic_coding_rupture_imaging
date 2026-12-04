@@ -31,3 +31,5 @@
 [Six-event comparison of compressive sensing, second-root BP and MUSIC](compressive-sensing/README.md) · [Authors’ code and matched Tohoku stations](compressive-sensing/author-reference.md) · [Single-frequency pilot](compressive-sensing/pilot.md)
 
 [Recording network citations](network_citations.tsv) · [Print this index](../pdfs/validation/README.pdf)
+
+On 4 December 2026, every link in the method guides and reference pages was checked. The check covered 786 external destinations, including DOI registrations. [Link checker](../resource_monitoring/check_links.py)

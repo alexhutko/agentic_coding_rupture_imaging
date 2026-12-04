@@ -190,3 +190,11 @@ The investigator asked whether two centroids reproduced the literature, how much
 New same-station comparisons include compressive sensing alongside BP and MUSIC. Four-method reference pages also show results at literature passbands and an identical-band control where those differ. Five regional searches illustrate which independently selected arrays actually resolve migration. [Reference comparisons](paper/comparisons/README.md) · [Station maps and observations](validation/regional-arrays/README.md)
 
 At Wenchuan the full long-period search also tested the seven-subevent count used by Yue and Lay with broadband body waves. New stations favor seven, two other withheld groups favor two, and the seven scalar moments sum to 12.29 times the net tensor moment. [Source strengths and test errors](validation/multi-cmt/source-tests/README.md#can-wenchuan-resolve-seven-sources)
+
+## Matched station sets and rupture tracks · 4 December 2026
+
+The earlier Wenchuan–Alaska figures used different frequency bands, station counts and distance origins. The revised figures use Alaska (N=102) at 0.2–0.6 Hz, the same 2 km grid and the same 51 accepted source times. One plot measures distance from the hypocenter and the other from a shared early pulse. Europe uses 611 stations in the matched 0.3–1 Hz comparison. [Paired figures](paper/comparisons/README.md)
+
+The full catalog uses second-root BP, MUSIC and CS in that order, with the same aligned traces, early-P normalization and weights based on neighbors within 250 km. Stations closer than 10 km are thinned after the P-wave checks. The 5% detection threshold and the shape of a compact maximum govern the plotted locations. A CS time slice with no detection contributes no location to the integrated path. The station maps give epicentral distance and the waveforms show the correlation window. [Method options](guides/README.md) · [Data selection](guides/station-selection.md)
+
+For 2015-04-25 Gorkha, Europe (N=361), the calibrated MUSIC source at the origin time lies 27 km from the hypocenter. The calibration improves the median location error from 21.8 to 11.8 km in four withheld earthquakes. A correction estimated away from the mainshock can improve those locations and move the first mainshock image away from the catalog hypocenter. [Withheld earthquakes and mainshock positions](validation/sebp/README.md)
