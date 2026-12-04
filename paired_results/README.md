@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 195/401
+Completed outcomes · Fast 401/401 · Full 200/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -173,10 +173,10 @@ Completed outcomes · Fast 401/401 · Full 195/401
 | 2010-09-03 · M 7.0 - 19 km NE of Methven, New Zealand | [1 arrays](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/fast/README.md) | [1 arrays](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md) |
 | 2010-09-29 · M 7.0 - Near the south coast of Papua, Indonesia | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/fast/README.md) | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/full/README.md) |
 | 2010-10-25 · M 7.8 - 215 km SW of Sungai Penuh, Indonesia | [4 arrays](2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/fast/README.md) | [4 arrays](2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.md) |
-| 2010-12-21 · M 7.4 - Bonin Islands, Japan region | [6 arrays](2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/fast/README.md) | Pending |
+| 2010-12-21 · M 7.4 - Bonin Islands, Japan region | [6 arrays](2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/fast/README.md) | [6 arrays](2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/full/README.md) |
 | 2010-12-25 · M 7.3 - 141 km W of Isangel, Vanuatu | [1 arrays](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/fast/README.md) | [1 arrays](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/full/README.md) |
-| 2011-01-01 · M 7.0 - 26 km NNE of El Hoyo, Argentina | [2 arrays](2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/fast/README.md) | Pending |
-| 2011-01-02 · M 7.2 - 42 km NNW of Carahue, Chile | [3 arrays](2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/fast/README.md) | Pending |
+| 2011-01-01 · M 7.0 - 26 km NNE of El Hoyo, Argentina | [2 arrays](2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/fast/README.md) | [2 arrays](2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md) |
+| 2011-01-02 · M 7.2 - 42 km NNW of Carahue, Chile | [3 arrays](2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/fast/README.md) | [3 arrays](2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md) |
 | 2011-01-13 · M 7.0 - 118 km NNE of Tadine, New Caledonia | [2 arrays](2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/fast/README.md) | Pending |
 | 2011-01-18 · M 7.2 - 46 km WSW of Dalbandin, Pakistan | [4 arrays](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/fast/README.md) | [4 arrays](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md) |
 | 2011-03-09 · M 7.3 - 120 km SE of ?funato, Japan | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/fast/README.md) | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md) |
@@ -196,12 +196,12 @@ Completed outcomes · Fast 401/401 · Full 195/401
 | 2011-10-23 · M 7.1 - 27 km NNE of Van, Turkey | [6 arrays](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/fast/README.md) | [6 arrays](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) |
 | 2011-12-14 · M 7.1 - 25 km SSE of Wau, Papua New Guinea | [5 arrays](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/fast/README.md) | [5 arrays](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md) |
 | 2012-01-10 · M 7.2 - off the west coast of northern Sumatra | [5 arrays](2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/fast/README.md) | [5 arrays](2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/full/README.md) |
-| 2012-02-02 · M 7.1 - 125 km W of Port-Vila, Vanuatu | [4 arrays](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/fast/README.md) | Pending |
+| 2012-02-02 · M 7.1 - 125 km W of Port-Vila, Vanuatu | [4 arrays](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/fast/README.md) | [4 arrays](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md) |
 | 2012-03-20 · M 7.4 - 6 km E of Santiago Llano Grande, Mexico | [3 arrays](2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/fast/README.md) | [3 arrays](2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md) |
 | 2012-03-25 · M 7.1 - 23 km NE of Constitución, Chile | [3 arrays](2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/fast/README.md) | [3 arrays](2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/full/README.md) |
 | 2012-04-11 · M 8.6 - 2012 Wharton Basin Earthquake | [7 arrays](2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/fast/README.md) | Pending |
 | 2012-04-11 · M 8.2 - 2012 Wharton Basin Aftershock | [5 arrays](2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/fast/README.md) | Pending |
-| 2012-04-12 · M 7.0 - 69 km ENE of San Luis, Mexico | [2 arrays](2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/fast/README.md) | Pending |
+| 2012-04-12 · M 7.0 - 69 km ENE of San Luis, Mexico | [2 arrays](2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/fast/README.md) | [2 arrays](2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/full/README.md) |
 | 2012-08-14 · M 7.7 - 156 km ENE of Poronaysk, Russia | [4 arrays](2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/fast/README.md) | Pending |
 | 2012-08-27 · M 7.3 - 126 km S of Puerto El Triunfo, El Salvador | [1 arrays](2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/fast/README.md) | Pending |
 | 2012-08-31 · M 7.6 - 89 km E of Sulangan, Philippines | [6 arrays](2012/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/fast/README.md) | Pending |
