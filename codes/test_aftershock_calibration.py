@@ -79,6 +79,10 @@ class AftershockLocations(unittest.TestCase):
             rows[0]["search_boundary"] = "1"
             calibration.table(directory / "withheld.tsv", tuple(rows[0]), rows)
             self.assertIsNone(sebp.tested_table("event", "array", ["1"], (0.25, 1.0), root)[0])
+            empty = [(origin, [], travel) for origin, _, travel in records]
+            calibration.validate("event", "array", roster, (0.25, 1.0), empty, directory, root)
+            for product in ("locations.tsv", "withheld.tsv", "sebp.tsv"):
+                self.assertFalse((directory / product).exists())
 
 
 if __name__ == "__main__":

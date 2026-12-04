@@ -261,7 +261,8 @@ def validate(event, array, roster, band, records, directory, model_cache):
     """Withhold an entire earthquake, including every P time recorded for it."""
     # The coefficient table is written last. A failed remeasurement must not
     # leave an earlier set of coefficients beside the new location evidence.
-    (directory / "sebp.tsv").unlink(missing_ok=True)
+    for name in ("sebp.tsv", "withheld.tsv", "locations.tsv", "calibration_period.txt"):
+        (directory / name).unlink(missing_ok=True)
     pairs = []
     for origin, picks, travel in records:
         if len(picks) < 8:
@@ -287,7 +288,7 @@ def validate(event, array, roster, band, records, directory, model_cache):
     if pairs:
         table(directory / "locations.tsv", tuple(pairs[0]), pairs)
     if len(pairs) < 4:
-        return f"Usable relative P times for {len(pairs)} of {len(records)} measured aftershocks. Four usable locations required."
+        return f"Usable relative P times for {len(pairs)} of {len(records)} nearby earthquakes. At least four locations are needed to test a correction."
     data = {o["id"]: (o, picks, t) for o, picks, t in records}
     ids = [r["station"] for r in roster]
     holdouts = []
@@ -298,7 +299,7 @@ def validate(event, array, roster, band, records, directory, model_cache):
         )
         # Nearly collinear epicenters constrain only one horizontal slowness gradient.
         if np.linalg.cond(design[:, 1:]) > 30:
-            return "Withholding one aftershock leaves a nearly collinear calibration geometry"
+            return "Withholding one earthquake leaves a nearly collinear calibration geometry"
         o, picks, travel = data[held["event"]]
         y, x, err, edge = locate(o, picks, travel, (center, dict(zip(ids, coeff, strict=True))))
         holdouts.append(
@@ -386,7 +387,7 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
             try:
                 origins = candidates(main, root, cache, period)
             except (FileNotFoundError, RequestException) as exc:
-                reason = "Aftershock origin catalog unavailable (" + type(exc).__name__ + ")"
+                reason = "Nearby earthquake catalog unavailable (" + type(exc).__name__ + ")"
                 origins = []
             else:
                 # A regional catalog can place a shallow hypocenter above sea level.
@@ -414,7 +415,7 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                     sta, travel = observations(ev, directory, selected, data_cache, models, offline)
                 except (FileNotFoundError, RequestException) as exc:
                     receipts.append(
-                        (ev["id"], "Aftershock records unavailable (" + type(exc).__name__ + ")")
+                        (ev["id"], "Earthquake records unavailable (" + type(exc).__name__ + ")")
                     )
                     continue
                 for name, (_, anchor, band, world, dest) in arrays.items():

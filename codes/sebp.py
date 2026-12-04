@@ -33,13 +33,13 @@ EUROPEAN_TRANSFERS = {
 def tested_table(event, array, stations, band, directory, model="iasp91", *, allow_transfer=True):
     """Choose a calibration checked against withheld epicenters for this array.
 
-    Prefer aftershocks measured on the mainshock stations. Two European studies
+    Use nearby earthquakes recorded on the mainshock stations. Two European studies
     also provide apparent BP locations for a transfer test. Every accepted mainshock
     channel must have coefficients. An array without coverage retains its full
     station roster and the original travel times.
     """
     if model != "iasp91":
-        return None, f"No aftershock check for {model}"
+        return None, f"No travel-time calibration for {model}"
     folder = Path(directory) / event / array
     candidates = []
     if (folder / "sebp.tsv").is_file():
@@ -59,7 +59,7 @@ def tested_table(event, array, stations, band, directory, model="iasp91", *, all
         with assessment.open() as stream:
             previous = next((r["assessment"] for r in csv.DictReader(stream, delimiter="\t")
                              if r["array_or_aftershock"] == array), "")
-        if previous and not previous.startswith(("Published European BP picks,", "Aftershock waveforms,")):
+        if previous and not previous.startswith(("Published European BP picks,", "Aftershock waveforms,", "Calibration earthquakes,")):
             reason = previous
     for table, holdouts, source in candidates:
         with holdouts.open() as stream:

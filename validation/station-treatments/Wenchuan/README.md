@@ -28,6 +28,6 @@
 
 ## Travel-time calibration
 
-Usable relative P times for 3 of 8 measured aftershocks. Four usable locations are needed to test the correction. Ordinary P times were used.
+Seven aftershocks and one earlier earthquake returned records at 59–71 of the 72 mainshock stations searched. Only three aftershocks had enough coherent first P arrivals to relocate. Their offsets from the catalog were 3.7–10.0 km. Four locations are needed to test the correction, so this array uses ordinary P times. [Records and locations](../../sebp/README.md#earlier-earthquakes-and-aftershocks)
 
 [All six earthquakes](../README.md) · [Three-method comparison](../../compressive-sensing/events/Wenchuan/README.md) · [Print](../../../pdfs/validation/station-treatments/Wenchuan/README.pdf)

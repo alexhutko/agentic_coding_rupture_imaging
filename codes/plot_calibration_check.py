@@ -156,5 +156,54 @@ def draw(out):
     plt.close(fig)
 
 
+def plot_accepted_arrivals(out):
+    """Count the usable first arrivals and compare P locations with the catalog."""
+    fig, axes = plt.subplots(1, 2, figsize=(10.1, 4.75))
+    fig.subplots_adjust(left=.17, right=.98, top=.76, bottom=.17, wspace=.78)
+    for ax, name, title in zip(axes, ("Wenchuan", "Wharton"),
+                               ("M7.9 Wenchuan", "M8.6 Wharton Basin"), strict=True):
+        folder = out / (name + "_nearby_events")
+        catalog = {r["id"]: r for r in rows(folder / "candidate_origins.tsv")}
+        counts = sorted(rows(folder / "aftershock_selection.tsv"),
+                        key=lambda r: catalog[r["aftershock"]]["time"])
+        offsets = {r["event"]: float(r["uncorrected_offset_km"])
+                   for r in rows(folder / "locations.tsv")}
+        yy = np.arange(len(counts))
+        ax.barh(yy, [int(r["records"]) for r in counts], color="#d5d9d9",
+                height=.69, label="Records returned")
+        ax.barh(yy, [int(r["passing_stack_CCC"]) for r in counts], height=.39,
+                color="#21638b", label="Accepted first P")
+        labels = []
+        for i, row in enumerate(counts):
+            quake = catalog[row["aftershock"]]
+            labels.append(quake["time"][:16].replace("T", " ") +
+                          (" *" if quake["period"] == "prior" else ""))
+            err = offsets.get(row["aftershock"])
+            ax.text(83, i, "–" if err is None else f"{err:.1f}", ha="center",
+                    va="center", fontsize=8, color="#262c32")
+        ax.text(83, 1.025, "Offset (km)", transform=ax.get_xaxis_transform(),
+                ha="center", va="bottom", fontsize=8)
+        ax.set(yticks=yy, yticklabels=labels, xlim=(0, 94),
+               xticks=[0, 18, 36, 54, 72], xlabel="Number of stations")
+        ax.tick_params(axis="y", labelsize=8, length=0)
+        ax.tick_params(axis="x", labelsize=8)
+        ax.set_axisbelow(True)
+        ax.grid(axis="x", linewidth=.4, color=".86")
+        ax.invert_yaxis()
+        for side in ("top", "right", "left"):
+            ax.spines[side].set_visible(False)
+        ax.set_title(title, loc="left", fontsize=12, pad=16)
+    fig.suptitle("European P arrivals from nearby earthquakes", y=.98, fontsize=15)
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="upper center",
+               bbox_to_anchor=(.5, .92), ncol=2, frameon=False, fontsize=9)
+    fig.text(.5, .035, "*  Earthquake before the mainshock. Dates and times in UTC.",
+             ha="center", fontsize=9)
+    for suffix in ("pdf", "png"):
+        fig.savefig(out / f"Wenchuan_Wharton_calibration_records.{suffix}", dpi=220)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
-    draw(Path(__file__).resolve().parents[1] / "validation/sebp")
+    directory = Path(__file__).resolve().parents[1] / "validation/sebp"
+    draw(directory)
+    plot_accepted_arrivals(directory)
