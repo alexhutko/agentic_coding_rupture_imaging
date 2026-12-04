@@ -10,13 +10,13 @@ Cuyutlan Mexico. Figure 5. All arrays for the event of 2003-01-22T02:06:34 (M 7.
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Europe (azimuth 30°)
+## Europe (azimuth 30°) (N=19)
 
 N stations = 19. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Cuyutlan_Mexico_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 19 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Cuyutlan_Mexico_fig2_summary_EU_az030.pdf)**
 
@@ -30,21 +30,17 @@ Cuyutlan Mexico. Figure 3. Rupture speed estimate for the event of 2003-01-22T02
 
 Cuyutlan Mexico. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.98107 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 30°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Cuyutlan_Mexico_fig6_linear_vs_root_EU_az030.pdf)**
-
-Cuyutlan Mexico. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 30°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Cuyutlan_Mexico_anim_EU_az030.mp4)**
 
 Movie. Cuyutlan Mexico. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 30°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## South America (azimuth 125°)
+## South America (azimuth 125°) (N=60)
 
 N stations = 60. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Cuyutlan_Mexico_fig1_data_SA_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 60 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 125°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 60 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 125°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Cuyutlan_Mexico_fig2_summary_SA_az125.pdf)**
 
@@ -58,21 +54,17 @@ Cuyutlan Mexico. Figure 3. Rupture speed estimate for the event of 2003-01-22T02
 
 Cuyutlan Mexico. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.98107 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 125°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Cuyutlan_Mexico_fig6_linear_vs_root_SA_az125.pdf)**
-
-Cuyutlan Mexico. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. South America (azimuth 125°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Cuyutlan_Mexico_anim_SA_az125.mp4)**
 
 Movie. Cuyutlan Mexico. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. South America (azimuth 125°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Alaska (azimuth 330°)
+## Alaska (azimuth 330°) (N=50)
 
 N stations = 50. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Cuyutlan_Mexico_fig1_data_AK_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 50 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 330°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 50 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 330°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Cuyutlan_Mexico_fig2_summary_AK_az330.pdf)**
 
@@ -85,10 +77,6 @@ Cuyutlan Mexico. Figure 3. Rupture speed estimate for the event of 2003-01-22T02
 **[Source snapshots and array response](Cuyutlan_Mexico_fig4_arf_AK_az330.pdf)**
 
 Cuyutlan Mexico. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.98107 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 330°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Cuyutlan_Mexico_fig6_linear_vs_root_AK_az330.pdf)**
-
-Cuyutlan Mexico. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 330°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Cuyutlan_Mexico_anim_AK_az330.mp4)**
 

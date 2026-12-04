@@ -9,7 +9,7 @@ EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn
 ES	31	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 FR	4	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
 G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GE	24	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GE	27	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 IC	1	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	11	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
@@ -35,7 +35,9 @@ YV	1	North East Atlantic Tomography		https://www.fdsn.org/networks/detail/YV_200
 YY	3	Mariana Subdction Factory Experiment		https://www.fdsn.org/networks/detail/YY_2003/
 ZC	2	TEDESE		https://www.fdsn.org/networks/detail/ZC_2001/
 ZD	11	SEISM Seychelles		https://www.fdsn.org/networks/detail/ZD_2003/
+ZH	7	NW Zagros Transet	10.15778/RESIF.ZH2003	https://www.fdsn.org/networks/detail/ZH_2003/
 ZO	5	Transalp II		https://www.fdsn.org/networks/detail/ZO_2002/
+ZR	5	DESERT		https://www.fdsn.org/networks/detail/ZR_2000/
 ZS	3	CENMOVE		https://www.fdsn.org/networks/detail/ZS_2002/
 ZV	21	BOHEMA		https://www.fdsn.org/networks/detail/ZV_2001/
 ZZ	2	CYCLADES	10.14470/MM7557265463	https://www.fdsn.org/networks/detail/ZZ_2002/

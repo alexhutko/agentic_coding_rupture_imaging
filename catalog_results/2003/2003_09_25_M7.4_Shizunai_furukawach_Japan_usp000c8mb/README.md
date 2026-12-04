@@ -10,13 +10,13 @@ Shizunai furukawach Japan. Figure 5. All arrays for the event of 2003-09-25T21:0
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Europe (azimuth 325°)
+## Europe (azimuth 325°) (N=54)
 
 N stations = 54. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Shizunai_furukawach_Japan_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Shizunai furukawach Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 6 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 54 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Shizunai furukawach Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. 6 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 54 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Shizunai_furukawach_Japan_fig2_summary_EU_az325.pdf)**
 
@@ -30,21 +30,17 @@ Shizunai furukawach Japan. Figure 3. Rupture speed estimate for the event of 200
 
 Shizunai furukawach Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 325°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Shizunai_furukawach_Japan_fig6_linear_vs_root_EU_az325.pdf)**
-
-Shizunai furukawach Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 325°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Shizunai_furukawach_Japan_anim_EU_az325.mp4)**
 
 Movie. Shizunai furukawach Japan. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 325°). N stations = 54. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## North America (azimuth 40°)
+## North America (azimuth 40°) (N=43)
 
 N stations = 43. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Shizunai_furukawach_Japan_fig1_data_NA_az040.pdf)**
 
-Figure 1. Vertical P seismograms for Shizunai furukawach Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 5 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Shizunai furukawach Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. 5 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 43 peak- normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 40°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Shizunai_furukawach_Japan_fig2_summary_NA_az040.pdf)**
 
@@ -58,21 +54,17 @@ Shizunai furukawach Japan. Figure 3. Rupture speed estimate for the event of 200
 
 Shizunai furukawach Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. North America (azimuth 40°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Shizunai_furukawach_Japan_fig6_linear_vs_root_NA_az040.pdf)**
-
-Shizunai furukawach Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. North America (azimuth 40°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Shizunai_furukawach_Japan_anim_NA_az040.mp4)**
 
 Movie. Shizunai furukawach Japan. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. North America (azimuth 40°). N stations = 43. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Asia (azimuth 275°)
+## Asia (azimuth 275°) (N=40)
 
 N stations = 40. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Shizunai_furukawach_Japan_fig1_data_AS_az275.pdf)**
 
-Figure 1. Vertical P seismograms for Shizunai furukawach Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 6 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 40 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 275°). N stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Shizunai furukawach Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. 6 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 40 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 275°). N stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Shizunai_furukawach_Japan_fig2_summary_AS_az275.pdf)**
 
@@ -85,10 +77,6 @@ Shizunai furukawach Japan. Figure 3. Rupture speed estimate for the event of 200
 **[Source snapshots and array response](Shizunai_furukawach_Japan_fig4_arf_AS_az275.pdf)**
 
 Shizunai furukawach Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.16228 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Asia (azimuth 275°). N stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Shizunai_furukawach_Japan_fig6_linear_vs_root_AS_az275.pdf)**
-
-Shizunai furukawach Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Asia (azimuth 275°). N stations = 40. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Shizunai_furukawach_Japan_anim_AS_az275.mp4)**
 
