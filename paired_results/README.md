@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 264/401
+Completed outcomes · Fast 401/401 · Full 266/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -253,7 +253,7 @@ Completed outcomes · Fast 401/401 · Full 264/401
 | 2015-06-17 · M 7.0 - southern Mid-Atlantic Ridge | [1 arrays](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/fast/README.md) | [1 arrays](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) |
 | 2015-07-18 · M 7.0 - 80 km WNW of Lata, Solomon Islands | [5 arrays](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/fast/README.md) | [5 arrays](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) |
 | 2015-07-27 · M 7.0 - 234 km W of Abepura, Indonesia | [6 arrays](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/fast/README.md) | [6 arrays](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/full/README.md) |
-| 2015-09-16 · M 8.3 - 48 km W of Illapel, Chile | [5 arrays](2015/2015_09_16_M8.3_Illapel_us20003k7a/fast/README.md) | Pending |
+| 2015-09-16 · M 8.3 - 48 km W of Illapel, Chile | [5 arrays](2015/2015_09_16_M8.3_Illapel_us20003k7a/fast/README.md) | [5 arrays](2015/2015_09_16_M8.3_Illapel_us20003k7a/full/README.md) |
 | 2015-09-16 · M 7.0 - 25 km WNW of Illapel, Chile | [1 arrays](2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/fast/README.md) | [1 arrays](2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/full/README.md) |
 | 2015-10-20 · M 7.1 - 31 km NE of Port-Olry, Vanuatu | [4 arrays](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/fast/README.md) | [4 arrays](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md) |
 | 2015-10-26 · M 7.5 - Hindu Kush region, Afghanistan | [2 arrays](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/fast/README.md) | [2 arrays](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.md) |
@@ -266,7 +266,7 @@ Completed outcomes · Fast 401/401 · Full 264/401
 | 2016-03-02 · M 7.8 - southwest of Sumatra, Indonesia | [4 arrays](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/fast/README.md) | Pending |
 | 2016-04-15 · M 7.0 - 6 km ESE of Kumamoto, Japan | [2 arrays](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/fast/README.md) | [2 arrays](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) |
 | 2016-04-16 · M 7.8 - 27 km SSE of Muisne, Ecuador | [4 arrays](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/fast/README.md) | Pending |
-| 2016-04-28 · M 7.0 - 3 km NW of Norsup, Vanuatu | [2 arrays](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/fast/README.md) | Pending |
+| 2016-04-28 · M 7.0 - 3 km NW of Norsup, Vanuatu | [2 arrays](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/fast/README.md) | [2 arrays](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) |
 | 2016-05-28 · M 7.2 - South Sandwich Islands region | [2 arrays](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/fast/README.md) | [2 arrays](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) |
 | 2016-07-29 · M 7.7 - Pagan region, Northern Mariana Islands | [9 arrays](2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/fast/README.md) | Pending |
 | 2016-08-12 · M 7.2 - southeast of the Loyalty Islands | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/fast/README.md) | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) |
