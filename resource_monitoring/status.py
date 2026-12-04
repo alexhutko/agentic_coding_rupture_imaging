@@ -281,7 +281,7 @@ def landing_status(summary, limits):
     lines = summary.splitlines()
     # Leave the full four-level operating report one click from the scientific index.
     selected = lines[:7]
-    for label in ("Phase ", "BP, MUSIC and CS ", "Published BP media ", "Current constraint "):
+    for label in ("Phase ", "Native BP rebuild ", "BP, MUSIC and CS ", "BP archive on GitHub ", "Current constraint "):
         for i, line in enumerate(lines):
             if line.startswith(label):
                 selected.append(line)
@@ -412,6 +412,7 @@ def refresh():
                           "service check. Prepared earthquakes can still be imaged.")
     current_release = STATE / "full-comparison-catalog/progress.json"
     count = published_full = 0
+    confirmed_edition = False
     if current_release.exists():
         edition = json.loads(current_release.read_text())["edition"]
         # Only final event directories have an outcome. The publisher may still
@@ -423,7 +424,13 @@ def refresh():
         published_file = current_release.with_name("published.json")
         if published_file.exists():
             published_full = len(json.loads(published_file.read_text()))
-        phase = f"Full catalog with revised station selection and figures, {count}/{len(catalog)} earthquakes complete."
+        confirmed_edition = info.get("released_full_edition") == edition
+        if confirmed_edition:
+            phase = "Full-preset catalog and reference comparisons published and verified."
+        elif count == len(catalog):
+            phase = "Matched catalog imaging complete. Verifying the BP archive, first-P sections and GitHub release."
+        else:
+            phase = f"Full catalog with revised station selection and figures, {count}/{len(catalog)} matched event outcomes."
     if (STATE / "revision-production-hold").exists():
         phase, constraint = info["phase"], info["hold_reason"]
     lines = [
@@ -482,9 +489,10 @@ def refresh():
         lines.insert(where, f"One-second revisions   {len(revisions)} earlier event/preset runs checked | {sent} pushed")
     if gallery.is_file():
         published = json.loads(gallery.read_text())
+        which = "rebuilt edition" if confirmed_edition else "includes earlier pages" if since is not None else "published on GitHub"
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
-                     f"Published BP media      {published['events']}/{len(catalog)} earthquakes | "
-                     f"{published['figures']:,} figures | {published['movies']:,} movies on GitHub")
+                     f"BP archive on GitHub   {published['events']}/{len(catalog)} earthquakes imaged | "
+                     f"{published['figures']:,} figures | {published['movies']:,} movies | {which}")
     simple = wrap_lines("\n".join(lines), width=92, continuation="                       ")
     usage_rows = ["AI effort / service       Active hours       Estimated USD      Priced responses"]
     for group in sorted(usage["hours"]):

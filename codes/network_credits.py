@@ -9,11 +9,13 @@ import argparse
 import csv
 import json
 from collections import defaultdict
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "catalog" / "network_citations.tsv"
 FIELDS = ("fdsn_code", "start_date", "end_date", "doi", "name")
+DATASET_FIELDS = ("network", "distinct_stations", "registered_network_name", "dataset_doi", "fdsn_record")
 
 
 def used_stations(event_dir, arrays):
@@ -35,6 +37,54 @@ def active_at(entry, day):
     return (entry["start_date"] or "") <= day <= (entry["end_date"] or "9999-12-31")
 
 
+@cache
+def published_paths():
+    """FDSN kept the original link for some deployments whose start date was revised."""
+    with (ROOT / "catalog/fdsn_record_paths.tsv").open() as stream:
+        return {(row["network"], row["start_year"]): row["fdsn_record"]
+                for row in csv.DictReader(stream, delimiter="\t")}
+
+
+def record_url(row):
+    code, year = row["fdsn_code"], (row["start_date"] or "")[:4]
+    if (code, year) in published_paths():
+        return published_paths()[code, year]
+    key = f"{code}_{year}" if code[0] in "0123456789XYZ" else code
+    return f"https://www.fdsn.org/networks/detail/{key}/"
+
+
+def registry_index():
+    source = ROOT / ".status/fdsn-network-bibliography.json"
+    entries = defaultdict(list)
+    if source.is_file():
+        with source.open() as f:
+            records = json.load(f)["networks"]
+    else:
+        with (ROOT / "catalog/network_citations.tsv").open() as f:
+            records = list(csv.DictReader(f, delimiter="\t"))
+    for row in records:
+        entries[row["fdsn_code"]].append(row)
+    return entries
+
+
+def network_datasets(networks, day, registry):
+    """Identify the deployment in operation on the earthquake date and count its stations once."""
+    credits = []
+    for code, stas in sorted(networks.items()):
+        matches = [r for r in registry.get(code, ()) if active_at(r, day)]
+        if len(matches) == 1:
+            row = matches[0]
+            details = (row["name"], row["doi"] or "", record_url(row))
+        else:
+            details = (
+                "Deployment unverified",
+                "",
+                "https://www.fdsn.org/ws/networks/1/query?fdsn_code=" + code,
+            )
+        credits.append((code, len(stas), *details))
+    return credits
+
+
 def update_index(registry_file):
     """Keep all registry matches for the date and network of each public record."""
     with registry_file.open() as file:
@@ -49,6 +99,11 @@ def update_index(registry_file):
             needed[code].add(day)
     for roster in (ROOT / "catalog_results").glob("*/*/networks.tsv"):
         day = roster.parent.name[:10].replace("_", "-")
+        with roster.open() as file:
+            for row in csv.DictReader(file, delimiter="\t"):
+                needed[row["network"]].add(day)
+    for roster in (ROOT / "catalog_comparisons").glob("*/*/full/networks.tsv"):
+        day = roster.parent.parent.name[:10].replace("_", "-")
         with roster.open() as file:
             for row in csv.DictReader(file, delimiter="\t"):
                 needed[row["network"]].add(day)
@@ -84,9 +139,7 @@ def write_credits(event_dir, place, day, arrays):
             )
             continue
         row = matches[0]
-        temporary = code[0].isdigit() or code.startswith(("X", "Y", "Z"))
-        key = code + "_" + row["start_date"][:4] if temporary else code
-        record = f"https://www.fdsn.org/networks/detail/{key}/"
+        record = record_url(row)
         dataset = (
             f"[{row['doi']}](https://doi.org/{row['doi']})"
             if row["doi"]

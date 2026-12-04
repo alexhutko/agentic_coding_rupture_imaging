@@ -91,12 +91,28 @@ def pair_shifts(low, t0, dt, end, lag):
     return final - np.median(final)
 
 
-def measure_array(event, array, par, path):
-    d = (
-        load_records(path)
-        if path.is_file()
-        else catalog_records(path.parent, array, event, par)
-    )
+def late_stack_cc(broad, t0, dt, shifts, end):
+    """Correlate each trace with the other stations over the final 10 s shown."""
+    seconds = np.arange(end - 10, end + dt / 2, dt)
+    waves = shifted_records(broad, t0, dt, shifts, seconds)
+    waves -= waves.mean(axis=1, keepdims=True)
+    waves /= np.maximum(np.linalg.norm(waves, axis=1)[:, None], 1e-15)
+    others = waves.sum(axis=0) - waves
+    norm = np.linalg.norm(others, axis=1)
+    cc = np.full(len(shifts), np.nan)
+    good = norm > 1e-9
+    cc[good] = np.clip(np.sum(waves[good] * others[good], axis=1) / norm[good], -1, 1)
+    return cc
+
+
+def measure_array(event, array, par, source):
+    """Repeat four MCCC windows on one fixed station set and measure the displayed P waves."""
+    if isinstance(source, dict):
+        d = source.copy()
+    elif source.is_file():
+        d = load_records(source)
+    else:
+        d = catalog_records(source.parent, array, event, par)
     shift = d["used_shift"]
     t0 = float(d["tr_t0"])
     broad, band, dt = display_bands(d.pop("tr_bb"), d.pop("tr_bp"), float(d["tr_dt"]))
@@ -141,7 +157,13 @@ def measure_array(event, array, par, path):
         achieved.append(float(abs(a[(t >= -5) & (t <= stop + 0.001)]).max()))
     stop = display_end(broad, t0, dt, shift, end)
     seconds = np.arange(-5, stop + 0.05, dt)
-    previews = {}
+    # The late-window check uses the same filtered traces as the first-P panel.
+    # Save one coefficient per station so plotting needs no second raw-data pass.
+    previews = {
+        "cc_window": bp_align.p_correlation_window(onset, global_array),
+        "late_id": d["used_id"],
+        "late_cc": late_stack_cc(broad, t0, dt, shift, stop),
+    }
     for k, s, cc in zip(SETTINGS, shifts, ccs, strict=True):
         ids = correlation_comb(cc)
         if len(shift) == 1:

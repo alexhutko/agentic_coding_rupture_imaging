@@ -18,7 +18,7 @@ from pathlib import Path
 
 from bp_params import event_filename
 from bp_plots import array_name
-from network_credits import active_at
+from network_credits import DATASET_FIELDS, network_datasets, registry_index
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,7 +29,6 @@ from resource_monitoring.print_docs import print_docs
 SITE = ROOT / "catalog_results"
 PRINT = ROOT / "pdfs/catalog_results"
 RESULTS = ROOT.parent / "results/backprojection"
-REGISTRY = STATE / "fdsn-network-bibliography.json"
 USGS = "https://earthquake.usgs.gov/earthquakes/eventpage/"
 PANELS = (
     ("fig1_data", "Stations and P seismograms"),
@@ -121,49 +120,7 @@ def station_tables(src, dst, arrays, day, registry):
         ("array", "network", "station", "location", "channel", "latitude", "longitude"),
         stations,
     )
-    credits = []
-    for code, stas in sorted(networks.items()):
-        matches = [r for r in registry.get(code, ()) if active_at(r, day)]
-        if len(matches) == 1:
-            row = matches[0]
-            temporary = code[0] in "0123456789XYZ"
-            key = code + "_" + row["start_date"][:4] if temporary else code
-            details = (
-                row["name"],
-                row["doi"] or "",
-                "https://www.fdsn.org/networks/detail/" + key + "/",
-            )
-        else:
-            details = (
-                "Deployment unverified",
-                "",
-                "https://www.fdsn.org/ws/networks/1/query?fdsn_code=" + code,
-            )
-        credits.append((code, len(stas), *details))
-    write_table(
-        dst / "networks.tsv",
-        (
-            "network",
-            "distinct_stations",
-            "registered_network_name",
-            "dataset_doi",
-            "fdsn_record",
-        ),
-        credits,
-    )
-
-
-def registry_index():
-    entries = defaultdict(list)
-    if REGISTRY.is_file():
-        with REGISTRY.open() as f:
-            records = json.load(f)["networks"]
-    else:
-        with (ROOT / "catalog/network_citations.tsv").open() as f:
-            records = list(csv.DictReader(f, delimiter="\t"))
-    for row in records:
-        entries[row["fdsn_code"]].append(row)
-    return entries
+    write_table(dst / "networks.tsv", DATASET_FIELDS, network_datasets(networks, day, registry))
 
 
 def prepare(row):

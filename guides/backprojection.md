@@ -12,7 +12,7 @@ The two-CPU Vanuatu times include reading cached waveforms, alignment, imaging, 
 
 To judge how trace normalization, station weights and aftershock calibration affect the rupture path, compare the Gorkha maps and synchronized movies on identical stations. [Trace policy](../validation/station-treatments/README.md#bp-trace-policy) · [Station weights](../validation/station-treatments/README.md#station-weights) · [Aftershock correction](../validation/station-treatments/README.md#aftershock-slowness-correction)
 
-For a first run, use the [fast and full examples](README.md). New BP images use signed second-root stacking (N = 2). The historical catalog and parameter experiments document the settings in use when they were produced.
+The catalog uses the full preset and signed second-root stacking (N = 2). The parameter tests identify the setting changed in each comparison. [First run and preset comparison](README.md)
 
 
 Backprojection locates coherent P-wave radiation as a function of time. The same rupture can radiate differently toward Europe and North America. A maximum seen by one array can move as the wave train changes even for a stationary source. Compare the observations with the array response and with independent arrays before interpreting migration. [Ishii et al. (2005), Sumatra–Andaman](https://doi.org/10.1038/nature03675) · [Koper et al. (2012), Maule](https://doi.org/10.1029/2011JB008576)

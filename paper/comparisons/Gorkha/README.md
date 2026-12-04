@@ -1,7 +1,5 @@
 # 2015-04-25 M7.8 Gorkha, Nepal
 
-At the 28 source times accepted by both P methods on both arrays, Alaska (N=36) spans 64 / 123 km and Europe (N=361) spans 148 / 57 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
-
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Gorkha](Gorkha_four_methods.png)
@@ -11,6 +9,8 @@ At the 28 source times accepted by both P methods on both arrays, Alaska (N=36) 
 The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Gorkha_band_stations.tsv)
 
 ## Second-root BP and MUSIC
+
+In this two-method comparison, at the 28 source times accepted by both P methods on both arrays, Alaska (N=36) spans 64 / 123 km and Europe (N=361) spans 148 / 57 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
 
 ![Relative radiation paths for Gorkha](Gorkha_relative_radiation_paths.png)
 

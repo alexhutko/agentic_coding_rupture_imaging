@@ -1,7 +1,5 @@
 # 2015-09-16 M8.3 Illapel, Chile
 
-At the 34 source times accepted by both P methods on both arrays, Antarctica (N=94) spans 21 / 22 km and North America (N=707) spans 76 / 61 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
-
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Illapel](Illapel_four_methods.png)
@@ -11,6 +9,8 @@ At the 34 source times accepted by both P methods on both arrays, Antarctica (N=
 CS uses the 0.08–0.5 Hz, 14 s window of Yin, Denolle and Yao. BP and MUSIC use 0.3–1 Hz. Their North American study band is also applied to the Antarctic array here. Each panel gives the actual band and accepted station count. [Study parameters](https://doi.org/10.1002/2017JB014265) · [Same band, identical stations](Illapel_four_methods_common_band.png) · [BP, MUSIC, CS and multi-CMT on a common P-wave band](Illapel_four_methods_common_band.mp4)
 
 ## Second-root BP and MUSIC
+
+In this two-method comparison, at the 34 source times accepted by both P methods on both arrays, Antarctica (N=94) spans 21 / 22 km and North America (N=707) spans 76 / 61 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
 ![Relative radiation paths for Illapel](Illapel_relative_radiation_paths.png)
 

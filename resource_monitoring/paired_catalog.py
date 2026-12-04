@@ -8,12 +8,14 @@ Only finished event directories enter the public archive.
 import argparse
 import csv
 import fcntl
+import io
 import json
 import os
 import shutil
 import subprocess
 import sys
 import time
+from collections import defaultdict
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from contextlib import contextmanager
 from pathlib import Path
@@ -152,6 +154,32 @@ def inventory(row):
 def settings(path):
     with path.open() as stream:
         return {r["quantity"]: r["value"] for r in csv.DictReader(stream, delimiter="\t")}
+
+
+def matched_network_credits(folder, name, arrays, registry):
+    """Credit networks on the stations used by the matched methods, counted once across arrays."""
+    from network_credits import DATASET_FIELDS, network_datasets
+
+    networks = defaultdict(set)
+    for array in arrays:
+        roster = folder / array / f"{name}_{array}_stations.tsv"
+        with roster.open() as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                if row["trial"] == "common":
+                    network, station, _, _ = row["station"].split(".")
+                    networks[network].add(station)
+    links = ["[Methods and citations](../../../../guides/README.md)"]
+    if networks:
+        table = io.StringIO()
+        writer = csv.writer(table, delimiter="\t", lineterminator="\n")
+        writer.writerow(DATASET_FIELDS)
+        writer.writerows(network_datasets(networks, name[:10].replace("_", "-"), registry))
+        write(folder / "networks.tsv", table.getvalue(), 0o644)
+        links.append("[Recording networks and dataset DOIs](networks.tsv)")
+    native = f"catalog_results/{name[:4]}/{name}/README.md"
+    if (REPO / native).is_file():
+        links.append(f"[Event-wide BP station selection](../../../../{native})")
+    return " · ".join(links)
 
 
 def verify_array(folder, prefix, preset):
@@ -309,13 +337,14 @@ def render_event(row, preset, rebuild=False):
         next(iter(choices.values()))[2]["place"] if choices else row["title"].split(" - ")[-1],
     )
     names = "BP (N = 2), MUSIC and compressive sensing" if INCLUDE_CS else "Second-root BP and MUSIC"
+    from network_credits import registry_index
+
     lines = [
         f"# {row['utc'][:10]} · M{float(row['mag']):.1f} {title}",
         "",
         f"{row['utc'][:10]}. {names} use identical aligned P seismograms.",
         "",
-        "[Methods and citations](../../../../guides/README.md) · "
-        f"[Original BP station selection and network credits](../../../../catalog_results/{name[:4]}/{name}/README.md)",
+        matched_network_credits(scratch, name, choices, registry_index()),
         "",
     ]
     if choices:
@@ -338,11 +367,6 @@ def render_event(row, preset, rebuild=False):
             ]
     else:
         lines += [reason.rstrip(".") + "."]
-        # The historical archive has no scientific event page for some empty acquisitions.
-        if not (REPO / "catalog_results" / name[:4] / name / "README.md").is_file():
-            lines[4] = "[Methods and citations](../../../../guides/README.md)"
-    if not (REPO / "catalog_results" / name[:4] / name / "README.md").is_file():
-        lines[4] = "[Methods and citations](../../../../guides/README.md)"
     # Long-period records are independent of the common vertical P seismograms.
     for settings_file in (REPO / "validation/multi-cmt/events").glob("*/settings.tsv"):
         with settings_file.open() as stream:
@@ -434,6 +458,8 @@ def complete(name, preset="full"):
 
 def index(catalog):
     finished = [name for name in catalog if complete(name)]
+    arrays = {name: int(settings(destination(name, "full") / "outcome.tsv")["arrays"]) for name in finished}
+    imaged = sum(n > 0 for n in arrays.values())
     lines = ["# Catalog of earthquake rupture images", "",
              "Second-root BP, MUSIC and compressive sensing use the same accepted stations. "
              "The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, "
@@ -441,13 +467,15 @@ def index(catalog):
              "Slowness corrections are applied where calibration earthquakes support them. "
              "Eight earthquakes also have observed long-period records and a new multi-CMT inversion. "
              "[Four methods on six common earthquakes](../paper/comparisons/README.md).", "",
-             f"Completed {len(finished)} of {len(catalog)} earthquakes.", "",
+             f"Completed {len(finished)} of {len(catalog)} earthquakes. "
+             f"{imaged} produced images on {sum(arrays.values()):,} arrays. "
+             f"{len(finished)-imaged} earthquakes had too few accepted stations.", "",
              "[Methods and settings](../guides/README.md)", "",
              "| Earthquake | Arrays with accepted data |", "|---|---:|"]
     paths = []
     for n in finished:
         folder=destination(n,"full")
-        count=settings(folder/"outcome.tsv")["arrays"]
+        count=arrays[n]
         lines.append(f"| [{catalog[n]['utc'][:10]} · {catalog[n]['title']}]({(folder/'README.md').relative_to(PUBLIC)}) | {count} |")
         paths.append(str(folder.relative_to(REPO)))
     PUBLIC.mkdir(exist_ok=True)

@@ -1,7 +1,5 @@
 # 2010-02-27 M8.8 Maule, Chile
 
-At the 55 source times accepted by both P methods on both arrays, Antarctica (N=51) spans 343 / 346 km and North America (N=800) spans 277 / 279 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
-
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Maule](Maule_four_methods.png)
@@ -11,6 +9,8 @@ At the 55 source times accepted by both P methods on both arrays, Antarctica (N=
 The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Maule_band_stations.tsv)
 
 ## Second-root BP and MUSIC
+
+In this two-method comparison, at the 55 source times accepted by both P methods on both arrays, Antarctica (N=51) spans 343 / 346 km and North America (N=800) spans 277 / 279 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
 
 ![Relative radiation paths for Maule](Maule_relative_radiation_paths.png)
 

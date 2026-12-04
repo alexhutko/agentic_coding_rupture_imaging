@@ -19,8 +19,8 @@ from PIL import Image
 from scipy import signal
 
 from bp_plots import array_name
-from p_wave_sections import catalog_records, shifted_records
-from review_catalog_mccc import ROOT, SETTINGS, STATION_FIELDS, SUMMARY_FIELDS, table
+from p_wave_sections import catalog_records
+from review_catalog_mccc import ROOT, SETTINGS, STATION_FIELDS, SUMMARY_FIELDS, late_stack_cc, table
 
 LATE_FIELDS = [
     "last_window_start_s",
@@ -50,18 +50,9 @@ def late_measure(rows, datafile, end):
     tr = signal.sosfiltfilt(
         signal.butter(4, 1.0, fs=10.0, btype="lowpass", output="sos"), tr, axis=1
     )
-    secs = np.arange(end - 10, end + 0.05, 0.1)
-    waves = shifted_records(tr, t0, 0.1, shift, secs)
-    waves -= waves.mean(axis=1, keepdims=True)
-    waves /= np.maximum(np.linalg.norm(waves, axis=1)[:, None], 1e-15)
-    other = waves.sum(axis=0) - waves
-    cc = np.full(len(ids), np.nan)
-    n = np.linalg.norm(other, axis=1)
-    valid = n > 1.0e-9
-    cc[valid] = np.clip(np.sum(waves[valid] * other[valid], axis=1) / n[valid], -1, 1)
     if list(ids) != [v["station"] for v in rows]:
         raise ValueError(f"Station order differs in {datafile}")
-    return cc
+    return late_stack_cc(tr, t0, 0.1, shift, end)
 
 
 def saved_late_correlations(folder, arrays, station_rows, archive_for):
@@ -81,7 +72,13 @@ def saved_late_correlations(folder, arrays, station_rows, archive_for):
         for row in arrays:
             name = row["array"]
             stations = [v for v in station_rows if v["array"] == name]
-            cc = late_measure(stations, archive_for(name), int(row["display_end_s"]))
+            with np.load(folder / (name + ".npz")) as panel:
+                if "late_cc" in panel:
+                    if list(panel["late_id"].astype(str)) != [s["station"] for s in stations]:
+                        raise ValueError(f"Station order differs in {folder.name}/{name}")
+                    cc = panel["late_cc"]
+                else:
+                    cc = late_measure(stations, archive_for(name), int(row["display_end_s"]))
             values.extend(
                 dict(array=name, station=r["station"], CCC=c)
                 for r, c in zip(stations, cc, strict=True)
@@ -168,8 +165,9 @@ def panel(ax, row, data, key, small_title=False):
     cc, waves, ids = [data[key + s] for s in ("_cc", "_wave", "_id")]
     end = int(row["display_end_s"])
     time = np.linspace(-5, end, waves.shape[1])
-    if row.get("cc_window"):
-        ax.axvspan(*row["cc_window"], color="#f0efeb", zorder=0)
+    window = data["cc_window"] if "cc_window" in data else row.get("cc_window")
+    if window is not None:
+        ax.axvspan(*window, color="#f0efeb", zorder=0)
     ax.axvline(0, c=".75", lw=0.55, zorder=0)
     for j, (w, c, sid) in enumerate(zip(waves, cc, ids, strict=True)):
         ax.plot(time, j + 0.80 * w, c="#262626", lw=0.52)
@@ -297,7 +295,7 @@ def sheet(job):
                             ax.text(
                                 0,
                                 1.21,
-                                f"M{float(row['mag']):.1f} {row['place']}  ·  {row.get('region', row['array'])}  ·  N={row['stations']}",
+                                f"{row['event'][:10].replace('_', '-')}  ·  M{float(row['mag']):.1f} {row['place']}  ·  {row.get('region', row['array'])} (N={row['stations']})",
                                 transform=ax.transAxes,
                                 fontsize=7.3,
                                 weight="bold",

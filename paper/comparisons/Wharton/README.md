@@ -1,7 +1,5 @@
 # 2012-04-11 M8.6 Wharton Basin, Indian Ocean
 
-At the 34 source times accepted by both P methods on both arrays, Australia (N=64) spans 251 / 249 km and Europe (N=747) spans 287 / 266 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030)
-
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Wharton](Wharton_four_methods.png)
@@ -11,6 +9,8 @@ At the 34 source times accepted by both P methods on both arrays, Australia (N=6
 European MUSIC uses the 0.5–1 Hz, 10 s window of Meng and colleagues. European BP and CS use 0.3–1 Hz. All three retain 0.2–0.6 Hz in Australia. Each panel gives the actual band and accepted station count. [Study parameters](https://tectonics.caltech.edu/slip_history/2012_Sumatra/back_projection/) · [Same band, identical stations](Wharton_four_methods_common_band.png) · [BP, MUSIC, CS and multi-CMT on a common P-wave band](Wharton_four_methods_common_band.mp4)
 
 ## Second-root BP and MUSIC
+
+In this two-method comparison, at the 34 source times accepted by both P methods on both arrays, Australia (N=64) spans 251 / 249 km and Europe (N=747) spans 287 / 266 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030)
 
 ![Relative radiation paths for Wharton](Wharton_relative_radiation_paths.png)
 

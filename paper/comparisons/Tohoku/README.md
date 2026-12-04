@@ -1,7 +1,5 @@
 # 2011-03-11 M9.1 Tohoku, Japan
 
-At the 102 source times accepted by both P methods on both arrays, Europe (N=618) spans 294 / 273 km and North America (N=395) spans 247 / 222 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118)
-
 ## Four methods
 
 ![Four methods on both P arrays and the global long-period records at Tohoku](Tohoku_four_methods.png)
@@ -11,6 +9,8 @@ At the 102 source times accepted by both P methods on both arrays, Europe (N=618
 The North American CS panel uses 0.5–1 Hz, the released Tohoku study band. BP and MUSIC use 0.3–1 Hz. Each panel gives the actual band and accepted station count. [Study parameters](https://github.com/yinjiuxun/CSBP) · [Same band, identical stations](Tohoku_four_methods_common_band.png) · [BP, MUSIC, CS and multi-CMT on a common P-wave band](Tohoku_four_methods_common_band.mp4)
 
 ## Second-root BP and MUSIC
+
+In this two-method comparison, at the 102 source times accepted by both P methods on both arrays, Europe (N=618) spans 294 / 273 km and North America (N=395) spans 247 / 222 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118)
 
 ![Relative radiation paths for Tohoku](Tohoku_relative_radiation_paths.png)
 

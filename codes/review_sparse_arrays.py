@@ -101,9 +101,7 @@ def recover(task):
                 )
                 if np.isfinite(measure):
                     onset = measure
-            src = temp / (arr + "_records.npz")
-            np.savez_compressed(
-                src,
+            records = dict(
                 tr_bb=bb * sign[:, None],
                 tr_bp=b * sign[:, None],
                 tr_t0=t0,
@@ -124,7 +122,7 @@ def recover(task):
                 kind=kind,
                 first_P_s=onset,
             )
-            s, r, p = measure_array(ev, a, par, src)
+            s, r, p = measure_array(ev, a, par, records)
             s[-2] = "review"
             s[-1] = "fewer than ten retained stations" + ("; " + s[-1] if s[-1] else "")
             summaries.append(s)
