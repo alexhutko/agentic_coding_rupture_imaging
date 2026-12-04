@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 83/401
+Completed outcomes · Fast 401/401 · Full 86/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -12,8 +12,8 @@ Completed outcomes · Fast 401/401 · Full 83/401
 | 2000-02-25 · M 7.1 - Vanuatu region | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/fast/README.md) | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/full/README.md) |
 | 2000-03-28 · M 7.6 - Volcano Islands, Japan region | [5 arrays](2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/fast/README.md) | [5 arrays](2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md) |
 | 2000-04-23 · M 7.0 - 22 km NW of Añatuya, Argentina | [2 arrays](2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/fast/README.md) | [2 arrays](2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md) |
-| 2000-05-04 · M 7.6 - 89 km E of Luwuk, Indonesia | [4 arrays](2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/fast/README.md) | Pending |
-| 2000-05-12 · M 7.2 - 75 km N of San Antonio de los Cobres, Argentina | [1 arrays](2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/fast/README.md) | Pending |
+| 2000-05-04 · M 7.6 - 89 km E of Luwuk, Indonesia | [4 arrays](2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/fast/README.md) | [4 arrays](2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md) |
+| 2000-05-12 · M 7.2 - 75 km N of San Antonio de los Cobres, Argentina | [1 arrays](2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/fast/README.md) | [1 arrays](2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/full/README.md) |
 | 2000-06-04 · M 7.9 - 103 km S of Bengkulu, Indonesia | [3 arrays](2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/fast/README.md) | [3 arrays](2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/full/README.md) |
 | 2000-06-18 · M 7.9 - South Indian Ocean | [3 arrays](2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/fast/README.md) | Pending |
 | 2000-08-06 · M 7.4 - Bonin Islands, Japan region | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/fast/README.md) | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md) |
@@ -126,7 +126,7 @@ Completed outcomes · Fast 401/401 · Full 83/401
 | 2008-02-25 · M 7.2 - 164 km WSW of Sungai Penuh, Indonesia | [4 arrays](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/fast/README.md) | [4 arrays](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) |
 | 2008-03-20 · M 7.2 - 226 km SE of Hotan, China | [6 arrays](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/fast/README.md) | Pending |
 | 2008-04-09 · M 7.3 - 71 km SW of Isangel, Vanuatu | [7 arrays](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/fast/README.md) | [7 arrays](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md) |
-| 2008-04-12 · M 7.1 - Macquarie Island region | [5 arrays](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/fast/README.md) | Pending |
+| 2008-04-12 · M 7.1 - Macquarie Island region | [5 arrays](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/fast/README.md) | [5 arrays](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md) |
 | 2008-05-12 · M 7.9 - 58 km W of Tianpeng, China | [7 arrays](2008/2008_05_12_M7.9_Wenchuan_usp000g650/fast/README.md) | Pending |
 | 2008-06-30 · M 7.0 - South Sandwich Islands region | [5 arrays](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/fast/README.md) | Pending |
 | 2008-07-05 · M 7.7 - Sea of Okhotsk | [6 arrays](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/fast/README.md) | Pending |
