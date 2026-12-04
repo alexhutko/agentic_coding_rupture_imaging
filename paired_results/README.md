@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 358/401
+Completed outcomes · Fast 401/401 · Full 359/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -366,7 +366,7 @@ Completed outcomes · Fast 401/401 · Full 358/401
 | 2023-06-15 · M 7.2 - 274 km SW of Houma, Tonga | [5 arrays](2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/fast/README.md) | [5 arrays](2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/full/README.md) |
 | 2023-07-16 · M 7.2 - 2023 Sand Point, Alaska Earthquake | [2 arrays](2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/fast/README.md) | Pending |
 | 2023-08-28 · M 7.1 - 180 km NNE of Gili Air, Indonesia | [5 arrays](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/fast/README.md) | [5 arrays](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) |
-| 2023-11-08 · M 7.1 - Banda Sea | [1 arrays](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/fast/README.md) | Pending |
+| 2023-11-08 · M 7.1 - Banda Sea | [1 arrays](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/fast/README.md) | [1 arrays](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md) |
 | 2023-12-02 · M 7.6 - 19 km E of Gamut, Philippines | [4 arrays](2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/fast/README.md) | Pending |
 | 2023-12-07 · M 7.1 - 118 km S of Isangel, Vanuatu | [4 arrays](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/fast/README.md) | Pending |
 | 2024-01-01 · M 7.5 - 2024 Noto Peninsula, Japan Earthquake | [2 arrays](2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/fast/README.md) | Pending |
