@@ -1,0 +1,9 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000853a	1997-07-20T10:14:22.800Z	-22.982	-66.301	256.1	6.1		reviewed	prior
+usp0007gdm	1996-04-20T19:17:06.150Z	-24.071	-66.786	196.5	5.4		reviewed	prior
+usp0009mqd	2000-01-26T23:34:04.500Z	-23.722	-66.477	221.6	5		reviewed	prior
+usp0008ezz	1998-01-26T11:14:25.830Z	-23.137	-66.612	199.3	5.3		reviewed	prior
+usp00071qa	1995-08-11T10:14:45.670Z	-23.629	-66.709	214.9	5.4		reviewed	prior
+usp0008qr5	1998-06-30T08:58:56.440Z	-23.994	-66.573	222.6	5.4		reviewed	prior
+usp0008u3b	1998-08-30T07:52:25.320Z	-23.934	-66.906	219.5	5.7		reviewed	prior
+usp0006xpk	1995-05-19T09:31:45.750Z	-23.836	-66.413	230	5.1		reviewed	prior
