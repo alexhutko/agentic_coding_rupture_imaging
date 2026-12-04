@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 113/401
+Completed outcomes · Fast 401/401 · Full 120/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -67,18 +67,18 @@ Completed outcomes · Fast 401/401 · Full 113/401
 | 2003-11-17 · M 7.8 - Rat Islands, Aleutian Islands, Alaska | [5 arrays](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/fast/README.md) | [5 arrays](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.md) |
 | 2003-12-27 · M 7.3 - 201 km ESE of Tadine, New Caledonia | [2 arrays](2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/fast/README.md) | [2 arrays](2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/full/README.md) |
 | 2004-01-03 · M 7.1 - 202 km ESE of Tadine, New Caledonia | [4 arrays](2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/fast/README.md) | [4 arrays](2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) |
-| 2004-02-05 · M 7.0 - 28 km S of Nabire, Indonesia | [4 arrays](2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/fast/README.md) | Pending |
-| 2004-02-07 · M 7.3 - Near the south coast of Papua, Indonesia | [3 arrays](2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/fast/README.md) | Pending |
+| 2004-02-05 · M 7.0 - 28 km S of Nabire, Indonesia | [4 arrays](2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/fast/README.md) | [4 arrays](2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/full/README.md) |
+| 2004-02-07 · M 7.3 - Near the south coast of Papua, Indonesia | [3 arrays](2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/fast/README.md) | [3 arrays](2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/full/README.md) |
 | 2004-07-15 · M 7.1 - 208 km ENE of Levuka, Fiji | [4 arrays](2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/fast/README.md) | [4 arrays](2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/full/README.md) |
 | 2004-07-25 · M 7.3 - 100 km SSE of Jambi City, Indonesia | [3 arrays](2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/fast/README.md) | [3 arrays](2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/full/README.md) |
 | 2004-09-05 · M 7.2 - 94 km SE of Shing?, Japan | [7 arrays](2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/fast/README.md) | [7 arrays](2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md) |
 | 2004-09-05 · M 7.4 - 118 km ESE of Shing?, Japan | [6 arrays](2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/fast/README.md) | [6 arrays](2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/full/README.md) |
-| 2004-10-09 · M 7.0 - 43 km SSW of Masachapa, Nicaragua | [4 arrays](2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/fast/README.md) | Pending |
-| 2004-11-11 · M 7.5 - 63 km NW of Maubara, Timor Leste | [3 arrays](2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/fast/README.md) | Pending |
-| 2004-11-15 · M 7.2 - 32 km SSW of Pizarro, Colombia | [5 arrays](2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/fast/README.md) | Pending |
-| 2004-11-22 · M 7.1 - 255 km W of Riverton, New Zealand | [4 arrays](2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/fast/README.md) | Pending |
+| 2004-10-09 · M 7.0 - 43 km SSW of Masachapa, Nicaragua | [4 arrays](2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/fast/README.md) | [4 arrays](2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/full/README.md) |
+| 2004-11-11 · M 7.5 - 63 km NW of Maubara, Timor Leste | [3 arrays](2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/fast/README.md) | [3 arrays](2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/full/README.md) |
+| 2004-11-15 · M 7.2 - 32 km SSW of Pizarro, Colombia | [5 arrays](2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/fast/README.md) | [5 arrays](2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/full/README.md) |
+| 2004-11-22 · M 7.1 - 255 km W of Riverton, New Zealand | [4 arrays](2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/fast/README.md) | [4 arrays](2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/full/README.md) |
 | 2004-11-26 · M 7.1 - 29 km SSW of Nabire, Indonesia | [4 arrays](2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/fast/README.md) | Pending |
-| 2004-11-28 · M 7.0 - 51 km SW of Nemuro, Japan | [7 arrays](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/fast/README.md) | Pending |
+| 2004-11-28 · M 7.0 - 51 km SW of Nemuro, Japan | [7 arrays](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/fast/README.md) | [7 arrays](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md) |
 | 2004-12-23 · M 8.1 - 2004 Tasman Sea Earthquake | [3 arrays](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/fast/README.md) | [3 arrays](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md) |
 | 2004-12-26 · M 9.1 - 2004 Sumatra - Andaman Islands Earthquake | [4 arrays](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/fast/README.md) | Pending |
 | 2004-12-26 · M 7.2 - 284 km WNW of Sabang, Indonesia | [4 arrays](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/fast/README.md) | [4 arrays](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/full/README.md) |
