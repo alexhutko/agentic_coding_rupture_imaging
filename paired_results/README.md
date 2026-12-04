@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 262/401
+Completed outcomes · Fast 401/401 · Full 264/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -262,14 +262,14 @@ Completed outcomes · Fast 401/401 · Full 262/401
 | 2015-12-04 · M 7.1 - southeast Indian Ridge | [3 arrays](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/fast/README.md) | [3 arrays](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md) |
 | 2015-12-07 · M 7.2 - 104 km W of Murghob, Tajikistan | [6 arrays](2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/fast/README.md) | [6 arrays](2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/full/README.md) |
 | 2016-01-24 · M 7.1 - 47 km ESE of Pedro Bay, Alaska | [2 arrays](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/fast/README.md) | [2 arrays](2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md) |
-| 2016-01-30 · M 7.2 - 80 km S of Mil’kovo, Russia | [8 arrays](2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/fast/README.md) | Pending |
+| 2016-01-30 · M 7.2 - 80 km S of Mil’kovo, Russia | [8 arrays](2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/fast/README.md) | [8 arrays](2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/full/README.md) |
 | 2016-03-02 · M 7.8 - southwest of Sumatra, Indonesia | [4 arrays](2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/fast/README.md) | Pending |
 | 2016-04-15 · M 7.0 - 6 km ESE of Kumamoto, Japan | [2 arrays](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/fast/README.md) | [2 arrays](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md) |
 | 2016-04-16 · M 7.8 - 27 km SSE of Muisne, Ecuador | [4 arrays](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/fast/README.md) | Pending |
 | 2016-04-28 · M 7.0 - 3 km NW of Norsup, Vanuatu | [2 arrays](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/fast/README.md) | Pending |
 | 2016-05-28 · M 7.2 - South Sandwich Islands region | [2 arrays](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/fast/README.md) | [2 arrays](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) |
 | 2016-07-29 · M 7.7 - Pagan region, Northern Mariana Islands | [9 arrays](2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/fast/README.md) | Pending |
-| 2016-08-12 · M 7.2 - southeast of the Loyalty Islands | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/fast/README.md) | Pending |
+| 2016-08-12 · M 7.2 - southeast of the Loyalty Islands | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/fast/README.md) | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) |
 | 2016-08-19 · M 7.4 - South Georgia Island region | [3 arrays](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/fast/README.md) | Pending |
 | 2016-08-29 · M 7.1 - north of Ascension Island | [2 arrays](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/fast/README.md) | Pending |
 | 2016-09-01 · M 7.0 - 175 km NE of Gisborne, New Zealand | [1 arrays](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/fast/README.md) | Pending |
