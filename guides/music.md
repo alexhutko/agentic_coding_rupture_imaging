@@ -2,6 +2,8 @@
 
 MUSIC estimates where the observed phase differences between stations best fit P waves from a point on the source grid. It is useful for following the rupture path and separating coherent sources in different time windows. The height of its peak has no calibration in slip or seismic moment. At Tohoku the earliest coherent P radiation dominates MUSIC even though BP power peaks much later. [Observed and synthetic timing tests](../validation/music-timing/README.md) · [Meng, Inbal and Ampuero (2011)](https://doi.org/10.1029/2011GL048118)
 
+The paired catalog uses the same signed first-P correlation cutoff for MUSIC and BP. It is 0.55 on regional arrays and 0.45 on the low-frequency global array. The six-event CS comparison uses 0.55 throughout. Each result publishes the accepted stations and their correlations. [First-P selection](../validation/passband-selection/README.md)
+
 ## Run MUSIC for an earthquake
 
 ```sh
