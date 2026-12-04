@@ -1,6 +1,0 @@
-Wenchuan, China. EarthScope did not publish a station list for this release. Station count and
-overlap are unknown. The station map is drawn from epoch coordinates. When EarthScope supplies a
-roster, colors distinguish common stations from stations used by one analysis. Peak locations are
-compared at common times relative to the catalog origin. An EarthScope square is shown when the
-local maximum passed the half-power footprint test and both images exceeded the plotting threshold.
-The historical archive supplies peak values, without the half-power footprint at each time.
