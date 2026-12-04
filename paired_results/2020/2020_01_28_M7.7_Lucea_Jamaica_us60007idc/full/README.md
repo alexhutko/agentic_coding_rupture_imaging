@@ -15,3 +15,5 @@ Rupture migration by array · [BP](2020_01_28_M7.7_Lucea_Jamaica_us60007idc_BP_f
 | Pacific (azimuth 215°) | 17 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_stations_and_P.pdf) · [roster](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_stations.tsv) | [BP](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_BP_fig2_summary.pdf) · [MUSIC](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_MUSIC_fig2_summary.pdf) | [BP](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_BP_fig4_resolution.pdf) · [MUSIC](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_MUSIC_fig4_resolution.pdf) | [BP](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_BP.mp4) · [MUSIC](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_MUSIC.mp4) · [paired](PAC_az215/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_PAC_az215_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.pdf)
