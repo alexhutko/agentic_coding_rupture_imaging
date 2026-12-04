@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 172/401
+Completed outcomes · Fast 401/401 · Full 175/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -154,7 +154,7 @@ Completed outcomes · Fast 401/401 · Full 172/401
 | 2010-01-03 · M 7.1 - 94 km SE of Gizo, Solomon Islands | [2 arrays](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/fast/README.md) | [2 arrays](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md) |
 | 2010-01-12 · M 7.0 - 10 km SE of Léogâne, Haiti | [4 arrays](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/fast/README.md) | [4 arrays](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) |
 | 2010-02-26 · M 7.0 - 70 km SE of Katsuren-haebaru, Japan | [5 arrays](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/fast/README.md) | [5 arrays](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) |
-| 2010-02-27 · M 8.8 - 2010 Maule, Chile Earthquake | [6 arrays](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/fast/README.md) | Pending |
+| 2010-02-27 · M 8.8 - 2010 Maule, Chile Earthquake | [6 arrays](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/fast/README.md) | [6 arrays](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md) |
 | 2010-02-27 · M 7.4 - 124 km W of Lebu, Chile | [2 arrays](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/fast/README.md) | [2 arrays](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) |
 | 2010-03-11 · M 7.0 - 52 km NW of Santa Cruz, Chile | [3 arrays](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/fast/README.md) | [3 arrays](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/full/README.md) |
 | 2010-04-04 · M 7.2 - The 2010 Sierra El Mayor, B.C., Mexico Earthquake | [5 arrays](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/fast/README.md) | [5 arrays](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/full/README.md) |
@@ -174,12 +174,12 @@ Completed outcomes · Fast 401/401 · Full 172/401
 | 2010-09-29 · M 7.0 - Near the south coast of Papua, Indonesia | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/fast/README.md) | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/full/README.md) |
 | 2010-10-25 · M 7.8 - 215 km SW of Sungai Penuh, Indonesia | [4 arrays](2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/fast/README.md) | Pending |
 | 2010-12-21 · M 7.4 - Bonin Islands, Japan region | [6 arrays](2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/fast/README.md) | Pending |
-| 2010-12-25 · M 7.3 - 141 km W of Isangel, Vanuatu | [1 arrays](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/fast/README.md) | Pending |
+| 2010-12-25 · M 7.3 - 141 km W of Isangel, Vanuatu | [1 arrays](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/fast/README.md) | [1 arrays](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/full/README.md) |
 | 2011-01-01 · M 7.0 - 26 km NNE of El Hoyo, Argentina | [2 arrays](2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/fast/README.md) | Pending |
 | 2011-01-02 · M 7.2 - 42 km NNW of Carahue, Chile | [3 arrays](2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/fast/README.md) | Pending |
 | 2011-01-13 · M 7.0 - 118 km NNE of Tadine, New Caledonia | [2 arrays](2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/fast/README.md) | Pending |
 | 2011-01-18 · M 7.2 - 46 km WSW of Dalbandin, Pakistan | [4 arrays](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/fast/README.md) | [4 arrays](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md) |
-| 2011-03-09 · M 7.3 - 120 km SE of ?funato, Japan | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/fast/README.md) | Pending |
+| 2011-03-09 · M 7.3 - 120 km SE of ?funato, Japan | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/fast/README.md) | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md) |
 | 2011-03-11 · M 9.1 - 2011 Great Tohoku Earthquake, Japan | [8 arrays](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/fast/README.md) | Pending |
 | 2011-03-11 · M 7.9 - 47 km E of ?arai, Japan | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/fast/README.md) | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) |
 | 2011-03-11 · M 7.7 - 272 km ESE of Kamaishi, Japan | [1 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/fast/README.md) | Pending |
