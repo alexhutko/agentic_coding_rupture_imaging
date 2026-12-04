@@ -16,5 +16,3 @@ Rupture migration by array · [BP](2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_BP_fi
 | Global (GSN) | 33 | 0.05–0.25 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_stations_and_P.pdf) · [roster](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_stations.tsv) | [BP](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_BP_fig2_summary.pdf) · [MUSIC](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_MUSIC_fig2_summary.pdf) | [BP](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_BP_fig4_resolution.pdf) · [MUSIC](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_MUSIC_fig4_resolution.pdf) | [BP](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_BP.mp4) · [MUSIC](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_MUSIC.mp4) · [paired](GLOBAL_LF/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_GLOBAL_LF_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
-
-[Print event page](../../../../pdfs/paired_results/2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.pdf)
