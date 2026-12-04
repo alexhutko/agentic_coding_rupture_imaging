@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 386/401
+Completed outcomes · Fast 401/401 · Full 387/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -395,7 +395,7 @@ Completed outcomes · Fast 401/401 · Full 386/401
 | 2025-10-10 · M 7.6 - Drake Passage | [4 arrays](2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/fast/README.md) | [4 arrays](2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/full/README.md) |
 | 2025-12-06 · M 7.0 - 2025 Hubbard Glacier Earthquake | [4 arrays](2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/fast/README.md) | Pending |
 | 2025-12-08 · M 7.6 - 2025 Aomori Prefecture, Japan Earthquake | [3 arrays](2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/fast/README.md) | Pending |
-| 2026-02-22 · M 7.1 - 57 km NNW of Kota Belud, Malaysia | [4 arrays](2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/fast/README.md) | Pending |
+| 2026-02-22 · M 7.1 - 57 km NNW of Kota Belud, Malaysia | [4 arrays](2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/fast/README.md) | [4 arrays](2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md) |
 | 2026-03-24 · M 7.5 - 158 km W of Neiafu, Tonga | [3 arrays](2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/fast/README.md) | [3 arrays](2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.md) |
 | 2026-03-30 · M 7.3 - 51 km ENE of Luganville, Vanuatu | [2 arrays](2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/fast/README.md) | Pending |
 | 2026-04-01 · M 7.4 - 129 km ESE of Bitung, Indonesia | [5 arrays](2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/fast/README.md) | Pending |
