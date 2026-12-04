@@ -405,6 +405,19 @@ def guard(row, preset):
         ).returncode
 
 
+def event_in_progress(name, preset):
+    """A surviving guarded event or a manual rerun may already own this event."""
+    path = RUN / "events" / f"{name}-{preset}.lock"
+    if not path.is_file():
+        return False
+    with path.open("r") as handle:
+        try:
+            fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            return True
+    return False
+
+
 def index(catalog):
     lines = [
         "# Catalog comparisons of BP, MUSIC and compressive sensing" if INCLUDE_CS else "# Paired BP and MUSIC catalog",
@@ -466,7 +479,8 @@ def run():
     catalog = events()
     (RUN / "logs").mkdir(parents=True, exist_ok=True)
     limit = max(1, min(50, int(caps().get("CPUS", 50))))
-    with lock(RUN / "controller.lock"), ThreadPoolExecutor(max_workers=limit) as pool:
+    with (lock(RUN / "controller.lock"), ThreadPoolExecutor(max_workers=limit) as pool,
+          ThreadPoolExecutor(max_workers=1) as publisher):
         for preset in ("fast", "full"):
             # Full events with usable mainshock records first share three aftershock
             # slots. Keep the rest in this controller until a slot opens, so a queued
@@ -484,13 +498,18 @@ def run():
             active = {}
             retry = {}
             last_publish = 0
+            release = None
             while True:
                 now = time.monotonic()
-                if now - last_publish >= 180:
+                if release is not None and release.done():
                     try:
-                        publish(catalog)
+                        release.result()
                     except (RuntimeError, OSError, subprocess.CalledProcessError) as exc:
                         print("Publication retry:", exc, flush=True)
+                    release = None
+                if release is None and now - last_publish >= 180:
+                    # Upload closed event directories while new earthquakes enter the CPU queue.
+                    release = publisher.submit(publish, catalog)
                     last_publish = now
                 waiting = [
                     n for n in catalog if not (destination(n, preset) / "README.md").is_file()
@@ -502,7 +521,7 @@ def run():
                 for name in waiting:
                     if len(active) >= limit:
                         break
-                    if name in active.values() or retry.get(name, 0) > now:
+                    if name in active.values() or retry.get(name, 0) > now or event_in_progress(name, preset):
                         continue
                     online = not (PAST / name / "render-state.json").is_file()
                     if online and live >= 2:
@@ -524,6 +543,8 @@ def run():
                         retry[name] = time.monotonic() + (30 if code == os.EX_TEMPFAIL else 480)
                         if code != os.EX_TEMPFAIL:
                             print(preset, name, "retry after worker exit", code, flush=True)
+            if release is not None:
+                release.result()
             publish(catalog)
 
 
