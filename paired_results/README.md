@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 395/401
+Completed outcomes · Fast 401/401 · Full 396/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -400,7 +400,7 @@ Completed outcomes · Fast 401/401 · Full 395/401
 | 2026-03-30 · M 7.3 - 51 km ENE of Luganville, Vanuatu | [2 arrays](2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/fast/README.md) | [2 arrays](2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md) |
 | 2026-04-01 · M 7.4 - 129 km ESE of Bitung, Indonesia | [5 arrays](2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/fast/README.md) | [5 arrays](2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md) |
 | 2026-04-20 · M 7.4 - 102 km ENE of Miyako, Japan | [3 arrays](2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/fast/README.md) | [3 arrays](2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/full/README.md) |
-| 2026-06-07 · M 7.8 - 25 km SW of Kablalan, Philippines | [4 arrays](2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/fast/README.md) | Pending |
+| 2026-06-07 · M 7.8 - 25 km SW of Kablalan, Philippines | [4 arrays](2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/fast/README.md) | [4 arrays](2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/README.md) |
 | 2026-06-24 · M 7.2 - 20 km E of San Felipe, Venezuela | [2 arrays](2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/fast/README.md) | [2 arrays](2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/full/README.md) |
 | 2026-06-24 · M 7.5 - 20 km W of Catia La Mar, Venezuela | [1 arrays](2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/fast/README.md) | [1 arrays](2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) |
 | 2026-07-17 · M 7.3 - 60 km WSW of Puerto Madero, Mexico | [3 arrays](2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/fast/README.md) | Pending |
