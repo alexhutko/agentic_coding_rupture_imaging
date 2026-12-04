@@ -2,27 +2,27 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 0/401
+Completed outcomes · Fast 401/401 · Full 5/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
 | Earthquake | Fast | Full |
 |---|---|---|
 | 2000-01-08 · M 7.2 - 117 km SSW of Hihifo, Tonga | [4 arrays](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/fast/README.md) | Pending |
-| 2000-02-25 · M 7.1 - Vanuatu region | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/fast/README.md) | Pending |
+| 2000-02-25 · M 7.1 - Vanuatu region | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/fast/README.md) | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/full/README.md) |
 | 2000-03-28 · M 7.6 - Volcano Islands, Japan region | [5 arrays](2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/fast/README.md) | Pending |
 | 2000-04-23 · M 7.0 - 22 km NW of Añatuya, Argentina | [2 arrays](2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/fast/README.md) | Pending |
 | 2000-05-04 · M 7.6 - 89 km E of Luwuk, Indonesia | [4 arrays](2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/fast/README.md) | Pending |
 | 2000-05-12 · M 7.2 - 75 km N of San Antonio de los Cobres, Argentina | [1 arrays](2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/fast/README.md) | Pending |
 | 2000-06-04 · M 7.9 - 103 km S of Bengkulu, Indonesia | [3 arrays](2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/fast/README.md) | Pending |
 | 2000-06-18 · M 7.9 - South Indian Ocean | [3 arrays](2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/fast/README.md) | Pending |
-| 2000-08-06 · M 7.4 - Bonin Islands, Japan region | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/fast/README.md) | Pending |
+| 2000-08-06 · M 7.4 - Bonin Islands, Japan region | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/fast/README.md) | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md) |
 | 2000-10-04 · M 7.0 - 29 km WNW of Luganville, Vanuatu | [3 arrays](2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/fast/README.md) | Pending |
 | 2000-10-29 · M 7.0 - 191 km ESE of Kokopo, Papua New Guinea | [3 arrays](2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/fast/README.md) | Pending |
 | 2000-11-16 · M 8.0 - 2000 New Ireland Earthquake | [2 arrays](2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/fast/README.md) | Pending |
 | 2000-11-16 · M 7.8 - 135 km SE of Kokopo, Papua New Guinea | [2 arrays](2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/fast/README.md) | Pending |
 | 2000-11-17 · M 7.8 - 138 km SSW of Kokopo, Papua New Guinea | [3 arrays](2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/fast/README.md) | Pending |
-| 2000-12-06 · M 7.0 - 37 km E of Balkanabat, Turkmenistan | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/fast/README.md) | Pending |
+| 2000-12-06 · M 7.0 - 37 km E of Balkanabat, Turkmenistan | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/fast/README.md) | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/full/README.md) |
 | 2001-01-01 · M 7.5 - 21 km SE of Lukatan, Philippines | [4 arrays](2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/fast/README.md) | Pending |
 | 2001-01-09 · M 7.1 - 16 km NE of Port-Olry, Vanuatu | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/fast/README.md) | Pending |
 | 2001-01-13 · M 7.7 - 28 km SSW of Puerto El Triunfo, El Salvador | [3 arrays](2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/fast/README.md) | Pending |
@@ -51,8 +51,8 @@ Completed outcomes · Fast 401/401 · Full 0/401
 | 2002-11-02 · M 7.4 - 50 km NW of Sinabang, Indonesia | [4 arrays](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/fast/README.md) | Pending |
 | 2002-11-03 · M 7.9 - 2002 Denali Fault, Alaska Earthquake | [6 arrays](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/fast/README.md) | Pending |
 | 2002-11-17 · M 7.3 - 262 km E of Dolinsk, Russia | [5 arrays](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/fast/README.md) | Pending |
-| 2003-01-20 · M 7.3 - 126 km W of Kirakira, Solomon Islands | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/fast/README.md) | Pending |
-| 2003-01-22 · M 7.6 - 16 km SSW of Cuyutlán, Mexico | [3 arrays](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/fast/README.md) | Pending |
+| 2003-01-20 · M 7.3 - 126 km W of Kirakira, Solomon Islands | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/fast/README.md) | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/full/README.md) |
+| 2003-01-22 · M 7.6 - 16 km SSW of Cuyutlán, Mexico | [3 arrays](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/fast/README.md) | [3 arrays](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.md) |
 | 2003-03-17 · M 7.1 - Rat Islands, Aleutian Islands, Alaska | [5 arrays](2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/fast/README.md) | Pending |
 | 2003-05-26 · M 7.0 - 27 km SSW of ?funato, Japan | [5 arrays](2003/2003_05_26_M7.0_Funato_Japan_usp000by66/fast/README.md) | Pending |
 | 2003-05-26 · M 7.0 - 116 km NE of Tobelo, Indonesia | [4 arrays](2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/fast/README.md) | Pending |
