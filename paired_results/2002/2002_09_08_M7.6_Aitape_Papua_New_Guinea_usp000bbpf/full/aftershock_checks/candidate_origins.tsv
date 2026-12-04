@@ -1,0 +1,9 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status
+usp000bcg1	2002-09-17T11:20:23.390Z	-3.284	142.769	10	6		reviewed
+usp000bby1	2002-09-10T20:54:39.740Z	-3.626	144.059	10	5.1		reviewed
+usp000bebe	2002-10-12T03:05:23.740Z	-2.759	143.466	10	5.2		reviewed
+usp000bbw5	2002-09-10T05:50:14.490Z	-3.447	143.461	10	5		reviewed
+usp000bbs8	2002-09-09T04:03:28.240Z	-2.945	143.023	10	5.6		reviewed
+usp000bbqk	2002-09-08T21:05:34.390Z	-3.388	143.792	10	5.1		reviewed
+usp000bbs4	2002-09-09T03:17:30.760Z	-3.175	143.389	10	5		reviewed
+usp000beaq	2002-10-11T22:03:15.050Z	-3.122	143.211	10	5.2		reviewed
