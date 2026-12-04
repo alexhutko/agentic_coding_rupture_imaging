@@ -186,7 +186,16 @@ def image(job):
                     r["field"]: r["value"]
                     for r in csv.DictReader(handle, delimiter="\t")
                 }
-            if coverage.get("coverage") == "acquisition failed":
+            # A federated search can fail after a previous attempt left usable
+            # P records on disk. The receipt describes that HTTP attempt. Give
+            # locally matched waveform/response pairs to the ordinary QC code.
+            download_failed = coverage.get("coverage") == "acquisition failed"
+            reported_empty = coverage.get("usable_stations") == "0"
+            cached_pair = (download_failed or reported_empty) and any(
+                (src / "stations" / (trace.stem + ".xml")).is_file()
+                for trace in (src / "waveforms").glob("*.mseed")
+            )
+            if download_failed and not cached_pair:
                 status(
                     report,
                     event=case,
@@ -195,7 +204,7 @@ def image(job):
                 )
                 return False
             if (
-                coverage.get("usable_stations") == "0"
+                reported_empty and not cached_pair
                 and coverage.get("coverage") == "provider failures outstanding"
             ):
                 status(
@@ -328,10 +337,7 @@ def image(job):
                     )
                 )
                 state = "no usable array" if inadequate else "failed"
-                if (
-                    inadequate
-                    and coverage.get("coverage") == "provider failures outstanding"
-                ):
+                if inadequate and coverage.get("coverage") in {"provider failures outstanding", "acquisition failed"}:
                     state = "provider-limited acquisition"
                 description = next(
                     (v.strip() for v in reversed(content.splitlines()) if v.strip()),
@@ -374,6 +380,9 @@ def image(job):
                     settings["regional_beam_interval_s"] = params["dt_beam"]
                     if "dt_beam_global" in params:
                         settings["global_beam_interval_s"] = params["dt_beam_global"]
+            if mode != "snapshot" and cached_pair:
+                settings["download_receipt"] = coverage.get("coverage", "")
+                settings["waveform_source"] = "waveforms and responses present before this run"
             status(
                 report,
                 event=case,
