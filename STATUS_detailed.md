@@ -5,22 +5,22 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 06:40:07 UTC
-AI dollars, estimated  $439.75 cumulative | cap $1000
-AI time, estimated     max/standard 13.35 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              173.3447 core-h | now 31.4 busy | peak 50.9 | cap 50
-CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 06:50:00 UTC
+AI dollars, estimated  $445.06 cumulative | cap $1000
+AI time, estimated     max/standard 13.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              178.5923 core-h | now 43.1 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           274.45 GB | cap 500 GB
-AI estimate through    2026-12-04 06:40:08 UTC | unpriced or missing 0
-Active worker groups   36 | within limits | reasoning floor xhigh; validation and
+Project disk           276.72 GB | cap 500 GB
+AI estimate through    2026-12-04 06:49:58 UTC | unpriced or missing 0
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full paired BP and MUSIC catalog execution, including
-    array-specific
-                       aftershock calibration.
+Phase                  Six-event validation, one-second movie replacement and active
+    catalog
+                       processing.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -28,9 +28,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 274/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 277/401 | aftershock
     calibration
                        only in full
+One-second revisions   316 earlier event/preset runs checked | 288 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
@@ -61,22 +62,22 @@ Forecast               For a compact M7.5 case, the measured four-CPU processing
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 06:40:07 UTC
-AI dollars, estimated  $439.75 cumulative | cap $1000
-AI time, estimated     max/standard 13.35 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              173.3447 core-h | now 31.4 busy | peak 50.9 | cap 50
-CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 06:50:00 UTC
+AI dollars, estimated  $445.06 cumulative | cap $1000
+AI time, estimated     max/standard 13.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              178.5923 core-h | now 43.1 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           274.45 GB | cap 500 GB
-AI estimate through    2026-12-04 06:40:08 UTC | unpriced or missing 0
-Active worker groups   36 | within limits | reasoning floor xhigh; validation and
+Project disk           276.72 GB | cap 500 GB
+AI estimate through    2026-12-04 06:49:58 UTC | unpriced or missing 0
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full paired BP and MUSIC catalog execution, including
-    array-specific
-                       aftershock calibration.
+Phase                  Six-event validation, one-second movie replacement and active
+    catalog
+                       processing.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -84,9 +85,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 274/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 277/401 | aftershock
     calibration
                        only in full
+One-second revisions   316 earlier event/preset runs checked | 288 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
@@ -146,22 +148,22 @@ continues independently.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 06:40:07 UTC
-AI dollars, estimated  $439.75 cumulative | cap $1000
-AI time, estimated     max/standard 13.35 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              173.3447 core-h | now 31.4 busy | peak 50.9 | cap 50
-CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 06:50:00 UTC
+AI dollars, estimated  $445.06 cumulative | cap $1000
+AI time, estimated     max/standard 13.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              178.5923 core-h | now 43.1 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           274.45 GB | cap 500 GB
-AI estimate through    2026-12-04 06:40:08 UTC | unpriced or missing 0
-Active worker groups   36 | within limits | reasoning floor xhigh; validation and
+Project disk           276.72 GB | cap 500 GB
+AI estimate through    2026-12-04 06:49:58 UTC | unpriced or missing 0
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full paired BP and MUSIC catalog execution, including
-    array-specific
-                       aftershock calibration.
+Phase                  Six-event validation, one-second movie replacement and active
+    catalog
+                       processing.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -169,9 +171,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 274/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 277/401 | aftershock
     calibration
                        only in full
+One-second revisions   316 earlier event/preset runs checked | 288 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
@@ -273,22 +276,22 @@ test windows.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 06:40:07 UTC
-AI dollars, estimated  $439.75 cumulative | cap $1000
-AI time, estimated     max/standard 13.35 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              173.3447 core-h | now 31.4 busy | peak 50.9 | cap 50
-CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 06:50:00 UTC
+AI dollars, estimated  $445.06 cumulative | cap $1000
+AI time, estimated     max/standard 13.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              178.5923 core-h | now 43.1 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           274.45 GB | cap 500 GB
-AI estimate through    2026-12-04 06:40:08 UTC | unpriced or missing 0
-Active worker groups   36 | within limits | reasoning floor xhigh; validation and
+Project disk           276.72 GB | cap 500 GB
+AI estimate through    2026-12-04 06:49:58 UTC | unpriced or missing 0
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full paired BP and MUSIC catalog execution, including
-    array-specific
-                       aftershock calibration.
+Phase                  Six-event validation, one-second movie replacement and active
+    catalog
+                       processing.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -296,9 +299,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 274/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 277/401 | aftershock
     calibration
                        only in full
+One-second revisions   316 earlier event/preset runs checked | 288 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
