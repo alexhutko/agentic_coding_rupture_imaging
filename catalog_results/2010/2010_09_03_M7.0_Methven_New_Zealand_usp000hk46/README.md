@@ -1,0 +1,33 @@
+# M7.0 Methven New Zealand · 2010-09-03
+
+Origin 2010-09-03T16:35:47.770000Z at -43.522°, 171.830°, depth 12.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hk46) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/README.pdf)
+
+![Stations retained by each array](Methven_New_Zealand_station_arrays.png)
+
+Station coverage for the M7.0 Methven New Zealand earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Methven_New_Zealand_station_arrays.pdf)
+
+Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
+
+## South America (azimuth 155°) (N=17)
+
+N stations = 17. P-wave passband 0.25–1 Hz.
+
+**[Stations and P seismograms](Methven_New_Zealand_fig1_data_SA_az155.pdf)**
+
+Figure 1. Vertical P seismograms for Methven New Zealand. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 17 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 155°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Methven_New_Zealand_fig2_summary_SA_az155.pdf)**
+
+Figure 2. Methven New Zealand. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 155°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Methven_New_Zealand_fig3_velocity_SA_az155.pdf)**
+
+Figure 3. Methven New Zealand. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. South America (azimuth 155°). N stations = 17. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
+
+**[Source snapshots and array response](Methven_New_Zealand_fig4_arf_SA_az155.pdf)**
+
+Methven New Zealand. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 155°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Methven_New_Zealand_anim_SA_az155.mp4)**
+
+Movie. Methven New Zealand. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. South America (azimuth 155°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
