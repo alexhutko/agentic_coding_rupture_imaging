@@ -15,3 +15,5 @@ Rupture migration by array · [BP](2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_BP
 | Alaska (azimuth 330°) | 50 | 0.25–1 | Ordinary iasp91. 3 eligible nearby earthquakes | [P records](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_stations_and_P.pdf) · [roster](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_stations.tsv) | [BP](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_BP_fig2_summary.pdf) · [MUSIC](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_MUSIC_fig2_summary.pdf) | [BP](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_BP_fig4_resolution.pdf) · [MUSIC](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_MUSIC_fig4_resolution.pdf) | [BP](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_BP.mp4) · [MUSIC](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_MUSIC.mp4) · [paired](AK_az330/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_AK_az330_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.pdf)
