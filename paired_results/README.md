@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 387/401 · Full 0/401
+Completed outcomes · Fast 388/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -178,6 +178,7 @@ Completed outcomes · Fast 387/401 · Full 0/401
 | 2011-01-01 · M 7.0 - 26 km NNE of El Hoyo, Argentina | [2 arrays](2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/fast/README.md) | Pending |
 | 2011-01-02 · M 7.2 - 42 km NNW of Carahue, Chile | [3 arrays](2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/fast/README.md) | Pending |
 | 2011-01-13 · M 7.0 - 118 km NNE of Tadine, New Caledonia | [2 arrays](2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/fast/README.md) | Pending |
+| 2011-01-18 · M 7.2 - 46 km WSW of Dalbandin, Pakistan | [4 arrays](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/fast/README.md) | Pending |
 | 2011-03-09 · M 7.3 - 120 km SE of ?funato, Japan | [1 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/fast/README.md) | Pending |
 | 2011-03-11 · M 9.1 - 2011 Great Tohoku Earthquake, Japan | [8 arrays](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/fast/README.md) | Pending |
 | 2011-03-11 · M 7.9 - 47 km E of ?arai, Japan | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/fast/README.md) | Pending |
