@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 323/401
+Completed outcomes · Fast 401/401 · Full 324/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -327,7 +327,7 @@ Completed outcomes · Fast 401/401 · Full 323/401
 | 2021-03-04 · M 7.4 - Kermadec Islands, New Zealand | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/fast/README.md) | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) |
 | 2021-03-04 · M 8.1 - 2021 Kermadec Islands, New Zealand Earthquake | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/fast/README.md) | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) |
 | 2021-03-20 · M 7.0 - 30 km E of Ishinomaki, Japan | [4 arrays](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/fast/README.md) | Pending |
-| 2021-05-21 · M 7.3 - Southern Qinghai, China | [3 arrays](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/fast/README.md) | Pending |
+| 2021-05-21 · M 7.3 - Southern Qinghai, China | [3 arrays](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/fast/README.md) | [3 arrays](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) |
 | 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) |
 | 2021-08-11 · M 7.1 - 60 km ENE of Pondaguitan, Philippines | [4 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/fast/README.md) | Pending |
 | 2021-08-12 · M 7.5 - South Sandwich Islands region | [3 arrays](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/fast/README.md) | Pending |
