@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 90/401
+Completed outcomes · Fast 401/401 · Full 101/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -27,24 +27,24 @@ Completed outcomes · Fast 401/401 · Full 90/401
 | 2001-01-09 · M 7.1 - 16 km NE of Port-Olry, Vanuatu | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/fast/README.md) | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/full/README.md) |
 | 2001-01-13 · M 7.7 - 28 km SSW of Puerto El Triunfo, El Salvador | [3 arrays](2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/fast/README.md) | [3 arrays](2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/full/README.md) |
 | 2001-01-26 · M 7.7 - 17 km NW of Bhach?u, India | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/fast/README.md) | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md) |
-| 2001-02-13 · M 7.4 - 102 km SSE of Bengkulu, Indonesia | [4 arrays](2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/fast/README.md) | Pending |
-| 2001-02-24 · M 7.1 - 137 km WNW of Ternate, Indonesia | [5 arrays](2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/fast/README.md) | Pending |
+| 2001-02-13 · M 7.4 - 102 km SSE of Bengkulu, Indonesia | [4 arrays](2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/fast/README.md) | [4 arrays](2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/full/README.md) |
+| 2001-02-24 · M 7.1 - 137 km WNW of Ternate, Indonesia | [5 arrays](2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/fast/README.md) | [5 arrays](2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) |
 | 2001-06-03 · M 7.2 - Kermadec Islands, New Zealand | [3 arrays](2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/fast/README.md) | [3 arrays](2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) |
 | 2001-06-23 · M 8.4 - 6 km SSW of Atico, Peru | [3 arrays](2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/fast/README.md) | [3 arrays](2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) |
 | 2001-07-07 · M 7.6 - 51 km SW of Punta de Bombón, Peru | [3 arrays](2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/fast/README.md) | [3 arrays](2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) |
-| 2001-08-21 · M 7.1 - 295 km NE of Gisborne, New Zealand | [1 arrays](2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/fast/README.md) | Pending |
-| 2001-10-12 · M 7.0 - 69 km SSE of Inarajan Village, Guam | [5 arrays](2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/fast/README.md) | Pending |
-| 2001-10-19 · M 7.5 - 155 km E of Kendari, Indonesia | [3 arrays](2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/fast/README.md) | Pending |
-| 2001-10-31 · M 7.0 - 40 km S of Kimbe, Papua New Guinea | [2 arrays](2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/fast/README.md) | Pending |
-| 2001-11-14 · M 7.8 - Southern Qinghai, China | [3 arrays](2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/fast/README.md) | Pending |
-| 2001-12-12 · M 7.1 - south of Australia | [3 arrays](2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/fast/README.md) | Pending |
+| 2001-08-21 · M 7.1 - 295 km NE of Gisborne, New Zealand | [1 arrays](2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/fast/README.md) | [1 arrays](2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/full/README.md) |
+| 2001-10-12 · M 7.0 - 69 km SSE of Inarajan Village, Guam | [5 arrays](2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/fast/README.md) | [5 arrays](2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/full/README.md) |
+| 2001-10-19 · M 7.5 - 155 km E of Kendari, Indonesia | [3 arrays](2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/fast/README.md) | [3 arrays](2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/full/README.md) |
+| 2001-10-31 · M 7.0 - 40 km S of Kimbe, Papua New Guinea | [2 arrays](2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/fast/README.md) | [2 arrays](2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/full/README.md) |
+| 2001-11-14 · M 7.8 - Southern Qinghai, China | [3 arrays](2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/fast/README.md) | [3 arrays](2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md) |
+| 2001-12-12 · M 7.1 - south of Australia | [3 arrays](2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/fast/README.md) | [3 arrays](2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/full/README.md) |
 | 2002-01-02 · M 7.2 - 50 km WNW of Port-Vila, Vanuatu | [4 arrays](2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/fast/README.md) | [4 arrays](2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/full/README.md) |
 | 2002-03-03 · M 7.4 - 51 km SW of Jurm, Afghanistan | [5 arrays](2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/fast/README.md) | [5 arrays](2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/full/README.md) |
 | 2002-03-05 · M 7.5 - Mindanao, Philippines | [6 arrays](2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/fast/README.md) | [6 arrays](2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/full/README.md) |
 | 2002-03-31 · M 7.1 - 67 km ENE of Hualien City, Taiwan | [5 arrays](2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/fast/README.md) | [5 arrays](2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md) |
-| 2002-04-26 · M 7.1 - 20 km SSW of Merizo Village, Guam | [5 arrays](2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/fast/README.md) | Pending |
-| 2002-06-28 · M 7.3 - 50 km SW of Dongning, China | [5 arrays](2002/2002_06_28_M7.3_Dongning_China_usp000b73z/fast/README.md) | Pending |
-| 2002-08-19 · M 7.7 - Fiji region | [4 arrays](2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/fast/README.md) | Pending |
+| 2002-04-26 · M 7.1 - 20 km SSW of Merizo Village, Guam | [5 arrays](2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/fast/README.md) | [5 arrays](2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/full/README.md) |
+| 2002-06-28 · M 7.3 - 50 km SW of Dongning, China | [5 arrays](2002/2002_06_28_M7.3_Dongning_China_usp000b73z/fast/README.md) | [5 arrays](2002/2002_06_28_M7.3_Dongning_China_usp000b73z/full/README.md) |
+| 2002-08-19 · M 7.7 - Fiji region | [4 arrays](2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/fast/README.md) | [4 arrays](2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/full/README.md) |
 | 2002-08-19 · M 7.7 - south of the Fiji Islands | [2 arrays](2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/fast/README.md) | [2 arrays](2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md) |
 | 2002-09-08 · M 7.6 - 68 km ESE of Aitape, Papua New Guinea | [4 arrays](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/fast/README.md) | [4 arrays](2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md) |
 | 2002-10-10 · M 7.6 - 102 km SSE of Manokwari, Indonesia | [4 arrays](2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/fast/README.md) | Pending |
