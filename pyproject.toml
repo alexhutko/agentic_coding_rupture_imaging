@@ -7,18 +7,19 @@ name = "rupture-imaging"
 version = "0.3.0"
 description = "Teleseismic P-wave backprojection and rupture imaging"
 requires-python = ">=3.11"
-dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "pyproj", "requests", "aiohttp>=3.9", "Pillow", "numba>=0.59"]
+dependencies = ["obspy>=1.4", "numpy", "scipy", "matplotlib", "pyproj", "requests", "aiohttp>=3.9", "Pillow", "numba>=0.59", "clarabel>=0.11,<0.12"]
 
 [project.scripts]
 run_rupture_imaging = "run_rupture_imaging:main"
 
 [tool.setuptools]
-package-dir = {"" = "codes", "resource_monitoring" = "resource_monitoring", "map_data" = "map_data", "rupture_imaging_catalog" = "catalog", "rupture_imaging_examples" = "examples", "rupture_imaging_calibrations" = "validation/sebp"}
-py-modules = ["run_rupture_imaging", "bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "movie_frames", "p_wave_sections", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events", "plot_event", "federated", "download_queue", "music", "imaging_options", "sebp", "fit_sebp", "compare_imaging", "radiation_lobes", "plot_paired_imaging", "comparison_figures", "calibrate_aftershocks", "compressive_sensing", "run_MUSIC", "check_music_reference", "prepare_catalog_travel_times", "earthscope_archive", "publish_reference", "seed_observations"]
-packages = ["resource_monitoring", "map_data", "rupture_imaging_catalog", "rupture_imaging_examples", "rupture_imaging_calibrations"]
+package-dir = {"" = "codes", "resource_monitoring" = "resource_monitoring", "map_data" = "map_data", "rupture_imaging_catalog" = "catalog", "rupture_imaging_examples" = "examples", "rupture_imaging_calibrations" = "validation/sebp", "rupture_imaging_csbp" = "validation/compressive-sensing"}
+py-modules = ["run_rupture_imaging", "bp_align", "bp_data", "bp_metrics", "bp_params", "bp_plots", "movie_frames", "p_wave_sections", "bp_stack", "run_BP", "run_catalog", "compare_earthscope", "compare_events", "plot_event", "federated", "download_queue", "music", "imaging_options", "sebp", "fit_sebp", "compare_imaging", "radiation_lobes", "plot_paired_imaging", "comparison_figures", "calibrate_aftershocks", "compressive_sensing", "read_yin_csbp", "cs_records", "cs_inversion", "cs_figures", "run_CS", "run_MUSIC", "check_music_reference", "prepare_catalog_travel_times", "earthscope_archive", "publish_reference", "seed_observations"]
+packages = ["resource_monitoring", "map_data", "rupture_imaging_catalog", "rupture_imaging_examples", "rupture_imaging_calibrations", "rupture_imaging_csbp"]
 
 [tool.setuptools.package-data]
 map_data = ["*.txt"]
 rupture_imaging_catalog = ["array_alignment.tsv", "events.csv"]
 rupture_imaging_examples = ["Vanuatu_routes.tsv"]
 rupture_imaging_calibrations = ["*_Europe_transfer_SEBP.tsv", "*_Europe_withheld.tsv"]
+rupture_imaging_csbp = ["Tohoku_Yin_common_stations.tsv", "events/*/*/HF/stations.tsv"]

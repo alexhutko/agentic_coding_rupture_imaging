@@ -1,6 +1,6 @@
 # Earthquake rupture imaging
 
-We use teleseismic P waves to compare the path, extent and apparent speed of rupture in signed second-root backprojection (N = 2) and MUSIC. This project was developed by AI using publicly available seismic data. The catalog contains 401 earthquakes.
+We use teleseismic P waves to compare the path, extent and apparent speed of rupture with signed second-root backprojection (N = 2), MUSIC and compressive sensing. This project was developed by AI using publicly available seismic data. The catalog contains 401 earthquakes.
 
 <!-- live -->
 
@@ -38,6 +38,7 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 | Run a backprojection or MUSIC, or compare them on the same stations | [First run with run_rupture_imaging](guides/README.md) · [Open Asian arrays](guides/asian-arrays.md) |
 | Read what changes a rupture image | [Paper draft](paper/README.md) · [Supporting information](paper/supporting-information.md) |
 | Compare the four reference earthquakes | [Tohoku, Gorkha, Wenchuan and Wharton Basin](paper/comparisons/README.md) |
+| Compare compressive sensing, second-root BP and MUSIC | [Six earthquakes, twelve arrays](validation/compressive-sensing/README.md) · [Run the Tohoku example](guides/compressive-sensing.md) |
 | Find the figures, movies and station lists for an earthquake | [Paired BP and MUSIC catalog](paired_results/README.md) · [Original BP catalog](catalog_results/README.md) · [Reference events](reference_results/README.md) |
 | Check station selection or a BP parameter | [Mandalay alignment before and after](validation/mandalay-selection/README.md) · [Data selection and BP parameter tuning](validation/README.md) |
 | Find the implementation | [MUSIC and the slowness correction](guides/music.md#music-reference-windows-and-slowness-corrections) · [Time-domain stacking](codes/bp_stack.py) · [MUSIC](codes/music.py) · [Calibration](codes/sebp.py) |

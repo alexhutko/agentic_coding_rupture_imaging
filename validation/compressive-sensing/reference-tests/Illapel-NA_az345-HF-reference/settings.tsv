@@ -1,0 +1,15 @@
+parameter	value
+event	2015_09_16_M8.3_Illapel_us20003k7a
+source	Catalog broadband P records, catalog MCCC shifts and polarities
+latitude	-31.5729
+longitude	-71.6744
+depth_km	22.44
+n_stations	160
+sample_Hz	20
+band_Hz	0.5 1.0
+frequencies_Hz	0.546875 0.625000 0.703125 0.781250 0.859375 0.937500
+window_s	8.0
+step_s	2
+grid_km_east_north	6.0 6.0
+lambda_per_station	0.6
+n_aligned_windows	97

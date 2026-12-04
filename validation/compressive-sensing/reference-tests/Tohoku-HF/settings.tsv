@@ -1,0 +1,15 @@
+parameter	value
+event	2011_03_11_M9.1_Tohoku_official20110311054624120_30
+source	Yin aligned binary, plus 2 s per the Tohoku parameter file
+latitude	38.3
+longitude	142.5
+depth_km	19.7
+n_stations	148
+sample_Hz	20
+band_Hz	0.5 1.0
+frequencies_Hz	0.546875 0.625000 0.703125 0.781250 0.859375 0.937500
+window_s	8.0
+step_s	2
+grid_km_east_north	6.0 4.0
+lambda_per_station	0.6
+n_aligned_windows	4

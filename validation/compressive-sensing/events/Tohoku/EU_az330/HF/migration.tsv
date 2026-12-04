@@ -1,0 +1,4 @@
+method	accepted_frames	common_frames	first_common_s	last_common_s	common_span_km	common_10_90_span_km	rank_correlation	signed_speed_km_s
+CS	10	6	24.0	34.0	19.06128600875924	13.080303518476228	nan	nan
+BP	61	6	24.0	34.0	27.52915108001772	23.037287954716046	nan	nan
+MUSIC	71	6	24.0	34.0	13.99028123571905	10.906912181606808	nan	nan

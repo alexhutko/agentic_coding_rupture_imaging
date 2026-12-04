@@ -1,0 +1,3 @@
+aligned_P_s	frequency_Hz	adaptive_grid_cells	full_grid_cells	adaptive_nonzero	full_nonzero	strongest_separation_km	adaptive_objective	full_objective	full_relative_dual_gap
+30	0.6249999906867744	128	5913	1	2	0.0	123.66859338204296	123.66859341337154	3.928784334539972e-09
+60	0.6249999906867744	139	5913	4	4	0.0	139.17470552744226	139.17470552744226	4.579752287746915e-08

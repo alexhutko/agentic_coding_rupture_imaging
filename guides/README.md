@@ -6,7 +6,7 @@
 
 **Compare** runs BP and MUSIC side by side on identical stations, P shifts, polarities, weights, travel times and grid. Use it to see which portions of a rupture path survive a change of method. Both methods can also use **slowness corrections** from independently located aftershocks. These correct the way each station’s predicted P time changes as the source moves. Ordinary runs already align the first P arrivals by multichannel cross-correlation (MCCC). [Aftershock calibration](../validation/sebp/README.md) · [Four published comparisons](../paper/comparisons/README.md)
 
-**Compressive sensing** estimates a sparse distribution of sources that fits the observed complex P-wave spectra. The Tohoku pilot tests two prescribed sources and predicts spectra at withheld stations. Yin’s MATLAB release supplies an independent inversion and aligned Tohoku seismograms. Multiple-CMT inversion is planned. [Project pilot](../validation/compressive-sensing/README.md) · [Published code, matched stations and reference events](../validation/compressive-sensing/author-reference.md)
+**Compressive sensing (CS)** estimates a sparse distribution of P-wave sources from the station spectra. Choose it to follow compact radiation and compare its timing and migration with second-root BP and MUSIC. The Tohoku tutorial starts with the authors’ released seismograms. Multiple-CMT inversion is planned. [Run CS](compressive-sensing.md) · [Six earthquakes, twelve arrays](../validation/compressive-sensing/README.md)
 
 ## Install and make a first image
 
@@ -15,7 +15,7 @@ Install Python 3.11 or later, Git and FFmpeg. Use `--no-movie` for figures alone
 ```sh
 git clone --depth 1 --filter=blob:none --sparse https://github.com/alexhutko/agentic_coding_rupture_imaging.git
 cd agentic_coding_rupture_imaging
-git sparse-checkout set codes map_data catalog examples guides resource_monitoring validation/sebp
+git sparse-checkout set codes map_data catalog examples guides resource_monitoring validation/sebp validation/compressive-sensing
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -e .

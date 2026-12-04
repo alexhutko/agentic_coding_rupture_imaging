@@ -1,0 +1,387 @@
+"""Image a rupture with compressive sensing, second-root BP and MUSIC on common P records."""
+
+import argparse
+import csv
+from pathlib import Path
+
+import bp_stack
+import numpy as np
+from compare_imaging import write_table
+from cs_inversion import sparse_sources
+from cs_records import CASES, catalog_origin, prepare
+from scipy.signal.windows import tukey
+
+
+def read_case(
+    project, cache, name, array, band_name, reference=False, fast=False, end_s=None
+):
+    """Read the frozen observations, align P once and build iasp91 differential times."""
+    event, bounds, end, _ = CASES[name]
+    ev = catalog_origin(project, name)
+    if end_s is not None:
+        if not 0 < end_s <= end:
+            raise ValueError(f"Choose an end time between 0 and {end} s for {name}")
+        end = end_s
+    folder = cache / name / array
+    prepare(project, name, array, cache)
+    with (folder / "input.tsv").open() as f:
+        info = next(csv.DictReader(f, delimiter="\t"))
+    with (folder / "stations.tsv").open() as f:
+        stations = list(csv.DictReader(f, delimiter="\t"))
+    slat, slon, shift = np.array(
+        [[float(r[k]) for r in stations] for k in ("latitude", "longitude", "shift_s")]
+    )
+    dt, t0 = float(info["dt_s"]), float(info["start_s"])
+    raw = np.load(folder / "records.npy", mmap_mode="r")
+    band, width = (
+        ((0.5, 1.0), 8.0)
+        if band_name == "HF"
+        else (((0.05, 0.2), 20.0) if name == "Tohoku" else ((0.08, 0.5), 14.0))
+    )
+    step_x = step_y = 8.0 if fast else 4.0
+    if reference and name == "Tohoku":
+        ev = dict(ev, lat=38.30, lon=142.50, depth=19.7)
+        bounds = (-216, 216, -160, 160)
+        step_x, step_y = 6.0, 4.0
+    elif reference and name == "Illapel":
+        step_x = step_y = 6.0
+    # The Tohoku reference calculation uses the published 0.5–4 Hz prefilter.
+    # For the common-method suite all three methods use the named passband.
+    limits = (
+        (0.5, 4.0) if reference and name == "Tohoku" and band_name == "HF" else band
+    )
+    trace = bp_stack.bandpass(raw, dt, *limits, poles=2)
+    axis = t0 + np.arange(trace.shape[1]) * dt
+    trace = np.array(
+        [np.interp(axis + s, axis, row) for s, row in zip(shift, trace, strict=True)],
+        dtype="f4",
+    )
+    window = (axis >= -5) & (axis <= end)
+    trace /= np.max(np.abs(trace[:, window]), axis=1)[:, None]
+    west, east, south, north = bounds
+    east_km = step_x * np.arange(np.ceil(west / step_x), np.floor(east / step_x) + 1)
+    north_km = step_y * np.arange(np.ceil(south / step_y), np.floor(north / step_y) + 1)
+    lat = ev["lat"] + north_km / 111.195
+    lon = ev["lon"] + east_km / (111.195 * np.cos(np.deg2rad(ev["lat"])))
+    xx, yy = np.meshgrid(lon, lat)
+    glat, glon = yy.ravel(), xx.ravel()
+    table = bp_stack.tt_table(
+        ev["depth"], cache_dir=project / "data/backprojection" / event
+    )
+    delay = bp_stack.time_shifts(glat, glon, slat, slon, ev["lat"], ev["lon"], *table)[
+        0
+    ]
+    valid = np.isfinite(delay).all(axis=1)
+    mean = np.zeros(len(glat))
+    mean[valid] = delay[valid].mean(axis=1)
+    azimuths = bp_stack.dist_az(ev["lat"], ev["lon"], slat, slon)[1]
+    az = float(np.degrees(np.angle(np.exp(1j * np.radians(azimuths)).mean())) % 360)
+    # Windows whose samples would extend past either record end are unavailable.
+    low = max(
+        2 * np.floor(mean[valid].min() / 2) - 2,
+        2 * np.ceil((axis[0] - min(shift) + width / 2) / 2),
+    )
+    high = min(
+        2 * np.ceil((end + mean[valid].max()) / 2) + 2,
+        2 * np.floor((axis[-1] - max(shift) - width / 2) / 2),
+    )
+    clock = np.arange(low, high + 0.1, 2.0)
+    times = np.arange(0, end + 0.1, 4.0 if fast else 2.0)
+    if len(times) < 2:
+        raise ValueError("The requested span must contain at least two source times")
+    return {
+        "ev": ev,
+        "stations": stations,
+        "trace": trace,
+        "dt": dt,
+        "t0": t0,
+        "clock": clock,
+        "times": times,
+        "band": band,
+        "width": width,
+        "lat_vec": lat,
+        "lon_vec": lon,
+        "glat": glat,
+        "glon": glon,
+        "valid": valid,
+        "mean": mean,
+        "delay": delay,
+        "az": az,
+        "azimuths": azimuths,
+        "spacing": (step_x, step_y),
+        "origin": info["source"],
+    }
+
+
+def spectra(p):
+    """Yin's 20% Tukey taper, inclusive endpoints, zero padding and median spectral amplitude."""
+    n = round(p["width"] / p["dt"]) + 1
+    size = 1 << (n - 1).bit_length()
+    f = np.fft.rfftfreq(size, p["dt"])
+    use = (f > p["band"][0] + 1e-7) & (f < p["band"][1] - 1e-7)
+    taper = tukey(n, 0.2)
+    phases = []
+    amplitudes = []
+    spectra_raw = []
+    for center in p["clock"]:
+        start = round((center - p["width"] / 2 - p["t0"]) / p["dt"])
+        waves = p["trace"][:, start : start + n] * taper
+        peak = np.max(abs(waves), axis=1)
+        v = np.fft.rfft(waves, size)[:, use]
+        amplitude = abs(v)
+        gain = np.divide(peak.max(), peak, out=np.zeros(len(peak)), where=peak > 0)
+        phases.append(
+            np.divide(v, amplitude, out=np.zeros_like(v), where=amplitude > 0)
+        )
+        amplitudes.append(np.median(amplitude * gain[:, None], axis=0))
+        spectra_raw.append(v.T[:, :, None])
+    return (
+        f[use],
+        np.asarray(phases, dtype="c8").transpose(2, 1, 0),
+        np.asarray(amplitudes).T,
+        spectra_raw,
+    )
+
+
+def solve(p, out, fraction, only_centers=None):
+    """Fit each frequency separately. Store only nonzero sources and scalar diagnostics."""
+    freq, obs, scale, _ = spectra(p)
+    good = np.flatnonzero(p["valid"])
+    delay = p["delay"][good]
+    n = len(p["stations"])
+    sources = []
+    checks = []
+    holdouts = []
+    order = np.argsort(p["azimuths"], kind="stable")
+    test = np.zeros(n, bool)
+    test[order[::5]] = True
+    indices = (
+        np.arange(len(p["clock"]))
+        if only_centers is None
+        else np.flatnonzero(np.isin(p["clock"], only_centers))
+    )
+    for fi, f in enumerate(freq):
+        h = np.ascontiguousarray(np.exp((2j * np.pi * f) * delay), dtype="c8")
+        d = np.ascontiguousarray(obs[fi][:, indices])
+        corr = h @ d
+        fit_h = np.ascontiguousarray(h[:, ~test])
+        hold_h = h[:, test]
+        for iw, j in enumerate(indices):
+            u = p["clock"][j]
+            data = d[:, iw]
+            ix, x, gap = sparse_sources(h, data, corr[:, iw], fraction)
+            grid = good[ix]
+            q = x * scale[fi, j]
+            checks.append(
+                (u, f, len(ix), float(abs(corr[:, iw]).max() / n), gap, scale[fi, j])
+            )
+            sources.extend(
+                (u, u - p["mean"][k], f, k, p["glat"][k], p["glon"][k], v.real, v.imag)
+                for k, v in zip(grid, q, strict=True)
+            )
+            if u in (10, 30, 60, 90):
+                dd = data[~test]
+                ci, xx, _ = sparse_sources(fit_h, dd, fit_h @ dd, fraction)
+                prediction = hold_h[ci].conj().T @ xx
+                error = np.abs(data[test] - prediction).sum() / np.abs(data[test]).sum()
+                holdouts.append((u, f, len(dd), test.sum(), len(ci), error))
+        print(f"{out.name} {f:.3f} Hz complete", flush=True)
+    write_table(
+        out / "sources.tsv",
+        (
+            "aligned_P_s",
+            "source_s",
+            "frequency_Hz",
+            "grid_index",
+            "latitude",
+            "longitude",
+            "real",
+            "imag",
+        ),
+        sources,
+    )
+    write_table(
+        out / "solver.tsv",
+        (
+            "aligned_P_s",
+            "frequency_Hz",
+            "nonzero_cells",
+            "max_phase_coherence",
+            "relative_dual_gap",
+            "spectral_scale",
+        ),
+        checks,
+    )
+    write_table(
+        out / "withheld.tsv",
+        (
+            "aligned_P_s",
+            "frequency_Hz",
+            "n_fit",
+            "n_withheld",
+            "nonzero_cells",
+            "relative_L1_error",
+        ),
+        holdouts,
+    )
+    write_table(
+        out / "stations.tsv",
+        tuple(p["stations"][0]),
+        [r.values() for r in p["stations"]],
+    )
+    write_table(
+        out / "settings.tsv",
+        ("parameter", "value"),
+        [
+            ("event", p["ev"]["id"]),
+            ("source", p["origin"]),
+            ("latitude", p["ev"]["lat"]),
+            ("longitude", p["ev"]["lon"]),
+            ("depth_km", p["ev"]["depth"]),
+            ("n_stations", n),
+            ("sample_Hz", round(1 / p["dt"])),
+            ("band_Hz", " ".join(map(str, p["band"]))),
+            ("frequencies_Hz", " ".join(f"{x:.6f}" for x in freq)),
+            ("window_s", p["width"]),
+            ("step_s", 2),
+            ("reported_source_step_s", float(p["times"][1] - p["times"][0])),
+            ("grid_km_east_north", " ".join(map(str, p["spacing"]))),
+            ("lambda_per_station", fraction),
+            ("n_aligned_windows", len(indices)),
+        ],
+    )
+
+
+def suite_command(args, parser):
+    """Run the published three-method comparison from the project's master command."""
+    from cs_figures import compare, input_figure
+    from run_rupture_imaging import catalog_event
+
+    if any(
+        v is not None
+        for v in (
+            args.origin,
+            args.latitude,
+            args.longitude,
+            args.depth,
+            args.magnitude,
+            args.name,
+        )
+    ):
+        parser.error(
+            "The CS comparison currently takes --example or a suite earthquake with --event"
+        )
+    if (
+        args.matrix
+        or args.option_media
+        or args.trace_policy
+        or args.sebp_table
+        or args.calibration_dir
+        or args.corrections not in (None, "none")
+        or args.station_weights not in (None, "equal")
+    ):
+        parser.error(
+            "The CS reference comparison uses equal station weights and ordinary iasp91 P times"
+        )
+    if not args.example and not args.event:
+        parser.error("Choose --example or --event for CS")
+    if args.example:
+        name = "Tohoku"
+    else:
+        name = next((n for n in CASES if n.casefold() == args.event.casefold()), None)
+        if not name:
+            try:
+                event = catalog_event(args.event)["event_name"]
+            except ValueError as e:
+                parser.error(str(e))
+            name = next((n for n in CASES if CASES[n][0] == event), None)
+        if not name:
+            parser.error("CS reference earthquakes: " + ", ".join(CASES))
+    arrays = ["NA_az040"] if args.example else CASES[name][3]
+    if args.array:
+        arrays = [
+            a
+            for a in arrays
+            if a.split("_")[0] == {"Alaska": "AK"}.get(args.array, args.array)
+        ]
+    if args.azimuth is not None:
+        if not 0 <= args.azimuth <= 360 or not 0 < args.azimuth_width <= 180:
+            parser.error(
+                "Choose an azimuth in 0–360 degrees and a positive half-width up to 180 degrees"
+            )
+        arrays = [
+            a
+            for a in arrays
+            if abs((int(a.split("az")[1]) - args.azimuth + 180) % 360 - 180)
+            <= args.azimuth_width
+        ]
+    if not arrays:
+        parser.error(
+            "No suite array matches. Available arrays: " + ", ".join(CASES[name][3])
+        )
+    band = args.cs_band or "HF"
+    fraction = 0.6 if args.cs_penalty is None else args.cs_penalty
+    if not 0 < fraction < 1:
+        parser.error("CS penalty fraction must be between zero and one")
+    if band == "LF" and name not in ("Tohoku", "Illapel"):
+        parser.error("The published low-frequency comparison covers Tohoku and Illapel")
+    project = args.work.resolve()
+    cache = project / "cs-input"
+    base = (
+        args.out.resolve()
+        if args.out
+        else project / "results" / "compressive-sensing" / name / args.preset
+    )
+    for array in arrays:
+        p = read_case(
+            project,
+            cache,
+            name,
+            array,
+            band,
+            fast=args.preset == "fast",
+            end_s=args.end,
+        )
+        out = base / array / band
+        out.mkdir(parents=True, exist_ok=True)
+        solve(p, out, fraction)
+        compare(p, out, name, array, args.movie)
+    input_figure(name, arrays, project, cache, base)
+    print(f"Figures, movies and tables: {base}")
+    return 0
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("action", choices=["solve", "compare"])
+    parser.add_argument("event", choices=CASES)
+    parser.add_argument("array")
+    parser.add_argument("--band", choices=["HF", "LF"], default="HF")
+    parser.add_argument("--lambda-fraction", type=float, default=0.6)
+    parser.add_argument(
+        "--reference",
+        action="store_true",
+        help="Use the published reference grid for Tohoku or Illapel",
+    )
+    parser.add_argument(
+        "--centers",
+        type=float,
+        nargs="+",
+        help="Restrict a solver check to these aligned P windows",
+    )
+    parser.add_argument("--project", type=Path, required=True)
+    parser.add_argument("--cache", type=Path, required=True)
+    parser.add_argument("--out", type=Path, required=True)
+    a = parser.parse_args()
+    a.out.mkdir(parents=True, exist_ok=True)
+    p = read_case(a.project.resolve(), a.cache, a.event, a.array, a.band, a.reference)
+    if a.action == "solve":
+        solve(p, a.out, a.lambda_fraction, a.centers)
+    else:
+        from cs_figures import compare
+
+        compare(p, a.out, a.event, a.array)
+
+
+if __name__ == "__main__":
+    main()

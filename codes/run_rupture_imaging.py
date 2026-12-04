@@ -97,16 +97,16 @@ def main(argv=None):
     parser.add_argument(
         "--method",
         type=str.lower,
-        choices=("bp", "music", "compare"),
+        choices=("bp", "music", "compare", "cs"),
         required=True,
-        help="BP (signed second root, N=2), MUSIC, or both on identical input",
+        help="BP (N=2), MUSIC, their comparison, or CS with both on the six-event reference suite",
     )
     parser.add_argument("--movie", action=argparse.BooleanOptionalAction, default=True,
                         help="write a movie for each method and array (use --no-movie for static figures)")
     parser.add_argument("--preset", choices=("fast", "full"), default="fast")
     source = parser.add_mutually_exclusive_group()
     source.add_argument(
-        "--example", action="store_true", help="Vanuatu recorded in northeast China"
+        "--example", action="store_true", help="Vanuatu recorded in northeast China, or the published Tohoku array for CS"
     )
     source.add_argument(
         "--event", help="unique catalog ID or name, e.g. Palu, Gorkha or usp000g650"
@@ -203,7 +203,25 @@ def main(argv=None):
         help="peak/density or standard-deviation/equal",
     )
     parser.add_argument("--station-weights", choices=("equal", "density"))
+    parser.add_argument(
+        "--cs-band", choices=("HF", "LF"), type=str.upper,
+        help="CS reference passband (HF by default)",
+    )
+    parser.add_argument(
+        "--cs-penalty", type=float,
+        help="CS damping divided by station count (published value 0.6)",
+    )
     args = parser.parse_args(argv)
+    if args.method == "cs":
+        if args.cpus < 1:
+            parser.error("Choose at least one CPU")
+        for name in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "NUMBA_NUM_THREADS"):
+            os.environ[name] = str(args.cpus)
+        from run_CS import suite_command
+
+        return suite_command(args, parser)
+    if args.cs_band or args.cs_penalty is not None:
+        parser.error("Use CS band and penalty options with --method CS")
     if args.matrix and args.method != "compare":
         parser.error("Use --matrix with --method compare.")
     if args.option_media and (not args.matrix or args.trace_policy == "music" or args.station_weights == "equal"):

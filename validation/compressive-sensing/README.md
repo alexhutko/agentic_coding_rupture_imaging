@@ -1,27 +1,36 @@
-# Compressive sensing of the 2011 Tohoku earthquake
+# Rupture imaging with compressive sensing, second-root BP and MUSIC
 
-This first test asks whether a sparse distribution of P-wave sources predicts observations at stations excluded from the fit. We used the North American array of 395 stations, the BP MCCC shifts and the same iasp91 grid geometry. The inversion fits complex Fourier coefficients at 0.5 Hz. A penalty on the sum of source magnitudes favors a small number of radiating regions. The original Tohoku study analyzed multiple frequencies and time windows. [Yao, Gerstoft, Shearer and Mecklenbräuker (2011)](https://doi.org/10.1029/2011GL049223) · [Original paper](https://igppweb.ucsd.edu/~shearer/mahi/PDF/2011/Yao_GRL_2011.pdf) · [Recording networks](../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
+Six earthquakes were imaged from first P through the end of the selected rupture window. Each event has two independent arrays. Within an array the three methods use identical stations, P shifts, polarities, band, grid and source times. Tohoku and Illapel were the first literature tests. The remaining events test how well the same procedure follows migration on different faults. Each event page includes the seismograms, maps, movies, numerical results and recording-network credits. [Run the comparison](../../guides/compressive-sensing.md)
 
-![Two prescribed sources and two observed Tohoku windows imaged by compressive sensing](Tohoku_North_America_compressive_sensing.png)
+| Earthquake | Arrays and station counts | What the images resolve |
+|---|---|---|
+| [2011 Tohoku, M9.1](events/Tohoku/README.md) | North America 148, Europe 160 | North American high-frequency tracks span 187–191 km. The low-frequency comparison fails to recover the published trenchward radiation. |
+| [2015 Illapel, M8.3](events/Illapel/README.md) | North America 160, Antarctica 94 | Northwestward low-frequency CS migration agrees with the published 1–1.5 km/s. The high-frequency images give a shorter northeastward reach for the dominant burst. |
+| [2015 Gorkha, M7.8](events/Gorkha/README.md) | Europe 160, Alaska 36 | Europe resolves an east-southeastward track at 2.39–2.83 km/s across the three methods. |
+| [2012 Wharton Basin, M8.6](events/Wharton/README.md) | Europe 160, Australia 64 | Both arrays resolve early radiation. The common tracks end by 38 s, too early to test the later published fault jumps. |
+| [2008 Wenchuan, M7.9](events/Wenchuan/README.md) | Europe 160, Alaska 102 | Northeastward migration in Europe survives a change in CS damping. Alaska gives too few shared positions to fit a speed. |
+| [2010 Maule, M8.8](events/Maule/README.md) | North America 160, Antarctica 51 | The North American methods agree on along-strike span. A 50 s gap between episodes precludes a continuous track. |
 
-**Figure 1.** The left panel uses two known sources and the actual station geometry. Crosses mark their prescribed locations. The middle and right panels use 10 s windows of recorded P waves. Circles show fitted source coefficients on a 4 km grid. Circle area and color scale with squared amplitude within each panel. [Figure PDF](Tohoku_North_America_compressive_sensing.pdf) · [Known sources](Tohoku_CS_synthetic.tsv) · [Fitted sources and their corrected source times](Tohoku_CS_sources.tsv)
+![Illapel low-frequency rupture imaged by three methods on the same North American stations](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.png)
 
-| Input | Withheld spectral residual | Nonzero grid coefficients |
-|---|---:|---:|
-| Two prescribed sources plus noise | 0.14 | 11 |
-| P window centered at 30 s | 0.54 | 22 |
-| P window centered at 60 s | 0.38 | 32 |
+**Figure 1. Illapel, 0.08–0.5 Hz, N stations = 160.** The three maps share the same geographic bounds. Their 20%, 50% and 80% contours show how the apparent footprint depends on the estimator. On 31 common times from 12 to 102 s, CS, BP and MUSIC give northwestward speeds of 1.10, 2.33 and 1.37 km/s. The Antarctic CS estimate is 1.07 km/s. The published low-frequency result provides an independent check on the direction and speed. [Movie](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
-The residual is the norm of the spectral prediction error divided by the norm of the 79 withheld observations. A zero prediction gives 1. Of the other 316 stations, 79 selected the penalty strength before the final fit. The synthetic solution places strong coefficients at both prescribed sources and at a neighboring grid point. Eleven nonzero coefficients therefore cannot be interpreted as eleven subevents. The two observed windows provide an initial prediction test. A rupture velocity requires a time series and independent array coverage. [Station splits](Tohoku_CS_stations.tsv) · [Penalty selection](Tohoku_CS_tuning.tsv) · [Withheld errors and solver bounds](Tohoku_CS_validation.tsv)
+## Reference tests
 
-Window centers are measured from the aligned P arrival. All three tuning splits favored the smallest penalty tried, 0.08 times the value that would suppress every source coefficient. The preferred penalty below that point remains undetermined.
+The public CSBP release fits the phases of P-wave spectra in overlapping windows with a penalty that favors a small number of sources. We first used the released Tohoku observations and settings, then the published Illapel bands and grid. The North American Tohoku comparison uses 148 exactly matched channels from the authors’ archive. Illapel uses our station selection. We compare with the adaptive-grid results in Figures 5a and 5c of the Illapel paper. The additional moving-reference realignment used in Figures 5b and 5d is absent from the public release. We ran a Python implementation and independently checked its solver and grid search. [Reference tests in Python](../../codes/check_cs_reference.py) · [Author code and station matching](author-reference.md) · [Original CS study](https://doi.org/10.1029/2011GL049223) · [Single-frequency pilot](pilot.md)
 
-Yin’s published MATLAB inversion and aligned Tohoku seismograms provide an independent reference. We identified 148 channels common to the authors’ archive and this pilot. [Reference implementation, matched stations and published rupture comparisons](author-reference.md)
+| Check | Result |
+|---|---|
+| [Independent optimization](reference-tests/independent_solver.tsv) | A real-valued case has a separate linear-program solution. Its objective agrees with the complex solver to a relative difference of 1.5 × 10⁻¹⁰. |
+| [Released Tohoku data](reference-tests/Tohoku_adaptive_grid.tsv) | At 0.625 Hz, 30 and 60 s, the adaptive search and the full 5,913-cell grid put the strongest source in the same cell both times. The search visited 128 and 139 cells. [Native-grid spectra and diagnostics](reference-tests/Tohoku-HF/solver.tsv) |
+| [Published Illapel settings](reference-tests/Illapel-NA_az345-LF-reference/settings.tsv) | On a 432 km square, we tested the reported 6 km final grid, 14 s low-frequency and 8 s high-frequency windows, each advancing by 2 s. [Low-frequency sources](reference-tests/Illapel-NA_az345-LF-reference/sources.tsv) · [High-frequency sources](reference-tests/Illapel-NA_az345-HF-reference/sources.tsv) |
+| [Known migrating source](reference-tests/Illapel_known_rupture.tsv) | Four pulses made from observed Illapel P wavelets were prescribed 42 km apart and 20 s apart. Recovered end-to-end span was 123 km of 126 km and fitted speed was 1.99 km/s of 2.10 km/s. Individual locations missed by 18–27 km even with the same Earth model used for synthesis and inversion. |
+| [Stations withheld from the inversion](reference-tests/withheld_penalty.tsv) | Reducing the CS penalty from 0.6 to 0.4 times the station count lowers median withheld phase error from 0.64 to 0.52 for Tohoku high frequency and from 0.53 to 0.37 for Illapel low frequency. Illapel high frequency remains near 1. A zero prediction gives 1. |
 
-To repeat this pilot with the prepared Tohoku North America observations, run the following command from the checkout.
+## Reading the tracks
 
-```sh
-python codes/compressive_sensing.py --project /path/to/RUPTURE_IMAGING --out work/tohoku-cs
-```
+The principal high-frequency comparison uses 0.5–1 Hz and 8 s windows. Tohoku low frequency uses 0.05–0.2 Hz and 20 s. Illapel low frequency uses 0.08–0.5 Hz and 14 s. The full suite has 4 km grid spacing and 2 s source times. All stations receive equal weight and all methods use iasp91 at the catalog focal depth. The CS penalty is 0.6 times the station count unless labeled otherwise. CS uses station phases, second-root BP stacks time-domain amplitudes, and rank-one MUSIC estimates spectral coherence. The scales describe P radiation and have no slip or moment calibration. [CSBP settings](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a/CS_input_files) · [MUSIC](https://doi.org/10.5047/eps.2012.05.010)
 
-[Solver](../../codes/compressive_sensing.py) · [Print](../../pdfs/validation/compressive-sensing/README.pdf)
+Every map uses the same 6 km Gaussian spatial standard deviation before drawing contours and measuring positions. A time dot follows the weighted centroid of the strongest connected region above half its maximum. We accept it if the maximum reaches 5% of the event maximum, the lobe lies inside observed grid coverage, and any separate lobe is below 80% of the strongest peak. These choices affect which weak episodes appear. At Wenchuan, Europe, lowering the CS penalty admits 28 common positions in place of 16 and extends the common track from 62 to 100 s. All three fitted speeds then fall within 2.81–2.85 km/s. [Wenchuan damping comparison](events/Wenchuan/README.md) · [Published radiation contours](https://doi.org/10.1029/2021AV000413)
+
+The tables give the central 80% of along-strike positions at times accepted by all three methods from 10 s onward. This measures observed migration. A rupture can extend beyond the tracked radiation. For a unidirectional branch we fit a median pairwise slope when at least eight common times span 20 s and the absolute rank correlation reaches 0.65. We report separate positions and extents for Tohoku, Wharton and Maule, where multiple branches or large gaps make a single velocity ambiguous. [Computation and selection criteria](../../codes/cs_figures.py) · [Print this comparison](../../pdfs/validation/compressive-sensing/README.pdf)
