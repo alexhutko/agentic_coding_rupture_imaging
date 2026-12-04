@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 277/401
+Completed outcomes · Fast 401/401 · Full 280/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -268,7 +268,7 @@ Completed outcomes · Fast 401/401 · Full 277/401
 | 2016-04-16 · M 7.8 - 27 km SSE of Muisne, Ecuador | [4 arrays](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/fast/README.md) | [4 arrays](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/full/README.md) |
 | 2016-04-28 · M 7.0 - 3 km NW of Norsup, Vanuatu | [2 arrays](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/fast/README.md) | [2 arrays](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md) |
 | 2016-05-28 · M 7.2 - South Sandwich Islands region | [2 arrays](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/fast/README.md) | [2 arrays](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md) |
-| 2016-07-29 · M 7.7 - Pagan region, Northern Mariana Islands | [9 arrays](2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/fast/README.md) | Pending |
+| 2016-07-29 · M 7.7 - Pagan region, Northern Mariana Islands | [9 arrays](2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/fast/README.md) | [9 arrays](2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/full/README.md) |
 | 2016-08-12 · M 7.2 - southeast of the Loyalty Islands | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/fast/README.md) | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) |
 | 2016-08-19 · M 7.4 - South Georgia Island region | [3 arrays](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/fast/README.md) | [3 arrays](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/full/README.md) |
 | 2016-08-29 · M 7.1 - north of Ascension Island | [2 arrays](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/fast/README.md) | Pending |
@@ -277,13 +277,13 @@ Completed outcomes · Fast 401/401 · Full 277/401
 | 2016-12-08 · M 7.8 - 69 km WSW of Kirakira, Solomon Islands | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/fast/README.md) | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) |
 | 2016-12-17 · M 7.9 - 140 km E of Kokopo, Papua New Guinea | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/fast/README.md) | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md) |
 | 2016-12-25 · M 7.6 - 41 km SW of Quellón, Chile | [2 arrays](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/fast/README.md) | [2 arrays](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/full/README.md) |
-| 2017-01-10 · M 7.3 - 189 km SSE of Tabiauan, Philippines | [1 arrays](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/fast/README.md) | Pending |
+| 2017-01-10 · M 7.3 - 189 km SSE of Tabiauan, Philippines | [1 arrays](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/fast/README.md) | [1 arrays](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/full/README.md) |
 | 2017-01-22 · M 7.9 - 35 km WNW of Panguna, Papua New Guinea | [5 arrays](2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/fast/README.md) | [5 arrays](2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/full/README.md) |
 | 2017-07-17 · M 7.7 - Komandorskiye Ostrova, Russia region | [6 arrays](2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/fast/README.md) | Pending |
 | 2017-09-08 · M 8.2 - 2017 Tehuantepec, Mexico Earthquake | [4 arrays](2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/fast/README.md) | Pending |
 | 2017-09-19 · M 7.1 - 1 km S of Matzaco, Mexico | [4 arrays](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/fast/README.md) | Pending |
 | 2017-11-12 · M 7.3 - 29 km S of ?alabja, Iraq | [5 arrays](2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/fast/README.md) | Pending |
-| 2017-11-19 · M 7.0 - 85 km ENE of Tadine, New Caledonia | [4 arrays](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/fast/README.md) | Pending |
+| 2017-11-19 · M 7.0 - 85 km ENE of Tadine, New Caledonia | [4 arrays](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/fast/README.md) | [4 arrays](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) |
 | 2018-01-10 · M 7.5 - 203 km NNE of Barra Patuca, Honduras | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/fast/README.md) | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) |
 | 2018-01-14 · M 7.1 - 37 km W of Atiquipa, Peru | [6 arrays](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/fast/README.md) | [6 arrays](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/full/README.md) |
 | 2018-01-23 · M 7.9 - 261 km SE of Chiniak, Alaska | [6 arrays](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/fast/README.md) | Pending |
