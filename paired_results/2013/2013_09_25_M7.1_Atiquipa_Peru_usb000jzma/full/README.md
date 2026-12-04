@@ -15,3 +15,5 @@ Rupture migration by array · [BP](2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_BP_f
 | Pacific (azimuth 270°) | 18 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_stations_and_P.pdf) · [roster](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_stations.tsv) | [BP](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_BP_fig2_summary.pdf) · [MUSIC](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_MUSIC_fig2_summary.pdf) | [BP](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_BP_fig4_resolution.pdf) · [MUSIC](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_MUSIC_fig4_resolution.pdf) | [BP](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_BP.mp4) · [MUSIC](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_MUSIC.mp4) · [paired](PAC_az270/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_PAC_az270_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.pdf)
