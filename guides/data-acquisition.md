@@ -4,6 +4,8 @@ Each earthquake that needs network data starts with a fresh one-minute waveform 
 
 Search EarthScope FedCatalog first, then EIDA routing, for all networks with HHZ or BHZ in the 30°–90° direct-P annulus. A saved event inventory supplies the same routing information on replay. For a channel listed at several centers, try EarthScope first. Channels routed exclusively to another center go to that center. The same station can have several candidate channels. Try alternate routes for HHZ before falling back to BHZ. Retain one continuous P seismogram and its epoch-matched response per station. Geographic and waveform quality selection follows download. The July 2025 Taiwan control recovered seven BATS stations by trying BHZ after HHZ returned no samples. [EarthScope FedCatalog](https://service.earthscope.org/irisws/fedcatalog/1/) · [EIDA routing](https://www.orfeus-eu.org/eidaws/routing/1/)
 
+The `CLIENT` column in an archived station table records the data-center address used for those seismograms. For a new earthquake, the federators return the advertised service addresses. The FDSN directory lists each operator and the services it maintains. [FDSN data centers](https://www.fdsn.org/datacenters/)
+
 For waveform credit, use the recording network and deployment active on the earthquake date. The service URL identifies the center that delivered the data. The public reference events list the network datasets beside the station rosters. [FDSN network citation service](https://www.fdsn.org/networks/citation/) · [Published network credits](../REFERENCES.md#earthquake-catalog-and-seismograms)
 
 ## What a sleeping process is doing

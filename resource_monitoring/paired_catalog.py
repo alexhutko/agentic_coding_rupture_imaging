@@ -508,6 +508,18 @@ def publish(catalog):
     git_release([str(page), str(Path("pdfs") / page.with_suffix(".pdf"))], "Update rupture imaging catalog index")
 
 
+def publish_with_guard():
+    """Charge packing the event movies to the same CPU and RAM limits as imaging."""
+    command = [PYTHON, str(REPO / "resource_monitoring/resources.py"), "--wait",
+               "--cpus", "1", "--ram-gb", "3", "--", PYTHON, str(Path(__file__).resolve()), "publish"]
+    while True:
+        result = subprocess.run(command, cwd=REPO, env=ENV)
+        if result.returncode != os.EX_TEMPFAIL:
+            result.check_returncode()
+            return
+        time.sleep(15)
+
+
 def run():
     from resource_monitoring.resources import active_reservations, headroom, reading
     catalog = events()
@@ -532,7 +544,7 @@ def run():
                     release = None
                 if release is None and now - last_publish >= 180:
                     # Upload closed event directories while new earthquakes enter the CPU queue.
-                    release = publisher.submit(publish, catalog)
+                    release = publisher.submit(publish_with_guard)
                     last_publish = now
                 waiting = [
                     n for n in catalog if not complete(n, preset)
@@ -569,7 +581,7 @@ def run():
                             print(preset, name, "retry after worker exit", code, flush=True)
             if release is not None:
                 release.result()
-            publish(catalog)
+            publish_with_guard()
 
 
 if __name__ == "__main__":
@@ -577,6 +589,7 @@ if __name__ == "__main__":
     sub = p.add_subparsers(dest="action", required=True)
     sub.add_parser("run")
     sub.add_parser("run-with-cs", help="include CS; keep the original paired archive and use all supported station regions")
+    sub.add_parser("publish", help="publish finished event pages and verify the GitHub tip")
     event = sub.add_parser("event")
     event.add_argument("preset", choices=("fast", "full"))
     event.add_argument("name")
@@ -588,6 +601,8 @@ if __name__ == "__main__":
         os.execv(PYTHON, [PYTHON, str(Path(__file__).resolve()), "run-with-cs"])
     if args.action in ("run", "run-with-cs"):
         run()
+    elif args.action == "publish":
+        publish(events())
     else:
         locks = RUN / "events"
         locks.mkdir(exist_ok=True)
