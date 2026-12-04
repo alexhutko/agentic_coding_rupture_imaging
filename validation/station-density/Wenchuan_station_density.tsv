@@ -1,5 +1,5 @@
 selection	stations	peak_time_s	peak_latitude	peak_longitude	arf_major_km	arf_minor_km	seconds_above_5pct_with_isolated_location	n_common_isolated_times	median_separation_km	p90_separation_km	curve_cc	stack_wall_s
-all	215	57.0	31.8294	104.3292	76.0	47.8	75	75	0.0	0.0	1.0	123.0
-geometry-matched	23	57.0	31.8114	104.3922	155.4	131.1	55	51	10.15	25.35	0.9557	37.8
-50	50	57.0	31.8294	104.3292	73.0	45.4	78	75	1.99	3.99	0.9964	45.0
-100	100	57.0	31.8294	104.3292	75.6	47.6	78	75	1.99	2.82	0.9951	65.4
+all	215	57.0	31.8294	104.3292	76.0	47.8	75	75	0.0	0.0	1.0	47.8
+geometry-matched	23	57.0	31.8114	104.3922	155.4	131.1	55	51	9.98	25.35	0.9557	25.9
+50	50	57.0	31.8294	104.3292	73.0	45.4	78	75	1.99	4.25	0.9964	35.3
+100	100	57.0	31.8474	104.3292	75.6	47.6	78	75	1.99	2.82	0.9951	38.0
