@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 33/401
+Completed outcomes · Fast 401/401 · Full 35/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -64,7 +64,7 @@ Completed outcomes · Fast 401/401 · Full 33/401
 | 2003-09-25 · M 7.4 - 119 km ESE of Shizunai-furukawach?, Japan | [3 arrays](2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/fast/README.md) | Pending |
 | 2003-09-27 · M 7.3 - 29 km S of Aktash, Russia | [5 arrays](2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/fast/README.md) | Pending |
 | 2003-10-31 · M 7.0 - 133 km ESE of Ishinomaki, Japan | [5 arrays](2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/fast/README.md) | Pending |
-| 2003-11-17 · M 7.8 - Rat Islands, Aleutian Islands, Alaska | [5 arrays](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/fast/README.md) | Pending |
+| 2003-11-17 · M 7.8 - Rat Islands, Aleutian Islands, Alaska | [5 arrays](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/fast/README.md) | [5 arrays](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.md) |
 | 2003-12-27 · M 7.3 - 201 km ESE of Tadine, New Caledonia | [2 arrays](2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/fast/README.md) | Pending |
 | 2004-01-03 · M 7.1 - 202 km ESE of Tadine, New Caledonia | [4 arrays](2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/fast/README.md) | [4 arrays](2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/full/README.md) |
 | 2004-02-05 · M 7.0 - 28 km S of Nabire, Indonesia | [4 arrays](2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/fast/README.md) | Pending |
@@ -106,7 +106,7 @@ Completed outcomes · Fast 401/401 · Full 33/401
 | 2006-12-26 · M 7.1 - 30 km SW of Hengchun, Taiwan | [6 arrays](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/fast/README.md) | Pending |
 | 2007-01-13 · M 8.1 - 2007 Kuril Islands Earthquake | [8 arrays](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/fast/README.md) | Pending |
 | 2007-01-21 · M 7.5 - 126 km WNW of Ternate, Indonesia | [5 arrays](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/fast/README.md) | Pending |
-| 2007-03-25 · M 7.1 - 119 km S of Isangel, Vanuatu | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/fast/README.md) | Pending |
+| 2007-03-25 · M 7.1 - 119 km S of Isangel, Vanuatu | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/fast/README.md) | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) |
 | 2007-04-01 · M 8.1 - 2007 Solomon Islands Earthquake | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/fast/README.md) | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) |
 | 2007-08-01 · M 7.2 - 56 km E of Luganville, Vanuatu | [4 arrays](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/fast/README.md) | Pending |
 | 2007-08-08 · M 7.5 - 35 km NNE of Rengasdengklok, Indonesia | [4 arrays](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/fast/README.md) | Pending |
