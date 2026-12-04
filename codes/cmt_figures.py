@@ -1,0 +1,516 @@
+"""Plot the centroid mechanisms, absolute moment rate and predictions at withheld stations."""
+
+import csv
+from pathlib import Path
+import textwrap
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.animation import FFMpegWriter
+from matplotlib.ticker import MaxNLocator
+import numpy as np
+from obspy.imaging.beachball import beach
+
+import bp_params
+from bp_plots import read_lines
+from cmt_inversion import KM, UNIT_MOMENT, moment, six
+
+COLORS = ("#28618a", "#ba5427", "#5e874d", "#8e5288", "#b48b26", "#3b898e")
+INK = "#253641"
+
+
+def caption(fig, text):
+    fig.text(
+        0.065,
+        0.026,
+        textwrap.fill(text, 122),
+        fontsize=7.8,
+        va="bottom",
+        ha="left",
+        color=INK,
+    )
+
+
+def save(fig, out, stem):
+    fig.savefig(out / (stem + ".png"), dpi=190, facecolor="white")
+    fig.savefig(out / (stem + ".pdf"), facecolor="white")
+    plt.close(fig)
+
+
+def region(ax, lat, lon, limits):
+    """Local east and north axes at the hypocenter, with geographic coastline and a distance scale."""
+    x1, x2, y1, y2 = limits
+    coast_x, coast_y = read_lines("coast_10m.txt")
+    x = (
+        (np.mod(coast_x - lon + 180, 360) - 180)
+        * KM
+        * np.cos(np.radians((coast_y + lat) / 2))
+    )
+    y = (coast_y - lat) * KM
+    near = (x > x1 - 100) & (x < x2 + 100) & (y > y1 - 100) & (y < y2 + 100)
+    ax.plot(
+        np.where(near, x, np.nan),
+        np.where(near, y, np.nan),
+        color=".55",
+        lw=0.65,
+        zorder=0,
+    )
+    tx, ty = read_lines("global_trenches_AV.txt")
+    xx = (np.mod(tx - lon + 180, 360) - 180) * KM * np.cos(np.radians((ty + lat) / 2))
+    yy = (ty - lat) * KM
+    near = (xx > x1 - 100) & (xx < x2 + 100) & (yy > y1 - 100) & (yy < y2 + 100)
+    ax.plot(
+        np.where(near, xx, np.nan),
+        np.where(near, yy, np.nan),
+        "--",
+        color="#78909c",
+        lw=0.65,
+        zorder=0,
+    )
+    towns = [
+        ("Kathmandu", 27.717, 85.324),
+        ("Pokhara", 28.209, 83.986),
+        ("Chengdu", 30.573, 104.067),
+        ("Beichuan", 31.83, 104.45),
+        ("Kaikōura", -42.40, 173.68),
+    ]
+    for town, yl, xl in towns:
+        ex = (xl - lon) * KM * np.cos(np.radians((yl + lat) / 2))
+        ny = (yl - lat) * KM
+        if x1 + 0.06 * (x2 - x1) < ex < x2 - 0.14 * (x2 - x1) and y1 + 0.05 * (
+            y2 - y1
+        ) < ny < y2 - 0.07 * (y2 - y1):
+            ax.plot(ex, ny, ".", ms=3, color=".4")
+            ax.annotate(
+                town,
+                (ex, ny),
+                xytext=(3, -7),
+                textcoords="offset points",
+                fontsize=6,
+                color=".35",
+            )
+    ax.set(
+        xlim=(x1, x2),
+        ylim=(y1, y2),
+        xlabel="East of hypocenter (km)",
+        ylabel="North of hypocenter (km)",
+        aspect="equal",
+    )
+    ax.plot(0, 0, marker="*", ms=11, mfc="white", mec="black", zorder=5)
+    for axis in (ax.xaxis, ax.yaxis):
+        axis.set_major_locator(MaxNLocator(5))
+    ax.grid(color=".9", lw=0.4, zorder=-1)
+
+
+def bounds(positions):
+    a = np.vstack(([0, 0], positions))
+    mid = (a.min(axis=0) + a.max(axis=0)) / 2
+    radius = max(85, np.ptp(a, axis=0).max() * 0.65)
+    return (mid[0] - radius, mid[0] + radius, mid[1] - radius, mid[1] + radius)
+
+
+def ball(ax, tensor, xy, width, color):
+    artist = beach(
+        six(tensor),
+        xy=xy,
+        width=width,
+        linewidth=0.65,
+        facecolor=color,
+        edgecolor=INK,
+        zorder=3,
+    )
+    ax.add_collection(artist)
+
+
+def moment_curves(src, tensors):
+    start = min(-10, int(np.floor(np.min(src[:, 2] - src[:, 4]))))
+    end = max(30, int(np.ceil(np.max(src[:, 2] + src[:, 4]))) + 5)
+    t = np.arange(start, end + 1)
+    m = moment(tensors)
+    rates = (
+        m[:, None]
+        / src[:, 4, None]
+        * np.maximum(0, 1 - abs(t - src[:, 2, None]) / src[:, 4, None])
+    )
+    return t, m, rates
+
+
+def event_title(event):
+    place = bp_params.event_place(event["utc"], event["event_name"])
+    return f"{place}   ·   M{float(event['mag']):g}   ·   {event['utc'][:10]}"
+
+
+def source_figure(out, models, params, event):
+    tag = params["event"]
+    preferred = params["preferred"]
+    src, x, error, ratio = models[preferred]
+    t, m, rates = moment_curves(src, x)
+    power = 10.0 ** int(np.floor(np.log10(rates.sum(axis=0).max())))
+    exponent = int(np.log10(power))
+    refs = [
+        k
+        for k in ("published_centroids_refit", "GCMT", "GCMT_at_test_depth")
+        if k in models
+    ]
+    ext = bounds(np.vstack([src[:, :2], *[models[k][0][:, :2] for k in refs]]))
+    fig = plt.figure(figsize=(10, 7.3))
+    gs = fig.add_gridspec(2, 2, height_ratios=[1.55, 1])
+    ax = fig.add_subplot(gs[:, 0])
+    rate = fig.add_subplot(gs[0, 1])
+    order = fig.add_subplot(gs[1, 1])
+    fig.subplots_adjust(
+        left=0.085, right=0.965, top=0.85, bottom=0.16, wspace=0.31, hspace=0.49
+    )
+    fig.suptitle(event_title(event), fontsize=15, y=0.975, fontweight="bold")
+    fig.text(
+        0.5,
+        0.918,
+        f"Long-period moment release   ·   {params['period_short_s']}–{params['period_long_s']} s   ·   N stations = {params['stations']}",
+        ha="center",
+    )
+    region(ax, float(event["lat"]), float(event["lon"]), ext)
+    ax.set_title("Centroid locations and mechanisms")
+    width = ext[1] - ext[0]
+    for k, key in enumerate(refs):
+        a = models[key][0]
+        label = "Published centroids" if key.startswith("published") else "Global CMT"
+        ax.scatter(
+            a[:, 0],
+            a[:, 1],
+            marker="s" if k == 0 and len(a) > 1 else "D",
+            facecolors="none",
+            edgecolors=".25",
+            s=38,
+            lw=1.1,
+            label=label,
+            zorder=4,
+        )
+    for j, (s, v) in enumerate(zip(src, x)):
+        ball(
+            ax,
+            v,
+            s[:2],
+            width * 0.15 * np.sqrt(m[j] / m.max()),
+            COLORS[j % len(COLORS)],
+        )
+        ax.annotate(
+            f"{s[2]:.0f} s",
+            s[:2],
+            xytext=(5, 8 if j % 2 == 0 else -14),
+            textcoords="offset points",
+            fontsize=8,
+            bbox=dict(fc="white", ec="none", alpha=0.87, pad=1),
+            zorder=6,
+        )
+    ax.plot(
+        [],
+        [],
+        marker="*",
+        mfc="white",
+        mec="black",
+        linestyle="none",
+        label="Hypocenter",
+    )
+    if refs:
+        ax.legend(loc="lower left", fontsize=7, framealpha=0.93)
+    for j, r in enumerate(rates):
+        rate.plot(
+            t,
+            r / power,
+            color=COLORS[j % len(COLORS)],
+            lw=1.8,
+            label=f"{src[j, 2]:.0f} s",
+        )
+    if len(rates) > 1:
+        rate.plot(t, rates.sum(axis=0) / power, color=INK, lw=1.3, ls="--", label="Sum")
+    rate.set(
+        xlabel="Time after origin (s)",
+        ylabel=f"Moment rate ($10^{{{exponent}}}$ N m/s)",
+        title="Moment rate at each centroid",
+        ylim=(0, None),
+    )
+    rate.legend(fontsize=7, frameon=False, ncols=2)
+    rate.grid(axis="y", color=".9")
+    orders = [k for k in models if k.startswith("free_")]
+    for i, (label, color, marker) in enumerate(
+        (
+            ("Fit stations", ".55", "o"),
+            ("Selection", COLORS[0], "s"),
+            ("Independent test", COLORS[1], "^"),
+        )
+    ):
+        xx = [len(models[k][0]) for k in orders]
+        order.plot(
+            xx,
+            [models[k][2][i] for k in orders],
+            color=color,
+            marker=marker,
+            label=label,
+            lw=1.2,
+            ms=5,
+        )
+    order.axvline(len(src), color=".65", ls=":", zorder=0)
+    order.set(
+        title="How many centroids?",
+        xlabel="Number of centroids",
+        ylabel="Residual / observed energy",
+        xticks=xx,
+        ylim=(0, None),
+    )
+    order.legend(fontsize=7, frameon=False)
+    order.grid(axis="y", color=".9")
+    caption(
+        fig,
+        "Beachball area scales with scalar moment. Triangles in time give each subevent’s fitted moment-rate history. "
+        "Station groups are independent. A value of 1 on the lower right is the error from predicting zero displacement.",
+    )
+    save(fig, out, tag + "_centroids_and_moment")
+
+
+def waveform_figure(out, models, fits, data, params, event):
+    tag = params["event"]
+    src, x, *_ = models[params["preferred"]]
+    fit = fits[2]
+    single, first, *_ = models["free_1"]
+    observed = fit.y / fit.w * 1000
+    pred = fit.design(src) @ x.ravel() / fit.w * 1000
+    baseline = fit.design(single) @ first.ravel() / fit.w * 1000
+    scores = []
+    for i in np.unique(fit.s):
+        mask = fit.s == i
+        obs = observed[mask]
+        sim = pred[mask]
+        b = baseline[mask]
+        scores.append(
+            (
+                i,
+                np.sum((obs - sim) ** 2) / np.sum(obs**2),
+                np.sum((obs - b) ** 2) / np.sum(obs**2),
+                np.corrcoef(obs, sim)[0, 1],
+            )
+        )
+    scores.sort(key=lambda r: r[1])
+    selected = [scores[j][0] for j in (0, len(scores) // 2, -1)]
+    with (out / "independent_stations.tsv").open("w") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(
+            (
+                "station",
+                "selected_model_residual_energy",
+                "single_residual_energy",
+                "three_component_correlation",
+            )
+        )
+        for i, e, b, c in scores:
+            w.writerow([data.ids[i], f"{e:.5f}", f"{b:.5f}", f"{c:.5f}"])
+    with (out / "test_displacement.tsv").open("w") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(
+            (
+                "station",
+                "component",
+                "time_after_origin_s",
+                "observed_mm",
+                "one_centroid_mm",
+                "selected_model_mm",
+            )
+        )
+        for i, c, t, a, b, v in zip(fit.s, fit.c, fit.t, observed, baseline, pred):
+            w.writerow(
+                (data.ids[i], "ZNE"[c], f"{t:g}", f"{a:.5g}", f"{b:.5g}", f"{v:.5g}")
+            )
+    fig = plt.figure(figsize=(10.3, 8.6))
+    gs = fig.add_gridspec(4, 3, height_ratios=[1.7, 1, 1, 1])
+    fig.subplots_adjust(
+        left=0.09, right=0.97, bottom=0.14, top=0.89, hspace=0.80, wspace=0.32
+    )
+    fig.suptitle(event_title(event), fontweight="bold", fontsize=15, y=0.975)
+    station = fig.add_subplot(gs[0, :2])
+    coast_x, coast_y = read_lines("coast_110m.txt")
+    station.plot(coast_x, coast_y, color=".65", lw=0.5)
+    station.set(
+        xlim=(-180, 180),
+        ylim=(-88, 88),
+        aspect="equal",
+        xlabel="Longitude (°)",
+        ylabel="Latitude (°)",
+    )
+    station.set_title(f"Long-period stations   ·   N = {len(data.ids)}", fontsize=10)
+    for mask, color, label, symbol in (
+        (data.fold >= 2, "#aebbc1", "Fit", "v"),
+        (data.fold == 1, COLORS[0], "Select model", "o"),
+        (data.fold == 0, COLORS[1], "Test", "^"),
+    ):
+        station.scatter(
+            *data.sites[mask].T[::-1],
+            s=15,
+            c=color,
+            marker=symbol,
+            lw=0.25,
+            edgecolors=INK,
+            label=label,
+        )
+    station.scatter(
+        float(event["lon"]), float(event["lat"]), s=55, c="black", marker="*"
+    )
+    info = fig.add_subplot(gs[0, 2])
+    info.axis("off")
+    handles, labels = station.get_legend_handles_labels()
+    info.legend(handles, labels, loc="upper left", fontsize=8, frameon=False)
+    info.text(
+        0.02,
+        0.19,
+        f"{params['period_short_s']}–{params['period_long_s']} s displacement\nN test stations = {len(scores)}",
+        fontsize=8,
+        transform=info.transAxes,
+    )
+    for row, i in enumerate(selected):
+        for c in range(3):
+            a = fig.add_subplot(gs[row + 1, c])
+            mask = (fit.s == i) & (fit.c == c)
+            t = fit.t[mask]
+            a.plot(t, observed[mask], color="black", lw=0.9, label="Observed")
+            if len(src) > 1:
+                a.plot(
+                    t,
+                    baseline[mask],
+                    color="#929ca7",
+                    ls="--",
+                    lw=0.9,
+                    label="One centroid",
+                )
+            a.plot(t, pred[mask], color=COLORS[1], lw=0.95, label="Selected model")
+            a.set_title(
+                f"{data.ids[i].rstrip('.')}   ·   {'ZNE'[c]}", fontsize=8.5, pad=3
+            )
+            if c == 0:
+                a.set_ylabel("Displacement (mm)", fontsize=7.5)
+            if row == 2:
+                a.set_xlabel("Time after origin (s)", fontsize=8)
+            a.tick_params(labelsize=7)
+            a.xaxis.set_major_locator(MaxNLocator(4))
+            a.set_xlim(t[0], t[-1])
+            if row == 0 and c == 2:
+                hand, lab = a.get_legend_handles_labels()
+    fig.legend(
+        hand,
+        lab,
+        loc="lower center",
+        bbox_to_anchor=(0.5, 0.084),
+        ncols=3,
+        fontsize=8,
+        frameon=False,
+    )
+    caption(
+        fig,
+        "Observed and predicted vertical, north and east displacement at independent stations. From top to bottom the three rows "
+        "have the lowest, median and highest residual energy among test stations. All curves in a panel share the same millimetre scale.",
+    )
+    save(fig, out, tag + "_stations_and_displacement")
+
+
+def animation(out, models, params, event):
+    tag = params["event"]
+    src, x, *_ = models[params["preferred"]]
+    t, m, rates = moment_curves(src, x)
+    power = 10.0 ** int(np.floor(np.log10(rates.sum(axis=0).max())))
+    with (out / "moment_rate.tsv").open("w") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(
+            [
+                "time_after_origin_s",
+                *[f"centroid_{i + 1}_Nm_s" for i in range(len(src))],
+                "sum_Nm_s",
+            ]
+        )
+        for ti, r in zip(t, rates.T):
+            w.writerow([ti, *[f"{a:.8e}" for a in r], f"{r.sum():.8e}"])
+    fig, (ax, curve) = plt.subplots(1, 2, figsize=(8, 4.4))
+    fig.subplots_adjust(left=0.1, right=0.97, bottom=0.23, top=0.76, wspace=0.34)
+    fig.suptitle(event_title(event), y=0.97, fontsize=14, fontweight="bold")
+    ext = bounds(src[:, :2])
+    region(ax, float(event["lat"]), float(event["lon"]), ext)
+    ax.set_title("Centroid locations", fontsize=10)
+    curve.set_title("Moment rate", fontsize=10)
+    text = fig.text(0.5, 0.85, "", ha="center", fontsize=10)
+    color = [COLORS[i % len(COLORS)] for i in range(len(src))]
+    ax.scatter(src[:, 0], src[:, 1], s=12, c="gray", marker="+", zorder=4)
+    dots = ax.scatter(
+        src[:, 0],
+        src[:, 1],
+        s=450 * m / m.max(),
+        c=color,
+        edgecolors="black",
+        lw=0.6,
+        zorder=3,
+    )
+    for r, c in zip(rates, color):
+        curve.plot(t, r / power, color=c, lw=1.3)
+    if len(src) > 1:
+        curve.plot(t, rates.sum(axis=0) / power, color=INK, lw=1.1, ls="--")
+    cursor = curve.axvline(0, c="black", lw=0.9)
+    curve.set(
+        xlabel="Time after origin (s)",
+        ylabel=f"Moment rate ($10^{{{int(np.log10(power))}}}$ N m/s)",
+        xlim=(t[0], t[-1]),
+        ylim=(0, None),
+    )
+    fig.text(
+        0.5,
+        0.055,
+        "Circle area scales with moment rate at each second. The opening and closing maps show total subevent moment.",
+        ha="center",
+        fontsize=7.4,
+    )
+    writer = FFMpegWriter(
+        fps=8,
+        codec="libx264",
+        extra_args=[
+            "-threads",
+            "1",
+            "-pix_fmt",
+            "yuv420p",
+            "-crf",
+            "21",
+            "-movflags",
+            "+faststart",
+        ],
+        metadata={
+            "title": event_title(event),
+            "comment": "centroid moment rate; source time step 1 second",
+        },
+    )
+    fig.set_dpi(110)
+    with writer.saving(fig, out / (tag + "_moment_release.mp4"), dpi=110):
+        # Cache axes, coastline and curves. Redraw just markers, label and time cursor.
+        for art in (dots, text, cursor):
+            art.set_animated(True)
+        fig.canvas.draw()
+        bg = fig.canvas.copy_from_bbox(fig.bbox)
+        for j in [None, *range(len(t)), None]:
+            fig.canvas.restore_region(bg)
+            dots.set_sizes(
+                450 * (m / m.max() if j is None else rates[:, j] / rates.max())
+            )
+            text.set_text(
+                "Integrated seismic moment"
+                if j is None
+                else f"Time after origin  {t[j]:g} s"
+            )
+            cursor.set_visible(j is not None)
+            if j is not None:
+                cursor.set_xdata([t[j], t[j]])
+            for art in (dots, text, cursor):
+                if art.get_visible():
+                    art.draw(fig.canvas.get_renderer())
+            writer._proc.stdin.write(fig.canvas.buffer_rgba())
+    plt.close(fig)
+
+
+def render(out, data, models, fits, params, event, movie=True):
+    source_figure(out, models, params, event)
+    waveform_figure(out, models, fits, data, params, event)
+    if movie:
+        animation(out, models, params, event)

@@ -1,0 +1,354 @@
+"""Compare the six common earthquakes on geographic axes shared by four methods.
+
+The P panels show the measured centers of compact patches on each independent
+array. The last column gives global long-period centroids and their moment
+rates. It uses a separate station set and keeps moment in N m.
+"""
+
+import argparse
+import csv
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.animation import FFMpegWriter
+from matplotlib.colors import Normalize
+from matplotlib.cm import ScalarMappable
+import numpy as np
+
+from cmt_figures import COLORS, bounds, event_title, region
+from run_multi_cmt import catalog_event
+
+EVENTS = ("Tohoku", "Illapel", "Gorkha", "Wharton", "Wenchuan", "Maule")
+METHODS = ("BP", "MUSIC", "CS")
+REGIONS = {
+    "NA": "North America",
+    "EU": "Europe",
+    "AK": "Alaska",
+    "AU": "Australia",
+    "ANT": "Antarctica",
+}
+
+
+def rows(file):
+    with file.open() as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
+def settings(file):
+    return {list(r.values())[0]: list(r.values())[1] for r in rows(file)}
+
+
+def observations(root, tag):
+    arrays = []
+    for folder in sorted(
+        (root / "validation/compressive-sensing/events" / tag).glob("*/HF")
+    ):
+        par = settings(folder / "settings.tsv")
+        tracks = rows(folder / "track.tsv")
+        series = {}
+        for key in METHODS:
+            subset = [r for r in tracks if r["method"] == key]
+            series[key] = np.array(
+                [
+                    [
+                        float(r[f])
+                        for f in (
+                            "source_s",
+                            "east_centroid_km",
+                            "north_centroid_km",
+                            "relative_peak",
+                            "accepted",
+                        )
+                    ]
+                    for r in subset
+                ]
+            )
+            if not np.all(np.diff(series[key][:, 0]) == 1):
+                raise ValueError(f"Nonuniform time in {folder}")
+        arrays.append((folder.parent.name, par, series))
+    if len(arrays) != 2:
+        raise ValueError(tag + " needs both reference arrays")
+    cmt = root / "validation/multi-cmt/events" / tag
+    meta = settings(cmt / "settings.tsv")
+    sources = [
+        r for r in rows(cmt / "centroids.tsv") if r["model"] == meta["preferred"]
+    ]
+    source = np.array(
+        [
+            [
+                float(r[k])
+                for k in (
+                    "east_km",
+                    "north_km",
+                    "centroid_s",
+                    "scalar_moment_Nm",
+                    "half_duration_s",
+                )
+            ]
+            for r in sources
+        ]
+    )
+    return arrays, meta, source
+
+
+def figure(root, tag, out, movie=True):
+    arrays, par, src = observations(root, tag)
+    event = catalog_event(par["catalog_id"])
+    lat = float(event["lat"])
+    lon = float(event["lon"])
+    all_xy = [
+        s[(s[:, 4] > 0) & np.isfinite(s[:, 1]), 1:3]
+        for _, _, d in arrays
+        for s in d.values()
+    ]
+    ext = bounds(np.vstack([src[:, :2], *all_xy]))
+    out.mkdir(parents=True, exist_ok=True)
+    # All accepted positions are included. The movie and still use the same scales.
+    start = min(
+        -10, int(min(d[key][:, 0].min() for _, _, d in arrays for key in METHODS))
+    )
+    end = int(
+        np.ceil(
+            max(
+                src[:, 2].max() + src[:, 4].max(),
+                max(d[key][:, 0].max() for _, _, d in arrays for key in METHODS),
+            )
+        )
+    )
+    times = np.arange(start, end + 1)
+    rates = (
+        src[:, 3, None]
+        / src[:, 4, None]
+        * np.maximum(0, 1 - abs(times - src[:, 2, None]) / src[:, 4, None])
+    )
+    norm = Normalize(
+        0,
+        max(
+            10,
+            int(
+                np.ceil(
+                    max(
+                        [
+                            src[:, 2].max(),
+                            *[
+                                s[s[:, 4] > 0, 0].max()
+                                for _, _, d in arrays
+                                for s in d.values()
+                                if np.any(s[:, 4] > 0)
+                            ],
+                        ]
+                    )
+                    / 10
+                )
+                * 10
+            ),
+        ),
+    )
+    cmap = plt.get_cmap("viridis")
+    fig, axes = plt.subplots(2, 4, figsize=(12, 6.8))
+    fig.subplots_adjust(
+        left=0.055, right=0.975, top=0.835, bottom=0.185, hspace=0.48, wspace=0.32
+    )
+    fig.suptitle(event_title(event), fontsize=16, y=0.978, fontweight="bold")
+    phase = fig.text(
+        0.5,
+        0.90,
+        "Compact P sources through time and long-period centroid moments",
+        ha="center",
+        fontsize=11,
+    )
+    artists = []
+    static = []
+    for i, (array, a, d) in enumerate(arrays):
+        band = "–".join(f"{float(v):g}" for v in a["band_Hz"].split())
+        az = int(array.split("az")[-1])
+        for j, key in enumerate(METHODS):
+            ax = axes[i, j]
+            region(ax, lat, lon, ext)
+            name = "BP (N = 2)" if key == "BP" else key
+            ax.set_title(name + "   ·   " + REGIONS[array.split("_")[0]], fontsize=9)
+            ax.tick_params(labelsize=7)
+            ax.xaxis.label.set_fontsize(8)
+            ax.yaxis.label.set_fontsize(8)
+            if j > 0:
+                ax.set_ylabel("")
+            if i == 0:
+                ax.set_xlabel("")
+            if j == 0:
+                ax.text(
+                    0.02,
+                    0.02,
+                    f"{band} Hz  ·  N = {a['n_stations']}",
+                    fontsize=7,
+                    transform=ax.transAxes,
+                    bbox=dict(fc="white", ec="none", alpha=0.9, pad=1),
+                )
+            s = d[key]
+            good = (s[:, 4] > 0) & np.isfinite(s[:, 1])
+            trail = ax.scatter(
+                s[good, 1],
+                s[good, 2],
+                s=12,
+                c=s[good, 0],
+                cmap=cmap,
+                norm=norm,
+                linewidths=0.18,
+                edgecolors=".2",
+                zorder=4,
+            )
+            static.append(trail)
+            dot = ax.scatter(
+                [], [], s=70, c="white", edgecolors="black", lw=1.1, zorder=8
+            )
+            artists.append((dot, s))
+            phi = np.radians(az)
+            ax.annotate(
+                "",
+                xy=(0.86 + 0.10 * np.sin(phi), 0.82 + 0.10 * np.cos(phi)),
+                xytext=(0.86, 0.82),
+                xycoords="axes fraction",
+                arrowprops=dict(arrowstyle="-|>", color=".26", lw=1),
+            )
+    a = axes[0, 3]
+    region(a, lat, lon, ext)
+    a.set(xlabel="", ylabel="", title="Multi-CMT   ·   global")
+    a.title.set_fontsize(9)
+    a.tick_params(labelsize=7)
+    cmt = a.scatter(
+        src[:, 0],
+        src[:, 1],
+        s=140 * src[:, 3] / src[:, 3].max(),
+        c=src[:, 2],
+        norm=norm,
+        cmap=cmap,
+        edgecolors=INK,
+        lw=0.8,
+        zorder=7,
+    )
+    a.text(
+        0.02,
+        0.02,
+        f"{par['period_short_s']}–{par['period_long_s']} s  ·  N = {par['stations']}",
+        fontsize=7,
+        transform=a.transAxes,
+        bbox=dict(fc="white", ec="none", alpha=0.9, pad=1),
+    )
+    curve = axes[1, 3]
+    exponent = int(np.floor(np.log10(rates.sum(axis=0).max())))
+    curve.plot(times, rates.sum(axis=0) / (10.0**exponent), color=INK, lw=1.25)
+    curve.set(
+        xlabel="Time after origin (s)",
+        ylabel=f"$10^{{{exponent}}}$ N m/s",
+        title="Summed moment rate",
+        xlim=(start, end),
+        ylim=(0, None),
+        box_aspect=1,
+    )
+    curve.title.set_fontsize(9)
+    curve.tick_params(labelsize=7)
+    curve.xaxis.label.set_fontsize(8)
+    curve.yaxis.label.set_fontsize(8)
+    cur = curve.axvline(0, color=COLORS[1], lw=1.2, visible=False)
+    cax = fig.add_axes([0.20, 0.113, 0.46, 0.015])
+    cb = fig.colorbar(
+        ScalarMappable(cmap=cmap, norm=norm), cax=cax, orientation="horizontal"
+    )
+    cb.set_label("Time after origin (s)", fontsize=8, labelpad=1)
+    cb.ax.tick_params(labelsize=7)
+    fig.text(
+        0.5,
+        0.025,
+        "P-wave panels show centers of compact sources. Arrows point toward each array. The star marks the catalog hypocenter.\n"
+        "Long-period circle area scales with subevent moment in the still and with moment rate in each one-second time slice.",
+        ha="center",
+        fontsize=8,
+    )
+    stem = tag + "_four_methods"
+    fig.savefig(out / (stem + ".pdf"))
+    fig.savefig(out / (stem + ".png"), dpi=190)
+    if movie:
+        dpi = 100
+        fig.set_dpi(dpi)
+        writer = FFMpegWriter(
+            fps=8,
+            codec="libx264",
+            extra_args=[
+                "-threads",
+                "1",
+                "-pix_fmt",
+                "yuv420p",
+                "-crf",
+                "20",
+                "-movflags",
+                "+faststart",
+            ],
+            metadata={
+                "title": event_title(event),
+                "comment": "One source-time second per interior frame; integrated bookends",
+            },
+        )
+        with writer.saving(fig, out / (stem + ".mp4"), dpi=dpi):
+            for item in [*static, *[a[0] for a in artists], phase, cmt, cur]:
+                item.set_animated(True)
+            fig.canvas.draw()
+            bg = fig.canvas.copy_from_bbox(fig.bbox)
+            renderer = fig.canvas.get_renderer()
+            for k in [None, *range(len(times)), None]:
+                fig.canvas.restore_region(bg)
+                phase.set_text(
+                    "Integrated source locations"
+                    if k is None
+                    else f"Time after origin   {times[k]} s"
+                )
+                phase.draw(renderer)
+                if k is None:
+                    for item in static:
+                        item.draw(renderer)
+                else:
+                    for dot, s in artists:
+                        idx = int(times[k] - s[0, 0])
+                        if (
+                            idx < 0
+                            or idx >= len(s)
+                            or not np.isfinite(s[idx, 1])
+                            or s[idx, 3] <= 0
+                        ):
+                            continue
+                        good = bool(s[idx, 4])
+                        dot.set_offsets(s[idx, 1:3].reshape(1, 2))
+                        dot.set_sizes([72 if good else 7])
+                        dot.set_facecolor("none" if good else ".45")
+                        dot.set_edgecolor(cmap(norm(times[k])) if good else ".45")
+                        dot.set_linewidth(2.0 if good else 0.6)
+                        dot.draw(renderer)
+                cmt.set_sizes(
+                    140
+                    * (
+                        src[:, 3] / src[:, 3].max()
+                        if k is None
+                        else rates[:, k] / rates.max()
+                    )
+                )
+                cmt.draw(renderer)
+                cur.set_visible(k is not None)
+                if k is not None:
+                    cur.set_xdata([times[k], times[k]])
+                    cur.draw(renderer)
+                writer._proc.stdin.write(fig.canvas.buffer_rgba())
+        with (out / (stem + "_times.tsv")).open("w") as f:
+            f.write("time_after_origin_s\n")
+            f.writelines(f"{v}\n" for v in times)
+    plt.close(fig)
+
+
+INK = "#263641"
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("event", choices=EVENTS)
+    p.add_argument("--root", type=Path, default=Path("."))
+    p.add_argument("--no-movie", action="store_true")
+    a = p.parse_args()
+    figure(a.root, a.event, a.root / "paper/comparisons" / a.event, not a.no_movie)

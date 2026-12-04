@@ -91,15 +91,15 @@ def calibration_stations(table, name, array, azimuth):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(
-        description="Image an earthquake using teleseismic P waves.",
+        description="Image rupture with P-wave arrays or long-period moment tensors.",
         epilog="Example: run_rupture_imaging --method MUSIC --example",
     )
     parser.add_argument(
         "--method",
         type=str.lower,
-        choices=("bp", "music", "compare", "cs"),
+        choices=("bp", "music", "compare", "cs", "multi-cmt"),
         required=True,
-        help="BP (N=2), MUSIC, their comparison, or CS with both on the six-event reference suite",
+        help="BP (N=2), MUSIC, their comparison, CS on the six reference earthquakes, or multiple long-period CMTs",
     )
     parser.add_argument("--movie", action=argparse.BooleanOptionalAction, default=True,
                         help="write a movie for each method and array (use --no-movie for static figures)")
@@ -214,7 +214,39 @@ def main(argv=None):
         "--cs-penalty", type=float,
         help="CS damping divided by station count (published value 0.6)",
     )
+    parser.add_argument("--max-sources",type=int,choices=range(1,7),metavar="1..6",help="largest number of subevents to test (multi-CMT)")
+    parser.add_argument("--cmt-greens",type=Path,help="PREM displacement Green functions for multi-CMT")
+    parser.add_argument("--cmt-records",type=Path,help="prepared three-component displacement records for multi-CMT")
     args = parser.parse_args(argv)
+    if args.method != "multi-cmt" and (args.max_sources or args.cmt_greens or args.cmt_records):
+        parser.error("Use CMT options with --method multi-cmt")
+    if args.method == "multi-cmt":
+        if args.cpus<1:parser.error("Choose at least one CPU")
+        if any((args.array,args.azimuth is not None,args.corrections,args.sebp_table,args.matrix,args.option_media,
+                args.station_weights,args.trace_policy,args.cs_band,args.cs_penalty is not None,args.end is not None)):
+            parser.error("Multi-CMT fits three-component long-period displacement from stations around the earthquake. Use P-array options with BP, MUSIC or CS.")
+        for name in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","NUMBA_NUM_THREADS"):
+            os.environ[name]=str(args.cpus)
+        from run_multi_cmt import execute
+        coordinates=(args.origin,args.latitude,args.longitude,args.depth,args.magnitude)
+        if args.example or args.event:
+            if any(k is not None for k in coordinates) or args.name:parser.error("Choose a catalog event or enter an origin")
+            try:event=catalog_event("Wharton" if args.example else args.event)
+            except ValueError as exc:parser.error(str(exc))
+        else:
+            if any(k is None for k in coordinates):parser.error("Supply --event, --example, or the origin, latitude, longitude, depth and magnitude")
+            from obspy import UTCDateTime
+            try:origin=UTCDateTime(args.origin)
+            except (ValueError,TypeError) as exc:parser.error(str(exc))
+            if not (-89<args.latitude<89 and -180<=args.longitude<=180 and 0<=args.depth<=700 and 0<args.magnitude<11):
+                parser.error("Check latitude, longitude, depth and magnitude")
+            name=args.name or origin.strftime("%Y%m%dT%H%M%S")
+            if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*",name):parser.error("Choose a plain event name")
+            event=dict(id=name,event_name=name,utc=str(origin),lat=args.latitude,lon=args.longitude,depth_km=args.depth,mag=args.magnitude)
+        dest=args.out or args.work/"results"/event["event_name"]/args.preset/"multi-cmt"
+        execute(event,args.work,dest,args.preset,args.max_sources,args.movie,args.offline,args.cmt_greens,args.cmt_records)
+        print(dest)
+        return 0
     if args.method == "cs":
         if args.cpus < 1:
             parser.error("Choose at least one CPU")

@@ -640,17 +640,17 @@ class Federation:
         self.inventories = {}
         self.failures = []
 
-    def catalog(self, start, end, lat, lon, rmin, rmax, net="*", **unused):
-        """Search all azimuths for vertical channels, then let upstream choose the array."""
+    def catalog(self, start, end, lat, lon, rmin, rmax, net="*", channels="BHZ,HHZ", **unused):
+        """Request the specified channel epochs at all azimuths in the distance range."""
         params = dict(
             starttime=str(start),
             endtime=str(end),
             net=net,
-            cha="BHZ,HHZ",
+            cha=channels,
             lat=lat,
             lon=lon,
-            minradius=30,
-            maxradius=90,
+            minradius=rmin,
+            maxradius=rmax,
             format="text",
             level="channel",
             includeoverlaps="false",
@@ -664,7 +664,7 @@ class Federation:
         except requests.RequestException as exc:
             self.failures.append(f"EarthScope routing: {exc}")
             catalog, routes = "", ""
-        self.european_routes(start, end, net)
+        self.european_routes(start, end, net, channels)
         # EarthScope's text response supplies coordinates. Its request response
         # supplies the provider service URLs for the same selection.
         dc = None
@@ -719,7 +719,7 @@ class Federation:
             raise requests.RequestException("; ".join(self.failures))
         return catalog
 
-    def european_routes(self, start, end, net="*"):
+    def european_routes(self, start, end, net="*", channels="BHZ,HHZ"):
         try:
             eida = self.cache.fetch(
                 EIDA,
@@ -727,7 +727,7 @@ class Federation:
                     starttime=str(start),
                     endtime=str(end),
                     network=net,
-                    channel="BHZ,HHZ",
+                    channel=channels,
                     format="post",
                     service="dataselect",
                 ),
