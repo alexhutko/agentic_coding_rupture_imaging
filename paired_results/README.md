@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 294/401
+Completed outcomes · Fast 401/401 · Full 298/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -292,18 +292,18 @@ Completed outcomes · Fast 401/401 · Full 294/401
 | 2018-08-19 · M 8.2 - 2018 Fiji Earthquake | [6 arrays](2018/2018_08_19_M8.2_Fiji_us1000gcii/fast/README.md) | [6 arrays](2018/2018_08_19_M8.2_Fiji_us1000gcii/full/README.md) |
 | 2018-08-21 · M 7.3 - 40 km ENE of Carúpano, Venezuela | [5 arrays](2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/fast/README.md) | [5 arrays](2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/full/README.md) |
 | 2018-08-24 · M 7.1 - 136 km W of Iñapari, Peru | [5 arrays](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/fast/README.md) | [5 arrays](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/full/README.md) |
-| 2018-08-29 · M 7.1 - 238 km ESE of Tadine, New Caledonia | [5 arrays](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/fast/README.md) | Pending |
-| 2018-09-06 · M 7.9 - 45 km S of Levuka, Fiji | [5 arrays](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/fast/README.md) | Pending |
+| 2018-08-29 · M 7.1 - 238 km ESE of Tadine, New Caledonia | [5 arrays](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/fast/README.md) | [5 arrays](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/full/README.md) |
+| 2018-09-06 · M 7.9 - 45 km S of Levuka, Fiji | [5 arrays](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/fast/README.md) | [5 arrays](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/full/README.md) |
 | 2018-09-28 · M 7.5 - 72 km N of Palu, Indonesia | [6 arrays](2018/2018_09_28_M7.5_Palu_us1000h3p4/fast/README.md) | [6 arrays](2018/2018_09_28_M7.5_Palu_us1000h3p4/full/README.md) |
 | 2018-10-10 · M 7.0 - 119 km E of Kimbe, Papua New Guinea | [5 arrays](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/fast/README.md) | [5 arrays](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) |
 | 2018-11-30 · M 7.1 - 1 km SE of Point MacKenzie, Alaska | [7 arrays](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/fast/README.md) | Pending |
 | 2018-12-05 · M 7.5 - 166 km ESE of Tadine, New Caledonia | [7 arrays](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/fast/README.md) | [7 arrays](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/full/README.md) |
-| 2018-12-11 · M 7.1 - South Sandwich Islands region | [5 arrays](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/fast/README.md) | Pending |
+| 2018-12-11 · M 7.1 - South Sandwich Islands region | [5 arrays](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/fast/README.md) | [5 arrays](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/full/README.md) |
 | 2018-12-20 · M 7.3 - 187 km SE of Ust’-Kamchatsk Staryy, Russia | [6 arrays](2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/fast/README.md) | Pending |
 | 2018-12-29 · M 7.0 - 96 km ESE of Pondaguitan, Philippines | [6 arrays](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/fast/README.md) | [6 arrays](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) |
 | 2019-02-22 · M 7.5 - 115 km ESE of Palora, Ecuador | [6 arrays](2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/fast/README.md) | Pending |
 | 2019-03-01 · M 7.0 - 22 km NNE of Azángaro, Peru | [7 arrays](2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/fast/README.md) | Pending |
-| 2019-05-06 · M 7.1 - 32 km NW of Bulolo, Papua New Guinea | [5 arrays](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/fast/README.md) | Pending |
+| 2019-05-06 · M 7.1 - 32 km NW of Bulolo, Papua New Guinea | [5 arrays](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/fast/README.md) | [5 arrays](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md) |
 | 2019-05-14 · M 7.6 - 48 km NE of Kokopo, Papua New Guinea | [5 arrays](2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/fast/README.md) | Pending |
 | 2019-05-26 · M 8.0 - 78 km NE of Navarro, Peru | [5 arrays](2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/fast/README.md) | Pending |
 | 2019-06-15 · M 7.3 - Kermadec Islands, New Zealand | [6 arrays](2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/fast/README.md) | Pending |
