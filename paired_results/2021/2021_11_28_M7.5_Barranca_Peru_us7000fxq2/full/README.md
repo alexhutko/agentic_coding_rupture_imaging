@@ -15,3 +15,5 @@ Rupture migration by array · [BP](2021_11_28_M7.5_Barranca_Peru_us7000fxq2_BP_f
 | Antarctica (azimuth 165°) | 12 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_stations_and_P.pdf) · [roster](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_stations.tsv) | [BP](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_BP_fig2_summary.pdf) · [MUSIC](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_MUSIC_fig2_summary.pdf) | [BP](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_BP_fig4_resolution.pdf) · [MUSIC](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_MUSIC_fig4_resolution.pdf) | [BP](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_BP.mp4) · [MUSIC](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_MUSIC.mp4) · [paired](ANT_az165/2021_11_28_M7.5_Barranca_Peru_us7000fxq2_ANT_az165_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.pdf)
