@@ -1,0 +1,17 @@
+parameter	value
+after_days	90
+eventtype	earthquake
+format	csv
+latitude	37.4874
+limit	32
+longitude	137.271
+lookback_days	1825
+maxdepth	30.0
+maximum_events	8
+maxmagnitude	6.2
+maxradiuskm	126
+mindepth	0
+minmagnitude	5.0
+orderby	magnitude
+origin	2024-01-01T07:10:09.476000
+period	prior

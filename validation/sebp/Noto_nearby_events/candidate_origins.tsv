@@ -1,0 +1,6 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+us6000k9mb	2023-05-05T05:42:04.365Z	37.5476	137.2994	10	6.2	8.07	reviewed	prior
+us6000m0xj	2024-01-01T07:06:05.477Z	37.4933	137.2491	10	5.8	2.05	reviewed	prior
+us6000k9rh	2023-05-05T12:58:03.876Z	37.4872	137.2752	10	5.6	5.23	reviewed	prior
+us60008egj	2020-03-12T17:18:46.197Z	37.2745	136.878	10	5.3	5	reviewed	prior
+us7000hihq	2022-06-19T06:08:06.557Z	37.5046	137.3115	10	5.1	5.3	reviewed	prior

@@ -198,9 +198,79 @@ def timing_figure(out, suite):
     plt.close(fig)
 
 
+def observed_peaks(project, cache, suite, out):
+    """Compare P-wave SNR and interstation coherence at the early and late Tohoku maxima."""
+    from cs_figures import images
+
+    output = []
+    for label in ("HF", "LF"):
+        p = read_case(project, cache, "Tohoku", "NA_az040", label)
+        cubes, _ = images(p, suite / "Tohoku" / "NA_az040" / label)
+        frequencies, _, _, values = spectra(p)
+        time = p["t0"] + np.arange(p["trace"].shape[1]) * p["dt"]
+        noise = (time >= -33) & (time <= -12)
+        noise_rms = np.sqrt(np.mean(p["trace"][:, noise] ** 2, axis=1))
+        for method, field in (("MUSIC", cubes[2]), ("BP", cubes[1])):
+            # Select the post-origin maximum exactly as in the published images.
+            flattened = field.reshape(len(p["times"]), -1)
+            at, g = np.unravel_index(
+                np.argmax(np.where(p["times"][:, None] >= 0, flattened, -np.inf)),
+                flattened.shape,
+            )
+            source = p["times"][at]
+            u = int(np.argmin(abs(p["clock"] - (source + p["mean"][g]))))
+            center = p["clock"][u]
+            wave = (time >= center - p["width"] / 2) & (time <= center + p["width"] / 2)
+            snr = np.sqrt(np.mean(p["trace"][:, wave] ** 2, axis=1)) / noise_rms
+            d = values[u][:, :, 0]
+            phase = np.exp(-2j * np.pi * frequencies[:, None] * p["delay"][g][None, :])
+            # Fraction of spectral energy along the unit-norm plane-wave
+            # steering vector, evaluated in each Fourier bin at this grid cell.
+            projection = abs((phase * d.conj()).sum(axis=1)) ** 2 / (
+                d.shape[1] * np.sum(abs(d) ** 2, axis=1)
+            )
+            output.append(
+                [
+                    label,
+                    *p["band"],
+                    len(snr),
+                    method,
+                    source,
+                    center,
+                    p["glat"][g],
+                    p["glon"][g],
+                    *np.percentile(snr, [25, 50, 75]),
+                    np.median(projection),
+                ]
+            )
+    write_table(
+        out / "Tohoku_observed_SNR.tsv",
+        (
+            "band",
+            "low_Hz",
+            "high_Hz",
+            "stations",
+            "peak_of",
+            "source_s",
+            "aligned_window_center_s",
+            "lat",
+            "lon",
+            "rms_SNR_q25",
+            "rms_SNR_median",
+            "rms_SNR_q75",
+            "median_projected_energy_fraction",
+        ),
+        output,
+    )
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for arg in ("project", "cache", "out"):
         parser.add_argument("--" + arg, type=Path, required=True)
+    parser.add_argument("--observed-suite", type=Path)
     a = parser.parse_args()
-    run(a.project, a.cache, a.out)
+    if a.observed_suite:
+        observed_peaks(a.project, a.cache, a.observed_suite, a.out)
+    else:
+        run(a.project, a.cache, a.out)

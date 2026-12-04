@@ -57,6 +57,6 @@ Distances are the 10th to 90th percentiles of positions projected along the indi
 **Published low-frequency band, North America, 0.05–0.2 Hz, N stations = 148.** [Map and time histories](NA_az040/published-LF/Tohoku_NA_az040_published-LF_rupture.pdf) · [One-second movie](NA_az040/published-LF/Tohoku_NA_az040_published-LF_rupture.mp4) · [Aligned P seismograms](NA_az040/published-LF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az040/published-LF/stations.tsv) · [Rejected stations](NA_az040/published-LF/rejected_stations.tsv) · [Positions and strength](NA_az040/published-LF/track.tsv) · [Settings](NA_az040/published-LF/settings.tsv)
 
 
-[Why the MUSIC peak occurs early](../../../music-timing/README.md)
+At 0.3–1 Hz the early MUSIC maximum had a median station SNR of 8.8, compared with 236 at the later BP maximum. Coherence at the early source was higher. [Timing and spectral measurements](../../../music-timing/README.md)
 
 [Six-earthquake comparison](../../README.md) · [Print this page](../../../../pdfs/validation/compressive-sensing/events/Tohoku/README.pdf)

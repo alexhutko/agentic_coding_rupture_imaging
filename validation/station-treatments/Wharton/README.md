@@ -28,6 +28,6 @@
 
 ## Travel-time calibration
 
-Usable relative P times for 2 of 8 measured aftershocks. Four usable locations required.. Ordinary P times were used.
+Two of eight nearby earthquakes gave usable locations. Both preceded the mainshock. Four locations are needed to test the correction, so this array uses ordinary P times. [Counts and location errors](../../sebp/README.md#earlier-earthquakes-and-aftershocks)
 
 [All six earthquakes](../README.md) · [Three-method comparison](../../compressive-sensing/events/Wharton/README.md) · [Print](../../../pdfs/validation/station-treatments/Wharton/README.pdf)

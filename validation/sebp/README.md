@@ -10,13 +10,15 @@ First-P alignment fixes the mainshock hypocenter as a reference. A second earthq
 
 ## Earlier earthquakes and aftershocks
 
-For a real-time image, use earlier earthquakes. For a retrospective image, use either or both sides of the mainshock. The full preset looks back five years and forward from two hours to 90 days after origin by default. Select a time range explicitly with `--calibrators prior` or `--calibrators after`. Prior-only runs admit only measured earlier earthquakes. Fast always uses ordinary P times.
+For a real-time image, use earlier earthquakes. For a retrospective image, use either or both sides of the mainshock. The full preset looks back five years and forward from two hours to 90 days after origin by default. Select a time range explicitly with `--calibrators prior` or `--calibrators after`. Prior-only runs admit only measured earlier earthquakes. A retrospective run uses the catalog locations available today. Fast always uses ordinary P times.
 
 ```sh
 run_rupture_imaging --method compare --event Noto --preset full --calibrators prior
 ```
 
 We try at most eight M5.0–6.2 events at similar depth on up to 72 mainshock stations per array. The radius varies with magnitude from 90 to 550 km. We favor spatial coverage within that radius. There is no required 50 km separation. Four usable locations allow at least three to fit the correction and one to test it. For automatic use the median error must decrease, most omitted earthquakes must improve and their locations must lie inside the search grid. The method is least constrained beyond the calibrating earthquakes. [USGS origins](https://earthquake.usgs.gov/fdsnws/event/1/) · [Selection and relocation](../../codes/calibrate_aftershocks.py)
+
+A prior-only Noto search returned five reviewed earthquakes before the mainshock, including the 5 May 2023 M6.2. For the Wharton Basin European array the mixed search tried eight events. Only two yielded locations, both before the mainshock. Their ordinary P locations missed the catalog epicenters by 14 and 48 km. Two points cannot test the spatial correction. [Noto origins](Noto_nearby_events/candidate_origins.tsv) · [Wharton origins](Wharton_nearby_events/candidate_origins.tsv) · [Wharton counts](Wharton_nearby_events/aftershock_selection.tsv) · [Location errors](Wharton_nearby_events/locations.tsv)
 
 ## Applying a transferred correction to mainshock waveforms
 
