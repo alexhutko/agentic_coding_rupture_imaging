@@ -1,0 +1,5 @@
+# Scientific artwork and H.264 frames are already compressed. Store them intact
+# so publishing new earthquake figures does not search older media for deltas.
+*.mp4 binary -delta
+*.png binary -delta
+*.pdf binary -delta

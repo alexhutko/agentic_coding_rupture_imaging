@@ -177,7 +177,7 @@ def sync(jobs, force, if_idle=False):
         command = [
             *guard,
             "--cpus",
-            "2",
+            "1",
             "--ram-gb",
             "3",
             "--",
@@ -195,7 +195,7 @@ if __name__ == "__main__":
     nice_catalog_work()
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("action", choices=["sync", "release", "enable"])
-    p.add_argument("--jobs", type=int, default=4)
+    p.add_argument("--jobs", type=int, default=1, help="parallel page workers, one during catalog execution")
     p.add_argument(
         "--force", action="store_true", help="Also check for a figure-only redraw"
     )
