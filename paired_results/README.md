@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 275/401
+Completed outcomes · Fast 401/401 · Full 277/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -276,9 +276,9 @@ Completed outcomes · Fast 401/401 · Full 275/401
 | 2016-11-13 · M 7.8 - 53 km NNE of Amberley, New Zealand | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/fast/README.md) | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/README.md) |
 | 2016-12-08 · M 7.8 - 69 km WSW of Kirakira, Solomon Islands | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/fast/README.md) | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) |
 | 2016-12-17 · M 7.9 - 140 km E of Kokopo, Papua New Guinea | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/fast/README.md) | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md) |
-| 2016-12-25 · M 7.6 - 41 km SW of Quellón, Chile | [2 arrays](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/fast/README.md) | Pending |
+| 2016-12-25 · M 7.6 - 41 km SW of Quellón, Chile | [2 arrays](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/fast/README.md) | [2 arrays](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/full/README.md) |
 | 2017-01-10 · M 7.3 - 189 km SSE of Tabiauan, Philippines | [1 arrays](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/fast/README.md) | Pending |
-| 2017-01-22 · M 7.9 - 35 km WNW of Panguna, Papua New Guinea | [5 arrays](2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/fast/README.md) | Pending |
+| 2017-01-22 · M 7.9 - 35 km WNW of Panguna, Papua New Guinea | [5 arrays](2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/fast/README.md) | [5 arrays](2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/full/README.md) |
 | 2017-07-17 · M 7.7 - Komandorskiye Ostrova, Russia region | [6 arrays](2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/fast/README.md) | Pending |
 | 2017-09-08 · M 8.2 - 2017 Tehuantepec, Mexico Earthquake | [4 arrays](2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/fast/README.md) | Pending |
 | 2017-09-19 · M 7.1 - 1 km S of Matzaco, Mexico | [4 arrays](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/fast/README.md) | Pending |
