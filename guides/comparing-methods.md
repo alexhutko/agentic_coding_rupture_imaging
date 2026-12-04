@@ -38,7 +38,7 @@ python codes/plot_peak_thresholds.py paper/comparisons --event Wenchuan \
 
 ## Reading the movies
 
-Every frame between the opening and closing integrated maps advances one second of earthquake source time. Neighboring frames share samples from the same P-wave window. MP4 playback speed determines how fast the movie plays on screen. The published catalog, reference examples and treatment comparisons have been checked against their numerical times and encoded frame counts. [Movie counts and checked revision](../validation/timing/movie_sampling.tsv)
+Every frame between the opening and closing integrated maps advances one second of earthquake source time. Neighboring frames share samples from the same P-wave window. MP4 playback speed determines how fast the movie plays on screen. The published catalog, reference examples and treatment comparisons have been checked against their numerical times and encoded frame counts. The 4 December check covered all 10,166 movies at the published revision, including the new long-period results. Multi-CMT frames evaluate a long-period source model at one-second intervals. [Movie counts and checked revision](../validation/timing/movie_sampling.tsv)
 
 ## Run MUSIC for a catalog earthquake
 
