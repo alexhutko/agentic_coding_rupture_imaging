@@ -1,0 +1,15 @@
+# Puerto El Triunfo El Salvador · M7.3 · full
+
+2012-08-27. Signed second-root BP (N = 2) and MUSIC use identical aligned P seismograms.
+
+[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/README.md)
+
+![Station arrays for Puerto El Triunfo El Salvador](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_station_arrays.png)
+
+Rupture migration by array · [BP](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_BP_fig5_arrays.pdf) · [MUSIC](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_MUSIC_fig5_arrays.pdf)
+
+| Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
+|---|---:|---|---|---|---|---|---|
+| Alaska (azimuth 335°) | 36 | 0.25–1 | Ordinary iasp91. Usable relative P times for 0 of 4 measured aftershocks. Four usable locations required. | [P records](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_stations_and_P.pdf) · [roster](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_stations.tsv) | [BP](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_BP_fig2_summary.pdf) · [MUSIC](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_MUSIC_fig2_summary.pdf) | [BP](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_BP_fig4_resolution.pdf) · [MUSIC](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_MUSIC_fig4_resolution.pdf) | [BP](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_BP.mp4) · [MUSIC](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_MUSIC.mp4) · [paired](AK_az335/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_AK_az335_comparison.mp4) |
+
+[Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
