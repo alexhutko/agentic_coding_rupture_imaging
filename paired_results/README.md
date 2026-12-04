@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 187/401
+Completed outcomes · Fast 401/401 · Full 189/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -183,7 +183,7 @@ Completed outcomes · Fast 401/401 · Full 187/401
 | 2011-03-11 · M 9.1 - 2011 Great Tohoku Earthquake, Japan | [8 arrays](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/fast/README.md) | Pending |
 | 2011-03-11 · M 7.9 - 47 km E of ?arai, Japan | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/fast/README.md) | [0 arrays](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md) |
 | 2011-03-11 · M 7.7 - 272 km ESE of Kamaishi, Japan | [1 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/fast/README.md) | [1 arrays](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md) |
-| 2011-04-07 · M 7.1 - 29 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/fast/README.md) | Pending |
+| 2011-04-07 · M 7.1 - 29 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/fast/README.md) | [2 arrays](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/full/README.md) |
 | 2011-06-24 · M 7.3 - Fox Islands, Aleutian Islands, Alaska | [2 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/fast/README.md) | [2 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) |
 | 2011-07-06 · M 7.6 - Kermadec Islands region | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/fast/README.md) | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.md) |
 | 2011-07-10 · M 7.0 - 177 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/fast/README.md) | [2 arrays](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/full/README.md) |
@@ -192,7 +192,7 @@ Completed outcomes · Fast 401/401 · Full 187/401
 | 2011-08-24 · M 7.0 - 64 km ESE of Contamana, Peru | [2 arrays](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/fast/README.md) | [2 arrays](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md) |
 | 2011-09-03 · M 7.0 - 133 km SSE of Isangel, Vanuatu | [1 arrays](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/fast/README.md) | [1 arrays](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md) |
 | 2011-09-15 · M 7.3 - Fiji region | [2 arrays](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/fast/README.md) | [2 arrays](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.md) |
-| 2011-10-21 · M 7.4 - Kermadec Islands region | [2 arrays](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/fast/README.md) | Pending |
+| 2011-10-21 · M 7.4 - Kermadec Islands region | [2 arrays](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/fast/README.md) | [2 arrays](2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/full/README.md) |
 | 2011-10-23 · M 7.1 - 27 km NNE of Van, Turkey | [6 arrays](2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/fast/README.md) | Pending |
 | 2011-12-14 · M 7.1 - 25 km SSE of Wau, Papua New Guinea | [5 arrays](2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/fast/README.md) | Pending |
 | 2012-01-10 · M 7.2 - off the west coast of northern Sumatra | [5 arrays](2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/fast/README.md) | Pending |
