@@ -5,16 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 06:20:00 UTC
-AI dollars, estimated  $431.18 cumulative | cap $1000
-AI time, estimated     max/standard 13.02 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              161.4628 core-h | now 42.5 busy | peak 50.9 | cap 50
-CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 06:30:02 UTC
+AI dollars, estimated  $435.34 cumulative | cap $1000
+AI time, estimated     max/standard 13.18 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              167.5026 core-h | now 33.8 busy | peak 50.9 | cap 50
+CPU allocation         41 reserved (41 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           269.37 GB | cap 500 GB
-AI estimate through    2026-12-04 06:19:54 UTC | unpriced or missing 0
-Active worker groups   42 | within limits | reasoning floor xhigh; validation and
+Project disk           271.74 GB | cap 500 GB
+AI estimate through    2026-12-04 06:29:56 UTC | unpriced or missing 0
+Active worker groups   37 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -28,7 +28,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 262/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 267/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -44,36 +44,34 @@ Current constraint     Full imaging is active. At most three new aftershock sequ
                        decision can image independently within the shared host caps.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Full paired BP and MUSIC catalog running at nice +10. Six-event compressive-sensing
-                       comparisons are complete.
-Six events on two arrays each have CS, second-root BP and MUSIC images, animations and
-                       common-station migration tables. Illapel low-frequency CS agrees
-    with
-                       the published northwestward speed. Tohoku low-frequency
-    trenchward
-                       radiation was not recovered on the North American subset.
-Next milestone         Follow the full paired catalog in paired_results/README.md.
-    Inspect
-                       the published CS suite at
-    validation/compressive-sensing/README.md.
-                       The Tohoku low-frequency discrepancy and incomplete Wharton track
-                       bound interpretation. No investigator decision is pending.
+Validating the six-event BP, MUSIC and compressive-sensing comparison and replacing
+    older
+                       movies with one-second source maps.
+The synthetic MUSIC peak follows a 12 s shift by 12 s at both tested source positions.
+                       Wharton in Australia and Wenchuan in Alaska now have
+    lower-frequency
+                       first-P selection. Every comparison uses common accepted
+    stations.
+Next milestone         Verify the six event pages, station-treatment movies, travel-time
+                       calibration and measured runtimes. Check cumulative AI cost after
+                       these revisions. Multi-CMT is conditional on an estimate below
+    $525.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 06:20:00 UTC
-AI dollars, estimated  $431.18 cumulative | cap $1000
-AI time, estimated     max/standard 13.02 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              161.4628 core-h | now 42.5 busy | peak 50.9 | cap 50
-CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 06:30:02 UTC
+AI dollars, estimated  $435.34 cumulative | cap $1000
+AI time, estimated     max/standard 13.18 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              167.5026 core-h | now 33.8 busy | peak 50.9 | cap 50
+CPU allocation         41 reserved (41 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           269.37 GB | cap 500 GB
-AI estimate through    2026-12-04 06:19:54 UTC | unpriced or missing 0
-Active worker groups   42 | within limits | reasoning floor xhigh; validation and
+Project disk           271.74 GB | cap 500 GB
+AI estimate through    2026-12-04 06:29:56 UTC | unpriced or missing 0
+Active worker groups   37 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -87,7 +85,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 262/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 267/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -103,20 +101,18 @@ Current constraint     Full imaging is active. At most three new aftershock sequ
                        decision can image independently within the shared host caps.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Full paired BP and MUSIC catalog running at nice +10. Six-event compressive-sensing
-                       comparisons are complete.
-Six events on two arrays each have CS, second-root BP and MUSIC images, animations and
-                       common-station migration tables. Illapel low-frequency CS agrees
-    with
-                       the published northwestward speed. Tohoku low-frequency
-    trenchward
-                       radiation was not recovered on the North American subset.
-Next milestone         Follow the full paired catalog in paired_results/README.md.
-    Inspect
-                       the published CS suite at
-    validation/compressive-sensing/README.md.
-                       The Tohoku low-frequency discrepancy and incomplete Wharton track
-                       bound interpretation. No investigator decision is pending.
+Validating the six-event BP, MUSIC and compressive-sensing comparison and replacing
+    older
+                       movies with one-second source maps.
+The synthetic MUSIC peak follows a 12 s shift by 12 s at both tested source positions.
+                       Wharton in Australia and Wenchuan in Alaska now have
+    lower-frequency
+                       first-P selection. Every comparison uses common accepted
+    stations.
+Next milestone         Verify the six event pages, station-treatment movies, travel-time
+                       calibration and measured runtimes. Check cumulative AI cost after
+                       these revisions. Multi-CMT is conditional on an estimate below
+    $525.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -152,16 +148,16 @@ continues independently.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 06:20:00 UTC
-AI dollars, estimated  $431.18 cumulative | cap $1000
-AI time, estimated     max/standard 13.02 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              161.4628 core-h | now 42.5 busy | peak 50.9 | cap 50
-CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 06:30:02 UTC
+AI dollars, estimated  $435.34 cumulative | cap $1000
+AI time, estimated     max/standard 13.18 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              167.5026 core-h | now 33.8 busy | peak 50.9 | cap 50
+CPU allocation         41 reserved (41 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           269.37 GB | cap 500 GB
-AI estimate through    2026-12-04 06:19:54 UTC | unpriced or missing 0
-Active worker groups   42 | within limits | reasoning floor xhigh; validation and
+Project disk           271.74 GB | cap 500 GB
+AI estimate through    2026-12-04 06:29:56 UTC | unpriced or missing 0
+Active worker groups   37 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -175,7 +171,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 262/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 267/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -191,20 +187,18 @@ Current constraint     Full imaging is active. At most three new aftershock sequ
                        decision can image independently within the shared host caps.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Full paired BP and MUSIC catalog running at nice +10. Six-event compressive-sensing
-                       comparisons are complete.
-Six events on two arrays each have CS, second-root BP and MUSIC images, animations and
-                       common-station migration tables. Illapel low-frequency CS agrees
-    with
-                       the published northwestward speed. Tohoku low-frequency
-    trenchward
-                       radiation was not recovered on the North American subset.
-Next milestone         Follow the full paired catalog in paired_results/README.md.
-    Inspect
-                       the published CS suite at
-    validation/compressive-sensing/README.md.
-                       The Tohoku low-frequency discrepancy and incomplete Wharton track
-                       bound interpretation. No investigator decision is pending.
+Validating the six-event BP, MUSIC and compressive-sensing comparison and replacing
+    older
+                       movies with one-second source maps.
+The synthetic MUSIC peak follows a 12 s shift by 12 s at both tested source positions.
+                       Wharton in Australia and Wenchuan in Alaska now have
+    lower-frequency
+                       first-P selection. Every comparison uses common accepted
+    stations.
+Next milestone         Verify the six event pages, station-treatment movies, travel-time
+                       calibration and measured runtimes. Check cumulative AI cost after
+                       these revisions. Multi-CMT is conditional on an estimate below
+    $525.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -282,16 +276,16 @@ test windows.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 06:20:00 UTC
-AI dollars, estimated  $431.18 cumulative | cap $1000
-AI time, estimated     max/standard 13.02 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              161.4628 core-h | now 42.5 busy | peak 50.9 | cap 50
-CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-04 06:30:02 UTC
+AI dollars, estimated  $435.34 cumulative | cap $1000
+AI time, estimated     max/standard 13.18 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              167.5026 core-h | now 33.8 busy | peak 50.9 | cap 50
+CPU allocation         41 reserved (41 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           269.37 GB | cap 500 GB
-AI estimate through    2026-12-04 06:19:54 UTC | unpriced or missing 0
-Active worker groups   42 | within limits | reasoning floor xhigh; validation and
+Project disk           271.74 GB | cap 500 GB
+AI estimate through    2026-12-04 06:29:56 UTC | unpriced or missing 0
+Active worker groups   37 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -305,7 +299,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 262/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 267/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -321,20 +315,18 @@ Current constraint     Full imaging is active. At most three new aftershock sequ
                        decision can image independently within the shared host caps.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Full paired BP and MUSIC catalog running at nice +10. Six-event compressive-sensing
-                       comparisons are complete.
-Six events on two arrays each have CS, second-root BP and MUSIC images, animations and
-                       common-station migration tables. Illapel low-frequency CS agrees
-    with
-                       the published northwestward speed. Tohoku low-frequency
-    trenchward
-                       radiation was not recovered on the North American subset.
-Next milestone         Follow the full paired catalog in paired_results/README.md.
-    Inspect
-                       the published CS suite at
-    validation/compressive-sensing/README.md.
-                       The Tohoku low-frequency discrepancy and incomplete Wharton track
-                       bound interpretation. No investigator decision is pending.
+Validating the six-event BP, MUSIC and compressive-sensing comparison and replacing
+    older
+                       movies with one-second source maps.
+The synthetic MUSIC peak follows a 12 s shift by 12 s at both tested source positions.
+                       Wharton in Australia and Wenchuan in Alaska now have
+    lower-frequency
+                       first-P selection. Every comparison uses common accepted
+    stations.
+Next milestone         Verify the six event pages, station-treatment movies, travel-time
+                       calibration and measured runtimes. Check cumulative AI cost after
+                       these revisions. Multi-CMT is conditional on an estimate below
+    $525.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -409,6 +401,14 @@ no qualifying array on the available waveforms.
 The Tohoku pilot and Jiuxun Yin’s archive share 148 exact network, station, location
 and channel codes. All 148 yield finite, nonzero 0.625 Hz spectra in the two archived
 test windows.
+
+The full suite has 12 event–array pairs. Select first P in the imaging band, apply
+MCCC shifts and publish the accepted stations, rejected stations, source maps and one-
+second movies.
+
+The older Tohoku high-frequency MUSIC curves peaked tens of seconds earlier than BP.
+Prescribed pulses test the source clock at and away from the epicenter. The first
+aligned P favors phase coherence even at low amplitude.
 
 Six earthquakes, twelve event–array pairs, sixteen primary CS/BP/MUSIC comparisons,
 and two reduced-damping repeats. The original Tohoku high-frequency steering check
