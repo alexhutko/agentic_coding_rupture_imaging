@@ -1,0 +1,25 @@
+quantity	value
+event	2015_05_12_M7.3_Nepal_us20002ejl
+methods	second_root_BP, MUSIC
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	1.6
+clock	catalog origin and full-array mean differential P time
+depth_km	15.0
+spacing_km	2.0
+travel_time_model	iasp91
+bounds_lon_lat	84.56065016278433 87.57034983721567 26.4776450490152 29.139754950984802
+point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_triangle_width_s	2.818382931264452
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	5.0
+reference_window_step_s	1.0
+source_end_s	100.0
+requested_source_end_s	100.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	2 eligible nearby earthquakes
