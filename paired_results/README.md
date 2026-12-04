@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 333/401
+Completed outcomes · Fast 401/401 · Full 335/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -333,7 +333,7 @@ Completed outcomes · Fast 401/401 · Full 333/401
 | 2021-08-12 · M 7.5 - South Sandwich Islands region | [3 arrays](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/fast/README.md) | [3 arrays](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) |
 | 2021-08-12 · M 8.1 - 2021 South Sandwich Islands Earthquake | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/fast/README.md) | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) |
 | 2021-08-14 · M 7.2 - Nippes, Haiti | [4 arrays](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/fast/README.md) | [4 arrays](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) |
-| 2021-08-22 · M 7.1 - South Sandwich Islands region | [4 arrays](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/fast/README.md) | Pending |
+| 2021-08-22 · M 7.1 - South Sandwich Islands region | [4 arrays](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/fast/README.md) | [4 arrays](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) |
 | 2021-09-08 · M 7.0 - Acapulco, Mexico | [3 arrays](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/fast/README.md) | [3 arrays](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) |
 | 2021-10-02 · M 7.3 - Vanuatu region | [2 arrays](2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/fast/README.md) | [2 arrays](2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md) |
 | 2021-11-28 · M 7.5 - 43 km NNW of Barranca, Peru | [3 arrays](2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/fast/README.md) | [3 arrays](2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) |
@@ -342,7 +342,7 @@ Completed outcomes · Fast 401/401 · Full 333/401
 | 2022-03-16 · M 7.3 - 57 km ENE of Namie, Japan | [3 arrays](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/fast/README.md) | Pending |
 | 2022-03-31 · M 7.0 - southeast of the Loyalty Islands | [2 arrays](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/fast/README.md) | Pending |
 | 2022-05-26 · M 7.2 - 10 km W of Azángaro, Peru | [1 arrays](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/fast/README.md) | [1 arrays](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md) |
-| 2022-07-27 · M 7.0 - 11 km NE of Bantay, Philippines | [2 arrays](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/fast/README.md) | Pending |
+| 2022-07-27 · M 7.0 - 11 km NE of Bantay, Philippines | [2 arrays](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/fast/README.md) | [2 arrays](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) |
 | 2022-09-10 · M 7.6 - 70 km E of Kainantu, Papua New Guinea | [1 arrays](2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/fast/README.md) | Pending |
 | 2022-09-14 · M 7.0 - 209 km SSE of Isangel, Vanuatu | [1 arrays](2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/fast/README.md) | Pending |
 | 2022-09-19 · M 7.6 - 35 km SSW of Aguililla, Mexico | [3 arrays](2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/fast/README.md) | Pending |
