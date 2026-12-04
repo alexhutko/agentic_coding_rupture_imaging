@@ -16,3 +16,5 @@ Rupture migration by array · [BP](2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_BP_
 | South America (azimuth 90°) | 22 | 0.25–1 | Ordinary iasp91. 2 eligible nearby earthquakes | [P records](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_stations_and_P.pdf) · [roster](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_stations.tsv) | [BP](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_BP_fig2_summary.pdf) · [MUSIC](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_MUSIC_fig2_summary.pdf) | [BP](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_BP_fig4_resolution.pdf) · [MUSIC](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_MUSIC_fig4_resolution.pdf) | [BP](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_BP.mp4) · [MUSIC](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_MUSIC.mp4) · [paired](SA_az090/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_SA_az090_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.pdf)
