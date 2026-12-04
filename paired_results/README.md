@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 89/401
+Completed outcomes · Fast 401/401 · Full 90/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -25,7 +25,7 @@ Completed outcomes · Fast 401/401 · Full 89/401
 | 2000-12-06 · M 7.0 - 37 km E of Balkanabat, Turkmenistan | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/fast/README.md) | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/full/README.md) |
 | 2001-01-01 · M 7.5 - 21 km SE of Lukatan, Philippines | [4 arrays](2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/fast/README.md) | [4 arrays](2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/full/README.md) |
 | 2001-01-09 · M 7.1 - 16 km NE of Port-Olry, Vanuatu | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/fast/README.md) | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/full/README.md) |
-| 2001-01-13 · M 7.7 - 28 km SSW of Puerto El Triunfo, El Salvador | [3 arrays](2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/fast/README.md) | Pending |
+| 2001-01-13 · M 7.7 - 28 km SSW of Puerto El Triunfo, El Salvador | [3 arrays](2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/fast/README.md) | [3 arrays](2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/full/README.md) |
 | 2001-01-26 · M 7.7 - 17 km NW of Bhach?u, India | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/fast/README.md) | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md) |
 | 2001-02-13 · M 7.4 - 102 km SSE of Bengkulu, Indonesia | [4 arrays](2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/fast/README.md) | Pending |
 | 2001-02-24 · M 7.1 - 137 km WNW of Ternate, Indonesia | [5 arrays](2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/fast/README.md) | Pending |
