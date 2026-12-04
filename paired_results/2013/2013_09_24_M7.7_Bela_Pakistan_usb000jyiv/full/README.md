@@ -17,3 +17,5 @@ Rupture migration by array · [BP](2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_BP_f
 | Australia (azimuth 105°) | 12 | 0.25–1 | Ordinary iasp91. 2 eligible nearby earthquakes | [P records](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_stations_and_P.pdf) · [roster](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_stations.tsv) | [BP](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_BP_fig2_summary.pdf) · [MUSIC](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_MUSIC_fig2_summary.pdf) | [BP](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_BP_fig4_resolution.pdf) · [MUSIC](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_MUSIC_fig4_resolution.pdf) | [BP](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_BP.mp4) · [MUSIC](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_MUSIC.mp4) · [paired](AU_az105/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_AU_az105_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.pdf)

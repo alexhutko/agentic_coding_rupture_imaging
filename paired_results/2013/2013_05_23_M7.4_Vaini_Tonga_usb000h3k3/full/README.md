@@ -14,3 +14,5 @@ Rupture migration by array · [BP](2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_BP_fig
 | Australia (azimuth 250°) | 17 | 0.25–1 | Ordinary iasp91. 2 eligible nearby earthquakes | [P records](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_stations_and_P.pdf) · [roster](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_stations.tsv) | [BP](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_BP_fig2_summary.pdf) · [MUSIC](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_MUSIC_fig2_summary.pdf) | [BP](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_BP_fig4_resolution.pdf) · [MUSIC](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_MUSIC_fig4_resolution.pdf) | [BP](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_BP.mp4) · [MUSIC](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_MUSIC.mp4) · [paired](AU_az250/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_AU_az250_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/full/README.pdf)
