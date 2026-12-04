@@ -6,11 +6,11 @@ AZ	10	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/A
 CC	2	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
 CI	1	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
 CN	6	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
-CU	5	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+CU	6	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
 ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
 ES	30	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 ET	1	CERI Southern Appalachian Seismic Network	10.7914/878r-3059	https://www.fdsn.org/networks/detail/ET/
-G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 IB	39	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
 II	8	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
@@ -20,6 +20,7 @@ IW	12	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/netw
 LB	2	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
 LD	17	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
 LI	2	Laser Interferometer Gravitational-Wave Experiment	10.7914/SN/LI	https://www.fdsn.org/networks/detail/LI/
+NA	2	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
 NE	10	New England Seismic Network	10.7914/SN/NE	https://www.fdsn.org/networks/detail/NE/
 NM	16	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
 NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
@@ -28,7 +29,7 @@ NU	8	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/deta
 PE	1	Pennsylvania State Seismic Network	10.7914/SN/PE	https://www.fdsn.org/networks/detail/PE/
 PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
 PN	3	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
-PR	4	Puerto Rico Seismic Network & Puerto Rico Strong Motion Program	10.7914/SN/PR	https://www.fdsn.org/networks/detail/PR/
+PR	7	Puerto Rico Seismic Network & Puerto Rico Strong Motion Program	10.7914/SN/PR	https://www.fdsn.org/networks/detail/PR/
 PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
 SC	1	New Mexico Tech Seismic Network	10.7914/0abk-1345	https://www.fdsn.org/networks/detail/SC/
 TA	359	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/

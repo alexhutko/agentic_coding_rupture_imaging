@@ -1,19 +1,17 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+5G	14	Dongbei Broadband Network	10.7914/SN/5G_2004	https://www.fdsn.org/networks/detail/5G_2004/
 AK	16	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
 AU	7	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	6	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
-G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
-IC	6	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+IC	7	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	9	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IU	13	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	15	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 NZ	2	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
 PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 XG	5	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
-YL	2	Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey	10.7914/SN/YL_2005	https://www.fdsn.org/networks/detail/YL_2005/
 YS	12	Plume Lithosphere Undersea Melt Experiment		https://www.fdsn.org/networks/detail/YS_2004/
 YV	4	Multidisciplinary Observations Of Subduction	10.7914/SN/YV_2006	https://www.fdsn.org/networks/detail/YV_2006/
-Z4	7	DESIRE	10.14470/M97551339354	https://www.fdsn.org/networks/detail/Z4_2006/
 Z8	16	NCISP5	10.7914/SN/Z8_2006	https://www.fdsn.org/networks/detail/Z8_2006/
