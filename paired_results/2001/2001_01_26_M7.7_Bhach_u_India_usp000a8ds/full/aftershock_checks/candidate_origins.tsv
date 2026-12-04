@@ -1,0 +1,7 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status
+usp000a8hm	2001-01-28T01:02:10.700Z	23.507	70.517	10	5.8		reviewed
+usp000a8ec	2001-01-26T07:32:28.740Z	23.316	69.981	10	5.5		reviewed
+usp000a8je	2001-01-28T11:10:43.610Z	23.252	70.387	10	5.4		reviewed
+usp000a9xc	2001-02-19T08:24:20.160Z	23.568	70.072	10	5.4		reviewed
+usp000a99q	2001-02-08T16:54:41.020Z	23.654	70.425	10	5.1		reviewed
+usp000a8yc	2001-02-03T03:04:32.890Z	23.655	70.435	10	5.3		reviewed
