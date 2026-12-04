@@ -2,13 +2,13 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 27/401
+Completed outcomes · Fast 401/401 · Full 29/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
 | Earthquake | Fast | Full |
 |---|---|---|
-| 2000-01-08 · M 7.2 - 117 km SSW of Hihifo, Tonga | [4 arrays](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/fast/README.md) | Pending |
+| 2000-01-08 · M 7.2 - 117 km SSW of Hihifo, Tonga | [4 arrays](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/fast/README.md) | [4 arrays](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.md) |
 | 2000-02-25 · M 7.1 - Vanuatu region | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/fast/README.md) | [3 arrays](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/full/README.md) |
 | 2000-03-28 · M 7.6 - Volcano Islands, Japan region | [5 arrays](2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/fast/README.md) | [5 arrays](2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md) |
 | 2000-04-23 · M 7.0 - 22 km NW of Añatuya, Argentina | [2 arrays](2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/fast/README.md) | [2 arrays](2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md) |
@@ -122,7 +122,7 @@ Completed outcomes · Fast 401/401 · Full 27/401
 | 2007-11-29 · M 7.4 - 18 km WNW of Basse-Pointe, Martinique | [6 arrays](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/fast/README.md) | Pending |
 | 2007-12-09 · M 7.8 - south of the Fiji Islands | [7 arrays](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/fast/README.md) | Pending |
 | 2007-12-19 · M 7.2 - 207 km WSW of Adak, Alaska | [6 arrays](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/fast/README.md) | Pending |
-| 2008-02-20 · M 7.4 - 56 km NW of Sinabang, Indonesia | [6 arrays](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/fast/README.md) | Pending |
+| 2008-02-20 · M 7.4 - 56 km NW of Sinabang, Indonesia | [6 arrays](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/fast/README.md) | [6 arrays](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/full/README.md) |
 | 2008-02-25 · M 7.2 - 164 km WSW of Sungai Penuh, Indonesia | [4 arrays](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/fast/README.md) | [4 arrays](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) |
 | 2008-03-20 · M 7.2 - 226 km SE of Hotan, China | [6 arrays](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/fast/README.md) | Pending |
 | 2008-04-09 · M 7.3 - 71 km SW of Isangel, Vanuatu | [7 arrays](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/fast/README.md) | Pending |
