@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 230/401
+Completed outcomes · Fast 401/401 · Full 231/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -228,7 +228,7 @@ Completed outcomes · Fast 401/401 · Full 230/401
 | 2013-09-25 · M 7.1 - 16 km WSW of Atiquipa, Peru | [3 arrays](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/fast/README.md) | [3 arrays](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) |
 | 2013-10-15 · M 7.1 - 4 km SE of Sagbayan, Philippines | [2 arrays](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/fast/README.md) | [2 arrays](2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md) |
 | 2013-10-25 · M 7.1 - off the east coast of Honshu, Japan | [4 arrays](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/fast/README.md) | [4 arrays](2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/full/README.md) |
-| 2013-11-17 · M 7.7 - Scotia Sea | [2 arrays](2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/fast/README.md) | Pending |
+| 2013-11-17 · M 7.7 - Scotia Sea | [2 arrays](2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/fast/README.md) | [2 arrays](2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/full/README.md) |
 | 2013-11-25 · M 7.0 - Falkland Islands region | [2 arrays](2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/fast/README.md) | [2 arrays](2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md) |
 | 2014-04-01 · M 8.2 - 93 km NW of Iquique, Chile | [2 arrays](2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/fast/README.md) | Pending |
 | 2014-04-03 · M 7.7 - 53 km SW of Iquique, Chile | [3 arrays](2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/fast/README.md) | Pending |
