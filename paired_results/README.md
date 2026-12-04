@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 269/401
+Completed outcomes · Fast 401/401 · Full 272/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -273,8 +273,8 @@ Completed outcomes · Fast 401/401 · Full 269/401
 | 2016-08-19 · M 7.4 - South Georgia Island region | [3 arrays](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/fast/README.md) | [3 arrays](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/full/README.md) |
 | 2016-08-29 · M 7.1 - north of Ascension Island | [2 arrays](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/fast/README.md) | Pending |
 | 2016-09-01 · M 7.0 - 175 km NE of Gisborne, New Zealand | [1 arrays](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/fast/README.md) | Pending |
-| 2016-11-13 · M 7.8 - 53 km NNE of Amberley, New Zealand | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/fast/README.md) | Pending |
-| 2016-12-08 · M 7.8 - 69 km WSW of Kirakira, Solomon Islands | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/fast/README.md) | Pending |
+| 2016-11-13 · M 7.8 - 53 km NNE of Amberley, New Zealand | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/fast/README.md) | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/README.md) |
+| 2016-12-08 · M 7.8 - 69 km WSW of Kirakira, Solomon Islands | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/fast/README.md) | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) |
 | 2016-12-17 · M 7.9 - 140 km E of Kokopo, Papua New Guinea | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/fast/README.md) | Pending |
 | 2016-12-25 · M 7.6 - 41 km SW of Quellón, Chile | [2 arrays](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/fast/README.md) | Pending |
 | 2017-01-10 · M 7.3 - 189 km SSE of Tabiauan, Philippines | [1 arrays](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/fast/README.md) | Pending |
@@ -291,7 +291,7 @@ Completed outcomes · Fast 401/401 · Full 269/401
 | 2018-02-25 · M 7.5 - 32 km SW of Tari, Papua New Guinea | [6 arrays](2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/fast/README.md) | Pending |
 | 2018-08-19 · M 8.2 - 2018 Fiji Earthquake | [6 arrays](2018/2018_08_19_M8.2_Fiji_us1000gcii/fast/README.md) | Pending |
 | 2018-08-21 · M 7.3 - 40 km ENE of Carúpano, Venezuela | [5 arrays](2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/fast/README.md) | Pending |
-| 2018-08-24 · M 7.1 - 136 km W of Iñapari, Peru | [5 arrays](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/fast/README.md) | Pending |
+| 2018-08-24 · M 7.1 - 136 km W of Iñapari, Peru | [5 arrays](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/fast/README.md) | [5 arrays](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/full/README.md) |
 | 2018-08-29 · M 7.1 - 238 km ESE of Tadine, New Caledonia | [5 arrays](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/fast/README.md) | Pending |
 | 2018-09-06 · M 7.9 - 45 km S of Levuka, Fiji | [5 arrays](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/fast/README.md) | Pending |
 | 2018-09-28 · M 7.5 - 72 km N of Palu, Indonesia | [6 arrays](2018/2018_09_28_M7.5_Palu_us1000h3p4/fast/README.md) | Pending |
