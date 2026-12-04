@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 353/401
+Completed outcomes · Fast 401/401 · Full 354/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -358,7 +358,7 @@ Completed outcomes · Fast 401/401 · Full 353/401
 | 2023-03-16 · M 7.0 - Kermadec Islands region | [2 arrays](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/fast/README.md) | [2 arrays](2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) |
 | 2023-04-02 · M 7.0 - 40 km ESE of Ambunti, Papua New Guinea | [1 arrays](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/fast/README.md) | [1 arrays](2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md) |
 | 2023-04-14 · M 7.0 - Java, Indonesia | [2 arrays](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/fast/README.md) | [2 arrays](2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) |
-| 2023-04-24 · M 7.1 - Kermadec Islands, New Zealand | [2 arrays](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/fast/README.md) | Pending |
+| 2023-04-24 · M 7.1 - Kermadec Islands, New Zealand | [2 arrays](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/fast/README.md) | [2 arrays](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) |
 | 2023-04-24 · M 7.1 - 171 km SSE of Teluk Dalam, Indonesia | [1 arrays](2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/fast/README.md) | Pending |
 | 2023-05-10 · M 7.6 - 82 km WNW of Hihifo, Tonga | [1 arrays](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/fast/README.md) | [1 arrays](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.md) |
 | 2023-05-19 · M 7.7 - southeast of the Loyalty Islands | [5 arrays](2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/fast/README.md) | Pending |
