@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 74/401
+Completed outcomes · Fast 401/401 · Full 83/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -21,7 +21,7 @@ Completed outcomes · Fast 401/401 · Full 74/401
 | 2000-10-29 · M 7.0 - 191 km ESE of Kokopo, Papua New Guinea | [3 arrays](2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/fast/README.md) | [3 arrays](2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/full/README.md) |
 | 2000-11-16 · M 8.0 - 2000 New Ireland Earthquake | [2 arrays](2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/fast/README.md) | [2 arrays](2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/full/README.md) |
 | 2000-11-16 · M 7.8 - 135 km SE of Kokopo, Papua New Guinea | [2 arrays](2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/fast/README.md) | [2 arrays](2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/full/README.md) |
-| 2000-11-17 · M 7.8 - 138 km SSW of Kokopo, Papua New Guinea | [3 arrays](2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/fast/README.md) | Pending |
+| 2000-11-17 · M 7.8 - 138 km SSW of Kokopo, Papua New Guinea | [3 arrays](2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/fast/README.md) | [3 arrays](2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/full/README.md) |
 | 2000-12-06 · M 7.0 - 37 km E of Balkanabat, Turkmenistan | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/fast/README.md) | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/full/README.md) |
 | 2001-01-01 · M 7.5 - 21 km SE of Lukatan, Philippines | [4 arrays](2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/fast/README.md) | Pending |
 | 2001-01-09 · M 7.1 - 16 km NE of Port-Olry, Vanuatu | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/fast/README.md) | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/full/README.md) |
@@ -50,7 +50,7 @@ Completed outcomes · Fast 401/401 · Full 74/401
 | 2002-10-10 · M 7.6 - 102 km SSE of Manokwari, Indonesia | [4 arrays](2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/fast/README.md) | Pending |
 | 2002-11-02 · M 7.4 - 50 km NW of Sinabang, Indonesia | [4 arrays](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/fast/README.md) | [4 arrays](2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/full/README.md) |
 | 2002-11-03 · M 7.9 - 2002 Denali Fault, Alaska Earthquake | [6 arrays](2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/fast/README.md) | Pending |
-| 2002-11-17 · M 7.3 - 262 km E of Dolinsk, Russia | [5 arrays](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/fast/README.md) | Pending |
+| 2002-11-17 · M 7.3 - 262 km E of Dolinsk, Russia | [5 arrays](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/fast/README.md) | [5 arrays](2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/full/README.md) |
 | 2003-01-20 · M 7.3 - 126 km W of Kirakira, Solomon Islands | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/fast/README.md) | [4 arrays](2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/full/README.md) |
 | 2003-01-22 · M 7.6 - 16 km SSW of Cuyutlán, Mexico | [3 arrays](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/fast/README.md) | [3 arrays](2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.md) |
 | 2003-03-17 · M 7.1 - Rat Islands, Aleutian Islands, Alaska | [5 arrays](2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/fast/README.md) | [5 arrays](2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/full/README.md) |
@@ -104,7 +104,7 @@ Completed outcomes · Fast 401/401 · Full 74/401
 | 2006-08-20 · M 7.0 - Scotia Sea | [2 arrays](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/fast/README.md) | [2 arrays](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md) |
 | 2006-11-15 · M 8.3 - 2006 Kuril Islands Earthquake | [7 arrays](2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/fast/README.md) | Pending |
 | 2006-12-26 · M 7.1 - 30 km SW of Hengchun, Taiwan | [6 arrays](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/fast/README.md) | [6 arrays](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md) |
-| 2007-01-13 · M 8.1 - 2007 Kuril Islands Earthquake | [8 arrays](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/fast/README.md) | Pending |
+| 2007-01-13 · M 8.1 - 2007 Kuril Islands Earthquake | [8 arrays](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/fast/README.md) | [8 arrays](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) |
 | 2007-01-21 · M 7.5 - 126 km WNW of Ternate, Indonesia | [5 arrays](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/fast/README.md) | [5 arrays](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.md) |
 | 2007-03-25 · M 7.1 - 119 km S of Isangel, Vanuatu | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/fast/README.md) | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/full/README.md) |
 | 2007-04-01 · M 8.1 - 2007 Solomon Islands Earthquake | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/fast/README.md) | [5 arrays](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) |
@@ -133,9 +133,9 @@ Completed outcomes · Fast 401/401 · Full 74/401
 | 2008-07-19 · M 7.0 - 107 km E of Namie, Japan | [6 arrays](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/fast/README.md) | Pending |
 | 2008-09-29 · M 7.0 - Kermadec Islands, New Zealand | [7 arrays](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/fast/README.md) | Pending |
 | 2008-11-16 · M 7.4 - 135 km NW of Gorontalo, Indonesia | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/fast/README.md) | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md) |
-| 2008-11-24 · M 7.3 - 284 km WSW of Mil’kovo, Russia | [7 arrays](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/fast/README.md) | Pending |
+| 2008-11-24 · M 7.3 - 284 km WSW of Mil’kovo, Russia | [7 arrays](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/fast/README.md) | [7 arrays](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md) |
 | 2009-01-03 · M 7.7 - 140 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/fast/README.md) | Pending |
-| 2009-01-03 · M 7.4 - 86 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/fast/README.md) | Pending |
+| 2009-01-03 · M 7.4 - 86 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/fast/README.md) | [7 arrays](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/full/README.md) |
 | 2009-01-15 · M 7.4 - east of the Kuril Islands | [6 arrays](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/fast/README.md) | Pending |
 | 2009-02-11 · M 7.2 - 196 km SSE of Sarangani, Philippines | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/fast/README.md) | [7 arrays](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/full/README.md) |
 | 2009-02-18 · M 7.0 - Kermadec Islands region | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/fast/README.md) | [7 arrays](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md) |
@@ -168,10 +168,10 @@ Completed outcomes · Fast 401/401 · Full 74/401
 | 2010-07-23 · M 7.6 - 61 km W of Bantogon, Philippines | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/fast/README.md) | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md) |
 | 2010-07-23 · M 7.5 - 72 km S of Panubigan, Philippines | [4 arrays](2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/fast/README.md) | Pending |
 | 2010-08-04 · M 7.0 - 72 km ESE of Kimbe, Papua New Guinea | [5 arrays](2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/fast/README.md) | Pending |
-| 2010-08-10 · M 7.3 - 33 km NW of Port-Vila, Vanuatu | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/fast/README.md) | Pending |
+| 2010-08-10 · M 7.3 - 33 km NW of Port-Vila, Vanuatu | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/fast/README.md) | [1 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/full/README.md) |
 | 2010-08-12 · M 7.1 - Ecuador | [3 arrays](2010/2010_08_12_M7.1_Ecuador_usp000hj05/fast/README.md) | Pending |
 | 2010-09-03 · M 7.0 - 19 km NE of Methven, New Zealand | [1 arrays](2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/fast/README.md) | Pending |
-| 2010-09-29 · M 7.0 - Near the south coast of Papua, Indonesia | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/fast/README.md) | Pending |
+| 2010-09-29 · M 7.0 - Near the south coast of Papua, Indonesia | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/fast/README.md) | [7 arrays](2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/full/README.md) |
 | 2010-10-25 · M 7.8 - 215 km SW of Sungai Penuh, Indonesia | [4 arrays](2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/fast/README.md) | Pending |
 | 2010-12-21 · M 7.4 - Bonin Islands, Japan region | [6 arrays](2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/fast/README.md) | Pending |
 | 2010-12-25 · M 7.3 - 141 km W of Isangel, Vanuatu | [1 arrays](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/fast/README.md) | Pending |
@@ -328,7 +328,7 @@ Completed outcomes · Fast 401/401 · Full 74/401
 | 2021-03-04 · M 8.1 - 2021 Kermadec Islands, New Zealand Earthquake | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/fast/README.md) | Pending |
 | 2021-03-20 · M 7.0 - 30 km E of Ishinomaki, Japan | [4 arrays](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/fast/README.md) | Pending |
 | 2021-05-21 · M 7.3 - Southern Qinghai, China | [3 arrays](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/fast/README.md) | Pending |
-| 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | Pending |
+| 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) |
 | 2021-08-11 · M 7.1 - 60 km ENE of Pondaguitan, Philippines | [4 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/fast/README.md) | Pending |
 | 2021-08-12 · M 7.5 - South Sandwich Islands region | [3 arrays](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/fast/README.md) | Pending |
 | 2021-08-12 · M 8.1 - 2021 South Sandwich Islands Earthquake | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/fast/README.md) | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) |
@@ -396,7 +396,7 @@ Completed outcomes · Fast 401/401 · Full 74/401
 | 2025-12-06 · M 7.0 - 2025 Hubbard Glacier Earthquake | [4 arrays](2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/fast/README.md) | Pending |
 | 2025-12-08 · M 7.6 - 2025 Aomori Prefecture, Japan Earthquake | [3 arrays](2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/fast/README.md) | Pending |
 | 2026-02-22 · M 7.1 - 57 km NNW of Kota Belud, Malaysia | [4 arrays](2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/fast/README.md) | Pending |
-| 2026-03-24 · M 7.5 - 158 km W of Neiafu, Tonga | [3 arrays](2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/fast/README.md) | Pending |
+| 2026-03-24 · M 7.5 - 158 km W of Neiafu, Tonga | [3 arrays](2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/fast/README.md) | [3 arrays](2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.md) |
 | 2026-03-30 · M 7.3 - 51 km ENE of Luganville, Vanuatu | [2 arrays](2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/fast/README.md) | Pending |
 | 2026-04-01 · M 7.4 - 129 km ESE of Bitung, Indonesia | [5 arrays](2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/fast/README.md) | Pending |
 | 2026-04-20 · M 7.4 - 102 km ENE of Miyako, Japan | [3 arrays](2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/fast/README.md) | Pending |
