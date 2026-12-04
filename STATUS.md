@@ -3,15 +3,15 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-04 00:50:00 UTC
-AI dollars, estimated  $405.03 cumulative | cap $1000
-AI time, estimated     max/standard 12.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              140.6058 core-h | now 3.0 busy | peak 48.9 | cap 50
-CPU allocation         3 reserved (3 nice + 0 non-nice) | 39.3 available incl. reserved
+RUPTURE IMAGING   2026-12-04 01:00:00 UTC
+AI dollars, estimated  $408.10 cumulative | cap $1000
+AI time, estimated     max/standard 12.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              140.9858 core-h | now 2.0 busy | peak 48.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 39.8 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           244.44 GB | cap 500 GB
-AI estimate through    2026-12-04 00:49:54 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           245.13 GB | cap 500 GB
+AI estimate through    2026-12-04 00:59:38 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -24,7 +24,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 389/401 event outcomes | full 0/401 | aftershock
+Paired BP and MUSIC     Fast 391/401 event outcomes | full 0/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
@@ -48,6 +48,11 @@ Next milestone         Check paired_results/README.md and
                        .status/paired-catalog/progress.json. If needed resume the paired
                        catalog and print-review services. Full automatically attempts
                        eligible aftershock calibration following all 401 fast outcomes.
+    For
+                       compressive sensing, compare both inversions on the same archived
+                       Tohoku samples.
+    validation/compressive-sensing/author-reference.md
+                       identifies the code, the matched roster and the Illapel controls.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
