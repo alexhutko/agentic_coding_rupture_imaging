@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 120/401
+Completed outcomes · Fast 401/401 · Full 125/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -77,19 +77,19 @@ Completed outcomes · Fast 401/401 · Full 120/401
 | 2004-11-11 · M 7.5 - 63 km NW of Maubara, Timor Leste | [3 arrays](2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/fast/README.md) | [3 arrays](2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/full/README.md) |
 | 2004-11-15 · M 7.2 - 32 km SSW of Pizarro, Colombia | [5 arrays](2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/fast/README.md) | [5 arrays](2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/full/README.md) |
 | 2004-11-22 · M 7.1 - 255 km W of Riverton, New Zealand | [4 arrays](2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/fast/README.md) | [4 arrays](2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/full/README.md) |
-| 2004-11-26 · M 7.1 - 29 km SSW of Nabire, Indonesia | [4 arrays](2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/fast/README.md) | Pending |
+| 2004-11-26 · M 7.1 - 29 km SSW of Nabire, Indonesia | [4 arrays](2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/fast/README.md) | [4 arrays](2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md) |
 | 2004-11-28 · M 7.0 - 51 km SW of Nemuro, Japan | [7 arrays](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/fast/README.md) | [7 arrays](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md) |
 | 2004-12-23 · M 8.1 - 2004 Tasman Sea Earthquake | [3 arrays](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/fast/README.md) | [3 arrays](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md) |
 | 2004-12-26 · M 9.1 - 2004 Sumatra - Andaman Islands Earthquake | [4 arrays](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/fast/README.md) | Pending |
 | 2004-12-26 · M 7.2 - 284 km WNW of Sabang, Indonesia | [4 arrays](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/fast/README.md) | [4 arrays](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/full/README.md) |
-| 2005-02-05 · M 7.1 - 138 km SW of Palimbang, Philippines | [4 arrays](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/fast/README.md) | Pending |
-| 2005-03-02 · M 7.1 - Banda Sea | [4 arrays](2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/fast/README.md) | Pending |
+| 2005-02-05 · M 7.1 - 138 km SW of Palimbang, Philippines | [4 arrays](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/fast/README.md) | [4 arrays](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md) |
+| 2005-03-02 · M 7.1 - Banda Sea | [4 arrays](2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/fast/README.md) | [4 arrays](2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/full/README.md) |
 | 2005-03-28 · M 8.6 - 78 km WSW of Singkil, Indonesia | [5 arrays](2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/fast/README.md) | Pending |
-| 2005-06-13 · M 7.8 - 102 km ENE of Iquique, Chile | [4 arrays](2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/fast/README.md) | Pending |
+| 2005-06-13 · M 7.8 - 102 km ENE of Iquique, Chile | [4 arrays](2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/fast/README.md) | [4 arrays](2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/full/README.md) |
 | 2005-06-15 · M 7.2 - 153 km W of Big Lagoon, California | [6 arrays](2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/fast/README.md) | [6 arrays](2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/full/README.md) |
 | 2005-07-24 · M 7.2 - Nicobar Islands, India region | [5 arrays](2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/fast/README.md) | [5 arrays](2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/full/README.md) |
 | 2005-08-16 · M 7.2 - 66 km ESE of Ishinomaki, Japan | [6 arrays](2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/fast/README.md) | [6 arrays](2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/full/README.md) |
-| 2005-09-09 · M 7.6 - 135 km E of Kokopo, Papua New Guinea | [4 arrays](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/fast/README.md) | Pending |
+| 2005-09-09 · M 7.6 - 135 km E of Kokopo, Papua New Guinea | [4 arrays](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/fast/README.md) | [4 arrays](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/full/README.md) |
 | 2005-09-26 · M 7.5 - 39 km NW of Yurimaguas, Peru | [5 arrays](2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/fast/README.md) | [5 arrays](2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.md) |
 | 2005-10-08 · M 7.6 - 21 km NNE of Muzaffar?b?d, Pakistan | [5 arrays](2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/fast/README.md) | Pending |
 | 2005-11-14 · M 7.0 - 293 km ESE of Kamaishi, Japan | [7 arrays](2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/fast/README.md) | Pending |
