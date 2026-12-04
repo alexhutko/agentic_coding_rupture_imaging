@@ -4,17 +4,17 @@ Origin 2023-01-18T06:06:11.454000Z at 2.731°, 127.022°, depth 29.7 km. [USGS e
 
 ![Stations retained by each array](Tobelo_Indonesia_station_arrays.png)
 
-Station coverage for the M7.0 Tobelo Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tobelo_Indonesia_station_arrays.pdf)
+Station coverage for the M7.0 Tobelo Indonesia earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tobelo_Indonesia_station_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Africa (azimuth 260°)
+## Africa (azimuth 260°) (N=24)
 
 N stations = 24. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Tobelo_Indonesia_fig1_data_AF_az260.pdf)**
 
-Figure 1. Vertical P seismograms for Tobelo Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 260°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Tobelo Indonesia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 24 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 260°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Tobelo_Indonesia_fig2_summary_AF_az260.pdf)**
 
@@ -27,10 +27,6 @@ Tobelo Indonesia. Figure 3. Rupture speed estimate for the event of 2023-01-18T0
 **[Source snapshots and array response](Tobelo_Indonesia_fig4_arf_AF_az260.pdf)**
 
 Tobelo Indonesia. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Africa (azimuth 260°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Tobelo_Indonesia_fig6_linear_vs_root_AF_az260.pdf)**
-
-Tobelo Indonesia. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Africa (azimuth 260°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Tobelo_Indonesia_anim_AF_az260.mp4)**
 
