@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 18:20:00 UTC
+RUPTURE IMAGING   2026-12-04 18:30:00 UTC
 AI dollars, estimated  $505.77 cumulative | cap $1000
 AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              248.1139 core-h | now 1.5 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              248.6109 core-h | now 3.0 busy | peak 50.9 | cap 50
+CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.71 GB | cap 500 GB
+Project disk           311.31 GB | cap 500 GB
 AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -65,15 +65,15 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 18:20:00 UTC
+RUPTURE IMAGING   2026-12-04 18:30:00 UTC
 AI dollars, estimated  $505.77 cumulative | cap $1000
 AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              248.1139 core-h | now 1.5 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              248.6109 core-h | now 3.0 busy | peak 50.9 | cap 50
+CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.71 GB | cap 500 GB
+Project disk           311.31 GB | cap 500 GB
 AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -137,15 +137,15 @@ five minutes to download.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 18:20:00 UTC
+RUPTURE IMAGING   2026-12-04 18:30:00 UTC
 AI dollars, estimated  $505.77 cumulative | cap $1000
 AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              248.1139 core-h | now 1.5 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              248.6109 core-h | now 3.0 busy | peak 50.9 | cap 50
+CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.71 GB | cap 500 GB
+Project disk           311.31 GB | cap 500 GB
 AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -224,15 +224,15 @@ migration.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 18:20:00 UTC
+RUPTURE IMAGING   2026-12-04 18:30:00 UTC
 AI dollars, estimated  $505.77 cumulative | cap $1000
 AI time, estimated     max/standard 15.43 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              248.1139 core-h | now 1.5 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              248.6109 core-h | now 3.0 busy | peak 50.9 | cap 50
+CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           310.71 GB | cap 500 GB
+Project disk           311.31 GB | cap 500 GB
 AI estimate through    2026-12-04 15:52:03 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
