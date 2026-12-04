@@ -15,3 +15,5 @@ Rupture migration by array · [BP](2026_03_24_M7.5_Neiafu_Tonga_us7000s789_BP_fi
 | Alaska (azimuth 0°) | 15 | 0.25–1 | Ordinary iasp91. 2 eligible nearby earthquakes | [P records](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_stations_and_P.pdf) · [roster](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_stations.tsv) | [BP](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_BP_fig2_summary.pdf) · [MUSIC](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_MUSIC_fig2_summary.pdf) | [BP](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_BP_fig4_resolution.pdf) · [MUSIC](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_MUSIC_fig4_resolution.pdf) | [BP](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_BP.mp4) · [MUSIC](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_MUSIC.mp4) · [paired](AK_az000/2026_03_24_M7.5_Neiafu_Tonga_us7000s789_AK_az000_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.pdf)
