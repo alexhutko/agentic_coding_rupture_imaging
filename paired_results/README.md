@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 274/401
+Completed outcomes · Fast 401/401 · Full 275/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -285,7 +285,7 @@ Completed outcomes · Fast 401/401 · Full 274/401
 | 2017-11-12 · M 7.3 - 29 km S of ?alabja, Iraq | [5 arrays](2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/fast/README.md) | Pending |
 | 2017-11-19 · M 7.0 - 85 km ENE of Tadine, New Caledonia | [4 arrays](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/fast/README.md) | Pending |
 | 2018-01-10 · M 7.5 - 203 km NNE of Barra Patuca, Honduras | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/fast/README.md) | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) |
-| 2018-01-14 · M 7.1 - 37 km W of Atiquipa, Peru | [6 arrays](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/fast/README.md) | Pending |
+| 2018-01-14 · M 7.1 - 37 km W of Atiquipa, Peru | [6 arrays](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/fast/README.md) | [6 arrays](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/full/README.md) |
 | 2018-01-23 · M 7.9 - 261 km SE of Chiniak, Alaska | [6 arrays](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/fast/README.md) | Pending |
 | 2018-02-16 · M 7.2 - 4 km S of Pinotepa de Don Luis, Mexico | [5 arrays](2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/fast/README.md) | Pending |
 | 2018-02-25 · M 7.5 - 32 km SW of Tari, Papua New Guinea | [6 arrays](2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/fast/README.md) | Pending |
