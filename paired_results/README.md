@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 394/401 · Full 0/401
+Completed outcomes · Fast 396/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -323,6 +323,7 @@ Completed outcomes · Fast 394/401 · Full 0/401
 | 2021-01-21 · M 7.0 - 211 km SE of Pondaguitan, Philippines | [4 arrays](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/fast/README.md) | Pending |
 | 2021-02-10 · M 7.7 - southeast of the Loyalty Islands | [1 arrays](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/fast/README.md) | Pending |
 | 2021-02-13 · M 7.1 - 73 km ENE of Namie, Japan | [3 arrays](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/fast/README.md) | Pending |
+| 2021-03-04 · M 7.3 - 182 km NE of Gisborne, New Zealand | [8 arrays](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/fast/README.md) | Pending |
 | 2021-03-04 · M 7.4 - Kermadec Islands, New Zealand | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/fast/README.md) | Pending |
 | 2021-03-04 · M 8.1 - 2021 Kermadec Islands, New Zealand Earthquake | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/fast/README.md) | Pending |
 | 2021-03-20 · M 7.0 - 30 km E of Ishinomaki, Japan | [4 arrays](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/fast/README.md) | Pending |
@@ -330,6 +331,7 @@ Completed outcomes · Fast 394/401 · Full 0/401
 | 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | Pending |
 | 2021-08-11 · M 7.1 - 60 km ENE of Pondaguitan, Philippines | [4 arrays](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/fast/README.md) | Pending |
 | 2021-08-12 · M 7.5 - South Sandwich Islands region | [3 arrays](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/fast/README.md) | Pending |
+| 2021-08-12 · M 8.1 - 2021 South Sandwich Islands Earthquake | [0 arrays](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/fast/README.md) | Pending |
 | 2021-08-14 · M 7.2 - Nippes, Haiti | [4 arrays](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/fast/README.md) | Pending |
 | 2021-08-22 · M 7.1 - South Sandwich Islands region | [4 arrays](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/fast/README.md) | Pending |
 | 2021-09-08 · M 7.0 - Acapulco, Mexico | [3 arrays](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/fast/README.md) | Pending |
