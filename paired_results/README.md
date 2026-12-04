@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 170/401
+Completed outcomes · Fast 401/401 · Full 172/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -161,8 +161,8 @@ Completed outcomes · Fast 401/401 · Full 170/401
 | 2010-04-06 · M 7.8 - 75 km E of Sinabang, Indonesia | [5 arrays](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/fast/README.md) | [5 arrays](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.md) |
 | 2010-05-09 · M 7.2 - 45 km SSW of Meulaboh, Indonesia | [4 arrays](2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/fast/README.md) | [4 arrays](2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md) |
 | 2010-05-27 · M 7.2 - 100 km WNW of Sola, Vanuatu | [5 arrays](2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/fast/README.md) | [5 arrays](2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) |
-| 2010-06-12 · M 7.5 - Nicobar Islands, India region | [5 arrays](2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/fast/README.md) | Pending |
-| 2010-06-16 · M 7.0 - 121 km SSE of Biak, Indonesia | [4 arrays](2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/fast/README.md) | Pending |
+| 2010-06-12 · M 7.5 - Nicobar Islands, India region | [5 arrays](2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/fast/README.md) | [5 arrays](2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/full/README.md) |
+| 2010-06-16 · M 7.0 - 121 km SSE of Biak, Indonesia | [4 arrays](2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/fast/README.md) | [4 arrays](2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) |
 | 2010-07-18 · M 7.3 - New Britain region, Papua New Guinea | [5 arrays](2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/fast/README.md) | Pending |
 | 2010-07-23 · M 7.3 - 68 km W of Gadung, Philippines | [5 arrays](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/fast/README.md) | Pending |
 | 2010-07-23 · M 7.6 - 61 km W of Bantogon, Philippines | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/fast/README.md) | [1 arrays](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md) |
