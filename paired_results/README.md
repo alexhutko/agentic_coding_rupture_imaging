@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 44/401
+Completed outcomes · Fast 401/401 · Full 48/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -19,7 +19,7 @@ Completed outcomes · Fast 401/401 · Full 44/401
 | 2000-08-06 · M 7.4 - Bonin Islands, Japan region | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/fast/README.md) | [5 arrays](2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md) |
 | 2000-10-04 · M 7.0 - 29 km WNW of Luganville, Vanuatu | [3 arrays](2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/fast/README.md) | Pending |
 | 2000-10-29 · M 7.0 - 191 km ESE of Kokopo, Papua New Guinea | [3 arrays](2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/fast/README.md) | [3 arrays](2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/full/README.md) |
-| 2000-11-16 · M 8.0 - 2000 New Ireland Earthquake | [2 arrays](2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/fast/README.md) | Pending |
+| 2000-11-16 · M 8.0 - 2000 New Ireland Earthquake | [2 arrays](2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/fast/README.md) | [2 arrays](2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/full/README.md) |
 | 2000-11-16 · M 7.8 - 135 km SE of Kokopo, Papua New Guinea | [2 arrays](2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/fast/README.md) | [2 arrays](2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/full/README.md) |
 | 2000-11-17 · M 7.8 - 138 km SSW of Kokopo, Papua New Guinea | [3 arrays](2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/fast/README.md) | Pending |
 | 2000-12-06 · M 7.0 - 37 km E of Balkanabat, Turkmenistan | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/fast/README.md) | [5 arrays](2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/full/README.md) |
@@ -111,8 +111,8 @@ Completed outcomes · Fast 401/401 · Full 44/401
 | 2007-08-01 · M 7.2 - 56 km E of Luganville, Vanuatu | [4 arrays](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/fast/README.md) | Pending |
 | 2007-08-08 · M 7.5 - 35 km NNE of Rengasdengklok, Indonesia | [4 arrays](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/fast/README.md) | Pending |
 | 2007-08-15 · M 8.0 - 41 km SW of San Vicente de Cañete, Peru | [4 arrays](2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/fast/README.md) | Pending |
-| 2007-09-02 · M 7.2 - 97 km S of Lata, Solomon Islands | [4 arrays](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/fast/README.md) | Pending |
-| 2007-09-12 · M 8.4 - 122 km SW of Bengkulu, Indonesia | [5 arrays](2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/fast/README.md) | Pending |
+| 2007-09-02 · M 7.2 - 97 km S of Lata, Solomon Islands | [4 arrays](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/fast/README.md) | [4 arrays](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/full/README.md) |
+| 2007-09-12 · M 8.4 - 122 km SW of Bengkulu, Indonesia | [5 arrays](2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/fast/README.md) | [5 arrays](2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.md) |
 | 2007-09-12 · M 7.9 - 87 km SW of Sungai Penuh, Indonesia | [5 arrays](2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/fast/README.md) | Pending |
 | 2007-09-13 · M 7.0 - 153 km SSW of Padang, Indonesia | [5 arrays](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/fast/README.md) | [5 arrays](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) |
 | 2007-09-28 · M 7.5 - Volcano Islands, Japan region | [6 arrays](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/fast/README.md) | [6 arrays](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/full/README.md) |
@@ -132,7 +132,7 @@ Completed outcomes · Fast 401/401 · Full 44/401
 | 2008-07-05 · M 7.7 - Sea of Okhotsk | [6 arrays](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/fast/README.md) | Pending |
 | 2008-07-19 · M 7.0 - 107 km E of Namie, Japan | [6 arrays](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/fast/README.md) | Pending |
 | 2008-09-29 · M 7.0 - Kermadec Islands, New Zealand | [7 arrays](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/fast/README.md) | Pending |
-| 2008-11-16 · M 7.4 - 135 km NW of Gorontalo, Indonesia | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/fast/README.md) | Pending |
+| 2008-11-16 · M 7.4 - 135 km NW of Gorontalo, Indonesia | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/fast/README.md) | [6 arrays](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md) |
 | 2008-11-24 · M 7.3 - 284 km WSW of Mil’kovo, Russia | [7 arrays](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/fast/README.md) | Pending |
 | 2009-01-03 · M 7.7 - 140 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/fast/README.md) | Pending |
 | 2009-01-03 · M 7.4 - 86 km WNW of Manokwari, Indonesia | [7 arrays](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/fast/README.md) | Pending |
