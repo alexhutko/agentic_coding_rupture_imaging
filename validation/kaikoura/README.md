@@ -40,7 +40,7 @@ The full regional calculation with the adopted settings retained 51 of the origi
 
 ## Peak amplitudes by source time
 
-The files contain time from origin, peak latitude and longitude, observed maximum and median power, and maximum point-source power at every second. [Signed second-root stack](Kaikoura_ANT_az160_PeakAmps.txt) · [Linear stack](Kaikoura_ANT_az160_linear_PeakAmps.txt) · [Figure 4 snapshot times](Kaikoura_fig4_snapshot_times_ANT_az160.tsv)
+The files contain time from origin, peak latitude and longitude, observed maximum and median power, and maximum point-source power at every second. [Signed second-root stack](Kaikoura_ANT_az160_PeakAmps.txt) · [Figure 4 snapshot times](Kaikoura_fig4_snapshot_times_ANT_az160.tsv)
 
 ## Early and late radiation across the full station search
 
@@ -48,4 +48,4 @@ The files contain time from origin, peak latitude and longitude, observed maximu
 
 Relative peak power is scaled separately for each array. The 64-station Antarctic group gives its largest peak at 67 s. The 21-station Antarctic group gives its largest peak at 18 s. Each records both pulses. [Vector figure](Kaikoura_early_late_pulses.pdf) · [Array measurements](Kaikoura_array_pulses.tsv) · [All seven arrays](../../reference_results/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)
 
-The original control and station corrections were supplied in the investigator’s Backprojection example. The shifts and acceptance decisions reported here are project remeasurements. [USGS Kaikōura](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i) · [VanDecar and Crosson (1990), multichannel relative arrival times](https://pubs.geoscienceworld.org/bssa/article-lookup/80/1/150) · [Network datasets for the published station tables](../network_citations.tsv)
+The original control and station corrections were supplied in the investigator’s Backprojection example. The shifts and acceptance decisions reported here are project remeasurements. [USGS Kaikōura](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i) · [VanDecar and Crosson (1990), multichannel relative arrival times](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39) · [Network datasets for the published station tables](../network_citations.tsv)

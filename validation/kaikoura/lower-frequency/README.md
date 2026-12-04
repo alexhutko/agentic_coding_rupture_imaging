@@ -8,7 +8,7 @@ The fixed input comprises 57 stations in Antarctica and southern South America. 
 
 ![Kaikōura revised beam-power map](Kaikoura_fig2_summary_ANT_az160.png)
 
-**Figure 2.** Kaikōura, New Zealand. The synthetic half-power lobe measures about 95 × 39 km, with its long axis at azimuth 135°. This limits how finely the time-integrated 0.25–1 Hz source can be located along the northwest–southeast direction. Circle fill indicates time. Only isolated half-power lobes receive a circle. Compare the migration with smearing of the point source in the right panel of the movie and in the array-response figure. [Vector figure](Kaikoura_fig2_summary_ANT_az160.pdf) · [Point-source response](Kaikoura_fig4_arf_ANT_az160.pdf) · [Linear and second-root beams](Kaikoura_fig6_linear_vs_root_ANT_az160.pdf)
+**Figure 2.** Kaikōura, New Zealand. The synthetic half-power lobe measures about 95 × 39 km, with its long axis at azimuth 135°. This limits how finely the time-integrated 0.25–1 Hz source can be located along the northwest–southeast direction. Circle fill indicates time. Only isolated half-power lobes receive a circle. Compare the migration with smearing of the point source in the right panel of the movie and in the array-response figure. [Vector figure](Kaikoura_fig2_summary_ANT_az160.pdf) · [Point-source response](Kaikoura_fig4_arf_ANT_az160.pdf)
 
 **Movie.** Kaikōura, New Zealand. Observed and point-source power are sampled every second and displayed at six frames per second. The time-integrated maps appear at the beginning and end. [View movie](Kaikoura_anim_ANT_az160.mp4) · [Frame checks](movie-check.tsv)
 
@@ -16,6 +16,6 @@ The fixed input comprises 57 stations in Antarctica and southern South America. 
 
 ## Peak amplitudes by source time
 
-The files contain time from origin, peak latitude and longitude, observed maximum and median power, and maximum point-source power at every second. [Signed second-root stack](Kaikoura_ANT_az160_PeakAmps.txt) · [Linear stack](Kaikoura_ANT_az160_linear_PeakAmps.txt) · [Figure 4 snapshot times](Kaikoura_fig4_snapshot_times_ANT_az160.tsv)
+The files contain time from origin, peak latitude and longitude, observed maximum and median power, and maximum point-source power at every second. [Signed second-root stack](Kaikoura_ANT_az160_PeakAmps.txt) · [Figure 4 snapshot times](Kaikoura_fig4_snapshot_times_ANT_az160.tsv)
 
 The fixed Antarctic station control uses the investigator-supplied Kaikōura example. The revised station shifts and peak series were calculated here. [USGS origin](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i) · [First-arrival comparison](../README.md) · [Event interpretation and independent rupture study](../../../reference_results/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/Interpretation.md)
