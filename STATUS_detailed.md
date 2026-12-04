@@ -5,21 +5,20 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-04 07:30:00 UTC
-AI dollars, estimated  $455.62 cumulative | cap $1000
-AI time, estimated     max/standard 13.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              194.1251 core-h | now 3.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 07:40:00 UTC
+AI dollars, estimated  $459.55 cumulative | cap $1000
+AI time, estimated     max/standard 13.95 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              195.0027 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           283.13 GB | cap 500 GB
-AI estimate through    2026-12-04 07:29:17 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Project disk           284.68 GB | cap 500 GB
+AI estimate through    2026-12-04 07:39:10 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Six-event validation, one-second movie replacement and active
-    catalog
-                       processing.
+Phase                  Developing and validating multiple centroid moment tensors. Full
+                       paired catalog processing continues.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -27,10 +26,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 290/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 298/401 | aftershock
     calibration
                        only in full
-One-second revisions   656 earlier event/preset runs checked | 607 pushed
+One-second revisions   656 earlier event/preset runs checked | 656 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
@@ -38,43 +37,42 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Rebuilding older paired movies from the seismograms. Multi-CMT
-                       depends on completion of this revision and the $525 check. No
-                       investigator decision is pending.
+Current constraint     No investigator decision is pending. Testing tensor Green
+    functions
+                       and independent long-period waveform fits.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Validating the six-event BP, MUSIC and compressive-sensing comparison and replacing
-    older
-                       movies with one-second source maps.
-All six three-method comparisons are published. Tohoku’s early 0.3–1 Hz MUSIC peak has
-    lower
-                       SNR and greater phase coherence than the later BP maximum on the
-    same
-                       148 North American stations.
-Next milestone         Finish replacing older catalog movies, verify their GitHub files
-                       against the measured one-second source times, then check the
-                       requested $525 condition for multi-CMT.
+The six-event BP, MUSIC and CS revision is published. The multi-CMT literature
+    benchmarks
+                       are the 2004 Sumatra–Andaman and 2012 Wharton Basin earthquakes.
+All 9,789 movies in the checked public revision have one-second source times. The
+    multi-CMT
+                       entry estimate was $456.37 against the requested $525 threshold.
+Next milestone         Calibrate synthetic displacement and tensor signs, then fit
+    complete
+                       stations withheld from source selection on the literature cases
+    and
+                       all six comparison events.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-04 07:30:00 UTC
-AI dollars, estimated  $455.62 cumulative | cap $1000
-AI time, estimated     max/standard 13.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              194.1251 core-h | now 3.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 07:40:00 UTC
+AI dollars, estimated  $459.55 cumulative | cap $1000
+AI time, estimated     max/standard 13.95 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              195.0027 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           283.13 GB | cap 500 GB
-AI estimate through    2026-12-04 07:29:17 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Project disk           284.68 GB | cap 500 GB
+AI estimate through    2026-12-04 07:39:10 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Six-event validation, one-second movie replacement and active
-    catalog
-                       processing.
+Phase                  Developing and validating multiple centroid moment tensors. Full
+                       paired catalog processing continues.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -82,10 +80,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 290/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 298/401 | aftershock
     calibration
                        only in full
-One-second revisions   656 earlier event/preset runs checked | 607 pushed
+One-second revisions   656 earlier event/preset runs checked | 656 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
@@ -93,22 +91,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Rebuilding older paired movies from the seismograms. Multi-CMT
-                       depends on completion of this revision and the $525 check. No
-                       investigator decision is pending.
+Current constraint     No investigator decision is pending. Testing tensor Green
+    functions
+                       and independent long-period waveform fits.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Validating the six-event BP, MUSIC and compressive-sensing comparison and replacing
-    older
-                       movies with one-second source maps.
-All six three-method comparisons are published. Tohoku’s early 0.3–1 Hz MUSIC peak has
-    lower
-                       SNR and greater phase coherence than the later BP maximum on the
-    same
-                       148 North American stations.
-Next milestone         Finish replacing older catalog movies, verify their GitHub files
-                       against the measured one-second source times, then check the
-                       requested $525 condition for multi-CMT.
+The six-event BP, MUSIC and CS revision is published. The multi-CMT literature
+    benchmarks
+                       are the 2004 Sumatra–Andaman and 2012 Wharton Basin earthquakes.
+All 9,789 movies in the checked public revision have one-second source times. The
+    multi-CMT
+                       entry estimate was $456.37 against the requested $525 threshold.
+Next milestone         Calibrate synthetic displacement and tensor signs, then fit
+    complete
+                       stations withheld from source selection on the literature cases
+    and
+                       all six comparison events.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -123,27 +121,26 @@ Maule. Each has two independent arrays. Every calculation within an array uses t
 same accepted and MCCC-shifted stations at the stated frequency. All six have station-
 policy figures and movies.
 
-One-second source maps and time-integrated movie bookends are being checked against
-archived source times and actual encoded frame counts. Full and fast runs retain their
-different spatial grids.
+Public source times, movie lengths and station cutoffs were verified in 2,747 paired
+array runs. The checked revision also contains 1,548 native, validation and paper
+movies with one-second numerical time slices.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-04 07:30:00 UTC
-AI dollars, estimated  $455.62 cumulative | cap $1000
-AI time, estimated     max/standard 13.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              194.1251 core-h | now 3.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 07:40:00 UTC
+AI dollars, estimated  $459.55 cumulative | cap $1000
+AI time, estimated     max/standard 13.95 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              195.0027 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           283.13 GB | cap 500 GB
-AI estimate through    2026-12-04 07:29:17 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Project disk           284.68 GB | cap 500 GB
+AI estimate through    2026-12-04 07:39:10 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Six-event validation, one-second movie replacement and active
-    catalog
-                       processing.
+Phase                  Developing and validating multiple centroid moment tensors. Full
+                       paired catalog processing continues.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -151,10 +148,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 290/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 298/401 | aftershock
     calibration
                        only in full
-One-second revisions   656 earlier event/preset runs checked | 607 pushed
+One-second revisions   656 earlier event/preset runs checked | 656 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
@@ -162,22 +159,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Rebuilding older paired movies from the seismograms. Multi-CMT
-                       depends on completion of this revision and the $525 check. No
-                       investigator decision is pending.
+Current constraint     No investigator decision is pending. Testing tensor Green
+    functions
+                       and independent long-period waveform fits.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Validating the six-event BP, MUSIC and compressive-sensing comparison and replacing
-    older
-                       movies with one-second source maps.
-All six three-method comparisons are published. Tohoku’s early 0.3–1 Hz MUSIC peak has
-    lower
-                       SNR and greater phase coherence than the later BP maximum on the
-    same
-                       148 North American stations.
-Next milestone         Finish replacing older catalog movies, verify their GitHub files
-                       against the measured one-second source times, then check the
-                       requested $525 condition for multi-CMT.
+The six-event BP, MUSIC and CS revision is published. The multi-CMT literature
+    benchmarks
+                       are the 2004 Sumatra–Andaman and 2012 Wharton Basin earthquakes.
+All 9,789 movies in the checked public revision have one-second source times. The
+    multi-CMT
+                       entry estimate was $456.37 against the requested $525 threshold.
+Next milestone         Calibrate synthetic displacement and tensor signs, then fit
+    complete
+                       stations withheld from source selection on the literature cases
+    and
+                       all six comparison events.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -192,9 +189,9 @@ Maule. Each has two independent arrays. Every calculation within an array uses t
 same accepted and MCCC-shifted stations at the stated frequency. All six have station-
 policy figures and movies.
 
-One-second source maps and time-integrated movie bookends are being checked against
-archived source times and actual encoded frame counts. Full and fast runs retain their
-different spatial grids.
+Public source times, movie lengths and station cutoffs were verified in 2,747 paired
+array runs. The checked revision also contains 1,548 native, validation and paper
+movies with one-second numerical time slices.
 
 The three-method suite includes 24 runs across 12 event–array pairs. The 0.3–1 Hz
 Tohoku MUSIC maximum occurs at 5 s, the CS maximum at 71 s and the second-root BP
@@ -216,21 +213,20 @@ earlier earthquake returned 62 seismograms but supplied no accepted first-P pick
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-04 07:30:00 UTC
-AI dollars, estimated  $455.62 cumulative | cap $1000
-AI time, estimated     max/standard 13.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              194.1251 core-h | now 3.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 07:40:00 UTC
+AI dollars, estimated  $459.55 cumulative | cap $1000
+AI time, estimated     max/standard 13.95 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              195.0027 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           283.13 GB | cap 500 GB
-AI estimate through    2026-12-04 07:29:17 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and
+Project disk           284.68 GB | cap 500 GB
+AI estimate through    2026-12-04 07:39:10 UTC | unpriced or missing 0
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Six-event validation, one-second movie replacement and active
-    catalog
-                       processing.
+Phase                  Developing and validating multiple centroid moment tensors. Full
+                       paired catalog processing continues.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -238,10 +234,10 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 290/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 298/401 | aftershock
     calibration
                        only in full
-One-second revisions   656 earlier event/preset runs checked | 607 pushed
+One-second revisions   656 earlier event/preset runs checked | 656 pushed
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
@@ -249,22 +245,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Rebuilding older paired movies from the seismograms. Multi-CMT
-                       depends on completion of this revision and the $525 check. No
-                       investigator decision is pending.
+Current constraint     No investigator decision is pending. Testing tensor Green
+    functions
+                       and independent long-period waveform fits.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
-Validating the six-event BP, MUSIC and compressive-sensing comparison and replacing
-    older
-                       movies with one-second source maps.
-All six three-method comparisons are published. Tohoku’s early 0.3–1 Hz MUSIC peak has
-    lower
-                       SNR and greater phase coherence than the later BP maximum on the
-    same
-                       148 North American stations.
-Next milestone         Finish replacing older catalog movies, verify their GitHub files
-                       against the measured one-second source times, then check the
-                       requested $525 condition for multi-CMT.
+The six-event BP, MUSIC and CS revision is published. The multi-CMT literature
+    benchmarks
+                       are the 2004 Sumatra–Andaman and 2012 Wharton Basin earthquakes.
+All 9,789 movies in the checked public revision have one-second source times. The
+    multi-CMT
+                       entry estimate was $456.37 against the requested $525 threshold.
+Next milestone         Calibrate synthetic displacement and tensor signs, then fit
+    complete
+                       stations withheld from source selection on the literature cases
+    and
+                       all six comparison events.
 Forecast               For a compact M7.5 case, the measured four-CPU processing time is
                        about three minutes with prepared waveforms. Larger events have
                        separate estimates in validation/timing/README.md.
@@ -279,9 +275,9 @@ Maule. Each has two independent arrays. Every calculation within an array uses t
 same accepted and MCCC-shifted stations at the stated frequency. All six have station-
 policy figures and movies.
 
-One-second source maps and time-integrated movie bookends are being checked against
-archived source times and actual encoded frame counts. Full and fast runs retain their
-different spatial grids.
+Public source times, movie lengths and station cutoffs were verified in 2,747 paired
+array runs. The checked revision also contains 1,548 native, validation and paper
+movies with one-second numerical time slices.
 
 The three-method suite includes 24 runs across 12 event–array pairs. The 0.3–1 Hz
 Tohoku MUSIC maximum occurs at 5 s, the CS maximum at 71 s and the second-root BP
@@ -300,6 +296,10 @@ both. Four locations are needed for an independent test. At Wharton, Europe loca
 two earlier earthquakes. The uncorrected errors were 14 and 48 km. At Wenchuan the
 European array located three aftershocks with uncorrected errors of 3.7–10.0 km. The
 earlier earthquake returned 62 seismograms but supplied no accepted first-P picks.
+
+On 4 December at 07:33:59 UTC, cumulative estimated model cost was $456.37, with zero
+unpriced responses. Work on multiple centroid moment tensors started after the
+verified movie publication, within the investigator’s $525 entry condition.
 
 The active turn was verified at gpt-6.2-astra max. The raw station list, signed leave-
 one-out first-P correlations, timing and frequency band are published with each three-
