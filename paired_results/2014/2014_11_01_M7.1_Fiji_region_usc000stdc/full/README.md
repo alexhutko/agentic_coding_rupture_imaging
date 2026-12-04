@@ -15,3 +15,5 @@ Rupture migration by array · [BP](2014_11_01_M7.1_Fiji_region_usc000stdc_BP_fig
 | Antarctica and southern South America | 28 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_stations_and_P.pdf) · [roster](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_stations.tsv) | [BP](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_BP_fig2_summary.pdf) · [MUSIC](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_MUSIC_fig2_summary.pdf) | [BP](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_BP_fig4_resolution.pdf) · [MUSIC](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_MUSIC_fig4_resolution.pdf) | [BP](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_BP.mp4) · [MUSIC](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_MUSIC.mp4) · [paired](SA_az155/2014_11_01_M7.1_Fiji_region_usc000stdc_SA_az155_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.pdf)
