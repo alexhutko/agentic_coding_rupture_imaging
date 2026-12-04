@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 381/401 · Full 0/401
+Completed outcomes · Fast 383/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -186,6 +186,8 @@ Completed outcomes · Fast 381/401 · Full 0/401
 | 2011-06-24 · M 7.3 - Fox Islands, Aleutian Islands, Alaska | [2 arrays](2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/fast/README.md) | Pending |
 | 2011-07-06 · M 7.6 - Kermadec Islands region | [0 arrays](2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/fast/README.md) | Pending |
 | 2011-07-10 · M 7.0 - 177 km ESE of Ishinomaki, Japan | [2 arrays](2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/fast/README.md) | Pending |
+| 2011-08-20 · M 7.2 - 71 km SSW of Port-Vila, Vanuatu | [0 arrays](2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/fast/README.md) | Pending |
+| 2011-08-20 · M 7.1 - 64 km S of Port-Vila, Vanuatu | [0 arrays](2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/fast/README.md) | Pending |
 | 2011-08-24 · M 7.0 - 64 km ESE of Contamana, Peru | [2 arrays](2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/fast/README.md) | Pending |
 | 2011-09-03 · M 7.0 - 133 km SSE of Isangel, Vanuatu | [1 arrays](2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/fast/README.md) | Pending |
 | 2011-09-15 · M 7.3 - Fiji region | [2 arrays](2011/2011_09_15_M7.3_Fiji_region_usp000j83e/fast/README.md) | Pending |
