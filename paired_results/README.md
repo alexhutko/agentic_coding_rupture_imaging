@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 311/401
+Completed outcomes · Fast 401/401 · Full 323/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -309,23 +309,23 @@ Completed outcomes · Fast 401/401 · Full 311/401
 | 2019-06-15 · M 7.3 - Kermadec Islands, New Zealand | [6 arrays](2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/fast/README.md) | [6 arrays](2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/full/README.md) |
 | 2019-06-24 · M 7.3 - Banda Sea | [6 arrays](2019/2019_06_24_M7.3_Banda_Sea_us600044zz/fast/README.md) | [6 arrays](2019/2019_06_24_M7.3_Banda_Sea_us600044zz/full/README.md) |
 | 2019-07-06 · M 7.1 - Ridgecrest Earthquake Sequence | [4 arrays](2019/2019_07_06_M7.1_Ridgecrest_ci38457511/fast/README.md) | [4 arrays](2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) |
-| 2019-07-14 · M 7.2 - 155 km SSE of Sofifi, Indonesia | [6 arrays](2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/fast/README.md) | Pending |
+| 2019-07-14 · M 7.2 - 155 km SSE of Sofifi, Indonesia | [6 arrays](2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/fast/README.md) | [6 arrays](2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md) |
 | 2019-11-14 · M 7.1 - 141 km NW of Ternate, Indonesia | [6 arrays](2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/fast/README.md) | [6 arrays](2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) |
 | 2020-01-28 · M 7.7 - 123 km NNW of Lucea, Jamaica | [3 arrays](2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/fast/README.md) | [3 arrays](2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.md) |
 | 2020-02-13 · M 7.0 - 95 km ENE of Kuril’sk, Russia | [3 arrays](2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/fast/README.md) | [3 arrays](2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) |
 | 2020-03-25 · M 7.5 - 221 km SSE of Severo-Kuril’sk, Russia | [4 arrays](2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/fast/README.md) | [4 arrays](2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) |
-| 2020-06-18 · M 7.4 - south of the Kermadec Islands | [6 arrays](2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/fast/README.md) | Pending |
-| 2020-06-23 · M 7.4 - 9 km SE of Santa María Xadani, Mexico | [3 arrays](2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/fast/README.md) | Pending |
+| 2020-06-18 · M 7.4 - south of the Kermadec Islands | [6 arrays](2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/fast/README.md) | [6 arrays](2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md) |
+| 2020-06-23 · M 7.4 - 9 km SE of Santa María Xadani, Mexico | [3 arrays](2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/fast/README.md) | [3 arrays](2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) |
 | 2020-07-17 · M 7.0 - 114 km NNW of Popondetta, Papua New Guinea | [3 arrays](2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/fast/README.md) | [3 arrays](2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) |
-| 2020-07-22 · M 7.8 - 2020 Perryville, Alaska Earthquake | [3 arrays](2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/fast/README.md) | Pending |
-| 2020-10-19 · M 7.6 - 2020 Sand Point, Alaska Earthquake | [4 arrays](2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/fast/README.md) | Pending |
-| 2020-10-30 · M 7.0 - 13 km NNE of Néon Karlovásion, Greece | [3 arrays](2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/fast/README.md) | Pending |
-| 2021-01-21 · M 7.0 - 211 km SE of Pondaguitan, Philippines | [4 arrays](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/fast/README.md) | Pending |
-| 2021-02-10 · M 7.7 - southeast of the Loyalty Islands | [1 arrays](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/fast/README.md) | Pending |
-| 2021-02-13 · M 7.1 - 73 km ENE of Namie, Japan | [3 arrays](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/fast/README.md) | Pending |
-| 2021-03-04 · M 7.3 - 182 km NE of Gisborne, New Zealand | [8 arrays](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/fast/README.md) | Pending |
-| 2021-03-04 · M 7.4 - Kermadec Islands, New Zealand | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/fast/README.md) | Pending |
-| 2021-03-04 · M 8.1 - 2021 Kermadec Islands, New Zealand Earthquake | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/fast/README.md) | Pending |
+| 2020-07-22 · M 7.8 - 2020 Perryville, Alaska Earthquake | [3 arrays](2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/fast/README.md) | [3 arrays](2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md) |
+| 2020-10-19 · M 7.6 - 2020 Sand Point, Alaska Earthquake | [4 arrays](2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/fast/README.md) | [4 arrays](2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) |
+| 2020-10-30 · M 7.0 - 13 km NNE of Néon Karlovásion, Greece | [3 arrays](2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/fast/README.md) | [3 arrays](2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) |
+| 2021-01-21 · M 7.0 - 211 km SE of Pondaguitan, Philippines | [4 arrays](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/fast/README.md) | [4 arrays](2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) |
+| 2021-02-10 · M 7.7 - southeast of the Loyalty Islands | [1 arrays](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/fast/README.md) | [1 arrays](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md) |
+| 2021-02-13 · M 7.1 - 73 km ENE of Namie, Japan | [3 arrays](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/fast/README.md) | [3 arrays](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) |
+| 2021-03-04 · M 7.3 - 182 km NE of Gisborne, New Zealand | [8 arrays](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/fast/README.md) | [8 arrays](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) |
+| 2021-03-04 · M 7.4 - Kermadec Islands, New Zealand | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/fast/README.md) | [8 arrays](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) |
+| 2021-03-04 · M 8.1 - 2021 Kermadec Islands, New Zealand Earthquake | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/fast/README.md) | [5 arrays](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) |
 | 2021-03-20 · M 7.0 - 30 km E of Ishinomaki, Japan | [4 arrays](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/fast/README.md) | Pending |
 | 2021-05-21 · M 7.3 - Southern Qinghai, China | [3 arrays](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/fast/README.md) | Pending |
 | 2021-07-29 · M 8.2 - 2021 Chignik, Alaska Earthquake | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/fast/README.md) | [3 arrays](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) |
