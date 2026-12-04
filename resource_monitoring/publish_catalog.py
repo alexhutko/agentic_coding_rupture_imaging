@@ -18,7 +18,7 @@ from pathlib import Path
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from resource_monitoring.common import REPO, STATE, lock, store, write
+from resource_monitoring.common import REPO, STATE, lock, nice_catalog_work, store, write
 from resource_monitoring.status import git, push
 
 BRANCH = "refs/heads/main"
@@ -192,6 +192,7 @@ def sync(jobs, force, if_idle=False):
 
 
 if __name__ == "__main__":
+    nice_catalog_work()
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("action", choices=["sync", "release", "enable"])
     p.add_argument("--jobs", type=int, default=4)

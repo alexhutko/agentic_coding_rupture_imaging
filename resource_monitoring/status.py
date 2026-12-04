@@ -404,8 +404,18 @@ def refresh():
             constraint = ("EarthScope preflights failed. New downloads wait for one shared known-minute "
                           "service check. Prepared earthquakes can still be imaged.")
     current_release = STATE / "full-comparison-catalog/progress.json"
+    count = published_full = 0
     if current_release.exists():
-        count = json.loads(current_release.read_text())["full"]
+        edition = json.loads(current_release.read_text())["edition"]
+        # Only final event directories have an outcome. The publisher may still
+        # be uploading an earlier group while later events finish locally.
+        for outcome in (REPO / "catalog_comparisons").glob("*/*/full/outcome.tsv"):
+            with outcome.open() as stream:
+                record = dict((row["quantity"], row["value"]) for row in csv.DictReader(stream, delimiter="\t"))
+            count += record.get("edition") == edition
+        published_file = current_release.with_name("published.json")
+        if published_file.exists():
+            published_full = len(json.loads(published_file.read_text()))
         phase = f"Full catalog with revised station selection and figures, {count}/{len(catalog)} earthquakes complete."
     if (STATE / "revision-production-hold").exists():
         phase, constraint = info["phase"], info["hold_reason"]
@@ -439,9 +449,8 @@ def refresh():
         "Forecast               " + info["forecast"],
     ]
     if current_release.exists() or (STATE/"revision-production-hold").exists():
-        count = json.loads(current_release.read_text())["full"] if current_release.exists() else 0
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
-                     f"BP, MUSIC and CS        Current full-resolution catalog: {count}/{len(catalog)} outcomes")
+                     f"BP, MUSIC and CS        Full-resolution catalog {count}/{len(catalog)} outcomes | {published_full} verified on GitHub")
     elif triple:
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"BP, MUSIC and CS        Fast {triple['fast']}/{len(catalog)} | full {triple['full']}/{len(catalog)} event outcomes")
