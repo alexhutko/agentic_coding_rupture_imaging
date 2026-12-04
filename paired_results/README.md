@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 290/401
+Completed outcomes · Fast 401/401 · Full 294/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -286,11 +286,11 @@ Completed outcomes · Fast 401/401 · Full 290/401
 | 2017-11-19 · M 7.0 - 85 km ENE of Tadine, New Caledonia | [4 arrays](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/fast/README.md) | [4 arrays](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/full/README.md) |
 | 2018-01-10 · M 7.5 - 203 km NNE of Barra Patuca, Honduras | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/fast/README.md) | [4 arrays](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) |
 | 2018-01-14 · M 7.1 - 37 km W of Atiquipa, Peru | [6 arrays](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/fast/README.md) | [6 arrays](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/full/README.md) |
-| 2018-01-23 · M 7.9 - 261 km SE of Chiniak, Alaska | [6 arrays](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/fast/README.md) | Pending |
-| 2018-02-16 · M 7.2 - 4 km S of Pinotepa de Don Luis, Mexico | [5 arrays](2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/fast/README.md) | Pending |
+| 2018-01-23 · M 7.9 - 261 km SE of Chiniak, Alaska | [6 arrays](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/fast/README.md) | [6 arrays](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/full/README.md) |
+| 2018-02-16 · M 7.2 - 4 km S of Pinotepa de Don Luis, Mexico | [5 arrays](2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/fast/README.md) | [5 arrays](2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/full/README.md) |
 | 2018-02-25 · M 7.5 - 32 km SW of Tari, Papua New Guinea | [6 arrays](2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/fast/README.md) | [6 arrays](2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/full/README.md) |
-| 2018-08-19 · M 8.2 - 2018 Fiji Earthquake | [6 arrays](2018/2018_08_19_M8.2_Fiji_us1000gcii/fast/README.md) | Pending |
-| 2018-08-21 · M 7.3 - 40 km ENE of Carúpano, Venezuela | [5 arrays](2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/fast/README.md) | Pending |
+| 2018-08-19 · M 8.2 - 2018 Fiji Earthquake | [6 arrays](2018/2018_08_19_M8.2_Fiji_us1000gcii/fast/README.md) | [6 arrays](2018/2018_08_19_M8.2_Fiji_us1000gcii/full/README.md) |
+| 2018-08-21 · M 7.3 - 40 km ENE of Carúpano, Venezuela | [5 arrays](2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/fast/README.md) | [5 arrays](2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/full/README.md) |
 | 2018-08-24 · M 7.1 - 136 km W of Iñapari, Peru | [5 arrays](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/fast/README.md) | [5 arrays](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/full/README.md) |
 | 2018-08-29 · M 7.1 - 238 km ESE of Tadine, New Caledonia | [5 arrays](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/fast/README.md) | Pending |
 | 2018-09-06 · M 7.9 - 45 km S of Levuka, Fiji | [5 arrays](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/fast/README.md) | Pending |
