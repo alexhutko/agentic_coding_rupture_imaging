@@ -1,0 +1,4 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status
+usp000arcm	2001-10-21T19:02:50.750Z	-4.855	123.917	33	5.7		reviewed
+usp000ar8r	2001-10-19T21:42:37.240Z	-4.558	124.004	33	5.3		reviewed
+usp000ar9z	2001-10-20T19:17:52.290Z	-4.561	123.885	28.7	5.5		reviewed
