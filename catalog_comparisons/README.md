@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links the individual movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 83/401 · Full 0/401
+Completed outcomes · Fast 116/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -61,14 +61,17 @@ Completed outcomes · Fast 83/401 · Full 0/401
 | 2003-08-04 · M 7.6 - Scotia Sea | [2 arrays](2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/fast/README.md) | Pending |
 | 2003-08-21 · M 7.2 - 56 km NW of Te Anau, New Zealand | [2 arrays](2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/fast/README.md) | Pending |
 | 2003-09-25 · M 8.2 - 2003 Tokachi-Oki Earthquake | [6 arrays](2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/fast/README.md) | Pending |
+| 2003-09-25 · M 7.4 - 119 km ESE of Shizunai-furukawach?, Japan | [3 arrays](2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/fast/README.md) | Pending |
 | 2003-09-27 · M 7.3 - 29 km S of Aktash, Russia | [6 arrays](2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/fast/README.md) | Pending |
 | 2003-10-31 · M 7.0 - 133 km ESE of Ishinomaki, Japan | [6 arrays](2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/fast/README.md) | Pending |
+| 2003-11-17 · M 7.8 - Rat Islands, Aleutian Islands, Alaska | [6 arrays](2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/fast/README.md) | Pending |
 | 2003-12-27 · M 7.3 - 201 km ESE of Tadine, New Caledonia | [3 arrays](2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/fast/README.md) | Pending |
 | 2004-01-03 · M 7.1 - 202 km ESE of Tadine, New Caledonia | [5 arrays](2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/fast/README.md) | Pending |
 | 2004-02-05 · M 7.0 - 28 km S of Nabire, Indonesia | [4 arrays](2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/fast/README.md) | Pending |
 | 2004-02-07 · M 7.3 - Near the south coast of Papua, Indonesia | [3 arrays](2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/fast/README.md) | Pending |
 | 2004-07-15 · M 7.1 - 208 km ENE of Levuka, Fiji | [6 arrays](2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/fast/README.md) | Pending |
 | 2004-07-25 · M 7.3 - 100 km SSE of Jambi City, Indonesia | [5 arrays](2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/fast/README.md) | Pending |
+| 2004-10-09 · M 7.0 - 43 km SSW of Masachapa, Nicaragua | [4 arrays](2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/fast/README.md) | Pending |
 | 2004-11-11 · M 7.5 - 63 km NW of Maubara, Timor Leste | [3 arrays](2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/fast/README.md) | Pending |
 | 2004-11-15 · M 7.2 - 32 km SSW of Pizarro, Colombia | [5 arrays](2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/fast/README.md) | Pending |
 | 2004-11-22 · M 7.1 - 255 km W of Riverton, New Zealand | [4 arrays](2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/fast/README.md) | Pending |
@@ -78,16 +81,47 @@ Completed outcomes · Fast 83/401 · Full 0/401
 | 2004-12-26 · M 7.2 - 284 km WNW of Sabang, Indonesia | [5 arrays](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/fast/README.md) | Pending |
 | 2005-02-05 · M 7.1 - 138 km SW of Palimbang, Philippines | [7 arrays](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/fast/README.md) | Pending |
 | 2005-03-02 · M 7.1 - Banda Sea | [4 arrays](2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/fast/README.md) | Pending |
+| 2005-03-28 · M 8.6 - 78 km WSW of Singkil, Indonesia | [7 arrays](2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/fast/README.md) | Pending |
+| 2005-06-13 · M 7.8 - 102 km ENE of Iquique, Chile | [5 arrays](2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/fast/README.md) | Pending |
+| 2005-06-15 · M 7.2 - 153 km W of Big Lagoon, California | [8 arrays](2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/fast/README.md) | Pending |
+| 2005-07-24 · M 7.2 - Nicobar Islands, India region | [8 arrays](2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/fast/README.md) | Pending |
+| 2005-08-16 · M 7.2 - 66 km ESE of Ishinomaki, Japan | [7 arrays](2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/fast/README.md) | Pending |
+| 2005-09-09 · M 7.6 - 135 km E of Kokopo, Papua New Guinea | [6 arrays](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/fast/README.md) | Pending |
+| 2005-09-26 · M 7.5 - 39 km NW of Yurimaguas, Peru | [5 arrays](2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/fast/README.md) | Pending |
+| 2006-01-02 · M 7.4 - east of the South Sandwich Islands | [4 arrays](2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/fast/README.md) | Pending |
+| 2006-01-02 · M 7.2 - Fiji region | [9 arrays](2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/fast/README.md) | Pending |
 | 2006-01-27 · M 7.6 - 196 km S of Ambon, Indonesia | [6 arrays](2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/fast/README.md) | Pending |
 | 2006-02-22 · M 7.0 - 160 km SE of Chipinge, Zimbabwe | [7 arrays](2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/fast/README.md) | Pending |
+| 2006-05-16 · M 7.4 - Kermadec Islands region | [8 arrays](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/fast/README.md) | Pending |
+| 2006-07-17 · M 7.7 - 226 km SSW of Singaparna, Indonesia | [7 arrays](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/fast/README.md) | Pending |
 | 2006-08-20 · M 7.0 - Scotia Sea | [2 arrays](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/fast/README.md) | Pending |
+| 2006-12-26 · M 7.1 - 30 km SW of Hengchun, Taiwan | [7 arrays](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/fast/README.md) | Pending |
 | 2007-01-21 · M 7.5 - 126 km WNW of Ternate, Indonesia | [7 arrays](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/fast/README.md) | Pending |
 | 2007-03-25 · M 7.1 - 119 km S of Isangel, Vanuatu | [3 arrays](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/fast/README.md) | Pending |
 | 2007-08-01 · M 7.2 - 56 km E of Luganville, Vanuatu | [6 arrays](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/fast/README.md) | Pending |
+| 2007-08-08 · M 7.5 - 35 km NNE of Rengasdengklok, Indonesia | [8 arrays](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/fast/README.md) | Pending |
 | 2007-08-15 · M 8.0 - 41 km SW of San Vicente de Cañete, Peru | [4 arrays](2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/fast/README.md) | Pending |
 | 2007-09-02 · M 7.2 - 97 km S of Lata, Solomon Islands | [6 arrays](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/fast/README.md) | Pending |
+| 2007-09-13 · M 7.0 - 153 km SSW of Padang, Indonesia | [8 arrays](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/fast/README.md) | Pending |
+| 2007-09-28 · M 7.5 - Volcano Islands, Japan region | [6 arrays](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/fast/README.md) | Pending |
 | 2007-09-30 · M 7.4 - Auckland Islands, New Zealand region | [3 arrays](2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/fast/README.md) | Pending |
 | 2007-12-19 · M 7.2 - 207 km WSW of Adak, Alaska | [11 arrays](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/fast/README.md) | Pending |
 | 2008-04-12 · M 7.1 - Macquarie Island region | [7 arrays](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/fast/README.md) | Pending |
 | 2008-06-30 · M 7.0 - South Sandwich Islands region | [6 arrays](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/fast/README.md) | Pending |
+| 2009-01-03 · M 7.7 - 140 km WNW of Manokwari, Indonesia | [9 arrays](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/fast/README.md) | Pending |
+| 2009-03-19 · M 7.6 - 191 km S of ‘Ohonua, Tonga | [5 arrays](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/fast/README.md) | Pending |
+| 2009-10-07 · M 7.8 - 196 km NW of Sola, Vanuatu | [5 arrays](2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/fast/README.md) | Pending |
+| 2010-02-27 · M 7.4 - 124 km W of Lebu, Chile | [2 arrays](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/fast/README.md) | Pending |
+| 2010-06-12 · M 7.5 - Nicobar Islands, India region | [7 arrays](2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/fast/README.md) | Pending |
+| 2010-08-10 · M 7.3 - 33 km NW of Port-Vila, Vanuatu | [2 arrays](2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/fast/README.md) | Pending |
+| 2010-10-25 · M 7.8 - 215 km SW of Sungai Penuh, Indonesia | [5 arrays](2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/fast/README.md) | Pending |
+| 2010-12-25 · M 7.3 - 141 km W of Isangel, Vanuatu | [1 array](2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/fast/README.md) | Pending |
 | 2011-01-02 · M 7.2 - 42 km NNW of Carahue, Chile | [3 arrays](2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/fast/README.md) | Pending |
+| 2011-03-09 · M 7.3 - 120 km SE of ?funato, Japan | [2 arrays](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/fast/README.md) | Pending |
+| 2011-04-07 · M 7.1 - 29 km ESE of Ishinomaki, Japan | [3 arrays](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/fast/README.md) | Pending |
+| 2013-07-07 · M 7.3 - 190 km ENE of Kokopo, Papua New Guinea | [5 arrays](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/fast/README.md) | Pending |
+| 2014-04-11 · M 7.1 - 56 km WSW of Panguna, Papua New Guinea | [7 arrays](2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/fast/README.md) | Pending |
+| 2014-10-09 · M 7.0 - southern East Pacific Rise | [5 arrays](2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/fast/README.md) | Pending |
+| 2015-02-27 · M 7.0 - 150 km NNE of Maumere, Indonesia | [7 arrays](2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/fast/README.md) | Pending |
+| 2015-05-05 · M 7.5 - 131 km SSW of Kokopo, Papua New Guinea | [3 arrays](2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/fast/README.md) | Pending |
+| 2015-07-18 · M 7.0 - 80 km WNW of Lata, Solomon Islands | [7 arrays](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/fast/README.md) | Pending |
