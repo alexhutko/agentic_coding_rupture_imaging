@@ -37,7 +37,7 @@ Distances are the 10th to 90th percentiles of positions projected along the indi
 
 ## Frequency and damping tests
 
-**Wider regional band, Australia, 0.3–1 Hz, N stations = 60.** [Map and time histories](AU_az120/wide/Wharton_AU_az120_wide_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](AU_az120/wide/Wharton_AU_az120_wide_rupture.mp4) · [Aligned P seismograms](AU_az120/wide/Wharton_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](AU_az120/wide/stations.tsv) · [Rejected stations](AU_az120/wide/rejected_stations.tsv) · [Positions and strength](AU_az120/wide/track.tsv) · [Settings](AU_az120/wide/settings.tsv)
+**2012-04-11 Wharton, Australia (N=60).** Wider regional band, 0.3–1 Hz. [Map and time histories](AU_az120/wide/Wharton_AU_az120_wide_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](AU_az120/wide/Wharton_AU_az120_wide_rupture.mp4) · [Aligned P seismograms](AU_az120/wide/Wharton_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](AU_az120/wide/stations.tsv) · [Rejected stations](AU_az120/wide/rejected_stations.tsv) · [Positions and strength](AU_az120/wide/track.tsv) · [Settings](AU_az120/wide/settings.tsv)
 
 
 [Six-earthquake comparison](../../README.md) · [Print this page](../../../../pdfs/validation/compressive-sensing/events/Wharton/README.pdf)

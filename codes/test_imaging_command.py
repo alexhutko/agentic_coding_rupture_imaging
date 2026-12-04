@@ -48,6 +48,9 @@ class ImagingCommand(unittest.TestCase):
     def test_catalog_names_and_ambiguous_places(self):
         self.assertEqual(catalog_event("Gorkha")["id"], "us20002926")
         self.assertEqual(catalog_event("pALu")["id"], "us1000h3p4")
+        # The named Illapel reference is the M8.3 mainshock. A M7 aftershock shares its place name.
+        self.assertEqual(catalog_event("Illapel")["id"], "us20003k7a")
+        self.assertEqual(catalog_event("us20003k7w")["id"], "us20003k7w")
         with self.assertRaisesRegex(ValueError, "earthquakes match"):
             catalog_event("Japan")
 

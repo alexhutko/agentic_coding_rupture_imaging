@@ -35,9 +35,10 @@ def catalog_event(query):
     with bp_params.catalog_file("events.csv").open() as f:
         events = list(csv.DictReader(f))
     for row in events:
-        if key in {
+        if key and key in {
             row["id"].casefold(),
             row["event_name"].casefold(),
+            row["reference"].casefold(),
             *row["aliases"].casefold().split("|"),
         }:
             return row
@@ -46,8 +47,7 @@ def catalog_event(query):
         for r in events
         if key
         and (
-            key == r["reference"].casefold()
-            or key in r["event_name"].casefold()
+            key in r["event_name"].casefold()
             or key in r["title"].casefold()
         )
     ]

@@ -2,6 +2,14 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 4, 2026 UTC · Hold the observations fixed when comparing methods
+
+The investigator found that two Wenchuan–Alaska panels gave different impressions of the rupture. Their passbands, station sets, grid spacings and distance origins differed. The revised figures use the same 102 stations, 0.2–0.6 Hz band, 2 km grid and 51 accepted times. Measuring distance from the 21 s pulse moves the BP distance origin 37 km northeast. BP, MUSIC and CS give northeastward speeds of 2.89, 2.65 and 2.69 km/s. [Wenchuan comparisons](paper/comparisons/README.md)
+
+Every catalog comparison now starts from the full-preset second-root BP station treatment. The three P methods share early-P normalization, neighbor weighting and 10 km station separation. A slowness correction is used where independent earthquake locations support it. The revised figures give the earthquake date, array and station count. Station maps show the accepted correlations and the 30°, 60° and 90° distance contours. The seismograms mark the first-P correlation window. Integrated CS maps retain the positions and times of resolved sources. [Station selection](guides/station-selection.md) · [Station and travel-time comparisons](validation/station-treatments/README.md)
+
+At Gorkha the correction improved three of four withheld European-array aftershock locations while moving the initial mainshock MUSIC peak 27 km from the epicenter. At Wharton, the row of marks that appeared to follow −100 km indicated shared *times*. The CS positions themselves spanned −59 to +88 km along 315°. The revised plot places the timing marks above the distance axis. [Gorkha calibration](validation/sebp/README.md) · [Wharton, Europe](validation/compressive-sensing/events/Wharton/README.md)
+
 ## December 3, 2026 UTC · compare rupture paths and make the first run reproducible
 
 The investigator requested signed second-root BP (N = 2), comparison of rupture extent and velocity at shared source times, and an entry point that a new seismologist can run. We replaced the four-estimator display with BP and MUSIC on eight arrays and used the observed weights for each signed second-root point-source test. Wenchuan gives similar along-strike extents on common windows. Gorkha exposes the limits of fitting a single velocity when different patches dominate or the array response spans hundreds of kilometres. [Figures, movies and measurements](paper/comparisons/README.md)

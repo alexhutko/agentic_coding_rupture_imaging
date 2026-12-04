@@ -270,7 +270,10 @@ def title(p, name, array):
         "ANT": "Antarctica",
         "AU": "Australia",
     }[array.split("_")[0]]
-    return f"{str(p['ev']['time'])[:10]}  M{p['ev']['mag']:.1f} {name}  ·  {region} (N={len(p['stations'])})  ·  {p['band'][0]:g}–{p['band'][1]:g} Hz"
+    label = f"{str(p['ev']['time'])[:10]}  M{p['ev']['mag']:.1f} {name}  ·  {region} (N={len(p['stations'])})  ·  {p['band'][0]:g}–{p['band'][1]:g} Hz"
+    if p.get("cs_penalty", 0.6) != 0.6:
+        label += f"  ·  CS damping {p['cs_penalty']:g} × N"
+    return label
 
 
 def save(fig, out, stem):
@@ -533,6 +536,12 @@ def movie(p, out, name, array, fields, series, mask, tag):
 
 
 def compare(p, out, name, array, write_movie=True):
+    # A plot can be made long after the inversion. Label the damping actually used.
+    settings_file = out / "settings.tsv"
+    if settings_file.is_file():
+        with settings_file.open() as stream:
+            settings = {r["parameter"]: r["value"] for r in csv.DictReader(stream, delimiter="\t")}
+        p = {**p, "cs_penalty": float(settings.get("lambda_per_station", 0.6))}
     fields, mask = images(p, out)
     series, rows, extents, angle = tracks(p, fields, mask, name)
     summary, common = summarize(p, series, name)

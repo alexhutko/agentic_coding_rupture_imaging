@@ -437,6 +437,8 @@ def suite_command(args, parser):
     fraction = 0.6 if args.cs_penalty is None else args.cs_penalty
     if not 0 < fraction < 1:
         parser.error("CS penalty fraction must be between zero and one")
+    # Keep the default and reduced-damping inversions side by side on the same stations.
+    result_label = band if fraction == 0.6 else band + "-lambda" + str(fraction).replace(".", "")
     if band.endswith("LF") and name not in ("Tohoku", "Illapel"):
         parser.error("The published low-frequency comparison covers Tohoku and Illapel")
     project = args.work.resolve()
@@ -472,7 +474,8 @@ def suite_command(args, parser):
             end_s=args.end, trace_policy=args.trace_policy or "bp", station_weights=args.station_weights,
             corrections=args.corrections or "auto", calibration_dir=args.calibration_dir,
         )
-        out = base / array / band
+        p["band_name"] = result_label
+        out = base / array / result_label
         out.mkdir(parents=True, exist_ok=True)
         solve(p, out, fraction)
         compare(p, out, name, array, args.movie)
