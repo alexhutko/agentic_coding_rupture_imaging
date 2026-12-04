@@ -14,3 +14,5 @@ Rupture migration by array · [BP](2016_12_25_M7.6_Quellon_Chile_us10007mn3_BP_f
 | North America (azimuth 345°) | 22 | 0.25–1 | Ordinary iasp91. 2 eligible nearby earthquakes | [P records](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_stations_and_P.pdf) · [roster](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_stations.tsv) | [BP](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_BP_fig2_summary.pdf) · [MUSIC](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_MUSIC_fig2_summary.pdf) | [BP](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_BP_fig4_resolution.pdf) · [MUSIC](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_MUSIC_fig4_resolution.pdf) | [BP](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_BP.mp4) · [MUSIC](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_MUSIC.mp4) · [paired](NA_az345/2016_12_25_M7.6_Quellon_Chile_us10007mn3_NA_az345_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/full/README.pdf)
