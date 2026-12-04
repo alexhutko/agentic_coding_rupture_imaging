@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 286/401
+Completed outcomes · Fast 401/401 · Full 287/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -295,7 +295,7 @@ Completed outcomes · Fast 401/401 · Full 286/401
 | 2018-08-29 · M 7.1 - 238 km ESE of Tadine, New Caledonia | [5 arrays](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/fast/README.md) | Pending |
 | 2018-09-06 · M 7.9 - 45 km S of Levuka, Fiji | [5 arrays](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/fast/README.md) | Pending |
 | 2018-09-28 · M 7.5 - 72 km N of Palu, Indonesia | [6 arrays](2018/2018_09_28_M7.5_Palu_us1000h3p4/fast/README.md) | Pending |
-| 2018-10-10 · M 7.0 - 119 km E of Kimbe, Papua New Guinea | [5 arrays](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/fast/README.md) | Pending |
+| 2018-10-10 · M 7.0 - 119 km E of Kimbe, Papua New Guinea | [5 arrays](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/fast/README.md) | [5 arrays](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) |
 | 2018-11-30 · M 7.1 - 1 km SE of Point MacKenzie, Alaska | [7 arrays](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/fast/README.md) | Pending |
 | 2018-12-05 · M 7.5 - 166 km ESE of Tadine, New Caledonia | [7 arrays](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/fast/README.md) | Pending |
 | 2018-12-11 · M 7.1 - South Sandwich Islands region | [5 arrays](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/fast/README.md) | Pending |
