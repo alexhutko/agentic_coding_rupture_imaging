@@ -3,15 +3,15 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-04 13:00:02 UTC
+RUPTURE IMAGING   2026-12-04 13:10:00 UTC
 AI dollars, estimated  $480.35 cumulative | cap $1000
 AI time, estimated     max/standard 14.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              201.4962 core-h | now 1.0 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              201.6753 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           295.83 GB | cap 500 GB
+Project disk           296.19 GB | cap 500 GB
 AI estimate through    2026-12-04 08:20:56 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -25,7 +25,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 396/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 399/401 | aftershock
     calibration
                        only in full
 One-second revisions   656 earlier event/preset runs checked | 656 pushed
