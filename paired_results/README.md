@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 362/401
+Completed outcomes · Fast 401/401 · Full 363/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -368,7 +368,7 @@ Completed outcomes · Fast 401/401 · Full 362/401
 | 2023-08-28 · M 7.1 - 180 km NNE of Gili Air, Indonesia | [5 arrays](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/fast/README.md) | [5 arrays](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) |
 | 2023-11-08 · M 7.1 - Banda Sea | [1 arrays](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/fast/README.md) | [1 arrays](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md) |
 | 2023-12-02 · M 7.6 - 19 km E of Gamut, Philippines | [4 arrays](2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/fast/README.md) | Pending |
-| 2023-12-07 · M 7.1 - 118 km S of Isangel, Vanuatu | [4 arrays](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/fast/README.md) | Pending |
+| 2023-12-07 · M 7.1 - 118 km S of Isangel, Vanuatu | [4 arrays](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/fast/README.md) | [4 arrays](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md) |
 | 2024-01-01 · M 7.5 - 2024 Noto Peninsula, Japan Earthquake | [2 arrays](2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/fast/README.md) | [2 arrays](2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) |
 | 2024-01-22 · M 7.0 - 128 km WNW of Aykol, China | [5 arrays](2024/2024_01_22_M7.0_Aykol_China_us7000lsze/fast/README.md) | Pending |
 | 2024-04-02 · M 7.4 - 15 km S of Hualien City, Taiwan | [3 arrays](2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/fast/README.md) | Pending |
