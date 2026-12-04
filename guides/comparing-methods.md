@@ -36,6 +36,10 @@ python codes/plot_peak_thresholds.py paper/comparisons --event Wenchuan \
   --threshold 0.10 --ring-threshold 0.25 --out work/dot-maps
 ```
 
+## Reading the movies
+
+Every frame between the opening and closing integrated maps advances one second of earthquake source time. Neighboring frames share samples from the same P-wave window. MP4 playback speed determines how fast the movie plays on screen. The published catalog, reference examples and treatment comparisons have been checked against their numerical times and encoded frame counts. [Movie counts and checked revision](../validation/timing/movie_sampling.tsv)
+
 ## Run MUSIC for a catalog earthquake
 
 This retrieves public waveforms for Palu and aligns the first P before imaging. Both presets make a movie. Add `--preset full` for the 2 km grid. The separately archived comparison with Meng, Bao and Feng’s original MATLAB code documents the solver validation. [Authors’ software and data](https://github.com/lsmeng/MUSICBP/tree/3c415db41fcb7e478e9c440676b8b7936c97afa5) · [Solver comparison](../validation/music-solver/README.md)
