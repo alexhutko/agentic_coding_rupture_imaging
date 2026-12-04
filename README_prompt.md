@@ -6,15 +6,15 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-04 04:00:00 UTC
+RUPTURE IMAGING   2026-12-04 04:10:00 UTC
 AI dollars, estimated  $425.78 cumulative | cap $1000
 AI time, estimated     max/standard 12.82 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              155.1023 core-h | now 0.2 busy | peak 50.9 | cap 50
-CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              155.5957 core-h | now 1.2 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           257.71 GB | cap 500 GB
+Project disk           258.50 GB | cap 500 GB
 AI estimate through    2026-12-04 03:04:31 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Active worker groups   4 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -28,7 +28,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 135/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 142/401 | aftershock
     calibration
                        only in full
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
