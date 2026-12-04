@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 39/401
+Completed outcomes · Fast 401/401 · Full 41/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -26,7 +26,7 @@ Completed outcomes · Fast 401/401 · Full 39/401
 | 2001-01-01 · M 7.5 - 21 km SE of Lukatan, Philippines | [4 arrays](2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/fast/README.md) | Pending |
 | 2001-01-09 · M 7.1 - 16 km NE of Port-Olry, Vanuatu | [4 arrays](2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/fast/README.md) | Pending |
 | 2001-01-13 · M 7.7 - 28 km SSW of Puerto El Triunfo, El Salvador | [3 arrays](2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/fast/README.md) | Pending |
-| 2001-01-26 · M 7.7 - 17 km NW of Bhach?u, India | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/fast/README.md) | Pending |
+| 2001-01-26 · M 7.7 - 17 km NW of Bhach?u, India | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/fast/README.md) | [5 arrays](2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md) |
 | 2001-02-13 · M 7.4 - 102 km SSE of Bengkulu, Indonesia | [4 arrays](2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/fast/README.md) | Pending |
 | 2001-02-24 · M 7.1 - 137 km WNW of Ternate, Indonesia | [5 arrays](2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/fast/README.md) | Pending |
 | 2001-06-03 · M 7.2 - Kermadec Islands, New Zealand | [3 arrays](2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/fast/README.md) | [3 arrays](2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) |
@@ -79,7 +79,7 @@ Completed outcomes · Fast 401/401 · Full 39/401
 | 2004-11-22 · M 7.1 - 255 km W of Riverton, New Zealand | [4 arrays](2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/fast/README.md) | Pending |
 | 2004-11-26 · M 7.1 - 29 km SSW of Nabire, Indonesia | [4 arrays](2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/fast/README.md) | Pending |
 | 2004-11-28 · M 7.0 - 51 km SW of Nemuro, Japan | [7 arrays](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/fast/README.md) | Pending |
-| 2004-12-23 · M 8.1 - 2004 Tasman Sea Earthquake | [3 arrays](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/fast/README.md) | Pending |
+| 2004-12-23 · M 8.1 - 2004 Tasman Sea Earthquake | [3 arrays](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/fast/README.md) | [3 arrays](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md) |
 | 2004-12-26 · M 9.1 - 2004 Sumatra - Andaman Islands Earthquake | [4 arrays](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/fast/README.md) | Pending |
 | 2004-12-26 · M 7.2 - 284 km WNW of Sabang, Indonesia | [4 arrays](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/fast/README.md) | [4 arrays](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/full/README.md) |
 | 2005-02-05 · M 7.1 - 138 km SW of Palimbang, Philippines | [4 arrays](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/fast/README.md) | Pending |
