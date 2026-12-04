@@ -6,6 +6,10 @@ Search EarthScope FedCatalog first, then EIDA routing, for all networks with HHZ
 
 For waveform credit, use the recording network and deployment active on the earthquake date. The service URL identifies the center that delivered the data. The public reference events list the network datasets beside the station rosters. [FDSN network citation service](https://www.fdsn.org/networks/citation/) · [Published network credits](../REFERENCES.md#earthquake-catalog-and-seismograms)
 
+## What a sleeping process is doing
+
+A process whose command starts with `resources.py --cpus 1 --ram-gb 5` supervises an event worker. Those numbers limit the worker to one core and 5 GB. The supervisor usually sleeps while the child downloads, computes or draws figures. Before launching a child it briefly locks the shared reservation file to account for other jobs. Check `current_download_requests` for active HTTP transfers, including the center, event or aftershock ID and request type. The full catalog admits at most three new aftershock sequences at a time. Events with a completed calibration assessment can start imaging while those sequences are in progress. [Controller](../resource_monitoring/paired_catalog.py) · [Resource accounting](../resource_monitoring/resources.py)
+
 ## Request limits
 
 | Operation | Catalog setting |

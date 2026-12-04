@@ -155,7 +155,7 @@ class CapacityUnavailable(Exception):
 
 
 def periodic_disk_usage():
-    """Share the minute-by-minute disk measurement among contemporaneous guards."""
+    """Share one recent directory scan among simultaneous launches and running jobs."""
     report = STATE / "accounted-disk.json"
     with lock(STATE / "accounted-disk.lock"):
         now = time.time()
@@ -180,12 +180,17 @@ def run(args):
     unit = f"rupture-reference-{os.getpid()}.scope"
     active = STATE / "reference-jobs" / (unit + ".json")
     command = args.command[1:] if args.command[0] == "--" else args.command
+    # A directory walk and the CPU sampling interval do not require exclusive
+    # access. Keeping them outside the reservation lock lets running jobs check
+    # the host while other events wait. Read current RAM and count reservations
+    # under the lock so simultaneous admissions cannot book the same capacity.
+    disk = periodic_disk_usage()
+    before = reading()
+    time.sleep(0.3)
     with lock(STATE / "reference-admission.lock"):
         limits = caps()
-        if check_totals(limits, account(), json.loads(usage_file.read_text()), disk_usage()):
+        if check_totals(limits, account(), json.loads(usage_file.read_text()), disk):
             raise ValueError("Project budget reached")
-        before = reading()
-        time.sleep(0.3)
         after = reading()
         cpu, ram = headroom(before, after, limits)
         booked = active_reservations()

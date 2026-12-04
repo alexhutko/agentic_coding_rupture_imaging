@@ -82,7 +82,7 @@ def candidates(ev, root, cache):
     rows = [
         r
         for r in csv.DictReader(StringIO(body.decode()))
-        if r.get("status") == "reviewed" and r.get("id") and r.get("depth")
+        if r.get("status") == "reviewed" and r.get("id") and r.get("depth") and float(r["depth"]) >= 0
     ]
     if rows:
         rows = rows[
@@ -385,6 +385,13 @@ def run(sources, output, data_cache, offline=False, remeasure=False):
                 reason = "Aftershock origin catalog unavailable (" + type(exc).__name__ + ")"
                 origins = []
             else:
+                # A regional catalog can place a shallow hypocenter above sea level.
+                # iasp91 begins at zero depth. Keep the published depth in the roster
+                # and record its exclusion before computing any predicted P arrivals.
+                for origin in origins:
+                    if float(origin["depth"]) < 0:
+                        receipts.append((origin["id"], "Catalog depth above the iasp91 surface"))
+                origins = [origin for origin in origins if float(origin["depth"]) >= 0]
                 reason = f"{len(origins)} eligible nearby earthquakes"
             selected = {r["station"] for _, anchor, *_ in arrays.values() for r in anchor}
             records = {name: [] for name in arrays}

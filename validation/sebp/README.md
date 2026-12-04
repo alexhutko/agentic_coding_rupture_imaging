@@ -1,6 +1,8 @@
 # Aftershock calibration of P travel times
 
-A biased travel-time surface can displace a coherent P source. Slowness-enhanced BP (SEBP) uses earthquakes with independent locations to estimate that bias across the source region. A fitted table can be supplied to the linear beam, signed Nth-root beam, conventional spectral beam and MUSIC. Each row specifies one event, array and vertical channel. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034) · [UCLA workshop and original software](https://github.com/lsmeng/MUSICBP/tree/26ca07aa73cc9602a7f7b90737ecee8ca2b1ea5c) · [Run the option](../../guides/README.md#apply-aftershock-slowness-corrections)
+**What moves in the mainshock image?** Several independently located aftershocks sample the source region. At each station we fit a constant P arrival-time residual and its eastward and northward gradients. We apply those corrections to the predicted arrivals at every mainshock grid point and recompute BP and MUSIC. Two bursts at opposite ends of a rupture can therefore move by different distances and in different directions. The full preset requires at least four usable calibrators and tests each in turn as a withheld event. Fast uses the original P travel times. [Correction applied during imaging](../../codes/sebp.py) · [Gorkha and Noto tests](#withholding-published-locations)
+
+A biased travel-time surface can displace a coherent P source. Slowness-enhanced BP (SEBP) uses earthquakes with independent locations to estimate that bias across the source region. A fitted table can be supplied to the linear beam, signed Nth-root beam, conventional spectral beam and MUSIC. Each row specifies one event, array and vertical channel. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034) · [UCLA workshop and original software](https://github.com/lsmeng/MUSICBP/tree/26ca07aa73cc9602a7f7b90737ecee8ca2b1ea5c) · [Run the option](../../guides/README.md#choose-corrections-and-weights)
 
 The **fast** preset always uses ordinary P travel times. The **full** preset checks each array for calibration at its analysis band. BP and MUSIC use the same correction and keep the same stations. For automatic use we require coefficients for every retained channel and at least four independently cataloged earthquakes that can each be left out in turn. The median epicentral error must fall, a majority of the withheld locations must improve, and the solutions must lie inside the search area. These are catalog selection criteria. The estimates below show the size of the change as well as the number of earthquakes. The per-array settings identify the evidence and the table used. [Preset guide](../../guides/README.md#choose-corrections-and-weights)
 
@@ -33,6 +35,8 @@ python codes/check_sebp_holdouts.py validation/sebp/Gorkha_Europe_calibrators.ts
 ```
 
 ## Measuring new aftershock records in the full preset
+
+Automatic calibration excludes aftershocks whose catalog depth lies above the iasp91 surface. For example, a Denali aftershock has a reported depth of −0.2 km. The calibration assessment records the exclusion and proceeds with the other nearby events.
 
 On a large array the aftershock locations are measured on a geographically distributed subset of the mainshock stations. The apparent and catalog locations give a modeled correction at each station in the full mainshock roster. The withheld test uses the actual aftershock P arrivals on the measurement subset. The two mainshock images then use the same full roster.
 

@@ -44,6 +44,7 @@ ENV = dict(
     OMP_NUM_THREADS="1",
     RUPTURE_DOWNLOAD_RUN="paired-catalog",
 )
+AFTERSHOCK_SEQUENCES = 3
 NO_ARRAY = (
     "STOP: too few stations found.",
     "No array has sufficient archived waveforms",
@@ -67,7 +68,7 @@ def aftershock_acquisition():
     Yield the CPU reservation for an event that must wait. Other earthquakes
     whose seismograms are ready can then be imaged while these records arrive.
     """
-    for number in range(3):
+    for number in range(AFTERSHOCK_SEQUENCES):
         handle = (RUN / f"aftershock-acquisition-{number}.lock").open("a")
         try:
             fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -417,6 +418,19 @@ def run():
     limit = max(1, min(50, int(caps().get("CPUS", 50))))
     with lock(RUN / "controller.lock"), ThreadPoolExecutor(max_workers=limit) as pool:
         for preset in ("fast", "full"):
+            # Full events with usable mainshock records first share three aftershock
+            # slots. Keep the rest in this controller until a slot opens, so a queued
+            # earthquake does not start Python, import ObsPy or reserve CPU and RAM.
+            calibration_events = {
+                name for name in catalog
+                if preset == "full"
+                and settings(destination(name, "fast") / "outcome.tsv")["arrays"] != "0"
+            }
+
+            def needs_aftershocks(name):
+                receipt = RUN / "calibration-complete" / (name + ".json")
+                return name in calibration_events and not receipt.is_file()
+
             active = {}
             retry = {}
             last_publish = 0
@@ -434,6 +448,7 @@ def run():
                 if not waiting and not active:
                     break
                 live = sum(not (PAST / n / "render-state.json").is_file() for n in active.values())
+                acquiring = sum(needs_aftershocks(n) for n in active.values())
                 for name in waiting:
                     if len(active) >= limit:
                         break
@@ -442,7 +457,11 @@ def run():
                     online = not (PAST / name / "render-state.json").is_file()
                     if online and live >= 2:
                         continue
+                    needs_slot = needs_aftershocks(name)
+                    if needs_slot and acquiring >= AFTERSHOCK_SEQUENCES:
+                        continue
                     live += online
+                    acquiring += needs_slot
                     active[pool.submit(guard, catalog[name], preset)] = name
                 if not active:
                     time.sleep(12)
