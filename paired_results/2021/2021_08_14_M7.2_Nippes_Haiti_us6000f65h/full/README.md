@@ -16,3 +16,5 @@ Rupture migration by array · [BP](2021_08_14_M7.2_Nippes_Haiti_us6000f65h_BP_fi
 | North America (azimuth 215°) | 15 | 0.25–1 | Ordinary iasp91. 3 eligible nearby earthquakes | [P records](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_stations_and_P.pdf) · [roster](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_stations.tsv) | [BP](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_BP_fig2_summary.pdf) · [MUSIC](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_MUSIC_fig2_summary.pdf) | [BP](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_BP_fig4_resolution.pdf) · [MUSIC](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_MUSIC_fig4_resolution.pdf) | [BP](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_BP.mp4) · [MUSIC](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_MUSIC.mp4) · [paired](NA_az215/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_NA_az215_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.pdf)
