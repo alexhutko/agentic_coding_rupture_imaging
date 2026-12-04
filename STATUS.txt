@@ -1,12 +1,12 @@
-RUPTURE IMAGING   2026-12-04 15:30:00 UTC
-AI dollars, estimated  $494.90 cumulative | cap $1000
-AI time, estimated     max/standard 15.09 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              203.8487 core-h | now 34.1 busy | peak 50.9 | cap 50
-CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:40:03 UTC
+AI dollars, estimated  $499.92 cumulative | cap $1000
+AI time, estimated     max/standard 15.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              207.2491 core-h | now 9.0 busy | peak 50.9 | cap 50
+CPU allocation         9 reserved (9 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.97 GB | cap 500 GB
-AI estimate through    2026-12-04 15:30:00 UTC | unpriced or missing 0
-Active worker groups   50 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           298.45 GB | cap 500 GB
+AI estimate through    2026-12-04 15:39:56 UTC | unpriced or missing 0
+Active worker groups   9 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  BP, MUSIC and CS catalog, fast preset. Four-method reference study
@@ -17,7 +17,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-BP, MUSIC and CS        Fast 2/401 | full 0/401 event outcomes
+BP, MUSIC and CS        Fast 61/401 | full 0/401 event outcomes
 Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock calibration
                        only in full
 One-second revisions   656 earlier event/preset runs checked | 656 pushed
@@ -27,18 +27,18 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator decision is pending. Published multi-CMT limits
-                       include the late northern Sumatra rupture and the late Tohoku
-                       centroid.
+Current constraint     No investigator decision is pending. The catalog queues work under
+                       the shared host limits.
 Questions for operator  No investigator decision is pending. | Current_sticking_points.md
-All 401 BP/MUSIC events have outcomes in both presets. Checking the multi-CMT source counts
-                       and record lengths against the literature and assessing additional P
-                       arrays.
-Eight multi-CMT inversions were tested on independently downloaded stations. The same six
-                       earthquakes have four-method maps and one-second movies.
-Next milestone         Publish the source-count and short-record tests with the regional
-                       station coverage, four-method figures and credited method guides.
-Forecast               One-CPU multi-CMT on prepared displacement and PREM Green functions
-                       took 4.5–5.4 s fast on three cases and 7.8–17.2 s full for ordinary
-                       reference records. Nine-hour Sumatra took 127 s. Downloads took
-                       2.5–3.9 minutes.
+The new three-method catalog is imaging all usable arrays from retained waveforms. Five
+                       additional regional apertures are tested at each eligible earthquake.
+Eight long-period moment inversions and six four-method comparisons have measured station
+                       tests, source mechanisms and one-second movies.
+Next milestone         Follow catalog_comparisons/README.md and the three-method controller
+                       and print receipts. Fast runs first. Full follows with aftershock
+                       corrections where independent locations support them. Check failed
+                       event or movie receipts before submitting a duplicate.
+Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
+                       s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
+                       (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
+                       of records or 14/127 s with nine hours fitted.
