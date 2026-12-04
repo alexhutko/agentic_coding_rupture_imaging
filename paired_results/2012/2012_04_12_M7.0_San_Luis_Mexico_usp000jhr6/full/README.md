@@ -14,5 +14,3 @@ Rupture migration by array · [BP](2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_BP
 | Alaska (azimuth 345°) | 53 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_stations_and_P.pdf) · [roster](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_stations.tsv) | [BP](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_BP_fig2_summary.pdf) · [MUSIC](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_MUSIC_fig2_summary.pdf) | [BP](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_BP_fig4_resolution.pdf) · [MUSIC](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_MUSIC_fig4_resolution.pdf) | [BP](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_BP.mp4) · [MUSIC](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_MUSIC.mp4) · [paired](AK_az345/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_AK_az345_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
-
-[Print event page](../../../../pdfs/paired_results/2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/full/README.pdf)
