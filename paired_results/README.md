@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 383/401 · Full 0/401
+Completed outcomes · Fast 385/401 · Full 0/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -211,7 +211,9 @@ Completed outcomes · Fast 383/401 · Full 0/401
 | 2012-12-07 · M 7.3 - 234 km SE of ?funato, Japan | [4 arrays](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/fast/README.md) | Pending |
 | 2012-12-10 · M 7.1 - Banda Sea | [6 arrays](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/fast/README.md) | Pending |
 | 2013-01-05 · M 7.5 - 110 km SW of Edna Bay, Alaska | [4 arrays](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/fast/README.md) | Pending |
+| 2013-02-06 · M 8.0 - 2013 Santa Cruz Islands Earthquake | [1 arrays](2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/fast/README.md) | Pending |
 | 2013-02-06 · M 7.1 - 112 km WSW of Lata, Solomon Islands | [3 arrays](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/fast/README.md) | Pending |
+| 2013-02-06 · M 7.0 - 33 km NW of Lata, Solomon Islands | [1 arrays](2013/2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts/fast/README.md) | Pending |
 | 2013-02-08 · M 7.1 - 32 km SE of Lata, Solomon Islands | [3 arrays](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/fast/README.md) | Pending |
 | 2013-04-06 · M 7.0 - 260 km WSW of Abepura, Indonesia | [5 arrays](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/fast/README.md) | Pending |
 | 2013-04-16 · M 7.7 - 79 km ESE of Kh?sh, Iran | [7 arrays](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/fast/README.md) | Pending |
