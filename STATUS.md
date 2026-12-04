@@ -3,21 +3,22 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-04 15:20:00 UTC
-AI dollars, estimated  $490.57 cumulative | cap $1000
-AI time, estimated     max/standard 14.92 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              202.2329 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 15:30:00 UTC
+AI dollars, estimated  $494.90 cumulative | cap $1000
+AI time, estimated     max/standard 15.09 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              203.8487 core-h | now 34.1 busy | peak 50.9 | cap 50
+CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.58 GB | cap 500 GB
-AI estimate through    2026-12-04 15:19:40 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           296.97 GB | cap 500 GB
+AI estimate through    2026-12-04 15:30:00 UTC | unpriced or missing 0
+Active worker groups   50 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Testing multi-CMT record length and source count, regional P
-    coverage
-                       and frequency selection.
+Phase                  BP, MUSIC and CS catalog, fast preset. Four-method reference
+    study
+                       published.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -25,6 +26,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
+BP, MUSIC and CS        Fast 2/401 | full 0/401 event outcomes
 Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock
     calibration
                        only in full
@@ -36,8 +38,9 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     Inspect the paired catalog index for event outcomes, figures and
-                       aftershock assessments.
+Current constraint     No investigator decision is pending. Published multi-CMT limits
+                       include the late northern Sumatra rupture and the late Tohoku
+                       centroid.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
 All 401 BP/MUSIC events have outcomes in both presets. Checking the multi-CMT source
