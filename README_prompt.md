@@ -6,15 +6,15 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-04 13:20:00 UTC
+RUPTURE IMAGING   2026-12-04 13:30:00 UTC
 AI dollars, estimated  $480.35 cumulative | cap $1000
 AI time, estimated     max/standard 14.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              201.8006 core-h | now 0.8 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+Local CPU              201.8685 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           296.42 GB | cap 500 GB
+Project disk           296.47 GB | cap 500 GB
 AI estimate through    2026-12-04 08:20:56 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -28,7 +28,7 @@ Backprojection         11/11 reference images complete | 353/390 catalog-only im
 50 Hz nearest sample   11/11 reference events | 353/390 catalog-only
 10 km station spacing  11/11 reference events | 353/390 catalog-only
 0.26 of shortest period 11/11 reference events | 353/390 catalog-only
-Paired BP and MUSIC     Fast 401/401 event outcomes | full 400/401 | aftershock
+Paired BP and MUSIC     Fast 401/401 event outcomes | full 401/401 | aftershock
     calibration
                        only in full
 One-second revisions   656 earlier event/preset runs checked | 656 pushed
@@ -39,9 +39,8 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Other event outcomes   0 imaging | 0 insufficient data | 37 provider-limited or failed
                        acquisition | 0 execution errors
-Current constraint     No investigator decision is pending. Published multi-CMT limits
-                       include the late northern Sumatra rupture and the late Tohoku
-                       centroid.
+Current constraint     Inspect the paired catalog index for event outcomes, figures and
+                       aftershock assessments.
 Questions for operator  No investigator decision is pending. |
     Current_sticking_points.md
 Reference validation is complete for second-root BP, MUSIC, compressive sensing and
