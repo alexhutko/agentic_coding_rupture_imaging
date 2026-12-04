@@ -1,0 +1,4 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status
+usp000h09t	2009-08-13T09:21:35.750Z	14.052	92.821	35	5.9		reviewed
+usp000h0cf	2009-08-14T19:39:49.900Z	13.961	93.023	25.6	5		reviewed
+usp000h3pb	2009-11-02T21:35:44.360Z	14.032	92.968	15.7	5.4		reviewed
