@@ -7,13 +7,13 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-04 07:40:00 UTC
-AI dollars, estimated  $459.55 cumulative | cap $1000
-AI time, estimated     max/standard 13.95 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              195.0027 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-04 07:50:00 UTC
+AI dollars, estimated  $464.10 cumulative | cap $1000
+AI time, estimated     max/standard 14.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              195.8121 core-h | now 4.3 busy | peak 50.9 | cap 50
+CPU allocation         7 reserved (7 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           284.68 GB | cap 500 GB
+Project disk           285.93 GB | cap 500 GB
 Phase                  Developing and validating multiple centroid moment tensors. Full
                        paired catalog processing continues.
 Published BP media      364/401 earthquakes | 7,981 figures | 1,456 movies on GitHub
