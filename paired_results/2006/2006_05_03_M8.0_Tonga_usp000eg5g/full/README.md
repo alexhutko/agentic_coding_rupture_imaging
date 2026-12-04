@@ -18,3 +18,5 @@ Rupture migration by array · [BP](2006_05_03_M8.0_Tonga_usp000eg5g_BP_fig5_arra
 | Global (GSN) | 34 | 0.05–0.25 | Ordinary iasp91. Aftershock origin catalog unavailable (DownloadStopped) | [P records](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_stations_and_P.pdf) · [roster](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_stations.tsv) | [BP](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_BP_fig2_summary.pdf) · [MUSIC](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_MUSIC_fig2_summary.pdf) | [BP](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_BP_fig4_resolution.pdf) · [MUSIC](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_MUSIC_fig4_resolution.pdf) | [BP](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_BP.mp4) · [MUSIC](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_MUSIC.mp4) · [paired](GLOBAL_LF/2006_05_03_M8.0_Tonga_usp000eg5g_GLOBAL_LF_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.pdf)
