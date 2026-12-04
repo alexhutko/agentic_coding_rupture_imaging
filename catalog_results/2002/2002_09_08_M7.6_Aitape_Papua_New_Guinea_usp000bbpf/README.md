@@ -10,13 +10,13 @@ Aitape Papua New Guinea. Figure 5. All arrays for the event of 2002-09-08T18:44:
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Asia (azimuth 325°)
+## Asia (azimuth 325°) (N=93)
 
 N stations = 93. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AS_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Aitape Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 93 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aitape Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 15 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 93 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 325°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aitape_Papua_New_Guinea_fig2_summary_AS_az325.pdf)**
 
@@ -30,21 +30,17 @@ Aitape Papua New Guinea. Figure 3. Rupture speed estimate for the event of 2002-
 
 Aitape Papua New Guinea. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.98107 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Asia (azimuth 325°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Aitape_Papua_New_Guinea_fig6_linear_vs_root_AS_az325.pdf)**
-
-Aitape Papua New Guinea. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Asia (azimuth 325°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Aitape_Papua_New_Guinea_anim_AS_az325.mp4)**
 
 Movie. Aitape Papua New Guinea. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Asia (azimuth 325°). N stations = 93. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Australia (azimuth 125°)
+## Australia (azimuth 125°) (N=31)
 
 N stations = 31. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AU_az125.pdf)**
 
-Figure 1. Vertical P seismograms for Aitape Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aitape Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 31 peak-normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aitape_Papua_New_Guinea_fig2_summary_AU_az125.pdf)**
 
@@ -52,27 +48,23 @@ Figure 2. Aitape Papua New Guinea. Time-integrated beam power is normalized to i
 
 **[Rupture migration](Aitape_Papua_New_Guinea_fig3_velocity_AU_az125.pdf)**
 
-Aitape Papua New Guinea. Figure 3. Rupture speed estimate for the event of 2002-09-08T18:44:23, array AU_az125. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. On a measurable backward branch, dotted black and dashed purple lines show the origin-constrained and free-intercept fits to the same points. A positive backward speed denotes motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 3. Aitape Papua New Guinea. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Source snapshots and array response](Aitape_Papua_New_Guinea_fig4_arf_AU_az125.pdf)**
 
 Aitape Papua New Guinea. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.98107 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Aitape_Papua_New_Guinea_fig6_linear_vs_root_AU_az125.pdf)**
-
-Aitape Papua New Guinea. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Aitape_Papua_New_Guinea_anim_AU_az125.mp4)**
 
 Movie. Aitape Papua New Guinea. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Australia (azimuth 125°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Alaska (azimuth 5°)
+## Alaska (azimuth 5°) (N=13)
 
 N stations = 13. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AK_az005.pdf)**
 
-Figure 1. Vertical P seismograms for Aitape Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 5°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aitape Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 13 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 5°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aitape_Papua_New_Guinea_fig2_summary_AK_az005.pdf)**
 
@@ -86,21 +78,17 @@ Aitape Papua New Guinea. Figure 3. Rupture speed estimate for the event of 2002-
 
 Aitape Papua New Guinea. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.98107 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 5°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Aitape_Papua_New_Guinea_fig6_linear_vs_root_AK_az005.pdf)**
-
-Aitape Papua New Guinea. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 5°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Aitape_Papua_New_Guinea_anim_AK_az005.mp4)**
 
 Movie. Aitape Papua New Guinea. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Alaska (azimuth 5°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Global (GSN)
+## Global (GSN) (N=35)
 
 N stations = 35. P-wave passband 0.05–0.25 Hz.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Aitape Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 35. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Aitape Papua New Guinea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 13 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 35. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Aitape_Papua_New_Guinea_fig2_summary_GLOBAL_LF.pdf)**
 
@@ -108,15 +96,11 @@ Figure 2. Aitape Papua New Guinea. Time-integrated beam power is normalized to i
 
 **[Rupture migration](Aitape_Papua_New_Guinea_fig3_velocity_GLOBAL_LF.pdf)**
 
-Aitape Papua New Guinea. Figure 3. Rupture speed estimate for the event of 2002-09-08T18:44:23, array GLOBAL_LF. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. On a measurable backward branch, dotted black and dashed purple lines show the origin-constrained and free-intercept fits to the same points. A positive backward speed denotes motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Global (GSN). N stations = 35. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 3. Aitape Papua New Guinea. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. Global (GSN). N stations = 35. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Source snapshots and array response](Aitape_Papua_New_Guinea_fig4_arf_GLOBAL_LF.pdf)**
 
 Aitape Papua New Guinea. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.98107 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Global (GSN). N stations = 35. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Aitape_Papua_New_Guinea_fig6_linear_vs_root_GLOBAL_LF.pdf)**
-
-Aitape Papua New Guinea. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Global (GSN). N stations = 35. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Aitape_Papua_New_Guinea_anim_GLOBAL_LF.mp4)**
 
