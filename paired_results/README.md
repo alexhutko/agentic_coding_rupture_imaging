@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 287/401
+Completed outcomes · Fast 401/401 · Full 289/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -272,7 +272,7 @@ Completed outcomes · Fast 401/401 · Full 287/401
 | 2016-08-12 · M 7.2 - southeast of the Loyalty Islands | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/fast/README.md) | [1 arrays](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md) |
 | 2016-08-19 · M 7.4 - South Georgia Island region | [3 arrays](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/fast/README.md) | [3 arrays](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/full/README.md) |
 | 2016-08-29 · M 7.1 - north of Ascension Island | [2 arrays](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/fast/README.md) | [2 arrays](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md) |
-| 2016-09-01 · M 7.0 - 175 km NE of Gisborne, New Zealand | [1 arrays](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/fast/README.md) | Pending |
+| 2016-09-01 · M 7.0 - 175 km NE of Gisborne, New Zealand | [1 arrays](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/fast/README.md) | [1 arrays](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) |
 | 2016-11-13 · M 7.8 - 53 km NNE of Amberley, New Zealand | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/fast/README.md) | [7 arrays](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/README.md) |
 | 2016-12-08 · M 7.8 - 69 km WSW of Kirakira, Solomon Islands | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/fast/README.md) | [1 arrays](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) |
 | 2016-12-17 · M 7.9 - 140 km E of Kokopo, Papua New Guinea | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/fast/README.md) | [2 arrays](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md) |
@@ -297,7 +297,7 @@ Completed outcomes · Fast 401/401 · Full 287/401
 | 2018-09-28 · M 7.5 - 72 km N of Palu, Indonesia | [6 arrays](2018/2018_09_28_M7.5_Palu_us1000h3p4/fast/README.md) | Pending |
 | 2018-10-10 · M 7.0 - 119 km E of Kimbe, Papua New Guinea | [5 arrays](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/fast/README.md) | [5 arrays](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) |
 | 2018-11-30 · M 7.1 - 1 km SE of Point MacKenzie, Alaska | [7 arrays](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/fast/README.md) | Pending |
-| 2018-12-05 · M 7.5 - 166 km ESE of Tadine, New Caledonia | [7 arrays](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/fast/README.md) | Pending |
+| 2018-12-05 · M 7.5 - 166 km ESE of Tadine, New Caledonia | [7 arrays](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/fast/README.md) | [7 arrays](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/full/README.md) |
 | 2018-12-11 · M 7.1 - South Sandwich Islands region | [5 arrays](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/fast/README.md) | Pending |
 | 2018-12-20 · M 7.3 - 187 km SE of Ust’-Kamchatsk Staryy, Russia | [6 arrays](2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/fast/README.md) | Pending |
 | 2018-12-29 · M 7.0 - 96 km ESE of Pondaguitan, Philippines | [6 arrays](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/fast/README.md) | [6 arrays](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md) |
