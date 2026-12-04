@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 168/401
+Completed outcomes · Fast 401/401 · Full 170/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -156,11 +156,11 @@ Completed outcomes · Fast 401/401 · Full 168/401
 | 2010-02-26 · M 7.0 - 70 km SE of Katsuren-haebaru, Japan | [5 arrays](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/fast/README.md) | [5 arrays](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) |
 | 2010-02-27 · M 8.8 - 2010 Maule, Chile Earthquake | [6 arrays](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/fast/README.md) | Pending |
 | 2010-02-27 · M 7.4 - 124 km W of Lebu, Chile | [2 arrays](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/fast/README.md) | [2 arrays](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md) |
-| 2010-03-11 · M 7.0 - 52 km NW of Santa Cruz, Chile | [3 arrays](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/fast/README.md) | Pending |
+| 2010-03-11 · M 7.0 - 52 km NW of Santa Cruz, Chile | [3 arrays](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/fast/README.md) | [3 arrays](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/full/README.md) |
 | 2010-04-04 · M 7.2 - The 2010 Sierra El Mayor, B.C., Mexico Earthquake | [5 arrays](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/fast/README.md) | [5 arrays](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/full/README.md) |
 | 2010-04-06 · M 7.8 - 75 km E of Sinabang, Indonesia | [5 arrays](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/fast/README.md) | [5 arrays](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.md) |
 | 2010-05-09 · M 7.2 - 45 km SSW of Meulaboh, Indonesia | [4 arrays](2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/fast/README.md) | [4 arrays](2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md) |
-| 2010-05-27 · M 7.2 - 100 km WNW of Sola, Vanuatu | [5 arrays](2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/fast/README.md) | Pending |
+| 2010-05-27 · M 7.2 - 100 km WNW of Sola, Vanuatu | [5 arrays](2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/fast/README.md) | [5 arrays](2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) |
 | 2010-06-12 · M 7.5 - Nicobar Islands, India region | [5 arrays](2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/fast/README.md) | Pending |
 | 2010-06-16 · M 7.0 - 121 km SSE of Biak, Indonesia | [4 arrays](2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/fast/README.md) | Pending |
 | 2010-07-18 · M 7.3 - New Britain region, Papua New Guinea | [5 arrays](2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/fast/README.md) | Pending |
