@@ -20,7 +20,7 @@ ES	28	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/network
 FR	10	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
 G	7	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GB	7	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
-GE	19	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GE	24	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GR	24	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
 GU	1	Regional Seismic Network of North Western Italy	10.7914/SN/GU	https://www.fdsn.org/networks/detail/GU/
 HA	6	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
@@ -49,12 +49,13 @@ NS	5	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/net
 OE	9	Austrian Seismic Network	10.7914/SN/OE	https://www.fdsn.org/networks/detail/OE/
 PM	2	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
 PO	1	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
-PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PS	3	Pacific21		https://www.fdsn.org/networks/detail/PS/
 RO	13	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 SK	1	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
 SX	8	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
 TA	374	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TH	5	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=TH
+TW	1	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 UK	1	UK Schools Seismic Network		https://www.fdsn.org/networks/detail/UK/
 UO	3	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
 US	28	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
@@ -82,7 +83,7 @@ YI	20	SIMBAAD-Etransect (Seismic Imaging of the Mantle Beneath the Anatolian-Aeg
 YU	5	Northern California Delta	10.7914/SN/YU_2006	https://www.fdsn.org/networks/detail/YU_2006/
 YV	5	Multidisciplinary Observations Of Subduction	10.7914/SN/YV_2006	https://www.fdsn.org/networks/detail/YV_2006/
 YW	18	Resolving structural control of episodic tremor and slip along the length of Cascadia	10.7914/SN/YW_2007	https://www.fdsn.org/networks/detail/YW_2007/
-ZB	1	Sumatra Segmentation and Aftershocks Deployment	10.7914/h3xt-a129	https://www.fdsn.org/networks/detail/ZB_2007/
+ZB	32	Sumatra Segmentation and Aftershocks Deployment	10.7914/h3xt-a129	https://www.fdsn.org/networks/detail/ZB_2007/
 ZG	10	Origin of the Columbia River Basalts and Uplift of the Wallowa Mountains	10.7914/SN/ZG_2006	https://www.fdsn.org/networks/detail/ZG_2006/
 ZV	17	Northeast Tibet Plateau Seismic Experiment	10.7914/SN/ZV_2008	https://www.fdsn.org/networks/detail/ZV_2008/
 ZX	1	Boulby Cliffs		https://www.fdsn.org/networks/detail/ZX_2008/
