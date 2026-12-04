@@ -2,7 +2,7 @@
 
 Each event page compares coherent P radiation on the same stations and source grid. Fast runs use ordinary iasp91 P travel times. The full pass follows the fast catalog and uses checked aftershock corrections where available. Each array links both movies, the synchronized comparison, P records, point-source response and rupture history.
 
-Completed outcomes · Fast 401/401 · Full 35/401
+Completed outcomes · Fast 401/401 · Full 37/401
 
 [Run the methods](../guides/README.md) · [Aftershock calibration](../validation/sebp/README.md)
 
@@ -98,7 +98,7 @@ Completed outcomes · Fast 401/401 · Full 35/401
 | 2006-01-27 · M 7.6 - 196 km S of Ambon, Indonesia | [5 arrays](2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/fast/README.md) | Pending |
 | 2006-02-22 · M 7.0 - 160 km SE of Chipinge, Zimbabwe | [6 arrays](2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/fast/README.md) | Pending |
 | 2006-04-20 · M 7.6 - 80 km NE of Tilichiki, Russia | [7 arrays](2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/fast/README.md) | Pending |
-| 2006-05-03 · M 8.0 - 2006 Tonga Earthquake | [6 arrays](2006/2006_05_03_M8.0_Tonga_usp000eg5g/fast/README.md) | Pending |
+| 2006-05-03 · M 8.0 - 2006 Tonga Earthquake | [6 arrays](2006/2006_05_03_M8.0_Tonga_usp000eg5g/fast/README.md) | [6 arrays](2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.md) |
 | 2006-05-16 · M 7.4 - Kermadec Islands region | [6 arrays](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/fast/README.md) | Pending |
 | 2006-07-17 · M 7.7 - 226 km SSW of Singaparna, Indonesia | [4 arrays](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/fast/README.md) | Pending |
 | 2006-08-20 · M 7.0 - Scotia Sea | [2 arrays](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/fast/README.md) | Pending |
@@ -114,7 +114,7 @@ Completed outcomes · Fast 401/401 · Full 35/401
 | 2007-09-02 · M 7.2 - 97 km S of Lata, Solomon Islands | [4 arrays](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/fast/README.md) | Pending |
 | 2007-09-12 · M 8.4 - 122 km SW of Bengkulu, Indonesia | [5 arrays](2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/fast/README.md) | Pending |
 | 2007-09-12 · M 7.9 - 87 km SW of Sungai Penuh, Indonesia | [5 arrays](2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/fast/README.md) | Pending |
-| 2007-09-13 · M 7.0 - 153 km SSW of Padang, Indonesia | [5 arrays](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/fast/README.md) | Pending |
+| 2007-09-13 · M 7.0 - 153 km SSW of Padang, Indonesia | [5 arrays](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/fast/README.md) | [5 arrays](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) |
 | 2007-09-28 · M 7.5 - Volcano Islands, Japan region | [6 arrays](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/fast/README.md) | [6 arrays](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/full/README.md) |
 | 2007-09-30 · M 7.4 - Auckland Islands, New Zealand region | [2 arrays](2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/fast/README.md) | Pending |
 | 2007-10-31 · M 7.2 - Pagan region, Northern Mariana Islands | [6 arrays](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/fast/README.md) | Pending |
