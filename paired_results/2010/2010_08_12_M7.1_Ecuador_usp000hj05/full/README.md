@@ -15,3 +15,5 @@ Rupture migration by array · [BP](2010_08_12_M7.1_Ecuador_usp000hj05_BP_fig5_ar
 | North America (azimuth 340°) | 12 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_stations_and_P.pdf) · [roster](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_stations.tsv) | [BP](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_BP_fig2_summary.pdf) · [MUSIC](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_MUSIC_fig2_summary.pdf) | [BP](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_BP_fig4_resolution.pdf) · [MUSIC](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_MUSIC_fig4_resolution.pdf) | [BP](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_BP.mp4) · [MUSIC](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_MUSIC.mp4) · [paired](NA_az340/2010_08_12_M7.1_Ecuador_usp000hj05_NA_az340_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.pdf)
