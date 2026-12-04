@@ -387,7 +387,8 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
             try:
                 origins = candidates(main, root, cache, period)
             except (FileNotFoundError, RequestException) as exc:
-                reason = "Nearby earthquake catalog unavailable (" + type(exc).__name__ + ")"
+                reason = ("No archived list of nearby earthquakes for this event." if offline
+                          else "The earthquake catalog did not return the nearby events.")
                 origins = []
             else:
                 # A regional catalog can place a shallow hypocenter above sea level.

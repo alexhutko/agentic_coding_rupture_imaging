@@ -51,7 +51,7 @@ For each trial source we vary location, time or half duration and solve jointly 
 
 ![Long-period station distribution and observed and predicted Wharton displacement](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.png)
 
-**2012 M8.6 Wharton Basin.** The map shows which stations determined the tensors and which stations tested them. The seismograms compare observed with predicted displacement. Agreement in phase and amplitude at the withheld stations supports the two episodes. Their moment partition and absolute positions differ from the published solution. [Full-size figure](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.pdf) · [New-station predictions](../validation/multi-cmt/events/Wharton/new_station_predictions.tsv)
+**2012-04-11 M8.6 Wharton Basin.** The map shows which stations determined the tensors and which stations tested them. The seismograms compare observed with predicted displacement. Agreement in phase and amplitude at the withheld stations supports the two episodes. Their moment partition and absolute positions differ from the published solution. [Full-size figure](../validation/multi-cmt/events/Wharton/Wharton_stations_and_displacement.pdf) · [New-station predictions](../validation/multi-cmt/events/Wharton/new_station_predictions.tsv)
 
 ## Compare with P-wave radiation
 

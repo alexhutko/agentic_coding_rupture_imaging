@@ -23,7 +23,7 @@ from review_catalog_mccc import choose_endpoint, stack_amplitude, table
 EVENT = "2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s"
 
 
-def run(project, out):
+def run(project, out, processed_records=None):
     event = project / "results/backprojection" / EVENT
     cache = project / "data/backprojection" / EVENT
     state = json.loads((event / "render-state.json").read_text())
@@ -50,14 +50,26 @@ def run(project, out):
         ]
     )
     ix = np.array([lookup[s] for s in ids])
-    low, band, broad, t0, dt, keep, _, snr, _ = bp_data.preprocess(
-        all_stations, ix, ev, str(cache), par["t_end"], 0.25, 1.0, 2.0, sample_rate=50.0
-    )
-    low, band, broad = [
-        signal.resample_poly(x, 1, round(0.1 / dt), axis=-1).astype("f4")
-        for x in (low, band, broad)
-    ]
-    dt = 0.1
+    if processed_records:
+        # This test varies the correlation window. Reuse the original filtered
+        # records in their original order when that archive is available.
+        with np.load(processed_records, allow_pickle=False) as saved:
+            if not np.array_equal(ids, saved["sid"]):
+                raise ValueError("The archived channels differ from the event roster")
+            low, band, broad = (saved[key] for key in ("lo", "band", "broad"))
+            t0, dt = float(saved["t0"]), float(saved["dt"])
+            keep, snr = saved["keep"], saved["snr"]
+        if not np.isclose(dt, 0.1):
+            raise ValueError("The window comparison uses 10 Hz filtered records")
+    else:
+        low, band, broad, t0, dt, keep, _, snr, _ = bp_data.preprocess(
+            all_stations, ix, ev, str(cache), par["t_end"], 0.25, 1.0, 2.0, sample_rate=50.0
+        )
+        low, band, broad = [
+            signal.resample_poly(x, 1, round(0.1 / dt), axis=-1).astype("f4")
+            for x in (low, band, broad)
+        ]
+        dt = 0.1
     pilot = bp_align.align_array(low, band, t0, dt, keep, par, False, False)
     good = pilot["keep"]
     seconds, stack = stack_amplitude(
@@ -149,5 +161,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("project", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument("--processed-records", type=Path, help="original 10 Hz window-test records in station-table order")
     a = p.parse_args()
-    run(a.project, a.output)
+    run(a.project, a.output, a.processed_records)

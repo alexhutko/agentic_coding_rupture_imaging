@@ -123,7 +123,7 @@ def publish(src, target, archive, input_dir):
         movie = event_filename(ev, "anim_" + name)
         for ext in (".mp4", ".txt"):
             shutil.copy2(src / (movie + ext), folder / (movie + ext))
-        page.append(f"**Movie.** {caption(src, movie)} [View movie]({movie}.mp4)")
+        page.append(f"{caption(src, movie)} [Second-root BP rupture migration, {area} (N={r['n_used']})]({movie}.mp4)")
         tables = []
         for base, desc in [
             (f"stations_{name}.txt", "Station decisions and shifts"),
@@ -142,6 +142,14 @@ def publish(src, target, archive, input_dir):
                 + "\n"
             )
             if base.startswith("stations_"):
+                # The station roster is wide. Supply a wrapped copy beside its
+                # machine-readable original when publishing in the checkout.
+                if (folder / base).resolve().is_relative_to(ROOT):
+                    import sys
+                    if str(ROOT) not in sys.path:
+                        sys.path.insert(0, str(ROOT))
+                    from resource_monitoring.print_docs import wrapped_markdown
+                    wrapped_markdown((folder / base).resolve())
                 tables.append(f"[{desc}, wrapped]({Path(base).stem}.md) · [Plain text]({base})")
             else:
                 tables.append(f"[{desc}]({base})")
