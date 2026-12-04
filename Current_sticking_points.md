@@ -1,6 +1,6 @@
 # Current sticking points
 
-**Current work, 4 December 2026.** No investigator decision is pending. Both BP/MUSIC catalog runs have an outcome for all 401 earthquakes. The new catalog images BP, MUSIC and CS on each usable array, starting with fast and then full. Six reference earthquakes have four-method results with method-specific and common-band comparisons. [Live catalog](catalog_comparisons/README.md) · [Status](STATUS.md) · [Four-method figures](paper/comparisons/README.md)
+**4 December 2026.** No investigator decision is pending. The catalog is being rebuilt from the cached records with the full preset. The status report distinguishes finished reference comparisons from finished catalog earthquakes. [Live counts and resource use](STATUS_detailed.md) · [Catalog](catalog_comparisons/README.md)
 
 **Limits on interpretation.** The Sumatra first-hour and nine-hour models each miss part of the late northern moment release. The first-hour northern centroid moves 1,131 km when the stations change. At Tohoku two late centroids only 2 s apart move 251 and 579 km. At Wharton no individual P array tracks every fault jump. These are unresolved features of the data and inversion. [Sumatra and Tohoku tests](validation/multi-cmt/source-tests/README.md) · [Wharton P arrays](paper/comparisons/Wharton/README.md)
 
@@ -10,7 +10,7 @@
 
 The two MUSIC solvers select the same grid point in all 23 tested windows when they sum the same Fourier frequencies. Tohoku’s 0.25 Hz lower corner exposed a difference in default bin selection. [Direct solver comparison](validation/music-solver/README.md)
 
-For the Gorkha Alaska array, eight nearby earthquakes returned data at 34–36 mainshock stations each. Only one yielded enough coherent P arrivals for relocation. Full-resolution imaging therefore retains ordinary P times for this array. [Aftershock counts and location](validation/sebp/README.md#measuring-new-aftershock-records-in-the-full-preset)
+For the Gorkha Alaska array, eight nearby earthquakes returned data at 34–36 mainshock stations each. Only one yielded enough coherent P arrivals for relocation. Full-resolution imaging therefore retains ordinary P times for this array. [Aftershock counts and location](validation/sebp/README.md#earlier-earthquakes-and-aftershocks)
 
 | Issue | Measured effect and action |
 |---|---|

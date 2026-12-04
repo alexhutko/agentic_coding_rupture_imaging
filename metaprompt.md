@@ -53,7 +53,7 @@ Keep code, figures, method references and guides in Git with PDF copies of the R
 - [EarthScope backprojection products](https://data.earthscope.org/app/products/portal/back_projections)
 - [EarthScope backprojection viewer](https://data.earthscope.org/app/products/portal/viewer.html?key=back_projections)
 - [Koper, Hutko, Lay & Sufri (2012), Maule P, PP and PKIKP](https://doi.org/10.1029/2011JB008576)
-- [VanDecar & Crosson (1990), multichannel relative timing](https://doi.org/10.1785/BSSA0800010150)
+- [VanDecar & Crosson (1990), multichannel relative timing](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39)
 - [Yin & Denolle (2019), backprojection and source kinematics](https://doi.org/10.1093/gji/ggz048)
 - [Meng, Inbal & Ampuero (2011), Tohoku MUSIC](https://doi.org/10.1029/2011GL048118)
 - [Bao et al. (2019), Palu supershear](https://doi.org/10.1038/s41561-018-0297-z)
