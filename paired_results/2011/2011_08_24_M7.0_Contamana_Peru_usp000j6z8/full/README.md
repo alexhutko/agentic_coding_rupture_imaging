@@ -14,3 +14,5 @@ Rupture migration by array · [BP](2011_08_24_M7.0_Contamana_Peru_usp000j6z8_BP_
 | Africa (azimuth 120°) | 31 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_stations_and_P.pdf) · [roster](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_stations.tsv) | [BP](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_BP_fig2_summary.pdf) · [MUSIC](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_MUSIC_fig2_summary.pdf) | [BP](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_BP_fig4_resolution.pdf) · [MUSIC](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_MUSIC_fig4_resolution.pdf) | [BP](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_BP.mp4) · [MUSIC](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_MUSIC.mp4) · [paired](AF_az120/2011_08_24_M7.0_Contamana_Peru_usp000j6z8_AF_az120_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.pdf)

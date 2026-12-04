@@ -13,3 +13,5 @@ Rupture migration by array · [BP](2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_BP
 | Australia (azimuth 275°) | 13 | 0.25–1 | Ordinary iasp91. 0 eligible nearby earthquakes | [P records](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_stations_and_P.pdf) · [roster](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_stations.tsv) | [BP](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_BP_fig2_summary.pdf) · [MUSIC](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_MUSIC_fig2_summary.pdf) | [BP](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_BP_fig4_resolution.pdf) · [MUSIC](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_MUSIC_fig4_resolution.pdf) | [BP](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_BP.mp4) · [MUSIC](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_MUSIC.mp4) · [paired](AU_az275/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_AU_az275_comparison.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print event page](../../../../pdfs/paired_results/2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.pdf)
