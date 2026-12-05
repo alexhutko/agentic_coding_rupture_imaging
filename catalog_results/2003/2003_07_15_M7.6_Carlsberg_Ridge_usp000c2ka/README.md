@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 330°) (N=193)
 
-N stations = 193. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 193. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Carlsberg_Ridge_fig1_data_EU_az330.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Carlsberg Ridge. The opening and closing frames show time-integrated rela
 
 ## Northeast China (azimuth 50°) (N=81)
 
-N stations = 81. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 81. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Carlsberg_Ridge_fig1_data_NEC_az050.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Carlsberg Ridge. The opening and closing frames show time-integrated rela
 
 ## Asia (azimuth 0°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Carlsberg_Ridge_fig1_data_AS_az000.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Carlsberg Ridge. The opening and closing frames show time-integrated rela
 
 ## West Asia (azimuth 330°) (N=26)
 
-N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Carlsberg_Ridge_fig1_data_WA_az330.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Carlsberg Ridge. The opening and closing frames show time-integrated rela
 
 ## Global (GSN) (N=31)
 
-N stations = 31. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 31. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Carlsberg_Ridge_fig1_data_GLOBAL_LF.pdf)**
 

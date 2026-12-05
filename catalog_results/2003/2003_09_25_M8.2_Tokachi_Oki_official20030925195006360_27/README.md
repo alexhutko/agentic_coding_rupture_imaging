@@ -6,13 +6,15 @@ Origin 2003-09-25T19:50:06.360000Z at 41.815°, 143.910°, depth 27.0 km. [USGS 
 
 Station coverage for the M8.2 Tokachi Oki earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tokachi_Oki_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md)
+
 Tokachi Oki. Figure 5. All arrays for the event of 2003-09-25T19:50:06 (M 8.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Tokachi_Oki_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 325°) (N=156)
 
-N stations = 156. P-wave passband 0.25–1 Hz.
+N stations = 156. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Tokachi_Oki_fig1_data_EU_az325.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Tokachi Oki. The opening and closing frames show time-integrated relative
 
 ## North America (azimuth 40°) (N=168)
 
-N stations = 168. P-wave passband 0.25–1 Hz.
+N stations = 168. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tokachi_Oki_fig1_data_NA_az040.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Tokachi Oki. The opening and closing frames show time-integrated relative
 
 ## Asia (azimuth 275°) (N=92)
 
-N stations = 92. P-wave passband 0.25–1 Hz.
+N stations = 92. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Differential P times do not resolve the weaker horizontal direction within 20 km.
 
 **[Stations and P seismograms](Tokachi_Oki_fig1_data_AS_az275.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Tokachi Oki. The opening and closing frames show time-integrated relative
 
 ## Europe (azimuth 0°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tokachi_Oki_fig1_data_EU_az000.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Tokachi Oki. The opening and closing frames show time-integrated relative
 
 ## West Asia (azimuth 305°) (N=29)
 
-N stations = 29. P-wave passband 0.25–1 Hz.
+N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tokachi_Oki_fig1_data_WA_az305.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Tokachi Oki. The opening and closing frames show time-integrated relative
 
 ## Global (GSN) (N=47)
 
-N stations = 47. P-wave passband 0.05–0.25 Hz.
+N stations = 47. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tokachi_Oki_fig1_data_GLOBAL_LF.pdf)**
 

@@ -6,13 +6,15 @@ Origin 2003-01-22T02:06:34.610000Z at 18.770°, -104.104°, depth 24.0 km. [USGS
 
 Station coverage for the M7.6 Cuyutlan Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Cuyutlan_Mexico_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.md)
+
 Cuyutlan Mexico. Figure 5. All arrays for the event of 2003-01-22T02:06:34 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Cuyutlan_Mexico_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 30°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Cuyutlan_Mexico_fig1_data_EU_az030.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Cuyutlan Mexico. The opening and closing frames show time-integrated rela
 
 ## South America (azimuth 125°) (N=60)
 
-N stations = 60. P-wave passband 0.25–1 Hz.
+N stations = 60. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Cuyutlan_Mexico_fig1_data_SA_az125.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Cuyutlan Mexico. The opening and closing frames show time-integrated rela
 
 ## Alaska (azimuth 330°) (N=50)
 
-N stations = 50. P-wave passband 0.25–1 Hz.
+N stations = 50. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Cuyutlan_Mexico_fig1_data_AK_az330.pdf)**
 

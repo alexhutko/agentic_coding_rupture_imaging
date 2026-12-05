@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 340°) (N=145)
 
-N stations = 145. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 145. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_EU_az340.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Rat Islands Aleutian Islands Alaska. The opening and closing frames show 
 
 ## North America (azimuth 65°) (N=44)
 
-N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_NA_az065.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Rat Islands Aleutian Islands Alaska. The opening and closing frames show 
 
 ## Asia (azimuth 285°) (N=78)
 
-N stations = 78. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 78. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_AS_az285.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Rat Islands Aleutian Islands Alaska. The opening and closing frames show 
 
 ## East Asia (azimuth 235°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_JP_az235.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Rat Islands Aleutian Islands Alaska. The opening and closing frames show 
 
 ## Global (GSN) (N=55)
 
-N stations = 55. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 55. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Rat_Islands_Aleutian_Islands_Alaska_fig1_data_GLOBAL_LF.pdf)**
 

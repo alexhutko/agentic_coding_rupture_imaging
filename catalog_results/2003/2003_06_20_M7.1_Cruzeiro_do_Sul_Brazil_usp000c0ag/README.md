@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 335°) (N=107)
 
-N stations = 107. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 107. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Cruzeiro_do_Sul_Brazil_fig1_data_NA_az335.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Cruzeiro do Sul Brazil. The opening and closing frames show time-integrat
 
 ## Europe (azimuth 30°) (N=97)
 
-N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Cruzeiro_do_Sul_Brazil_fig1_data_EU_az030.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Cruzeiro do Sul Brazil. The opening and closing frames show time-integrat
 
 ## Global (GSN) (N=26)
 
-N stations = 26. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 26. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Cruzeiro_do_Sul_Brazil_fig1_data_GLOBAL_LF.pdf)**
 
