@@ -1,0 +1,3 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+GE	14	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+KC	2	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
