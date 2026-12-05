@@ -1,0 +1,31 @@
+quantity	value
+event	2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly
+methods	second_root_BP, MUSIC, CS
+cs_penalty_per_station	0.6
+band_Hz	(0.25, 1.0)
+fourier_bins_Hz	0.3,0.5,0.7,0.9
+observed_first_P_from_aligned_prediction_s	9.88
+clock	catalog origin and full-array mean differential P time
+depth_km	47.23
+spacing_km	2.0
+minimum_station_spacing_km	10.0
+first_P_CCC_window_s	9.08 16.88
+travel_time_model	iasp91
+bounds_lon_lat	-27.983036077338713 -22.08016392266129 -59.15027615792787 -55.98452384207213
+point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_triangle_width_s	3.5481338923357537
+waveform_dt_s	0.02
+absolute_beam_dt_s	0.26
+window_s	10.0
+source_step_s	1.0
+source_start_s	-10.0
+accepted_stations	23
+minimum_first_P_CCC	0.55
+reference_window_step_s	1.0
+source_end_s	150.0
+requested_source_end_s	150.0
+neighbor_radius_km	250.0
+skipped_trials	none
+sebp_input	none
+primary_travel_times	Ordinary 1-D P times
+calibration_assessment	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
