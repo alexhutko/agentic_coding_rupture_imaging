@@ -2,6 +2,8 @@
 
 Origin 2023-01-18T06:06:11.454000Z at 2.731°, 127.022°, depth 29.7 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000j553) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/full/README.md)
+
 ![Stations retained by each array](Tobelo_Indonesia_station_arrays.png)
 
 Station coverage for the M7.0 Tobelo Indonesia earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tobelo_Indonesia_station_arrays.pdf)
@@ -10,7 +12,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Africa (azimuth 260°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tobelo_Indonesia_fig1_data_AF_az260.pdf)**
 
