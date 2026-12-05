@@ -6,8 +6,8 @@ synthetic data.  No network access and no downloaded data are needed.
 Run from the project directory:
     ./codes/test_synthetic.py        (or .venv/bin/python codes/test_synthetic.py)
 Each test prints PASS or FAIL with the numbers it measured.  The exit
-status is 0 only if all tests pass.  The tests are the list in
-docs/BP_VERIFY.md section 2 (same numbering).
+status is 0 only if all thirteen tests pass. The same checks run under
+pytest, with each measurement reported if its tolerance is exceeded.
 
 Common setup (unless a test says otherwise)
     Epicenter at 0 N, 0 E, depth 20 km.  40 stations at random positions in
@@ -20,8 +20,9 @@ What these tests can and cannot show
     The synthetic arrival times are computed with the same travel-time
     table and distance formula as the stacking, so the tests check the
     logic (signs, indexing, windows, metrics), not the accuracy of the
-    Earth model or of the distance formula.  Tolerances are those written
-    in docs/BP_VERIFY.md; the ones for tests 5 and 7 are estimates.
+    Earth model or of the distance formula. Each check gives its tolerance.
+    The tolerances for the point-source response and unilateral rupture
+    tests are estimates.
 """
 
 import os
@@ -181,7 +182,7 @@ def metrics_for(sources, sta_lat, sta_lon, nroot=2):
 
 
 # ----------------------------------------------------------------------
-def test_01_point_source_off_center():
+def check_01_point_source_off_center():
     """Point source at (+0.5, -0.3) deg, tau = 20 s: found within one cell and 1 s, N = 1, 2, 4."""
     sta_lat, sta_lon = make_stations()
     tr = synthetic_traces(sta_lat, sta_lon, [(0.5, -0.3, 20.0, 1.0)])
@@ -200,7 +201,7 @@ def test_01_point_source_off_center():
     return ok, "; ".join(text)
 
 
-def test_02_point_source_at_hypocenter():
+def check_02_point_source_at_hypocenter():
     """Point source at the hypocenter, tau = 0: peak at the center cell at tau = 0 +- 0.5 s."""
     sta_lat, sta_lon = make_stations()
     tr = synthetic_traces(sta_lat, sta_lon, [(EV_LAT, EV_LON, 0.0, 1.0)])
@@ -214,7 +215,7 @@ def test_02_point_source_at_hypocenter():
     return ok, "; ".join(text)
 
 
-def test_03_two_sources():
+def check_03_two_sources():
     """Two equal sources 100 km and 30 s apart: two maxima, each within one cell and 1.5 s; linear amplitudes within 20%."""
     sta_lat, sta_lon = make_stations()
     lat2, lon2 = bp_stack.point_at(EV_LAT, EV_LON, 100.0 / bp_stack.KM_PER_DEG, 55.0)
@@ -251,7 +252,7 @@ def test_03_two_sources():
     return ok, "; ".join(text)
 
 
-def test_04_alignment():
+def check_04_alignment():
     """Random shifts +-2 s, noise at SNR 5, one inverted and one noise-only trace."""
     rng = np.random.default_rng(4)
     n_sta = 40
@@ -345,7 +346,7 @@ def test_04_alignment():
     return ok, "; ".join(text)
 
 
-def test_05_arf():
+def check_05_arf():
     """ARF: peak at the hypocenter at tau = 0; elongated toward the array; swims toward the array at about 1/p."""
     sta_lat, sta_lon = make_stations()
     tab_dist, tab_time = table()
@@ -387,7 +388,7 @@ def test_05_arf():
     return ok, "; ".join(text)
 
 
-def test_06_arf_band_and_root():
+def check_06_arf_band_and_root():
     """ARF 50% area: smaller at 0.5-2 Hz than at 0.25-1 Hz; smaller for the Nth-root stack than for linear."""
     sta_lat, sta_lon = make_stations()
     area = {}
@@ -413,7 +414,7 @@ def test_06_arf_band_and_root():
     return ok, text
 
 
-def test_07_unilateral():
+def check_07_unilateral():
     """Unilateral rupture, 100 km at 3 km/s: speed 3.0 +- 0.6, azimuth within 20 deg, percent unilateral > 80."""
     sta_lat, sta_lon = make_stations()
     ok = True
@@ -445,7 +446,7 @@ def test_07_unilateral():
     return ok, "; ".join(text)
 
 
-def test_08_bilateral():
+def check_08_bilateral():
     """Symmetric bilateral rupture, 60 km each way: percent unilateral < 30."""
     sta_lat, sta_lon = make_stations()
     sources = line_source(20.0, 60.0, 3.0, 5.0) + line_source(200.0, 60.0, 3.0, 5.0)[1:]
@@ -459,7 +460,7 @@ def test_08_bilateral():
     )
 
 
-def test_09_root_identity():
+def check_09_root_identity():
     """Identical traces: the Nth-root beam equals the input trace; N = 1 equals the linear beam."""
     rng = np.random.default_rng(9)
     one = rng.standard_normal(2001).astype(np.float32)
@@ -482,7 +483,7 @@ def test_09_root_identity():
     return ok, "; ".join(text)
 
 
-def test_10_thinning():
+def check_10_thinning():
     """Dense-patch thinning preserves isolated stations elsewhere in the array."""
     rng = np.random.default_rng(10)
     lat = np.r_[40 + rng.normal(0, 0.01, 100), 50 + np.arange(8)]
@@ -500,7 +501,7 @@ def test_10_thinning():
     return ok, "retained %d clustered and %d isolated stations" % (mask[:100].sum(), mask[-8:].sum())
 
 
-def test_11_ladders():
+def check_11_ladders():
     """Map extent grows with magnitude at constant 2 km spatial sampling."""
     pars = [
         bp_params.scale_by_magnitude(m, 20.0) for m in (6.9, 7.0, 7.9, 8.0, 8.8, 9.2)
@@ -514,7 +515,7 @@ def test_11_ladders():
     ), str([round(p["grid_hw"] * 111.195) for p in pars])
 
 
-def test_12_noise_only():
+def check_12_noise_only():
     """Noise only: the result must come out unresolved or grade D."""
     rng = np.random.default_rng(12)
     sta_lat, sta_lon = make_stations()
@@ -549,7 +550,7 @@ def test_12_noise_only():
     )
 
 
-def test_13_normalization_window():
+def check_13_normalization_window():
     """Normalization window: ends after the first common arrival, not on the flank of a later one."""
     rng = np.random.default_rng(13)
     n_sta = 30
@@ -599,24 +600,26 @@ def test_13_normalization_window():
     )
 
 
+CHECKS = (
+    check_01_point_source_off_center,
+    check_02_point_source_at_hypocenter,
+    check_03_two_sources,
+    check_04_alignment,
+    check_05_arf,
+    check_06_arf_band_and_root,
+    check_07_unilateral,
+    check_08_bilateral,
+    check_09_root_identity,
+    check_10_thinning,
+    check_11_ladders,
+    check_12_noise_only,
+    check_13_normalization_window,
+)
+
+
 if __name__ == "__main__":
-    tests = [
-        test_01_point_source_off_center,
-        test_02_point_source_at_hypocenter,
-        test_03_two_sources,
-        test_04_alignment,
-        test_05_arf,
-        test_06_arf_band_and_root,
-        test_07_unilateral,
-        test_08_bilateral,
-        test_09_root_identity,
-        test_10_thinning,
-        test_11_ladders,
-        test_12_noise_only,
-        test_13_normalization_window,
-    ]
     n_fail = 0
-    for test in tests:
+    for test in CHECKS:
         try:
             ok, text = test()
         except Exception as err:  # a crash is a failure, but the other tests still run
@@ -627,5 +630,14 @@ if __name__ == "__main__":
             "%s  %s\n      %s\n      -> %s"
             % ("PASS" if ok else "FAIL", test.__name__, test.__doc__.strip(), text)
         )
-    print("\n%d of %d tests passed" % (len(tests) - n_fail, len(tests)))
+    print("\n%d of %d tests passed" % (len(CHECKS) - n_fail, len(CHECKS)))
     sys.exit(1 if n_fail else 0)
+else:
+    import pytest
+
+    @pytest.mark.parametrize(
+        "measure", CHECKS, ids=[fn.__name__.removeprefix("check_") for fn in CHECKS]
+    )
+    def test_synthetic_backprojection(measure):
+        passed, measurements = measure()
+        assert passed, measurements
