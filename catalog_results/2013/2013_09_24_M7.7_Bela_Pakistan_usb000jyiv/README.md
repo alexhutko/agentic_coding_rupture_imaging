@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 315°) (N=371)
 
-N stations = 371. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
+N stations = 371. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bela_Pakistan_fig1_data_EU_az315.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Bela Pakistan. The opening and closing frames show time-integrated relati
 
 ## Northeast China (azimuth 50°) (N=53)
 
-N stations = 53. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 53. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bela_Pakistan_fig1_data_NEC_az050.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Bela Pakistan. The opening and closing frames show time-integrated relati
 
 ## Africa (azimuth 210°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bela_Pakistan_fig1_data_AF_az210.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Bela Pakistan. The opening and closing frames show time-integrated relati
 
 ## Alaska (azimuth 0°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bela_Pakistan_fig1_data_AK_az000.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Bela Pakistan. The opening and closing frames show time-integrated relati
 
 ## West Asia (azimuth 306°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bela_Pakistan_fig1_data_WA_az306.pdf)**
 

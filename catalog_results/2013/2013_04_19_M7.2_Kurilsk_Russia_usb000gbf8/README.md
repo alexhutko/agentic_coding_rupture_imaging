@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 340°) (N=344)
 
-N stations = 344. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
+N stations = 344. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_EU_az340.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kurilsk Russia. The opening and closing frames show time-integrated relat
 
 ## North America (azimuth 40°) (N=220)
 
-N stations = 220. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
+N stations = 220. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_NA_az040.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kurilsk Russia. The opening and closing frames show time-integrated relat
 
 ## Asia (azimuth 275°) (N=70)
 
-N stations = 70. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
+N stations = 70. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_AS_az275.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Kurilsk Russia. The opening and closing frames show time-integrated relat
 
 ## Australia (azimuth 190°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_AU_az190.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Kurilsk Russia. The opening and closing frames show time-integrated relat
 
 ## West Asia (azimuth 314°) (N=35)
 
-N stations = 35. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 35. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kurilsk_Russia_fig1_data_WA_az314.pdf)**
 

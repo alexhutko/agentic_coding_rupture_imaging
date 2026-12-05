@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 25°) (N=101)
 
-N stations = 101. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 101. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Vaini_Tonga_fig1_data_AK_az025.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Vaini Tonga. The opening and closing frames show time-integrated relative
 
 ## Australia (azimuth 250°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Vaini_Tonga_fig1_data_AU_az250.pdf)**
 

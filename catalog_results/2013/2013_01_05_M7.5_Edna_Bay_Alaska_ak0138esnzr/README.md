@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 25°) (N=383)
 
-N stations = 383. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 383. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_EU_az025.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Edna Bay Alaska. The opening and closing frames show time-integrated rela
 
 ## Asia (azimuth 325°) (N=82)
 
-N stations = 82. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 82. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_AS_az325.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Edna Bay Alaska. The opening and closing frames show time-integrated rela
 
 ## North America (azimuth 95°) (N=32)
 
-N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_NA_az095.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Edna Bay Alaska. The opening and closing frames show time-integrated rela
 
 ## West Asia (azimuth 5°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_WA_az005.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Edna Bay Alaska. The opening and closing frames show time-integrated rela
 
 ## Global (GSN) (N=12)
 
-N stations = 12. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 12. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Edna_Bay_Alaska_fig1_data_GLOBAL_LF.pdf)**
 

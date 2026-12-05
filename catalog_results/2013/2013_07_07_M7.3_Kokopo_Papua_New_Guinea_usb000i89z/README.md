@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 325°) (N=139)
 
-N stations = 139. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 139. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kokopo_Papua_New_Guinea_fig1_data_AS_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kokopo Papua New Guinea. The opening and closing frames show time-integra
 
 ## Alaska (azimuth 40°) (N=121)
 
-N stations = 121. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 121. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kokopo_Papua_New_Guinea_fig1_data_AK_az040.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kokopo Papua New Guinea. The opening and closing frames show time-integra
 
 ## Australia (azimuth 170°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kokopo_Papua_New_Guinea_fig1_data_AU_az170.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Kokopo Papua New Guinea. The opening and closing frames show time-integra
 
 ## Global (GSN) (N=17)
 
-N stations = 17. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kokopo_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 

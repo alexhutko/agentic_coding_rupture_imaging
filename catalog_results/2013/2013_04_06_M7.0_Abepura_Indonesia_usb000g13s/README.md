@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 320°) (N=143)
 
-N stations = 143. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 143. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Abepura_Indonesia_fig1_data_AS_az320.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Abepura Indonesia. The opening and closing frames show time-integrated re
 
 ## Alaska (azimuth 45°) (N=95)
 
-N stations = 95. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 95. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Abepura_Indonesia_fig1_data_AK_az045.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Abepura Indonesia. The opening and closing frames show time-integrated re
 
 ## Africa (azimuth 265°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Abepura_Indonesia_fig1_data_AF_az265.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Abepura Indonesia. The opening and closing frames show time-integrated re
 
 ## Australia (azimuth 150°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Abepura_Indonesia_fig1_data_AU_az150.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Abepura Indonesia. The opening and closing frames show time-integrated re
 
 ## Southeast Asia (azimuth 298°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Abepura_Indonesia_fig1_data_SEA_az298.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Abepura Indonesia. The opening and closing frames show time-integrated re
 
 ## West Asia (azimuth 310°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Abepura_Indonesia_fig1_data_WA_az310.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Abepura Indonesia. The opening and closing frames show time-integrated re
 
 ## Global (GSN) (N=25)
 
-N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Abepura_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## South America (azimuth 350°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Falkland_Islands_region_fig1_data_SA_az350.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Falkland Islands region. The opening and closing frames show time-integra
 
 ## Africa (azimuth 55°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Falkland_Islands_region_fig1_data_AF_az055.pdf)**
 

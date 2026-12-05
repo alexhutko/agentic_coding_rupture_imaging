@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=58)
 
-N stations = 58. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 58. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sagbayan_Philippines_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Sagbayan Philippines. The opening and closing frames show time-integrated
 
 ## Alaska (azimuth 15°) (N=40)
 
-N stations = 40. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 40. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sagbayan_Philippines_fig1_data_AK_az015.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Sagbayan Philippines. The opening and closing frames show time-integrated
 
 ## West Asia (azimuth 311°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sagbayan_Philippines_fig1_data_WA_az311.pdf)**
 

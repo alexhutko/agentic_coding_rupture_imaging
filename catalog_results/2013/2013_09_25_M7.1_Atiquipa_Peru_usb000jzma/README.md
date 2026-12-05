@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 30°) (N=135)
 
-N stations = 135. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 135. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Atiquipa_Peru_fig1_data_EU_az030.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Atiquipa Peru. The opening and closing frames show time-integrated relati
 
 ## North America (azimuth 340°) (N=90)
 
-N stations = 90. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 90. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Atiquipa_Peru_fig1_data_NA_az340.pdf)**
 

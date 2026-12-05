@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 330°) (N=276)
 
-N stations = 276. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
+N stations = 276. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Off_the_east_coast_of_Honshu_Japan_fig1_data_EU_az330.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Off the east coast of Honshu Japan. The opening and closing frames show t
 
 ## Alaska (azimuth 35°) (N=205)
 
-N stations = 205. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
+N stations = 205. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Off_the_east_coast_of_Honshu_Japan_fig1_data_AK_az035.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Off the east coast of Honshu Japan. The opening and closing frames show t
 
 ## Australia (azimuth 200°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Off_the_east_coast_of_Honshu_Japan_fig1_data_AU_az200.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Off the east coast of Honshu Japan. The opening and closing frames show t
 
 ## Asia (azimuth 275°) (N=27)
 
-N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
+N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Off_the_east_coast_of_Honshu_Japan_fig1_data_AS_az275.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Off the east coast of Honshu Japan. The opening and closing frames show t
 
 ## Southeast Asia (azimuth 223°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Off_the_east_coast_of_Honshu_Japan_fig1_data_SEA_az223.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Off the east coast of Honshu Japan. The opening and closing frames show t
 
 ## West Asia (azimuth 319°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Off_the_east_coast_of_Honshu_Japan_fig1_data_WA_az319.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 35°) (N=69)
 
-N stations = 69. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 69. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_AK_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Asia (azimuth 320°) (N=75)
 
-N stations = 75. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 75. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_AS_az320.pdf)**
 

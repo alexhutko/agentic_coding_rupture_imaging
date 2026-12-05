@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 355°) (N=356)
 
-N stations = 356. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 356. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Atka_Alaska_fig1_data_EU_az355.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Atka Alaska. The opening and closing frames show time-integrated relative
 
 ## North America (azimuth 70°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Atka_Alaska_fig1_data_NA_az070.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Atka Alaska. The opening and closing frames show time-integrated relative
 
 ## Asia (azimuth 295°) (N=107)
 
-N stations = 107. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 107. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Atka_Alaska_fig1_data_AS_az295.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Atka Alaska. The opening and closing frames show time-integrated relative
 
 ## West Asia (azimuth 333°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Atka_Alaska_fig1_data_WA_az333.pdf)**
 

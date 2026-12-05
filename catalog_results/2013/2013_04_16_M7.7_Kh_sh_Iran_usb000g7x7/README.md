@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 315°) (N=466)
 
-N stations = 466. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 466. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_EU_az315.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kh sh Iran. The opening and closing frames show time-integrated relative 
 
 ## Alaska (azimuth 5°) (N=81)
 
-N stations = 81. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 81. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_AK_az005.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kh sh Iran. The opening and closing frames show time-integrated relative 
 
 ## East Asia (azimuth 95°) (N=60)
 
-N stations = 60. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 60. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_JP_az095.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Kh sh Iran. The opening and closing frames show time-integrated relative 
 
 ## Africa (azimuth 210°) (N=37)
 
-N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_AF_az210.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Kh sh Iran. The opening and closing frames show time-integrated relative 
 
 ## Northeast China (azimuth 45°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_NEC_az045.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Kh sh Iran. The opening and closing frames show time-integrated relative 
 
 ## West Asia (azimuth 306°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_WA_az306.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Kh sh Iran. The opening and closing frames show time-integrated relative 
 
 ## Global (GSN) (N=15)
 
-N stations = 15. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kh_sh_Iran_fig1_data_GLOBAL_LF.pdf)**
 
