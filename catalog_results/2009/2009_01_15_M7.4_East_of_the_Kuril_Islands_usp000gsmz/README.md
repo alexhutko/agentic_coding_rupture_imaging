@@ -6,13 +6,15 @@ Origin 2009-01-15T17:49:39.070000Z at 46.857°, 155.154°, depth 36.0 km. [USGS 
 
 Station coverage for the M7.4 East of the Kuril Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](East_of_the_Kuril_Islands_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/full/README.md)
+
 East of the Kuril Islands. Figure 5. All arrays for the event of 2009-01-15T17:49:39 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](East_of_the_Kuril_Islands_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 45°) (N=729)
 
-N stations = 729. P-wave passband 0.25–1 Hz.
+N stations = 729. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_NA_az045.pdf)**
 
@@ -36,7 +38,7 @@ Movie. East of the Kuril Islands. The opening and closing frames show time-integ
 
 ## Europe (azimuth 320°) (N=120)
 
-N stations = 120. P-wave passband 0.25–1 Hz.
+N stations = 120. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_EU_az320.pdf)**
 
@@ -60,7 +62,7 @@ Movie. East of the Kuril Islands. The opening and closing frames show time-integ
 
 ## Asia (azimuth 270°) (N=68)
 
-N stations = 68. P-wave passband 0.25–1 Hz.
+N stations = 68. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AS_az270.pdf)**
 
@@ -84,7 +86,7 @@ Movie. East of the Kuril Islands. The opening and closing frames show time-integ
 
 ## Australia (azimuth 185°) (N=44)
 
-N stations = 44. P-wave passband 0.25–1 Hz.
+N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AU_az185.pdf)**
 
@@ -108,7 +110,7 @@ Movie. East of the Kuril Islands. The opening and closing frames show time-integ
 
 ## Australia (azimuth 220°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_AU_az220.pdf)**
 
@@ -132,7 +134,7 @@ Movie. East of the Kuril Islands. The opening and closing frames show time-integ
 
 ## Southeast Asia (azimuth 232°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_SEA_az232.pdf)**
 
@@ -156,7 +158,7 @@ Movie. East of the Kuril Islands. The opening and closing frames show time-integ
 
 ## West Asia (azimuth 316°) (N=46)
 
-N stations = 46. P-wave passband 0.25–1 Hz.
+N stations = 46. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_WA_az316.pdf)**
 
@@ -180,7 +182,7 @@ Movie. East of the Kuril Islands. The opening and closing frames show time-integ
 
 ## Global (GSN) (N=33)
 
-N stations = 33. P-wave passband 0.05–0.25 Hz.
+N stations = 33. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](East_of_the_Kuril_Islands_fig1_data_GLOBAL_LF.pdf)**
 

@@ -6,13 +6,15 @@ Origin 2009-01-03T22:33:40.290000Z at -0.691°, 133.305°, depth 23.0 km. [USGS 
 
 Station coverage for the M7.4 Manokwari Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Manokwari_Indonesia_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/full/README.md)
+
 Manokwari Indonesia. Figure 5. All arrays for the event of 2009-01-03T22:33:40 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Manokwari_Indonesia_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Asia (azimuth 330°) (N=141)
 
-N stations = 141. P-wave passband 0.25–1 Hz.
+N stations = 141. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_AS_az330.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Alaska (azimuth 15°) (N=84)
 
-N stations = 84. P-wave passband 0.25–1 Hz.
+N stations = 84. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_AK_az015.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Antarctica (azimuth 165°) (N=31)
 
-N stations = 31. P-wave passband 0.25–1 Hz.
+N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_Antarctica_az165.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Australia (azimuth 165°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_AU_az165.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Asia (azimuth 260°) (N=46)
 
-N stations = 46. P-wave passband 0.25–1 Hz.
+N stations = 46. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_AS_az260.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Australia (azimuth 115°) (N=33)
 
-N stations = 33. P-wave passband 0.25–1 Hz.
+N stations = 33. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_AU_az115.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Japan and Korea (azimuth 357°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_JK_az357.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Southeast Asia (azimuth 273°) (N=37)
 
-N stations = 37. P-wave passband 0.25–1 Hz.
+N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_SEA_az273.pdf)**
 
@@ -204,7 +206,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Global (GSN) (N=45)
 
-N stations = 45. P-wave passband 0.05–0.25 Hz.
+N stations = 45. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=63)
 
-N stations = 63. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 63. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Yama_Japan_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Yama Japan. The opening and closing frames show time-integrated relative 
 
 ## Alaska (azimuth 30°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Yama_Japan_fig1_data_AK_az030.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 35°) (N=162)
 
-N stations = 162. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 162. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_AK_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Northeast China (azimuth 315°) (N=146)
 
-N stations = 146. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 146. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_NEC_az315.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Antarctica (azimuth 190°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_ANT_az190.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Japan and Korea (azimuth 331°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_JK_az331.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Global (GSN) (N=10)
 
-N stations = 10. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 

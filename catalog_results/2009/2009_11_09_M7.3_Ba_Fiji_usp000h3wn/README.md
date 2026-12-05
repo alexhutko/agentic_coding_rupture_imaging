@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 35°) (N=221)
 
-N stations = 221. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 221. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ba_Fiji_fig1_data_NA_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Ba Fiji. The opening and closing frames show time-integrated relative bea
 
 ## East Asia (azimuth 325°) (N=29)
 
-N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ba_Fiji_fig1_data_JP_az325.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Ba Fiji. The opening and closing frames show time-integrated relative bea
 
 ## Antarctica (azimuth 205°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ba_Fiji_fig1_data_ANT_az205.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Ba Fiji. The opening and closing frames show time-integrated relative bea
 
 ## Alaska (azimuth 0°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ba_Fiji_fig1_data_AK_az000.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Ba Fiji. The opening and closing frames show time-integrated relative bea
 
 ## Southeast Asia (azimuth 286°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ba_Fiji_fig1_data_SEA_az286.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Ba Fiji. The opening and closing frames show time-integrated relative bea
 
 ## Global (GSN) (N=19)
 
-N stations = 19. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 19. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ba_Fiji_fig1_data_GLOBAL_LF.pdf)**
 

@@ -1,10 +1,9 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 6C	18	Ferghana	10.14470/1P035555	https://www.fdsn.org/networks/detail/6C_2009/
-6E	8	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
+6E	9	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
 7B	30	TIPAGE	10.14470/2O097102	https://www.fdsn.org/networks/detail/7B_2008/
 AF	5	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	15	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 CB	11	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CZ	5	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
 EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
@@ -31,7 +30,7 @@ MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	h
 NO	5	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
 NS	3	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
-RO	20	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+RO	21	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 SK	1	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
 SX	8	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
 TH	4	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/

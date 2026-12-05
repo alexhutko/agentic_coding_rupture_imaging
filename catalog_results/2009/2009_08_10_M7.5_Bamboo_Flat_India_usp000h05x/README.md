@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=342)
 
-N stations = 342. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 342. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bamboo_Flat_India_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Bamboo Flat India. The opening and closing frames show time-integrated re
 
 ## Alaska (azimuth 35°) (N=41)
 
-N stations = 41. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 41. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bamboo_Flat_India_fig1_data_AK_az035.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Bamboo Flat India. The opening and closing frames show time-integrated re
 
 ## Australia (azimuth 130°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bamboo_Flat_India_fig1_data_AU_az130.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Bamboo Flat India. The opening and closing frames show time-integrated re
 
 ## Africa (azimuth 250°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bamboo_Flat_India_fig1_data_AF_az250.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Bamboo Flat India. The opening and closing frames show time-integrated re
 
 ## West Asia (azimuth 307°) (N=31)
 
-N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bamboo_Flat_India_fig1_data_WA_az307.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Bamboo Flat India. The opening and closing frames show time-integrated re
 
 ## Global (GSN) (N=25)
 
-N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bamboo_Flat_India_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 20°) (N=64)
 
-N stations = 64. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 64. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Guanaja_Honduras_fig1_data_EU_az020.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Guanaja Honduras. The opening and closing frames show time-integrated rel
 
 ## Alaska (azimuth 315°) (N=56)
 
-N stations = 56. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 56. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Guanaja_Honduras_fig1_data_AK_az315.pdf)**
 

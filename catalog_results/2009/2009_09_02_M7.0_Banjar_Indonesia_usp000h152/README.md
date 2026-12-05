@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 310°) (N=133)
 
-N stations = 133. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 133. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_EU_az310.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Banjar Indonesia. The opening and closing frames show time-integrated rel
 
 ## Northeast China (azimuth 20°) (N=26)
 
-N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_NEC_az020.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Banjar Indonesia. The opening and closing frames show time-integrated rel
 
 ## Australia (azimuth 125°) (N=28)
 
-N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_AU_az125.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Banjar Indonesia. The opening and closing frames show time-integrated rel
 
 ## West Asia (azimuth 312°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_WA_az312.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Banjar Indonesia. The opening and closing frames show time-integrated rel
 
 ## Global (GSN) (N=29)
 
-N stations = 29. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 29. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banjar_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 
