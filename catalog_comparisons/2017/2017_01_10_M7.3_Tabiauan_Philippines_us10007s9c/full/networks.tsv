@@ -1,0 +1,11 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+CQ	5	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	6	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GO	1	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
+HE	1	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+IS	4	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
+KC	1	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
+MD	1	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
+RO	1	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+TU	1	Turkish National Seismic Network	10.7914/SN/TU	https://www.fdsn.org/networks/detail/TU/

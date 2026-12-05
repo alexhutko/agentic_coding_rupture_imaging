@@ -2,7 +2,7 @@
 
 2017-01-22. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md)
 
 ![Station arrays for Panguna Papua New Guinea](2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph_station_arrays.png)
 

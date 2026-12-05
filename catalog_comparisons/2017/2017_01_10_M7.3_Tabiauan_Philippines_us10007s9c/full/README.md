@@ -2,7 +2,7 @@
 
 2017-01-10. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md)
 
 ![Station arrays for Tabiauan Philippines](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_station_arrays.png)
 

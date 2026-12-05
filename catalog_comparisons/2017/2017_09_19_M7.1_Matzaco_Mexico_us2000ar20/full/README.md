@@ -2,7 +2,7 @@
 
 2017-09-19. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md)
 
 ![Station arrays for Matzaco Mexico](2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_station_arrays.png)
 
