@@ -1,3 +1,61 @@
-# M7 El Hoyo Argentina · 2011-01-01
+# M7.0 El Hoyo Argentina · 2011-01-01
 
-60 s without data during the waveform control. No array supplied enough accepted direct P waves for a full-preset image. [Earthquake origin](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hsdc) · [Station selection](../../../guides/station-selection.md) · [Catalog](../../README.md)
+Origin 2011-01-01T09:56:58.120000Z at -26.803°, -63.136°, depth 576.8 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000hsdc) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/README.pdf)
+
+![Stations retained by each array](El_Hoyo_Argentina_station_arrays.png)
+
+Station coverage for the M7.0 El Hoyo Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](El_Hoyo_Argentina_station_arrays.pdf)
+
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md)
+
+El Hoyo Argentina. Figure 5. All arrays for the event of 2011-01-01T09:56:58 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](El_Hoyo_Argentina_fig5_arrays.pdf)
+
+Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
+
+## Europe (azimuth 25°) (N=90)
+
+N stations = 90. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+
+**[Stations and P seismograms](El_Hoyo_Argentina_fig1_data_EU_az025.pdf)**
+
+Figure 1. Vertical P seismograms for El Hoyo Argentina. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 90 peak- normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 25°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](El_Hoyo_Argentina_fig2_summary_EU_az025.pdf)**
+
+Figure 2. El Hoyo Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 25°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](El_Hoyo_Argentina_fig3_velocity_EU_az025.pdf)**
+
+Figure 3. El Hoyo Argentina. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. Europe (azimuth 25°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](El_Hoyo_Argentina_fig4_arf_EU_az025.pdf)**
+
+El Hoyo Argentina. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.23082 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 25°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](El_Hoyo_Argentina_anim_EU_az025.mp4)**
+
+Movie. El Hoyo Argentina. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 25°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Africa (azimuth 80°) (N=22)
+
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+
+**[Stations and P seismograms](El_Hoyo_Argentina_fig1_data_AF_az080.pdf)**
+
+Figure 1. Vertical P seismograms for El Hoyo Argentina. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 80°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](El_Hoyo_Argentina_fig2_summary_AF_az080.pdf)**
+
+Figure 2. El Hoyo Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 80°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](El_Hoyo_Argentina_fig3_velocity_AF_az080.pdf)**
+
+Figure 3. El Hoyo Argentina. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. Africa (azimuth 80°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](El_Hoyo_Argentina_fig4_arf_AF_az080.pdf)**
+
+El Hoyo Argentina. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.23082 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Africa (azimuth 80°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](El_Hoyo_Argentina_anim_AF_az080.mp4)**
+
+Movie. El Hoyo Argentina. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Africa (azimuth 80°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
