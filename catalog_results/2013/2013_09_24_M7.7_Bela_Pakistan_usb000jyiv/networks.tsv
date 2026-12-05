@@ -2,7 +2,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1C	6	Seismic Characterization of Menengai Crater, Kenya	10.7914/SN/1C_2011	https://www.fdsn.org/networks/detail/1C_2011/
 1G	5	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
 1U	2	Mt. Paektu Seismic Network	10.7914/SN/1U_2013	https://www.fdsn.org/networks/detail/1U_2013/
-2F	40	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2012/
+2F	40	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2011/
 3E	5	Mauritius Seismic Land Station	10.14470/8R7567391163	https://www.fdsn.org/networks/detail/3E_2012/
 3J	6	HIRE-II	10.14470/8W7568280780	https://www.fdsn.org/networks/detail/3J_2013/
 4A	3	Pollino Seismic Experiment	10.14470/9N904956	https://www.fdsn.org/networks/detail/4A_2012/
@@ -12,7 +12,6 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 9J	1	Illgraben	10.14470/4W615776	https://www.fdsn.org/networks/detail/9J_2012/
 AF	1	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	12	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	5	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 BE	3	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
 BS	3	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
@@ -40,6 +39,6 @@ NO	3	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/det
 NS	6	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 PF	3	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
 RN	3	RuhrNet - Seismic Network of the Ruhr-University Bochum	10.7914/SN/RN	https://www.fdsn.org/networks/detail/RN/
-RO	36	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+RO	37	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 SX	8	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
 TH	12	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/

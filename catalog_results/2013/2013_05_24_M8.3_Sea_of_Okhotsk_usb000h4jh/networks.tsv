@@ -1,6 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1G	19	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
-2F	47	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2012/
+2F	47	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2011/
 2G	1	Testing of the effectiveness of incorporating seismic data in seismic hazard assessment within a traditional field course	10.7914/SN/2G_2010	https://www.fdsn.org/networks/detail/2G_2010/
 4A	1	Pollino Seismic Experiment	10.14470/9N904956	https://www.fdsn.org/networks/detail/4A_2012/
 7D	28	Cascadia Initiative Community Experiment - OBS Component	10.7914/SN/7D_2011	https://www.fdsn.org/networks/detail/7D_2011/
@@ -17,7 +17,7 @@ ES	40	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/network
 GR	39	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
 HA	11	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
 HC	1	Seismological Network of Crete	10.7914/SN/HC	https://www.fdsn.org/networks/detail/HC/
-HL	38	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
+HL	39	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
 HP	10	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
 HS	3	Hessischer Erdbebendienst	10.7914/SN/HS	https://www.fdsn.org/networks/detail/HS/
 HT	18	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/

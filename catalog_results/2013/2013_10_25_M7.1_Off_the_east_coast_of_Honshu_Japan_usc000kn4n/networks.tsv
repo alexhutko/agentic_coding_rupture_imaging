@@ -5,7 +5,7 @@ AE	5	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networ
 AG	1	Arkansas Seismic Network	10.7914/2eyr-kd92	https://www.fdsn.org/networks/detail/AG/
 AK	80	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	7	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	16	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	17	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	5	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 AZ	13	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
 BE	3	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
@@ -30,8 +30,8 @@ NO	10	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/de
 NS	19	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 RD	1	CEA/DASE Seismic Network	10.15778/RESIF.RD	https://www.fdsn.org/networks/detail/RD/
 RN	3	RuhrNet - Seismic Network of the Ruhr-University Bochum	10.7914/SN/RN	https://www.fdsn.org/networks/detail/RN/
-RO	37	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+RO	38	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 SX	7	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
 TH	11	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/
 XA	20	GANSSER: Swiss BB seismic experiment in Bhutan	10.12686/sed/networks/xa	https://www.fdsn.org/networks/detail/XA_2013/
-YR	13	DOMERAPI	10.15778/RESIF.YR2013	https://www.fdsn.org/networks/detail/YR_2013/
+YR	17	DOMERAPI	10.15778/RESIF.YR2013	https://www.fdsn.org/networks/detail/YR_2013/
