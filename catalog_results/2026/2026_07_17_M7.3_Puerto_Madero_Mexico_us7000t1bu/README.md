@@ -6,17 +6,19 @@ Origin 2026-07-17T14:48:39.881000Z at 14.571°, -92.962°, depth 22.0 km. [USGS 
 
 Station coverage for the M7.3 Puerto Madero Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Puerto_Madero_Mexico_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md)
+
 Puerto Madero Mexico. Figure 5. All arrays for the event of 2026-07-17T14:48:39 (M 7.3). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Puerto_Madero_Mexico_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Europe (azimuth 30°)
+## Europe (azimuth 30°) (N=224)
 
-N stations = 224. P-wave passband 0.25–1 Hz.
+N stations = 224. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Puerto_Madero_Mexico_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Puerto Madero Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 224 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 224. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Puerto Madero Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 224 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 224. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Puerto_Madero_Mexico_fig2_summary_EU_az030.pdf)**
 
@@ -30,21 +32,17 @@ Puerto Madero Mexico. Figure 3. Rupture speed estimate for the event of 2026-07-
 
 Puerto Madero Mexico. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.81838 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 30°). N stations = 224. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Puerto_Madero_Mexico_fig6_linear_vs_root_EU_az030.pdf)**
-
-Puerto Madero Mexico. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 30°). N stations = 224. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Puerto_Madero_Mexico_anim_EU_az030.mp4)**
 
 Movie. Puerto Madero Mexico. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 30°). N stations = 224. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Alaska (azimuth 325°)
+## Alaska (azimuth 325°) (N=263)
 
-N stations = 263. P-wave passband 0.25–1 Hz.
+N stations = 263. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Puerto_Madero_Mexico_fig1_data_AK_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Puerto Madero Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 263 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 325°). N stations = 263. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Puerto Madero Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 18 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 263 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 325°). N stations = 263. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Puerto_Madero_Mexico_fig2_summary_AK_az325.pdf)**
 
@@ -58,21 +56,17 @@ Puerto Madero Mexico. Figure 3. Rupture speed estimate for the event of 2026-07-
 
 Puerto Madero Mexico. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.81838 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 325°). N stations = 263. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Puerto_Madero_Mexico_fig6_linear_vs_root_AK_az325.pdf)**
-
-Puerto Madero Mexico. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 325°). N stations = 263. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Puerto_Madero_Mexico_anim_AK_az325.mp4)**
 
 Movie. Puerto Madero Mexico. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Alaska (azimuth 325°). N stations = 263. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## South America (azimuth 145°)
+## South America (azimuth 145°) (N=70)
 
-N stations = 70. P-wave passband 0.25–1 Hz.
+N stations = 70. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Puerto_Madero_Mexico_fig1_data_SA_az145.pdf)**
 
-Figure 1. Vertical P seismograms for Puerto Madero Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 70 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 145°). N stations = 70. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Puerto Madero Mexico. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 70 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 145°). N stations = 70. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Puerto_Madero_Mexico_fig2_summary_SA_az145.pdf)**
 
@@ -85,10 +79,6 @@ Puerto Madero Mexico. Figure 3. Rupture speed estimate for the event of 2026-07-
 **[Source snapshots and array response](Puerto_Madero_Mexico_fig4_arf_SA_az145.pdf)**
 
 Puerto Madero Mexico. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.81838 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 145°). N stations = 70. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Puerto_Madero_Mexico_fig6_linear_vs_root_SA_az145.pdf)**
-
-Puerto Madero Mexico. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. South America (azimuth 145°). N stations = 70. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Puerto_Madero_Mexico_anim_SA_az145.mp4)**
 
