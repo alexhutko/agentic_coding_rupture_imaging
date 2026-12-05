@@ -2,7 +2,7 @@
 
 2019-05-26. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md)
 
 ![Station arrays for Navarro Peru](2019_05_26_M8.0_Navarro_Peru_us60003sc0_station_arrays.png)
 
