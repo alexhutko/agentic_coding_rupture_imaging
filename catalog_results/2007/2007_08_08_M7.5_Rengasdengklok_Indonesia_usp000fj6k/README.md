@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=200)
 
-N stations = 200. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 200. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Rengasdengklok_Indonesia_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Rengasdengklok Indonesia. The opening and closing frames show time-integr
 
 ## Northeast China (azimuth 15°) (N=99)
 
-N stations = 99. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 99. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Rengasdengklok_Indonesia_fig1_data_NEC_az015.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Rengasdengklok Indonesia. The opening and closing frames show time-integr
 
 ## Africa (azimuth 265°) (N=38)
 
-N stations = 38. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 38. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Rengasdengklok_Indonesia_fig1_data_AF_az265.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Rengasdengklok Indonesia. The opening and closing frames show time-integr
 
 ## Taiwan (azimuth 24°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Rengasdengklok_Indonesia_fig1_data_TW_az024.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Rengasdengklok Indonesia. The opening and closing frames show time-integr
 
 ## Southeast Asia (azimuth 24°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Rengasdengklok_Indonesia_fig1_data_SEA_az024.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Rengasdengklok Indonesia. The opening and closing frames show time-integr
 
 ## West Asia (azimuth 308°) (N=90)
 
-N stations = 90. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 90. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Rengasdengklok_Indonesia_fig1_data_WA_az308.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Rengasdengklok Indonesia. The opening and closing frames show time-integr
 
 ## Global (GSN) (N=40)
 
-N stations = 40. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 40. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Rengasdengklok_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

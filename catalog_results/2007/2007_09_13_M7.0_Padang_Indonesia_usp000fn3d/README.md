@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=366)
 
-N stations = 366. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 366. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Padang Indonesia. The opening and closing frames show time-integrated rel
 
 ## Asia (azimuth 15°) (N=166)
 
-N stations = 166. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 166. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_AS_az015.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Padang Indonesia. The opening and closing frames show time-integrated rel
 
 ## Africa (azimuth 265°) (N=39)
 
-N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_AF_az265.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Padang Indonesia. The opening and closing frames show time-integrated rel
 
 ## Australia (azimuth 120°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_AU_az120.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Padang Indonesia. The opening and closing frames show time-integrated rel
 
 ## Taiwan (azimuth 38°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_TW_az038.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Padang Indonesia. The opening and closing frames show time-integrated rel
 
 ## Southeast Asia (azimuth 38°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_SEA_az038.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Padang Indonesia. The opening and closing frames show time-integrated rel
 
 ## West Asia (azimuth 309°) (N=87)
 
-N stations = 87. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 87. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_WA_az309.pdf)**
 
@@ -182,7 +182,7 @@ Movie. Padang Indonesia. The opening and closing frames show time-integrated rel
 
 ## Global (GSN) (N=43)
 
-N stations = 43. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 43. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Padang_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

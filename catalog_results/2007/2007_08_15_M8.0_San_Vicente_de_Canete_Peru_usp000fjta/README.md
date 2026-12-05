@@ -6,13 +6,15 @@ Origin 2007-08-15T23:40:57.890000Z at -13.386°, -76.603°, depth 39.0 km. [USGS
 
 Station coverage for the M8.0 San Vicente de Canete Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](San_Vicente_de_Canete_Peru_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/full/README.md)
+
 San Vicente de Canete Peru. Figure 5. All arrays for the event of 2007-08-15T23:40:57 (M 8.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](San_Vicente_de_Canete_Peru_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 345°) (N=720)
 
-N stations = 720. P-wave passband 0.25–1 Hz.
+N stations = 720. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](San_Vicente_de_Canete_Peru_fig1_data_NA_az345.pdf)**
 
@@ -36,7 +38,7 @@ Movie. San Vicente de Canete Peru. The opening and closing frames show time-inte
 
 ## Europe (azimuth 30°) (N=81)
 
-N stations = 81. P-wave passband 0.25–1 Hz.
+N stations = 81. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](San_Vicente_de_Canete_Peru_fig1_data_EU_az030.pdf)**
 
@@ -60,7 +62,7 @@ Movie. San Vicente de Canete Peru. The opening and closing frames show time-inte
 
 ## Antarctica and southern South America (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](San_Vicente_de_Canete_Peru_fig1_data_ANT_az170.pdf)**
 
@@ -84,7 +86,7 @@ Movie. San Vicente de Canete Peru. The opening and closing frames show time-inte
 
 ## Global (GSN) (N=18)
 
-N stations = 18. P-wave passband 0.05–0.25 Hz.
+N stations = 18. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](San_Vicente_de_Canete_Peru_fig1_data_GLOBAL_LF.pdf)**
 

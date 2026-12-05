@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 315°) (N=854)
 
-N stations = 854. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 854. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_NA_az315.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Basse Pointe Martinique. The opening and closing frames show time-integra
 
 ## Europe (azimuth 35°) (N=559)
 
-N stations = 559. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 559. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_EU_az035.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Basse Pointe Martinique. The opening and closing frames show time-integra
 
 ## South America (azimuth 170°) (N=55)
 
-N stations = 55. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 55. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_SA_az170.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Basse Pointe Martinique. The opening and closing frames show time-integra
 
 ## North America (azimuth 265°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_NA_az265.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Basse Pointe Martinique. The opening and closing frames show time-integra
 
 ## Africa (azimuth 70°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_AF_az070.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Basse Pointe Martinique. The opening and closing frames show time-integra
 
 ## North America (azimuth 0°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_NA_az000.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Basse Pointe Martinique. The opening and closing frames show time-integra
 
 ## West Asia (azimuth 54°) (N=93)
 
-N stations = 93. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 93. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Basse_Pointe_Martinique_fig1_data_WA_az054.pdf)**
 

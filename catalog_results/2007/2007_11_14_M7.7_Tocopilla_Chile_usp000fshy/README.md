@@ -6,13 +6,15 @@ Origin 2007-11-14T15:40:50.530000Z at -22.247°, -69.890°, depth 40.0 km. [USGS
 
 Station coverage for the M7.7 Tocopilla Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tocopilla_Chile_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/full/README.md)
+
 Tocopilla Chile. Figure 5. All arrays for the event of 2007-11-14T15:40:50 (M 7.7). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Tocopilla_Chile_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 340°) (N=830)
 
-N stations = 830. P-wave passband 0.25–1 Hz.
+N stations = 830. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tocopilla_Chile_fig1_data_NA_az340.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Tocopilla Chile. The opening and closing frames show time-integrated rela
 
 ## Europe (azimuth 30°) (N=99)
 
-N stations = 99. P-wave passband 0.25–1 Hz.
+N stations = 99. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tocopilla_Chile_fig1_data_EU_az030.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Tocopilla Chile. The opening and closing frames show time-integrated rela
 
 ## Antarctica (azimuth 170°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tocopilla_Chile_fig1_data_ANT_az170.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Tocopilla Chile. The opening and closing frames show time-integrated rela
 
 ## Caribbean (azimuth 354°) (N=27)
 
-N stations = 27. P-wave passband 0.25–1 Hz.
+N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tocopilla_Chile_fig1_data_CAR_az354.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Tocopilla Chile. The opening and closing frames show time-integrated rela
 
 ## Global (GSN) (N=29)
 
-N stations = 29. P-wave passband 0.05–0.25 Hz.
+N stations = 29. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tocopilla_Chile_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 35°) (N=431)
 
-N stations = 431. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 431. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_NA_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Luganville Vanuatu. The opening and closing frames show time-integrated r
 
 ## Asia (azimuth 310°) (N=165)
 
-N stations = 165. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 165. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_AS_az310.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Luganville Vanuatu. The opening and closing frames show time-integrated r
 
 ## Taiwan (azimuth 310°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_TW_az310.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Luganville Vanuatu. The opening and closing frames show time-integrated r
 
 ## Southeast Asia (azimuth 297°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_SEA_az297.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Luganville Vanuatu. The opening and closing frames show time-integrated r
 
 ## Global (GSN) (N=26)
 
-N stations = 26. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 26. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 

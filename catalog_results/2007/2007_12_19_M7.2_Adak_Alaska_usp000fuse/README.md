@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 65°) (N=646)
 
-N stations = 646. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 646. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_NA_az065.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## Europe (azimuth 350°) (N=373)
 
-N stations = 373. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 373. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_EU_az350.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## Asia (azimuth 285°) (N=250)
 
-N stations = 250. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 250. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_AS_az285.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## Australia (azimuth 235°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_AU_az235.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## Japan and Korea (azimuth 272°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_JK_az272.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## Taiwan (azimuth 262°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_TW_az262.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## Caribbean (azimuth 72°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_CAR_az072.pdf)**
 
@@ -182,7 +182,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## Southeast Asia (azimuth 259°) (N=39)
 
-N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_SEA_az259.pdf)**
 
@@ -206,7 +206,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## West Asia (azimuth 336°) (N=74)
 
-N stations = 74. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 74. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_WA_az336.pdf)**
 
@@ -230,7 +230,7 @@ Movie. Adak Alaska. The opening and closing frames show time-integrated relative
 
 ## Global (GSN) (N=61)
 
-N stations = 61. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 61. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Adak_Alaska_fig1_data_GLOBAL_LF.pdf)**
 

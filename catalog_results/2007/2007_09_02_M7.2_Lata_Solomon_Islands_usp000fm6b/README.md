@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 35°) (N=499)
 
-N stations = 499. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 499. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_NA_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Asia (azimuth 310°) (N=162)
 
-N stations = 162. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 162. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Differential P times do not resolve the weaker horizontal direction within 20 km.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_AS_az310.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Australia (azimuth 260°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_AU_az260.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Taiwan (azimuth 309°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_TW_az309.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Southeast Asia (azimuth 294°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_SEA_az294.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Global (GSN) (N=39)
 
-N stations = 39. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 39. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_GLOBAL_LF.pdf)**
 

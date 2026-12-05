@@ -62,7 +62,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Africa (azimuth 265°) (N=37)
 
-N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_AF_az265.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Australia (azimuth 120°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_AU_az120.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Taiwan (azimuth 36°) (N=29)
 
-N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_TW_az036.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Southeast Asia (azimuth 36°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_SEA_az036.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## West Asia (azimuth 309°) (N=79)
 
-N stations = 79. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 79. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_WA_az309.pdf)**
 

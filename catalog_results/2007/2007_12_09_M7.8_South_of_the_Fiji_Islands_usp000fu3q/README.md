@@ -6,13 +6,15 @@ Origin 2007-12-09T07:28:20.820000Z at -25.996°, -177.514°, depth 152.5 km. [US
 
 Station coverage for the M7.8 South of the Fiji Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](South_of_the_Fiji_Islands_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/full/README.md)
+
 South of the Fiji Islands. Figure 5. All arrays for the event of 2007-12-09T07:28:20 (M 7.8). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](South_of_the_Fiji_Islands_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 30°) (N=505)
 
-N stations = 505. P-wave passband 0.25–1 Hz.
+N stations = 505. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_NA_az030.pdf)**
 
@@ -36,7 +38,7 @@ Movie. South of the Fiji Islands. The opening and closing frames show time-integ
 
 ## East Asia (azimuth 300°) (N=71)
 
-N stations = 71. P-wave passband 0.25–1 Hz.
+N stations = 71. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_JP_az300.pdf)**
 
@@ -60,7 +62,7 @@ Movie. South of the Fiji Islands. The opening and closing frames show time-integ
 
 ## Antarctica and southern South America (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_ANT_az160.pdf)**
 
@@ -84,7 +86,7 @@ Movie. South of the Fiji Islands. The opening and closing frames show time-integ
 
 ## North America (azimuth 65°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_NA_az065.pdf)**
 
@@ -108,7 +110,7 @@ Movie. South of the Fiji Islands. The opening and closing frames show time-integ
 
 ## Australia (azimuth 250°) (N=26)
 
-N stations = 26. P-wave passband 0.25–1 Hz.
+N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_AU_az250.pdf)**
 
@@ -132,7 +134,7 @@ Movie. South of the Fiji Islands. The opening and closing frames show time-integ
 
 ## Japan and Korea (azimuth 321°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_JK_az321.pdf)**
 
@@ -156,7 +158,7 @@ Movie. South of the Fiji Islands. The opening and closing frames show time-integ
 
 ## Taiwan (azimuth 305°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_TW_az305.pdf)**
 
@@ -180,7 +182,7 @@ Movie. South of the Fiji Islands. The opening and closing frames show time-integ
 
 ## Southeast Asia (azimuth 293°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_SEA_az293.pdf)**
 
@@ -204,7 +206,7 @@ Movie. South of the Fiji Islands. The opening and closing frames show time-integ
 
 ## Global (GSN) (N=28)
 
-N stations = 28. P-wave passband 0.05–0.25 Hz.
+N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_the_Fiji_Islands_fig1_data_GLOBAL_LF.pdf)**
 
