@@ -5,14 +5,14 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-05 02:30:00 UTC
-AI dollars, estimated  $658.93 cumulative | cap $1000
-AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:40:00 UTC
+AI dollars, estimated  $659.96 cumulative | cap $1000
+AI time, estimated     max/standard 20.25 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.6029 core-h | now 0.7 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           338.80 GB | cap 500 GB
-AI estimate through    2026-12-05 02:29:25 UTC | unpriced or missing 0
+Project disk           340.50 GB | cap 500 GB
+AI estimate through    2026-12-05 02:39:19 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -25,10 +25,10 @@ Catalog                401 events = 9 original references + 2 additional compari
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies |
+BP archive on GitHub   393/401 earthquakes imaged | 8,117 figures | 1,799 movies |
     includes
                        earlier pages
 Development subsets    3 frozen event images | 0 imaging | separate from final
@@ -61,20 +61,20 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.22              544.70                 4,948
+max/standard                    20.25              545.73                 4,967
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-05 02:30:00 UTC
-AI dollars, estimated  $658.93 cumulative | cap $1000
-AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:40:00 UTC
+AI dollars, estimated  $659.96 cumulative | cap $1000
+AI time, estimated     max/standard 20.25 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.6029 core-h | now 0.7 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           338.80 GB | cap 500 GB
-AI estimate through    2026-12-05 02:29:25 UTC | unpriced or missing 0
+Project disk           340.50 GB | cap 500 GB
+AI estimate through    2026-12-05 02:39:19 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -87,10 +87,10 @@ Catalog                401 events = 9 original references + 2 additional compari
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies |
+BP archive on GitHub   393/401 earthquakes imaged | 8,117 figures | 1,799 movies |
     includes
                        earlier pages
 Development subsets    3 frozen event images | 0 imaging | separate from final
@@ -123,7 +123,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.22              544.70                 4,948
+max/standard                    20.25              545.73                 4,967
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -147,14 +147,14 @@ same accepted stations in common-band comparisons.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-05 02:30:00 UTC
-AI dollars, estimated  $658.93 cumulative | cap $1000
-AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:40:00 UTC
+AI dollars, estimated  $659.96 cumulative | cap $1000
+AI time, estimated     max/standard 20.25 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.6029 core-h | now 0.7 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           338.80 GB | cap 500 GB
-AI estimate through    2026-12-05 02:29:25 UTC | unpriced or missing 0
+Project disk           340.50 GB | cap 500 GB
+AI estimate through    2026-12-05 02:39:19 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -167,10 +167,10 @@ Catalog                401 events = 9 original references + 2 additional compari
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies |
+BP archive on GitHub   393/401 earthquakes imaged | 8,117 figures | 1,799 movies |
     includes
                        earlier pages
 Development subsets    3 frozen event images | 0 imaging | separate from final
@@ -203,7 +203,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.22              544.70                 4,948
+max/standard                    20.25              545.73                 4,967
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -236,14 +236,14 @@ and 11.8 km.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-05 02:30:00 UTC
-AI dollars, estimated  $658.93 cumulative | cap $1000
-AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:40:00 UTC
+AI dollars, estimated  $659.96 cumulative | cap $1000
+AI time, estimated     max/standard 20.25 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.6029 core-h | now 0.7 busy | peak 50.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           338.80 GB | cap 500 GB
-AI estimate through    2026-12-05 02:29:25 UTC | unpriced or missing 0
+Project disk           340.50 GB | cap 500 GB
+AI estimate through    2026-12-05 02:39:19 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -256,10 +256,10 @@ Catalog                401 events = 9 original references + 2 additional compari
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies |
+BP archive on GitHub   393/401 earthquakes imaged | 8,117 figures | 1,799 movies |
     includes
                        earlier pages
 Development subsets    3 frozen event images | 0 imaging | separate from final
@@ -292,7 +292,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.22              544.70                 4,948
+max/standard                    20.25              545.73                 4,967
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
