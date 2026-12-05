@@ -12,6 +12,7 @@ AV	33	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/det
 CB	20	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CK	1	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
 G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
 HV	2	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
 IC	10	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
@@ -22,7 +23,7 @@ JP	13	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks
 KC	2	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
 KR	13	Kyrgyz Digital Network	10.7914/SN/KR	https://www.fdsn.org/networks/detail/KR/
 KZ	9	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
-MM	4	Myanmar National Seismic Network	10.7914/SN/MM	https://www.fdsn.org/networks/detail/MM/
+MM	6	Myanmar National Seismic Network	10.7914/SN/MM	https://www.fdsn.org/networks/detail/MM/
 ND	5	New CaleDonia Broadband Seismic Network	10.15778/RESIF.ND	https://www.fdsn.org/networks/detail/ND/
 NZ	9	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
 PF	10	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
@@ -33,5 +34,5 @@ RM	1	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https:/
 S1	11	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 TA	81	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TJ	4	Tajikistan National Seismic Network	10.7914/SN/TJ	https://www.fdsn.org/networks/detail/TJ/
-TM	1	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TM	3	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
 ZF	1	Riviere des Pluies	10.15778/RESIF.ZF2015	https://www.fdsn.org/networks/detail/ZF_2015/
