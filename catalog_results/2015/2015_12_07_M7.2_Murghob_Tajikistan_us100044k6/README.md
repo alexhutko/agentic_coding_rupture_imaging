@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 305°) (N=114)
 
-N stations = 114. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes.
+N stations = 114. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Murghob_Tajikistan_fig1_data_EU_az305.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Murghob Tajikistan. The opening and closing frames show time-integrated r
 
 ## Alaska (azimuth 0°) (N=103)
 
-N stations = 103. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes.
+N stations = 103. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Murghob_Tajikistan_fig1_data_AK_az000.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Murghob Tajikistan. The opening and closing frames show time-integrated r
 
 ## Alaska (azimuth 50°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Murghob_Tajikistan_fig1_data_AK_az050.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Murghob Tajikistan. The opening and closing frames show time-integrated r
 
 ## Australia (azimuth 115°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Murghob_Tajikistan_fig1_data_AU_az115.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Murghob Tajikistan. The opening and closing frames show time-integrated r
 
 ## Europe (azimuth 255°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Murghob_Tajikistan_fig1_data_EU_az255.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Murghob Tajikistan. The opening and closing frames show time-integrated r
 
 ## West Asia (azimuth 286°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Murghob_Tajikistan_fig1_data_WA_az286.pdf)**
 

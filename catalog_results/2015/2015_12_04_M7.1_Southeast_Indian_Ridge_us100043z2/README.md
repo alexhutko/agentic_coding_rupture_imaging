@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 330°) (N=53)
 
-N stations = 53. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 53. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southeast_Indian_Ridge_fig1_data_AS_az330.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Southeast Indian Ridge. The opening and closing frames show time-integrat
 
 ## Asia (azimuth 20°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southeast_Indian_Ridge_fig1_data_AS_az020.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Southeast Indian Ridge. The opening and closing frames show time-integrat
 
 ## Australia (azimuth 75°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southeast_Indian_Ridge_fig1_data_AU_az075.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Southeast Indian Ridge. The opening and closing frames show time-integrat
 
 ## Southeast Asia (azimuth 37°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southeast_Indian_Ridge_fig1_data_SEA_az037.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Southeast Indian Ridge. The opening and closing frames show time-integrat
 
 ## West Asia (azimuth 333°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southeast_Indian_Ridge_fig1_data_WA_az333.pdf)**
 

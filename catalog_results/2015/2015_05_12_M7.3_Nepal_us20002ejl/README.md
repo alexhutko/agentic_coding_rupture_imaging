@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 315°) (N=602)
 
-N stations = 602. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
+N stations = 602. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nepal_fig1_data_EU_az315.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Nepal. The opening and closing frames show time-integrated relative beam 
 
 ## Alaska (azimuth 35°) (N=143)
 
-N stations = 143. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
+N stations = 143. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nepal_fig1_data_AK_az035.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Nepal. The opening and closing frames show time-integrated relative beam 
 
 ## Australia (azimuth 130°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nepal_fig1_data_AU_az130.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Nepal. The opening and closing frames show time-integrated relative beam 
 
 ## Africa (azimuth 225°) (N=33)
 
-N stations = 33. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
+N stations = 33. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nepal_fig1_data_AF_az225.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Nepal. The opening and closing frames show time-integrated relative beam 
 
 ## Alaska (azimuth 0°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nepal_fig1_data_AK_az000.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Nepal. The opening and closing frames show time-integrated relative beam 
 
 ## West Asia (azimuth 296°) (N=32)
 
-N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nepal_fig1_data_WA_az296.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Nepal. The opening and closing frames show time-integrated relative beam 
 
 ## Global (GSN) (N=28)
 
-N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nepal_fig1_data_GLOBAL_LF.pdf)**
 

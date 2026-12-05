@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 40°) (N=157)
 
-N stations = 157. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 157. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kokopo_Papua_New_Guinea_fig1_data_AK_az040.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kokopo Papua New Guinea. The opening and closing frames show time-integra
 
 ## Asia (azimuth 325°) (N=74)
 
-N stations = 74. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 74. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kokopo_Papua_New_Guinea_fig1_data_AS_az325.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kokopo Papua New Guinea. The opening and closing frames show time-integra
 
 ## Global (GSN) (N=24)
 
-N stations = 24. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kokopo_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 

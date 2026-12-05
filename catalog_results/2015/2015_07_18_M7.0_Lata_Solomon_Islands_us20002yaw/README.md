@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 35°) (N=242)
 
-N stations = 242. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 242. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_AK_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Northeast China (azimuth 320°) (N=52)
 
-N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_NEC_az320.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Japan and Korea (azimuth 331°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_JK_az331.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Lata Solomon Islands. The opening and closing frames show time-integrated
 
 ## Global (GSN) (N=25)
 
-N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Lata_Solomon_Islands_fig1_data_GLOBAL_LF.pdf)**
 

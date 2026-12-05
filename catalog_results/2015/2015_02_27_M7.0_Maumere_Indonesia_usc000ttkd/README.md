@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 320°) (N=49)
 
-N stations = 49. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 49. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Maumere_Indonesia_fig1_data_AS_az320.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Maumere Indonesia. The opening and closing frames show time-integrated re
 
 ## East Asia (azimuth 10°) (N=38)
 
-N stations = 38. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 38. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Maumere_Indonesia_fig1_data_JP_az010.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Maumere Indonesia. The opening and closing frames show time-integrated re
 
 ## Australia (azimuth 150°) (N=37)
 
-N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Maumere_Indonesia_fig1_data_AU_az150.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Maumere Indonesia. The opening and closing frames show time-integrated re
 
 ## Pacific (azimuth 65°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Maumere_Indonesia_fig1_data_PAC_az065.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Maumere Indonesia. The opening and closing frames show time-integrated re
 
 ## Japan and Korea (azimuth 13°) (N=25)
 
-N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Maumere_Indonesia_fig1_data_JK_az013.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Maumere Indonesia. The opening and closing frames show time-integrated re
 
 ## West Asia (azimuth 300°) (N=36)
 
-N stations = 36. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 36. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Maumere_Indonesia_fig1_data_WA_az300.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Maumere Indonesia. The opening and closing frames show time-integrated re
 
 ## Global (GSN) (N=39)
 
-N stations = 39. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 39. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Maumere_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

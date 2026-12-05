@@ -12,7 +12,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 350°) (N=34)
 
-N stations = 34. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 34. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Illapel_Chile_fig1_data_NA_az350.pdf)**
 

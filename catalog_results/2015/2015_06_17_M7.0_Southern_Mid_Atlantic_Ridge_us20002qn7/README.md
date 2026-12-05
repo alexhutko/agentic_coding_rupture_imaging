@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 20°) (N=380)
 
-N stations = 380. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 380. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southern_Mid_Atlantic_Ridge_fig1_data_EU_az020.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Southern Mid Atlantic Ridge. The opening and closing frames show time-int
 
 ## West Asia (azimuth 38°) (N=31)
 
-N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southern_Mid_Atlantic_Ridge_fig1_data_WA_az038.pdf)**
 

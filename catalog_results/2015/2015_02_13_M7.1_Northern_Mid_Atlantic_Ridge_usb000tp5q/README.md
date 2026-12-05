@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 70°) (N=122)
 
-N stations = 122. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 122. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_EU_az070.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Northern Mid Atlantic Ridge. The opening and closing frames show time-int
 
 ## North America (azimuth 285°) (N=33)
 
-N stations = 33. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 33. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_NA_az285.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Northern Mid Atlantic Ridge. The opening and closing frames show time-int
 
 ## South America (azimuth 205°) (N=83)
 
-N stations = 83. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 83. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_SA_az205.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Northern Mid Atlantic Ridge. The opening and closing frames show time-int
 
 ## Alaska (azimuth 350°) (N=36)
 
-N stations = 36. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 36. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_AK_az350.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Northern Mid Atlantic Ridge. The opening and closing frames show time-int
 
 ## Caribbean (azimuth 229°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_CAR_az229.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Northern Mid Atlantic Ridge. The opening and closing frames show time-int
 
 ## West Asia (azimuth 80°) (N=50)
 
-N stations = 50. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 50. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Northern_Mid_Atlantic_Ridge_fig1_data_WA_az080.pdf)**
 
