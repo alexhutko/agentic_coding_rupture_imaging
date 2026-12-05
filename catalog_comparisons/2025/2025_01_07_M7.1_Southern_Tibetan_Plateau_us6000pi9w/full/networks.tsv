@@ -1,0 +1,40 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1W	1	Passive Seismic Observations of a glacier surge: Turner Glacier, Alaska, USA (Turner Glacier)	10.7914/t59y-k271	https://www.fdsn.org/networks/detail/1W_2024/
+1Y	4	AdriaArray Temporary Network: Greece, North Macedonia	10.7914/y0t2-3b67	https://www.fdsn.org/networks/detail/1Y_2022/
+5R	7	dbMISS	10.7914/1fnp-n820	https://www.fdsn.org/networks/detail/5R_2024/
+8D	1	Swiss Seismological Service Aftershock Deployments	10.12686/sed/networks/8d	https://www.fdsn.org/networks/detail/8D_1980/
+8R	3	Bedretto Underground  Laboratory for Geosciences and Geoenergies (BULGG) Seismic Network, Switzerland	10.12686/SED/NETWORKS/8R	https://www.fdsn.org/networks/detail/8R_2018/
+A2	8	Armenian Seismological Network	10.7914/SN/A2	https://www.fdsn.org/networks/detail/A2/
+AB	15	National Seismic Network of Azerbaijan		https://www.fdsn.org/networks/detail/AB/
+AK	126	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	3	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	23	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	35	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+BE	3	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
+BQ	5	Bensberg Earthquake Network	10.7914/SN/BQ	https://www.fdsn.org/networks/detail/BQ/
+BS	20	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
+C4	1	CERN Seismic Network	10.12686/sed/networks/c4	https://www.fdsn.org/networks/detail/C4/
+CA	9	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
+CH	54	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CQ	11	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
+ES	46	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+G2	2	GEOBEST Switzerland	10.12686/SED/NETWORKS/G2	https://www.fdsn.org/networks/detail/G2/
+GR	38	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+HA	14	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
+HC	5	Seismological Network of Crete	10.7914/SN/HC	https://www.fdsn.org/networks/detail/HC/
+HL	32	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
+HP	16	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
+HS	11	Hessischer Erdbebendienst	10.7914/SN/HS	https://www.fdsn.org/networks/detail/HS/
+HT	24	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
+KQ	2	Kiel University Earthquake Monitoring	10.7914/SN/KQ	https://www.fdsn.org/networks/detail/KQ/
+LE	19	Erdbebendienst Südwest	10.7914/SN/LE	https://www.fdsn.org/networks/detail/LE/
+MD	3	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
+MK	8	Seismological network of the Republic of North Macedonia	10.7914/v6tz-xh04	https://www.fdsn.org/networks/detail/MK/
+NO	7	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NS	20	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+RO	58	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+SX	13	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
+TH	21	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/
+UT	2	Ukrainian National Seismic Network	10.7914/jcvs-1309	https://www.fdsn.org/networks/detail/UT/
+Y8	4	AdriaArray Temporary Network: Bulgaria, Moldova, Poland, Romania, Ukraine	10.7914/b1sc-0n71	https://www.fdsn.org/networks/detail/Y8_2022/
+Z6	7	AdriaArray Temporary Network: Albania, Austria, Czech Rep., Germany, Hungary, Kosovo, Montenegro, Slovakia, Poland	10.7914/2cat-tq59	https://www.fdsn.org/networks/detail/Z6_2022/

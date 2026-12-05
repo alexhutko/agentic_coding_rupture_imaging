@@ -1,0 +1,9 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1E	12	GSC-BCOGC Induced Seismicity Study	10.7914/fz33-f679	https://www.fdsn.org/networks/detail/1E_2018/
+1W	1	Passive Seismic Observations of a glacier surge: Turner Glacier, Alaska, USA (Turner Glacier)	10.7914/t59y-k271	https://www.fdsn.org/networks/detail/1W_2024/
+4T	3	Texas Seismological Network	10.7914/SN/4T_2018	https://www.fdsn.org/networks/detail/4T_2018/
+AE	14	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
+AK	124	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	6	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	76	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AZ	3	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
