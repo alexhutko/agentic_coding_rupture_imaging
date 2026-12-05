@@ -1,3 +1,4 @@
 array_or_aftershock	assessment
-AF_az060	No archived list of nearby earthquakes for this event.
-AU_az180	No archived list of nearby earthquakes for this event.
+Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 4 (Previously selected earthquakes on disk)
+AF_az060	Usable relative P times for 2 of 4 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az180	Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.

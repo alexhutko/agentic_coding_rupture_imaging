@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000ean5	2006-02-23T01:23:42.200Z	-21.371	33.525	10	5.7		reviewed
-usp000ean4	2006-02-23T01:17:53.260Z	-21.677	33.44	10	5		reviewed
-usp000ecq0	2006-03-22T11:35:13.050Z	-21.344	33.258	10	5.2		reviewed
-usp000ec7j	2006-03-15T14:19:48.000Z	-21.155	33.584	7	5.6		reviewed
-usp000eehe	2006-04-14T18:41:39.490Z	-21.412	33.651	26.1	5.2		reviewed
-usp000eaq8	2006-02-23T21:32:05.620Z	-21.309	33.536	10	5.1		reviewed
-usp000ean8	2006-02-23T02:22:07.710Z	-21.423	33.488	10	5.3		reviewed
-usp000ec7b	2006-03-15T11:52:54.070Z	-21.187	33.527	10	5.1		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000ean5	2006-02-23T01:23:42.200Z	-21.371	33.525	10	5.7		reviewed	after
+usp000ec7j	2006-03-15T14:19:48.000Z	-21.155	33.584	7	5.6		reviewed	after
+usp000ean8	2006-02-23T02:22:07.710Z	-21.423	33.488	10	5.3		reviewed	after
+usp000ecq0	2006-03-22T11:35:13.050Z	-21.344	33.258	10	5.2		reviewed	after
+usp000eehe	2006-04-14T18:41:39.490Z	-21.412	33.651	26.1	5.2		reviewed	after
+usp000eaq8	2006-02-23T21:32:05.620Z	-21.309	33.536	10	5.1		reviewed	after
+usp000ec7b	2006-03-15T11:52:54.070Z	-21.187	33.527	10	5.1		reviewed	after
+usp000ean4	2006-02-23T01:17:53.260Z	-21.677	33.44	10	5		reviewed	after

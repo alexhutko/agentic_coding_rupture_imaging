@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000enuy	2006-07-17T15:45:59.820Z	-9.42	108.319	21	6.1		reviewed
-usp000etdw	2006-09-19T13:58:56.860Z	-9.902	107.346	12	5.9		reviewed
-usp000enta	2006-07-17T10:44:31.930Z	-9.094	107.68	10	5.5		reviewed
-usp000enyd	2006-07-18T04:18:23.280Z	-9.355	108.779	13.5	5.6		reviewed
-usp000envc	2006-07-17T16:38:38.920Z	-9.569	107.663	13.3	5.2		reviewed
-usp000enut	2006-07-17T15:29:00.140Z	-9.22	107.306	0.8	5.3		reviewed
-usp000ent7	2006-07-17T10:26:45.700Z	-9.748	108.235	35	5.2		reviewed
-usp000ep2q	2006-07-19T07:25:06.360Z	-9.543	107.241	10	5.7		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000enuy	2006-07-17T15:45:59.820Z	-9.42	108.319	21	6.1		reviewed	after
+usp000etdw	2006-09-19T13:58:56.860Z	-9.902	107.346	12	5.9		reviewed	after
+usp000ep2q	2006-07-19T07:25:06.360Z	-9.543	107.241	10	5.7		reviewed	after
+usp000enyd	2006-07-18T04:18:23.280Z	-9.355	108.779	13.5	5.6		reviewed	after
+usp000enta	2006-07-17T10:44:31.930Z	-9.094	107.68	10	5.5		reviewed	after
+usp000enut	2006-07-17T15:29:00.140Z	-9.22	107.306	0.8	5.3		reviewed	after
+usp000ent7	2006-07-17T10:26:45.700Z	-9.748	108.235	35	5.2		reviewed	after
+usp000envc	2006-07-17T16:38:38.920Z	-9.569	107.663	13.3	5.2		reviewed	after
