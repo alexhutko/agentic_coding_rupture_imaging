@@ -6,13 +6,15 @@ Origin 2005-10-08T03:50:40.800000Z at 34.539°, 73.588°, depth 26.0 km. [USGS e
 
 Station coverage for the M7.6 Muzaffar b d Pakistan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Muzaffar_b_d_Pakistan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/full/README.md)
+
 Muzaffar b d Pakistan. Figure 5. All arrays for the event of 2005-10-08T03:50:40 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Muzaffar_b_d_Pakistan_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 310°) (N=321)
 
-N stations = 321. P-wave passband 0.25–1 Hz.
+N stations = 321. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_EU_az310.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Muzaffar b d Pakistan. The opening and closing frames show time-integrate
 
 ## Alaska (azimuth 0°) (N=93)
 
-N stations = 93. P-wave passband 0.25–1 Hz.
+N stations = 93. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_AK_az000.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Muzaffar b d Pakistan. The opening and closing frames show time-integrate
 
 ## East Asia (azimuth 70°) (N=42)
 
-N stations = 42. P-wave passband 0.25–1 Hz.
+N stations = 42. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_JP_az070.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Muzaffar b d Pakistan. The opening and closing frames show time-integrate
 
 ## Australia (azimuth 120°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_AU_az120.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Muzaffar b d Pakistan. The opening and closing frames show time-integrate
 
 ## Japan and Korea (azimuth 64°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_JK_az064.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Muzaffar b d Pakistan. The opening and closing frames show time-integrate
 
 ## Taiwan (azimuth 91°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_TW_az091.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Muzaffar b d Pakistan. The opening and closing frames show time-integrate
 
 ## Southeast Asia (azimuth 106°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_SEA_az106.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Muzaffar b d Pakistan. The opening and closing frames show time-integrate
 
 ## West Asia (azimuth 287°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_WA_az287.pdf)**
 
@@ -204,7 +206,7 @@ Movie. Muzaffar b d Pakistan. The opening and closing frames show time-integrate
 
 ## Global (GSN) (N=30)
 
-N stations = 30. P-wave passband 0.05–0.25 Hz.
+N stations = 30. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Muzaffar_b_d_Pakistan_fig1_data_GLOBAL_LF.pdf)**
 

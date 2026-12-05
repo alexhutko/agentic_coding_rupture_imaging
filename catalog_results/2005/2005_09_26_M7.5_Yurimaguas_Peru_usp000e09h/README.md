@@ -6,13 +6,15 @@ Origin 2005-09-26T01:55:37.670000Z at -5.678°, -76.398°, depth 115.0 km. [USGS
 
 Station coverage for the M7.5 Yurimaguas Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Yurimaguas_Peru_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.md)
+
 Yurimaguas Peru. Figure 5. All arrays for the event of 2005-09-26T01:55:37 (M 7.5). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Yurimaguas_Peru_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 340°) (N=328)
 
-N stations = 328. P-wave passband 0.25–1 Hz.
+N stations = 328. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Yurimaguas_Peru_fig1_data_NA_az340.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Yurimaguas Peru. The opening and closing frames show time-integrated rela
 
 ## Europe (azimuth 35°) (N=85)
 
-N stations = 85. P-wave passband 0.25–1 Hz.
+N stations = 85. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Yurimaguas_Peru_fig1_data_EU_az035.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Yurimaguas Peru. The opening and closing frames show time-integrated rela
 
 ## Antarctica and southern South America (N=32)
 
-N stations = 32. P-wave passband 0.25–1 Hz.
+N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Yurimaguas_Peru_fig1_data_SA_az170.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Yurimaguas Peru. The opening and closing frames show time-integrated rela
 
 ## Pacific (azimuth 290°) (N=33)
 
-N stations = 33. P-wave passband 0.25–1 Hz.
+N stations = 33. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Yurimaguas_Peru_fig1_data_PAC_az290.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Yurimaguas Peru. The opening and closing frames show time-integrated rela
 
 ## Global (GSN) (N=29)
 
-N stations = 29. P-wave passband 0.05–0.25 Hz.
+N stations = 29. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Yurimaguas_Peru_fig1_data_GLOBAL_LF.pdf)**
 

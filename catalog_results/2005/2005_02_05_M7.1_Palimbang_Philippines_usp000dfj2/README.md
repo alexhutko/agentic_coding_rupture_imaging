@@ -6,13 +6,15 @@ Origin 2005-02-05T12:23:18.940000Z at 5.293°, 123.337°, depth 525.0 km. [USGS 
 
 Station coverage for the M7.1 Palimbang Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Palimbang_Philippines_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md)
+
 Palimbang Philippines. Figure 5. All arrays for the event of 2005-02-05T12:23:18 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Palimbang_Philippines_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Asia (azimuth 325°) (N=74)
 
-N stations = 74. P-wave passband 0.25–1 Hz.
+N stations = 74. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_AS_az325.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Palimbang Philippines. The opening and closing frames show time-integrate
 
 ## Pacific (azimuth 50°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_PAC_az050.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Palimbang Philippines. The opening and closing frames show time-integrate
 
 ## Northeast China (azimuth 0°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_NEC_az000.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Palimbang Philippines. The opening and closing frames show time-integrate
 
 ## Japan and Korea (azimuth 9°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_JK_az009.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Palimbang Philippines. The opening and closing frames show time-integrate
 
 ## West Asia (azimuth 307°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_WA_az307.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Palimbang Philippines. The opening and closing frames show time-integrate
 
 ## Global (GSN) (N=40)
 
-N stations = 40. P-wave passband 0.05–0.25 Hz.
+N stations = 40. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Palimbang_Philippines_fig1_data_GLOBAL_LF.pdf)**
 

@@ -6,13 +6,15 @@ Origin 2005-08-16T02:46:28.400000Z at 38.276°, 142.039°, depth 36.0 km. [USGS 
 
 Station coverage for the M7.2 Ishinomaki Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Ishinomaki_Japan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/full/README.md)
+
 Ishinomaki Japan. Figure 5. All arrays for the event of 2005-08-16T02:46:28 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Ishinomaki_Japan_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 35°) (N=313)
 
-N stations = 313. P-wave passband 0.25–1 Hz.
+N stations = 313. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_NA_az035.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## Europe (azimuth 330°) (N=279)
 
-N stations = 279. P-wave passband 0.25–1 Hz.
+N stations = 279. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_EU_az330.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## Asia (azimuth 275°) (N=74)
 
-N stations = 74. P-wave passband 0.25–1 Hz.
+N stations = 74. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_AS_az275.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## Australia (azimuth 195°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_AU_az195.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## Europe (azimuth 0°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_EU_az000.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## West Asia (azimuth 310°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_WA_az310.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## Global (GSN) (N=31)
 
-N stations = 31. P-wave passband 0.05–0.25 Hz.
+N stations = 31. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 335°) (N=67)
 
-N stations = 67. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 67. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_AS_az335.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Banda Sea. The opening and closing frames show time-integrated relative b
 
 ## Pacific (azimuth 50°) (N=32)
 
-N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_PAC_az050.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Banda Sea. The opening and closing frames show time-integrated relative b
 
 ## Antarctica (azimuth 155°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_ANT_az155.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Banda Sea. The opening and closing frames show time-integrated relative b
 
 ## Global (GSN) (N=30)
 
-N stations = 30. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_GLOBAL_LF.pdf)**
 
