@@ -6,17 +6,19 @@ Origin 2001-11-14T09:26:10.010000Z at 35.946°, 90.541°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.8 Southern Qinghai China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Southern_Qinghai_China_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md)
+
 Southern Qinghai China. Figure 5. All arrays for the event of 2001-11-14T09:26:10 (M 7.8). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Southern_Qinghai_China_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Europe (azimuth 325°)
+## Europe (azimuth 325°) (N=106)
 
-N stations = 106. P-wave passband 0.25–1 Hz.
+N stations = 106. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
 
 **[Stations and P seismograms](Southern_Qinghai_China_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Southern Qinghai China. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 106 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 106. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southern Qinghai China. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 106 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 106. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southern_Qinghai_China_fig2_summary_EU_az325.pdf)**
 
@@ -30,21 +32,17 @@ Southern Qinghai China. Figure 3. Rupture speed estimate for the event of 2001-1
 
 Southern Qinghai China. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 5 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 325°). N stations = 106. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Southern_Qinghai_China_fig6_linear_vs_root_EU_az325.pdf)**
-
-Southern Qinghai China. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 325°). N stations = 106. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Southern_Qinghai_China_anim_EU_az325.mp4)**
 
 Movie. Southern Qinghai China. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 325°). N stations = 106. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Africa (azimuth 275°)
+## Africa (azimuth 275°) (N=45)
 
-N stations = 45. P-wave passband 0.25–1 Hz.
+N stations = 45. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
 
 **[Stations and P seismograms](Southern_Qinghai_China_fig1_data_AF_az275.pdf)**
 
-Figure 1. Vertical P seismograms for Southern Qinghai China. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 275°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southern Qinghai China. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 45 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 275°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southern_Qinghai_China_fig2_summary_AF_az275.pdf)**
 
@@ -58,21 +56,17 @@ Southern Qinghai China. Figure 3. Rupture speed estimate for the event of 2001-1
 
 Southern Qinghai China. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 5 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Africa (azimuth 275°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Southern_Qinghai_China_fig6_linear_vs_root_AF_az275.pdf)**
-
-Southern Qinghai China. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Africa (azimuth 275°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Southern_Qinghai_China_anim_AF_az275.mp4)**
 
 Movie. Southern Qinghai China. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Africa (azimuth 275°). N stations = 45. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Global (GSN)
+## Global (GSN) (N=27)
 
-N stations = 27. P-wave passband 0.05–0.25 Hz.
+N stations = 27. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
 
 **[Stations and P seismograms](Southern_Qinghai_China_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Southern Qinghai China. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 27. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southern Qinghai China. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 27. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southern_Qinghai_China_fig2_summary_GLOBAL_LF.pdf)**
 
@@ -85,10 +79,6 @@ Southern Qinghai China. Figure 3. Rupture speed estimate for the event of 2001-1
 **[Source snapshots and array response](Southern_Qinghai_China_fig4_arf_GLOBAL_LF.pdf)**
 
 Southern Qinghai China. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 5 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Global (GSN). N stations = 27. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Southern_Qinghai_China_fig6_linear_vs_root_GLOBAL_LF.pdf)**
-
-Southern Qinghai China. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Global (GSN). N stations = 27. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Southern_Qinghai_China_anim_GLOBAL_LF.mp4)**
 
