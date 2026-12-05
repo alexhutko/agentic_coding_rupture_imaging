@@ -110,7 +110,7 @@ Movie. Pondaguitan Philippines. The opening and closing frames show time-integra
 
 ## West Asia (azimuth 304°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_WA_az304.pdf)**
 

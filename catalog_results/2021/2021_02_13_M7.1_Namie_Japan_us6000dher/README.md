@@ -86,7 +86,7 @@ Movie. Namie Japan. The opening and closing frames show time-integrated relative
 
 ## West Asia (azimuth 312°) (N=28)
 
-N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Namie_Japan_fig1_data_WA_az312.pdf)**
 

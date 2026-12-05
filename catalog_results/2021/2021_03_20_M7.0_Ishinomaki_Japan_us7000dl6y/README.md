@@ -110,7 +110,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## West Asia (azimuth 309°) (N=42)
 
-N stations = 42. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 42. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_WA_az309.pdf)**
 
