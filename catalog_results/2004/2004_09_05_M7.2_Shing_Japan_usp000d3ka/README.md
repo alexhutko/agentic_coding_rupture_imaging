@@ -6,13 +6,15 @@ Origin 2004-09-05T10:07:07.820000Z at 33.070°, 136.618°, depth 14.0 km. [USGS 
 
 Station coverage for the M7.2 Shing Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Shing_Japan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md)
+
 Shing Japan. Figure 5. All arrays for the event of 2004-09-05T10:07:07 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Shing_Japan_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 305°) (N=201)
 
-N stations = 201. P-wave passband 0.25–1 Hz.
+N stations = 201. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_EU_az305.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Shing Japan. The opening and closing frames show time-integrated relative
 
 ## Alaska (azimuth 35°) (N=179)
 
-N stations = 179. P-wave passband 0.25–1 Hz.
+N stations = 179. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_AK_az035.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Shing Japan. The opening and closing frames show time-integrated relative
 
 ## Australia (azimuth 195°) (N=97)
 
-N stations = 97. P-wave passband 0.25–1 Hz.
+N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_AU_az195.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Shing Japan. The opening and closing frames show time-integrated relative
 
 ## Asia (azimuth 255°) (N=52)
 
-N stations = 52. P-wave passband 0.25–1 Hz.
+N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_AS_az255.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Shing Japan. The opening and closing frames show time-integrated relative
 
 ## Europe (azimuth 345°) (N=32)
 
-N stations = 32. P-wave passband 0.25–1 Hz.
+N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_EU_az345.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Shing Japan. The opening and closing frames show time-integrated relative
 
 ## Pacific (azimuth 105°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_PAC_az105.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Shing Japan. The opening and closing frames show time-integrated relative
 
 ## Southeast Asia (azimuth 217°) (N=94)
 
-N stations = 94. P-wave passband 0.25–1 Hz.
+N stations = 94. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_SEA_az217.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Shing Japan. The opening and closing frames show time-integrated relative
 
 ## West Asia (azimuth 305°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_WA_az305.pdf)**
 
@@ -204,7 +206,7 @@ Movie. Shing Japan. The opening and closing frames show time-integrated relative
 
 ## Global (GSN) (N=24)
 
-N stations = 24. P-wave passband 0.05–0.25 Hz.
+N stations = 24. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Shing_Japan_fig1_data_GLOBAL_LF.pdf)**
 

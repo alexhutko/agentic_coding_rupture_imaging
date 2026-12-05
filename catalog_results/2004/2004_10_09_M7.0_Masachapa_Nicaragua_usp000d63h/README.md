@@ -6,17 +6,19 @@ Origin 2004-10-09T21:26:53.690000Z at 11.422°, -86.665°, depth 35.0 km. [USGS 
 
 Station coverage for the M7.0 Masachapa Nicaragua earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Masachapa_Nicaragua_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/full/README.md)
+
 Masachapa Nicaragua. Figure 5. All arrays for the event of 2004-10-09T21:26:53 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Masachapa_Nicaragua_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Europe (azimuth 30°)
+## Europe (azimuth 30°) (N=125)
 
-N stations = 125. P-wave passband 0.25–1 Hz.
+N stations = 125. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Masachapa_Nicaragua_fig1_data_EU_az030.pdf)**
 
-Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 2 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 125 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. 2 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 125 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 30°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Masachapa_Nicaragua_fig2_summary_EU_az030.pdf)**
 
@@ -30,21 +32,17 @@ Masachapa Nicaragua. Figure 3. Rupture speed estimate for the event of 2004-10-0
 
 Masachapa Nicaragua. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 30°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Masachapa_Nicaragua_fig6_linear_vs_root_EU_az030.pdf)**
-
-Masachapa Nicaragua. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 30°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Masachapa_Nicaragua_anim_EU_az030.mp4)**
 
 Movie. Masachapa Nicaragua. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Europe (azimuth 30°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Alaska (azimuth 330°)
+## Alaska (azimuth 330°) (N=159)
 
-N stations = 159. P-wave passband 0.25–1 Hz.
+N stations = 159. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Masachapa_Nicaragua_fig1_data_AK_az330.pdf)**
 
-Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 159 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 330°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 19 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 159 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 330°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Masachapa_Nicaragua_fig2_summary_AK_az330.pdf)**
 
@@ -58,21 +56,17 @@ Masachapa Nicaragua. Figure 3. Rupture speed estimate for the event of 2004-10-0
 
 Masachapa Nicaragua. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 330°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Masachapa_Nicaragua_fig6_linear_vs_root_AK_az330.pdf)**
-
-Masachapa Nicaragua. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 330°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Masachapa_Nicaragua_anim_AK_az330.mp4)**
 
 Movie. Masachapa Nicaragua. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Alaska (azimuth 330°). N stations = 159. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## South America (azimuth 145°)
+## South America (azimuth 145°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Masachapa_Nicaragua_fig1_data_SA_az145.pdf)**
 
-Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 145°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 9 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 14 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 145°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Masachapa_Nicaragua_fig2_summary_SA_az145.pdf)**
 
@@ -86,21 +80,17 @@ Masachapa Nicaragua. Figure 3. Rupture speed estimate for the event of 2004-10-0
 
 Masachapa Nicaragua. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 145°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Masachapa_Nicaragua_fig6_linear_vs_root_SA_az145.pdf)**
-
-Masachapa Nicaragua. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. South America (azimuth 145°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Masachapa_Nicaragua_anim_SA_az145.mp4)**
 
 Movie. Masachapa Nicaragua. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. South America (azimuth 145°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Global (GSN)
+## Global (GSN) (N=18)
 
-N stations = 18. P-wave passband 0.05–0.25 Hz.
+N stations = 18. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Masachapa_Nicaragua_fig1_data_GLOBAL_LF.pdf)**
 
-Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 18. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Masachapa Nicaragua. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 11 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 18 peak-normalized traces (black). All four panels span −5 to +30 s. Global (GSN). N stations = 18. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Masachapa_Nicaragua_fig2_summary_GLOBAL_LF.pdf)**
 
@@ -113,10 +103,6 @@ Masachapa Nicaragua. Figure 3. Rupture speed estimate for the event of 2004-10-0
 **[Source snapshots and array response](Masachapa_Nicaragua_fig4_arf_GLOBAL_LF.pdf)**
 
 Masachapa Nicaragua. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Global (GSN). N stations = 18. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Masachapa_Nicaragua_fig6_linear_vs_root_GLOBAL_LF.pdf)**
-
-Masachapa Nicaragua. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Global (GSN). N stations = 18. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Masachapa_Nicaragua_anim_GLOBAL_LF.mp4)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 330°) (N=101)
 
-N stations = 101. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 101. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jambi_City_Indonesia_fig1_data_AS_az330.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Jambi City Indonesia. The opening and closing frames show time-integrated
 
 ## Northeast China (azimuth 15°) (N=37)
 
-N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jambi_City_Indonesia_fig1_data_NEC_az015.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Jambi City Indonesia. The opening and closing frames show time-integrated
 
 ## West Asia (azimuth 309°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jambi_City_Indonesia_fig1_data_WA_az309.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Jambi City Indonesia. The opening and closing frames show time-integrated
 
 ## Global (GSN) (N=26)
 
-N stations = 26. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 26. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jambi_City_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

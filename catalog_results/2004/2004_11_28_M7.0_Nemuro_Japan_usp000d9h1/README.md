@@ -6,13 +6,15 @@ Origin 2004-11-28T18:32:14.130000Z at 43.006°, 145.119°, depth 39.0 km. [USGS 
 
 Station coverage for the M7.0 Nemuro Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Nemuro_Japan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md)
+
 Nemuro Japan. Figure 5. All arrays for the event of 2004-11-28T18:32:14 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Nemuro_Japan_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 40°) (N=233)
 
-N stations = 233. P-wave passband 0.25–1 Hz.
+N stations = 233. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_NA_az040.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Nemuro Japan. The opening and closing frames show time-integrated relativ
 
 ## Europe (azimuth 315°) (N=242)
 
-N stations = 242. P-wave passband 0.25–1 Hz.
+N stations = 242. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_EU_az315.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Nemuro Japan. The opening and closing frames show time-integrated relativ
 
 ## Asia (azimuth 260°) (N=52)
 
-N stations = 52. P-wave passband 0.25–1 Hz.
+N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_AS_az260.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Nemuro Japan. The opening and closing frames show time-integrated relativ
 
 ## Europe (azimuth 0°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_EU_az000.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Nemuro Japan. The opening and closing frames show time-integrated relativ
 
 ## Pacific (azimuth 120°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_PAC_az120.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Nemuro Japan. The opening and closing frames show time-integrated relativ
 
 ## Australia (azimuth 180°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_AU_az180.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Nemuro Japan. The opening and closing frames show time-integrated relativ
 
 ## Global (GSN) (N=53)
 
-N stations = 53. P-wave passband 0.05–0.25 Hz.
+N stations = 53. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Nemuro_Japan_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 35°) (N=146)
 
-N stations = 146. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 146. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_NA_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Levuka Fiji. The opening and closing frames show time-integrated relative
 
 ## Australia (azimuth 290°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_AU_az290.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Levuka Fiji. The opening and closing frames show time-integrated relative
 
 ## Northeast China (azimuth 340°) (N=47)
 
-N stations = 47. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 47. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_NEC_az340.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Levuka Fiji. The opening and closing frames show time-integrated relative
 
 ## Southeast Asia (azimuth 271°) (N=99)
 
-N stations = 99. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 99. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_SEA_az271.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Levuka Fiji. The opening and closing frames show time-integrated relative
 
 ## Global (GSN) (N=35)
 
-N stations = 35. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 35. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Levuka_Fiji_fig1_data_GLOBAL_LF.pdf)**
 
