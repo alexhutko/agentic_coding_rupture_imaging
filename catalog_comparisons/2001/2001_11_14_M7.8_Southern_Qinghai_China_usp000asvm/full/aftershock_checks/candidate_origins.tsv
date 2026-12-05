@@ -1,2 +1,2 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000atr8	2001-11-30T10:43:12.850Z	36.072	91.115	10	5.2		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000atr8	2001-11-30T10:43:12.850Z	36.072	91.115	10	5.2		reviewed	after

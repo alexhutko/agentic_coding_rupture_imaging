@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000ah60	72	68	63	36	15	11
 usp000am2s	72	59	46	34	23	21
-usp000am7t	72	63	48	38	31	31
-usp000am35	72	59	12	7	0	0
-usp000ahng	72	63	18	10	0	0
 usp000ahd2	72	64	33	24	22	22
-usp000aj49	72	62	1	1	1	0
 usp000ahtb	72	61	41	27	22	21
+usp000am7t	72	63	48	38	31	31
+usp000ahng	72	63	18	10	0	0
+usp000aj49	72	62	1	1	1	0
+usp000am35	72	59	12	7	0	0
