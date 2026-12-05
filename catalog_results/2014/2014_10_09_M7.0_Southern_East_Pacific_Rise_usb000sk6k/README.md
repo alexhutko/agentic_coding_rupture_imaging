@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 10°) (N=147)
 
-N stations = 147. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 147. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withholding one earthquake leaves a nearly collinear calibration geometry.
 
 **[Stations and P seismograms](Southern_East_Pacific_Rise_fig1_data_NA_az010.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Southern East Pacific Rise. The opening and closing frames show time-inte
 
 ## South America (azimuth 40°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Southern_East_Pacific_Rise_fig1_data_SA_az040.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Southern East Pacific Rise. The opening and closing frames show time-inte
 
 ## Australia (azimuth 245°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Southern_East_Pacific_Rise_fig1_data_AU_az245.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Southern East Pacific Rise. The opening and closing frames show time-inte
 
 ## Caribbean (azimuth 46°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Southern_East_Pacific_Rise_fig1_data_CAR_az046.pdf)**
 

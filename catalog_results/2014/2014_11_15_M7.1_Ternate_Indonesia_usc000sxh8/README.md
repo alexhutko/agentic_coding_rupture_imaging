@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 10°) (N=128)
 
-N stations = 128. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 128. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ternate_Indonesia_fig1_data_AK_az010.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Ternate Indonesia. The opening and closing frames show time-integrated re
 
 ## Asia (azimuth 315°) (N=61)
 
-N stations = 61. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 61. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ternate_Indonesia_fig1_data_AS_az315.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Ternate Indonesia. The opening and closing frames show time-integrated re
 
 ## Africa (azimuth 260°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ternate_Indonesia_fig1_data_AF_az260.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Ternate Indonesia. The opening and closing frames show time-integrated re
 
 ## Australia (azimuth 135°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ternate_Indonesia_fig1_data_AU_az135.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Ternate Indonesia. The opening and closing frames show time-integrated re
 
 ## Pacific (azimuth 85°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ternate_Indonesia_fig1_data_PAC_az085.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Ternate Indonesia. The opening and closing frames show time-integrated re
 
 ## Japan and Korea (azimuth 11°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ternate_Indonesia_fig1_data_JK_az011.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Ternate Indonesia. The opening and closing frames show time-integrated re
 
 ## West Asia (azimuth 300°) (N=35)
 
-N stations = 35. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 35. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ternate_Indonesia_fig1_data_WA_az300.pdf)**
 
@@ -182,7 +182,7 @@ Movie. Ternate Indonesia. The opening and closing frames show time-integrated re
 
 ## Global (GSN) (N=28)
 
-N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ternate_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 25°) (N=155)
 
-N stations = 155. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 155. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Fiji_region_fig1_data_AK_az025.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Fiji region. The opening and closing frames show time-integrated relative
 
 ## Australia (azimuth 245°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Fiji_region_fig1_data_AU_az245.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Fiji region. The opening and closing frames show time-integrated relative
 
 ## Antarctica and southern South America (N=28)
 
-N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Fiji_region_fig1_data_SA_az155.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Fiji region. The opening and closing frames show time-integrated relative
 
 ## Southeast Asia (azimuth 269°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Fiji_region_fig1_data_SEA_az269.pdf)**
 

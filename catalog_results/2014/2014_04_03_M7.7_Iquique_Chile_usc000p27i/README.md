@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 340°) (N=113)
 
-N stations = 113. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 113. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Iquique_Chile_fig1_data_NA_az340.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Iquique Chile. The opening and closing frames show time-integrated relati
 
 ## Europe (azimuth 30°) (N=80)
 
-N stations = 80. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 80. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Iquique_Chile_fig1_data_EU_az030.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Iquique Chile. The opening and closing frames show time-integrated relati
 
 ## Caribbean (azimuth 359°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Iquique_Chile_fig1_data_CAR_az359.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Iquique Chile. The opening and closing frames show time-integrated relati
 
 ## Global (GSN) (N=17)
 
-N stations = 17. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Iquique_Chile_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 35°) (N=497)
 
-N stations = 497. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 497. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Intipuca_El_Salvador_fig1_data_EU_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Intipuca El Salvador. The opening and closing frames show time-integrated
 
 ## Alaska (azimuth 315°) (N=105)
 
-N stations = 105. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 105. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Intipuca_El_Salvador_fig1_data_AK_az315.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Intipuca El Salvador. The opening and closing frames show time-integrated
 
 ## South America (azimuth 140°) (N=78)
 
-N stations = 78. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 78. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Intipuca_El_Salvador_fig1_data_SA_az140.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Intipuca El Salvador. The opening and closing frames show time-integrated
 
 ## Africa (azimuth 85°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Intipuca_El_Salvador_fig1_data_AF_az085.pdf)**
 

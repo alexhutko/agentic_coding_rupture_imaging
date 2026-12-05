@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 35°) (N=136)
 
-N stations = 136. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 136. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kirakira_Solomon_Islands_fig1_data_AK_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kirakira Solomon Islands. The opening and closing frames show time-integr
 
 ## Northeast China (azimuth 340°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kirakira_Solomon_Islands_fig1_data_NEC_az340.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kirakira Solomon Islands. The opening and closing frames show time-integr
 
 ## Southeast Asia (azimuth 273°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kirakira_Solomon_Islands_fig1_data_SEA_az273.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Kirakira Solomon Islands. The opening and closing frames show time-integr
 
 ## Global (GSN) (N=24)
 
-N stations = 24. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kirakira_Solomon_Islands_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 40°) (N=164)
 
-N stations = 164. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 164. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panguna_Papua_New_Guinea_fig1_data_AK_az040.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Panguna Papua New Guinea. The opening and closing frames show time-integr
 
 ## Asia (azimuth 290°) (N=56)
 
-N stations = 56. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 56. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panguna_Papua_New_Guinea_fig1_data_AS_az290.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Panguna Papua New Guinea. The opening and closing frames show time-integr
 
 ## Northeast China (azimuth 340°) (N=25)
 
-N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panguna_Papua_New_Guinea_fig1_data_NEC_az340.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Panguna Papua New Guinea. The opening and closing frames show time-integr
 
 ## Southeast Asia (azimuth 269°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panguna_Papua_New_Guinea_fig1_data_SEA_az269.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Panguna Papua New Guinea. The opening and closing frames show time-integr
 
 ## Global (GSN) (N=25)
 
-N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panguna_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 
