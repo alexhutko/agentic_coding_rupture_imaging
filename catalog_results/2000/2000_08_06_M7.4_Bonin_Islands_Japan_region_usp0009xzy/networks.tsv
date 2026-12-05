@@ -5,7 +5,7 @@ CN	3	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/ne
 CZ	1	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
 DK	9	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
 EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
-G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	13	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GR	19	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
 IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
@@ -29,5 +29,4 @@ XM	14	Colorado Plateau/Rio Grand Rift/Great Plains Seismic Transect	10.7914/SN/X
 XQ	3	RUSH-I Reflectors Under Scottish Highlands, phase I	10.7914/SN/XQ_1999	https://www.fdsn.org/networks/detail/XQ_1999/
 XW	5	Multidisciplinary Investigation of the Mountain Building in the Tien Shan	10.7914/SN/XW_1997	https://www.fdsn.org/networks/detail/XW_1997/
 YF	1	Midsea - Mantle Investigation of the Deep Suture between Eurasia and Africa	10.7914/SN/YF_1999	https://www.fdsn.org/networks/detail/YF_1999/
-ZF	6	Hawaii Plume		https://www.fdsn.org/networks/detail/ZF_1999/
-ZR	29	DESERT		https://www.fdsn.org/networks/detail/ZR_2000/
+ZR	30	DESERT		https://www.fdsn.org/networks/detail/ZR_2000/
