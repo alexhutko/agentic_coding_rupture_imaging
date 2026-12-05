@@ -12,7 +12,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Australia (azimuth 275°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_AU_az275.pdf)**
 

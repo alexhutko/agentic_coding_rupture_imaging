@@ -4,17 +4,19 @@ Origin 2011-03-11T06:25:50.300000Z at 38.058°, 144.590°, depth 18.6 km. [USGS 
 
 ![Stations retained by each array](Kamaishi_Japan_station_arrays.png)
 
-Station coverage for the M7.7 Kamaishi Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kamaishi_Japan_station_arrays.pdf)
+Station coverage for the M7.7 Kamaishi Japan earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kamaishi_Japan_station_arrays.pdf)
+
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Europe (azimuth 325°)
+## Europe (azimuth 325°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kamaishi_Japan_fig1_data_EU_az325.pdf)**
 
-Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 4 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Kamaishi Japan. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. 4 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 22 peak-normalized traces (black). All four panels span −5 to +30 s. Europe (azimuth 325°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Kamaishi_Japan_fig2_summary_EU_az325.pdf)**
 
@@ -27,10 +29,6 @@ Kamaishi Japan. Figure 3. Rupture speed estimate for the event of 2011-03-11T06:
 **[Source snapshots and array response](Kamaishi_Japan_fig4_arf_EU_az325.pdf)**
 
 Kamaishi Japan. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 4.46684 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Europe (azimuth 325°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Kamaishi_Japan_fig6_linear_vs_root_EU_az325.pdf)**
-
-Kamaishi Japan. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Europe (azimuth 325°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Kamaishi_Japan_anim_EU_az325.mp4)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 5°) (N=490)
 
-N stations = 490. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 490. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Fox_Islands_Aleutian_Islands_Alaska_fig1_data_EU_az005.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Fox Islands Aleutian Islands Alaska. The opening and closing frames show 
 
 ## North America (azimuth 70°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Fox_Islands_Aleutian_Islands_Alaska_fig1_data_NA_az070.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Fox Islands Aleutian Islands Alaska. The opening and closing frames show 
 
 ## West Asia (azimuth 344°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Fox_Islands_Aleutian_Islands_Alaska_fig1_data_WA_az344.pdf)**
 

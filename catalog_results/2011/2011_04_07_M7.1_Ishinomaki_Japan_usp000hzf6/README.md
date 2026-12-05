@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=386)
 
-N stations = 386. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 386. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## Europe (azimuth 0°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_EU_az000.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Ishinomaki Japan. The opening and closing frames show time-integrated rel
 
 ## West Asia (azimuth 313°) (N=27)
 
-N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Ishinomaki_Japan_fig1_data_WA_az313.pdf)**
 

@@ -6,11 +6,13 @@ Origin 2011-03-11T06:15:40.280000Z at 36.281°, 141.111°, depth 42.6 km. [USGS 
 
 Station coverage for the M7.9 Arai Japan earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Arai_Japan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md)
+
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## West Asia (azimuth 313°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Arai_Japan_fig1_data_WA_az313.pdf)**
 

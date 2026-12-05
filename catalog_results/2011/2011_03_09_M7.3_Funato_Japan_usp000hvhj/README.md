@@ -6,13 +6,15 @@ Origin 2011-03-09T02:45:20.330000Z at 38.435°, 142.842°, depth 32.0 km. [USGS 
 
 Station coverage for the M7.3 Funato Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Funato_Japan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/full/README.md)
+
 Funato Japan. Figure 5. All arrays for the event of 2011-03-09T02:45:20 (M 7.3). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Funato_Japan_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 325°) (N=287)
 
-N stations = 287. P-wave passband 0.25–1 Hz.
+N stations = 287. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_EU_az325.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Funato Japan. The opening and closing frames show time-integrated relativ
 
 ## West Asia (azimuth 314°) (N=25)
 
-N stations = 25. P-wave passband 0.25–1 Hz.
+N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_WA_az314.pdf)**
 

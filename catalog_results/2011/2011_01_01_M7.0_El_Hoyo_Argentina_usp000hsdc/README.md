@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 25°) (N=90)
 
-N stations = 90. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 90. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](El_Hoyo_Argentina_fig1_data_EU_az025.pdf)**
 
@@ -38,7 +38,7 @@ Movie. El Hoyo Argentina. The opening and closing frames show time-integrated re
 
 ## Africa (azimuth 80°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](El_Hoyo_Argentina_fig1_data_AF_az080.pdf)**
 

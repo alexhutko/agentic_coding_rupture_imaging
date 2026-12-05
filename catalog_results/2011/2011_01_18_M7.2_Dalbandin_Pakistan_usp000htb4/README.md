@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 315°) (N=637)
 
-N stations = 637. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 637. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Dalbandin_Pakistan_fig1_data_EU_az315.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Dalbandin Pakistan. The opening and closing frames show time-integrated r
 
 ## Africa (azimuth 210°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Dalbandin_Pakistan_fig1_data_AF_az210.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Dalbandin Pakistan. The opening and closing frames show time-integrated r
 
 ## Alaska (azimuth 5°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Dalbandin_Pakistan_fig1_data_AK_az005.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Dalbandin Pakistan. The opening and closing frames show time-integrated r
 
 ## Asia (azimuth 40°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Dalbandin_Pakistan_fig1_data_AS_az040.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Dalbandin Pakistan. The opening and closing frames show time-integrated r
 
 ## West Asia (azimuth 301°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Dalbandin_Pakistan_fig1_data_WA_az301.pdf)**
 
