@@ -1,10 +1,13 @@
 event	array	candidates	retained	outcome
 2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu	GLOBAL_LF	26	9	retained stations recovered from local seismograms
 2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0	GLOBAL_LF	25	7	retained stations recovered from local seismograms
+2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy	PAC_az100	15	8	retained stations recovered from local seismograms
 2000_11_16_M8.0_New_Ireland_usp000a3qq	AK_az040	54	0	no retained stations
 2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp	GLOBAL_LF	45	9	retained stations recovered from local seismograms
+2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7	AF_az190	19	9	retained stations recovered from local seismograms
 2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5	GLOBAL_LF	28	7	retained stations recovered from local seismograms
 2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc	AF_az265	17	3	retained stations recovered from local seismograms
+2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc	AU_az150	35	9	retained stations recovered from local seismograms
 2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b	PAC_az065	16	0	no retained stations
 2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg	SA_az110	29	3	retained stations recovered from local seismograms
 2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn	GLOBAL_LF	29	3	retained stations recovered from local seismograms
@@ -14,6 +17,7 @@ event	array	candidates	retained	outcome
 2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm	AK_az040	17	0	no retained stations
 2001_12_12_M7.1_South_of_Australia_usp000aufx	GLOBAL_LF	31	9	retained stations recovered from local seismograms
 2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw	PAC_az090	21	8	retained stations recovered from local seismograms
+2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m	NA_az050	77	6	retained stations recovered from local seismograms
 2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m	GLOBAL_LF	43	0	no retained stations
 2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m	PAC_az080	23	3	retained stations recovered from local seismograms
 2002_10_10_M7.6_Manokwari_Indonesia_usp000be54	PAC_az090	18	0	no retained stations
@@ -24,11 +28,15 @@ event	array	candidates	retained	outcome
 2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr	SA_az075	17	3	retained stations recovered from local seismograms
 2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs	EU_az015	16	0	no retained stations
 2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs	PAC_az135	17	0	no retained stations
+2003_05_26_M7.0_Funato_Japan_usp000by66	EU_az000	16	8	retained stations recovered from local seismograms
 2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag	AF_az085	18	2	retained stations recovered from local seismograms
 2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka	AF_az275	15	5	retained stations recovered from local seismograms
 2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb	GLOBAL_LF	54	0	no retained stations
+2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb	WA_az305	35	5	retained stations recovered from local seismograms
 2003_09_27_M7.3_Aktash_Russia_usp000c8sz	AK_az050	18	3	retained stations recovered from local seismograms
+2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa	EU_az000	41	9	retained stations recovered from local seismograms
 2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n	PAC_az145	16	3	retained stations recovered from local seismograms
+2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90	AK_az035	52	9	retained stations recovered from local seismograms
 2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90	ANT_az180	25	8	retained stations recovered from local seismograms
 2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90	GLOBAL_LF	40	7	retained stations recovered from local seismograms
 2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7	PAC_az090	18	0	no retained stations
@@ -37,24 +45,42 @@ event	array	candidates	retained	outcome
 2004_09_05_M7.4_Shing_Japan_usp000d3mb	PAC_az105	18	0	no retained stations
 2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h	PAC_az265	17	0	no retained stations
 2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx	PAC_az270	19	7	retained stations recovered from local seismograms
+2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze	TW_az320	15	4	retained stations recovered from local seismograms
 2004_11_26_M7.1_Nabire_Indonesia_usp000d975	PAC_az105	15	0	no retained stations
 2004_12_23_M8.1_Tasman_Sea_usp000db93	PAC_az050	21	0	no retained stations
+2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6	WA_az307	17	8	retained stations recovered from local seismograms
 2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2	AU_az150	26	0	no retained stations
+2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30	AF_az260	18	9	retained stations recovered from local seismograms
+2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30	AU_az145	50	8	retained stations recovered from local seismograms
 2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2	PAC_az110	46	0	no retained stations
 2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e	AF_az255	16	7	retained stations recovered from local seismograms
 2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd	AU_az170	32	8	retained stations recovered from local seismograms
+2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh	ANT_az155	16	5	retained stations recovered from local seismograms
 2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh	GLOBAL_LF	35	7	retained stations recovered from local seismograms
+2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h	AK_az010	15	9	retained stations recovered from local seismograms
 2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm	AU_az115	38	6	retained stations recovered from local seismograms
 2006_08_20_M7.0_Scotia_Sea_usp000erc2	GLOBAL_LF	26	8	retained stations recovered from local seismograms
 2006_08_20_M7.0_Scotia_Sea_usp000erc2	SA_az320	43	9	retained stations recovered from local seismograms
 2006_11_15_M8.3_Kuril_Islands_usp000exfn	PAC_az120	45	0	no retained stations
 2006_12_26_M7.1_Hengchun_Taiwan_usp000f114	PAC_az100	21	0	no retained stations
+2007_01_13_M8.1_Kuril_Islands_usp000f2ab	EU_az000	31	3	retained stations recovered from local seismograms
+2007_01_21_M7.5_Ternate_Indonesia_usp000f34b	EU_az290	25	6	retained stations recovered from local seismograms
 2007_01_21_M7.5_Ternate_Indonesia_usp000f34b	PAC_az100	16	4	retained stations recovered from local seismograms
-2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4	JP_az315	140	0	no retained stations
+2007_01_21_M7.5_Ternate_Indonesia_usp000f34b	WA_az305	17	6	retained stations recovered from local seismograms
+2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4	AU_az265	31	9	retained stations recovered from local seismograms
+2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4	JK_az328	23	0	no retained stations
+2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4	NEC_az315	140	0	no retained stations
+2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4	SEA_az301	44	0	no retained stations
+2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4	TW_az311	44	0	no retained stations
+2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9	AU_az260	43	4	retained stations recovered from local seismograms
 2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k	AU_az120	34	9	retained stations recovered from local seismograms
 2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b	ANT_az180	17	4	retained stations recovered from local seismograms
 2007_09_13_M7.0_Padang_Indonesia_usp000fn3d	ANT_az170	15	7	retained stations recovered from local seismograms
+2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca	EU_az000	28	7	retained stations recovered from local seismograms
+2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh	EU_az000	31	3	retained stations recovered from local seismograms
 2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1	GLOBAL_LF	41	3	retained stations recovered from local seismograms
+2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q	JP_az340	25	9	retained stations recovered from local seismograms
+2007_12_19_M7.2_Adak_Alaska_usp000fuse	AS_az300	30	7	retained stations recovered from local seismograms
 2007_12_19_M7.2_Adak_Alaska_usp000fuse	NA_az015	15	0	no retained stations
 2007_12_19_M7.2_Adak_Alaska_usp000fuse	PAC_az185	22	0	no retained stations
 2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau	ANT_az190	18	5	retained stations recovered from local seismograms
@@ -64,86 +90,175 @@ event	array	candidates	retained	outcome
 2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4	AU_az150	27	0	no retained stations
 2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4	Antarctica_az150	35	0	no retained stations
 2008_03_20_M7.2_Hotan_China_usp000g1w2	AK_az000	73	0	no retained stations
+2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq	AU_az260	57	7	retained stations recovered from local seismograms
+2008_05_12_M7.9_Wenchuan_usp000g650	EU_az000	18	5	retained stations recovered from local seismograms
 2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0	PAC_az120	19	2	retained stations recovered from local seismograms
+2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0	TW_az230	20	2	retained stations recovered from local seismograms
 2008_07_19_M7.0_Namie_Japan_usp000gcjg	AU_az155	63	8	retained stations recovered from local seismograms
+2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg	TW_az305	19	0	no retained stations
+2008_11_24_M7.3_Milkovo_Russia_usp000gpbs	TW_az232	18	0	no retained stations
 2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz	EU_az000	29	0	no retained stations
+2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x	TW_az304	17	9	retained stations recovered from local seismograms
+2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p	AU_az250	51	6	retained stations recovered from local seismograms
+2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j	AU_az300	34	5	retained stations recovered from local seismograms
+2009_09_30_M7.6_Pariaman_Indonesia_usp000h237	AU_az125	52	3	retained stations recovered from local seismograms
+2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	AU_az260	31	5	retained stations recovered from local seismograms
+2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	JP_az000	18	7	retained stations recovered from local seismograms
 2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd	AK_az000	15	3	retained stations recovered from local seismograms
 2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd	AU_az260	32	0	no retained stations
 2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd	GLOBAL_LF	21	7	retained stations recovered from local seismograms
 2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr	AU_az260	31	0	no retained stations
 2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr	GLOBAL_LF	15	0	no retained stations
+2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr	JK_az331	22	9	retained stations recovered from local seismograms
 2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr	JP_az000	17	2	retained stations recovered from local seismograms
+2009_11_09_M7.3_Ba_Fiji_usp000h3wn	AU_az280	54	8	retained stations recovered from local seismograms
 2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np	AU_az175	28	3	retained stations recovered from local seismograms
 2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np	GLOBAL_LF	19	0	no retained stations
+2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np	JK_az334	24	0	no retained stations
+2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np	SEA_az290	15	2	retained stations recovered from local seismograms
 2010_01_12_M7.0_Leogane_Haiti_usp000h60h	AK_az000	24	1	retained stations recovered from local seismograms
 2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu	AF_az265	51	0	no retained stations
+2010_02_27_M7.4_Lebu_Chile_usp000h7sq	CAR_az002	20	3	retained stations recovered from local seismograms
 2010_02_27_M7.4_Lebu_Chile_usp000h7sq	EU_az035	17	6	retained stations recovered from local seismograms
 2010_02_27_M7.4_Lebu_Chile_usp000h7sq	GLOBAL_LF	15	0	no retained stations
 2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v	GLOBAL_LF	16	2	retained stations recovered from local seismograms
+2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652	CAR_az106	23	9	retained stations recovered from local seismograms
 2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652	NA_az075	16	8	retained stations recovered from local seismograms
-2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku	AS_az285	15	5	retained stations recovered from local seismograms
+2010_05_27_M7.2_Sola_Vanuatu_usp000hd84	AU_az270	48	5	retained stations recovered from local seismograms
+2010_06_16_M7.0_Biak_Indonesia_usp000he3f	AF_az270	64	2	retained stations recovered from local seismograms
+2010_06_16_M7.0_Biak_Indonesia_usp000he3f	AU_az130	104	0	no retained stations
+2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku	GLOBAL_LF	43	5	retained stations recovered from local seismograms
+2010_07_23_M7.3_Gadung_Philippines_usp000hgmd	AF_az225	23	6	retained stations recovered from local seismograms
+2010_07_23_M7.3_Gadung_Philippines_usp000hgmd	WA_az315	17	7	retained stations recovered from local seismograms
+2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	AF_az255	17	4	retained stations recovered from local seismograms
+2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	AS_az325	38	2	retained stations recovered from local seismograms
+2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	AU_az175	21	9	retained stations recovered from local seismograms
+2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	JK_az009	41	0	no retained stations
+2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	PAC_az070	20	0	no retained stations
+2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx	AS_az275	27	1	retained stations recovered from local seismograms
+2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx	SEA_az296	29	5	retained stations recovered from local seismograms
+2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq	AF_az225	29	7	retained stations recovered from local seismograms
+2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15	AU_az275	39	6	retained stations recovered from local seismograms
 2011_03_09_M7.3_Funato_Japan_usp000hvhj	EU_az000	15	3	retained stations recovered from local seismograms
 2011_03_11_M9.1_Tohoku_official20110311054624120_30	PAC_az130	15	8	retained stations recovered from local seismograms
-2011_03_11_M7.9_Arai_Japan_usp000hvpa	EU_az000	18	0	no retained stations
-2011_03_11_M7.9_Arai_Japan_usp000hvpa	EU_az320	468	0	no retained stations
+2011_03_11_M7.9_Arai_Japan_usp000hvpa	AU_az215	18	0	no retained stations
+2011_03_11_M7.9_Arai_Japan_usp000hvpa	EU_az280	17	3	retained stations recovered from local seismograms
+2011_03_11_M7.9_Arai_Japan_usp000hvpa	EU_az330	546	0	no retained stations
+2011_03_11_M7.9_Arai_Japan_usp000hvpa	SEA_az219	16	0	no retained stations
 2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg	EU_az000	15	5	retained stations recovered from local seismograms
+2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg	WA_az315	37	3	retained stations recovered from local seismograms
 2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp	AU_az220	16	6	retained stations recovered from local seismograms
 2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4	AU_az275	19	0	no retained stations
-2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj	AU_az275	19	0	no retained stations
+2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj	AU_az275	32	3	retained stations recovered from local seismograms
+2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj	NA_az030	49	9	retained stations recovered from local seismograms
+2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z	AU_az165	24	9	retained stations recovered from local seismograms
 2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag	ANT_az185	16	8	retained stations recovered from local seismograms
+2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag	AU_az285	40	3	retained stations recovered from local seismograms
 2012_03_25_M7.1_Constitucion_Chile_usp000jgsw	ANT_az170	15	0	no retained stations
+2012_03_25_M7.1_Constitucion_Chile_usp000jgsw	CAR_az000	15	0	no retained stations
 2012_03_25_M7.1_Constitucion_Chile_usp000jgsw	NA_az345	88	7	retained stations recovered from local seismograms
+2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb	AF_az215	16	5	retained stations recovered from local seismograms
+2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb	AF_az265	51	9	retained stations recovered from local seismograms
+2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb	AU_az125	33	9	retained stations recovered from local seismograms
+2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb	WA_az314	41	2	retained stations recovered from local seismograms
 2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6	EU_az035	706	0	no retained stations
 2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm	EU_az040	462	0	no retained stations
 2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm	SA_az145	79	0	no retained stations
 2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz	PAC_az200	25	0	no retained stations
 2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz	SA_az135	16	8	retained stations recovered from local seismograms
+2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr	CAR_az110	21	0	no retained stations
 2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr	PAC_az215	24	0	no retained stations
+2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se	AU_az255	53	4	retained stations recovered from local seismograms
 2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se	GLOBAL_LF	25	2	retained stations recovered from local seismograms
-2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	AK_az035	272	0	no retained stations
-2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	ANT_az180	16	0	no retained stations
-2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	AS_az320	130	0	no retained stations
-2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	AU_az255	52	0	no retained stations
+2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	AK_az035	283	3	retained stations recovered from local seismograms
+2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	ANT_az180	17	3	retained stations recovered from local seismograms
+2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	AS_az300	137	0	no retained stations
+2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	AU_az250	60	0	no retained stations
 2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	GLOBAL_LF	22	0	no retained stations
+2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts	SEA_az279	28	2	retained stations recovered from local seismograms
 2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j	AK_az035	261	0	no retained stations
-2013_04_06_M7.0_Abepura_Indonesia_usb000g13s	JP_az000	16	7	retained stations recovered from local seismograms
+2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j	AU_az255	51	9	retained stations recovered from local seismograms
+2013_04_06_M7.0_Abepura_Indonesia_usb000g13s	NEC_az000	16	7	retained stations recovered from local seismograms
+2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7	AU_az140	21	9	retained stations recovered from local seismograms
+2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z	AU_az255	37	6	retained stations recovered from local seismograms
 2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9	AF_az015	16	2	retained stations recovered from local seismograms
 2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9	AU_az160	16	5	retained stations recovered from local seismograms
+2013_09_24_M7.7_Bela_Pakistan_usb000jyiv	AU_az105	22	3	retained stations recovered from local seismograms
 2013_09_25_M7.1_Atiquipa_Peru_usb000jzma	ANT_az160	18	9	retained stations recovered from local seismograms
+2013_09_25_M7.1_Atiquipa_Peru_usb000jzma	CAR_az003	21	0	no retained stations
+2013_09_25_M7.1_Atiquipa_Peru_usb000jzma	PAC_az270	27	9	retained stations recovered from local seismograms
 2013_11_17_M7.7_Scotia_Sea_usb000l0gq	AU_az185	16	0	no retained stations
+2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn	CAR_az339	26	6	retained stations recovered from local seismograms
+2014_04_01_M8.2_Iquique_Chile_usc000nzvd	CAR_az001	19	9	retained stations recovered from local seismograms
 2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9	AU_az180	27	6	retained stations recovered from local seismograms
+2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9	AU_az240	24	8	retained stations recovered from local seismograms
+2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5	AU_az240	22	4	retained stations recovered from local seismograms
+2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj	AS_az290	87	8	retained stations recovered from local seismograms
 2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj	AU_az180	27	6	retained stations recovered from local seismograms
 2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89	AU_az180	24	8	retained stations recovered from local seismograms
+2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89	AU_az255	22	7	retained stations recovered from local seismograms
 2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q	AF_az120	16	0	no retained stations
+2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q	EU_az020	42	4	retained stations recovered from local seismograms
 2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd	AF_az265	16	3	retained stations recovered from local seismograms
 2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu	AU_az185	34	2	retained stations recovered from local seismograms
 2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu	AU_az230	19	4	retained stations recovered from local seismograms
 2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf	AU_az165	15	3	retained stations recovered from local seismograms
 2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf	AU_az245	23	2	retained stations recovered from local seismograms
+2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf	JK_az340	25	0	no retained stations
 2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das	AU_az170	22	8	retained stations recovered from local seismograms
+2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das	AU_az220	24	9	retained stations recovered from local seismograms
+2015_05_12_M7.3_Nepal_us20002ejl	AF_az265	32	1	retained stations recovered from local seismograms
 2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7	AF_az080	37	2	retained stations recovered from local seismograms
+2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7	CAR_az300	39	0	no retained stations
 2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7	GLOBAL_LF	16	0	no retained stations
 2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7	SA_az240	30	0	no retained stations
 2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7	SA_az290	142	0	no retained stations
+2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw	AU_az185	15	9	retained stations recovered from local seismograms
+2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw	AU_az255	43	9	retained stations recovered from local seismograms
+2015_07_27_M7.0_Abepura_Indonesia_us200030kn	AF_az235	37	9	retained stations recovered from local seismograms
 2015_09_16_M8.3_Illapel_us20003k7a	PAC_az245	16	8	retained stations recovered from local seismograms
 2015_09_16_M7.0_Illapel_Chile_us20003k7w	AF_az050	40	7	retained stations recovered from local seismograms
 2015_09_16_M7.0_Illapel_Chile_us20003k7w	AF_az120	17	5	retained stations recovered from local seismograms
+2015_09_16_M7.0_Illapel_Chile_us20003k7w	CAR_az007	51	0	no retained stations
 2015_09_16_M7.0_Illapel_Chile_us20003k7w	GLOBAL_LF	20	0	no retained stations
 2015_09_16_M7.0_Illapel_Chile_us20003k7w	NA_az300	30	0	no retained stations
+2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q	SEA_az295	15	7	retained stations recovered from local seismograms
 2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5	AK_az015	28	3	retained stations recovered from local seismograms
+2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5	WA_az290	31	0	no retained stations
+2015_12_07_M7.2_Murghob_Tajikistan_us100044k6	AF_az215	46	6	retained stations recovered from local seismograms
+2015_12_07_M7.2_Murghob_Tajikistan_us100044k6	EU_az310	24	9	retained stations recovered from local seismograms
+2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv	CAR_az081	16	6	retained stations recovered from local seismograms
+2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi	AU_az275	21	7	retained stations recovered from local seismograms
 2016_11_13_M7.8_Amberley_New_Zealand_us1000778i	PAC_az015	43	0	no retained stations
+2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph	AU_az240	24	9	retained stations recovered from local seismograms
+2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0	EU_az000	15	5	retained stations recovered from local seismograms
 2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf	AU_az285	70	5	retained stations recovered from local seismograms
+2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km	CAR_az086	20	7	retained stations recovered from local seismograms
+2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km	PAC_az260	29	8	retained stations recovered from local seismograms
+2018_08_19_M8.2_Fiji_us1000gcii	SA_az110	27	4	retained stations recovered from local seismograms
 2018_08_24_M7.1_Inapari_Peru_us1000ggj4	PAC_az270	32	4	retained stations recovered from local seismograms
+2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz	ANT_az170	17	9	retained stations recovered from local seismograms
 2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz	PAC_az070	28	7	retained stations recovered from local seismograms
 2018_09_06_M7.9_Levuka_Fiji_us2000h9e2	ANT_az160	16	3	retained stations recovered from local seismograms
+2018_09_06_M7.9_Levuka_Fiji_us2000h9e2	SA_az115	23	3	retained stations recovered from local seismograms
 2018_09_28_M7.5_Palu_us1000h3p4	AU_az190	21	4	retained stations recovered from local seismograms
 2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3	AS_az275	17	6	retained stations recovered from local seismograms
+2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3	AU_az215	28	9	retained stations recovered from local seismograms
+2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3	JK_az342	22	7	retained stations recovered from local seismograms
+2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw	PAC_az140	30	9	retained stations recovered from local seismograms
 2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb	AF_az240	50	1	retained stations recovered from local seismograms
+2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i	ANT_az195	18	8	retained stations recovered from local seismograms
 2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i	Antarctica_az135	22	8	retained stations recovered from local seismograms
 2019_07_06_M7.1_Ridgecrest_ci38457511	EU_az075	50	3	retained stations recovered from local seismograms
+2019_07_06_M7.1_Ridgecrest_ci38457511	PAC_az245	31	9	retained stations recovered from local seismograms
 2019_07_06_M7.1_Ridgecrest_ci38457511	SA_az125	165	4	retained stations recovered from local seismograms
 2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv	AF_az260	52	3	retained stations recovered from local seismograms
+2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv	ANT_az180	16	7	retained stations recovered from local seismograms
+2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv	PAC_az055	30	9	retained stations recovered from local seismograms
+2020_01_28_M7.7_Lucea_Jamaica_us60007idc	PAC_az215	31	5	retained stations recovered from local seismograms
 2020_01_28_M7.7_Lucea_Jamaica_us60007idc	SA_az155	27	0	no retained stations
+2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n	AK_az335	16	8	retained stations recovered from local seismograms
+2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n	NA_az080	20	7	retained stations recovered from local seismograms
 2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t	PAC_az225	31	0	no retained stations
 2020_07_22_M7.8_Perryville_Alaska_us7000asvb	PAC_az170	21	0	no retained stations
 2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg	PAC_az170	19	0	no retained stations
@@ -151,30 +266,50 @@ event	array	candidates	retained	outcome
 2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0	NA_az295	15	9	retained stations recovered from local seismograms
 2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77	AK_az025	154	0	no retained stations
 2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77	AU_az290	32	0	no retained stations
+2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3	Antarctica_az145	16	4	retained stations recovered from local seismograms
 2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3	NA_az065	25	0	no retained stations
 2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf	ANT_az195	17	0	no retained stations
+2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf	Antarctica_az145	15	4	retained stations recovered from local seismograms
+2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf	JP_az335	16	6	retained stations recovered from local seismograms
 2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf	NA_az065	23	0	no retained stations
 2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v	AF_az260	48	0	no retained stations
 2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v	AU_az150	51	0	no retained stations
 2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly	AF_az080	63	0	no retained stations
 2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e	AF_az080	33	0	no retained stations
-2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e	AU_az185	52	0	no retained stations
-2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e	SA_az300	207	0	no retained stations
-2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e	SA_az350	60	0	no retained stations
+2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e	AU_az175	87	0	no retained stations
+2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e	CAR_az314	76	0	no retained stations
+2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e	SA_az300	248	0	no retained stations
+2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e	SA_az350	61	0	no retained stations
+2021_08_14_M7.2_Nippes_Haiti_us6000f65h	NA_az215	16	3	retained stations recovered from local seismograms
 2021_10_02_M7.3_Vanuatu_region_us6000fr0b	NA_az070	27	4	retained stations recovered from local seismograms
+2021_12_14_M7.3_Flores_Sea_us6000gc2a	PAC_az090	32	8	retained stations recovered from local seismograms
+2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi	SEA_az278	17	3	retained stations recovered from local seismograms
+2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb	SEA_az276	17	9	retained stations recovered from local seismograms
+2023_02_06_M7.8_Pazarcik_us6000jllz	CAR_az288	42	0	no retained stations
 2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3	AF_az230	39	0	no retained stations
+2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n	JP_az330	33	9	retained stations recovered from local seismograms
 2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce	ANT_az160	25	2	retained stations recovered from local seismograms
 2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce	GLOBAL_LF	29	9	retained stations recovered from local seismograms
+2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx	JK_az022	21	6	retained stations recovered from local seismograms
 2023_11_08_M7.1_Banda_Sea_us7000l9h4	AK_az045	229	0	no retained stations
 2023_11_08_M7.1_Banda_Sea_us7000l9h4	AS_az330	56	0	no retained stations
 2023_11_08_M7.1_Banda_Sea_us7000l9h4	GLOBAL_LF	28	7	retained stations recovered from local seismograms
 2023_11_08_M7.1_Banda_Sea_us7000l9h4	PAC_az120	17	0	no retained stations
+2023_11_08_M7.1_Banda_Sea_us7000l9h4	WA_az310	30	2	retained stations recovered from local seismograms
+2024_01_22_M7.0_Aykol_China_us7000lsze	EU_az320	38	3	retained stations recovered from local seismograms
+2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	CAR_az003	47	9	retained stations recovered from local seismograms
+2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651	PAC_az220	36	8	retained stations recovered from local seismograms
+2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w	EU_az000	18	7	retained stations recovered from local seismograms
 2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s	JP_az090	18	7	retained stations recovered from local seismograms
+2025_03_30_M7.0_Pangai_Tonga_us7000pntq	AU_az240	56	3	retained stations recovered from local seismograms
 2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl	AU_az195	47	0	no retained stations
 2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf	AU_az000	17	8	retained stations recovered from local seismograms
 2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf	GLOBAL_LF	16	9	retained stations recovered from local seismograms
 2025_10_10_M7.6_Drake_Passage_us6000rgf4	GLOBAL_LF	15	3	retained stations recovered from local seismograms
 2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz	PAC_az050	29	9	retained stations recovered from local seismograms
-2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	AK_az320	321	0	no retained stations
-2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	EU_az035	839	0	no retained stations
-2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	SA_az165	18	0	no retained stations
+2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	EU_az035	1347	0	no retained stations
+2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	GLOBAL_LF	29	0	no retained stations
+2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	NA_az330	1051	0	no retained stations
+2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	PAC_az280	55	0	no retained stations
+2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	SA_az165	118	0	no retained stations
+2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp	WA_az048	48	0	no retained stations

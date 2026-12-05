@@ -139,15 +139,17 @@ def print_docs(names):
             text = re.sub(r"(?m)^</?details>|^<summary>.*?</summary>$", "", text)
         if name == "validation/mccc-review/README.md":
             from resource_monitoring.print_record_sections import print_sections
-            # Print the introduction and the outcomes table, then the complete
-            # overview and four-window sheets in the same order as on GitHub.
             intro = text.split("## ",1)[0]
             tail = "## Earthquakes without a record section"
             if tail in text:
                 intro += "\n" + tail + text.split(tail,1)[1]
-            html = "<style>" + STYLE + "</style>" + markdown.render(intro)
-            cover = HTML(string=html,base_url=WEB+name,url_fetcher=asset).write_pdf()
-            print_sections(text,REPO/name,REPO/"pdfs"/Path(name).with_suffix(".pdf"),cover)
+            covers = {}
+            for part, title in (("overview", "First-P record sections"), ("windows", "Four MCCC window trials")):
+                heading = "# Catalog first-P alignment review"
+                volume = intro.replace(heading, f"{heading} — {title}", 1)
+                html = "<style>" + STYLE + "</style>" + markdown.render(volume)
+                covers[part] = HTML(string=html, base_url=WEB + name, url_fetcher=asset).write_pdf()
+            print_sections(text, REPO / name, REPO / "pdfs" / Path(name).with_suffix(".pdf"), covers)
             continue
         body = (
             markdown.render(text)

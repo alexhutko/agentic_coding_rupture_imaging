@@ -27,8 +27,7 @@ def png_stream(path):
     with Image.open(path) as image:
         if image.mode != "P":
             image = image.convert("RGB").quantize(colors=256)
-        # Choose the print palette on a
-        # thumbnail, then map the original pixels without resampling any trace.
+        # Choose the palette on a thumbnail. Keep every pixel of the original traces.
         sample = image.copy()
         sample.thumbnail((240, 240), Image.Resampling.NEAREST)
         palette = sample.convert("RGB").quantize(16).getpalette()[:48]
@@ -46,7 +45,7 @@ def png_stream(path):
         palette_image = image.point((mapping + [0] * 256)[:256])
         palette_image.putpalette(palette)
         raw = BytesIO()
-        palette_image.save(raw, format="PNG", bits=4)
+        palette_image.save(raw, format="PNG", bits=4, compress_level=9)
     stream = BytesIO(raw.getvalue()[8:])
     data = bytearray()
     while header := stream.read(8):
@@ -94,25 +93,29 @@ def png_stream(path):
     return obj, width, height
 
 
-def print_sections(markdown, source, dest, intro_pdf):
-    writer = PdfWriter()
-    writer.append(PdfReader(BytesIO(intro_pdf)))
-    section = None
+def print_sections(markdown, source, dest, covers):
+    """Print the first-P record sections and the four-window trials in separate volumes."""
+    volumes = {part: PdfWriter() for part in covers}
+    for part, cover in covers.items():
+        volumes[part].append(PdfReader(BytesIO(cover)))
+    headings = {}
     for line in markdown.splitlines():
         if line.startswith("## "):
-            section = line[3:]
+            headings = {part: line[3:] for part in volumes}
         match = re.match(r"!\[.*?\]\(([^)]+\.png)\)", line)
         if not match:
             continue
         path = (source.parent / match[1]).resolve()
         if not path.is_relative_to(source.parent.parent.resolve()):
             raise ValueError(f"Record section is outside the public validation pages: {match[1]}")
+        part = "windows" if path.name.endswith("_windows.png") else "overview"
+        writer = volumes[part]
         image, nx, ny = png_stream(path)
         width, height = (792, 612) if nx >= ny else (612, 792)
         page = writer.add_blank_page(width=width, height=height)
+        section = headings.pop(part, None)
         if section:
             writer.add_outline_item(section, len(writer.pages) - 1)
-            section = None
         page[Name("/Resources")] = DictionaryObject(
             {
                 Name("/XObject"): DictionaryObject(
@@ -129,7 +132,10 @@ def print_sections(markdown, source, dest, intro_pdf):
         page[Name("/Contents")] = writer._add_object(contents)
     dest.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=dest.parent) as tmp:
-        name = Path(tmp) / "catalog-sections.pdf"
-        writer.write(name)
-        name.chmod(0o644)
-        name.replace(dest)
+        targets = {"overview": dest, "windows": dest.with_name("window-trials.pdf")}
+        for part, target in targets.items():
+            path = Path(tmp) / target.name
+            volumes[part].write(path)
+            path.chmod(0o644)
+        for target in targets.values():
+            (Path(tmp) / target.name).replace(target)
