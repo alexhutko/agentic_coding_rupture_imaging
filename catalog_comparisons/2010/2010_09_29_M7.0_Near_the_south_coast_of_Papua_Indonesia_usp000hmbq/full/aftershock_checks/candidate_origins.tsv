@@ -1,6 +1,6 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000hnyy	2010-11-03T11:18:15.570Z	-4.617	134.071	10	6		reviewed
-usp000hmch	2010-09-30T01:07:39.040Z	-5.212	133.872	10	5.1		reviewed
-usp000hmc7	2010-09-29T21:03:25.040Z	-4.903	133.68	8.4	5.2		reviewed
-usp000hmcj	2010-09-30T02:11:03.790Z	-4.949	133.846	16.1	5.5		reviewed
-usp000hn0t	2010-10-12T10:21:36.170Z	-4.915	133.71	13	5.9		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000hnyy	2010-11-03T11:18:15.570Z	-4.617	134.071	10	6		reviewed	after
+usp000hn0t	2010-10-12T10:21:36.170Z	-4.915	133.71	13	5.9		reviewed	after
+usp000hmcj	2010-09-30T02:11:03.790Z	-4.949	133.846	16.1	5.5		reviewed	after
+usp000hmc7	2010-09-29T21:03:25.040Z	-4.903	133.68	8.4	5.2		reviewed	after
+usp000hmch	2010-09-30T01:07:39.040Z	-5.212	133.872	10	5.1		reviewed	after

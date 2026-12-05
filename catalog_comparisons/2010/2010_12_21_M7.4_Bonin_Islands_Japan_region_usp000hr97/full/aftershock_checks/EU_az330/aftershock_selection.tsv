@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000hrb6	72	66	15	8	8	8
-usp000hsrz	72	49	14	6	0	0
-usp000hrb9	72	67	8	3	0	0
 usp000hrdk	72	58	26	17	17	17
+usp000hred	72	63	9	3	0	0
+usp000hrb9	72	67	8	3	0	0
+usp000hrx9	72	65	12	6	0	0
+usp000hsrz	72	49	14	6	0	0
 usp000hucs	72	42	12	3	0	0
 usp000hrau	72	47	2	2	2	0
-usp000hred	72	63	9	3	0	0
-usp000hrx9	72	65	12	6	0	0

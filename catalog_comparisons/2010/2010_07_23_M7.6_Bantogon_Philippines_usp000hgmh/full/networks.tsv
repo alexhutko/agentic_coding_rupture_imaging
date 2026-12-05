@@ -1,0 +1,11 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+CK	3	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
+EE	3	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+FN	3	Northern Finland Seismological Network	10.14470/SA879454	https://www.fdsn.org/networks/detail/FN/
+GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GO	2	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
+HE	8	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+MD	1	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
+NO	2	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NS	1	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+RO	4	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/

@@ -28,4 +28,4 @@ neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
-calibration_assessment	No archived list of nearby earthquakes for this event.
+calibration_assessment	Nearby earthquake catalog unavailable (FileNotFoundError)

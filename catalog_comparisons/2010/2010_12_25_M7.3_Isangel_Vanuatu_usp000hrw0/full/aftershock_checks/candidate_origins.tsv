@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000hsua	2011-01-09T17:21:51.650Z	-19.201	168.155	18	6.1		reviewed
-usp000ht24	2011-01-13T20:07:24.690Z	-20.444	168.4	10	5.2		reviewed
-usp000ht16	2011-01-13T16:30:32.400Z	-19.782	168.425	10	5.4		reviewed
-usp000hrwt	2010-12-25T15:28:34.310Z	-19.678	167.955	10	5.2		reviewed
-usp000hszu	2011-01-12T23:23:44.350Z	-19.152	167.805	10	5.2		reviewed
-usp000hsnv	2011-01-06T16:17:52.610Z	-19.497	168.327	4.3	5.2		reviewed
-usp000hs6q	2010-12-28T12:09:53.080Z	-19.947	168.043	10	5.2		reviewed
-usp000hs78	2010-12-28T21:43:50.150Z	-19.385	168.014	10.4	5.2		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000hsua	2011-01-09T17:21:51.650Z	-19.201	168.155	18	6.1		reviewed	after
+usp000ht16	2011-01-13T16:30:32.400Z	-19.782	168.425	10	5.4		reviewed	after
+usp000hrwt	2010-12-25T15:28:34.310Z	-19.678	167.955	10	5.2		reviewed	after
+usp000hs6q	2010-12-28T12:09:53.080Z	-19.947	168.043	10	5.2		reviewed	after
+usp000hs78	2010-12-28T21:43:50.150Z	-19.385	168.014	10.4	5.2		reviewed	after
+usp000hsnv	2011-01-06T16:17:52.610Z	-19.497	168.327	4.3	5.2		reviewed	after
+usp000hszu	2011-01-12T23:23:44.350Z	-19.152	167.805	10	5.2		reviewed	after
+usp000ht24	2011-01-13T20:07:24.690Z	-20.444	168.4	10	5.2		reviewed	after

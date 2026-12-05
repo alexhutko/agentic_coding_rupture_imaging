@@ -1,0 +1,4 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
+XS	10	Maule Earthquake (Chile) Aftershock Experiment	10.15778/RESIF.XS2010	https://www.fdsn.org/networks/detail/XS_2010/
+ZE	6	Maule Aftershock Survey-GFZ		https://www.fdsn.org/networks/detail/ZE_2010/
