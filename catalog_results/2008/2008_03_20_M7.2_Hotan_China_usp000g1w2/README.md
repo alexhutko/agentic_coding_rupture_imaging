@@ -6,13 +6,15 @@ Origin 2008-03-20T22:32:57.930000Z at 35.490°, 81.467°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.2 Hotan China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Hotan_China_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md)
+
 Hotan China. Figure 5. All arrays for the event of 2008-03-20T22:32:57 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Hotan_China_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 310°) (N=596)
 
-N stations = 596. P-wave passband 0.25–1 Hz.
+N stations = 596. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_EU_az310.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Alaska (azimuth 45°) (N=68)
 
-N stations = 68. P-wave passband 0.25–1 Hz.
+N stations = 68. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_AK_az045.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Australia (azimuth 120°) (N=38)
 
-N stations = 38. P-wave passband 0.25–1 Hz.
+N stations = 38. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_AU_az120.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Africa (azimuth 230°) (N=67)
 
-N stations = 67. P-wave passband 0.25–1 Hz.
+N stations = 67. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_AF_az230.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Australia (azimuth 170°) (N=34)
 
-N stations = 34. P-wave passband 0.25–1 Hz.
+N stations = 34. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_AU_az170.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Japan and Korea (azimuth 69°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_JK_az069.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Taiwan (azimuth 98°) (N=26)
 
-N stations = 26. P-wave passband 0.25–1 Hz.
+N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_TW_az098.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Southeast Asia (azimuth 144°) (N=39)
 
-N stations = 39. P-wave passband 0.25–1 Hz.
+N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_SEA_az144.pdf)**
 
@@ -204,7 +206,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Southeast Asia (azimuth 98°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_SEA_az098.pdf)**
 
@@ -228,7 +230,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## West Asia (azimuth 291°) (N=88)
 
-N stations = 88. P-wave passband 0.25–1 Hz.
+N stations = 88. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_WA_az291.pdf)**
 
@@ -252,7 +254,7 @@ Movie. Hotan China. The opening and closing frames show time-integrated relative
 
 ## Global (GSN) (N=29)
 
-N stations = 29. P-wave passband 0.05–0.25 Hz.
+N stations = 29. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hotan_China_fig1_data_GLOBAL_LF.pdf)**
 

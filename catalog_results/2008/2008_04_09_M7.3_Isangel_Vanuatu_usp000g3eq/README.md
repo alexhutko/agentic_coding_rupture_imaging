@@ -6,13 +6,15 @@ Origin 2008-04-09T12:46:12.720000Z at -20.071°, 168.892°, depth 33.0 km. [USGS
 
 Station coverage for the M7.3 Isangel Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Isangel_Vanuatu_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/full/README.md)
+
 Isangel Vanuatu. Figure 5. All arrays for the event of 2008-04-09T12:46:12 (M 7.3). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Isangel_Vanuatu_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Northeast China (azimuth 310°) (N=203)
 
-N stations = 203. P-wave passband 0.25–1 Hz.
+N stations = 203. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_NEC_az310.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Isangel Vanuatu. The opening and closing frames show time-integrated rela
 
 ## Alaska (azimuth 35°) (N=196)
 
-N stations = 196. P-wave passband 0.25–1 Hz.
+N stations = 196. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_AK_az035.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Isangel Vanuatu. The opening and closing frames show time-integrated rela
 
 ## Antarctica (azimuth 180°) (N=31)
 
-N stations = 31. P-wave passband 0.25–1 Hz.
+N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_ANT_az180.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Isangel Vanuatu. The opening and closing frames show time-integrated rela
 
 ## North America (azimuth 85°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_NA_az085.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Isangel Vanuatu. The opening and closing frames show time-integrated rela
 
 ## East Asia (azimuth 0°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_JP_az000.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Isangel Vanuatu. The opening and closing frames show time-integrated rela
 
 ## Japan and Korea (azimuth 329°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_JK_az329.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Isangel Vanuatu. The opening and closing frames show time-integrated rela
 
 ## Taiwan (azimuth 311°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_TW_az311.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Isangel Vanuatu. The opening and closing frames show time-integrated rela
 
 ## Southeast Asia (azimuth 292°) (N=41)
 
-N stations = 41. P-wave passband 0.25–1 Hz.
+N stations = 41. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_SEA_az292.pdf)**
 
@@ -204,7 +206,7 @@ Movie. Isangel Vanuatu. The opening and closing frames show time-integrated rela
 
 ## Global (GSN) (N=29)
 
-N stations = 29. P-wave passband 0.05–0.25 Hz.
+N stations = 29. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Isangel_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 

@@ -16,7 +16,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 320°) (N=634)
 
-N stations = 634. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+N stations = 634. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Wenchuan_fig1_data_EU_az320.pdf)**
 
@@ -40,7 +40,7 @@ Movie. Wenchuan, China. The opening and closing frames show time-integrated rela
 
 ## Alaska (azimuth 20°) (N=102)
 
-N stations = 102. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+N stations = 102. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Wenchuan_fig1_data_AK_az020.pdf)**
 
@@ -64,7 +64,7 @@ Movie. Wenchuan, China. The opening and closing frames show time-integrated rela
 
 ## Australia (azimuth 165°) (N=40)
 
-N stations = 40. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+N stations = 40. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Wenchuan_fig1_data_AU_az165.pdf)**
 
@@ -112,7 +112,7 @@ Movie. Wenchuan, China. The opening and closing frames show time-integrated rela
 
 ## Australia (azimuth 115°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Wenchuan_fig1_data_AU_az115.pdf)**
 
@@ -136,7 +136,7 @@ Movie. Wenchuan, China. The opening and closing frames show time-integrated rela
 
 ## Southeast Asia (azimuth 184°) (N=35)
 
-N stations = 35. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+N stations = 35. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Wenchuan_fig1_data_SEA_az184.pdf)**
 
@@ -160,7 +160,7 @@ Movie. Wenchuan, China. The opening and closing frames show time-integrated rela
 
 ## West Asia (azimuth 299°) (N=59)
 
-N stations = 59. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+N stations = 59. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Wenchuan_fig1_data_WA_az299.pdf)**
 
@@ -184,7 +184,7 @@ Movie. Wenchuan, China. The opening and closing frames show time-integrated rela
 
 ## Global (GSN) (N=49)
 
-N stations = 49. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+N stations = 49. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Wenchuan_fig1_data_GLOBAL_LF.pdf)**
 

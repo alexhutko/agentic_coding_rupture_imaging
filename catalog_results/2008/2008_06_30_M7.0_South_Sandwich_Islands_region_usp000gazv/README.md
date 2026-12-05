@@ -6,13 +6,15 @@ Origin 2008-06-30T06:17:43.020000Z at -58.227°, -22.099°, depth 8.0 km. [USGS 
 
 Station coverage for the M7.0 South Sandwich Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](South_Sandwich_Islands_region_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md)
+
 South Sandwich Islands region. Figure 5. All arrays for the event of 2008-06-30T06:17:43 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](South_Sandwich_Islands_region_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## South America (azimuth 295°) (N=129)
 
-N stations = 129. P-wave passband 0.25–1 Hz.
+N stations = 129. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_SA_az295.pdf)**
 
@@ -36,7 +38,7 @@ Movie. South Sandwich Islands region. The opening and closing frames show time-i
 
 ## Africa (azimuth 75°) (N=51)
 
-N stations = 51. P-wave passband 0.25–1 Hz.
+N stations = 51. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_AF_az075.pdf)**
 
@@ -60,7 +62,7 @@ Movie. South Sandwich Islands region. The opening and closing frames show time-i
 
 ## South America (azimuth 345°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_SA_az345.pdf)**
 
@@ -84,7 +86,7 @@ Movie. South Sandwich Islands region. The opening and closing frames show time-i
 
 ## Antarctica (azimuth 170°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_ANT_az170.pdf)**
 
@@ -108,7 +110,7 @@ Movie. South Sandwich Islands region. The opening and closing frames show time-i
 
 ## Caribbean (azimuth 309°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_CAR_az309.pdf)**
 
@@ -132,7 +134,7 @@ Movie. South Sandwich Islands region. The opening and closing frames show time-i
 
 ## Global (GSN) (N=11)
 
-N stations = 11. P-wave passband 0.05–0.25 Hz.
+N stations = 11. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_GLOBAL_LF.pdf)**
 

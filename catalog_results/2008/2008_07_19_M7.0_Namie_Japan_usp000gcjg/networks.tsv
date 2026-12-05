@@ -44,7 +44,7 @@ KZ	5	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 LI	1	Laser Interferometer Gravitational-Wave Experiment	10.7914/SN/LI	https://www.fdsn.org/networks/detail/LI/
 MN	9	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
 MT	1	French Landslide Observatory / OMIV: Permanent seismological records on unstable slopes	10.15778/RESIF.MT	https://www.fdsn.org/networks/detail/MT/
-MY	6	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
+MY	7	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
 NL	7	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
 NN	2	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
 NO	8	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
@@ -84,6 +84,6 @@ Y5	4	Canadian Rockies and Alberta Network		https://www.fdsn.org/networks/detail/
 YI	17	SIMBAAD-Etransect (Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain)	10.15778/RESIF.YI2008	https://www.fdsn.org/networks/detail/YI_2008/
 YV	30	Multidisciplinary Observations Of Subduction	10.7914/SN/YV_2006	https://www.fdsn.org/networks/detail/YV_2006/
 YW	16	Resolving structural control of episodic tremor and slip along the length of Cascadia	10.7914/SN/YW_2007	https://www.fdsn.org/networks/detail/YW_2007/
-ZB	53	Sumatra Segmentation and Aftershocks Deployment	10.7914/h3xt-a129	https://www.fdsn.org/networks/detail/ZB_2007/
+ZB	56	Sumatra Segmentation and Aftershocks Deployment	10.7914/h3xt-a129	https://www.fdsn.org/networks/detail/ZB_2007/
 ZG	17	Origin of the Columbia River Basalts and Uplift of the Wallowa Mountains	10.7914/SN/ZG_2006	https://www.fdsn.org/networks/detail/ZG_2006/
 ZV	21	Northeast Tibet Plateau Seismic Experiment	10.7914/SN/ZV_2008	https://www.fdsn.org/networks/detail/ZV_2008/

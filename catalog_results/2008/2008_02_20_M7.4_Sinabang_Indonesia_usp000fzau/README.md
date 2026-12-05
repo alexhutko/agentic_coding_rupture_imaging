@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=451)
 
-N stations = 451. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 451. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Northeast China (azimuth 25°) (N=181)
 
-N stations = 181. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 181. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_NEC_az025.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Australia (azimuth 145°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_AU_az145.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Africa (azimuth 260°) (N=50)
 
-N stations = 50. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 50. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_AF_az260.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Asia (azimuth 0°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_AS_az000.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Japan and Korea (azimuth 35°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_JK_az035.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Taiwan (azimuth 47°) (N=25)
 
-N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_TW_az047.pdf)**
 
@@ -182,7 +182,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Southeast Asia (azimuth 49°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_SEA_az049.pdf)**
 
@@ -206,7 +206,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## West Asia (azimuth 309°) (N=97)
 
-N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_WA_az309.pdf)**
 
@@ -230,7 +230,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Global (GSN) (N=33)
 
-N stations = 33. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 33. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

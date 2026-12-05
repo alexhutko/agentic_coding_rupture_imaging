@@ -6,13 +6,15 @@ Origin 2008-02-25T08:36:33.030000Z at -2.486°, 99.972°, depth 25.0 km. [USGS e
 
 Station coverage for the M7.2 Sungai Penuh Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Sungai_Penuh_Indonesia_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md)
+
 Sungai Penuh Indonesia. Figure 5. All arrays for the event of 2008-02-25T08:36:33 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Sungai_Penuh_Indonesia_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 325°) (N=414)
 
-N stations = 414. P-wave passband 0.25–1 Hz.
+N stations = 414. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_EU_az325.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Northeast China (azimuth 15°) (N=221)
 
-N stations = 221. P-wave passband 0.25–1 Hz.
+N stations = 221. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_NEC_az015.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Australia (azimuth 100°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_AU_az100.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Japan and Korea (azimuth 30°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_JK_az030.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Taiwan (azimuth 37°) (N=35)
 
-N stations = 35. P-wave passband 0.25–1 Hz.
+N stations = 35. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_TW_az037.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Southeast Asia (azimuth 37°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_SEA_az037.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## West Asia (azimuth 310°) (N=101)
 
-N stations = 101. P-wave passband 0.25–1 Hz.
+N stations = 101. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_WA_az310.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Sungai Penuh Indonesia. The opening and closing frames show time-integrat
 
 ## Global (GSN) (N=40)
 
-N stations = 40. P-wave passband 0.05–0.25 Hz.
+N stations = 40. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sungai_Penuh_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 
