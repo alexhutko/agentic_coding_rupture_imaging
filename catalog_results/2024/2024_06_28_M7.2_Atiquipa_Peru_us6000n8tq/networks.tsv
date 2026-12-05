@@ -32,10 +32,10 @@ FR	17	RESIF and other broad-band and accelerometric permanent networks in metrop
 G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GB	1	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
 GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
-GL	1	Guadeloupe Seismic and Volcano Observatory Network	10.18715/guadeloupe.gl	https://www.fdsn.org/networks/detail/GL/
+GL	2	Guadeloupe Seismic and Volcano Observatory Network	10.18715/guadeloupe.gl	https://www.fdsn.org/networks/detail/GL/
 MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
-MQ	3	Martinique Seismic and Volcano Observatory Network	10.18715/martinique.mq	https://www.fdsn.org/networks/detail/MQ/
-NA	1	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
+MQ	6	Martinique Seismic and Volcano Observatory Network	10.18715/martinique.mq	https://www.fdsn.org/networks/detail/MQ/
+NA	3	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
 NO	1	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
 PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
 RD	3	CEA/DASE Seismic Network	10.15778/RESIF.RD	https://www.fdsn.org/networks/detail/RD/
