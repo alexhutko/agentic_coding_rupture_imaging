@@ -1,6 +1,7 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 3A	17	ARC-Vanuatu	10.15778/RESIF.3A2008	https://www.fdsn.org/networks/detail/3A_2008/
 5A	1	Samoa Lithosphere Integrated Seismic-Petrologic Expedition	10.7914/SN/5A_2005	https://www.fdsn.org/networks/detail/5A_2005/
+5G	9	Dongbei Broadband Network	10.7914/SN/5G_2004	https://www.fdsn.org/networks/detail/5G_2004/
 7B	30	TIPAGE	10.14470/2O097102	https://www.fdsn.org/networks/detail/7B_2008/
 AK	19	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	2	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
@@ -11,16 +12,17 @@ ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://
 G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	6	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
-IC	5	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+IC	6	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	9	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IU	10	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	11	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	2	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 KN	9	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
 KR	2	Kyrgyz Digital Network	10.7914/SN/KR	https://www.fdsn.org/networks/detail/KR/
 KZ	6	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 MR	1	Mauritius Seismic Network		https://www.fdsn.org/networks/detail/MR/
 MY	2	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
 NZ	3	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
-PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 TJ	4	Tajikistan National Seismic Network	10.7914/SN/TJ	https://www.fdsn.org/networks/detail/TJ/
 US	1	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
 X4	48	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
