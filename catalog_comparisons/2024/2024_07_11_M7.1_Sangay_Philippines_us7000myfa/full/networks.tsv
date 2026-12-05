@@ -1,0 +1,32 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1W	1	Passive Seismic Observations of a glacier surge: Turner Glacier, Alaska, USA (Turner Glacier)	10.7914/t59y-k271	https://www.fdsn.org/networks/detail/1W_2024/
+2H	1	Interim Broadband Monitoring of the Mount Erebus Volcano	10.7914/SN/2H_2016	https://www.fdsn.org/networks/detail/2H_2016/
+8E	3	Erebus low-noise broadband network	10.7914/SN/8E_2022	https://www.fdsn.org/networks/detail/8E_2022/
+A2	6	Armenian Seismological Network	10.7914/SN/A2	https://www.fdsn.org/networks/detail/A2/
+AB	15	National Seismic Network of Azerbaijan		https://www.fdsn.org/networks/detail/AB/
+AK	137	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	6	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	9	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	81	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+BS	2	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
+CN	12	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CQ	11	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
+EE	4	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+EO	1	EON-ROSE	10.7914/SN/EO	https://www.fdsn.org/networks/detail/EO/
+G	8	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	10	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GO	14	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+HE	17	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+HV	15	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
+KC	1	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
+MD	3	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
+MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+NO	4	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NS	9	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+PF	12	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
+QM	2	Comoros Archipelago Seismic and Volcano Network	10.18715/MAYOTTE.QM	https://www.fdsn.org/networks/detail/QM/
+RO	21	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+TU	2	Turkish National Seismic Network	10.7914/SN/TU	https://www.fdsn.org/networks/detail/TU/
+UP	2	Swedish National Seismic Network	10.18159/SNSN	https://www.fdsn.org/networks/detail/UP/
+Y8	1	AdriaArray Temporary Network: Bulgaria, Moldova, Poland, Romania, Ukraine	10.7914/b1sc-0n71	https://www.fdsn.org/networks/detail/Y8_2022/
