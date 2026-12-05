@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Africa (azimuth 60°) (N=45)
 
-N stations = 45. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 45. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Scotia_Sea_fig1_data_AF_az060.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Scotia Sea. The opening and closing frames show time-integrated relative 
 
 ## Australia (azimuth 180°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Scotia_Sea_fig1_data_AU_az180.pdf)**
 

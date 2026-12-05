@@ -6,13 +6,15 @@ Origin 2006-04-20T23:25:02.150000Z at 60.949°, 167.089°, depth 22.0 km. [USGS 
 
 Station coverage for the M7.6 Tilichiki Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tilichiki_Russia_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/full/README.md)
+
 Tilichiki Russia. Figure 5. All arrays for the event of 2006-04-20T23:25:02 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Tilichiki_Russia_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 65°) (N=413)
 
-N stations = 413. P-wave passband 0.25–1 Hz.
+N stations = 413. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_NA_az065.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Tilichiki Russia. The opening and closing frames show time-integrated rel
 
 ## Europe (azimuth 340°) (N=401)
 
-N stations = 401. P-wave passband 0.25–1 Hz.
+N stations = 401. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_EU_az340.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Tilichiki Russia. The opening and closing frames show time-integrated rel
 
 ## Asia (azimuth 275°) (N=112)
 
-N stations = 112. P-wave passband 0.25–1 Hz.
+N stations = 112. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_AS_az275.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Tilichiki Russia. The opening and closing frames show time-integrated rel
 
 ## East Asia (azimuth 225°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_JP_az225.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Tilichiki Russia. The opening and closing frames show time-integrated rel
 
 ## Pacific (azimuth 145°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_PAC_az145.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Tilichiki Russia. The opening and closing frames show time-integrated rel
 
 ## Japan and Korea (azimuth 246°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_JK_az246.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Tilichiki Russia. The opening and closing frames show time-integrated rel
 
 ## Southeast Asia (azimuth 243°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_SEA_az243.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Tilichiki Russia. The opening and closing frames show time-integrated rel
 
 ## West Asia (azimuth 324°) (N=36)
 
-N stations = 36. P-wave passband 0.25–1 Hz.
+N stations = 36. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_WA_az324.pdf)**
 
@@ -204,7 +206,7 @@ Movie. Tilichiki Russia. The opening and closing frames show time-integrated rel
 
 ## Global (GSN) (N=54)
 
-N stations = 54. P-wave passband 0.05–0.25 Hz.
+N stations = 54. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tilichiki_Russia_fig1_data_GLOBAL_LF.pdf)**
 

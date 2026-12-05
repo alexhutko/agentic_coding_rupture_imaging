@@ -6,13 +6,15 @@ Origin 2006-02-22T22:19:07.800000Z at -21.324°, 33.583°, depth 11.0 km. [USGS 
 
 Station coverage for the M7.0 Chipinge Zimbabwe earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Chipinge_Zimbabwe_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/full/README.md)
+
 Chipinge Zimbabwe. Figure 5. All arrays for the event of 2006-02-22T22:19:07 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Chipinge_Zimbabwe_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 340°) (N=375)
 
-N stations = 375. P-wave passband 0.25–1 Hz.
+N stations = 375. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_EU_az340.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Chipinge Zimbabwe. The opening and closing frames show time-integrated re
 
 ## Asia (azimuth 30°) (N=69)
 
-N stations = 69. P-wave passband 0.25–1 Hz.
+N stations = 69. P-wave passband 0.25–1 Hz. Calibrated P times. Calibration earthquakes, 6 withheld locations, median error 21.1 to 12.5 km.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_AS_az030.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Chipinge Zimbabwe. The opening and closing frames show time-integrated re
 
 ## South America (azimuth 230°) (N=25)
 
-N stations = 25. P-wave passband 0.25–1 Hz.
+N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_SA_az230.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Chipinge Zimbabwe. The opening and closing frames show time-integrated re
 
 ## Australia (azimuth 100°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_AU_az100.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Chipinge Zimbabwe. The opening and closing frames show time-integrated re
 
 ## Africa (azimuth 290°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_AF_az290.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Chipinge Zimbabwe. The opening and closing frames show time-integrated re
 
 ## West Asia (azimuth 359°) (N=33)
 
-N stations = 33. P-wave passband 0.25–1 Hz.
+N stations = 33. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Chipinge_Zimbabwe_fig1_data_WA_az359.pdf)**
 

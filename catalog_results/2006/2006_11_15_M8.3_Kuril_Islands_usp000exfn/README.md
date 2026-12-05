@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 45°) (N=557)
 
-N stations = 557. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 557. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_NA_az045.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## Europe (azimuth 320°) (N=513)
 
-N stations = 513. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 513. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_EU_az320.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## Australia (azimuth 220°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_AU_az220.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## Europe (azimuth 0°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_EU_az000.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## Asia (azimuth 270°) (N=28)
 
-N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_AS_az270.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## Australia (azimuth 170°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_AU_az170.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## Taiwan (azimuth 240°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_TW_az240.pdf)**
 
@@ -182,7 +182,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## Southeast Asia (azimuth 237°) (N=27)
 
-N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_SEA_az237.pdf)**
 
@@ -206,7 +206,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## West Asia (azimuth 314°) (N=76)
 
-N stations = 76. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 76. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_WA_az314.pdf)**
 
@@ -230,7 +230,7 @@ Movie. Kuril Islands. The opening and closing frames show time-integrated relati
 
 ## Global (GSN) (N=59)
 
-N stations = 59. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 59. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kuril_Islands_fig1_data_GLOBAL_LF.pdf)**
 

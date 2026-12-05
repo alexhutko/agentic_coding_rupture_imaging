@@ -6,13 +6,15 @@ Origin 2006-05-16T10:39:23.340000Z at -31.810°, -179.307°, depth 152.0 km. [US
 
 Station coverage for the M7.4 Kermadec Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kermadec_Islands_region_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/full/README.md)
+
 Kermadec Islands region. Figure 5. All arrays for the event of 2006-05-16T10:39:23 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Kermadec_Islands_region_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 45°) (N=60)
 
-N stations = 60. P-wave passband 0.25–1 Hz.
+N stations = 60. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_region_fig1_data_NA_az045.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Kermadec Islands region. The opening and closing frames show time-integra
 
 ## East Asia (azimuth 305°) (N=37)
 
-N stations = 37. P-wave passband 0.25–1 Hz.
+N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_region_fig1_data_JP_az305.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Kermadec Islands region. The opening and closing frames show time-integra
 
 ## Antarctica (azimuth 160°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_region_fig1_data_ANT_az160.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Kermadec Islands region. The opening and closing frames show time-integra
 
 ## Australia (azimuth 255°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_region_fig1_data_AU_az255.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Kermadec Islands region. The opening and closing frames show time-integra
 
 ## Alaska (azimuth 355°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_region_fig1_data_AK_az355.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Kermadec Islands region. The opening and closing frames show time-integra
 
 ## Japan and Korea (azimuth 323°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_region_fig1_data_JK_az323.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Kermadec Islands region. The opening and closing frames show time-integra
 
 ## Southeast Asia (azimuth 290°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_region_fig1_data_SEA_az290.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Kermadec Islands region. The opening and closing frames show time-integra
 
 ## Global (GSN) (N=17)
 
-N stations = 17. P-wave passband 0.05–0.25 Hz.
+N stations = 17. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_region_fig1_data_GLOBAL_LF.pdf)**
 

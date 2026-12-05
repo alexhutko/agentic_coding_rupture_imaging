@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 320°) (N=472)
 
-N stations = 472. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 472. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_EU_az320.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Hengchun Taiwan. The opening and closing frames show time-integrated rela
 
 ## Alaska (azimuth 50°) (N=58)
 
-N stations = 58. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 58. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_AK_az050.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Hengchun Taiwan. The opening and closing frames show time-integrated rela
 
 ## Australia (azimuth 160°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_AU_az160.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Hengchun Taiwan. The opening and closing frames show time-integrated rela
 
 ## Alaska (azimuth 0°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_AK_az000.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Hengchun Taiwan. The opening and closing frames show time-integrated rela
 
 ## Africa (azimuth 255°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_AF_az255.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Hengchun Taiwan. The opening and closing frames show time-integrated rela
 
 ## West Asia (azimuth 303°) (N=76)
 
-N stations = 76. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 76. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_WA_az303.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Hengchun Taiwan. The opening and closing frames show time-integrated rela
 
 ## Global (GSN) (N=40)
 
-N stations = 40. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 40. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hengchun_Taiwan_fig1_data_GLOBAL_LF.pdf)**
 
