@@ -16,6 +16,7 @@ from tempfile import NamedTemporaryFile
 from threading import Lock
 from urllib.parse import urlsplit
 from uuid import uuid4
+from weakref import finalize
 
 import requests
 
@@ -96,8 +97,13 @@ class RequestQueue:
         # a request. flock fairly serializes only the small metadata updates.
         with self.mutex.open("a") as handle:
             fcntl.flock(handle, fcntl.LOCK_EX)
-            with closing(sqlite3.connect(self.db, timeout=30)) as db:
-                db.execute("PRAGMA journal_mode=WAL")
+            # Closing the last SQLite connection checkpoints and unlinks its
+            # write-ahead log. On a busy shared disk that can take much longer
+            # than a remote reply. Keep one idle connection for this queue's
+            # lifetime; each transaction below still has its own connection.
+            journal = sqlite3.connect(self.db, timeout=30, check_same_thread=False)
+            finalize(self, journal.close)
+            journal.execute("PRAGMA journal_mode=WAL").fetchall()
         with self.transaction() as db:
             db.execute("""CREATE TABLE IF NOT EXISTS requests (
                        id INTEGER PRIMARY KEY AUTOINCREMENT, pid INTEGER, identity TEXT, run TEXT,

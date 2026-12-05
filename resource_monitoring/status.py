@@ -187,9 +187,24 @@ def ai_usage(info):
 
 
 def git(*args, env=None):
-    return subprocess.check_output(
-        ["git", *args], cwd=REPO, env=env, text=True, stderr=subprocess.PIPE
-    ).strip()
+    # A stalled GitHub connection can close after the server has accepted a
+    # push. Repeating the same fast-forward tip is safe under the publisher lock.
+    attempts = 3 if args[0] in ("ls-remote", "push") else 1
+    for attempt in range(attempts):
+        try:
+            return subprocess.check_output(
+                ["git", *args], cwd=REPO, env=env, text=True, stderr=subprocess.PIPE
+            ).strip()
+        except subprocess.CalledProcessError as error:
+            message = (error.stderr or "").lower()
+            temporary = any(reason in message for reason in (
+                "connection reset", "connection timed out", "connection closed",
+                "could not resolve", "remote end hung up", "unexpected disconnect",
+                "stream was not closed cleanly", "http 502", "http 503", "http 504",
+            ))
+            if attempt + 1 == attempts or not temporary:
+                raise
+            time.sleep(2 ** (attempt + 1))
 
 
 def push(tip):
