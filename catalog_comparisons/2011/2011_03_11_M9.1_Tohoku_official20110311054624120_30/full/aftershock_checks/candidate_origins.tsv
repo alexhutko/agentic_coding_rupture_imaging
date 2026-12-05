@@ -1,0 +1,9 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000hvra	2011-03-11T08:12:07.260Z	36.569	141.486	39.6	6.2		reviewed	after
+usp000hw18	2011-03-11T18:59:16.540Z	37.014	138.376	9.3	6.2		reviewed	after
+usp000hw1y	2011-03-11T19:46:50.880Z	40.483	139.055	10	6.2		reviewed	after
+usp000j0c3	2011-04-21T13:37:03.340Z	35.579	140.305	43	6.2		reviewed	after
+usp000hvrb	2011-03-11T08:15:41.850Z	37.047	144.541	41	6.1		reviewed	after
+usp000hvrf	2011-03-11T08:27:51.600Z	38.017	142.657	42.8	6		reviewed	after
+usp000hxc7	2011-03-15T13:31:46.320Z	35.272	138.582	9	6		reviewed	after
+usp000hzw1	2011-04-13T19:57:25.420Z	39.583	143.34	22	6		reviewed	after
