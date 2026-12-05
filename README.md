@@ -7,22 +7,21 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-05 03:00:00 UTC
-AI dollars, estimated  $664.02 cumulative | cap $1000
-AI time, estimated     max/standard 20.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.7526 core-h | now 0.0 busy | peak 50.9 | cap 50
+RUPTURE IMAGING   2026-12-05 03:01:26 UTC
+AI dollars, estimated  $665.18 cumulative | cap $1000
+AI time, estimated     max/standard 20.38 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.7560 core-h | now 0.0 busy | peak 50.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           340.85 GB | cap 500 GB
-Phase                  Matched catalog imaging complete. Verifying the BP archive, first-P
-                       sections and GitHub release.
+Phase                  Full-preset catalog and reference comparisons published and verified.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
-BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies | includes
-                       earlier pages
-Current constraint     No investigator decision is pending. The completed local images are
-                       being checked and transferred to GitHub.
+BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies | rebuilt
+                       edition
+Current constraint     No investigator decision is pending. Six earthquakes lacked enough
+                       usable P observations.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
