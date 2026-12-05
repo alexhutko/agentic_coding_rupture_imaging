@@ -2,7 +2,7 @@
 
 2018-01-14. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/README.md)
 
 ![Station arrays for Atiquipa Peru](2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy_station_arrays.png)
 

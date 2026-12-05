@@ -2,7 +2,7 @@
 
 2018-12-20. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/README.md)
 
 ![Station arrays for Ust Kamchatsk Staryy Russia](2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw_station_arrays.png)
 

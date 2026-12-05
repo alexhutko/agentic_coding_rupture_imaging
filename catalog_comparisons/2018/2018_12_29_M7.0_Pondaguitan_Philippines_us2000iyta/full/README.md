@@ -2,7 +2,7 @@
 
 2018-12-29. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/README.md)
 
 ![Station arrays for Pondaguitan Philippines](2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta_station_arrays.png)
 

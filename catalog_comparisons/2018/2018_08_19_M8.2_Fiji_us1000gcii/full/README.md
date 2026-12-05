@@ -2,7 +2,7 @@
 
 2018-08-19. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2018/2018_08_19_M8.2_Fiji_us1000gcii/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2018/2018_08_19_M8.2_Fiji_us1000gcii/README.md)
 
 ![Station arrays for Fiji](2018_08_19_M8.2_Fiji_us1000gcii_station_arrays.png)
 

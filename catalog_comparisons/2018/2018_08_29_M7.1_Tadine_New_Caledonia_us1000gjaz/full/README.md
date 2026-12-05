@@ -2,7 +2,7 @@
 
 2018-08-29. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md)
 
 ![Station arrays for Tadine New Caledonia](2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz_station_arrays.png)
 

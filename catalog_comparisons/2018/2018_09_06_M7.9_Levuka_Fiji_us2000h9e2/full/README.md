@@ -2,7 +2,7 @@
 
 2018-09-06. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md)
 
 ![Station arrays for Levuka Fiji](2018_09_06_M7.9_Levuka_Fiji_us2000h9e2_station_arrays.png)
 

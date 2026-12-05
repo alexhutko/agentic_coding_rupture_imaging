@@ -2,7 +2,7 @@
 
 2018-02-25. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md)
 
 ![Station arrays for Tari Papua New Guinea](2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6_station_arrays.png)
 

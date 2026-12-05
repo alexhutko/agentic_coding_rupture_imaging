@@ -2,7 +2,7 @@
 
 2018-01-10. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md)
 
 ![Station arrays for Barra Patuca Honduras](2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy_station_arrays.png)
 
