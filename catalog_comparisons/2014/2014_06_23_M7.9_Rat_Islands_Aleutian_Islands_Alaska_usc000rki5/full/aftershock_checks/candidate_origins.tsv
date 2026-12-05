@@ -1,0 +1,7 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usc000rksk	2014-06-24T00:52:28.030Z	51.9091	178.4438	100.3	5.8		reviewed	after
+usc000rqae	2014-07-03T19:06:48.910Z	52.1253	178.4648	116.13	5.7		reviewed	after
+usb000sb5e	2014-09-10T18:28:00.180Z	52.1013	178.3045	125.04	5.3	5.1	reviewed	after
+usc000rky1	2014-06-24T06:20:22.440Z	51.9945	178.4501	121.35	5.2		reviewed	after
+usc000rljy	2014-06-25T00:03:03.000Z	51.8464	178.4458	122.3	5.2		reviewed	after
+usc000rpum	2014-07-03T04:43:42.140Z	51.9427	178.5762	115.21	5.2		reviewed	after
