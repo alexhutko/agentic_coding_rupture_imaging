@@ -4,17 +4,19 @@ Origin 2023-11-08T04:53:49.631000Z at -6.416°, 129.547°, depth 6.0 km. [USGS e
 
 ![Stations retained by each array](Banda_Sea_station_arrays.png)
 
-Station coverage for the M7.1 Banda Sea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Banda_Sea_station_arrays.pdf)
+Station coverage for the M7.1 Banda Sea earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Banda_Sea_station_arrays.pdf)
+
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Africa (azimuth 270°)
+## Africa (azimuth 270°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Banda_Sea_fig1_data_AF_az270.pdf)**
 
-Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak-normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 270°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Banda Sea. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 5 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. Africa (azimuth 270°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Banda_Sea_fig2_summary_AF_az270.pdf)**
 
@@ -22,15 +24,11 @@ Figure 2. Banda Sea. Time-integrated beam power is normalized to its maximum. Th
 
 **[Rupture migration](Banda_Sea_fig3_velocity_AF_az270.pdf)**
 
-Banda Sea. Figure 3. Rupture speed estimate for the event of 2023-11-08T04:53:49, array AF_az270. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. On a measurable backward branch, dotted black and dashed purple lines show the origin-constrained and free-intercept fits to the same points. A positive backward speed denotes motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Africa (azimuth 270°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 3. Banda Sea. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. Africa (azimuth 270°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Source snapshots and array response](Banda_Sea_fig4_arf_AF_az270.pdf)**
 
 Banda Sea. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.23872 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Africa (azimuth 270°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Banda_Sea_fig6_linear_vs_root_AF_az270.pdf)**
-
-Banda Sea. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Africa (azimuth 270°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Banda_Sea_anim_AF_az270.mp4)**
 

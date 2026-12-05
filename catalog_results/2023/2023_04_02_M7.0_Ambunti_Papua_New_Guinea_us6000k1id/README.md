@@ -6,11 +6,13 @@ Origin 2023-04-02T18:04:11.261000Z at -4.323°, 143.166°, depth 70.0 km. [USGS 
 
 Station coverage for the M7.0 Ambunti Papua New Guinea earthquake. Color gives the signed low- frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Ambunti_Papua_New_Guinea_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md)
+
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Africa (azimuth 260°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Ambunti_Papua_New_Guinea_fig1_data_AF_az260.pdf)**
 
