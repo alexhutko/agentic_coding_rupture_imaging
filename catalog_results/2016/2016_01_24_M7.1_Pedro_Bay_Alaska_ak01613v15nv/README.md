@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 15°) (N=500)
 
-N stations = 500. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 500. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pedro_Bay_Alaska_fig1_data_EU_az015.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Pedro Bay Alaska. The opening and closing frames show time-integrated rel
 
 ## North America (azimuth 100°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pedro_Bay_Alaska_fig1_data_NA_az100.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Pedro Bay Alaska. The opening and closing frames show time-integrated rel
 
 ## West Asia (azimuth 358°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pedro_Bay_Alaska_fig1_data_WA_az358.pdf)**
 

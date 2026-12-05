@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## East Asia (azimuth 335°) (N=25)
 
-N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Norsup_Vanuatu_fig1_data_JP_az335.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Norsup Vanuatu. The opening and closing frames show time-integrated relat
 
 ## Australia (azimuth 265°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Norsup_Vanuatu_fig1_data_AU_az265.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Norsup Vanuatu. The opening and closing frames show time-integrated relat
 
 ## Southeast Asia (azimuth 286°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Norsup_Vanuatu_fig1_data_SEA_az286.pdf)**
 

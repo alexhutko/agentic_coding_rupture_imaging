@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## South America (azimuth 315°) (N=97)
 
-N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_SA_az315.pdf)**
 
@@ -38,7 +38,7 @@ Movie. South Sandwich Islands region. The opening and closing frames show time-i
 
 ## Europe (azimuth 0°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_EU_az000.pdf)**
 
@@ -62,7 +62,7 @@ Movie. South Sandwich Islands region. The opening and closing frames show time-i
 
 ## Caribbean (azimuth 319°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Sandwich_Islands_region_fig1_data_CAR_az319.pdf)**
 

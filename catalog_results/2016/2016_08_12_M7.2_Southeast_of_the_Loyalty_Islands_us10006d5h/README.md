@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Australia (azimuth 275°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Southeast_of_the_Loyalty_Islands_fig1_data_AU_az275.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Southeast of the Loyalty Islands. The opening and closing frames show tim
 
 ## Southeast Asia (azimuth 291°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Southeast_of_the_Loyalty_Islands_fig1_data_SEA_az291.pdf)**
 

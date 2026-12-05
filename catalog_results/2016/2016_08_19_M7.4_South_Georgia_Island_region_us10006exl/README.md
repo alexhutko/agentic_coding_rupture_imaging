@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## South America (azimuth 325°) (N=116)
 
-N stations = 116. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 116. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](South_Georgia_Island_region_fig1_data_SA_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. South Georgia Island region. The opening and closing frames show time-int
 
 ## Africa (azimuth 85°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](South_Georgia_Island_region_fig1_data_AF_az085.pdf)**
 
@@ -62,7 +62,7 @@ Movie. South Georgia Island region. The opening and closing frames show time-int
 
 ## Europe (azimuth 10°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](South_Georgia_Island_region_fig1_data_EU_az010.pdf)**
 
@@ -86,7 +86,7 @@ Movie. South Georgia Island region. The opening and closing frames show time-int
 
 ## Caribbean (azimuth 326°) (N=25)
 
-N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](South_Georgia_Island_region_fig1_data_CAR_az326.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 315°) (N=518)
 
-N stations = 518. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 518. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kumamoto_Japan_fig1_data_EU_az315.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kumamoto Japan. The opening and closing frames show time-integrated relat
 
 ## Alaska (azimuth 10°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kumamoto_Japan_fig1_data_AK_az010.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kumamoto Japan. The opening and closing frames show time-integrated relat
 
 ## West Asia (azimuth 306°) (N=32)
 
-N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 32. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kumamoto_Japan_fig1_data_WA_az306.pdf)**
 

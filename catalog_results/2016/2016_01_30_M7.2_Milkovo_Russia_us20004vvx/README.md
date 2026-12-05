@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=650)
 
-N stations = 650. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 650. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## North America (azimuth 50°) (N=902)
 
-N stations = 902. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 902. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_NA_az050.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## Australia (azimuth 210°) (N=56)
 
-N stations = 56. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 56. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_AU_az210.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## Asia (azimuth 270°) (N=120)
 
-N stations = 120. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 120. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_AS_az270.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## Pacific (azimuth 140°) (N=29)
 
-N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_PAC_az140.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## Europe (azimuth 0°) (N=44)
 
-N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_EU_az000.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## Australia (azimuth 160°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_AU_az160.pdf)**
 
@@ -182,7 +182,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## Southeast Asia (azimuth 232°) (N=42)
 
-N stations = 42. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 42. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_SEA_az232.pdf)**
 
@@ -206,7 +206,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## West Asia (azimuth 319°) (N=36)
 
-N stations = 36. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 36. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_WA_az319.pdf)**
 
@@ -230,7 +230,7 @@ Movie. Milkovo Russia. The opening and closing frames show time-integrated relat
 
 ## Global (GSN) (N=68)
 
-N stations = 68. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 68. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Milkovo_Russia_fig1_data_GLOBAL_LF.pdf)**
 
