@@ -8,7 +8,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 8D	1	Swiss Seismological Service Aftershock Deployments	10.12686/sed/networks/8d	https://www.fdsn.org/networks/detail/8D_1980/
 8R	2	Bedretto Underground  Laboratory for Geosciences and Geoenergies (BULGG) Seismic Network, Switzerland	10.12686/SED/NETWORKS/8R	https://www.fdsn.org/networks/detail/8R_2018/
 A2	7	Armenian Seismological Network	10.7914/SN/A2	https://www.fdsn.org/networks/detail/A2/
-AB	16	National Seismic Network of Azerbaijan		https://www.fdsn.org/networks/detail/AB/
+AB	17	National Seismic Network of Azerbaijan		https://www.fdsn.org/networks/detail/AB/
 AE	16	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
 AG	13	Arkansas Seismic Network	10.7914/2eyr-kd92	https://www.fdsn.org/networks/detail/AG/
 AK	29	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
