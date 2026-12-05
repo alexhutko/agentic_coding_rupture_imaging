@@ -1,0 +1,18 @@
+# 2022-11-22 · M7.0 Malango Solomon Islands
+
+2022-11-22. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
+
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv)
+
+![Station arrays for Malango Solomon Islands](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_station_arrays.png)
+
+Rupture migration by array · [BP](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_BP_fig5_arrays.pdf) · [MUSIC](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_MUSIC_fig5_arrays.pdf) · [CS](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_CS_fig5_arrays.pdf)
+
+| Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
+|---|---:|---|---|---|---|---|---|
+| Alaska (azimuth 35°) (N=181) | 181 | 0.25–1 | Ordinary iasp91. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction. | [P records](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_stations_and_P.pdf) · [roster](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_stations.tsv) | [BP](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_BP_fig2_summary.pdf) · [MUSIC](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_MUSIC_fig2_summary.pdf) · [CS](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_CS_fig2_summary.pdf) | [BP](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_BP_fig4_resolution.pdf) · [MUSIC](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_MUSIC_fig4_resolution.pdf) · [CS](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_CS_fig4_resolution.pdf) | [BP](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_BP.mp4) · [MUSIC](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_MUSIC.mp4) · [CS](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_CS.mp4) · [side by side](AK_az035/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AK_az035_comparison.mp4) |
+| Australia (azimuth 255°) (N=25) | 25 | 0.25–1 | Ordinary iasp91. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction. | [P records](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_stations_and_P.pdf) · [roster](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_stations.tsv) | [BP](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_BP_fig2_summary.pdf) · [MUSIC](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_MUSIC_fig2_summary.pdf) · [CS](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_CS_fig2_summary.pdf) | [BP](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_BP_fig4_resolution.pdf) · [MUSIC](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_MUSIC_fig4_resolution.pdf) · [CS](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_CS_fig4_resolution.pdf) | [BP](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_BP.mp4) · [MUSIC](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_MUSIC.mp4) · [CS](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_CS.mp4) · [side by side](AU_az255/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_AU_az255_comparison.mp4) |
+
+[Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+[Print this event page](../../../../pdfs/catalog_comparisons/2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/full/README.pdf)

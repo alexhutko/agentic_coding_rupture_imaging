@@ -1,0 +1,7 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+8Q	8	Mapping and Understanding Seismic Anisotropy in the Northeast Pacific Ocean	10.7914/zq61-bg92	https://www.fdsn.org/networks/detail/8Q_2021/
+AK	164	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	9	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	22	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	2	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
