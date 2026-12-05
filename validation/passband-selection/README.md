@@ -1,10 +1,10 @@
 # Selecting P records in the imaging band
 
-At Wharton, 11 of 64 Australian traces had negative first-P correlations in the earlier 0.5–1 Hz display. At Wenchuan, three Alaskan traces had negative correlations. A first-P pick made on a broadband seismogram can fall on another cycle after filtering. All three rupture images now use one common list selected in the band shown.
+A first-P pick on a broadband seismogram can fall on another cycle after filtering. We align and test each station in the imaging band. BP, MUSIC and CS then use the same accepted stations. For the Wharton Basin earthquake, lowering the band admitted five more Australian stations and raised the median first-P correlation from 0.88 to 0.91.
 
 ![Frequency dependence of MCCC-aligned P at Wharton and Wenchuan](Wharton_Wenchuan_P_passbands.png)
 
-**M8.6 Wharton Basin and M7.9 Wenchuan.** Each row shows the same seven stations in both bands after MCCC. Gray shading marks the first P used for correlation. Numbers beside the traces give correlation with the stack of the other accepted stations. Both panels use the same vertical scale after peak normalization. [Figure PDF](Wharton_Wenchuan_P_passbands.pdf) · [All twelve station sets and seven trial bands](band_survey.tsv)
+**2012-04-11 M8.6 Wharton Basin, Australia (N=59 and 64), and 2008-05-12 M7.9 Wenchuan, Alaska (N=102 in both bands).** Each row shows the same seven stations after MCCC. Shading marks the correlation window. Numbers give each trace’s correlation with the stack of the other accepted stations. The amplitude scale is the same in both panels after peak normalization. [Figure PDF](Wharton_Wenchuan_P_passbands.pdf) · [Band measurements for twelve station sets](band_survey.tsv)
 
 | Earthquake and array | Band (Hz) | Accepted | Median first-P CCC | Median peak SNR |
 |---|---|---:|---:|---:|

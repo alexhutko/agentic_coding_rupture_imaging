@@ -80,8 +80,9 @@ def plot(project, cache, out):
                 xlabel="Time from aligned P (s)",
             )
             ax.set_title(
-                f"{name}, {region}  ·  {p['band'][0]:g}–{p['band'][1]:g} Hz  ·  N = {len(cc)}",
-                fontsize=10,
+                f"{str(p['ev']['time'])[:10]}  M{p['ev']['mag']:.1f} {name}\n"
+                f"{region} (N={len(cc)})  ·  {p['band'][0]:g}–{p['band'][1]:g} Hz",
+                fontsize=9,
             )
             ax.tick_params(labelsize=8)
     fig.suptitle("Frequency dependence of first-P coherence", fontsize=15, y=0.97)
