@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 325°) (N=52)
 
-N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_AS_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kimbe Papua New Guinea. The opening and closing frames show time-integrat
 
 ## Global (GSN) (N=27)
 
-N stations = 27. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 27. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 

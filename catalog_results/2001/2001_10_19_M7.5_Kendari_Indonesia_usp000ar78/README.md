@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 330°) (N=67)
 
-N stations = 67. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 67. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kendari_Indonesia_fig1_data_AS_az330.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kendari Indonesia. The opening and closing frames show time-integrated re
 
 ## Africa (azimuth 270°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kendari_Indonesia_fig1_data_AF_az270.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kendari Indonesia. The opening and closing frames show time-integrated re
 
 ## Global (GSN) (N=18)
 
-N stations = 18. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 18. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kendari_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

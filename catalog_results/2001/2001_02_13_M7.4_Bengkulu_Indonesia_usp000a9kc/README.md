@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 320°) (N=97)
 
-N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 97. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Bengkulu_Indonesia_fig1_data_EU_az320.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Bengkulu Indonesia. The opening and closing frames show time-integrated r
 
 ## Northeast China (azimuth 25°) (N=44)
 
-N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Bengkulu_Indonesia_fig1_data_NEC_az025.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Bengkulu Indonesia. The opening and closing frames show time-integrated r
 
 ## West Asia (azimuth 308°) (N=83)
 
-N stations = 83. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 83. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Bengkulu_Indonesia_fig1_data_WA_az308.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Bengkulu Indonesia. The opening and closing frames show time-integrated r
 
 ## Global (GSN) (N=31)
 
-N stations = 31. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 31. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Bengkulu_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

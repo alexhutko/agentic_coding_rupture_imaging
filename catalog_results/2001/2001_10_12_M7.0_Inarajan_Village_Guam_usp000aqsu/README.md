@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 50°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Inarajan_Village_Guam_fig1_data_NA_az050.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Inarajan Village Guam. The opening and closing frames show time-integrate
 
 ## Asia (azimuth 305°) (N=70)
 
-N stations = 70. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 70. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Inarajan_Village_Guam_fig1_data_AS_az305.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Inarajan Village Guam. The opening and closing frames show time-integrate
 
 ## Pacific (azimuth 135°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Inarajan_Village_Guam_fig1_data_PAC_az135.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Inarajan Village Guam. The opening and closing frames show time-integrate
 
 ## Alaska (azimuth 0°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Inarajan_Village_Guam_fig1_data_AK_az000.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Inarajan Village Guam. The opening and closing frames show time-integrate
 
 ## Global (GSN) (N=31)
 
-N stations = 31. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 31. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Inarajan_Village_Guam_fig1_data_GLOBAL_LF.pdf)**
 

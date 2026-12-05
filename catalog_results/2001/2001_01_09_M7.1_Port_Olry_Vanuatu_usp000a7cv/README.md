@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 35°) (N=61)
 
-N stations = 61. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 61. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Port_Olry_Vanuatu_fig1_data_AK_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Port Olry Vanuatu. The opening and closing frames show time-integrated re
 
 ## Northeast China (azimuth 320°) (N=49)
 
-N stations = 49. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 49. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Port_Olry_Vanuatu_fig1_data_NEC_az320.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Port Olry Vanuatu. The opening and closing frames show time-integrated re
 
 ## Antarctica (azimuth 185°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Port_Olry_Vanuatu_fig1_data_ANT_az185.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Port Olry Vanuatu. The opening and closing frames show time-integrated re
 
 ## Global (GSN) (N=25)
 
-N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Port_Olry_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 

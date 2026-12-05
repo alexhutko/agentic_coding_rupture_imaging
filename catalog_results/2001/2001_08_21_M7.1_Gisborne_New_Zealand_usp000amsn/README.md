@@ -12,7 +12,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## South America (azimuth 110°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Gisborne_New_Zealand_fig1_data_SA_az110.pdf)**
 

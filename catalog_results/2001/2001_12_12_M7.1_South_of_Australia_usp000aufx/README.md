@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 350°) (N=60)
 
-N stations = 60. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 60. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_Australia_fig1_data_AS_az350.pdf)**
 
@@ -38,7 +38,7 @@ Movie. South of Australia. The opening and closing frames show time-integrated r
 
 ## Antarctica (azimuth 185°) (N=38)
 
-N stations = 38. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 38. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_Australia_fig1_data_ANT_az185.pdf)**
 
@@ -62,7 +62,7 @@ Movie. South of Australia. The opening and closing frames show time-integrated r
 
 ## Pacific (azimuth 85°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_of_Australia_fig1_data_PAC_az085.pdf)**
 

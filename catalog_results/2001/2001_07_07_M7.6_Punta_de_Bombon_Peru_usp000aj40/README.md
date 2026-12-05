@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 340°) (N=77)
 
-N stations = 77. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 77. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Punta_de_Bombon_Peru_fig1_data_NA_az340.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Punta de Bombon Peru. The opening and closing frames show time-integrated
 
 ## Europe (azimuth 30°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Punta_de_Bombon_Peru_fig1_data_EU_az030.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Punta de Bombon Peru. The opening and closing frames show time-integrated
 
 ## Global (GSN) (N=10)
 
-N stations = 10. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 10. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Punta_de_Bombon_Peru_fig1_data_GLOBAL_LF.pdf)**
 

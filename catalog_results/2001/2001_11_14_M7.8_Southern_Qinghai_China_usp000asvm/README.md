@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=106)
 
-N stations = 106. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 106. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southern_Qinghai_China_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Southern Qinghai China. The opening and closing frames show time-integrat
 
 ## Africa (azimuth 275°) (N=45)
 
-N stations = 45. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 45. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southern_Qinghai_China_fig1_data_AF_az275.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Southern Qinghai China. The opening and closing frames show time-integrat
 
 ## Global (GSN) (N=27)
 
-N stations = 27. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 27. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Southern_Qinghai_China_fig1_data_GLOBAL_LF.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## East Asia (azimuth 310°) (N=51)
 
-N stations = 51. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 51. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_New_Zealand_fig1_data_JP_az310.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kermadec Islands New Zealand. The opening and closing frames show time-in
 
 ## North America (azimuth 30°) (N=39)
 
-N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_New_Zealand_fig1_data_NA_az030.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kermadec Islands New Zealand. The opening and closing frames show time-in
 
 ## Global (GSN) (N=16)
 
-N stations = 16. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Kermadec_Islands_New_Zealand_fig1_data_GLOBAL_LF.pdf)**
 
