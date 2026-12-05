@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000gs9t	72	70	70	70	70	70
-usp000gsta	72	68	21	10	0	0
+usp000gs5s	72	69	41	36	33	31
 usp000gstf	72	62	38	27	21	18
 usp000gs5j	72	69	39	24	0	0
-usp000gs5s	72	69	41	36	33	31
 usp000gu0d	72	67	16	9	0	0
-usp000gu9r	72	67	17	13	0	0
 usp000gsks	72	68	17	8	0	0
+usp000gsta	72	68	21	10	0	0
+usp000gu9r	72	67	17	13	0	0

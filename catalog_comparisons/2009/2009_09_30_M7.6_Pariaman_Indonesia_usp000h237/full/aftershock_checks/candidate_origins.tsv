@@ -1,2 +1,2 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000h362	2009-10-19T16:35:10.150Z	-1.74	100.541	73.8	5		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000h362	2009-10-19T16:35:10.150Z	-1.74	100.541	73.8	5		reviewed	after

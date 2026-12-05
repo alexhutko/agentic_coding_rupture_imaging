@@ -1,3 +1,4 @@
 array_or_aftershock	assessment
-AK_az035	No archived list of nearby earthquakes for this event.
-NEC_az315	No archived list of nearby earthquakes for this event.
+Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 8 (Previously selected earthquakes on disk)
+AK_az035	Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
+NEC_az315	Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.

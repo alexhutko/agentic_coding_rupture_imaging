@@ -1,10 +1,11 @@
 array_or_aftershock	assessment
-NA_az030	No archived list of nearby earthquakes for this event.
-JP_az295	No archived list of nearby earthquakes for this event.
-ANT_az185	No archived list of nearby earthquakes for this event.
-JP_az340	No archived list of nearby earthquakes for this event.
-SA_az110	No archived list of nearby earthquakes for this event.
-AU_az245	No archived list of nearby earthquakes for this event.
-JK_az321	No archived list of nearby earthquakes for this event.
-SEA_az282	No archived list of nearby earthquakes for this event.
-GLOBAL_LF	No archived list of nearby earthquakes for this event.
+Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 1 (Previously selected earthquakes on disk)
+NA_az030	1 eligible nearby earthquakes in the available archived records
+JP_az295	1 eligible nearby earthquakes in the available archived records
+ANT_az185	1 eligible nearby earthquakes in the available archived records
+JP_az340	1 eligible nearby earthquakes in the available archived records
+SA_az110	1 eligible nearby earthquakes in the available archived records
+AU_az245	1 eligible nearby earthquakes in the available archived records
+JK_az321	1 eligible nearby earthquakes in the available archived records
+SEA_az282	1 eligible nearby earthquakes in the available archived records
+GLOBAL_LF	1 eligible nearby earthquakes in the available archived records

@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000gwbr	14	12	4	4	1	0
-usp000gv1s	14	14	2	2	2	0
 usp000gts3	14	14	5	5	4	4
-usp000gu98	14	14	2	2	2	0
-usp000gts5	14	14	0	0	0	0
-usp000gtr9	14	14	4	0	0	0
+usp000gv1s	14	14	2	2	2	0
 usp000gtrp	14	14	2	2	2	0
+usp000gtr9	14	14	4	0	0	0
 usp000gtx9	14	14	1	1	1	0
+usp000gts5	14	14	0	0	0	0
+usp000gu98	14	14	2	2	2	0

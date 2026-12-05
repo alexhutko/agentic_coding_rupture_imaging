@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000gs9t	20	19	8	8	7	7
-usp000gsta	20	20	1	1	1	0
+usp000gs5s	20	20	1	1	1	0
 usp000gstf	20	20	5	2	2	0
 usp000gs5j	20	19	0	0	0	0
-usp000gs5s	20	20	1	1	1	0
 usp000gu0d	20	20	0	0	0	0
-usp000gu9r	20	20	2	2	2	0
 usp000gsks	20	20	0	0	0	0
+usp000gsta	20	20	1	1	1	0
+usp000gu9r	20	20	2	2	2	0
