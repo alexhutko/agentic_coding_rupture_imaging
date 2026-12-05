@@ -1,0 +1,12 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+IC	6	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+IU	5	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+TW	3	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+XE	21	Geodynamics of Indentor Corners	10.7914/SN/XE_2003	https://www.fdsn.org/networks/detail/XE_2003/
+XG	10	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
+XO	7	US-Japan Collaborative Research: Multi-scale seismic imaging of the Mariana Subduction Factory	10.7914/SN/XO_2003	https://www.fdsn.org/networks/detail/XO_2003/
+YA	9	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.	10.7914/SN/YA_2003	https://www.fdsn.org/networks/detail/YA_2003/
+YY	3	Mariana Subdction Factory Experiment		https://www.fdsn.org/networks/detail/YY_2003/
+ZX	27	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/

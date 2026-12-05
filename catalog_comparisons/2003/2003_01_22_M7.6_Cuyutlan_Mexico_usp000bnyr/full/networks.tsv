@@ -1,0 +1,22 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AK	13	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+BL	15	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+C8	2	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
+CA	2	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
+CH	1	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CN	5	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+ES	2	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	5	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GR	2	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
+GT	2	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	4	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	11	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+NO	2	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+US	4	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UW	13	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XK	2	Reflections Under the Scottish Highlands: A Broadband Investigation of Upper Mantle Reflectors in Scotland	10.7914/SN/XK_2001	https://www.fdsn.org/networks/detail/XK_2001/
+YM	5	Denali Fault Aftershocks RAMP	10.7914/SN/YM_2002	https://www.fdsn.org/networks/detail/YM_2002/
+ZA	34	REFUCA	10.14470/MN7557778612	https://www.fdsn.org/networks/detail/ZA_2002/
+ZC	1	TEDESE		https://www.fdsn.org/networks/detail/ZC_2001/

@@ -1,0 +1,28 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AK	15	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AV	1	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AZ	12	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+C8	2	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
+CN	1	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+H2	1	Hawaii 2 Observatory		https://www.fdsn.org/networks/detail/H2/
+IC	9	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	6	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	22	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NR	3	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+TW	11	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+UO	3	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+US	4	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UW	14	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XA	2	Bhutan Pilot Experiment	10.7914/SN/XA_2002	https://www.fdsn.org/networks/detail/XA_2002/
+XD	10	Broadband Seismic Experiment in Various Regions in China	10.7914/SN/XD_2002	https://www.fdsn.org/networks/detail/XD_2002/
+XF	36	Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone	10.7914/SN/XF_2002	https://www.fdsn.org/networks/detail/XF_2002/
+XG	4	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
+XP	29	A Broadband Seismic Investigation of Deep Continental Structure Across the East-West Antarctic Boundary	10.7914/SN/XP_2000	https://www.fdsn.org/networks/detail/XP_2000/
+YM	5	Denali Fault Aftershocks RAMP	10.7914/SN/YM_2002	https://www.fdsn.org/networks/detail/YM_2002/
+ZQ	19	NCISP2	10.7914/SN/ZQ_2001	https://www.fdsn.org/networks/detail/ZQ_2001/

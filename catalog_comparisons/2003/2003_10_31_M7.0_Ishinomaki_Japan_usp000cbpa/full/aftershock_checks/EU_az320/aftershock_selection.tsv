@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000cbtq	72	65	60	53	52	52
 usp000cbyx	72	61	22	17	15	15
-usp000ccb5	72	62	9	2	2	0
-usp000cchj	72	48	10	8	0	0
+usp000cbvc	72	62	27	18	2	0
 usp000ccyx	72	57	10	0	0	0
 usp000cdr2	72	44	14	6	0	0
 usp000cbs9	72	60	17	12	0	0
-usp000cbvc	72	62	27	18	2	0
+usp000ccb5	72	62	9	2	2	0
+usp000cchj	72	48	10	8	0	0

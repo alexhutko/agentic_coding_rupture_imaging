@@ -1,0 +1,45 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AK	15	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AZ	13	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+C8	5	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
+CH	26	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CN	5	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+FR	4	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	25	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+IC	3	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	15	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	22	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	9	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	3	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+MN	5	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+NL	1	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+NM	1	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
+NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NO	7	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NR	12	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
+NS	2	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+OE	6	Austrian Seismic Network	10.7914/SN/OE	https://www.fdsn.org/networks/detail/OE/
+PN	7	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
+SL	3	Seismic Network of the Republic of Slovenia	10.7914/SN/SL	https://www.fdsn.org/networks/detail/SL/
+UO	3	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+US	20	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UU	10	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+UW	11	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+WY	2	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
+XB	1	Magdalena Ridge Observatory site noise study	10.7914/SN/XB_2003	https://www.fdsn.org/networks/detail/XB_2003/
+XF	17	Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone	10.7914/SN/XF_2002	https://www.fdsn.org/networks/detail/XF_2002/
+XH	4	Integrated Seismological Studies of Crust and Upper Mantle Structure in Western Anatolia	10.7914/SN/XH_2002	https://www.fdsn.org/networks/detail/XH_2002/
+XK	19	Reflections Under the Scottish Highlands: A Broadband Investigation of Upper Mantle Reflectors in Scotland	10.7914/SN/XK_2001	https://www.fdsn.org/networks/detail/XK_2001/
+XL	2	COnsortium for Arizona Reconnaissance Seismic Experiment		https://www.fdsn.org/networks/detail/XL_2002/
+XN	1	Collaborative Research: Canadian Northwest Seismic Experiment	10.7914/SN/XN_2003	https://www.fdsn.org/networks/detail/XN_2003/
+XZ	9	DHOFAR Seismic Experiment	10.7914/SN/XZ_2003	https://www.fdsn.org/networks/detail/XZ_2003/
+YC	5	Eastern Oregon Mantle Experiment	10.7914/SN/YC_2003	https://www.fdsn.org/networks/detail/YC_2003/
+ZD	4	SEISM Seychelles		https://www.fdsn.org/networks/detail/ZD_2003/
+ZH	16	NW Zagros Transet	10.15778/RESIF.ZH2003	https://www.fdsn.org/networks/detail/ZH_2003/
+ZO	5	Transalp II		https://www.fdsn.org/networks/detail/ZO_2002/
+ZS	7	CENMOVE		https://www.fdsn.org/networks/detail/ZS_2002/
+ZV	25	BOHEMA		https://www.fdsn.org/networks/detail/ZV_2001/
+ZZ	11	CYCLADES	10.14470/MM7557265463	https://www.fdsn.org/networks/detail/ZZ_2002/

@@ -1,4 +1,4 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000bp09	2003-01-22T19:41:38.510Z	18.822	-104.374	10	5.9		reviewed
-usp000bqve	2003-02-17T04:42:00.210Z	19.082	-104.784	33	5.3		reviewed
-usp000bp0c	2003-01-22T20:15:34.710Z	18.737	-104.467	10	5.5		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000bp09	2003-01-22T19:41:38.510Z	18.822	-104.374	10	5.9		reviewed	after
+usp000bp0c	2003-01-22T20:15:34.710Z	18.737	-104.467	10	5.5		reviewed	after
+usp000bqve	2003-02-17T04:42:00.210Z	19.082	-104.784	33	5.3		reviewed	after

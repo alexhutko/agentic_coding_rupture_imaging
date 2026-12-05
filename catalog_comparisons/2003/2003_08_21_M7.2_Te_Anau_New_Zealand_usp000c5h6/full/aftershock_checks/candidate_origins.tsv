@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000c963	2003-09-30T19:37:50.220Z	-45.486	167.045	10	5.6		reviewed
-usp000cbwr	2003-11-02T13:58:08.670Z	-45.081	166.607	10	5.2		reviewed
-usp000c5hs	2003-08-21T14:46:26.900Z	-45.02	167.09	25	5		reviewed
-usp000c5qk	2003-08-23T09:13:53.720Z	-45.259	166.927	33	5.1		reviewed
-usp000c79f	2003-09-11T17:56:26.200Z	-45.4	166.77	25	5		reviewed
-usp000c6qd	2003-09-04T08:40:44.370Z	-45.194	167.108	33	5.5		reviewed
-usp000c5jd	2003-08-21T19:56:22.310Z	-45.17	166.874	33	5		reviewed
-usp000c5mv	2003-08-22T15:29:32.600Z	-45.2	166.92	24	5.1		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000c963	2003-09-30T19:37:50.220Z	-45.486	167.045	10	5.6		reviewed	after
+usp000c6qd	2003-09-04T08:40:44.370Z	-45.194	167.108	33	5.5		reviewed	after
+usp000cbwr	2003-11-02T13:58:08.670Z	-45.081	166.607	10	5.2		reviewed	after
+usp000c5mv	2003-08-22T15:29:32.600Z	-45.2	166.92	24	5.1		reviewed	after
+usp000c5qk	2003-08-23T09:13:53.720Z	-45.259	166.927	33	5.1		reviewed	after
+usp000c5hs	2003-08-21T14:46:26.900Z	-45.02	167.09	25	5		reviewed	after
+usp000c5jd	2003-08-21T19:56:22.310Z	-45.17	166.874	33	5		reviewed	after
+usp000c79f	2003-09-11T17:56:26.200Z	-45.4	166.77	25	5		reviewed	after

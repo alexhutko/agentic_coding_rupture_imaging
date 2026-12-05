@@ -1,0 +1,39 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+CA	6	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
+CH	25	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CZ	1	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
+DK	2	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
+EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
+FR	3	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	14	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+IC	10	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	18	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	28	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	9	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	6	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+LD	3	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
+MN	4	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+MS	1	Singapore Seismological Network		https://www.fdsn.org/networks/detail/MS/
+NL	1	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5	https://www.fdsn.org/networks/detail/NL/
+NM	3	Cooperative New Madrid Seismic Network	10.7914/8q4p-eq15	https://www.fdsn.org/networks/detail/NM/
+NO	6	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
+NS	1	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
+OE	6	Austrian Seismic Network	10.7914/SN/OE	https://www.fdsn.org/networks/detail/OE/
+PN	5	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+SL	3	Seismic Network of the Republic of Slovenia	10.7914/SN/SL	https://www.fdsn.org/networks/detail/SL/
+SP	5	South Carolina Earth Physics Project	10.7914/SN/SP	https://www.fdsn.org/networks/detail/SP/
+TW	7	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+US	14	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+UU	2	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
+UW	1	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+XA	1	Bhutan Pilot Experiment	10.7914/SN/XA_2002	https://www.fdsn.org/networks/detail/XA_2002/
+XD	8	Broadband Seismic Experiment in Various Regions in China	10.7914/SN/XD_2002	https://www.fdsn.org/networks/detail/XD_2002/
+XF	34	Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone	10.7914/SN/XF_2002	https://www.fdsn.org/networks/detail/XF_2002/
+XG	6	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
+XH	2	Integrated Seismological Studies of Crust and Upper Mantle Structure in Western Anatolia	10.7914/SN/XH_2002	https://www.fdsn.org/networks/detail/XH_2002/
+XK	20	Reflections Under the Scottish Highlands: A Broadband Investigation of Upper Mantle Reflectors in Scotland	10.7914/SN/XK_2001	https://www.fdsn.org/networks/detail/XK_2001/
+ZO	6	Transalp II		https://www.fdsn.org/networks/detail/ZO_2002/
+ZS	6	CENMOVE		https://www.fdsn.org/networks/detail/ZS_2002/
+ZV	21	BOHEMA		https://www.fdsn.org/networks/detail/ZV_2001/
