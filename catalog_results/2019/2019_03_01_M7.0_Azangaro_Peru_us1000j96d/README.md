@@ -158,7 +158,7 @@ Movie. Azangaro Peru. The opening and closing frames show time-integrated relati
 
 ## Caribbean (azimuth 5°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Azangaro_Peru_fig1_data_CAR_az005.pdf)**
 

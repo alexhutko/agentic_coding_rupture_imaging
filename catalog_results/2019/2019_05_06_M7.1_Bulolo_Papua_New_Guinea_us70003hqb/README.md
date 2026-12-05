@@ -110,7 +110,7 @@ Movie. Bulolo Papua New Guinea. The opening and closing frames show time-integra
 
 ## Japan and Korea (azimuth 348°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Bulolo_Papua_New_Guinea_fig1_data_JK_az348.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Bulolo Papua New Guinea. The opening and closing frames show time-integra
 
 ## Southeast Asia (azimuth 302°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Bulolo_Papua_New_Guinea_fig1_data_SEA_az302.pdf)**
 
