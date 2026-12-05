@@ -1,5 +1,5 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-5K	1	Wanrong Network	10.14470/0X7560499728	https://www.fdsn.org/networks/detail/5K_2015/
+5K	2	Wanrong Network	10.14470/0X7560499728	https://www.fdsn.org/networks/detail/5K_2015/
 G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	13	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 X9	23	Klyuchevskoy volcanic group experiment	10.14470/K47560642124	https://www.fdsn.org/networks/detail/X9_2015/
