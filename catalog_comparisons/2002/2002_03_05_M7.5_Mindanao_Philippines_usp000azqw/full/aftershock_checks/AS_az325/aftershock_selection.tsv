@@ -1,7 +1,7 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000azy8	63	61	57	57	57	57
+usp000b2v7	63	58	50	47	32	30
 usp000b3q3	63	58	53	52	0	0
 usp000aztc	63	60	26	19	0	0
-usp000aztw	63	60	21	9	0	0
 usp000azyc	63	59	42	12	6	5
-usp000b2v7	63	58	50	47	32	30
+usp000aztw	63	60	21	9	0	0

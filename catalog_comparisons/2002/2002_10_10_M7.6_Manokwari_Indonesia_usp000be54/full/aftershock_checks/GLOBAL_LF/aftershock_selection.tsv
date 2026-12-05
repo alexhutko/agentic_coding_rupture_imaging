@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000be7f	22	20	16	15	13	13
-usp000be66	22	22	1	1	1	0
-usp000be78	22	21	0	0	0	0
+usp000be73	22	21	11	11	9	9
+usp000be7t	22	21	1	1	1	0
 usp000bear	22	21	0	0	0	0
 usp000bebc	22	21	1	1	1	0
-usp000be7t	22	21	1	1	1	0
 usp000be65	22	22	0	0	0	0
-usp000be73	22	21	11	11	9	9
+usp000be66	22	22	1	1	1	0
+usp000be78	22	21	0	0	0	0

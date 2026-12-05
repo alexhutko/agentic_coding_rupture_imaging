@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000awgh	30	30	27	26	25	24
-usp000awhz	30	30	2	2	2	0
-usp000aw3k	30	30	10	6	0	0
+usp000awdd	30	30	27	27	14	14
+usp000aw5b	30	30	27	25	23	23
 usp000avtb	30	30	15	13	0	0
 usp000avrt	30	30	13	3	3	3
+usp000aw3k	30	30	10	6	0	0
+usp000awhz	30	30	2	2	2	0
 usp000azk6	30	22	9	4	0	0
-usp000aw5b	30	30	27	25	23	23
-usp000awdd	30	30	27	27	14	14

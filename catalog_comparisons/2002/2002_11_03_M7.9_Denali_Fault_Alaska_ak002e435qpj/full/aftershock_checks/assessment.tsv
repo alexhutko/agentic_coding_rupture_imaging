@@ -1,7 +1,8 @@
 array_or_aftershock	assessment
-EU_az020	No archived list of nearby earthquakes for this event.
-AS_az305	No archived list of nearby earthquakes for this event.
-NA_az110	No archived list of nearby earthquakes for this event.
-PAC_az160	No archived list of nearby earthquakes for this event.
-NA_az060	No archived list of nearby earthquakes for this event.
-PAC_az215	No archived list of nearby earthquakes for this event.
+Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 7 (Previously selected earthquakes on disk)
+EU_az020	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+AS_az305	Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+NA_az110	Usable relative P times for 1 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+PAC_az160	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+NA_az060	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+PAC_az215	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.

@@ -1,8 +1,8 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 ak002e5dtp9l	72	71	54	12	0	0
-ak002eca01qz	72	61	44	25	25	24
-ak002em5getv	72	61	20	13	0	0
-ak002e5erhff	72	65	22	10	0	0
 ak002e5ecle5	72	67	23	13	0	0
 ak002fe5b26b	72	55	11	4	0	0
+ak002e5erhff	72	65	22	10	0	0
+ak002eca01qz	72	61	44	25	25	24
+ak002em5getv	72	61	20	13	0	0
 ak002e7bbezc	72	43	5	2	2	0

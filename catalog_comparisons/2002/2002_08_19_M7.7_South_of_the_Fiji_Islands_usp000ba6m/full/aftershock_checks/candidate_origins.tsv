@@ -1,2 +1,2 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000bbnn	2002-09-08T13:15:55.720Z	-22.836	178.933	618.8	6		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000bbnn	2002-09-08T13:15:55.720Z	-22.836	178.933	618.8	6		reviewed	after
