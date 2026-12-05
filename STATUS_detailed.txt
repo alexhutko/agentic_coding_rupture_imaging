@@ -1,14 +1,14 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-05 02:20:00 UTC
-AI dollars, estimated  $657.05 cumulative | cap $1000
-AI time, estimated     max/standard 20.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.3697 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:30:00 UTC
+AI dollars, estimated  $658.93 cumulative | cap $1000
+AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           337.81 GB | cap 500 GB
-AI estimate through    2026-12-05 02:20:01 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           338.80 GB | cap 500 GB
+AI estimate through    2026-12-05 02:29:25 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Matched catalog imaging complete. Verifying the BP archive, first-P
@@ -17,28 +17,27 @@ Catalog                401 events = 9 original references + 2 additional compari
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 316 verified on GitHub
-Catalog validation     400/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   374/401 earthquakes imaged | 8,114 figures | 1,577 movies | includes
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on GitHub
+Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
+BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies | includes
                        earlier pages
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     No investigator decision is pending. The local jobs reuse archived
-                       mainshock and calibration records.
+Current constraint     No investigator decision is pending. The completed local images are
+                       being checked and transferred to GitHub.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-Full-resolution catalog execution and independent checks of first-P alignment,
-                       nearby-earthquake calibration and the published figures.
-All 25 reference array and band comparisons and eight long-period inversions ran. The
-                       Wenchuan and Illapel reduced-damping movies now show the same station
-                       sets as the default. The 83 tests passed, including reuse of earlier
-                       and later calibration records.
-Next milestone         Complete the 401 event outcomes, compare each applied correction with
-                       its withheld locations, publish the first-P review and verify the
-                       catalog figures and movies on GitHub.
+All 401 catalog earthquakes have finished both full-preset calculations. Verifying archived
+                       station corrections, movie panels and publication on GitHub.
+Standalone BP and matched BP, MUSIC and CS imaged 395 events. Six have too few usable
+                       archived P seismograms. The six reference comparisons and eight
+                       long-period inversions have been released.
+Next milestone         Finish the nearby-earthquake location checks, verify both uploaded
+                       catalogs against the local movies, figures and station lists, and
+                       publish the two first-P review volumes.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -46,21 +45,21 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.15              542.82                 4,914
+max/standard                    20.22              544.70                 4,948
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-05 02:20:00 UTC
-AI dollars, estimated  $657.05 cumulative | cap $1000
-AI time, estimated     max/standard 20.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.3697 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:30:00 UTC
+AI dollars, estimated  $658.93 cumulative | cap $1000
+AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           337.81 GB | cap 500 GB
-AI estimate through    2026-12-05 02:20:01 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           338.80 GB | cap 500 GB
+AI estimate through    2026-12-05 02:29:25 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Matched catalog imaging complete. Verifying the BP archive, first-P
@@ -69,28 +68,27 @@ Catalog                401 events = 9 original references + 2 additional compari
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 316 verified on GitHub
-Catalog validation     400/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   374/401 earthquakes imaged | 8,114 figures | 1,577 movies | includes
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on GitHub
+Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
+BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies | includes
                        earlier pages
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     No investigator decision is pending. The local jobs reuse archived
-                       mainshock and calibration records.
+Current constraint     No investigator decision is pending. The completed local images are
+                       being checked and transferred to GitHub.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-Full-resolution catalog execution and independent checks of first-P alignment,
-                       nearby-earthquake calibration and the published figures.
-All 25 reference array and band comparisons and eight long-period inversions ran. The
-                       Wenchuan and Illapel reduced-damping movies now show the same station
-                       sets as the default. The 83 tests passed, including reuse of earlier
-                       and later calibration records.
-Next milestone         Complete the 401 event outcomes, compare each applied correction with
-                       its withheld locations, publish the first-P review and verify the
-                       catalog figures and movies on GitHub.
+All 401 catalog earthquakes have finished both full-preset calculations. Verifying archived
+                       station corrections, movie panels and publication on GitHub.
+Standalone BP and matched BP, MUSIC and CS imaged 395 events. Six have too few usable
+                       archived P seismograms. The six reference comparisons and eight
+                       long-period inversions have been released.
+Next milestone         Finish the nearby-earthquake location checks, verify both uploaded
+                       catalogs against the local movies, figures and station lists, and
+                       publish the two first-P review volumes.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -98,40 +96,39 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.15              542.82                 4,914
+max/standard                    20.22              544.70                 4,948
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Full-resolution catalog execution and independent checks of first-P alignment, nearby-
-earthquake calibration and the published figures.
+All 401 catalog earthquakes have finished both full-preset calculations. Verifying
+archived station corrections, movie panels and publication on GitHub.
 
-Complete the 401 event outcomes, compare each applied correction with its withheld
-locations, publish the first-P review and verify the catalog figures and movies on
-GitHub.
+Finish the nearby-earthquake location checks, verify both uploaded catalogs against
+the local movies, figures and station lists, and publish the two first-P review
+volumes.
 
-Finished 25 P-array/band combinations across the six reference earthquakes and eight
-independent long-period inversions. The ordinary-time and station-weight controls use
-the same records within each pair.
+Standalone BP and matched BP, MUSIC and CS each produced images for 395 of 401 catalog
+earthquakes. Six earthquakes had too few usable P records in the archive.
 
-Full is the default. BP has root N=2. MUSIC uses the BP trace policy by default. Event
-outputs record whether a station slowness correction passed the independent
-calibration test.
+The station identities in all 1,838 standalone BP arrays agree with those in the
+alignment review. The two first-P volumes distinguish the accepted records from
+experiments that change the correlation window.
 
-The offline calibration checks earlier earthquakes and aftershocks independently. A
-smaller earthquake recorded for more than one mainshock can contribute seismograms to
-both. Full detection and relocation criteria apply to the pooled records.
+Six earthquakes have comparisons with an independent W-phase or long-period multi-CMT
+inversion. The four methods use the same event coordinates, and the P methods use the
+same accepted stations in common-band comparisons.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-05 02:20:00 UTC
-AI dollars, estimated  $657.05 cumulative | cap $1000
-AI time, estimated     max/standard 20.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.3697 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:30:00 UTC
+AI dollars, estimated  $658.93 cumulative | cap $1000
+AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           337.81 GB | cap 500 GB
-AI estimate through    2026-12-05 02:20:01 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           338.80 GB | cap 500 GB
+AI estimate through    2026-12-05 02:29:25 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Matched catalog imaging complete. Verifying the BP archive, first-P
@@ -140,28 +137,27 @@ Catalog                401 events = 9 original references + 2 additional compari
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 316 verified on GitHub
-Catalog validation     400/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   374/401 earthquakes imaged | 8,114 figures | 1,577 movies | includes
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on GitHub
+Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
+BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies | includes
                        earlier pages
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     No investigator decision is pending. The local jobs reuse archived
-                       mainshock and calibration records.
+Current constraint     No investigator decision is pending. The completed local images are
+                       being checked and transferred to GitHub.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-Full-resolution catalog execution and independent checks of first-P alignment,
-                       nearby-earthquake calibration and the published figures.
-All 25 reference array and band comparisons and eight long-period inversions ran. The
-                       Wenchuan and Illapel reduced-damping movies now show the same station
-                       sets as the default. The 83 tests passed, including reuse of earlier
-                       and later calibration records.
-Next milestone         Complete the 401 event outcomes, compare each applied correction with
-                       its withheld locations, publish the first-P review and verify the
-                       catalog figures and movies on GitHub.
+All 401 catalog earthquakes have finished both full-preset calculations. Verifying archived
+                       station corrections, movie panels and publication on GitHub.
+Standalone BP and matched BP, MUSIC and CS imaged 395 events. Six have too few usable
+                       archived P seismograms. The six reference comparisons and eight
+                       long-period inversions have been released.
+Next milestone         Finish the nearby-earthquake location checks, verify both uploaded
+                       catalogs against the local movies, figures and station lists, and
+                       publish the two first-P review volumes.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -169,28 +165,27 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.15              542.82                 4,914
+max/standard                    20.22              544.70                 4,948
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Full-resolution catalog execution and independent checks of first-P alignment, nearby-
-earthquake calibration and the published figures.
+All 401 catalog earthquakes have finished both full-preset calculations. Verifying
+archived station corrections, movie panels and publication on GitHub.
 
-Complete the 401 event outcomes, compare each applied correction with its withheld
-locations, publish the first-P review and verify the catalog figures and movies on
-GitHub.
+Finish the nearby-earthquake location checks, verify both uploaded catalogs against
+the local movies, figures and station lists, and publish the two first-P review
+volumes.
 
-Finished 25 P-array/band combinations across the six reference earthquakes and eight
-independent long-period inversions. The ordinary-time and station-weight controls use
-the same records within each pair.
+Standalone BP and matched BP, MUSIC and CS each produced images for 395 of 401 catalog
+earthquakes. Six earthquakes had too few usable P records in the archive.
 
-Full is the default. BP has root N=2. MUSIC uses the BP trace policy by default. Event
-outputs record whether a station slowness correction passed the independent
-calibration test.
+The station identities in all 1,838 standalone BP arrays agree with those in the
+alignment review. The two first-P volumes distinguish the accepted records from
+experiments that change the correlation window.
 
-The offline calibration checks earlier earthquakes and aftershocks independently. A
-smaller earthquake recorded for more than one mainshock can contribute seismograms to
-both. Full detection and relocation criteria apply to the pooled records.
+Six earthquakes have comparisons with an independent W-phase or long-period multi-CMT
+inversion. The four methods use the same event coordinates, and the P methods use the
+same accepted stations in common-band comparisons.
 
 The former Wenchuan Alaska panels used different distance origins, frequencies and
 station sets. In the revised lower-band experiment BP, MUSIC and CS yielded 2.89,
@@ -203,15 +198,15 @@ and 11.8 km.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-05 02:20:00 UTC
-AI dollars, estimated  $657.05 cumulative | cap $1000
-AI time, estimated     max/standard 20.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.3697 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:30:00 UTC
+AI dollars, estimated  $658.93 cumulative | cap $1000
+AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           337.81 GB | cap 500 GB
-AI estimate through    2026-12-05 02:20:01 UTC | unpriced or missing 0
-Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           338.80 GB | cap 500 GB
+AI estimate through    2026-12-05 02:29:25 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Matched catalog imaging complete. Verifying the BP archive, first-P
@@ -220,28 +215,27 @@ Catalog                401 events = 9 original references + 2 additional compari
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 316 verified on GitHub
-Catalog validation     400/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   374/401 earthquakes imaged | 8,114 figures | 1,577 movies | includes
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on GitHub
+Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
+BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies | includes
                        earlier pages
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     No investigator decision is pending. The local jobs reuse archived
-                       mainshock and calibration records.
+Current constraint     No investigator decision is pending. The completed local images are
+                       being checked and transferred to GitHub.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-Full-resolution catalog execution and independent checks of first-P alignment,
-                       nearby-earthquake calibration and the published figures.
-All 25 reference array and band comparisons and eight long-period inversions ran. The
-                       Wenchuan and Illapel reduced-damping movies now show the same station
-                       sets as the default. The 83 tests passed, including reuse of earlier
-                       and later calibration records.
-Next milestone         Complete the 401 event outcomes, compare each applied correction with
-                       its withheld locations, publish the first-P review and verify the
-                       catalog figures and movies on GitHub.
+All 401 catalog earthquakes have finished both full-preset calculations. Verifying archived
+                       station corrections, movie panels and publication on GitHub.
+Standalone BP and matched BP, MUSIC and CS imaged 395 events. Six have too few usable
+                       archived P seismograms. The six reference comparisons and eight
+                       long-period inversions have been released.
+Next milestone         Finish the nearby-earthquake location checks, verify both uploaded
+                       catalogs against the local movies, figures and station lists, and
+                       publish the two first-P review volumes.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -249,28 +243,27 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.15              542.82                 4,914
+max/standard                    20.22              544.70                 4,948
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Full-resolution catalog execution and independent checks of first-P alignment, nearby-
-earthquake calibration and the published figures.
+All 401 catalog earthquakes have finished both full-preset calculations. Verifying
+archived station corrections, movie panels and publication on GitHub.
 
-Complete the 401 event outcomes, compare each applied correction with its withheld
-locations, publish the first-P review and verify the catalog figures and movies on
-GitHub.
+Finish the nearby-earthquake location checks, verify both uploaded catalogs against
+the local movies, figures and station lists, and publish the two first-P review
+volumes.
 
-Finished 25 P-array/band combinations across the six reference earthquakes and eight
-independent long-period inversions. The ordinary-time and station-weight controls use
-the same records within each pair.
+Standalone BP and matched BP, MUSIC and CS each produced images for 395 of 401 catalog
+earthquakes. Six earthquakes had too few usable P records in the archive.
 
-Full is the default. BP has root N=2. MUSIC uses the BP trace policy by default. Event
-outputs record whether a station slowness correction passed the independent
-calibration test.
+The station identities in all 1,838 standalone BP arrays agree with those in the
+alignment review. The two first-P volumes distinguish the accepted records from
+experiments that change the correlation window.
 
-The offline calibration checks earlier earthquakes and aftershocks independently. A
-smaller earthquake recorded for more than one mainshock can contribute seismograms to
-both. Full detection and relocation criteria apply to the pooled records.
+Six earthquakes have comparisons with an independent W-phase or long-period multi-CMT
+inversion. The four methods use the same event coordinates, and the P methods use the
+same accepted stations in common-band comparisons.
 
 The former Wenchuan Alaska panels used different distance origins, frequencies and
 station sets. In the revised lower-band experiment BP, MUSIC and CS yielded 2.89,

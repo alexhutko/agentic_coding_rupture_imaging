@@ -7,22 +7,22 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-05 02:20:00 UTC
-AI dollars, estimated  $657.05 cumulative | cap $1000
-AI time, estimated     max/standard 20.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.3697 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 02:30:00 UTC
+AI dollars, estimated  $658.93 cumulative | cap $1000
+AI time, estimated     max/standard 20.22 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.5615 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           337.81 GB | cap 500 GB
+Project disk           338.80 GB | cap 500 GB
 Phase                  Matched catalog imaging complete. Verifying the BP archive, first-P
                        sections and GitHub release.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 316 verified on GitHub
-BP archive on GitHub   374/401 earthquakes imaged | 8,114 figures | 1,577 movies | includes
+BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 356 verified on GitHub
+BP archive on GitHub   374/401 earthquakes imaged | 8,019 figures | 1,588 movies | includes
                        earlier pages
-Current constraint     No investigator decision is pending. The local jobs reuse archived
-                       mainshock and calibration records.
+Current constraint     No investigator decision is pending. The completed local images are
+                       being checked and transferred to GitHub.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
