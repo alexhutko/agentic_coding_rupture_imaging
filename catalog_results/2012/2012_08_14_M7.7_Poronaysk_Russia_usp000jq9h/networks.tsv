@@ -1,8 +1,8 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1G	2	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
-2F	48	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2012/
+2F	48	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2011/
 4V	10	Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs)	10.14470/9I744537	https://www.fdsn.org/networks/detail/4V_2011/
-5C	1	TIPTIMON TAJIKISTAN	10.14470/0P7567352807	https://www.fdsn.org/networks/detail/5C_2012/
+5C	6	TIPTIMON TAJIKISTAN	10.14470/0P7567352807	https://www.fdsn.org/networks/detail/5C_2012/
 5T	14	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
 AG	3	Arkansas Seismic Network	10.7914/2eyr-kd92	https://www.fdsn.org/networks/detail/AG/
 AK	56	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
@@ -14,17 +14,18 @@ BE	3	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/
 BW	1	BayernNetz	10.7914/SN/BW	https://www.fdsn.org/networks/detail/BW/
 CB	5	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CH	38	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
+CK	2	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
 CN	30	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
 CO	5	South Carolina Seismic Network	10.7914/SN/CO	https://www.fdsn.org/networks/detail/CO/
 CZ	8	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
 DK	2	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
 EE	3	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
 ES	17	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
-GE	8	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GE	9	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GR	34	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
 HA	10	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
 HE	12	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
-HL	30	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
+HL	31	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
 HP	7	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
 HT	11	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
 HU	1	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
@@ -34,7 +35,7 @@ NO	9	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/det
 NS	12	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
 RN	3	RuhrNet - Seismic Network of the Ruhr-University Bochum	10.7914/SN/RN	https://www.fdsn.org/networks/detail/RN/
-RO	28	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+RO	29	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 SK	2	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
 SX	6	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
 TH	10	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/

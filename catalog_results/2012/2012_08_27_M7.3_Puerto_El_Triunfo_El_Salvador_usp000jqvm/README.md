@@ -4,17 +4,17 @@ Origin 2012-08-27T04:37:19.430000Z at 12.139°, -88.590°, depth 28.0 km. [USGS 
 
 ![Stations retained by each array](Puerto_El_Triunfo_El_Salvador_station_arrays.png)
 
-Station coverage for the M7.3 Puerto El Triunfo El Salvador earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Puerto_El_Triunfo_El_Salvador_station_arrays.pdf)
+Station coverage for the M7.3 Puerto El Triunfo El Salvador earthquake. Color gives the signed low- frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Puerto_El_Triunfo_El_Salvador_station_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Alaska (azimuth 335°)
+## Alaska (azimuth 335°) (N=36)
 
 N stations = 36. P-wave passband 0.25–1 Hz.
 
 **[Stations and P seismograms](Puerto_El_Triunfo_El_Salvador_fig1_data_AK_az335.pdf)**
 
-Figure 1. Vertical P seismograms for Puerto El Triunfo El Salvador. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 36 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 335°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Puerto El Triunfo El Salvador. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 36 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 335°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Puerto_El_Triunfo_El_Salvador_fig2_summary_AK_az335.pdf)**
 
@@ -27,10 +27,6 @@ Puerto El Triunfo El Salvador. Figure 3. Rupture speed estimate for the event of
 **[Source snapshots and array response](Puerto_El_Triunfo_El_Salvador_fig4_arf_AK_az335.pdf)**
 
 Puerto El Triunfo El Salvador. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 2.81838 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 335°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Puerto_El_Triunfo_El_Salvador_fig6_linear_vs_root_AK_az335.pdf)**
-
-Puerto El Triunfo El Salvador. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 335°). N stations = 36. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Puerto_El_Triunfo_El_Salvador_anim_AK_az335.mp4)**
 

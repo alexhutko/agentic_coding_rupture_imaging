@@ -1,11 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-1C	1	Seismic Characterization of Menengai Crater, Kenya	10.7914/SN/1C_2011	https://www.fdsn.org/networks/detail/1C_2011/
-2H	3	AFAR0911	10.7914/SN/2H_2009	https://www.fdsn.org/networks/detail/2H_2009/
 4C	2	NERA-JRA1-A	10.15778/RESIF.4C2011	https://www.fdsn.org/networks/detail/4C_2011/
-4H	5	Nabro Urgency Array	10.7914/SN/4H_2011	https://www.fdsn.org/networks/detail/4H_2011/
-5H	2	Eritrea Seismic Project	10.7914/SN/5H_2011	https://www.fdsn.org/networks/detail/5H_2011/
 AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	18	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 CA	3	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
 CB	11	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CH	24	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
@@ -13,7 +8,7 @@ CL	1	Corinth Riff Laboratory	10.15778/RESIF.CL	https://www.fdsn.org/networks/det
 CR	1	Croatian Seismograph Network	10.7914/SN/CR	https://www.fdsn.org/networks/detail/CR/
 DK	2	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
 FR	11	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
-G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	3	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GR	21	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
 HA	8	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
@@ -27,7 +22,6 @@ NL	10	Netherlands Seismic and Acoustic Network	10.21944/e970fd34-23b9-3411-b366-
 NO	4	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
 NR	2	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
 NS	4	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
-PF	9	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
 RD	2	CEA/DASE Seismic Network	10.15778/RESIF.RD	https://www.fdsn.org/networks/detail/RD/
 RN	2	RuhrNet - Seismic Network of the Ruhr-University Bochum	10.7914/SN/RN	https://www.fdsn.org/networks/detail/RN/
 RO	12	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
