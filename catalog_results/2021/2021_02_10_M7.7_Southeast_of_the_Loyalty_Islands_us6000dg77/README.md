@@ -4,17 +4,19 @@ Origin 2021-02-10T13:19:55.530000Z at -23.051°, 171.657°, depth 10.0 km. [USGS
 
 ![Stations retained by each array](Southeast_of_the_Loyalty_Islands_station_arrays.png)
 
-Station coverage for the M7.7 Southeast of the Loyalty Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Southeast_of_the_Loyalty_Islands_station_arrays.pdf)
+Station coverage for the M7.7 Southeast of the Loyalty Islands earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Southeast_of_the_Loyalty_Islands_station_arrays.pdf)
+
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Antarctica (azimuth 160°)
+## Antarctica (azimuth 160°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Southeast_of_the_Loyalty_Islands_fig1_data_ANT_az160.pdf)**
 
-Figure 1. Vertical P seismograms for Southeast of the Loyalty Islands. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 160°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Southeast of the Loyalty Islands. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. 1 accepted station with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak-normalized traces (black). All four panels span −5 to +30 s. Antarctica (azimuth 160°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Southeast_of_the_Loyalty_Islands_fig2_summary_ANT_az160.pdf)**
 
@@ -27,10 +29,6 @@ Southeast of the Loyalty Islands. Figure 3. Rupture speed estimate for the event
 **[Source snapshots and array response](Southeast_of_the_Loyalty_Islands_fig4_arf_ANT_az160.pdf)**
 
 Southeast of the Loyalty Islands. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 4.46684 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Antarctica (azimuth 160°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Southeast_of_the_Loyalty_Islands_fig6_linear_vs_root_ANT_az160.pdf)**
-
-Southeast of the Loyalty Islands. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Antarctica (azimuth 160°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Southeast_of_the_Loyalty_Islands_anim_ANT_az160.mp4)**
 
