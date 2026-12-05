@@ -14,7 +14,7 @@ KN	8	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/network
 KZ	11	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
 RO	4	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
-TW	4	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+TW	5	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 X4	36	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
 XG	7	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
 XO	13	INDEPTH IV	10.14470/KB005295	https://www.fdsn.org/networks/detail/XO_2007/
@@ -22,8 +22,8 @@ XS	27	Multi-disciplinary Experiments for Dynamic Understanding of Subduction und
 XW	18	Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XW2007	https://www.fdsn.org/networks/detail/XW_2007/
 XY	17	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XY2007	https://www.fdsn.org/networks/detail/XY_2007/
 YC	1	Partnership in Research and Education in Volcanology	10.7914/SN/YC_2006	https://www.fdsn.org/networks/detail/YC_2006/
-YL	31	Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey	10.7914/SN/YL_2005	https://www.fdsn.org/networks/detail/YL_2005/
-YM	16	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
+YL	32	Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey	10.7914/SN/YL_2005	https://www.fdsn.org/networks/detail/YL_2005/
+YM	21	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
 Z1	3	Northeast Tibet Plateu Seismic Experiment: Pilot	10.7914/SN/Z1_2006	https://www.fdsn.org/networks/detail/Z1_2006/
 Z4	15	DESIRE	10.14470/M97551339354	https://www.fdsn.org/networks/detail/Z4_2006/
 Z8	44	NCISP5	10.7914/SN/Z8_2006	https://www.fdsn.org/networks/detail/Z8_2006/

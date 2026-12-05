@@ -1,7 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 AK	19	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	6	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	23	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	8	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 AZ	11	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
 CC	2	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
@@ -15,10 +14,11 @@ IU	16	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fds
 JP	3	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 LB	2	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
 LI	1	Laser Interferometer Gravitational-Wave Experiment	10.7914/SN/LI	https://www.fdsn.org/networks/detail/LI/
+MY	1	Malaysian National Seismic Network		https://www.fdsn.org/networks/detail/MY/
 NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
 NR	2	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
 PO	11	Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity	10.7914/h981-v432	https://www.fdsn.org/networks/detail/PO/
-PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PS	3	Pacific21		https://www.fdsn.org/networks/detail/PS/
 TA	153	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TW	4	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 UO	2	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
@@ -33,7 +33,7 @@ XO	16	INDEPTH IV	10.14470/KB005295	https://www.fdsn.org/networks/detail/XO_2007/
 XQ	24	Seismic and Geodetic Investigations of Mendocino Triple Junction Dynamics	10.7914/SN/XQ_2007	https://www.fdsn.org/networks/detail/XQ_2007/
 XU	39	Collaborative Research: Earthscope integrated investigations of Cascadia subduction zone tremor, structure and process	10.7914/SN/XU_2006	https://www.fdsn.org/networks/detail/XU_2006/
 XZ	20	Collaborative Research: St. Elias Erosion/Tectonics Project	10.7914/SN/XZ_2005	https://www.fdsn.org/networks/detail/XZ_2005/
-YM	26	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
+YM	29	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
 YU	2	Northern California Delta	10.7914/SN/YU_2006	https://www.fdsn.org/networks/detail/YU_2006/
 YV	15	Multidisciplinary Observations Of Subduction	10.7914/SN/YV_2006	https://www.fdsn.org/networks/detail/YV_2006/
 Z1	3	Northeast Tibet Plateu Seismic Experiment: Pilot	10.7914/SN/Z1_2006	https://www.fdsn.org/networks/detail/Z1_2006/

@@ -35,7 +35,7 @@ RO	9	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail
 SL	9	Seismic Network of the Republic of Slovenia	10.7914/SN/SL	https://www.fdsn.org/networks/detail/SL/
 SX	4	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
 TH	1	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=TH
-TW	6	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+TW	7	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 X4	50	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
 XG	6	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
 XK	16	POLENET/LAPNET	10.15778/RESIF.XK2007	https://www.fdsn.org/networks/detail/XK_2007/
@@ -48,9 +48,9 @@ Y2	10	Collaborative Research: Imaging the Upper Mantle Beneath the Western Tibet
 YC	1	Partnership in Research and Education in Volcanology	10.7914/SN/YC_2006	https://www.fdsn.org/networks/detail/YC_2006/
 YG	5	Carpathian Basins Project Regional Array		https://www.fdsn.org/networks/detail/YG_2005/
 YL	31	Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey	10.7914/SN/YL_2005	https://www.fdsn.org/networks/detail/YL_2005/
-YM	26	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
+YM	28	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.org/networks/detail/YM_2006/
 Z1	2	Northeast Tibet Plateu Seismic Experiment: Pilot	10.7914/SN/Z1_2006	https://www.fdsn.org/networks/detail/Z1_2006/
-Z4	14	DESIRE	10.14470/M97551339354	https://www.fdsn.org/networks/detail/Z4_2006/
+Z4	19	DESIRE	10.14470/M97551339354	https://www.fdsn.org/networks/detail/Z4_2006/
 Z8	43	NCISP5	10.7914/SN/Z8_2006	https://www.fdsn.org/networks/detail/Z8_2006/
 ZE	8	AFAR07	10.7914/SN/ZE_2007	https://www.fdsn.org/networks/detail/ZE_2007/
 ZP	13	Africa Array- Uganda/Tanzania	10.7914/SN/ZP_2007	https://www.fdsn.org/networks/detail/ZP_2007/
