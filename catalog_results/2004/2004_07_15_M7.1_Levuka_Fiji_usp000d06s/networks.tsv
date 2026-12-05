@@ -14,9 +14,9 @@ LB	3	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
 NN	3	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
 NR	10	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
 PN	1	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
-PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PS	3	Pacific21		https://www.fdsn.org/networks/detail/PS/
 TA	2	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
-TW	1	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+TW	8	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 UO	2	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
 US	7	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
 UU	5	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
@@ -30,5 +30,5 @@ XN	30	Collaborative Research: Canadian Northwest Seismic Experiment	10.7914/SN/X
 XO	1	US-Japan Collaborative Research: Multi-scale seismic imaging of the Mariana Subduction Factory	10.7914/SN/XO_2003	https://www.fdsn.org/networks/detail/XO_2003/
 YA	2	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.	10.7914/SN/YA_2003	https://www.fdsn.org/networks/detail/YA_2003/
 YM	1	Columbia Glacier Passive Seismic Experiment	10.7914/SN/YM_2004	https://www.fdsn.org/networks/detail/YM_2004/
-Z6	7	Meramex		https://www.fdsn.org/networks/detail/Z6_2004/
+Z6	87	Meramex		https://www.fdsn.org/networks/detail/Z6_2004/
 ZX	17	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/
