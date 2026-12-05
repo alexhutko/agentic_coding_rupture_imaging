@@ -1,4 +1,5 @@
 array_or_aftershock	assessment
-JP_az335	No archived list of nearby earthquakes for this event.
-AU_az265	No archived list of nearby earthquakes for this event.
-SEA_az286	No archived list of nearby earthquakes for this event.
+Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 7 (Previously selected earthquakes on disk)
+JP_az335	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+AU_az265	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.
+SEA_az286	Usable relative P times for 0 of 7 nearby earthquakes. At least four locations are needed to test a correction.

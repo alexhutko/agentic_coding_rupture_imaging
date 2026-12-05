@@ -2,7 +2,7 @@
 
 2016-08-29. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md)
 
 ![Station arrays for North of Ascension Island](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6_station_arrays.png)
 

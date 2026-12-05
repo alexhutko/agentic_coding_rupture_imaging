@@ -2,7 +2,7 @@
 
 2016-09-01. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md)
+[Methods and citations](../../../../guides/README.md) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/README.md)
 
 No array passed first-P selection.
 

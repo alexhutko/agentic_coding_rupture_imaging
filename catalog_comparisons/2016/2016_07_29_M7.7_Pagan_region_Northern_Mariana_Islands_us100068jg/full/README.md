@@ -2,7 +2,7 @@
 
 2016-07-29. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md)
 
 ![Station arrays for Pagan region Northern Mariana Islands](2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg_station_arrays.png)
 

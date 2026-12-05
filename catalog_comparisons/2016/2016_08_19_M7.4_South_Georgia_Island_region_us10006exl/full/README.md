@@ -2,7 +2,7 @@
 
 2016-08-19. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md)
 
 ![Station arrays for South Georgia Island region](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_station_arrays.png)
 

@@ -2,7 +2,7 @@
 
 2016-05-28. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md)
 
 ![Station arrays for South Sandwich Islands region](2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu_station_arrays.png)
 

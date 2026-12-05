@@ -2,7 +2,7 @@
 
 2016-08-12. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md)
 
 ![Station arrays for Southeast of the Loyalty Islands](2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h_station_arrays.png)
 

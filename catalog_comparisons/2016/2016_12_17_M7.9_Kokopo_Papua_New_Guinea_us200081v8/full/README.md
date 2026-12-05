@@ -2,7 +2,7 @@
 
 2016-12-17. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md)
 
 ![Station arrays for Kokopo Papua New Guinea](2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8_station_arrays.png)
 

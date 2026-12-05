@@ -2,7 +2,7 @@
 
 2016-11-13. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md)
 
 ![Station arrays for Kaikōura, New Zealand](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_station_arrays.png)
 

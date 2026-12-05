@@ -2,7 +2,7 @@
 
 2016-01-30. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md)
 
 ![Station arrays for Milkovo Russia](2016_01_30_M7.2_Milkovo_Russia_us20004vvx_station_arrays.png)
 

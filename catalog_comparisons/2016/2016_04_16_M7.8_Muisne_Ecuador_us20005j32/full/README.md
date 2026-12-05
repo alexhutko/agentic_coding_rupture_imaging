@@ -2,7 +2,7 @@
 
 2016-04-16. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md)
 
 ![Station arrays for Muisne Ecuador](2016_04_16_M7.8_Muisne_Ecuador_us20005j32_station_arrays.png)
 

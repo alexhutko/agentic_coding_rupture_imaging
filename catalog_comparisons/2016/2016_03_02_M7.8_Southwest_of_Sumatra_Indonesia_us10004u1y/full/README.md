@@ -2,7 +2,7 @@
 
 2016-03-02. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md)
 
 ![Station arrays for Southwest of Sumatra Indonesia](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_station_arrays.png)
 

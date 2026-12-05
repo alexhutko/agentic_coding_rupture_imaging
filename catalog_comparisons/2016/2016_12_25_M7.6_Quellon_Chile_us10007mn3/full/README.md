@@ -2,7 +2,7 @@
 
 2016-12-25. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md)
 
 ![Station arrays for Quellon Chile](2016_12_25_M7.6_Quellon_Chile_us10007mn3_station_arrays.png)
 
