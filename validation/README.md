@@ -32,4 +32,4 @@
 
 [Recording network citations](network_citations.tsv) · [Print this index](../pdfs/validation/README.pdf)
 
-On 4 December 2026, every link in the method guides and reference pages was checked. The check covered 786 external destinations, including DOI registrations. [Link checker](../resource_monitoring/check_links.py)
+On 5 December 2026 the repository link check covered all Markdown pages and 789 external destinations, including 31 links verified against their DOI registration. It also checked 1,437 URLs in the public data tables. Of 20 historical waveform-service addresses, 15 were verified from their archive records only. [Link checker](../resource_monitoring/check_links.py)

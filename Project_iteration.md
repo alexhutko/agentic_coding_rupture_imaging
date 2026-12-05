@@ -2,6 +2,12 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## December 5, 2026 UTC · Source time and station availability
+
+For the 2011-03-11 Tohoku earthquake the regional-band traces from North America (N=148) give three distinct times of strongest radiation. Comparing the timing diagnostic directly with each named track exposed two mislabeled method rows and captions from an earlier station selection. The corrected 0.3–1 Hz peaks are at 91 s for second-root BP, 6 s for MUSIC and 79 s for CS. In a prescribed-pulse test, delaying the signal by 12 s shifted the peaks of BP and MUSIC by 12 s. The early observed MUSIC maximum is associated with coherent phases across the array. [Observed and prescribed source times](validation/music-timing/README.md)
+
+The station-availability figure now uses the previous UTC day's first minute to allow at least 24 hours for archiving. It excludes FDSN temporary network codes, shows all four array centers and reports how many stations actually supplied waveforms. The download queue retains its SQLite connection during a survey. On the loaded host, admitting and releasing six local test requests took 0.76 s with that change and 53.56 s before it. Both tests used the same per-center limits and involved no external data transfer. [Previous-day station map](guides/station-availability.md)
+
 ## December 4, 2026 UTC · Hold the observations fixed when comparing methods
 
 The investigator found that two Wenchuan–Alaska panels gave different impressions of the rupture. Their passbands, station sets, grid spacings and distance origins differed. The revised figures use the same 102 stations, 0.2–0.6 Hz band, 2 km grid and 51 accepted times. Measuring distance from the 21 s pulse moves the BP distance origin 37 km northeast. BP, MUSIC and CS give northeastward speeds of 2.89, 2.65 and 2.69 km/s. [Wenchuan comparisons](paper/comparisons/README.md)
@@ -205,4 +211,8 @@ The earlier Wenchuan–Alaska figures used different frequency bands, station co
 
 The full catalog uses second-root BP, MUSIC and CS in that order, with the same aligned traces, early-P normalization and weights based on neighbors within 250 km. Stations closer than 10 km are thinned after the P-wave checks. The 5% detection threshold and the shape of a compact maximum govern the plotted locations. A CS time slice with no detection contributes no location to the integrated path. The station maps give epicentral distance and the waveforms show the correlation window. [Method options](guides/README.md) · [Data selection](guides/station-selection.md)
 
-For 2015-04-25 Gorkha, Europe (N=361), the calibrated MUSIC source at the origin time lies 27 km from the hypocenter. The calibration improves the median location error from 21.8 to 11.8 km in four withheld earthquakes. A correction estimated away from the mainshock can improve those locations and move the first mainshock image away from the catalog hypocenter. [Withheld earthquakes and mainshock positions](validation/sebp/README.md)
+For 2015-04-25 Gorkha, Europe (N=361), the calibrated MUSIC source at the origin time lies 27 km from the hypocenter. The calibration improves the median location error from 21.7 to 11.8 km in four withheld earthquakes. A correction estimated away from the mainshock can improve those locations and move the first mainshock image away from the catalog hypocenter. [Withheld earthquakes and mainshock positions](validation/sebp/README.md)
+
+## Complete catalog and public records · 5 December 2026
+
+Both full-preset catalogs include all 401 earthquakes. Each imaged 395 events on 1,838 arrays. Six have an outcome page explaining why the archived P records did not yield an image. The accepted station lists match the 156,084 entries in the first-P review. A slowness correction passed the nearby-earthquake tests on 17 arrays from 11 earthquakes. The northward and eastward positions, time series and method names were checked against the published files. [Standalone BP](catalog_results/README.md) · [Matched BP, MUSIC and CS](catalog_comparisons/README.md) · [First-P seismograms](validation/mccc-review/README.md)

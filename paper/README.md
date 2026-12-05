@@ -28,9 +28,22 @@ An apparent change in rupture length can arise when a weak late pulse falls belo
 
 The three P-wave methods use iasp91. Multi-CMT uses PREM. A constant translation drops out of the relative paths. An error in a travel-time gradient can affect path length and velocity. Nearby earthquakes with independent locations give a way to test that distortion. Imaging P-wave radiation alone gives no conversion to metres of slip or seismic moment. [Withheld-earthquake calibration](../validation/sebp/README.md) · [Model sensitivity](comparisons/relative_travel_times.tsv) · [Print manuscript](../pdfs/paper/README.pdf)
 
+## Catalog coverage
+
+Of 401 earthquakes, 395 yielded coherent teleseismic P waves on 1,838 arrays. Six had too few usable archived waveforms to form an image. Each array has a signed second-root BP, MUSIC and compressive-sensing image. The matched calculation uses the same P records, time shifts and grid for all three methods. On 17 arrays from 11 mainshocks, nearby earthquakes supported an additional slowness correction. The six four-method reference comparisons also include independent long-period moment tensor inversions. [Matched catalog](../catalog_comparisons/README.md) · [Standalone BP](../catalog_results/README.md) · [Four-method comparisons](comparisons/README.md)
+
 ## AI effort and cost
 
 The project ledger reports estimated active AI hours, responses and API dollars by model reasoning level and speed. It uses recorded input, cached input and output tokens. Time spent waiting for local computations is counted separately from active AI time. The estimate is refreshed every ten minutes. [Current ledger](../STATUS_detailed.md)
+
+**Estimated AI effort through 2026-12-05 03:01 UTC.**
+
+| Reasoning | Speed | Active hours | Estimated API dollars |
+|---|---|---:|---:|
+| max | standard | 20.38 | $550.80 |
+| xhigh | standard | 4.50 | $109.76 |
+| xhigh | fast | 0.08 | $4.46 |
+| **Total** | | **24.96** | **$665.03** |
 
 ![Cumulative active AI hours and estimated API dollars by reasoning level and service tier](AI_effort.png)
 
