@@ -133,7 +133,7 @@ def cpu_allocation_by_nice(reservations):
 def constrain_slice(cpu, ram):
     """Bound all reference process trees together, leaving 22% for other users."""
     if cpu < 0.01 or ram <= 0:
-        raise RuntimeError("No shared reference capacity")
+        raise CapacityUnavailable("No shared reference capacity. Retry when other users release CPU or RAM.")
     subprocess.run(
         [
             "systemctl",
@@ -152,6 +152,21 @@ def constrain_slice(cpu, ram):
 
 class CapacityUnavailable(Exception):
     """The next event can retry after another job releases CPU or RAM."""
+
+
+def freeze_for_cpu_pressure(unit, frozen, available_cpu):
+    """Keep an in-progress calculation in memory while other users need every CPU."""
+    should_freeze = available_cpu < 0.01
+    if frozen == should_freeze:
+        return frozen
+    action = "freeze" if should_freeze else "thaw"
+    try:
+        result = subprocess.run(["systemctl", "--user", action, unit], capture_output=True, timeout=4)
+    except subprocess.TimeoutExpired as exc:
+        raise CapacityUnavailable(f"Could not {action} the job promptly. Release its resources and retry.") from exc
+    if result.returncode and (GROUP / unit).exists():
+        raise CapacityUnavailable(f"Could not {action} the job. Release its resources and retry.")
+    return should_freeze
 
 
 def periodic_disk_usage():
@@ -225,6 +240,7 @@ def run(args):
                            launch_nice=os.getpriority(os.PRIO_PROCESS, 0)))
     try:
         next_check = 0
+        frozen = False
         while child.poll() is None:
             time.sleep(1)
             if child.poll() is not None:
@@ -237,9 +253,14 @@ def run(args):
                 # Every scope shares the same parent. Update its quota once per
                 # second across the whole catalog as other users start or finish.
                 stamp = STATE / "slice-checked"
+                if ram <= 0:
+                    raise CapacityUnavailable("Others need the available RAM. Release this job and retry.")
                 if not stamp.exists() or time.time() - stamp.stat().st_mtime >= 0.9:
-                    constrain_slice(cpu, ram)
+                    # Linux accepts a minimum quota of 1%. Freeze each scientific
+                    # scope while its CPU allowance is zero. The guards stay outside.
+                    constrain_slice(max(cpu, 0.01), ram)
                     stamp.touch()
+                frozen = freeze_for_cpu_pressure(unit, frozen, cpu)
                 # Retire the most recently admitted jobs first if another user
                 # needs memory. Older jobs can continue inside the reduced slice.
                 booked = active_reservations()
