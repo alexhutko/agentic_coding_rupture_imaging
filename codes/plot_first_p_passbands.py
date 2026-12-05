@@ -89,7 +89,8 @@ def plot(project, cache, out):
     fig.text(
         0.06,
         0.036,
-        "Seven stations accepted in both bands, ordered by their lower-frequency correlation. Numbers give each station’s correlation with the other\naccepted stations. MCCC shifts were measured in each band. Gray shading marks the correlation window. Traces are normalized by peak amplitude.",
+        "Both bands show the same seven stations, ordered by their lower-band CCC. Numbers give CCC with the other stations’ stack.\n"
+        "Shading marks the MCCC window in each band. The shifted traces are normalized by peak amplitude.",
         fontsize=8,
     )
     for ext in ("png", "pdf"):
