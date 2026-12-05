@@ -160,7 +160,7 @@ def main():
         with (args.out/file).open("w") as stream:
             w=csv.writer(stream,delimiter="\t",lineterminator="\n"); w.writerow(header); w.writerows(data)
     table("local.tsv",("page","url","result","destination"),issues)
-    print(f"{pages} pages, {count} distinct links per page, {len(issues)} local issues, {len(external)} external URLs",flush=True)
+    print(f"{pages} pages, {count:,} links counted once per page, {len(issues)} local issues, {len(external)} external URLs",flush=True)
     if not args.local_only:
         with ThreadPoolExecutor(12) as pool:
             checked = list(pool.map(remote, sorted(external)))
