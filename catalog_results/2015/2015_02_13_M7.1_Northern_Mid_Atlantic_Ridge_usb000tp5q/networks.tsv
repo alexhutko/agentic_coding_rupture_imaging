@@ -1,8 +1,8 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-1G	3	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
+1G	2	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
 1U	1	Mt. Paektu Seismic Network	10.7914/SN/1U_2013	https://www.fdsn.org/networks/detail/1U_2013/
 3D	15	HART Pisagua Earthquake	10.14470/8Q7569558037	https://www.fdsn.org/networks/detail/3D_2014/
-5H	25	Crust of the Oman Ophiolite and its Lithosphere	10.7914/SN/5H_2013	https://www.fdsn.org/networks/detail/5H_2013/
+5H	29	Crust of the Oman Ophiolite and its Lithosphere	10.7914/SN/5H_2013	https://www.fdsn.org/networks/detail/5H_2013/
 6E	8	Wabash Valley Seismic Zone	10.7914/SN/6E_2013	https://www.fdsn.org/networks/detail/6E_2013/
 7A	3	Mid-Atlantic Geophysical Integrative Collaboration	10.7914/SN/7A_2013	https://www.fdsn.org/networks/detail/7A_2013/
 7D	5	Cascadia Initiative Community Experiment - OBS Component	10.7914/SN/7D_2011	https://www.fdsn.org/networks/detail/7D_2011/
@@ -15,31 +15,30 @@ AZ	11	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/A
 BC	4	Red Sísmica del Noroeste de México	10.7914/SN/BC	https://www.fdsn.org/networks/detail/BC/
 BL	10	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
 BR	18	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
-BS	2	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
+BS	3	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
 CL	1	Corinth Riff Laboratory	10.15778/RESIF.CL	https://www.fdsn.org/networks/detail/CL/
 CQ	2	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
 CX	11	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
 CZ	2	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
 EE	3	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
 G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GE	6	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
-GL	1	Guadeloupe Seismic and Volcano Observatory Network	10.18715/guadeloupe.gl	https://www.fdsn.org/networks/detail/GL/
+GE	7	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GL	2	Guadeloupe Seismic and Volcano Observatory Network	10.18715/guadeloupe.gl	https://www.fdsn.org/networks/detail/GL/
 HA	5	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
-HC	2	Seismological Network of Crete	10.7914/SN/HC	https://www.fdsn.org/networks/detail/HC/
-HE	7	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
+HC	3	Seismological Network of Crete	10.7914/SN/HC	https://www.fdsn.org/networks/detail/HC/
+HE	5	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
 HL	22	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
 HP	2	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
-HT	9	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
+HT	10	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
 HU	1	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
 IQ	4	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=IQ
 MD	1	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
-MQ	3	Martinique Seismic and Volcano Observatory Network	10.18715/martinique.mq	https://www.fdsn.org/networks/detail/MQ/
+MQ	4	Martinique Seismic and Volcano Observatory Network	10.18715/martinique.mq	https://www.fdsn.org/networks/detail/MQ/
 NA	2	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
-NO	25	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/detail/NO/
 PL	3	Polish Seismological Network	10.7914/90rh-0q80	https://www.fdsn.org/networks/detail/PL/
-RO	19	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
+RO	23	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 SK	1	Slovak National Seismic Network	10.14470/FX099882	https://www.fdsn.org/networks/detail/SK/
-WI	8	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
+WI	12	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
 Y4	5	Extended Pollino Seismic Experiment, 2014-2015	10.14470/L9180569	https://www.fdsn.org/networks/detail/Y4_2014/
 Z3	1	AlpArray	10.12686/alparray/z3_2015	https://www.fdsn.org/networks/detail/Z3_2015/
 ZO	3	HiK-NET temporary experiment (RESIF-SISMOB)	10.15778/RESIF.ZO2014	https://www.fdsn.org/networks/detail/ZO_2014/

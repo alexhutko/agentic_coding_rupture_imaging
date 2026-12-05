@@ -18,5 +18,5 @@ IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org
 IO	1	International OGS Network	10.7914/SN/IO	https://www.fdsn.org/networks/detail/IO/
 IU	7	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 KC	1	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
-YR	8	DOMERAPI	10.15778/RESIF.YR2013	https://www.fdsn.org/networks/detail/YR_2013/
+YR	10	DOMERAPI	10.15778/RESIF.YR2013	https://www.fdsn.org/networks/detail/YR_2013/
 ZO	6	HiK-NET temporary experiment (RESIF-SISMOB)	10.15778/RESIF.ZO2014	https://www.fdsn.org/networks/detail/ZO_2014/

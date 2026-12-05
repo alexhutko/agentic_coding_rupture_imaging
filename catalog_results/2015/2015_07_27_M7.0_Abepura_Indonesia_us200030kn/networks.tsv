@@ -1,5 +1,5 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-1U	2	Mt. Paektu Seismic Network	10.7914/SN/1U_2013	https://www.fdsn.org/networks/detail/1U_2013/
+1U	5	Mt. Paektu Seismic Network	10.7914/SN/1U_2013	https://www.fdsn.org/networks/detail/1U_2013/
 5F	5	Magnetotelluric and seismic investigation of arc melt generation, delivery, and storage beneath Okmok Volcano	10.7914/SN/5F_2015	https://www.fdsn.org/networks/detail/5F_2015/
 5H	21	Crust of the Oman Ophiolite and its Lithosphere	10.7914/SN/5H_2013	https://www.fdsn.org/networks/detail/5H_2013/
 5K	1	Wanrong Network	10.14470/0X7560499728	https://www.fdsn.org/networks/detail/5K_2015/
@@ -10,7 +10,7 @@ AU	1	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.or
 AV	18	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 CB	17	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CN	10	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
-G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
 HV	8	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
@@ -19,17 +19,15 @@ II	11	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/network
 IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
 IO	1	International OGS Network	10.7914/SN/IO	https://www.fdsn.org/networks/detail/IO/
 IU	14	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-JP	14	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+JP	15	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 KC	2	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
 KN	7	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
 KR	9	Kyrgyz Digital Network	10.7914/SN/KR	https://www.fdsn.org/networks/detail/KR/
 ND	6	New CaleDonia Broadband Seismic Network	10.15778/RESIF.ND	https://www.fdsn.org/networks/detail/ND/
 NZ	3	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
-PF	22	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
 PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
 PT	4	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
 RM	1	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
 S1	2	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 XN	1	Gorkha Earthquake 2015	10.14470/KA7560056170	https://www.fdsn.org/networks/detail/XN_2015/
-YV	1	RUM-RHUM	10.15778/RESIF.YV2011	https://www.fdsn.org/networks/detail/YV_2011/
 ZO	3	HiK-NET temporary experiment (RESIF-SISMOB)	10.15778/RESIF.ZO2014	https://www.fdsn.org/networks/detail/ZO_2014/

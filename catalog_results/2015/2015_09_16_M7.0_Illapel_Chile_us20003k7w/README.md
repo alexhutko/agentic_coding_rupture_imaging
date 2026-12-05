@@ -4,17 +4,19 @@ Origin 2015-09-16T23:18:41.850000Z at -31.562°, -71.426°, depth 28.4 km. [USGS
 
 ![Stations retained by each array](Illapel_Chile_station_arrays.png)
 
-Station coverage for the M7.0 Illapel Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Illapel_Chile_station_arrays.pdf)
+Station coverage for the M7.0 Illapel Chile earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Illapel_Chile_station_arrays.pdf)
+
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## North America (azimuth 350°)
+## North America (azimuth 350°) (N=34)
 
-N stations = 34. P-wave passband 0.25–1 Hz.
+N stations = 34. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
 
 **[Stations and P seismograms](Illapel_Chile_fig1_data_NA_az350.pdf)**
 
-Figure 1. Vertical P seismograms for Illapel Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. 5 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 34 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 350°). N stations = 34. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Illapel Chile. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. 5 accepted stations with negative or undefined broadband CCC omitted from the map. Panels b and c show the same 14 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 34 peak-normalized traces (black). All four panels span −5 to +30 s. North America (azimuth 350°). N stations = 34. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Illapel_Chile_fig2_summary_NA_az350.pdf)**
 
@@ -27,10 +29,6 @@ Illapel Chile. Figure 3. Rupture speed estimate for the event of 2015-09-16T23:1
 **[Source snapshots and array response](Illapel_Chile_fig4_arf_NA_az350.pdf)**
 
 Illapel Chile. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. North America (azimuth 350°). N stations = 34. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Illapel_Chile_fig6_linear_vs_root_NA_az350.pdf)**
-
-Illapel Chile. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. North America (azimuth 350°). N stations = 34. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Illapel_Chile_anim_NA_az350.mp4)**
 
