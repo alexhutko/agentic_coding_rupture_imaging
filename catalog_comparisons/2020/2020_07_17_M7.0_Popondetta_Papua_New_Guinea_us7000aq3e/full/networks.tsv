@@ -1,0 +1,12 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+2B	4	Eruption or Catastrophe: Learning to Implement Preparedness for future Supervolcano Eruptions	10.7914/SN/2B_2019	https://www.fdsn.org/networks/detail/2B_2019/
+2L	4	Wellington Wellbore Velocity change experiment	10.7914/SN/2L_2020	https://www.fdsn.org/networks/detail/2L_2020/
+7S	2	Dense Westland Arrays Researching Fault Segmentation: What controls earthquake segmentation along New Zealand's Alpine Fault?	10.7914/SN/8N_2019	https://www.fdsn.org/networks/detail/7S_2019/
+AK	64	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	8	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	59	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+CN	12	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+EO	1	EON-ROSE	10.7914/SN/EO	https://www.fdsn.org/networks/detail/EO/
+G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+PF	6	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
+ZF	1	Riviere des Pluies	10.15778/RESIF.ZF2015	https://www.fdsn.org/networks/detail/ZF_2015/
