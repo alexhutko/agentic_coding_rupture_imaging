@@ -17,7 +17,8 @@ from resource_monitoring.publish_catalog import git_release
 def update():
     day = (datetime.now(timezone.utc).date() - timedelta(days=1)).isoformat()
     figures = REPO / "guides/figures"
-    files = [figures / f"available_stations.{suffix}" for suffix in ("png", "pdf", "tsv")]
+    files = [figures / "available_stations.png", figures / "available_stations.pdf",
+             figures / "available_stations_search.tsv", figures / "available_stations.tsv"]
     printed = ["guides/README.md", "guides/station-availability.md"]
     receipt = STATE / "daily-station-map-published"
     env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", NUMBA_NUM_THREADS="1")

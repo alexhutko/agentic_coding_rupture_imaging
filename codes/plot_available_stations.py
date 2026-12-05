@@ -10,6 +10,8 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from io import BytesIO
+from itertools import zip_longest
+from threading import Event
 from pathlib import Path
 
 import matplotlib
@@ -21,12 +23,28 @@ import requests
 from bp_data import spaced_stations
 from bp_params import FIXED_ARRAY_CENTERS
 from bp_plots import read_lines
-from download_queue import center_name
+from download_queue import DownloadStopped, center_name
 from federated import Cache, Federation, read_mseed
 
 
 def previous_day():
     return (datetime.now(timezone.utc).date() - timedelta(days=1)).isoformat()
+
+
+def geographically_distributed_requests(channels, coordinates):
+    """Visit different parts of an archive early, with one channel per station first."""
+    cells = defaultdict(list)
+    another_channel = []
+    seen = set()
+    for channel in sorted(channels, key=lambda key: (key[3] != "HHZ", key)):
+        if channel[:2] in seen:
+            another_channel.append(channels[channel])
+            continue
+        seen.add(channel[:2])
+        lat, lon = coordinates[channel]
+        cells[(int((lat+90)//15), int((lon+180)//15))].append(channels[channel])
+    order = (batch for layer in zip_longest(*cells.values()) for batch in layer if batch is not None)
+    return [*order, *another_channel]
 
 
 def station_minutes(cache, day):
@@ -69,22 +87,36 @@ def station_minutes(cache, day):
     # Submit EarthScope first, then interleave other archives so large requests
     # for a single center cannot consume the entire 280 s search budget.
     centers=sorted(hosts,key=lambda h:(center_name(h)!="earthscope",h))
-    batches={h:list(hosts[h].values()) for h in centers}
+    batches={h:geographically_distributed_requests(hosts[h], coords) for h in centers}
     for i in range(0,max((len(v) for v in batches.values()),default=0),180):
         tasks.extend((h,batches[h][i:i+180]) for h in centers if len(batches[h])>i)
     found=set()
     if tasks:
-        found.update(read_batch(tasks[0]))
         with ThreadPoolExecutor(6) as pool:
+            # Admit EarthScope first. Other archives can send data while its first
+            # waveform request is in progress. The global queue bounds every start.
+            first_started = Event()
+            cache.run._first_earthscope = first_started
+            first = pool.submit(read_batch, tasks[0])
+            try:
+                if center_name(tasks[0][0]) == "earthscope":
+                    while not first.done() and not first_started.wait(.1):
+                        try:
+                            cache.run.check("earthscope")
+                        except DownloadStopped:
+                            break
+            finally:
+                cache.run._first_earthscope = None
             for batch in pool.map(read_batch,tasks[1:]):
                 found.update(batch)
+            found.update(first.result())
     sites = {}
     for key in sorted(found,key=lambda k:(k[3]!="HHZ",k)):
         sites.setdefault(key[:2],(*key,*coords[key]))
     return sorted(sites.values()), len({k[:2] for k in coords}), sorted(set(federation.failures))
 
 
-def draw(out, day, sites, offered):
+def draw(out, day, sites, offered, failures=()):
     """Map the stations that returned waveforms during this UTC minute."""
     lat,lon=np.array([s[-2:] for s in sites]).T
     ids=np.array([".".join(s[:2]) for s in sites])
@@ -101,13 +133,24 @@ def draw(out, day, sites, offered):
                     bbox=dict(fc="white", alpha=.90, ec="none", pad=1.3))
     ax.set(xlim=(-180,180),ylim=(-88,87),xlabel="Longitude (°)",ylabel="Latitude (°)")
     fig.suptitle(f"Broadband stations with returned waveforms  ·  {day} 12:00 UTC",fontsize=16)
-    ax.set_title(f"Vertical broadband P channels  ·  N={len(sites):,} stations",fontsize=10)
+    search = "Partial archive response" if failures else "Vertical broadband seismograms"
+    ax.set_title(f"{search}  ·  N={len(sites):,} waveform-confirmed stations",fontsize=10)
+    coverage = "Some data centers did not finish. Blank areas have uncertain coverage." if failures else "Earthquake arrays use 10 km spacing after P selection."
     fig.text(.055,.04,f"Triangles show {keep.sum():,} sites at least 50 km apart on this map. Plus signs mark the North America, Europe, Australia and Alaska array centers.\n"
-             f"The archive search returned waveforms for {len(sites):,} of {offered:,} stations offered for this minute. Earthquake arrays use 10 km spacing after P-wave selection.",fontsize=9)
+             f"The archive search returned waveforms for {len(sites):,} of {offered:,} stations offered for this minute. {coverage}",fontsize=9)
     for ext in ("png","pdf"):
         fig.savefig(out/("available_stations."+ext),dpi=170)
     plt.close(fig)
     return int(keep.sum())
+
+
+def search_summary(out, day, offered, returned, failures):
+    """Distinguish a confirmed station from a data center that could not complete the search."""
+    with (out / "available_stations_search.tsv").open("w") as stream:
+        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+        writer.writerow(("date_UTC", "offered_stations", "waveform_confirmed_stations", "search", "incomplete_archives"))
+        centers = sorted({reason.split(": ", 1)[0] for reason in failures})
+        writer.writerow((day, offered, returned, "partial" if failures else "completed", ", ".join(centers)))
 
 
 def main():
@@ -127,7 +170,8 @@ def main():
         w=csv.writer(f,delimiter="\t",lineterminator="\n")
         w.writerow(("date_UTC","network","station","location","channel","latitude","longitude"))
         w.writerows((day,*s) for s in sites)
-    drawn = draw(out, day, sites, offered)
+    search_summary(out, day, offered, len(sites), failures)
+    drawn = draw(out, day, sites, offered, failures)
     print(day, "offered",offered,"returned",len(sites),"drawn",drawn, "archive replies",failures)
 
 
