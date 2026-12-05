@@ -1,3 +1,3 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000ftvv	2007-12-05T12:11:23.080Z	15.054	-61.316	160.3	5.2		reviewed
-usp000ftjt	2007-11-30T04:00:00.230Z	15.035	-61.27	148.7	5		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000ftvv	2007-12-05T12:11:23.080Z	15.054	-61.316	160.3	5.2		reviewed	after
+usp000ftjt	2007-11-30T04:00:00.230Z	15.035	-61.27	148.7	5		reviewed	after

@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000f2et	32	32	0	0	0	0
-usp000f5j8	32	31	0	0	0	0
-usp000f2v2	32	32	0	0	0	0
-usp000f2bj	32	32	0	0	0	0
-usp000f2g1	32	32	0	0	0	0
-usp000f9eb	32	29	0	0	0	0
 usp000f2ch	32	32	0	0	0	0
 usp000f2f2	32	32	0	0	0	0
+usp000f2bj	32	32	0	0	0	0
+usp000f5j8	32	31	0	0	0	0
+usp000f9eb	32	29	0	0	0	0
+usp000f2v2	32	32	0	0	0	0
+usp000f2g1	32	32	0	0	0	0

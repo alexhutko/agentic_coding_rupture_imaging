@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000fk32	2007-08-18T02:52:35.400Z	-13.805	-76.291	30	6		reviewed
-usp000fjux	2007-08-16T04:16:49.680Z	-13.412	-77.02	24.8	5		reviewed
-usp000fjzc	2007-08-17T00:51:22.980Z	-14.459	-75.978	46.8	5.4		reviewed
-usp000fk3g	2007-08-18T06:21:36.650Z	-14.177	-76.739	35	5		reviewed
-usp000fjuh	2007-08-16T02:54:19.920Z	-13.539	-76.581	41.2	5		reviewed
-usp000fjwj	2007-08-16T09:43:52.310Z	-14.07	-76.059	35	5.3		reviewed
-usp000fmg1	2007-09-05T10:53:09.300Z	-13.88	-76.758	35	5.1		reviewed
-usp000fq5s	2007-10-09T01:52:23.660Z	-13.573	-76.12	49.6	5		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000fk32	2007-08-18T02:52:35.400Z	-13.805	-76.291	30	6		reviewed	after
+usp000fjzc	2007-08-17T00:51:22.980Z	-14.459	-75.978	46.8	5.4		reviewed	after
+usp000fjwj	2007-08-16T09:43:52.310Z	-14.07	-76.059	35	5.3		reviewed	after
+usp000fmg1	2007-09-05T10:53:09.300Z	-13.88	-76.758	35	5.1		reviewed	after
+usp000fjuh	2007-08-16T02:54:19.920Z	-13.539	-76.581	41.2	5		reviewed	after
+usp000fjux	2007-08-16T04:16:49.680Z	-13.412	-77.02	24.8	5		reviewed	after
+usp000fk3g	2007-08-18T06:21:36.650Z	-14.177	-76.739	35	5		reviewed	after
+usp000fq5s	2007-10-09T01:52:23.660Z	-13.573	-76.12	49.6	5		reviewed	after
