@@ -4,7 +4,7 @@ At M7.5 Palu, the original first MCCC window ended 5.64 s after predicted P. An 
 
 ![Original and revised shifts on 26 labeled Palu seismograms](Palu_MCCC_window_comparison.png)
 
-**Figure 1.** Vertical P seismograms at 0.25–1 Hz. The circles follow one positive crest through all three panels. The 11 nearer and 15 more distant stations have median crest delays of 0.95 s before alignment, 4.35 s with the original MCCC shifts and 0.01 s with the revised shifts, distant minus near. Both AU and S1 occur in both groups. Traces retain their polarity and their amplitude scale across panels. [Vector figure](Palu_MCCC_window_comparison.pdf) · [Palu network credits](../README.md#palu-indonesia)
+**Figure 1.** Shading marks the OOD template in the unshifted panel and the first MCCC window in each aligned panel. Vertical P seismograms at 0.25–1 Hz. The circles follow one positive crest through all three panels. The 11 nearer and 15 more distant stations have median crest delays of 0.95 s before alignment, 4.35 s with the original MCCC shifts and 0.01 s with the revised shifts, distant minus near. Both AU and S1 occur in both groups. Traces retain their polarity and their amplitude scale across panels. [Vector figure](Palu_MCCC_window_comparison.pdf) · [Palu network credits](../README.md#palu-indonesia)
 
 ## What was measured
 
@@ -48,6 +48,6 @@ The 44-station selection retains 25 of the original 26. AUPKL passes the timing 
 
 ![Four aligned P seismograms showing differences in pulse shape](Palu_MCCC_eastern_stations.png)
 
-**Figure 3.** The three eastern Australian traces with signed OOD template correlation below 0.85, alongside OOD. The circles mark the local positive maximum nearest the original stations’ median in the 44-station reduction. This second reading uses the aligned section to identify the pulse. [Vector figure](Palu_MCCC_eastern_stations.pdf)
+**Figure 3.** Shading marks the aligned first-P correlation window. The three eastern Australian traces with signed OOD template correlation below 0.85, alongside OOD. The circles mark the local positive maximum nearest the original stations’ median in the 44-station reduction. This second reading uses the aligned section to identify the pulse. [Vector figure](Palu_MCCC_eastern_stations.pdf)
 
 Withholding these three stations while preserving all other corrections and the time reference leaves the onset MUSIC maximum on the same grid point. The archive-matched maximum moves 4.5 km. The **later project 20–30 s maximum moves 192 km**, from 0.553° N to 1.119° S. Its position is too sensitive to aperture for a rupture-speed estimate. [Paired positions for 44 and 41 stations](Palu_MUSIC_station_sensitivity.tsv) · [Bao et al. (2019), Palu rupture study](https://doi.org/10.1038/s41561-018-0297-z) · [Print report](../../../pdfs/validation/music-reference/palu-mccc/README.pdf)

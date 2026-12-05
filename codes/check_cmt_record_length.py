@@ -56,10 +56,12 @@ def figure(root):
     xy = [np.array([[float(r["east_km"]),float(r["north_km"])] for r in data]) for data in sets]
     ext = bounds(np.vstack(xy))
     biggest = max(float(r["scalar_moment_Nm"]) for model in sets for r in model)
-    titles = ("W phase, first hour", "Mantle waves, nine hours", "Tsai et al. (2005)")
+    counts = [settings(folder / "settings.tsv")["stations"] for folder in (early, late)]
+    titles = (f"W phase, first hour (N={counts[0]})", f"Mantle waves, nine hours (N={counts[1]})",
+              "Tsai et al. (2005; N=81)")
     fig, axes = plt.subplots(1,3,figsize=(10.9,5.0))
     fig.subplots_adjust(left=.075,right=.975,top=.82,bottom=.34,wspace=.38)
-    fig.suptitle("2004 M9.1 Sumatra–Andaman  ·  Subevent mechanisms and centroid times", fontsize=14, y=.96)
+    fig.suptitle("2004-12-26 M9.1 Sumatra–Andaman  ·  Subevent mechanisms and centroid times", fontsize=14, y=.96)
     norm=Normalize(0,500);cmap=plt.get_cmap("viridis")
     for i,(ax, model, centers, title) in enumerate(zip(axes, sets, xy, titles, strict=True)):
         region(ax,3.295,95.982,ext)

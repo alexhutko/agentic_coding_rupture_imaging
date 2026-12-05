@@ -115,7 +115,8 @@ def draw(out):
             if j == 0
             else ["May '23", *map(str, range(2, len(withheld) + 1))]
         )
-        ax.set_title(f"{name}  ·  European array", fontsize=11)
+        n_stations = len(rows(out / f"{name}_Europe_stations.tsv"))
+        ax.set_title(f"{row['utc'][:10]} {name}\nEurope (N={n_stations})", fontsize=10)
         bx.set(
             xticks=range(len(withheld)),
             xticklabels=labels,
@@ -161,7 +162,7 @@ def plot_accepted_arrivals(out):
     fig, axes = plt.subplots(1, 2, figsize=(10.1, 4.75))
     fig.subplots_adjust(left=.17, right=.98, top=.76, bottom=.17, wspace=.78)
     for ax, name, title in zip(axes, ("Wenchuan", "Wharton"),
-                               ("M7.9 Wenchuan", "M8.6 Wharton Basin"), strict=True):
+                               ("2008-05-12 M7.9 Wenchuan", "2012-04-11 M8.6 Wharton Basin"), strict=True):
         folder = out / (name + "_nearby_events")
         catalog = {r["id"]: r for r in rows(folder / "candidate_origins.tsv")}
         counts = sorted(rows(folder / "aftershock_selection.tsv"),

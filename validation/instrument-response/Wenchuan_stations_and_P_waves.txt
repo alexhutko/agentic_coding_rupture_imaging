@@ -1,4 +1,4 @@
-M7.9 Wenchuan, China, Europe. Circles on the map are 30°, 60° and 90° from the epicenter
-(star). Symbols identify the two independently selected station sets. Each seismogram is
-normalized by its own peak amplitude in the displayed window. Times are relative to
-predicted P before station corrections.
+Symbols identify the station selections. Color gives the median stack CCC among
+reductions accepting each station. Rings mark 30°, 60° and 90° from the epicenter.
+Shading marks the −5 to +35 s counts/velocity correlation before station corrections.
+Traces are normalized by peak amplitude.

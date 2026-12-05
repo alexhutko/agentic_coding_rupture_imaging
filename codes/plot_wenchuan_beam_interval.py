@@ -8,6 +8,10 @@ import matplotlib
 
 matplotlib.use("Agg")
 import bp_stack as bp
+import bp_plots
+from matplotlib.colors import Normalize
+from matplotlib.ticker import FuncFormatter
+from matplotlib.lines import Line2D
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -54,7 +58,7 @@ def main(dest):
         3, 2, figsize=(9.4, 8.2), layout="constrained", height_ratios=[1.0, 0.94, 1.12]
     )
     fig.suptitle(
-        "M7.9 Wenchuan, China  ·  Sampling the regional P-wave beam",
+        "2008-05-12 M7.9 Wenchuan, China  ·  Sampling the regional P-wave beam",
         fontsize=15,
         weight="medium",
     )
@@ -224,126 +228,100 @@ def main(dest):
 
     fig, axs = plt.subplots(1, 2, figsize=(9.3, 3.75), layout="constrained")
     fig.suptitle(
-        "M7.9 Wenchuan, China  ·  Stations used in the sampling test", fontsize=14
+        "2008-05-12 M7.9 Wenchuan, China  ·  Stations used in the sampling test", fontsize=14
     )
-    coast = np.loadtxt(Path(__file__).resolve().parents[1] / "map_data/coast_110m.txt")
-    for ax, (reg, (cy, cx), dense) in zip(
-        axs, (("EU", (55, 15), 400), ("AK", (66, -137), 100))
-    ):
+    coast_lon, coast_lat = bp_plots.read_lines("coast_110m.txt")
+    event = {"lat": 31.002, "lon": 103.322}
+    for ax, (reg, center, dense) in zip(axs, (("EU", 15, 400), ("AK", -137, 100)), strict=True):
         rows = read(dest / f"Wenchuan_{reg}_stations.tsv")
-        lat, lon = [
-            np.array([float(r[k]) for r in rows])
-            for k in ("latitude_deg", "longitude_deg")
-        ]
-        x, y = bp.local_km(cy, cx, lat, lon)
-        c_x, c_y = bp.local_km(cy, cx, coast[:, 1], coast[:, 0])
-        far = np.hypot(c_x, c_y) > 7000
-        ax.plot(
-            np.where(far, np.nan, c_x), np.where(far, np.nan, c_y), c=".45", lw=0.48
-        )
-        for target, face, size in ((dense, "#a5b2bc", 14), (25, "#b94132", 25)):
-            keep = [r[f"used_at_target_{target}"] == "1" for r in rows]
-            ax.scatter(
-                x[keep],
-                y[keep],
-                s=size,
-                facecolors=face,
-                marker="^",
-                edgecolors="white",
-                linewidths=0.25,
-                label=f"N stations = {sum(keep)}",
-            )
-        half = 1.07 * max(np.ptp(x) / 2, np.ptp(y) / 2)
-        ax.set(
-            xlim=(0.5 * (max(x) + min(x)) - half, 0.5 * (max(x) + min(x)) + half),
-            ylim=(min(y) - 0.13 * half, max(y) + 0.15 * half),
-            aspect="equal",
-            title=names[reg],
-        )
-        ax.set_xticks([])
-        ax.set_yticks([])
-        x0, x1 = ax.get_xlim()
-        y0, y1 = ax.get_ylim()
-        left = x0 + 0.06 * (x1 - x0)
-        bottom = y0 + 0.07 * (y1 - y0)
-        ax.plot([left, left + 1000], [bottom, bottom], color=".15", lw=1.7)
-        ax.annotate(
-            "1,000 km",
-            (left + 500, bottom),
-            xytext=(0, 3),
-            textcoords="offset points",
-            ha="center",
-            fontsize=7,
-        )
-        ax.legend(
-            loc="upper center",
-            bbox_to_anchor=(0.5, 0.0),
-            ncol=2,
-            frameon=False,
-            fontsize=8,
-            borderpad=0.3,
-        )
+        main, sparse = [np.array([r[f"used_at_target_{n}"] == "1" for r in rows]) for n in (dense, 25)]
+        used = main | sparse
+        lat, lon, cc = [np.array([float(r[k]) for r in rows]) for k in ("latitude_deg", "longitude_deg", "stack_CC")]
+        lon = center + (lon - center + 180) % 360 - 180
+        midlat = np.mean(lat[used])
+        dx = max(3, .08 * np.ptp(lon[used]))
+        dy = max(2, .12 * np.ptp(lat[used]))
+        xl = (min(lon[used])-dx, max(lon[used])+dx)
+        yl = (min(lat[used])-dy, max(lat[used])+dy)
+        bp_plots.distance_rings(ax, event, center, xl, yl)
+        shore = center + (coast_lon - center + 180) % 360 - 180
+        shore[1:][abs(np.diff(shore)) > 180] = np.nan
+        ax.plot(shore, coast_lat, c=".4", lw=.45, zorder=1)
+        norm = Normalize(vmin=cc[used].min(), vmax=1)
+        for mask, marker, size, edge in ((main, "^", 15, ".65"), (sparse, "o", 21, ".1")):
+            points = ax.scatter(lon[mask], lat[mask], s=size, marker=marker, c=cc[mask], cmap="viridis",
+                                norm=norm, edgecolors=edge, linewidths=.4, zorder=3)
+        ax.set(xlim=xl, ylim=yl, aspect=1 / np.cos(np.radians(midlat)),
+               title=names[reg], xlabel="Longitude (°)", ylabel="Latitude (°N)")
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda x, pos: f"{(x + 180) % 360 - 180:g}"))
+        ax.tick_params(labelsize=7)
+        handles = [Line2D([], [], marker=m, markersize=5, mfc=".68", mec=".2", ls="",
+                          label=f"N={mask.sum()}") for m, mask in (("^", main), ("o", sparse))]
+        ax.legend(handles=handles, loc="lower left", fontsize=7, ncols=2, framealpha=.92)
+        bar = fig.colorbar(points, ax=ax, orientation="horizontal", fraction=.065, pad=.04, shrink=.65)
+        bar.set_label("Correlation with the P stack (CCC)", fontsize=8)
+        bar.ax.tick_params(labelsize=7)
     cap = (
         "M7.9 Wenchuan, China, 12 May 2008. Locations of vertical broadband stations in the "
         "European and Alaskan azimuthal windows, including stations in Greenland and Canada. "
-        "Gray triangles show the densest selection tested in each region and red triangles the "
+        "Triangles show the densest selection tested in each region and circles the "
         "25-station selection. Each selection starts from all stations passing waveform quality "
-        "checks. Maps use regional azimuthal equidistant projections. Coastlines from Natural Earth."
+        "checks. Colors give the accepted imaging-band correlation with the stack. Dashed curves mark epicentral distance. Coastlines from Natural Earth."
     )
     figure_files(fig, dest, "Wenchuan_beam_interval_stations", cap)
 
-    for key, title in (("root", "Signed second-root"), ("lin", "Linear")):
-        lines = [
-            f"# Wenchuan · {title.lower()} beam peak shifts",
-            "",
-            (
-                "Each row is a local maximum of the 0.08 s control. Trial columns give the change in time (s) "
-                "and great-circle displacement (km) at the matched pulse on the full 2 km grid. "
-                "Percentages use the strongest control pulse in that station set. A dagger marks a trial "
-                "peak below the 5% threshold. A dash marks a missing local maximum. Locations and results "
-                "for every interval and clock phase are in the [full peak table](Wenchuan_peaks.tsv)."
-            ),
-            "",
-        ]
-        for region, counts in (("EU", (399, 100, 50, 25)), ("AK", (100, 50, 25))):
-            for n in counts:
-                rr = [
-                    r
-                    for r in pulses
-                    if r["region"] == region
-                    and int(r["stations"]) == n
-                    and r["stack"] == key
-                    and r["phase_s"] == "0"
+    key, title = "root", "Signed second-root"
+    lines = [
+        f"# Wenchuan · {title.lower()} beam peak shifts",
+        "",
+        (
+            "Each row is a local maximum of the 0.08 s control. Trial columns give the change in time (s) "
+            "and great-circle displacement (km) at the matched pulse on the full 2 km grid. "
+            "Percentages use the strongest control pulse in that station set. A dagger marks a trial "
+            "peak below the 5% threshold. A dash marks a missing local maximum. Locations and results "
+            "for every interval and clock phase are in the [full peak table](Wenchuan_peaks.tsv)."
+        ),
+        "",
+    ]
+    for region, counts in (("EU", (399, 100, 50, 25)), ("AK", (100, 50, 25))):
+        for n in counts:
+            rr = [
+                r
+                for r in pulses
+                if r["region"] == region
+                and int(r["stations"]) == n
+                and r["stack"] == key
+                and r["phase_s"] == "0"
+            ]
+            lines += [
+                f"## {names[region]} · N stations = {n}",
+                "",
+                "| Control time (s) | Power (%) | Isolated lobe | 0.10 s | 0.20 s | 0.26 s | 0.40 s | 1.00 s |",
+                "|---:|---:|:---:|---:|---:|---:|---:|---:|",
+            ]
+            for t in sorted({int(r["control_time_s"]) for r in rr}):
+                same = {
+                    float(r["interval_s"]): r
+                    for r in rr
+                    if int(r["control_time_s"]) == t
+                }
+                base = same[0.08]
+                cells = [
+                    str(t),
+                    f"{float(base['control_power_pct']):.1f}",
+                    "yes" if base["control_isolated"] == "1" else "no",
                 ]
-                lines += [
-                    f"## {names[region]} · N stations = {n}",
-                    "",
-                    "| Control time (s) | Power (%) | Isolated lobe | 0.10 s | 0.20 s | 0.26 s | 0.40 s | 1.00 s |",
-                    "|---:|---:|:---:|---:|---:|---:|---:|---:|",
-                ]
-                for t in sorted({int(r["control_time_s"]) for r in rr}):
-                    same = {
-                        float(r["interval_s"]): r
-                        for r in rr
-                        if int(r["control_time_s"]) == t
-                    }
-                    base = same[0.08]
-                    cells = [
-                        str(t),
-                        f"{float(base['control_power_pct']):.1f}",
-                        "yes" if base["control_isolated"] == "1" else "no",
-                    ]
-                    for step in (0.10, 0.20, 0.26, 0.40, 1.0):
-                        r = same[step]
-                        cells.append(
-                            "—"
-                            if r["shift_km"] == "NA"
-                            else f"{int(r['dt_s']):+d} / {float(r['shift_km']):.1f}"
-                            + ("†" if r["match"] != "matched" else "")
-                        )
-                    lines.append("| " + " | ".join(cells) + " |")
-                lines.append("")
-        (dest / f"Wenchuan_{key}_peak_shifts.md").write_text("\n".join(lines).rstrip() + "\n")
+                for step in (0.10, 0.20, 0.26, 0.40, 1.0):
+                    r = same[step]
+                    cells.append(
+                        "—"
+                        if r["shift_km"] == "NA"
+                        else f"{int(r['dt_s']):+d} / {float(r['shift_km']):.1f}"
+                        + ("†" if r["match"] != "matched" else "")
+                    )
+                lines.append("| " + " | ".join(cells) + " |")
+            lines.append("")
+    (dest / f"Wenchuan_{key}_peak_shifts.md").write_text("\n".join(lines).rstrip() + "\n")
 
 
 if __name__ == "__main__":

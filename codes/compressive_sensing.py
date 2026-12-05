@@ -211,7 +211,7 @@ def study(project, cache, out, spacing=4.0):
                 )
             )
     fig.suptitle(
-        f"M9.1 Tohoku, Japan  ·  North America  ·  N stations = {len(ids)}\nCompressive sensing of 0.5 Hz P waves",
+        f"2011-03-11 M9.1 Tohoku, Japan  ·  North America (N={len(ids)})\nCompressive sensing of 0.5 Hz P waves",
         fontsize=13,
         y=0.975,
     )

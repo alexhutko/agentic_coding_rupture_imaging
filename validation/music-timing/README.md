@@ -1,6 +1,6 @@
 # Why MUSIC peaks early at Tohoku
 
-On the North American array at 0.3–1 Hz, the strongest MUSIC signal is at **5 s**, CS at **71 s** and second-root BP at **98 s**. At 0.1–0.2 Hz the corresponding times are 24, 89 and 115 s. These are different measures of the same MCCC-shifted P waves. The MUSIC peak measures how closely the station phases fit radiation from a single point. First-P alignment favors the first coherent arrival. Later, stronger radiation can include several overlapping sources. The observations alone cannot distinguish their effects on the MUSIC peak. [Tohoku stations and images](../compressive-sensing/events/Tohoku/README.md) · [Meng et al.](https://doi.org/10.1029/2011JB008702)
+At the 2011-03-11 M9.1 Tohoku earthquake, the same North American stations give different times of strongest radiation. At 0.3–1 Hz (N=148), MUSIC peaks at **6 s**, CS at **79 s** and second-root BP at **91 s**. At 0.1–0.2 Hz (N=144) the times are 8, 116 and 113 s, respectively. First-P alignment favors the first coherent arrival. Later radiation can be stronger at each station while sources at different locations overlap. [Tohoku stations and images](../compressive-sensing/events/Tohoku/README.md) · [Meng et al.](https://doi.org/10.1029/2011JB008702)
 
 ![Measured Tohoku histories and timing checks](Tohoku_MUSIC_timing.png)
 
@@ -8,14 +8,16 @@ On the North American array at 0.3–1 Hz, the strongest MUSIC signal is at **5 
 
 ## Was the early signal stronger relative to the noise?
 
-At 0.3–1 Hz the **median station SNR was 8.8 at the early MUSIC peak and 236 at the later BP peak**. The later signal was much stronger at individual stations. The fraction of spectral energy consistent with the P phases from the imaged point nevertheless fell from 0.89 to 0.43. In the low band coherence was high at both times. These measurements support an early advantage in interstation coherence at Tohoku.
+At 0.3–1 Hz, median station SNR was **10 at the 6 s MUSIC peak and 197 at the 91 s BP peak**. The fraction of spectral energy fitting the phases of a single source fell from 0.88 to 0.45. The early pulse was more coherent across the array. The prescribed-pulse test found no fixed shift capable of explaining the 85 s separation.
 
-| Band | Source time | Median station RMS SNR | Median fraction of spectral energy matching a point source |
-|---|---:|---:|---:|
-| 0.3–1 Hz · MUSIC peak | 5 s | 8.8 | 0.89 |
-| 0.3–1 Hz · BP peak | 98 s | 236 | 0.43 |
-| 0.1–0.2 Hz · MUSIC peak | 24 s | 69 | 0.96 |
-| 0.1–0.2 Hz · BP peak | 115 s | 160 | 0.91 |
+| Band and station count | Peak of | Time after origin | Median station RMS SNR | Fraction of energy matching a point source |
+|---|---|---:|---:|---:|
+| 0.3–1 Hz (N=148) | Second-root BP | 91 s | 197.1 | 0.45 |
+| 0.3–1 Hz (N=148) | MUSIC | 6 s | 10.0 | 0.88 |
+| 0.3–1 Hz (N=148) | CS | 79 s | 164.7 | 0.19 |
+| 0.1–0.2 Hz (N=144) | Second-root BP | 113 s | 160.0 | 0.81 |
+| 0.1–0.2 Hz (N=144) | MUSIC | 8 s | 19.5 | 0.88 |
+| 0.1–0.2 Hz (N=144) | CS | 116 s | 163.0 | 0.75 |
 
 SNR is the RMS waveform amplitude in the analysis window divided by the RMS from −33 to −12 s on the same station. Each row uses its peak location and the nearest aligned-P window. The energy fraction is the squared projection onto that location’s normalized steering vector, summarized across frequencies. [All measurements and coordinates](Tohoku_observed_SNR.tsv)
 

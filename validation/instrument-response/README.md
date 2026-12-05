@@ -21,7 +21,7 @@ The two times were chosen from the calibrated data before comparing counts. We u
 
 ## Wenchuan, China · Europe · 0.25–1 Hz
 
-All 70 corrected traces passed the repeated quality checks. Four counts records were rejected for reversed first-P correlation, leaving 66. Their StationXML identifies L4-3D sensors. The forward counts-per-velocity response of these instruments changes in amplitude by a factor of about 11.4 across the imaging band and has a phase of about 137° at 0.5 Hz. The median first-P correlation between the two versions of the same trace was 0.999 across the fixed array. For these four stations it ranged from −0.574 to −0.422. Peak normalization removes a constant gain and retains this frequency-dependent effect. With all 70 traces forced into the stack, the reduction in peak power was about 29% at both seconds. After repeating selection, the two pulse powers agreed within 1%, and each map had one isolated half-power lobe. The simulated point source had a half-power footprint of about 65 × 48 km on the fixed array. [Station decisions and P corrections](Wenchuan_stations.tsv) · [Instrument responses](Wenchuan_instrument_phases.tsv) · [Linear and second-root measurements](Wenchuan_snapshots.tsv)
+All 70 corrected traces passed the repeated quality checks. Four counts records were rejected for reversed first-P correlation, leaving 66. Their StationXML identifies L4-3D sensors. The forward counts-per-velocity response of these instruments changes in amplitude by a factor of about 11.4 across the imaging band and has a phase of about 137° at 0.5 Hz. The median first-P correlation between the two versions of the same trace was 0.999 across the fixed array. For these four stations it ranged from −0.574 to −0.422. Peak normalization removes a constant gain and retains this frequency-dependent effect. With all 70 traces forced into the stack, the reduction in peak power was about 29% at both seconds. After repeating selection, the two pulse powers agreed within 1%, and each map had one isolated half-power lobe. The simulated point source had a half-power footprint of about 65 × 48 km on the fixed array. [Station decisions and P corrections](Wenchuan_stations.tsv) · [Instrument responses](Wenchuan_instrument_phases.tsv) · [Second-root measurements](Wenchuan_snapshots.tsv)
 
 ![Wenchuan source maps](Wenchuan_instrument_response.png)
 
@@ -29,13 +29,13 @@ All 70 corrected traces passed the repeated quality checks. Four counts records 
 
 ![Wenchuan station distribution and seismograms](Wenchuan_stations_and_P_waves.png)
 
-**Figure 2.** M7.9 Wenchuan, China. Symbols locate the stations accepted with each calibration. Each example seismogram is divided by its own peak absolute amplitude from 5 s before to 30 s after predicted P. The lower pair shows an L4-3D station. [Figure PDF](Wenchuan_stations_and_P_waves.pdf)
+**Figure 2.** M7.9 Wenchuan, China. Symbols locate the stations accepted with each calibration. Map color gives the median stack CCC from the reductions that accepted each station. Each seismogram is normalized by its peak in the displayed window. Shading marks the −5 to +35 s correlation between counts and velocity. The lower pair shows an L4-3D station. [Figure PDF](Wenchuan_stations_and_P_waves.pdf)
 
 ## Maule, Chile · GSN · 0.05–0.25 Hz
 
 Of the 38 original GSN candidates, the corrected run reproduced the catalog’s 13 stations, their polarities and their P corrections. The counts run retained 11. Ten stations were common to both. II.HOPE entered the array and IU.AFI, IU.HKT and IU.SSPA left it under the broadband first-arrival consistency check. No common station changed polarity. The median change in static correction was 0.071 s among those ten. In the original 13-station set, the median counts–velocity trace correlation was 0.998, and the lowest was 0.973.
 
-The calibrated 72 s map had three half-power lobes, and the 129 s map had fourteen. On the fixed 13-station array the calibrated point-source footprint was approximately 83 × 60 km. After repeating selection, the counts maximum at 69 s was 28 km from the corrected maximum at 72 s. At 72 s itself the two maxima were 224 km apart. Repeating both calculations on just the ten common stations, with each branch retaining its own shifts, signs and normalization window, reduced the same-second shifts to 2.47 km at 72 s and 1.58 km at 129 s. The distant jumps are sensitive to station membership. These GSN maps do not establish a rupture jump between the competing source locations. [Station decisions and P corrections](Maule_stations.tsv) · [Instrument responses](Maule_instrument_phases.tsv) · [Linear, second-root and common-station results](Maule_snapshots.tsv)
+The calibrated 72 s map had three half-power lobes, and the 129 s map had fourteen. On the fixed 13-station array the calibrated point-source footprint was approximately 83 × 60 km. After repeating selection, the counts maximum at 69 s was 28 km from the corrected maximum at 72 s. At 72 s itself the two maxima were 224 km apart. Repeating both calculations on just the ten common stations, with each branch retaining its own shifts, signs and normalization window, reduced the same-second shifts to 2.47 km at 72 s and 1.58 km at 129 s. The distant jumps are sensitive to station membership. These GSN maps do not establish a rupture jump between the competing source locations. [Station decisions and P corrections](Maule_stations.tsv) · [Instrument responses](Maule_instrument_phases.tsv) · [Second-root results on fixed and reselected stations](Maule_snapshots.tsv)
 
 ![Maule GSN source maps](Maule_instrument_response.png)
 
@@ -43,7 +43,7 @@ The calibrated 72 s map had three half-power lobes, and the 129 s map had fourte
 
 ![Maule GSN stations and seismograms](Maule_stations_and_P_waves.png)
 
-**Figure 4.** M8.8 Maule, Chile. The station map distinguishes common stations from those retained only with velocity or only with counts. The lower seismograms show IU.SSPA, which passed the first-P checks with corrected velocity. Both traces are peak-normalized in the displayed window. [Figure PDF](Maule_stations_and_P_waves.pdf)
+**Figure 4.** M8.8 Maule, Chile. The station map distinguishes common stations from those retained only with velocity or only with counts. The lower seismograms show IU.SSPA, which passed the first-P checks with corrected velocity. Colors and shading follow Figure 2. Both traces are peak-normalized in the displayed window. [Figure PDF](Maule_stations_and_P_waves.pdf)
 
 ## Preprocessing time and controls
 

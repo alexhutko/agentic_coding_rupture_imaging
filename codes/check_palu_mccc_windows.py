@@ -111,12 +111,12 @@ def sections(out, records, t, marks, old, new):
     fig, axes = plt.subplots(1, 3, sharex=True, sharey=True, figsize=(9.25, 7.2))
     fig.subplots_adjust(left=0.153, right=0.98, top=0.873, bottom=0.21, wspace=0.085)
     fig.suptitle(
-        "M7.5 Palu, Indonesia   ·   Australian P seismograms\n"
+        "2018-09-28 M7.5 Palu, Indonesia   ·   Australian P seismograms\n"
         "0.25–1 Hz   ·   The same 26 stations in each panel",
         y=0.972,
         fontsize=12,
     )
-    view = t[(t >= -4) & (t <= 16)]
+    view = t[(t >= -5) & (t <= 30)]
     labels = []
     for pos, i in enumerate(order):
         r = records[i]
@@ -137,15 +137,17 @@ def sections(out, records, t, marks, old, new):
                 mec="#a83b20",
                 mew=0.95,
             )
-    for ax, title, sh in zip(
+    for ax, title, sh, bounds in zip(
         axes,
         ("Predicted P", "Original MCCC", "30 s first MCCC window"),
         (0.0, old, new),
+        ((-1, 7), (-5, 5.64), (-5, 25)),
     ):
+        ax.axvspan(*bounds, color=".94", zorder=0)
         ax.set_title(title, fontsize=9.5)
         ax.axhline(near.sum() - 0.5, color=".54", ls="--", lw=0.65)
         ax.axvline(0, color=".70", lw=0.65, zorder=0)
-        ax.set(xlim=(-4, 16), ylim=(-1, len(order)), xticks=[0, 5, 10, 15])
+        ax.set(xlim=(-5, 30), ylim=(-1, len(order)), xticks=[0, 10, 20, 30])
         ax.set_xlabel("Time from reference P (s)")
         ax.text(
             0.5,
@@ -160,7 +162,7 @@ def sections(out, records, t, marks, old, new):
     caption = (
         "M7.5 Palu, Indonesia. Unshifted and MCCC-shifted vertical P seismograms. "
         "Open circles mark the same early positive crest on each record. Each trace keeps its amplitude scale across panels. "
-        "The dashed line separates 11 stations at 31.3–39.6° from 15 at 41.8–48.7°. "
+        "Shading marks the OOD template at predicted P and the first correlation window in each shifted panel. The dashed line separates 11 stations at 31.3–39.6° from 15 at 41.8–48.7°. "
         "Group delay is the distant minus near median crest time. The original first window ran from −5 to +5.64 s, "
         "and the revised first window runs from −5 to +25 s. Each station retains its recorded polarity."
     )
@@ -274,7 +276,7 @@ def plot_matched_windows(out, history):
     fig, axes = plt.subplots(1, 2, sharex=True, sharey=True, figsize=(7.3, 4.85))
     fig.subplots_adjust(left=0.1, right=0.97, top=0.78, bottom=0.35, wspace=0.15)
     fig.suptitle(
-        "M7.5 Palu, Indonesia   ·   Matched ten-second P windows\n"
+        "2018-09-28 M7.5 Palu, Indonesia   ·   Matched ten-second P windows\n"
         "Separation from the MUSICBP conventional maximum",
         y=0.97,
         fontsize=12,
@@ -351,12 +353,13 @@ def eastern_station_check(
     fig, ax = plt.subplots(figsize=(6.8, 4.25))
     fig.subplots_adjust(left=0.18, right=0.95, top=0.81, bottom=0.37)
     fig.suptitle(
-        "M7.5 Palu, Indonesia   ·   Eastern Australian P seismograms\n"
+        "2018-09-28 M7.5 Palu, Indonesia   ·   Eastern Australian P seismograms\n"
         "30 s first MCCC window   ·   0.25–1 Hz",
         y=0.97,
         fontsize=12,
     )
     view = (t >= -2) & (t <= 13)
+    ax.axvspan(*records[ood]["cc_window"], color=".94", zorder=0)
     ax.axvline(reference_time, c=".65", lw=0.85, zorder=0)
     labels = []
     for row, i in enumerate(shown):
@@ -382,7 +385,7 @@ def eastern_station_check(
     ax.tick_params(axis="y", length=0)
     caption = (
         "M7.5 Palu, Indonesia. OOD and the three stations with a signed OOD template "
-        "correlation below 0.85. Each trace is normalized by peak amplitude. The line marks "
+        "correlation below 0.85. Shading marks the aligned first-P stack correlation. Each trace is normalized by peak amplitude. The line marks "
         "the median crest time on the original stations in this reduction. Circles mark the "
         "local positive crest within 0.65 s of that time. Relative heights of adjacent P pulses "
         "vary among the stations."

@@ -35,9 +35,9 @@ def draw(folder):
     )
     for col, (tag, label) in enumerate(
         (
-            ("Wharton", "2012 Wharton Basin · M8.6"),
-            ("Kaikoura", "2016 Kaikōura · M7.8"),
-            ("Sumatra", "2004 Sumatra–Andaman · M9.1"),
+            ("Wharton", "2012-04-11 Wharton Basin · M8.6"),
+            ("Kaikoura", "2016-11-13 Kaikōura · M7.8"),
+            ("Sumatra", "2004-12-26 Sumatra–Andaman · M9.1"),
         )
     ):
         result = folder / "events" / tag
@@ -79,7 +79,11 @@ def draw(folder):
             float(meta["origin_longitude"]),
             bounds(xy),
         )
-        ax.set_title(label, fontsize=10, fontweight="bold")
+        record_counts = {"Kaikoura": "60", "Sumatra": "81"}
+        station_label = f"Our global stations (N={meta['stations']})"
+        if tag in record_counts:
+            station_label += f"  ·  published N={record_counts[tag]}"
+        ax.set_title(label + "\n" + station_label, fontsize=9, fontweight="bold")
         if col:
             ax.set_ylabel("")
         ax.scatter(
@@ -159,7 +163,7 @@ def station_maps(folder):
     """Show the actual shift from repeating the same search with separate stations."""
     fig, axs = plt.subplots(2, 4, figsize=(13, 7.3))
     fig.subplots_adjust(
-        left=0.07, right=0.985, top=0.86, bottom=0.18, hspace=0.43, wspace=0.3
+        left=0.07, right=0.966, top=0.85, bottom=0.18, hspace=0.55, wspace=0.33
     )
     fig.suptitle(
         "Centroid locations from independent station sets",
@@ -216,9 +220,12 @@ def station_maps(folder):
             "Wharton": "Wharton Basin",
             "Sumatra": "Sumatra–Andaman",
         }.get(tag, tag)
+        limit = 20 if cfg["window"] == "orbits" else 30
+        initial = min(int(cfg["fit_stations"]), limit)
+        disjoint = min(int(cfg["selection_stations"]) + int(cfg["test_stations"]), limit)
         ax.set_title(
-            f"{cfg['origin_utc'][:4]} {display} · M{cfg['magnitude']}",
-            fontsize=10,
+            f"{cfg['origin_utc'][:10]} M{cfg['magnitude']}\n{display}\nLocation search N={initial} / {disjoint}",
+            fontsize=9,
             fontweight="bold",
         )
         ax.tick_params(labelsize=7)

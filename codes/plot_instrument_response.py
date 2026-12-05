@@ -36,42 +36,40 @@ def plot_stations(event, work, results):
         )
         ax = fig.add_subplot(gs[:, 0])
         bp_plots.station_projection(ax, ev)
-        for mask, marker, color, label in (
-            (v & c, "^", "#ad3039", "Both"),
-            (v & ~c, "o", "#00796e", "Velocity only"),
-            (c & ~v, "s", "#192c4f", "Counts only"),
-        ):
-            if mask.any():
-                ax.scatter(
-                    x[mask],
-                    y[mask],
-                    s=21,
-                    marker=marker,
-                    c=color,
-                    edgecolors="white",
-                    linewidths=0.35,
-                    label=f"{label} ({mask.sum()})",
-                    zorder=4,
-                )
-        ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.018), ncol=2, fontsize=7)
-        ax.set_title("Stations passing the first-P checks", fontsize=9)
-        # Show a station near the median of the common aperture and one station
-        # lost in counts. Both examples have a valid response at origin time.
         rows = list(
             csv.DictReader(
                 (results / f"{event}_stations.tsv").read_text().splitlines(),
                 delimiter="\t",
             )
         )
+        assert list(names) == [row["station"] for row in rows]
+        cc = np.full(len(names), np.nan)
+        for i in np.flatnonzero(v | c):
+            cc[i] = np.median([float(rows[i][branch + "_stack_CC"]) for branch in ("velocity", "counts")
+                               if rows[i][branch + "_used"] == "1"])
+        for mask, marker, label in ((v & c, "^", "Both"), (v & ~c, "o", "Velocity only"),
+                                     (c & ~v, "s", "Counts only")):
+            if mask.any():
+                points = ax.scatter(x[mask], y[mask], s=23, marker=marker, c=cc[mask], cmap="viridis",
+                                    vmin=np.nanmin(cc), vmax=1, edgecolors=".25", linewidths=.4,
+                                    label=f"{label} (N={mask.sum()})", zorder=4)
+        ax.legend(loc="upper center", bbox_to_anchor=(.5, -.015), ncol=2, fontsize=6.5)
+        ax.set_title(f"{region} (N={sum(v | c)})", fontsize=9)
+        bar = fig.colorbar(points, cax=fig.add_axes([.10, .165, .225, .012]), orientation="horizontal")
+        bar.ax.tick_params(labelsize=6, pad=1, length=2)
+        bar.ax.set_title("Correlation with the P stack (CCC)", fontsize=7, pad=2)
+        # Show a station near the median of the common aperture and one station
+        # lost in counts. Both examples have a valid response at origin time.
         correlations = np.array([float(r["counts_velocity_CC"]) for r in rows])
         typical = np.flatnonzero(v & c)[
             np.argmin(abs(correlations[v & c] - np.median(correlations[v & c])))
         ]
         example = "6E.TIL2..HHZ" if event == "Wenchuan" else "IU.SSPA.00.BHZ"
         time = float(z["t0"]) + float(z["dt"]) * np.arange(z["velocity_band"].shape[1])
-        cut = (time >= -5) & (time <= 30)
+        cut = (time >= -10) & (time <= 40)
         for j, idx in enumerate((typical, int(np.flatnonzero(names == example)[0]))):
             ax = fig.add_subplot(gs[j, 1])
+            ax.axvspan(-5, 35, color=".94", zorder=0)
             for branch, color, ls in (
                 ("velocity", "#00796e", "-"),
                 ("counts", "#192c4f", "--"),
@@ -86,28 +84,27 @@ def plot_stations(event, work, results):
                     label=branch.capitalize(),
                 )
             ax.set(
-                xlim=(-5, 30),
+                xlim=(-10, 40),
                 ylim=(-1.12, 1.12),
                 yticks=[-1, 0, 1],
-                title=f"{names[idx]}   ·   {'both' if j == 0 else 'velocity only'}",
+                title=f"{names[idx]} · {'both' if j == 0 else 'velocity only'} · counts/velocity CC {correlations[idx]:.2f}",
             )
             if j == 1:
                 ax.set_xlabel("Time from predicted P (s)")
             if j == 1:
                 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.52), ncol=2, fontsize=7)
     fig.suptitle(
-        f"M{ev['mag']:.1f} {ev['place']}  ·  {region}\n"
+        f"{str(ev['time'])[:10]} M{ev['mag']:.1f} {ev['place']}  ·  {region}\n"
         f"Station selection and {array['fmin']:g}–{array['fmax']:g} Hz P waves",
         y=0.985,
         fontsize=13,
     )
     caption = (
-        f"M{ev['mag']:.1f} {ev['place']}, {region}. Circles on the map are 30°, 60° and 90° from "
-        "the epicenter (star). Symbols identify the two independently selected station sets. "
-        "Each seismogram is normalized by its own peak amplitude in the displayed window. "
-        "Times are relative to predicted P before station corrections."
+        "Symbols identify the station selections. Color gives the median stack CCC among reductions accepting each station. "
+        "Rings mark 30°, 60° and 90° from the epicenter. Shading marks the −5 to +35 s counts/velocity correlation before "
+        "station corrections. Traces are normalized by peak amplitude."
     )
-    fig.text(0.055, 0.10, fill(caption, 113), va="top", fontsize=7.6)
+    fig.text(.055, .103, fill(caption, 114), va="top", fontsize=7.6)
     base = results / (event + "_stations_and_P_waves")
     fig.savefig(base.with_suffix(".png"), dpi=300)
     fig.savefig(base.with_suffix(".pdf"))
@@ -132,7 +129,7 @@ def plot(event, work, results):
         left=0.09, right=0.975, bottom=0.195, top=0.865, wspace=0.15, hspace=0.21
     )
     fig.suptitle(
-        f"M{ev['mag']:.1f} {ev['place']}  ·  {region}\n"
+        f"{str(ev['time'])[:10]} M{ev['mag']:.1f} {ev['place']}  ·  {region}\n"
         f"Instrument response at {array['fmin']:g}–{array['fmax']:g} Hz",
         y=0.985,
         fontsize=14,

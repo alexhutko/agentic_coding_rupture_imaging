@@ -32,12 +32,13 @@ def plot(name, source, scratch, output):
     ev = {"lat": par["lat0"], "lon": par["lon0"]}
     az = dist_az(ev["lat"], ev["lon"], par["r"][:, 1], par["r"][:, 0])[1]
     az = np.degrees(np.angle(np.exp(1j * np.radians(az)).mean())) % 360
+    date = "2018-09-28" if name == "Palu" else "2011-03-11"
     mag, country, array = ("7.5", "Indonesia", "AU") if name == "Palu" else ("9.1", "Japan", "NA")
     fig, axs = plt.subplots(1, 3, figsize=(8.0, 5.3))
     fig.subplots_adjust(left=0.076, right=0.98, top=0.79, bottom=0.36, wspace=0.16)
     alignment = "archive-aligned P" if name == "Palu" else "MCCC-shifted P"
     fig.suptitle(
-        f"M{mag} {name}, {country}   ·   MUSIC solver comparison\n"
+        f"{date} M{mag} {name}, {country}   ·   MUSIC solver comparison\n"
         f"{start}–{start + 10} s from {alignment}   ·   N stations = {len(set(par['nm']))}",
         y=0.965,
         fontsize=13,

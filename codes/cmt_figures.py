@@ -522,7 +522,7 @@ def animation(out, models, params, event, from_tables=False):
     power = 10.0 ** int(np.floor(np.log10(rates.sum(axis=0).max())))
     fig, (ax, curve) = plt.subplots(1, 2, figsize=(8, 4.4))
     fig.subplots_adjust(left=0.1, right=0.97, bottom=0.23, top=0.76, wspace=0.34)
-    fig.suptitle(event_title(event), y=0.97, fontsize=14, fontweight="bold")
+    fig.suptitle(event_title(event) + f"  ·  Global (N={params['stations']})", y=0.97, fontsize=13, fontweight="bold")
     ext = bounds(src[:, :2])
     region(ax, float(event["lat"]), float(event["lon"]), ext)
     ax.set_title("Centroid locations", fontsize=10)

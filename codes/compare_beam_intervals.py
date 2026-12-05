@@ -21,6 +21,8 @@ from scipy.signal import find_peaks
 
 
 def save(path, rows):
+    # Public BP sensitivity tables use the same second-root stack as the catalog.
+    rows = [row for row in rows if row.get("stack", "root") == "root"]
     with path.open("w") as f:
         w = csv.DictWriter(f, list(rows[0]), delimiter="\t", lineterminator="\n")
         w.writeheader()

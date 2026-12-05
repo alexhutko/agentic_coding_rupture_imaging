@@ -11,7 +11,7 @@ The European arrays span 296°–345° azimuth from Wenchuan and 296°–343° f
 | Wenchuan, China | 574 | 6, 7 s | 49%, 50% | 1.18, 0.35 km |
 | Mandalay, Myanmar | 1,336 | 51, 52 s | 43%, 53% | 0.59, 0.31 km |
 
-The archived power maps and filtered waveforms suffice to repeat the comparison. The command checks the original grid before refining the two peaks.
+The archived power maps and filtered waveforms suffice to repeat the comparison. The command checks the original grid before refining the two peaks. Add `--save-maps EVENT.npz` to keep these two time slices for the [figure script](../../codes/plot_delay_sampling.py).
 
 ```sh
 python codes/check_fractional_delays.py EVENT_DIRECTORY EU_az320 paired.tsv \
@@ -22,7 +22,7 @@ python codes/check_fractional_delays.py EVENT_DIRECTORY EU_az320 paired.tsv \
 
 ![Wenchuan and Mandalay paired backprojection maps](Wenchuan_Mandalay_paired_snapshots.png)
 
-**Figure 1.** Wenchuan and Mandalay backprojection from Europe. Colors give signed second-root beam power relative to the strongest power of the interpolated earthquake image across all grid points and times. The solid white and dashed black contours enclose half the peak power of each snapshot for fractional delays and 100 Hz lookup, respectively. Crosses and open circles mark the two refined maxima. The arrows point toward Europe. Coordinates are in kilometers from each epicenter. [Vector figure](Wenchuan_Mandalay_paired_snapshots.pdf) · [All paired measurements, including linear stacks](paired-source-maxima.tsv)
+**Figure 1.** 12 May 2008 M7.9 Wenchuan (574 stations) and 28 March 2025 M7.7 Mandalay (1,336 stations), recorded in Europe at 32.0°–89.3° and 31.6°–89.5°, respectively. Colors give second-root beam power relative to the strongest power of the interpolated earthquake image across all grid points and times. The solid white and dashed black contours enclose half the peak power of each snapshot for fractional delays and 100 Hz lookup, respectively. Crosses and open circles mark the two refined maxima. The arrows point toward Europe. Coordinates are in kilometers from each epicenter. [Vector figure](Wenchuan_Mandalay_paired_snapshots.pdf) · [Paired second-root measurements](paired-source-maxima.tsv)
 
 The contours nearly coincide even where the summit shifts by about a kilometer. Refining from 0.25 to 0.0625 km changes which local sample ranks highest in the rounded-delay field. Peak positions should be quoted at a precision consistent with the array response. At +19 and +20 s the 44-station Palu Australian array had multiple half-power lobes. Its 7.2 km shift at +20 s illustrates peak ambiguity. The separate 0.5–2 Hz Palu test used 51 stations at 30.19°–43.52° and 50 Hz waveforms. At +2 and +3 s both observed peaks had one half-power lobe. Rounding to 50 Hz shifted the signed-root peaks 1.79 and 0.56 km, respectively, on the 0.25 km refinement.
 

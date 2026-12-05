@@ -1,6 +1,6 @@
 # 2011-03-11 Tohoku, Japan, M9.1
 
-North American MUSIC peaks at 5 s. The largest moment centroid is at 60 s, and the strongest North American BP is at 98 s. The two late long-period centroids are poorly located. [Four-method figure and movie](../../../../paper/comparisons/Tohoku/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Tohoku/README.md)
+On 148 North American stations at 0.3–1 Hz, MUSIC peaks at 6 s and second-root BP at 91 s. The largest long-period moment centroid is at 60 s. The two late long-period centroids are poorly located. [Four-method figure and movie](../../../../paper/comparisons/Tohoku/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Tohoku/README.md)
 
 Europe (N=616, 0.3–1 Hz) has 53 common source times. North America (N=148, 0.3–1 Hz) has 55 common source times.
 
@@ -57,6 +57,6 @@ Distances are the 10th to 90th percentiles of positions projected along the indi
 **2011-03-11 Tohoku, North America (N=148).** Published low-frequency band, 0.05–0.2 Hz. [Map and time histories](NA_az040/published-LF/Tohoku_NA_az040_published-LF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az040/published-LF/Tohoku_NA_az040_published-LF_rupture.mp4) · [Aligned P seismograms](NA_az040/published-LF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az040/published-LF/stations.tsv) · [Rejected stations](NA_az040/published-LF/rejected_stations.tsv) · [Positions and strength](NA_az040/published-LF/track.tsv) · [Settings](NA_az040/published-LF/settings.tsv)
 
 
-At 0.3–1 Hz the early MUSIC maximum had a median station SNR of 8.8, compared with 236 at the later BP maximum. Coherence at the early source was higher. [Timing and spectral measurements](../../../music-timing/README.md)
+At 0.3–1 Hz (N=148), median station SNR was 10 at the 6 s MUSIC peak and 197 at the 91 s second-root BP peak. The fraction of spectral energy matching a single source was 0.88 and 0.45, respectively. [Timing and spectral measurements](../../../music-timing/README.md)
 
 [Six-earthquake comparison](../../README.md) · [Print this page](../../../../pdfs/validation/compressive-sensing/events/Tohoku/README.pdf)

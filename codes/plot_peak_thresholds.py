@@ -72,7 +72,6 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
             origin = events[settings["event"]]
             ev = {k: float(origin[k]) for k in ("lat", "lon", "mag")}
             ev["date"] = origin["utc"][:10]
-            ev["date"] = origin["utc"][:10]
             if array == arrays[0]:
                 plot_arrays(root, event, arrays, ev, out)
             stations = [r for r in read(d, "stations") if r["trial"] == "common"]

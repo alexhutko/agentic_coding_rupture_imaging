@@ -2,7 +2,7 @@
 
 **The catalog uses a stack sampling interval of 0.26 of the shortest period in each array passband.** For regional Wenchuan arrays, this gives 0.26 s. Every tested interval coarser than the 0.08 s control displaced at least one signed second-root peak by more than 3 km on the catalog grid. **For rupture migration, 0.26 s was the coarsest tested interval** that kept all 54 pulse times within 1 s, retained all pulses above the 5% threshold, and kept the increase in pre-origin peak power below 10% for all seven station sets. Both initial sample times passed those timing and background checks. The estimated saving is **3 min 52 s per Wenchuan event (17.8%)**. This is a result for the regional 0.25–1 Hz band of one earthquake.
 
-At 0.26 s, 49 of the 54 peak locations were within 3 km of their 0.08 s positions. In the 399-station European array the second-strongest pulse moved from 24 to 23 s and 5.6 km. In the 100-station Alaska array the weaker 101 s pulse retained its time and moved 5.9 km. A finer stack sampling can move a peak too. At 0.04 s, 53 of 54 catalog-grid positions agreed within 3 km. [Signed second-root peaks by station count](Wenchuan_root_peak_shifts.md) · [Linear peaks by station count](Wenchuan_lin_peak_shifts.md) · [Print report](../../pdfs/validation/beam-interval/README.pdf)
+At 0.26 s, 49 of the 54 peak locations were within 3 km of their 0.08 s positions. In the 399-station European array the second-strongest pulse moved from 24 to 23 s and 5.6 km. In the 100-station Alaska array the weaker 101 s pulse retained its time and moved 5.9 km. A finer stack sampling can move a peak too. At 0.04 s, 53 of 54 catalog-grid positions agreed within 3 km. [Signed second-root peaks by station count](Wenchuan_root_peak_shifts.md) · [Print report](../../pdfs/validation/beam-interval/README.pdf)
 
 ![Wenchuan regional power histories, peak displacements and migration along the common rupture track](Wenchuan_beam_interval.png)
 
@@ -12,7 +12,7 @@ A second experiment holds the 0.26 s stack sampling interval fixed and changes t
 
 ## Experiment
 
-The test varies the time between evaluations of the 0.25–1 Hz beam for the 12 May 2008 M7.9 Wenchuan earthquake. Seismograms retain their 50 Hz sampling. Every run uses the catalog's 317 × 317 source grid at 2 km spacing and reports an image at each integer second from −30 through +150 s. Each station keeps its measured MCCC correction. We form both the linear and signed second-root stacks and their weighted point-source responses.
+The test varies the time between evaluations of the 0.25–1 Hz beam for the 12 May 2008 M7.9 Wenchuan earthquake. Seismograms retain their 50 Hz sampling. Every run uses the catalog's 317 × 317 source grid at 2 km spacing and reports an image at each integer second from −30 through +150 s. Each station keeps its measured MCCC correction. We form the signed second-root stack and its weighted point-source response.
 
 The reference stack sampling interval is 0.08 s. At each grid point the code squares the regional beam and takes a 5 s Hann average to estimate its power over several P-wave cycles. It then takes a 10 s Hann average of the power history **at that same grid point**. This second average suppresses short-lived fluctuations and can merge neighboring pulses. Each one-second map reports the resulting power across the grid. The 1D peak beam power curve in Figure 1 takes its value at each second from the grid point with the largest power on that map.
 
@@ -29,11 +29,11 @@ The comparisons use the same full-length, instrument-corrected seismograms at ev
 
 ![Wenchuan stations in the densest and sparsest European and Alaskan selections](Wenchuan_beam_interval_stations.png)
 
-**Figure 2.** Broadband vertical stations used for the M7.9 Wenchuan backprojections. Gray triangles show the densest selection tested in each azimuthal window. Red triangles show the 25-station sets. Each spacing is applied directly to the quality-passed array, so the sets can select different stations within the same cluster. The Alaskan azimuthal window includes stations in Arctic Canada and Greenland. [Vector map](Wenchuan_beam_interval_stations.pdf) · [Europe station selections](Wenchuan_EU_stations.tsv) · [Alaska station selections](Wenchuan_AK_stations.tsv)
+**Figure 2.** Broadband vertical stations used for the M7.9 Wenchuan backprojections. Triangles show the densest selection tested in each region. Circles show the 25-station sets. Color gives the accepted imaging-band correlation with the P stack. Dashed curves mark epicentral distance. Each spacing is applied directly to the quality-passed array, so the sets can select different stations within the same cluster. The Alaskan azimuthal window includes stations in Arctic Canada and Greenland. [Vector map](Wenchuan_beam_interval_stations.pdf) · [Europe station selections](Wenchuan_EU_stations.tsv) · [Alaska station selections](Wenchuan_AK_stations.tsv)
 
 ## How stability is measured
 
-For each region, station count and stack, the 0.08 s curve defines up to eight post-origin local maxima above 5% of its strongest power, separated by at least 5 s. We keep the strongest eight by amplitude when more qualify. A trial local maximum must fall within 5 s of its counterpart. The assignment uses time alone, one-to-one, so a jump to a different part of the rupture remains visible in the location errors. A peak that disappears stays in the comparison. Location shifts are great-circle distances between the grid maxima at their respective peak times.
+For each region and station count, the 0.08 s curve defines up to eight post-origin local maxima above 5% of its strongest power, separated by at least 5 s. We keep the strongest eight by amplitude when more qualify. A trial local maximum must fall within 5 s of its counterpart. The assignment uses time alone, one-to-one, so a jump to a different part of the rupture remains visible in the location errors. A peak that disappears stays in the comparison. Location shifts are great-circle distances between the grid maxima at their respective peak times.
 
 We use the earlier project tolerances of 1 s and 3 km for individual peaks. We also report changes in the apparent migration speed and the pre-origin power. For this experiment, a speed change above 5% or an increase above 10% in the median pre-origin peak power would also count against a coarser interval. These percentages are comparison criteria. The earthquake supplies one realization of the seismic background.
 
@@ -57,9 +57,7 @@ An offset stack sampling tests whether favorable sampling of one cycle accounts 
 
 At 0.26 s the pre-origin peak-power median remained below 0.037% of the control event maximum in all seven station sets on both clocks. Relative increases matter most for weak pulses. As a separate noise check, we measured the beam at the hypocenter from −30 to −20 s, where the differential travel times vanish. Its median power was at most 0.00023% of the control event maximum. At 0.26 s the root-mean-square change in the whole peak-power curve over 0–110 s was below 0.55% of the control maximum for all seven sets on both clocks. The neighboring one-second values share samples, so these are changes in the observed background of this earthquake. [Pre-P measurements](Wenchuan_pre_P_noise.tsv) · [One-second peak and spatial-median power histories](Wenchuan_histories.tsv)
 
-The linear stacks retained 55 of 56 peak locations within tolerance at 0.26 s on the regular clock. A jump between competing lobes illustrates why matching by time alone cannot establish a rupture trajectory. In the 25-station European linear stack at 0.30 s, the 88 s control pulse was matched at 87 s, but the spatial maximum switched by 625 km. Neither image had an isolated half-power lobe. Both were excluded from the velocity estimate. [Linear peak comparisons](Wenchuan_lin_peak_shifts.md)
-
-The 1 Hz high corner applies to the individual seismograms. Squaring even a 1 Hz sinusoid produces a 2 Hz term, and taking signed roots of the station amplitudes introduces additional harmonics. Sampling the beam too slowly can fold these fluctuations into the frequencies retained by the power average. This is why we tested clock offsets and measured the background as well as tracking the strongest pulses. [Observed linear and signed-root calculation](../../codes/bp_stack.py#L541-L572)
+The 1 Hz high corner applies to the individual seismograms. Squaring even a 1 Hz sinusoid produces a 2 Hz term, and taking signed roots of the station amplitudes introduces additional harmonics. Sampling the beam too slowly can fold these fluctuations into the frequencies retained by the power average. This is why we tested clock offsets and measured the background as well as tracking the strongest pulses. [Second-root beam calculation](../../codes/bp_stack.py#L541-L572)
 
 ## Apparent rupture velocity
 
@@ -77,13 +75,13 @@ The table uses exactly the same 14 seconds between 21 and 84 s in both regions, 
 | Alaska | 50 | 2.481 | 2.477 |
 | Alaska | 25 | 2.492 | 2.489 |
 
-The largest paired speed change at 0.26 s was 0.41% on the regular clock and 0.69% on the offset clock. The extra decimals show numerical sensitivity. The apparent migration of short-period radiation over this common part of the rupture is about 2.3–2.4 km/s in Europe and 2.5 km/s in Alaska. The linear beam had too few spatially consistent, isolated maxima over a resolved distance range to quote a common speed. The published three-array Wenchuan backprojection found about 2.8 km/s over approximately 300 km and 110 s, a longer part of the rupture. [Xu, Koper, Sufri, Zhu and Hutko (2009)](https://doi.org/10.1029/2008GC002335)
+The largest paired speed change at 0.26 s was 0.41% on the regular clock and 0.69% on the offset clock. The extra decimals show numerical sensitivity. The apparent migration of short-period radiation over this common part of the rupture is about 2.3–2.4 km/s in Europe and 2.5 km/s in Alaska. The published three-array Wenchuan backprojection found about 2.8 km/s over approximately 300 km and 110 s, a longer part of the rupture. [Xu, Koper, Sufri, Zhu and Hutko (2009)](https://doi.org/10.1029/2008GC002335)
 
 ## Global low-frequency array
 
 The same fraction of the shortest period gives a 1.04 s interval for the 0.05–0.25 Hz global band (52 waveform samples at 50 Hz). The full Wenchuan event driver reproduced the same 49 station records, MCCC shifts, station weights and source grid as the 0.08 s control. Both runs reported 181 one-second maps, with a 22.4 s power window and 10 s frame averaging.
 
-All four signed second-root pulses above 5% of maximum were recovered. The strongest remained at 30 s at the same grid point. A weaker pulse (17% of maximum) moved from 62 to 61 s and by 4.0 km. The other two moved one grid cell or less. All four linear-beam pulses agreed within 1 s and 2.1 km. This comparison uses one earthquake. [Peak times, coordinates and displacements for both stacks](Wenchuan_GSN_peak_comparison.tsv)
+All four signed second-root pulses above 5% of maximum were recovered. The strongest remained at 30 s at the same grid point. A weaker pulse (17% of maximum) moved from 62 to 61 s and by 4.0 km. The other two moved one grid cell or less. This comparison uses one earthquake. [Peak times, coordinates and displacements for both stacks](Wenchuan_GSN_peak_comparison.tsv)
 
 ## Wall time and reproduction
 

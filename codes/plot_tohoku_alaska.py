@@ -62,6 +62,34 @@ def geography(ax, xs, ys, center, trenches=False):
         side.set_visible(True)
 
 
+def first_p_sections(directories, output, waveform_dir=None):
+    """Show the same first-P correlation test in three Alaska passbands."""
+    from p_wave_sections import catalog_records
+    from plot_mccc_review import panel
+    from review_catalog_mccc import SUMMARY_FIELDS, measure_array
+
+    fig, axes = plt.subplots(1, len(directories), figsize=(8.7, 3.1))
+    fig.subplots_adjust(left=.062, right=.95, bottom=.29, top=.73, wspace=.45)
+    for ax, folder in zip(axes, directories, strict=True):
+        state = json.loads((folder / "render-state.json").read_text())
+        event, (array,) = state["ev"], state["arrays"]
+        source = folder / "plot_Alaska.npz"
+        if not source.is_file():
+            source = catalog_records(folder, array, event, state["par"], data_dir=waveform_dir)
+        summary, _, traces = measure_array(event, array, state["par"], source)
+        record = dict(zip(SUMMARY_FIELDS, summary, strict=True))
+        band = f"{array['fmin']:g}–{array['fmax']:g} Hz"
+        record["region"] = "Alaska"
+        panel(ax, record, traces, "production")
+        ax.set_title(f"{band}  ·  N={array['n_used']}", fontsize=9)
+    fig.suptitle(f"{str(event['time'])[:10]} M{event['mag']:.1f} Tohoku, Japan  ·  First P recorded in Alaska", fontsize=12, y=.97)
+    fig.text(.06, .048, "MCCC-shifted seismograms span the accepted first-P correlations in each band. Shading marks the correlation window.\n"
+             "Numbers give CCC with the stack of the other stations. Each trace is normalized by peak amplitude.", fontsize=8)
+    for ext in ("png", "pdf"):
+        fig.savefig(output / ("Tohoku_Alaska_first_P." + ext), dpi=190)
+    plt.close(fig)
+
+
 def plot(directories, output):
     cases, rows, accepted = [], [], {}
     for folder in directories:
@@ -77,9 +105,8 @@ def plot(directories, output):
             )
             band = f"{a['fmin']:g}-{a['fmax']:g}"
             ids = data["used_id"].astype(str)
-            for s, la, lo in zip(ids, data["used_lat"], data["used_lon"], strict=True):
-                lat, lon, bands = accepted.setdefault(s, (la, lo, []))
-                bands.append(band)
+            for sid, la, lo, correlation in zip(ids, data["used_lat"], data["used_lon"], cc, strict=True):
+                accepted.setdefault(sid, (la, lo, []))[2].append(float(correlation))
             peak = data["peak_root"]
             time = data["tau"]
             j = peak.argmax()
@@ -130,39 +157,29 @@ def plot(directories, output):
     seconds = sorted({int(r["time_s"]) for r in fixed})
     fig = plt.figure(figsize=(8.1, 7.1))
     gs = fig.add_gridspec(
-        2, 2, left=0.088, right=0.976, top=0.882, bottom=0.11, wspace=0.29, hspace=0.42
+        2, 2, left=0.088, right=0.976, top=0.853, bottom=0.11, wspace=0.29, hspace=0.42
     )
     fig.suptitle(
-        "M9.1 Tohoku, Japan  ·  Alaska-centered backprojection", y=0.98, fontsize=13
-    )
-    fig.text(
-        0.5,
-        0.933,
-        "11 March 2011   ·   teleseismic vertical P waves",
-        ha="center",
-        fontsize=9,
+        "2011-03-11 M9.1 Tohoku, Japan  ·  Alaska-centered backprojection", y=0.98, fontsize=13
     )
     ax = fig.add_subplot(gs[0, 0])
-    geography(ax, (-178, -123), (50, 72.5), -150)
-    for common, color, mark, label in (
-        (False, "#b86640", "o", "One or two bands"),
-        (True, "#1b536b", "^", "All three bands"),
-    ):
-        points = [
-            (lo, la)
-            for la, lo, bands in accepted.values()
-            if (len(bands) == 3) == common
-        ]
-        ax.scatter(
-            *np.asarray(points).T,
-            s=16 if common else 19,
-            c=color,
-            marker=mark,
-            edgecolors="white",
-            linewidths=0.35,
-            zorder=3 if common else 4,
-            label=f"{label} ({len(points)})",
-        )
+    bounds = (-178, -123), (50, 72.5)
+    bp_plots.distance_rings(ax, ev, -150, *bounds)
+    geography(ax, *bounds, -150)
+    cc_min = min(np.median(values) for lat, lon, values in accepted.values())
+    for all_bands, mark, label in ((False, "o", "One or two bands"), (True, "^", "All three bands")):
+        points = [(lon, lat, np.median(values)) for lat, lon, values in accepted.values()
+                  if (len(values) == 3) == all_bands]
+        if not points:
+            continue
+        lon, lat, cc = np.array(points).T
+        artist = ax.scatter(lon, lat, s=16 if all_bands else 19, c=cc, cmap="viridis",
+                            vmin=cc_min, vmax=1, marker=mark, edgecolors=".25", linewidths=.35,
+                            zorder=3 if all_bands else 4, label=f"{label} (N={len(points)})")
+    bar = fig.colorbar(artist, cax=fig.add_axes([.115, .914, .265, .010]), orientation="horizontal")
+    bar.set_ticks([round(cc_min, 2), .8, 1.0])
+    bar.ax.tick_params(labelsize=6, pad=1, length=2)
+    bar.ax.set_title("First-P correlation with the stack (CCC)", fontsize=7, pad=2)
     ax.text(-160, 69.5, "Alaska", fontsize=8, color=".3")
     ax.text(-139.8, 66.5, "Yukon", fontsize=7, color=".3")
     ax.legend(
@@ -286,7 +303,7 @@ def plot(directories, output):
         ev,
         output,
         "Alaska_frequency_comparison",
-        "Tohoku, Japan. (a) Stations accepted in at least one band. (b) One-second second-root peak beam power, normalized to each independently selected array’s maximum. (c) Half-power contour at the strongest point-source time for each of those arrays. The star locates the hypocenter and the arrow points toward Alaska. Dashed blue lines follow the Japan Trench. (d) Global maxima at the labeled source times on the common stations, using identical shifts, weights and time windows. Gray lines join estimates for the same second. Multiple half-power lobes can make a maximum ambiguous. See the table of lobe counts.",
+        "2011-03-11 M9.1 Tohoku, Japan. (a) Stations accepted in at least one band. Color gives the median first-P CCC across the bands that accepted each station. Dashed gray curves mark epicentral distance. (b) One-second second-root peak beam power, normalized to each independently selected array’s maximum. (c) Half-power contour at the strongest point-source time for each of those arrays. The star locates the hypocenter and the arrow points toward Alaska. Dashed blue lines follow the Japan Trench. (d) Global maxima at the labeled source times on the common stations, using identical shifts, weights and time windows. Gray lines join estimates for the same second. Multiple half-power lobes can make a maximum ambiguous. See the table of lobe counts.",
         True,
     )
 
@@ -295,5 +312,9 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("output", type=Path)
     p.add_argument("bands", nargs=3, type=Path)
+    p.add_argument("--waveform-dir", type=Path, help="Event directory containing the archived vertical seismograms")
+    p.add_argument("--first-p-only", action="store_true", help="Rebuild the seismograms from the station list and archived waveforms")
     args = p.parse_args()
-    plot(args.bands, args.output)
+    if not args.first_p_only:
+        plot(args.bands, args.output)
+    first_p_sections(args.bands, args.output, args.waveform_dir)

@@ -152,9 +152,11 @@ def timing_figure(out, suite):
             xlim=(18, 56),
             title=("Pulse at the epicenter", "Pulse at 80 km east, 40 km north")[j],
         )
+    band_counts = {}
     for j, band in enumerate(("HF", "LF")):
         ax = axes[1, j]
         folder = suite / "Tohoku" / "NA_az040" / band
+        band_counts[band] = len(records(folder / "stations.tsv"))
         rr = records(folder / "track.tsv")
         for method in ("BP", "MUSIC", "CS"):
             yy = [
@@ -171,7 +173,7 @@ def timing_figure(out, suite):
         ax.axvspan(-10, 0, color=".93")
         ax.set(
             xlim=(-10, 175),
-            title="Tohoku, North America  ·  " + ("0.3–1 Hz", "0.1–0.2 Hz")[j],
+            title=f"North America (N={band_counts[band]})  ·  " + ("0.3–1 Hz", "0.1–0.2 Hz")[j],
         )
     for pair in axes:
         for ax in pair:
@@ -179,7 +181,7 @@ def timing_figure(out, suite):
             ax.grid(axis="y", lw=0.4, alpha=0.35)
             ax.set_xlabel("Time after origin (s)", fontsize=9)
         pair[0].set_ylabel("Relative peak strength", fontsize=9)
-    fig.suptitle("MUSIC source time and the first P at Tohoku", fontsize=15, y=0.985)
+    fig.suptitle("2011-03-11 M9.1 Tohoku  ·  MUSIC source time and the first P", fontsize=15, y=0.985)
     fig.legend(
         *axes[1, 0].get_legend_handles_labels(),
         loc="upper center",
@@ -190,7 +192,8 @@ def timing_figure(out, suite):
     fig.text(
         0.055,
         0.041,
-        "Top: the same pulse and noise are delayed 12 s (dashed). Vertical lines mark the prescribed times. Bottom: each observed curve is divided by\nits own maximum after origin. The same stations and P shifts enter the three methods within each band. Shading precedes the catalog origin.",
+        f"Prescribed pulse on {len(range(0, band_counts['HF'], 3))} North American stations. Dashed lines delay the pulse and noise by 12 s. Vertical lines mark the prescribed times.\n"
+        "Each observed curve is divided by its maximum after origin. Shading precedes origin. All three methods share the stations and P shifts in each band.",
         fontsize=8,
     )
     for ext in ("png", "pdf"):
@@ -200,17 +203,22 @@ def timing_figure(out, suite):
 
 def observed_peaks(project, cache, suite, out):
     """Compare P-wave SNR and interstation coherence at the early and late Tohoku maxima."""
-    from cs_figures import images
+    from cs_figures import METHODS, images
 
     output = []
     for label in ("HF", "LF"):
         p = read_case(project, cache, "Tohoku", "NA_az040", label)
-        cubes, _ = images(p, suite / "Tohoku" / "NA_az040" / label)
+        folder = suite / "Tohoku" / "NA_az040" / label
+        cubes, _ = images(p, folder)
+        by_method = dict(zip(METHODS, cubes, strict=True))
+        with (folder / "track.tsv").open() as stream:
+            measured = list(csv.DictReader(stream, delimiter="\t"))
         frequencies, _, _, values = spectra(p)
         time = p["t0"] + np.arange(p["trace"].shape[1]) * p["dt"]
         noise = (time >= -33) & (time <= -12)
         noise_rms = np.sqrt(np.mean(p["trace"][:, noise] ** 2, axis=1))
-        for method, field in (("MUSIC", cubes[2]), ("BP", cubes[1])):
+        for method in ("BP", "MUSIC", "CS"):
+            field = by_method[method]
             # Select the post-origin maximum exactly as in the published images.
             flattened = field.reshape(len(p["times"]), -1)
             at, g = np.unravel_index(
@@ -218,6 +226,10 @@ def observed_peaks(project, cache, suite, out):
                 flattened.shape,
             )
             source = p["times"][at]
+            peak = max((row for row in measured if row["method"] == method and float(row["source_s"]) >= 0),
+                       key=lambda row: float(row["relative_peak"]))
+            if source != float(peak["source_s"]):
+                raise ValueError(f"{label} {method}: reconstructed peak at {source:g} s differs from the published track at {peak['source_s']} s.")
             u = int(np.argmin(abs(p["clock"] - (source + p["mean"][g]))))
             center = p["clock"][u]
             wave = (time >= center - p["width"] / 2) & (time <= center + p["width"] / 2)

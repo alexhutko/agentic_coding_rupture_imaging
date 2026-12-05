@@ -19,6 +19,7 @@ import numpy as np
 from PIL import Image
 
 from p_wave_sections import correlation_comb
+from bp_align import p_correlation_window
 
 ARRAY = "EU_az320"
 
@@ -119,10 +120,10 @@ def plot_pair(old, new, out):
         2, 2, figsize=(8.0, 5.9), gridspec_kw={"height_ratios": [0.8, 1.3]}
     )
     fig.subplots_adjust(
-        left=0.12, right=0.985, top=0.83, bottom=0.09, hspace=0.40, wspace=0.30
+        left=0.10, right=0.944, top=0.83, bottom=0.09, hspace=0.40, wspace=0.30
     )
     fig.suptitle(
-        "M7.7 Mandalay, Myanmar  ·  European array\nBroadband P seismograms before and after station selection",
+        "2025-03-28 M7.7 Mandalay, Myanmar  ·  Europe\nBroadband P seismograms before and after station selection",
         y=0.985,
         fontsize=12,
     )
@@ -142,9 +143,12 @@ def plot_pair(old, new, out):
         ax.axis("off")
         ax.set_title(f"{label}  ·  N = {len(run['stations']):,}", fontsize=9)
         ax = axes[1, col]
+        ax.axvspan(*p_correlation_window(run["array"]["first_P_s"]), color=".94", zorder=0)
         ax.axvline(0, color=".7", lw=0.65)
         for j, s in enumerate(section):
             ax.plot(run["seconds"], j + 0.68 * run["traces"][s], color=".17", lw=0.72)
+            ax.text(1.01, j, f'{float(run["stations"][s]["production_CCC"]):.2f}',
+                    transform=ax.get_yaxis_transform(), fontsize=6.5, va="center")
         ax.set(xlim=(-5, 30), ylim=(-1, len(section)), xlabel="Time from shifted P (s)")
         ax.set_title(
             ("Original" if col == 0 else "Revised")

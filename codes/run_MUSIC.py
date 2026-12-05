@@ -160,6 +160,7 @@ def station_windows(
         array("snr"),
         bp_params.MIN_STATION_SPACING_KM,
     )
+    cc_window = bp_align.p_correlation_window(onset, False)
     for i, r in enumerate(selected):
         if not align["keep"][i]:
             reason = align["reason"][i]
@@ -171,7 +172,7 @@ def station_windows(
             reason = "within 10 km of a better-correlated station"
         else:
             reason = "accepted"
-        r.update(shift=shift[i], cc=cc[i], polarity=int(align["pol"][i]), reason=reason)
+        r.update(shift=shift[i], cc=cc[i], cc_window=cc_window, polarity=int(align["pol"][i]), reason=reason)
     kept = [r for i, r in enumerate(selected) if passed[i]]
     if len(kept) < 4:
         raise ValueError(f"Only {len(kept)} stations passed the first-P checks")
@@ -231,7 +232,7 @@ def figures(
         left=0.105, right=0.985, top=1 - 0.94 / height,
         bottom=1.85 / height, wspace=0.17, hspace=0.26
     )
-    tname = f"M{ev['mag']:.1f} {ev['place']}  ·  {region}"
+    tname = f"{str(ev['time'])[:10]} M{ev['mag']:.1f} {ev['place']}  ·  {region}"
     fig.suptitle(
         tname + f"\nN stations = {len(kept)}   ·   {band[0]:g}–{band[1]:g} Hz", y=0.985
     )
@@ -296,16 +297,21 @@ def figures(
     bp_plots.station_projection(ax, ev)
     dist = np.array([r["dist"] for r in kept])
     angles = np.radians([r["az"] for r in kept])
-    ax.scatter(
+    cc = np.asarray([r["cc"] for r in kept])
+    stations = ax.scatter(
         dist * np.sin(angles),
         dist * np.cos(angles),
         marker="^",
         s=17,
-        c="#ad3039",
+        c=cc, cmap="viridis", vmin=cc.min(), vmax=1.0,
         edgecolors="white",
         linewidths=0.4,
     )
+    bar = fig.colorbar(stations, ax=ax, orientation="horizontal", fraction=.046, pad=.04, shrink=.78)
+    bar.set_label("First-P correlation (CCC)", fontsize=8)
+    bar.ax.tick_params(labelsize=7)
     ax.set_title("Stations used", fontsize=10)
+    trace.axvspan(*kept[0]["cc_window"], color=".93", zorder=0)
     view = (t >= -5) & (t <= 30)
     order = np.argsort(dist)
     # Offset successive traces evenly and label their range, so neighboring
@@ -322,7 +328,7 @@ def figures(
     )
     trace.set_yticks([0, len(shown) - 1], [f"{min(dist):.1f}°", f"{max(dist):.1f}°"])
     trace.set_title("MCCC-shifted P seismograms", fontsize=10)
-    caption = f"{tname}. Triangles mark all {len(kept)} accepted stations. Circles lie 30°, 60° and 90° from the epicenter. P seismograms are shifted by their station corrections and normalized by peak amplitude in the displayed window."
+    caption = f"{tname}. Station color gives first-P CCC for {len(kept)} accepted stations. Circles mark 30°, 60° and 90° epicentral distance. Shading marks the CCC window. MCCC-shifted traces are normalized by peak amplitude."
     if len(shown) < len(kept):
         caption += f" The section displays {len(shown)} of {len(kept)} stations, sampled in order of distance."
     save(fig, out / (name + "_MUSIC_stations_and_P"), caption, 0.125)

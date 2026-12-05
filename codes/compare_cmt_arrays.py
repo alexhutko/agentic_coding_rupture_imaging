@@ -250,7 +250,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
             )
     a = axes[0, 3]
     region(a, lat, lon, ext)
-    a.set(xlabel="", ylabel="", title="Multi-CMT   ·   global")
+    a.set(xlabel="", ylabel="", title=f"Multi-CMT  ·  Global (N={par['stations']})")
     a.title.set_fontsize(9)
     a.tick_params(labelsize=7)
     flagged = sensitive_positions(

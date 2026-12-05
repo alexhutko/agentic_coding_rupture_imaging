@@ -178,7 +178,7 @@ def plot_comparison(out, saved, glat, glon, music, conventional):
     )
     fig.subplots_adjust(left=0.075, right=0.98, bottom=0.35, top=0.85, wspace=0.31)
     fig.suptitle(
-        "M7.5 Palu, Indonesia   ·   Published alignment\n50 archived records   ·   N stations = 49",
+        "2018-09-28 M7.5 Palu, Indonesia   ·   Published alignment\n50 archived records   ·   N stations = 49",
         y=0.975,
     )
     ax.set_title("Peak locations", fontsize=10)

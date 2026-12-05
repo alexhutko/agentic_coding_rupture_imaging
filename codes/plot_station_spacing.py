@@ -1,6 +1,7 @@
 """Draw the station distribution and source stability for the three-array station-spacing experiment."""
 
 import csv
+import bp_plots
 import sys
 from pathlib import Path
 
@@ -27,10 +28,12 @@ def main():
     fig.set_constrained_layout_pads(w_pad=0.07, h_pad=0.075, hspace=0.04, wspace=0.06)
     coast = np.loadtxt(root / "map_data/coast_110m.txt")
     cases = [
-        ("Elbistan", "M7.5 Elbistan, Türkiye", "Europe", "30–50°"),
-        ("Illapel", "M8.3 Illapel, Chile", "North America", "70–90°"),
-        ("Mandalay", "M7.7 Mandalay, Myanmar", "Europe", "70–90°"),
+        ("Elbistan", "2023-02-06 M7.5 Elbistan", "Europe", "30–50°"),
+        ("Illapel", "2015-09-16 M8.3 Illapel", "North America", "70–90°"),
+        ("Mandalay", "2025-03-28 M7.7 Mandalay", "Europe", "70–90°"),
     ]
+    with (root / "catalog/events.csv").open() as f:
+        origins = {r["event_name"]: {"lat":float(r["lat"]), "lon":float(r["lon"])} for r in csv.DictReader(f)}
     max_dist = 0
     for col, (name, title, region, band) in enumerate(cases):
         a, b, c = axs[:, col]
@@ -39,6 +42,8 @@ def main():
         y = np.array([float(v["latitude"]) for v in r])
         x = np.array([float(v["longitude"]) for v in r])
         kept = np.array([v[f"used_{distance:g}km"] == "1" for v in r])
+        event = next(v for k, v in origins.items() if k.startswith(title[:10].replace("-", "_")) and "_"+name+"_" in k)
+        bp_plots.distance_rings(a, event, 0, (x.min()-1.5, x.max()+1.5), (y.min()-1.5, y.max()+1.5))
         a.plot(*coast.T, color="#7c8284", lw=0.54, zorder=1)
         a.scatter(
             x[~kept],
@@ -51,10 +56,11 @@ def main():
             label="Omitted",
             zorder=2,
         )
-        a.scatter(
+        cc = np.array([float(v["stack_cc"]) for v in r])[kept]
+        points = a.scatter(
             x[kept],
             y[kept],
-            c="#b42c31",
+            c=cc, cmap="viridis", vmin=cc.min(), vmax=1.0,
             edgecolors="white",
             linewidths=0.35,
             marker="^",
@@ -62,6 +68,9 @@ def main():
             label="Retained",
             zorder=3,
         )
+        bar = fig.colorbar(points, ax=a, orientation="horizontal", shrink=.76, pad=.02, aspect=32)
+        bar.set_label("First-P correlation (CCC)", fontsize=7)
+        bar.ax.tick_params(labelsize=7)
         mx, my = (
             max(2, (x.max() - x.min()) * 0.07),
             max(1.3, (y.max() - y.min()) * 0.07),
@@ -72,7 +81,7 @@ def main():
         a.set_xlim(xm - span / 2, xm + span / 2)
         a.set_ylim(ym - span * 0.36 / aspect, ym + span * 0.36 / aspect)
         a.set_aspect(aspect, adjustable="box")
-        a.set_title(f"{title}\n{region} · {band}", fontsize=10)
+        a.set_title(f"{title}\n{region} (N={kept.sum()}/{len(kept)}) · {band}", fontsize=10)
         a.set_xlabel("Longitude (°)")
         a.set_ylabel("Latitude (°)")
         a.yaxis.set_major_locator(MaxNLocator(4))

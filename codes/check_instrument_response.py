@@ -383,8 +383,8 @@ def scan_event(event, work, results):
                         for k, z in rec.items()
                     }
                 )
-    table(results / f"{event}_snapshots.tsv", records)
-    table(results / f"{event}_pulse_windows.tsv", curves)
+    table(results / f"{event}_snapshots.tsv", [row for row in records if row["stack"] == "root"])
+    table(results / f"{event}_pulse_windows.tsv", [row for row in curves if row["stack"] == "root"])
     np.savez(work / f"{event}_maps.npz", **plot)
 
 

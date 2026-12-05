@@ -298,7 +298,7 @@ def compare(
             out, fieldnames=rows[0], delimiter="\t", lineterminator="\n"
         )
         writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows(row for row in rows if row["beam"] == "root")
 
 
 if __name__ == "__main__":
