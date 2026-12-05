@@ -1,0 +1,8 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usb000l0mf	2013-11-17T12:11:36.140Z	-60.526	-44.3839	10	5.7		reviewed	after
+usc000ml4s	2014-02-08T19:50:36.410Z	-60.4256	-45.1914	23.93	5.7		reviewed	after
+usb000l0ki	2013-11-17T11:13:01.730Z	-60.2964	-46.7021	10	5.2		reviewed	after
+usb000l0nr	2013-11-17T12:45:24.850Z	-60.4037	-45.2308	10	5.2		reviewed	after
+usb000l0qc	2013-11-17T13:42:44.580Z	-60.3611	-45.0456	15.08	5		reviewed	after
+usb000l0rm	2013-11-17T14:24:09.320Z	-60.3355	-44.9984	18.91	5		reviewed	after
+usb000l1dm	2013-11-18T15:53:01.710Z	-60.2643	-44.9959	14.56	5		reviewed	after

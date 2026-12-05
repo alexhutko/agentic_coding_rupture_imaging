@@ -1,0 +1,9 @@
+aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
+usb000prps	72	63	5	0	0	0
+usb000pshe	72	63	1	1	1	0
+usb000qhrs	72	64	12	10	0	0
+usb000przh	72	61	0	0	0	0
+usb000prfx	72	64	2	2	2	0
+usb000qk9x	72	64	11	10	0	0
+usc000rerh	72	52	2	2	2	0
+usb000q1at	72	66	0	0	0	0
