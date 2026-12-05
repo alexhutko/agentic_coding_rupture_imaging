@@ -1,0 +1,8 @@
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+us10006fce	2016-08-20T03:13:45.180Z	-22.9455	173.2749	10	5.5	8.6	reviewed	after
+us10006dgq	2016-08-12T21:32:57.310Z	-22.6037	173.4191	10	5.2	7.8	reviewed	after
+us10006erv	2016-08-18T16:25:07.740Z	-22.9102	173.2676	10	5.2	9.6	reviewed	after
+us20006uwn	2016-08-28T23:29:19.150Z	-22.9893	173.1687	10	5.2	6.2	reviewed	after
+us10006dn6	2016-08-13T22:59:07.380Z	-22.7255	173.0296	10	5.1	8.7	reviewed	after
+us10006dym	2016-08-15T18:00:59.280Z	-22.4968	172.8834	10	5.1	7.9	reviewed	after
+us10006elr	2016-08-18T03:29:49.160Z	-22.4752	172.3766	10	5	11	reviewed	after
