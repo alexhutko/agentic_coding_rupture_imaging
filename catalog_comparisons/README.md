@@ -2,7 +2,7 @@
 
 Second-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Eight earthquakes also have observed long-period records and a new multi-CMT inversion. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-Completed 400 of 401 earthquakes.
+Completed 401 of 401 earthquakes.
 
 [Methods and settings](../guides/README.md)
 
@@ -381,6 +381,7 @@ Completed 400 of 401 earthquakes.
 | [2024-12-17 · M 7.3 - 24 km WNW of Port-Vila, Vanuatu](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/full/README.md) | 2 |
 | [2025-01-07 · M 7.1 - 2025 Southern Tibetan Plateau Earthquake](2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 4 |
 | [2025-02-08 · M 7.6 - 210 km SSW of George Town, Cayman Islands](2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) | 3 |
+| [2025-03-28 · M 7.7 - 2025 Mandalay, Burma (Myanmar) Earthquake](2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 8 |
 | [2025-03-30 · M 7.0 - 61 km SSE of Pangai, Tonga](2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/full/README.md) | 2 |
 | [2025-05-02 · M 7.4 - 2025 Drake Passage Earthquake](2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 6 |
 | [2025-07-16 · M 7.3 - 2025 Sand Point, Alaska Earthquake](2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 4 |
