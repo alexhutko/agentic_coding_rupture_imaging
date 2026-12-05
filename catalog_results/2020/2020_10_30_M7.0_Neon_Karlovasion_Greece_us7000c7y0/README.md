@@ -6,17 +6,19 @@ Origin 2020-10-30T11:51:27.348000Z at 37.897°, 26.784°, depth 21.0 km. [USGS e
 
 Station coverage for the M7.0 Neon Karlovasion Greece earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Neon_Karlovasion_Greece_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md)
+
 Neon Karlovasion Greece. Figure 5. All arrays for the event of 2020-10-30T11:51:27 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Neon_Karlovasion_Greece_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
-## Alaska (azimuth 350°)
+## Alaska (azimuth 350°) (N=212)
 
-N stations = 212. P-wave passband 0.25–1 Hz.
+N stations = 212. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Neon_Karlovasion_Greece_fig1_data_AK_az350.pdf)**
 
-Figure 1. Vertical P seismograms for Neon Karlovasion Greece. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 212 peak- normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 350°). N stations = 212. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Neon Karlovasion Greece. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 10 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 212 peak-normalized traces (black). All four panels span −5 to +30 s. Alaska (azimuth 350°). N stations = 212. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Neon_Karlovasion_Greece_fig2_summary_AK_az350.pdf)**
 
@@ -30,21 +32,17 @@ Neon Karlovasion Greece. Figure 3. Rupture speed estimate for the event of 2020-
 
 Neon Karlovasion Greece. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Alaska (azimuth 350°). N stations = 212. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Neon_Karlovasion_Greece_fig6_linear_vs_root_AK_az350.pdf)**
-
-Neon Karlovasion Greece. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Alaska (azimuth 350°). N stations = 212. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Neon_Karlovasion_Greece_anim_AK_az350.mp4)**
 
 Movie. Neon Karlovasion Greece. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Alaska (azimuth 350°). N stations = 212. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## South America (azimuth 265°)
+## South America (azimuth 265°) (N=37)
 
-N stations = 37. P-wave passband 0.25–1 Hz.
+N stations = 37. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Neon_Karlovasion_Greece_fig1_data_SA_az265.pdf)**
 
-Figure 1. Vertical P seismograms for Neon Karlovasion Greece. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 37 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 265°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Neon Karlovasion Greece. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 37 peak-normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 265°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Neon_Karlovasion_Greece_fig2_summary_SA_az265.pdf)**
 
@@ -58,21 +56,17 @@ Neon Karlovasion Greece. Figure 3. Rupture speed estimate for the event of 2020-
 
 Neon Karlovasion Greece. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 265°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-**[Linear and second-root stacks](Neon_Karlovasion_Greece_fig6_linear_vs_root_SA_az265.pdf)**
-
-Neon Karlovasion Greece. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. South America (azimuth 265°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
 **[Animation](Neon_Karlovasion_Greece_anim_SA_az265.mp4)**
 
 Movie. Neon Karlovasion Greece. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. South America (azimuth 265°). N stations = 37. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
-## Asia (azimuth 85°)
+## Asia (azimuth 85°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Neon_Karlovasion_Greece_fig1_data_AS_az085.pdf)**
 
-Figure 1. Vertical P seismograms for Neon Karlovasion Greece. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak- normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 85°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 1. Vertical P seismograms for Neon Karlovasion Greece. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 15 peak-normalized traces (black). All four panels span −5 to +30 s. Asia (azimuth 85°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Beam power and source locations](Neon_Karlovasion_Greece_fig2_summary_AS_az085.pdf)**
 
@@ -85,10 +79,6 @@ Neon Karlovasion Greece. Figure 3. Rupture speed estimate for the event of 2020-
 **[Source snapshots and array response](Neon_Karlovasion_Greece_fig4_arf_AS_az085.pdf)**
 
 Neon Karlovasion Greece. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Asia (azimuth 85°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
-
-**[Linear and second-root stacks](Neon_Karlovasion_Greece_fig6_linear_vs_root_AS_az085.pdf)**
-
-Neon Karlovasion Greece. Figure 6. Linear (left) and signed Nth-root (right) beam power from the same stations and time windows. Shading gives time-integrated power, normalized separately for each map. Colored tracks join consecutive isolated one-second locations. Each circle has a boxed time in seconds after origin and marks a local power maximum or the strongest retained sample in a continuous interval. Circle area scales with beam power. The lower panel shows peak power across the grid for both stacks and the point-source response. Asia (azimuth 85°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Animation](Neon_Karlovasion_Greece_anim_AS_az085.mp4)**
 
