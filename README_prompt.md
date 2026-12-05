@@ -6,28 +6,29 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-04 23:50:00 UTC
-AI dollars, estimated  $596.21 cumulative | cap $1000
-AI time, estimated     max/standard 18.26 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              326.6880 core-h | now 12.7 busy | peak 50.9 | cap 50
-CPU allocation         41 reserved (41 nice + 0 non-nice) | 41.3 available incl.
+RUPTURE IMAGING   2026-12-05 00:00:00 UTC
+AI dollars, estimated  $600.85 cumulative | cap $1000
+AI time, estimated     max/standard 18.42 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              329.6151 core-h | now 15.6 busy | peak 50.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 41.1 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           332.82 GB | cap 500 GB
-AI estimate through    2026-12-04 23:49:52 UTC | unpriced or missing 0
-Active worker groups   41 | within limits | reasoning floor xhigh; validation and
+Project disk           333.40 GB | cap 500 GB
+AI estimate through    2026-12-04 23:59:46 UTC | unpriced or missing 0
+Active worker groups   49 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full catalog with revised station selection and figures, 353/401
+Phase                  Full catalog with revised station selection and figures, 359/401
                        matched event outcomes.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      359/401 completed | 356 imaged | 3 insufficient recordings | 0
+Native BP rebuild      349/401 completed | 346 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 353/401 outcomes | 179 verified on
+BP, MUSIC and CS        Full-resolution catalog 359/401 outcomes | 191 verified on
     GitHub
+Catalog validation     0/401 travel-time checks | 158/401 first-P window checks
 BP archive on GitHub   374/401 earthquakes imaged | 8,114 figures | 1,577 movies |
     includes
                        earlier pages
@@ -35,21 +36,25 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  7 imaging | 0 failed requests awaiting selection from disk | 26
+Native BP in progress  17 imaging | 0 failed requests awaiting selection from disk | 26
                        imaged from those cached records
-Current constraint     No decision pending. The full catalog uses the cached waveform
-    and
-                       response files.
+Current constraint     No investigator decision is pending. The local jobs reuse
+    archived
+                       mainshock and calibration records.
 Questions for operator  No decision is pending from the investigator. |
                        Current_sticking_points.md
-Catalog execution, following the six-earthquake four-method comparison and the eight
-                       independent full multi-CMT inversions.
-All 25 reference array and passband runs, 12 BP/MUSIC array studies, eight long-period
-                       inversions, and the two catalog acceptance events passed. All 81
-    code
-                       tests passed.
-Next milestone         Publish the full figures and movies as earthquakes finish. Count
-                       earthquakes with insufficient archived recordings separately.
+Full-resolution catalog execution and independent checks of first-P alignment,
+                       nearby-earthquake calibration and the published figures.
+All 25 reference array and band comparisons and eight long-period inversions ran. The
+                       Wenchuan and Illapel reduced-damping movies now show the same
+    station
+                       sets as the default. The 83 tests passed, including reuse of
+    earlier
+                       and later calibration records.
+Next milestone         Complete the 401 event outcomes, compare each applied correction
+    with
+                       its withheld locations, publish the first-P review and verify the
+                       catalog figures and movies on GitHub.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -59,13 +64,14 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    18.26              481.98                 4,295
+max/standard                    18.42              486.62                 4,344
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 Resume here
-Publish the full figures and movies as earthquakes finish. Count earthquakes with
-    insufficient archived recordings separately.
+Complete the 401 event outcomes, compare each applied correction with its withheld
+    locations, publish the first-P review and verify the catalog figures and movies on
+    GitHub.
 Six four-method earthquakes, two further long-period benchmarks, station-treatment and
     parameter controls, then all 401 catalog earthquakes.
 Current_sticking_points.md records open investigator decisions and the evidence needed
