@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-05 02:50:00 UTC
-AI dollars, estimated  $661.64 cumulative | cap $1000
-AI time, estimated     max/standard 20.29 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.7127 core-h | now 4.0 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 03:00:00 UTC
+AI dollars, estimated  $664.02 cumulative | cap $1000
+AI time, estimated     max/standard 20.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.7526 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           340.75 GB | cap 500 GB
-AI estimate through    2026-12-05 02:49:58 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           340.85 GB | cap 500 GB
+AI estimate through    2026-12-05 02:59:49 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -61,21 +61,21 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.29              547.42                 4,996
+max/standard                    20.36              549.79                 5,029
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-05 02:50:00 UTC
-AI dollars, estimated  $661.64 cumulative | cap $1000
-AI time, estimated     max/standard 20.29 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.7127 core-h | now 4.0 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 03:00:00 UTC
+AI dollars, estimated  $664.02 cumulative | cap $1000
+AI time, estimated     max/standard 20.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.7526 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           340.75 GB | cap 500 GB
-AI estimate through    2026-12-05 02:49:58 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           340.85 GB | cap 500 GB
+AI estimate through    2026-12-05 02:59:49 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -123,7 +123,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.29              547.42                 4,996
+max/standard                    20.36              549.79                 5,029
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -147,15 +147,15 @@ same accepted stations in common-band comparisons.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-05 02:50:00 UTC
-AI dollars, estimated  $661.64 cumulative | cap $1000
-AI time, estimated     max/standard 20.29 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.7127 core-h | now 4.0 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 03:00:00 UTC
+AI dollars, estimated  $664.02 cumulative | cap $1000
+AI time, estimated     max/standard 20.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.7526 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           340.75 GB | cap 500 GB
-AI estimate through    2026-12-05 02:49:58 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           340.85 GB | cap 500 GB
+AI estimate through    2026-12-05 02:59:49 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -203,7 +203,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.29              547.42                 4,996
+max/standard                    20.36              549.79                 5,029
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -236,15 +236,15 @@ and 11.8 km.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-05 02:50:00 UTC
-AI dollars, estimated  $661.64 cumulative | cap $1000
-AI time, estimated     max/standard 20.29 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.7127 core-h | now 4.0 busy | peak 50.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-05 03:00:00 UTC
+AI dollars, estimated  $664.02 cumulative | cap $1000
+AI time, estimated     max/standard 20.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              353.7526 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           340.75 GB | cap 500 GB
-AI estimate through    2026-12-05 02:49:58 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           340.85 GB | cap 500 GB
+AI estimate through    2026-12-05 02:59:49 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -292,7 +292,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.29              547.42                 4,996
+max/standard                    20.36              549.79                 5,029
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
