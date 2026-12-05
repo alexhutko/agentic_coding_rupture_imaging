@@ -2,7 +2,7 @@
 
 2021-03-04. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md)
 
 ![Station arrays for Gisborne New Zealand](2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl_station_arrays.png)
 
