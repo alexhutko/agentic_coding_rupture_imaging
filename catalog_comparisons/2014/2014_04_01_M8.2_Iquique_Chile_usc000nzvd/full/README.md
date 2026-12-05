@@ -2,7 +2,7 @@
 
 2014-04-01. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/README.md)
 
 ![Station arrays for Iquique Chile](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_station_arrays.png)
 

@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usc000sycq	61	59	58	57	56	55
 usb000t18g	61	48	26	21	5	5
-usc000tiwn	61	27	18	12	0	0
-usc000tbbg	61	31	1	1	1	0
+usc000sycq	61	59	58	57	56	55
 usc000t4qz	61	45	27	10	0	0
-usc000t8wi	61	44	16	13	6	6
-usc000sxkp	61	58	13	6	0	0
+usc000tiwn	61	27	18	12	0	0
 usc000syen	61	58	13	8	0	0
+usc000t8wi	61	44	16	13	6	6
+usc000tbbg	61	31	1	1	1	0
+usc000sxkp	61	58	13	6	0	0

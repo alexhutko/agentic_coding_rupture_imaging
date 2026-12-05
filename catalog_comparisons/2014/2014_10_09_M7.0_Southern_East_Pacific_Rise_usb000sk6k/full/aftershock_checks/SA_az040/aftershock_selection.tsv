@@ -1,7 +1,7 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usc000stbw	19	14	12	12	12	12
-usb000slgm	19	15	2	2	2	0
-usb000skjd	19	18	10	10	10	10
-usb000skff	19	19	9	7	3	3
 usc000stbk	19	14	6	3	3	3
+usb000skff	19	19	9	7	3	3
+usb000skjd	19	18	10	10	10	10
 usb000skuc	19	17	10	10	10	10
+usb000slgm	19	15	2	2	2	0

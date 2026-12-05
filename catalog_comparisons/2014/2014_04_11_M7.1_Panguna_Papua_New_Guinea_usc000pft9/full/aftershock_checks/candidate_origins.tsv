@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usb000prps	2014-04-19T23:06:17.260Z	-6.9778	155.0116	40.63	5.5		reviewed
-usb000pshe	2014-04-21T11:25:29.800Z	-6.2279	154.428	59.58	5.1		reviewed
-usb000qhrs	2014-05-11T15:32:22.770Z	-6.5564	155.0147	49.72	5.1		reviewed
-usb000przh	2014-04-20T13:28:42.920Z	-6.8679	154.6672	54.76	5.1		reviewed
-usb000prfx	2014-04-19T18:11:22.360Z	-7.147	154.7698	44.08	5.1		reviewed
-usb000qk9x	2014-05-13T10:38:15.020Z	-6.8435	155.2692	53.31	5.2		reviewed
-usc000rerh	2014-06-12T21:15:52.060Z	-6.4395	154.4404	47.97	5		reviewed
-usb000q1at	2014-04-27T13:49:08.750Z	-6.6668	155.1551	52.45	5.2		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usb000prps	2014-04-19T23:06:17.260Z	-6.9778	155.0116	40.63	5.5		reviewed	after
+usb000q1at	2014-04-27T13:49:08.750Z	-6.6668	155.1551	52.45	5.2		reviewed	after
+usb000qk9x	2014-05-13T10:38:15.020Z	-6.8435	155.2692	53.31	5.2		reviewed	after
+usb000prfx	2014-04-19T18:11:22.360Z	-7.147	154.7698	44.08	5.1		reviewed	after
+usb000przh	2014-04-20T13:28:42.920Z	-6.8679	154.6672	54.76	5.1		reviewed	after
+usb000pshe	2014-04-21T11:25:29.800Z	-6.2279	154.428	59.58	5.1		reviewed	after
+usb000qhrs	2014-05-11T15:32:22.770Z	-6.5564	155.0147	49.72	5.1		reviewed	after
+usc000rerh	2014-06-12T21:15:52.060Z	-6.4395	154.4404	47.97	5		reviewed	after
