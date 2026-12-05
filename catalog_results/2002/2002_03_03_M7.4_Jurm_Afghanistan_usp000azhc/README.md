@@ -6,13 +6,15 @@ Origin 2002-03-03T12:08:19.740000Z at 36.502°, 70.482°, depth 225.6 km. [USGS 
 
 Station coverage for the M7.4 Jurm Afghanistan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Jurm_Afghanistan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/full/README.md)
+
 Jurm Afghanistan. Figure 5. All arrays for the event of 2002-03-03T12:08:19 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Jurm_Afghanistan_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 305°) (N=150)
 
-N stations = 150. P-wave passband 0.25–1 Hz.
+N stations = 150. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_EU_az305.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Jurm Afghanistan. The opening and closing frames show time-integrated rel
 
 ## Northeast China (azimuth 85°) (N=51)
 
-N stations = 51. P-wave passband 0.25–1 Hz.
+N stations = 51. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_NEC_az085.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Jurm Afghanistan. The opening and closing frames show time-integrated rel
 
 ## Africa (azimuth 225°) (N=43)
 
-N stations = 43. P-wave passband 0.25–1 Hz.
+N stations = 43. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_AF_az225.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Jurm Afghanistan. The opening and closing frames show time-integrated rel
 
 ## Alaska (azimuth 355°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_AK_az355.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Jurm Afghanistan. The opening and closing frames show time-integrated rel
 
 ## Global (GSN) (N=31)
 
-N stations = 31. P-wave passband 0.05–0.25 Hz.
+N stations = 31. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Jurm_Afghanistan_fig1_data_GLOBAL_LF.pdf)**
 

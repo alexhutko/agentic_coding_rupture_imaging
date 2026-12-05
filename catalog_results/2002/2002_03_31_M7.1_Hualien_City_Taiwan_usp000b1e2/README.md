@@ -6,13 +6,15 @@ Origin 2002-03-31T06:52:50.490000Z at 24.279°, 122.179°, depth 32.8 km. [USGS 
 
 Station coverage for the M7.1 Hualien City Taiwan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Hualien_City_Taiwan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md)
+
 Hualien City Taiwan. Figure 5. All arrays for the event of 2002-03-31T06:52:50 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Hualien_City_Taiwan_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 330°) (N=136)
 
-N stations = 136. P-wave passband 0.25–1 Hz.
+N stations = 136. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_EU_az330.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Hualien City Taiwan. The opening and closing frames show time-integrated 
 
 ## Australia (azimuth 125°) (N=18)
 
-N stations = 18. P-wave passband 0.25–1 Hz.
+N stations = 18. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_AU_az125.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Hualien City Taiwan. The opening and closing frames show time-integrated 
 
 ## Africa (azimuth 280°) (N=52)
 
-N stations = 52. P-wave passband 0.25–1 Hz.
+N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_AF_az280.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Hualien City Taiwan. The opening and closing frames show time-integrated 
 
 ## Alaska (azimuth 20°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_AK_az020.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Hualien City Taiwan. The opening and closing frames show time-integrated 
 
 ## Global (GSN) (N=34)
 
-N stations = 34. P-wave passband 0.05–0.25 Hz.
+N stations = 34. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Hualien_City_Taiwan_fig1_data_GLOBAL_LF.pdf)**
 

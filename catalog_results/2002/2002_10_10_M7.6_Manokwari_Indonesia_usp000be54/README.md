@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 325°) (N=70)
 
-N stations = 70. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 70. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_AS_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Australia (azimuth 160°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_AU_az160.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## East Asia (azimuth 15°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_JP_az015.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Manokwari Indonesia. The opening and closing frames show time-integrated 
 
 ## Global (GSN) (N=22)
 
-N stations = 22. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 22. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Manokwari_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

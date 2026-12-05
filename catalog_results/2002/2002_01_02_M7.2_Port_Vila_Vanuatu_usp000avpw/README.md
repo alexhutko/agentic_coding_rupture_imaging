@@ -6,13 +6,15 @@ Origin 2002-01-02T17:22:48.760000Z at -17.600°, 167.856°, depth 21.0 km. [USGS
 
 Station coverage for the M7.2 Port Vila Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Port_Vila_Vanuatu_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/full/README.md)
+
 Port Vila Vanuatu. Figure 5. All arrays for the event of 2002-01-02T17:22:48 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Port_Vila_Vanuatu_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Northeast China (azimuth 320°) (N=50)
 
-N stations = 50. P-wave passband 0.25–1 Hz.
+N stations = 50. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_NEC_az320.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Port Vila Vanuatu. The opening and closing frames show time-integrated re
 
 ## North America (azimuth 30°) (N=35)
 
-N stations = 35. P-wave passband 0.25–1 Hz.
+N stations = 35. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_NA_az030.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Port Vila Vanuatu. The opening and closing frames show time-integrated re
 
 ## Antarctica (azimuth 200°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_ANT_az200.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Port Vila Vanuatu. The opening and closing frames show time-integrated re
 
 ## Global (GSN) (N=23)
 
-N stations = 23. P-wave passband 0.05–0.25 Hz.
+N stations = 23. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 

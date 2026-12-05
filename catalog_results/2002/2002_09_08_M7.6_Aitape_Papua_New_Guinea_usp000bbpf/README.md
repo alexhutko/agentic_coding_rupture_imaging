@@ -6,13 +6,15 @@ Origin 2002-09-08T18:44:23.710000Z at -3.302°, 142.945°, depth 13.0 km. [USGS 
 
 Station coverage for the M7.6 Aitape Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Aitape_Papua_New_Guinea_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/full/README.md)
+
 Aitape Papua New Guinea. Figure 5. All arrays for the event of 2002-09-08T18:44:23 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Aitape_Papua_New_Guinea_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Asia (azimuth 325°) (N=93)
 
-N stations = 93. P-wave passband 0.25–1 Hz.
+N stations = 93. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AS_az325.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Aitape Papua New Guinea. The opening and closing frames show time-integra
 
 ## Australia (azimuth 125°) (N=31)
 
-N stations = 31. P-wave passband 0.25–1 Hz.
+N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AU_az125.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Aitape Papua New Guinea. The opening and closing frames show time-integra
 
 ## Alaska (azimuth 5°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_AK_az005.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Aitape Papua New Guinea. The opening and closing frames show time-integra
 
 ## Global (GSN) (N=35)
 
-N stations = 35. P-wave passband 0.05–0.25 Hz.
+N stations = 35. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Aitape_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 
