@@ -38,7 +38,7 @@ Movie. Tadine New Caledonia. The opening and closing frames show time-integrated
 
 ## Northeast China (azimuth 315°) (N=57)
 
-N stations = 57. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 57. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tadine_New_Caledonia_fig1_data_NEC_az315.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Tadine New Caledonia. The opening and closing frames show time-integrated
 
 ## Japan and Korea (azimuth 330°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tadine_New_Caledonia_fig1_data_JK_az330.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Tadine New Caledonia. The opening and closing frames show time-integrated
 
 ## Southeast Asia (azimuth 292°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Tadine_New_Caledonia_fig1_data_SEA_az292.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Asia (azimuth 325°) (N=98)
 
-N stations = 98. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 98. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_AS_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Pondaguitan Philippines. The opening and closing frames show time-integra
 
 ## Alaska (azimuth 50°) (N=113)
 
-N stations = 113. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 113. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_AK_az050.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Pondaguitan Philippines. The opening and closing frames show time-integra
 
 ## Africa (azimuth 270°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_AF_az270.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Pondaguitan Philippines. The opening and closing frames show time-integra
 
 ## Australia (azimuth 150°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_AU_az150.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Pondaguitan Philippines. The opening and closing frames show time-integra
 
 ## Northeast China (azimuth 0°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_NEC_az000.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Pondaguitan Philippines. The opening and closing frames show time-integra
 
 ## West Asia (azimuth 307°) (N=43)
 
-N stations = 43. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 43. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_WA_az307.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Pondaguitan Philippines. The opening and closing frames show time-integra
 
 ## Global (GSN) (N=41)
 
-N stations = 41. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 41. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Pondaguitan_Philippines_fig1_data_GLOBAL_LF.pdf)**
 

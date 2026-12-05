@@ -62,7 +62,7 @@ Movie. Point MacKenzie Alaska. The opening and closing frames show time-integrat
 
 ## Northeast China (azimuth 285°) (N=44)
 
-N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_NEC_az285.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Point MacKenzie Alaska. The opening and closing frames show time-integrat
 
 ## Japan and Korea (azimuth 277°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_JK_az277.pdf)**
 
@@ -182,7 +182,7 @@ Movie. Point MacKenzie Alaska. The opening and closing frames show time-integrat
 
 ## Caribbean (azimuth 95°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_CAR_az095.pdf)**
 
@@ -206,7 +206,7 @@ Movie. Point MacKenzie Alaska. The opening and closing frames show time-integrat
 
 ## West Asia (azimuth 358°) (N=42)
 
-N stations = 42. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 42. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Point_MacKenzie_Alaska_fig1_data_WA_az358.pdf)**
 

@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 40°) (N=147)
 
-N stations = 147. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 measured aftershocks. Four usable locations required.
+N stations = 147. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_AK_az040.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Kimbe Papua New Guinea. The opening and closing frames show time-integrat
 
 ## Asia (azimuth 325°) (N=63)
 
-N stations = 63. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withholding one aftershock leaves a nearly collinear calibration geometry.
+N stations = 63. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withholding one earthquake leaves a nearly collinear calibration geometry.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_AS_az325.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Kimbe Papua New Guinea. The opening and closing frames show time-integrat
 
 ## Australia (azimuth 165°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 measured aftershocks. Four usable locations required.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_AU_az165.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Kimbe Papua New Guinea. The opening and closing frames show time-integrat
 
 ## Southeast Asia (azimuth 294°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_SEA_az294.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Kimbe Papua New Guinea. The opening and closing frames show time-integrat
 
 ## Global (GSN) (N=16)
 
-N stations = 16. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 measured aftershocks. Four usable locations required.
+N stations = 16. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kimbe_Papua_New_Guinea_fig1_data_GLOBAL_LF.pdf)**
 
