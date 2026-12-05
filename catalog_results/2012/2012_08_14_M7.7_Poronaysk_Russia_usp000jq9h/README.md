@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 320°) (N=368)
 
-N stations = 368. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 368. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Poronaysk_Russia_fig1_data_EU_az320.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Poronaysk Russia. The opening and closing frames show time-integrated rel
 
 ## Alaska (azimuth 40°) (N=108)
 
-N stations = 108. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 108. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Poronaysk_Russia_fig1_data_AK_az040.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Poronaysk Russia. The opening and closing frames show time-integrated rel
 
 ## Asia (azimuth 270°) (N=54)
 
-N stations = 54. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 54. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Poronaysk_Russia_fig1_data_AS_az270.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Poronaysk Russia. The opening and closing frames show time-integrated rel
 
 ## Australia (azimuth 180°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Poronaysk_Russia_fig1_data_AU_az180.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Poronaysk Russia. The opening and closing frames show time-integrated rel
 
 ## West Asia (azimuth 307°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Poronaysk_Russia_fig1_data_WA_az307.pdf)**
 

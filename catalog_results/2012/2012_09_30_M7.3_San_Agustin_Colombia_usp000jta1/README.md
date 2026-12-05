@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 35°) (N=346)
 
-N stations = 346. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 346. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](San_Agustin_Colombia_fig1_data_EU_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. San Agustin Colombia. The opening and closing frames show time-integrated
 
 ## Alaska (azimuth 335°) (N=161)
 
-N stations = 161. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 161. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](San_Agustin_Colombia_fig1_data_AK_az335.pdf)**
 
@@ -62,7 +62,7 @@ Movie. San Agustin Colombia. The opening and closing frames show time-integrated
 
 ## South America (azimuth 125°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](San_Agustin_Colombia_fig1_data_SA_az125.pdf)**
 
@@ -86,7 +86,7 @@ Movie. San Agustin Colombia. The opening and closing frames show time-integrated
 
 ## North America (azimuth 0°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](San_Agustin_Colombia_fig1_data_NA_az000.pdf)**
 

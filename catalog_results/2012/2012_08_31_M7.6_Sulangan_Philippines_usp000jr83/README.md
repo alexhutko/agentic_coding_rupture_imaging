@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 325°) (N=68)
 
-N stations = 68. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 68. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_EU_az325.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Sulangan Philippines. The opening and closing frames show time-integrated
 
 ## Alaska (azimuth 50°) (N=88)
 
-N stations = 88. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 88. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_AK_az050.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Sulangan Philippines. The opening and closing frames show time-integrated
 
 ## Africa (azimuth 260°) (N=52)
 
-N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_AF_az260.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Sulangan Philippines. The opening and closing frames show time-integrated
 
 ## Australia (azimuth 170°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_AU_az170.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Sulangan Philippines. The opening and closing frames show time-integrated
 
 ## Northeast China (azimuth 0°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_NEC_az000.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Sulangan Philippines. The opening and closing frames show time-integrated
 
 ## West Asia (azimuth 310°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_WA_az310.pdf)**
 
@@ -158,7 +158,7 @@ Movie. Sulangan Philippines. The opening and closing frames show time-integrated
 
 ## Global (GSN) (N=21)
 
-N stations = 21. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sulangan_Philippines_fig1_data_GLOBAL_LF.pdf)**
 

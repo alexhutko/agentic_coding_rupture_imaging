@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 320°) (N=374)
 
-N stations = 374. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 374. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_EU_az320.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Funato Japan. The opening and closing frames show time-integrated relativ
 
 ## Alaska (azimuth 35°) (N=191)
 
-N stations = 191. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 191. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_AK_az035.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Funato Japan. The opening and closing frames show time-integrated relativ
 
 ## Asia (azimuth 270°) (N=46)
 
-N stations = 46. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 46. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_AS_az270.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Funato Japan. The opening and closing frames show time-integrated relativ
 
 ## Australia (azimuth 185°) (N=21)
 
-N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_AU_az185.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Funato Japan. The opening and closing frames show time-integrated relativ
 
 ## West Asia (azimuth 311°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Funato_Japan_fig1_data_WA_az311.pdf)**
 

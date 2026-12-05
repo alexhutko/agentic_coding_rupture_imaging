@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 40°) (N=388)
 
-N stations = 388. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 388. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Champerico_Guatemala_fig1_data_EU_az040.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Champerico Guatemala. The opening and closing frames show time-integrated
 
 ## Alaska (azimuth 340°) (N=157)
 
-N stations = 157. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 157. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Champerico_Guatemala_fig1_data_AK_az340.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Champerico Guatemala. The opening and closing frames show time-integrated
 
 ## South America (azimuth 145°) (N=31)
 
-N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 31. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Champerico_Guatemala_fig1_data_SA_az145.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Champerico Guatemala. The opening and closing frames show time-integrated
 
 ## Alaska (azimuth 0°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Champerico_Guatemala_fig1_data_AK_az000.pdf)**
 

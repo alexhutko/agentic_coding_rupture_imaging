@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 35°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Constitucion_Chile_fig1_data_EU_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Constitucion Chile. The opening and closing frames show time-integrated r
 
 ## Africa (azimuth 90°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Constitucion_Chile_fig1_data_AF_az090.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Constitucion Chile. The opening and closing frames show time-integrated r
 
 ## Global (GSN) (N=14)
 
-N stations = 14. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Constitucion_Chile_fig1_data_GLOBAL_LF.pdf)**
 

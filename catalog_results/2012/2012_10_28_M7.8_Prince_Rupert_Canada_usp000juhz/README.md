@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 30°) (N=482)
 
-N stations = 482. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 482. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Prince_Rupert_Canada_fig1_data_EU_az030.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Prince Rupert Canada. The opening and closing frames show time-integrated
 
 ## Asia (azimuth 320°) (N=108)
 
-N stations = 108. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 108. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Prince_Rupert_Canada_fig1_data_AS_az320.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Prince Rupert Canada. The opening and closing frames show time-integrated
 
 ## North America (azimuth 95°) (N=49)
 
-N stations = 49. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 49. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Prince_Rupert_Canada_fig1_data_NA_az095.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Prince Rupert Canada. The opening and closing frames show time-integrated
 
 ## Caribbean (azimuth 109°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Prince_Rupert_Canada_fig1_data_CAR_az109.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Prince Rupert Canada. The opening and closing frames show time-integrated
 
 ## West Asia (azimuth 3°) (N=27)
 
-N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Prince_Rupert_Canada_fig1_data_WA_az003.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Prince Rupert Canada. The opening and closing frames show time-integrated
 
 ## Global (GSN) (N=28)
 
-N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Prince_Rupert_Canada_fig1_data_GLOBAL_LF.pdf)**
 

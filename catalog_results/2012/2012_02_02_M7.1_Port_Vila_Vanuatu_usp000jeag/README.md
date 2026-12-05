@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 30°) (N=89)
 
-N stations = 89. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 89. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_AK_az030.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Port Vila Vanuatu. The opening and closing frames show time-integrated re
 
 ## Northeast China (azimuth 330°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_NEC_az330.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Port Vila Vanuatu. The opening and closing frames show time-integrated re
 
 ## Global (GSN) (N=21)
 
-N stations = 21. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Port_Vila_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 

@@ -6,11 +6,13 @@ Origin 2012-08-27T04:37:19.430000Z at 12.139°, -88.590°, depth 28.0 km. [USGS 
 
 Station coverage for the M7.3 Puerto El Triunfo El Salvador earthquake. Color gives the signed low- frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Puerto_El_Triunfo_El_Salvador_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/full/README.md)
+
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Alaska (azimuth 335°) (N=36)
 
-N stations = 36. P-wave passband 0.25–1 Hz.
+N stations = 36. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Puerto_El_Triunfo_El_Salvador_fig1_data_AK_az335.pdf)**
 

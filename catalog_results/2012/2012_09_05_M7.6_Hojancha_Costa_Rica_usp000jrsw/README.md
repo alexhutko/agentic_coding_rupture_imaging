@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 40°) (N=293)
 
-N stations = 293. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 293. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hojancha_Costa_Rica_fig1_data_EU_az040.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Hojancha Costa Rica. The opening and closing frames show time-integrated 
 
 ## Alaska (azimuth 335°) (N=67)
 
-N stations = 67. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 67. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hojancha_Costa_Rica_fig1_data_AK_az335.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Hojancha Costa Rica. The opening and closing frames show time-integrated 
 
 ## South America (azimuth 145°) (N=27)
 
-N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Hojancha_Costa_Rica_fig1_data_SA_az145.pdf)**
 

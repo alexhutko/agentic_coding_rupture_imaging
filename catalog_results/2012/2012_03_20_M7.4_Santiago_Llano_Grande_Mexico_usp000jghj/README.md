@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 40°) (N=447)
 
-N stations = 447. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 447. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Santiago_Llano_Grande_Mexico_fig1_data_EU_az040.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Santiago Llano Grande Mexico. The opening and closing frames show time-in
 
 ## Alaska (azimuth 340°) (N=126)
 
-N stations = 126. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 126. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Santiago_Llano_Grande_Mexico_fig1_data_AK_az340.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Santiago Llano Grande Mexico. The opening and closing frames show time-in
 
 ## South America (azimuth 140°) (N=26)
 
-N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Santiago_Llano_Grande_Mexico_fig1_data_SA_az140.pdf)**
 
