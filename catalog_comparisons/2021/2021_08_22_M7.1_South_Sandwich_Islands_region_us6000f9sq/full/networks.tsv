@@ -1,0 +1,16 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+2B	9	Eruption or Catastrophe: Learning to Implement Preparedness for future Supervolcano Eruptions	10.7914/SN/2B_2019	https://www.fdsn.org/networks/detail/2B_2019/
+2H	1	Interim Broadband Monitoring of the Mount Erebus Volcano	10.7914/SN/2H_2016	https://www.fdsn.org/networks/detail/2H_2016/
+2L	5	Wellington Wellbore Velocity change experiment	10.7914/SN/2L_2020	https://www.fdsn.org/networks/detail/2L_2020/
+3Y	10	Along-Dip Influence of the Challenger Fault Zone on Slip Behavior and Rheology, Chile	10.7914/t185-ha39	https://www.fdsn.org/networks/detail/3Y_2020/
+7S	3	Dense Westland Arrays Researching Fault Segmentation: What controls earthquake segmentation along New Zealand's Alpine Fault?	10.7914/SN/8N_2019	https://www.fdsn.org/networks/detail/7S_2019/
+8A	6	Gofar_Transfrom_Fault	10.7914/SN/8A_2019	https://www.fdsn.org/networks/detail/8A_2019/
+AF	2	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+BL	1	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+BX	12	Botswana Seismological Network	10.7914/SN/BX	https://www.fdsn.org/networks/detail/BX/
+C	5	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
+C1	11	Red Sismologica Nacional	10.7914/SN/C1	https://www.fdsn.org/networks/detail/C1/
+ES	22	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+XC	2	Pantanal, Chaco and Paraná (PCPB) structural studies network	10.7914/8scf-yd39	https://www.fdsn.org/networks/detail/XC_2016/
+XZ	10	DeepTrigger Chile deployment	10.15778/RESIF.XZ2020	https://www.fdsn.org/networks/detail/XZ_2020/
+ZF	2	Riviere des Pluies	10.15778/RESIF.ZF2015	https://www.fdsn.org/networks/detail/ZF_2015/
