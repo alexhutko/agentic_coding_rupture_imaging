@@ -195,7 +195,7 @@ def read_case(
     return {
         "ev": ev,
         "stations": stations,
-        "weights": weights, "reference": reference, "calibration": calibration,
+        "weights": weights, "reference": reference, "calibration": calibration, "calibration_file": Path(correction).name if correction else "none",
         "norm_end": norm_end, "norm_start": start_norm, "weight_scheme":scheme,
         "trace": trace,
         "dt": dt,
@@ -354,6 +354,7 @@ def solve(p, out, fraction, only_centers=None):
             ("minimum_station_spacing_km","published station list" if p["reference"] else 10),
             ("normalization_window_s",f"{p['norm_start']:g} {p['norm_end']:g}"),
             ("travel_time_correction",p["calibration"]),
+            ("sebp_input", p["calibration_file"]),
             ("sample_Hz", round(1 / p["dt"])),
             ("band_Hz", " ".join(map(str, p["band"]))),
             ("frequencies_Hz", " ".join(f"{x:.6f}" for x in freq)),

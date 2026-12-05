@@ -10,7 +10,10 @@ to fit the correction. All location tests use the observed differential times.
 
 import argparse
 import csv
+import errno
 import json
+import os
+import shutil
 from datetime import timedelta
 from io import StringIO
 from pathlib import Path
@@ -26,6 +29,7 @@ from obspy import UTCDateTime
 from requests import RequestException
 from scipy.optimize import least_squares
 
+ORIGIN_SELECTION = "independent-origin-search-and-shared-records-v3"
 COMCAT = "https://earthquake.usgs.gov/fdsnws/event/1/query"
 
 
@@ -76,25 +80,62 @@ def candidates(ev, root, cache, period="both"):
     parameters = {**query, "period":period, "origin":t.isoformat(),
                   "lookback_days":5*365, "after_days":90, "maximum_events":8}
     query_rows = [dict(parameter=k,value=str(v)) for k,v in sorted(parameters.items())]
+    fields = ("id","time","latitude","longitude","depth","mag","horizontalError","status","period")
+    used = root / "origins_used_offline.tsv"
+    survey = root / "origin_search_coverage.tsv"
     if path.is_file() and selection.is_file() and read_rows(selection)==query_rows:
+        used.unlink(missing_ok=True)
+        survey.unlink(missing_ok=True)
         return read_rows(path)
     unique = {}
+    coverage = []
+    partial = False
     for side in intervals:
         first,last=limits[side]
         params={**query, "starttime":first.isoformat(), "endtime":last.isoformat()}
-        body=cache.fetch(COMCAT,params=params,kind="event",optional=True)
-        for row in csv.DictReader(StringIO(body.decode())):
-            if row.get("id") and row.get("status")=="reviewed" and row.get("depth") and float(row["depth"])>=0:
-                if not first <= UTCDateTime(row["time"]).datetime <= last:
+        try:
+            body=cache.fetch(COMCAT,params=params,kind="event",optional=True)
+            matches = csv.DictReader(StringIO(body.decode()))
+            source = "ComCat search"
+        except (FileNotFoundError, RequestException):
+            if not cache.offline:
+                raise
+            # Older runs saved aftershocks alone. A missing earlier ComCat search
+            # must not discard those observed earthquakes. Recheck their eligibility.
+            partial = True
+            matches = read_rows(path) if path.is_file() else []
+            source = "Previously selected earthquakes on disk"
+        count = 0
+        for row in matches:
+            if not row.get("id") or row.get("status")!="reviewed" or not row.get("depth"):
+                continue
+            if not first <= UTCDateTime(row["time"]).datetime <= last:
+                continue
+            if not (query["mindepth"] <= float(row["depth"]) <= query["maxdepth"]
+                    and query["minmagnitude"] <= float(row["mag"]) <= query["maxmagnitude"]):
+                continue
+            if source != "ComCat search":
+                degrees = bp_stack.dist_az(ev["lat"], ev["lon"], float(row["latitude"]), float(row["longitude"]))[0]
+                if degrees * bp_stack.KM_PER_DEG > query["maxradiuskm"]:
                     continue
-                row["period"]=side
-                unique[row["id"]]=row
+            row["period"]=side
+            unique[row["id"]]=row
+            count += 1
+        coverage.append(dict(period=side, source=source, eligible=count))
     rows=sorted(unique.values(),key=lambda r:(-float(r["mag"]),r["id"]))
     if len(rows)>8:
         lat,lon=np.array([[float(r["latitude"]),float(r["longitude"])] for r in rows]).T
         rows=[rows[i] for i in distributed(lat,lon,8)]
-    table(path,("id","time","latitude","longitude","depth","mag","horizontalError","status","period"),rows)
-    table(selection,("parameter","value"),query_rows)
+    if partial:
+        # Keep the original selection and its query together. A later online
+        # run can still complete the missing side of the catalog search.
+        table(used,fields,rows)
+        table(survey,("period","source","eligible"),coverage)
+    else:
+        table(path,fields,rows)
+        table(selection,("parameter","value"),query_rows)
+        used.unlink(missing_ok=True)
+        survey.unlink(missing_ok=True)
     return rows
 
 
@@ -119,29 +160,51 @@ def station_roster(source, array):
     return rows
 
 
-def observations(ev, directory, ids, data_cache, model_cache, offline):
+def observations(ev, directory, ids, data_cache, model_cache, offline, other_archives=()):
     """Intersect a fresh federated inventory with mainshock channels before fetching P windows."""
     directory.mkdir(parents=True, exist_ok=True)
     saved = directory / "all_routes"
     saved.mkdir(exist_ok=True)
     cache = Cache(data_cache, offline=offline, event=ev["id"])
     travel = bp_stack.tt_table(ev["depth"], cache_dir=model_cache)
-    if not offline:
+    inventories = [saved]
+    if offline:
+        # The same M5 earthquake can calibrate two mainshocks. Reuse its
+        # original waveform and response together, matched by complete SEED ID.
+        for other in other_archives:
+            inventories.append(other / "all_routes")
+            for station in ids:
+                pair = (Path("waveforms") / (station + ".mseed"), Path("stations") / (station + ".xml"))
+                if not all((other / path).is_file() for path in pair):
+                    continue
+                for path in pair:
+                    target = directory / path
+                    if not target.exists():
+                        target.parent.mkdir(exist_ok=True)
+                        try:
+                            os.link(other / path, target)
+                        except OSError as exc:
+                            if exc.errno != errno.EXDEV:
+                                raise
+                            shutil.copyfile(other / path, target)
+        if not any((folder / "federated_channels.tsv").is_file() for folder in inventories):
+            raise FileNotFoundError("No local station inventory for this calibration earthquake")
+    else:
         cache.verify_earthscope()
-    if not (saved / "federated_channels.tsv").exists() and offline:
-        raise FileNotFoundError("No local aftershock inventory")
-    bp_data.find_stations(ev, 30, 90, True, ("HHZ", "BHZ"), saved, cache=cache)
-    if not offline:
+        bp_data.find_stations(ev, 30, 90, True, ("HHZ", "BHZ"), saved, cache=cache)
         bp_data.alternative_routes(ev, saved, cache)
     for name in ("federated_channels.tsv", "alternative_routes.tsv"):
-        path = saved / name
-        rows = read_rows(path) if path.is_file() else []
         keys = ("net", "sta", "loc", "cha", "lat", "lon", "provider")
-        wanted = [
-            r
-            for r in rows
-            if ".".join((r["net"], r["sta"], r["loc"].replace("--", ""), r["cha"])) in ids
-        ]
+        wanted = []
+        seen = set()
+        for folder in inventories:
+            path = folder / name
+            for row in read_rows(path) if path.is_file() else []:
+                sid = ".".join((row["net"], row["sta"], row["loc"].replace("--", ""), row["cha"]))
+                identity = (sid, row["provider"])
+                if sid in ids and identity not in seen:
+                    wanted.append(row)
+                    seen.add(identity)
         table(directory / name, keys, wanted)
     # Acquisition checks both continuous P and StationXML coverage at the aftershock epoch.
     try:
@@ -364,6 +427,8 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                     )
                 ids = [r["station"] for r in roster]
                 band = (a["fmin"], a["fmax"])
+                table(dest / "measurement_band.tsv", ("low_Hz", "high_Hz"),
+                      [dict(low_Hz=band[0], high_Hz=band[1])])
                 existing, note = sebp.tested_table(event, array, ids, band, output, allow_transfer=period=="both")
                 if existing and period != "both":
                     selected_period = dest / "calibration_period.txt"
@@ -399,9 +464,21 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                         receipts.append((origin["id"], "Catalog depth above the iasp91 surface"))
                 origins = [origin for origin in origins if float(origin["depth"]) >= 0]
                 reason = f"{len(origins)} eligible nearby earthquakes"
+                coverage = root / "origin_search_coverage.tsv"
+                if coverage.is_file():
+                    available = ", ".join(f"{v['period']} {v['eligible']} ({v['source']})" for v in read_rows(coverage))
+                    receipts.append(("Nearby earthquake search", available))
+                    reason += " in the available archived records"
             selected = {r["station"] for _, anchor, *_ in arrays.values() for r in anchor}
             records = {name: [] for name in arrays}
             selection_counts = {name: [] for name in arrays}
+            other_records = {}
+            if offline and len(origins) >= 4:
+                wanted_ids = {o["id"] for o in origins}
+                for path in output.glob("*/observations/*/all_routes/federated_channels.tsv"):
+                    source = path.parents[1]
+                    if source.name in wanted_ids and source.parent.parent != root:
+                        other_records.setdefault(source.name, []).append(source)
             for origin in origins if len(origins) >= 4 else []:
                 ev = dict(
                     id=origin["id"],
@@ -413,7 +490,8 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                 )
                 directory = root / "observations" / ev["id"]
                 try:
-                    sta, travel = observations(ev, directory, selected, data_cache, models, offline)
+                    sta, travel = observations(ev, directory, selected, data_cache, models, offline,
+                                               sorted(other_records.get(ev["id"], [])))
                 except (FileNotFoundError, RequestException) as exc:
                     receipts.append(
                         (ev["id"], "Earthquake records unavailable (" + type(exc).__name__ + ")")
@@ -426,12 +504,20 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                         table(dest / (ev["id"] + "_P.tsv"), tuple(picks[0]), picks)
                     records[name].append((origin, picks, travel))
             for name, (roster, _, band, _, dest) in arrays.items():
+                # A shorter candidate list must not leave old picks or location
+                # tests beside the earthquakes examined in this run.
+                measured = {str(origin["id"]) for origin, picks, _ in records[name] if picks}
+                for old in dest.glob("*_P.tsv"):
+                    if old.name[:-6] not in measured:
+                        old.unlink()
                 if selection_counts[name]:
                     table(
                         dest / "aftershock_selection.tsv",
                         tuple(selection_counts[name][0]),
                         selection_counts[name],
                     )
+                else:
+                    (dest / "aftershock_selection.tsv").unlink(missing_ok=True)
                 if len(origins) >= 4:
                     try:
                         note = validate(event, name, roster, band, records[name], dest, models)
@@ -444,6 +530,8 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                             raise
                         note = str(exc)
                 else:
+                    for filename in ("sebp.tsv", "band.tsv", "withheld.tsv", "locations.tsv", "calibration_period.txt"):
+                        (dest / filename).unlink(missing_ok=True)
                     note = reason
                 receipts.append((name, note))
         table(

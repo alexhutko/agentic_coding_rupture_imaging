@@ -61,6 +61,15 @@ def tested_table(event, array, stations, band, directory, model="iasp91", *, all
                              if r["array_or_aftershock"] == array), "")
         if previous and not previous.startswith(("Published European BP picks,", "Aftershock waveforms,", "Calibration earthquakes,")):
             reason = previous
+    # A location test in the catalog passband cannot validate a different band.
+    tested_band = folder / "measurement_band.tsv"
+    if tested_band.is_file():
+        with tested_band.open() as stream:
+            measured = next(csv.DictReader(stream, delimiter="\t"))
+        measured_band = (float(measured["low_Hz"]), float(measured["high_Hz"]))
+        if not np.allclose(band, measured_band):
+            reason = (f"Nearby earthquakes were evaluated at {measured_band[0]:g}–{measured_band[1]:g} Hz. "
+                      f"No tested correction at {band[0]:g}–{band[1]:g} Hz")
     for table, holdouts, source in candidates:
         with holdouts.open() as stream:
             rows = list(csv.DictReader(stream, delimiter="\t"))

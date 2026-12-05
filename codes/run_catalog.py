@@ -268,6 +268,23 @@ def image(job):
             for rule in csv.DictReader(rules, delimiter="\t"):
                 if rule["event"] == case:
                     stamp.update(repr(sorted(rule.items())).encode())
+        if mode == "backprojection":
+            # A newly tested station correction can change the source locations without
+            # changing the mainshock seismograms. Include the measured or published
+            # coefficients, tested passband and withheld-location evidence in the receipt.
+            from sebp import EUROPEAN_TRANSFERS
+
+            fitted = ROOT.parent / "data/calibrations" / case
+            tables = sorted(fitted.glob("*/sebp.tsv"))
+            inputs = [p for table in tables for p in (table, table.parent / "band.tsv", table.parent / "withheld.tsv")]
+            for (name, array), study in EUROPEAN_TRANSFERS.items():
+                if name == case:
+                    folder = ROOT / "validation/sebp"
+                    inputs.extend([folder / f"{study}_Europe_transfer_SEBP.tsv", folder / f"{study}_Europe_withheld.tsv"])
+            for path in inputs:
+                if path.is_file():
+                    stamp.update(f"{path.parent.name}/{path.name}".encode())
+                    stamp.update(path.read_bytes())
         digest = stamp.hexdigest()
         edition_start = ROOT / ".status/native-catalog-rerun"
         if (

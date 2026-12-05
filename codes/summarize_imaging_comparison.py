@@ -60,6 +60,7 @@ def dist(a, b):
 def run(root):
     stats = []
     station_counts = []
+    station_labels = {}
     aperture = []
     dots = []
     full = []
@@ -76,6 +77,9 @@ def run(root):
                 if r["trial"] == "common"
             }
             counts = {t: sum(r["trial"] == t for r in stations) for t in ("common", "high_CCC")}
+            settings = {r["quantity"]: r["value"] for r in read(d, "settings")}
+            date = settings["event"][:10].replace("_", "-")
+            station_labels[event, array] = f"{date} {EVENTS[event]}\n{REGIONS[array.split('_')[0]]} (N={counts['common']})"
             by_contrast = {}
             eligible = None
             for key, (t0, m0, t1, m1) in CONTRASTS.items():
@@ -223,8 +227,8 @@ def run(root):
         dots,
     )
     groups = [(e, a) for e, arr in CASES.items() for a in arr]
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.8, 7.1), gridspec_kw={"width_ratios": (1.15, 1)})
-    fig.subplots_adjust(left=0.245, right=0.975, top=0.825, bottom=0.30, wspace=0.27)
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(10, 8.3), gridspec_kw={"width_ratios": (1.15, 1)})
+    fig.subplots_adjust(left=0.267, right=0.975, top=0.92, bottom=0.24, wspace=0.27)
     fig.suptitle("Rupture locations on common stations", fontsize=15, y=0.97)
     grid = {(e, a, k): (n, x, r, j) for e, a, k, n, x, r, j in stats}
 
@@ -233,9 +237,9 @@ def run(root):
 
     yy = np.arange(len(groups))
     for k, lab, off, c, marker in [
-        ("root_density", "Second-root BP, density weights", -0.24, "#663a78", "o"),
+        ("root_density", "Second-root BP, density weighted", -0.24, "#663a78", "o"),
         ("root_MUSIC", "Second-root BP vs MUSIC", -0.08, "#30548c", "s"),
-        ("MUSIC_density", "MUSIC, density weights", 0.08, "#9b5810", "^"),
+        ("MUSIC_density", "MUSIC, density weighted", 0.08, "#9b5810", "^"),
         ("MUSIC_high_CCC", "MUSIC, stricter P selection", 0.24, "#287462", "D"),
     ]:
         ax.plot(vals(k, 1), yy + off, marker, ms=5, color=c, label=lab)
@@ -256,7 +260,7 @@ def run(root):
         label="Top-decile overlap",
     )
     labels = [
-        f"{EVENTS[e]} · {REGIONS[a.split('_')[0]]}  ({grid[e, a, 'root_MUSIC'][0]})" for e, a in groups
+        f"{station_labels[e, a]} · {grid[e, a, 'root_MUSIC'][0]} times" for e, a in groups
     ]
     ax.set_yticks(yy, labels)
     bx.set_yticks(yy, [])
@@ -292,7 +296,7 @@ def run(root):
     fig.text(
         0.045,
         0.032,
-        "Six earthquakes on independent arrays. Parentheses give the number of common source times.\nBoth maxima are interior and exceed 5% of their event maxima in every contrast. Maps have 2 km grid spacing.",
+        "Effect of station weighting by N neighbors. The MUSIC authors give each station equal weight. The BP default is 1/(1 + N within 250 km).\nEach row uses the same accepted source times. Both maxima lie inside the 2 km grid and exceed 5% of their event maxima.",
         fontsize=8,
     )
     for ext in ("pdf", "png"):

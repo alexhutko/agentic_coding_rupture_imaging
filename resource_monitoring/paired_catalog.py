@@ -227,6 +227,30 @@ def verify_array(folder, prefix, preset):
     return True
 
 
+def publish_calibration_checks(event_calibration, checks, arrays):
+    """Publish the earthquakes and first-P measurements considered for these arrays."""
+    origins = event_calibration / "origins_used_offline.tsv"
+    documents = {
+        Path("assessment.tsv"): event_calibration / "assessment.tsv",
+        Path("candidate_origins.tsv"): origins if origins.exists() else event_calibration / "candidate_origins.tsv",
+        Path("origin_search_coverage.tsv"): event_calibration / "origin_search_coverage.tsv",
+    }
+    for array in arrays:
+        for path in (event_calibration / array).glob("*.tsv"):
+            documents[path.relative_to(event_calibration)] = path
+    keep = set()
+    for relative, source in documents.items():
+        if source.is_file():
+            keep.add(relative)
+            output = checks / relative
+            data = source.read_bytes()
+            if not output.is_file() or output.read_bytes() != data:
+                write(output, data, 0o644)
+    for old in checks.rglob("*.tsv"):
+        if old.relative_to(checks) not in keep:
+            old.unlink()
+
+
 def render_event(row, preset, rebuild=False):
     import bp_plots
     from compare_imaging import METHODS
@@ -241,32 +265,24 @@ def render_event(row, preset, rebuild=False):
     choices, reason = inventory(row)
     calibration_dir = PROJECT / "data/calibrations"
     if choices and preset == "full":
-        from calibrate_aftershocks import run as calibrate
+        from calibrate_aftershocks import ORIGIN_SELECTION, run as calibrate
 
         calibration_sources = list(dict.fromkeys(data[0] for data in choices.values()))
         receipt = RUN / "calibration-complete" / (name + ".json")
-        if not receipt.is_file():
+        previous = json.loads(receipt.read_text()) if receipt.is_file() else {}
+        if previous.get("origin_selection") != ORIGIN_SELECTION:
             # Reuse only calibration records and fitted coefficients already on disk.
             # Each array independently checks band, channel coverage and withheld errors.
             outcome = calibrate(calibration_sources, calibration_dir, PROJECT / "data/restart/fdsn", offline=True)
             receipt.parent.mkdir(exist_ok=True)
-            store(receipt, {"event": name, "arrays": sorted(choices), "assessment": outcome})
+            store(receipt, {"event": name, "arrays": sorted(choices), "origin_selection": ORIGIN_SELECTION, "assessment": outcome})
         event_calibration = calibration_dir / name
         # Publish the origin IDs, differential P picks, fitted tables and withheld tests.
         # MiniSEED, StationXML and request receipts stay in the local input cache.
-        checks = scratch / "aftershock_checks"
-        checks.mkdir(exist_ok=True)
-        for path in [
-            event_calibration / "assessment.tsv",
-            event_calibration / "candidate_origins.tsv",
-            *(p for a in choices for p in (event_calibration / a).glob("*.tsv")),
-        ]:
-            if path.is_file():
-                copy = checks / path.relative_to(event_calibration)
-                copy.parent.mkdir(exist_ok=True)
-                shutil.copyfile(path, copy)
+        publish_calibration_checks(event_calibration, scratch / "aftershock_checks", choices)
     labels = []
     usable_arrays = []
+    calibrated_arrays = []
     for array, (source, a, ev) in choices.items():
         folder = scratch / array
         prefix = name + "_" + array
@@ -315,6 +331,7 @@ def render_event(row, preset, rebuild=False):
         if preset == "full":
             if info["sebp_input"] != "none":
                 note = "Aftershock-calibrated"
+                calibrated_arrays.append(array)
             note += ". " + info["calibration_assessment"]
         base = f"{array}/{prefix}"
         summary_cs = f" · [CS]({base}_CS_fig2_summary.pdf)" if INCLUDE_CS else ""
@@ -365,6 +382,8 @@ def render_event(row, preset, rebuild=False):
                 "",
                 "[Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)",
             ]
+            if (scratch / "aftershock_checks/origin_search_coverage.tsv").is_file():
+                lines.append("[Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)")
     else:
         lines += [reason.rstrip(".") + "."]
     # Long-period records are independent of the common vertical P seismograms.
@@ -380,7 +399,7 @@ def render_event(row, preset, rebuild=False):
             break
     (scratch / "outcome.tsv").write_text(
         "quantity\tvalue\n"
-        + f"edition\t{EDITION}\npreset\t{preset}\narrays\t{len(choices)}\nassessment\t"
+        + f"edition\t{EDITION}\npreset\t{preset}\narrays\t{len(choices)}\ncalibrated_arrays\t{len(calibrated_arrays)}\nassessment\t"
         + ("Imaged" if choices else reason)
         + "\n"
     )
@@ -458,7 +477,8 @@ def complete(name, preset="full"):
 
 def index(catalog):
     finished = [name for name in catalog if complete(name)]
-    arrays = {name: int(settings(destination(name, "full") / "outcome.tsv")["arrays"]) for name in finished}
+    receipts = {name: settings(destination(name, "full") / "outcome.tsv") for name in finished}
+    arrays = {name: int(record["arrays"]) for name, record in receipts.items()}
     imaged = sum(n > 0 for n in arrays.values())
     lines = ["# Catalog of earthquake rupture images", "",
              "Second-root BP, MUSIC and compressive sensing use the same accepted stations. "
@@ -472,6 +492,11 @@ def index(catalog):
              f"{len(finished)-imaged} earthquakes had too few accepted stations.", "",
              "[Methods and settings](../guides/README.md)", "",
              "| Earthquake | Arrays with accepted data |", "|---|---:|"]
+    if receipts and all("calibrated_arrays" in row for row in receipts.values()):
+        corrected = sum(int(row["calibrated_arrays"]) for row in receipts.values())
+        lines.insert(lines.index("[Methods and settings](../guides/README.md)"),
+                     f"Nearby-earthquake tests supported slowness corrections on {corrected} of {sum(arrays.values()):,} arrays. "
+                     "[Location tests and Gorkha example](../validation/sebp/README.md)\n")
     paths = []
     for n in finished:
         folder=destination(n,"full")

@@ -367,7 +367,7 @@ def run(args):
         opt["normalization"],
         opt["station_weights"],
         prekeep,
-        None if args.matrix else opt["sebp_table"],
+        opt["sebp_table"],
     )
     trials = [standard]
     if args.matrix:
@@ -383,9 +383,11 @@ def run(args):
                 or (norm, wt) != standard[1:3]
                 or not np.array_equal(mask, prekeep)
             ):
-                trials.append((label, norm, wt, mask, None))
+                trials.append((label, norm, wt, mask, opt["sebp_table"]))
         if opt["sebp_table"]:
-            trials.append(("calibrated", standard[1], standard[2], prekeep, opt["sebp_table"]))
+            # The reported default keeps its tested correction. Recompute the
+            # uncorrected arm explicitly, changing only the station travel times.
+            trials.append(("ordinary", standard[1], standard[2], prekeep, None))
     lobes, outlines, point_response = [], [], []
     peaks_rows = []
     counts = []
@@ -523,13 +525,15 @@ def run(args):
                               ("MUSIC_trace_policy","MUSIC","common","BP trace policy","MUSIC trace policy")],
                 "std_density": [("MUSIC_station_weights","MUSIC","std_equal","Equal weights","Density weighted")],
                 "peak_equal": [("BP_station_weights","second_root_BP","common","Density weighted","Equal weights")],
-                "calibrated": [("BP_slowness","second_root_BP","common","Ordinary P times","Aftershock calibration"),
-                               ("MUSIC_slowness","MUSIC","common","Ordinary P times","Aftershock calibration")],
+                "ordinary": [("BP_slowness","second_root_BP","common","Aftershock calibration","Ordinary P times"),
+                             ("MUSIC_slowness","MUSIC","common","Aftershock calibration","Ordinary P times")],
             }
             for key,method,other,first,second in contrasts.get(trial, []):
+                panels = [(first, *option_trials[other][method]), (second, *treatments[method])]
+                if trial == "ordinary":
+                    panels.reverse()  # Put ordinary times on the left and the tested correction on the right.
                 option_pair(out, f"{prefix}_{key}", ev, args.array, method, geometry, valid, band, times,
-                            [(first,*option_trials[other][method]),(second,*treatments[method])],
-                            len(sid), not args.no_movie)
+                            panels, len(sid), not args.no_movie)
             if trial in {"common","std_equal"}:
                 option_trials[trial] = treatments
         peaks_rows.extend((trial, *r) for r in peakrows)
@@ -692,7 +696,7 @@ def run(args):
             ("neighbor_radius_km", opt["weight_radius_km"]),
             ("skipped_trials", " | ".join(skipped) or "none"),
             ("sebp_input", Path(opt["sebp_table"]).name if opt["sebp_table"] else "none"),
-            ("primary_travel_times", "Aftershock-calibrated" if opt["sebp_table"] and not args.matrix else "Ordinary 1-D P times"),
+            ("primary_travel_times", "Aftershock-calibrated" if opt["sebp_table"] else "Ordinary 1-D P times"),
             ("calibration_assessment", calibration_note),
         ],
     )

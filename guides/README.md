@@ -90,11 +90,11 @@ run_rupture_imaging --method compare --preset full --event Gorkha --azimuth 315 
 
 Add `--matrix` to test both trace normalizations, both weightings and a stricter first-P correlation cutoff on the same records. [Compare maps and movies for each processing choice](../validation/station-treatments/README.md)
 
-The Gorkha table transfers published aftershock picks to the European geometry. In leave-one-out tests the median error fell from 21.8 to 11.8 km, and one of four aftershocks moved farther from its catalog location. Use an event’s own calibration when available. [Calibration data and limitations](../validation/sebp/README.md) · [Custom station lists, weights and calibration tables](comparing-methods.md)
+The Gorkha table transfers published aftershock picks to the European geometry. In leave-one-out tests the median error fell from 21.7 to 11.8 km, and one of four aftershocks moved farther from its catalog location. An offline run checks the saved earlier earthquakes and aftershocks independently. The event page gives the actual search coverage and the correction used on each array. [Calibration data and limitations](../validation/sebp/README.md) · [Custom station lists, weights and calibration tables](comparing-methods.md)
 
 ## Fast and full settings
 
-Both P-wave presets use one-second source maps and fixed MUSIC windows every second. Regional BP evaluates the stack every 0.26 s at a 1 Hz upper corner. Fast uses a 4 km grid and ordinary P times. Full uses a 2 km grid, with a slowness correction where it passes independent location tests. The six-event CS reference studies use 8 and 4 km grids. In the general catalog comparison CS shares the 4 or 2 km BP/MUSIC grid. [BP time-sampling test](../validation/beam-interval/README.md) · [CS presets](compressive-sensing.md)
+Both P-wave presets use one-second source maps and fixed MUSIC windows every second. Regional BP evaluates the stack every 0.26 s at a 1 Hz upper corner. Fast uses a 4 km grid and ordinary P times. Full uses a 2 km grid, with a slowness correction where it passes independent location tests. The six-event full comparisons use the same 2 km source grid for BP, MUSIC and CS. Reproductions of a published CS calculation retain the authors’ grid. [BP time-sampling test](../validation/beam-interval/README.md) · [CS presets](compressive-sensing.md)
 
 **Measured elapsed time on two CPU cores.** The first three rows include BP and MUSIC with station and source figures, the point-source response and three movies. The Tohoku row also includes CS. The clock starts with the aligned waveforms on disk. The rows time the same event, array, passband and duration at each grid spacing.
 

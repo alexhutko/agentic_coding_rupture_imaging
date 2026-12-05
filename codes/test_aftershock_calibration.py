@@ -12,6 +12,52 @@ import sebp
 
 
 class AftershockLocations(unittest.TestCase):
+    def test_offline_search_uses_saved_aftershocks_when_earlier_catalog_is_missing(self):
+        from unittest.mock import Mock
+
+        event = dict(time="2020-01-01T00:00:00Z", lat=35., lon=140., depth=12., mag=7.5)
+        header = "id\ttime\tlatitude\tlongitude\tdepth\tmag\tstatus\n"
+        saved = header + ("after\t2020-01-03T00:00:00Z\t35\t140\t12\t5.4\treviewed\n"
+                          "distant\t2020-01-04T00:00:00Z\t55\t140\t12\t5.5\treviewed\n")
+        service = Mock(offline=True)
+        service.fetch.side_effect = FileNotFoundError("offline")
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            original = root / "candidate_origins.tsv"
+            original.write_text(saved)
+            found = calibration.candidates(event, root, service, "both")
+            self.assertEqual([(r["id"], r["period"]) for r in found], [("after", "after")])
+            self.assertEqual(original.read_text(), saved)
+            self.assertEqual(calibration.candidates(event, root, service, "prior"), [])
+            original.unlink()
+            service.fetch.side_effect = [FileNotFoundError("missing earlier search"),
+                                         saved.partition("distant")[0].replace("\t", ",").encode()]
+            found = calibration.candidates(event, root, service, "both")
+            self.assertEqual([r["id"] for r in found], ["after"])
+            self.assertEqual(calibration.read_rows(root / "origin_search_coverage.tsv")[1]["source"], "ComCat search")
+
+    def test_same_earthquake_recorded_for_another_mainshock_is_reused_offline(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            donor, target = root / "before", root / "after"
+            for folder in ("all_routes", "stations", "waveforms"):
+                (donor / folder).mkdir(parents=True, exist_ok=True)
+            sid = "IU.TEST.00.BHZ"
+            channels = "net\tsta\tloc\tcha\tlat\tlon\tprovider\nIU\tTEST\t00\tBHZ\t10\t20\tEarthScope\n"
+            (donor / "all_routes/federated_channels.tsv").write_text(channels)
+            for file in ("waveforms/" + sid + ".mseed", "stations/" + sid + ".xml"):
+                (donor / file).write_bytes(b"original")
+            with (patch.object(calibration, "Cache") as service,
+                  patch.object(calibration.bp_stack, "tt_table", return_value=([30, 90], [300, 790])),
+                  patch.object(calibration.bp_data, "acquire_observations") as acquire,
+                  patch.object(calibration.bp_data, "find_stations", return_value=({"dist":np.array([55.])}, None))):
+                calibration.observations({"id":"aftershock", "depth":20}, target, {sid}, root, root, True, [donor])
+            self.assertEqual((target / "federated_channels.tsv").read_text(), channels)
+            self.assertEqual((target / ("waveforms/" + sid + ".mseed")).read_bytes(), b"original")
+            self.assertEqual((target / ("stations/" + sid + ".xml")).read_bytes(), b"original")
+            self.assertTrue(acquire.call_args.kwargs["cache_only"])
+            service.return_value.verify_earthscope.assert_not_called()
+
     def test_prior_search_cannot_admit_a_later_catalog_event(self):
         from unittest.mock import Mock
 

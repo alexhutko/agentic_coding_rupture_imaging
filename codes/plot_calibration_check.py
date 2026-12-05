@@ -211,7 +211,9 @@ def gorkha_mainshock(out):
     fig,(ax,bx)=plt.subplots(1,2,figsize=(9.6,4.4),gridspec_kw={"width_ratios":[1.65,1]})
     fig.subplots_adjust(left=.08,right=.98,bottom=.27,top=.80,wspace=.33)
     fig.suptitle(f"2015-04-25 M7.8 Gorkha  ·  Europe (N={n})",fontsize=15)
-    for name,label,color in (("common","Ordinary iasp91","#384855"),("calibrated","Slowness corrected","#a23d26")):
+    ordinary, corrected = (("ordinary", "common") if any(r["trial"] == "ordinary" for r in lobes)
+                           else ("common", "calibrated"))
+    for name,label,color in ((ordinary,"Ordinary iasp91","#384855"),(corrected,"Slowness corrected","#a23d26")):
         series=[r for r in lobes if r["trial"]==name and r["method"]=="MUSIC" and float(r["contour_fraction"])==.5]
         t=np.array([float(r["source_time_s"]) for r in series])
         d=np.array([np.hypot(float(r["east_km"]),float(r["north_km"])) for r in series])

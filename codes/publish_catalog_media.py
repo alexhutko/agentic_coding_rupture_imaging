@@ -177,6 +177,9 @@ def prepare(row):
         "![Stations retained by each array](" + preview + ")",
         caption + f" [Full-resolution station map]({station_fig})",
     ]
+    matched = f"catalog_comparisons/{name[:4]}/{name}/full/README.md"
+    if (ROOT / matched).is_file():
+        text.append(f"[BP, MUSIC and CS on the same stations](../../../{matched})")
     if (ROOT / "reference_results" / name / "README.md").is_file():
         text.append(
             f"[Development arrays and independent comparisons](../../../reference_results/{name}/README.md)"
@@ -229,6 +232,9 @@ def prepare(row):
             f"## {title} (N={a['n_used']})",
             f"N stations = {a['n_used']}. P-wave passband {a['fmin']:g}–{a['fmax']:g} Hz.",
         ]
+        travel = "Calibrated P times" if a.get("travel_times") == "SEBP" else "Ordinary iasp91 P times"
+        if a.get("calibration_assessment"):
+            section[1] += f" {travel}. {a['calibration_assessment'].rstrip('.')}."
         for key, label in PANELS:
             stem = event_filename(ev, key + "_" + a["name"])
             fn, cap = copy_media(src, dst, stem, key == "anim", manifest)

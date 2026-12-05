@@ -477,6 +477,12 @@ def refresh():
         lines[lines.index(next(line for line in lines if line.startswith("Other event outcomes")))] = (
             f"Native BP in progress  {rebuilt['imaging']} imaging | {rebuilt['awaiting cached selection']} failed requests awaiting "
             f"selection from disk | {restored_from_cache} imaged from those cached records")
+    review = STATE / "comparison-revision"
+    if current_release.exists() and (review / "calibration-audit").is_dir():
+        ncal = sum(not file.name.endswith(".work.json") for file in (review / "calibration-audit").glob("*.json"))
+        nwin = sum(1 for _ in (review / "catalog-MCCC/small").glob("*/attempts.tsv"))
+        lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
+                     f"Catalog validation     {ncal}/{len(catalog)} travel-time checks | {nwin}/{len(catalog)} first-P window checks")
     gallery = STATE / "catalog-media-published.json"
     if paired and not current_release.exists() and not (STATE/"revision-production-hold").exists():
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
@@ -628,12 +634,12 @@ if __name__ == "__main__":
             if not scheduled_report_due(scheduled, prior.get("stamp", 0)):
                 sys.exit()
         refresh()
-    with lock(STATE / "lock"):
-        publish()
     if action == "tick" and (STATE / "daily-waveform-map").is_file():
         with (STATE/"daily-station-map.log").open("a") as log:
             subprocess.Popen([sys.executable, str(REPO/"resource_monitoring/update_station_map.py")],
                              cwd=REPO, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
+    with lock(STATE / "lock"):
+        publish()
     if action == "tick" and (STATE / "catalog-media-publish").is_file():
         # The next tick is already scheduled. A transfer cannot hold up the
         # handoff on the next clock boundary or compete with a current upload.
