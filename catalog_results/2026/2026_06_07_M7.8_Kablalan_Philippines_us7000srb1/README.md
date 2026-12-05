@@ -6,13 +6,15 @@ Origin 2026-06-07T23:37:41.970000Z at 5.599°, 125.056°, depth 57.0 km. [USGS e
 
 Station coverage for the M7.8 Kablalan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kablalan_Philippines_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/README.md)
+
 Kablalan Philippines. Figure 5. All arrays for the event of 2026-06-07T23:37:41 (M 7.8). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Kablalan_Philippines_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Alaska (azimuth 15°) (N=238)
 
-N stations = 238. P-wave passband 0.25–1 Hz.
+N stations = 238. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_AK_az015.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Kablalan Philippines. The opening and closing frames show time-integrated
 
 ## Europe (azimuth 325°) (N=63)
 
-N stations = 63. P-wave passband 0.25–1 Hz.
+N stations = 63. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_EU_az325.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Kablalan Philippines. The opening and closing frames show time-integrated
 
 ## Pacific (azimuth 95°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_PAC_az095.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Kablalan Philippines. The opening and closing frames show time-integrated
 
 ## West Asia (azimuth 308°) (N=53)
 
-N stations = 53. P-wave passband 0.25–1 Hz.
+N stations = 53. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_WA_az308.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Kablalan Philippines. The opening and closing frames show time-integrated
 
 ## Global (GSN) (N=19)
 
-N stations = 19. P-wave passband 0.05–0.25 Hz.
+N stations = 19. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kablalan_Philippines_fig1_data_GLOBAL_LF.pdf)**
 

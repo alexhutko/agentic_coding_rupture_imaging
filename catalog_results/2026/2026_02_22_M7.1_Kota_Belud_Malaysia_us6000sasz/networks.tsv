@@ -1,7 +1,7 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-A0	4	Armenian National Seismic Network	10.7914/SN/A0	https://www.fdsn.org/networks/detail/A0/
+A0	5	Armenian National Seismic Network	10.7914/SN/A0	https://www.fdsn.org/networks/detail/A0/
 A2	4	Armenian Seismological Network	10.7914/SN/A2	https://www.fdsn.org/networks/detail/A2/
-AB	15	National Seismic Network of Azerbaijan		https://www.fdsn.org/networks/detail/AB/
+AB	16	National Seismic Network of Azerbaijan		https://www.fdsn.org/networks/detail/AB/
 AF	1	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 AK	114	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	4	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
@@ -14,13 +14,13 @@ CQ	11	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/
 EE	5	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
 FN	8	Northern Finland Seismological Network	10.14470/SA879454	https://www.fdsn.org/networks/detail/FN/
 G	7	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GE	14	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GE	15	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GO	14	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
 GX	1	GFZ Affiliated Stations		https://www.fdsn.org/networks/detail/GX/
 HA	16	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/networks/detail/HA/
 HC	8	Seismological Network of Crete	10.7914/SN/HC	https://www.fdsn.org/networks/detail/HC/
 HE	17	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
-HL	31	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
+HL	32	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
 HP	13	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
 HT	24	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
 HU	1	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
