@@ -6,11 +6,13 @@ Origin 2010-09-03T16:35:47.770000Z at -43.522°, 171.830°, depth 12.0 km. [USGS
 
 Station coverage for the M7.0 Methven New Zealand earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Methven_New_Zealand_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md)
+
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## South America (azimuth 155°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Methven_New_Zealand_fig1_data_SA_az155.pdf)**
 

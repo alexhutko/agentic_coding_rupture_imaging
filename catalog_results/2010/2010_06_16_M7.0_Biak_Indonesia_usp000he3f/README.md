@@ -6,13 +6,15 @@ Origin 2010-06-16T03:16:27.550000Z at -2.174°, 136.543°, depth 18.0 km. [USGS 
 
 Station coverage for the M7.0 Biak Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Biak_Indonesia_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md)
+
 Biak Indonesia. Figure 5. All arrays for the event of 2010-06-16T03:16:27 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Biak_Indonesia_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Asia (azimuth 330°) (N=51)
 
-N stations = 51. P-wave passband 0.25–1 Hz.
+N stations = 51. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Biak_Indonesia_fig1_data_AS_az330.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Biak Indonesia. The opening and closing frames show time-integrated relat
 
 ## Alaska (azimuth 10°) (N=79)
 
-N stations = 79. P-wave passband 0.25–1 Hz.
+N stations = 79. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Biak_Indonesia_fig1_data_AK_az010.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Biak Indonesia. The opening and closing frames show time-integrated relat
 
 ## Antarctica (azimuth 185°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Biak_Indonesia_fig1_data_ANT_az185.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Biak Indonesia. The opening and closing frames show time-integrated relat
 
 ## Japan and Korea (azimuth 353°) (N=27)
 
-N stations = 27. P-wave passband 0.25–1 Hz.
+N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Biak_Indonesia_fig1_data_JK_az353.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Biak Indonesia. The opening and closing frames show time-integrated relat
 
 ## Global (GSN) (N=17)
 
-N stations = 17. P-wave passband 0.05–0.25 Hz.
+N stations = 17. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Biak_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

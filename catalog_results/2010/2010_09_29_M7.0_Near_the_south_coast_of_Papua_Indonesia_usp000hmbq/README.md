@@ -6,13 +6,15 @@ Origin 2010-09-29T17:11:25.940000Z at -4.963°, 133.760°, depth 26.0 km. [USGS 
 
 Station coverage for the M7.0 Near the south coast of Papua Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Near_the_south_coast_of_Papua_Indonesia_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/full/README.md)
+
 Near the south coast of Papua Indonesia. Figure 5. All arrays for the event of 2010-09-29T17:11:25 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Near_the_south_coast_of_Papua_Indonesia_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Asia (azimuth 335°) (N=192)
 
-N stations = 192. P-wave passband 0.25–1 Hz.
+N stations = 192. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_AS_az335.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Near the south coast of Papua Indonesia. The opening and closing frames s
 
 ## Australia (azimuth 125°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_AU_az125.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Near the south coast of Papua Indonesia. The opening and closing frames s
 
 ## Alaska (azimuth 30°) (N=68)
 
-N stations = 68. P-wave passband 0.25–1 Hz.
+N stations = 68. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_AK_az030.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Near the south coast of Papua Indonesia. The opening and closing frames s
 
 ## Asia (azimuth 285°) (N=49)
 
-N stations = 49. P-wave passband 0.25–1 Hz.
+N stations = 49. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_AS_az285.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Near the south coast of Papua Indonesia. The opening and closing frames s
 
 ## Antarctica (azimuth 180°) (N=43)
 
-N stations = 43. P-wave passband 0.25–1 Hz.
+N stations = 43. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_ANT_az180.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Near the south coast of Papua Indonesia. The opening and closing frames s
 
 ## Japan and Korea (azimuth 358°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_JK_az358.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Near the south coast of Papua Indonesia. The opening and closing frames s
 
 ## Southeast Asia (azimuth 295°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_SEA_az295.pdf)**
 
@@ -180,7 +182,7 @@ Movie. Near the south coast of Papua Indonesia. The opening and closing frames s
 
 ## Global (GSN) (N=33)
 
-N stations = 33. P-wave passband 0.05–0.25 Hz.
+N stations = 33. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 5 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Near_the_south_coast_of_Papua_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

@@ -6,13 +6,15 @@ Origin 2010-05-27T17:14:46.570000Z at -13.698°, 166.643°, depth 31.0 km. [USGS
 
 Station coverage for the M7.2 Sola Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Sola_Vanuatu_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md)
+
 Sola Vanuatu. Figure 5. All arrays for the event of 2010-05-27T17:14:46 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Sola_Vanuatu_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Alaska (azimuth 35°) (N=193)
 
-N stations = 193. P-wave passband 0.25–1 Hz.
+N stations = 193. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_AK_az035.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Northeast China (azimuth 320°) (N=203)
 
-N stations = 203. P-wave passband 0.25–1 Hz.
+N stations = 203. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_NEC_az320.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Antarctica (azimuth 185°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_ANT_az185.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Japan and Korea (azimuth 330°) (N=42)
 
-N stations = 42. P-wave passband 0.25–1 Hz.
+N stations = 42. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_JK_az330.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Southeast Asia (azimuth 291°) (N=22)
 
-N stations = 22. P-wave passband 0.25–1 Hz.
+N stations = 22. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_SEA_az291.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Sola Vanuatu. The opening and closing frames show time-integrated relativ
 
 ## Global (GSN) (N=39)
 
-N stations = 39. P-wave passband 0.05–0.25 Hz.
+N stations = 39. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Sola_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 

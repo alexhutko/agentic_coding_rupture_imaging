@@ -6,13 +6,15 @@ Origin 2010-02-26T20:31:26.970000Z at 25.930°, 128.425°, depth 25.0 km. [USGS 
 
 Station coverage for the M7.0 Katsuren haebaru Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Katsuren_haebaru_Japan_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md)
+
 Katsuren haebaru Japan. Figure 5. All arrays for the event of 2010-02-26T20:31:26 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Katsuren_haebaru_Japan_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 315°) (N=233)
 
-N stations = 233. P-wave passband 0.25–1 Hz.
+N stations = 233. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Katsuren_haebaru_Japan_fig1_data_EU_az315.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Katsuren haebaru Japan. The opening and closing frames show time-integrat
 
 ## Alaska (azimuth 20°) (N=95)
 
-N stations = 95. P-wave passband 0.25–1 Hz.
+N stations = 95. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Katsuren_haebaru_Japan_fig1_data_AK_az020.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Katsuren haebaru Japan. The opening and closing frames show time-integrat
 
 ## Australia (azimuth 160°) (N=28)
 
-N stations = 28. P-wave passband 0.25–1 Hz.
+N stations = 28. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Katsuren_haebaru_Japan_fig1_data_AU_az160.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Katsuren haebaru Japan. The opening and closing frames show time-integrat
 
 ## Europe (azimuth 0°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Katsuren_haebaru_Japan_fig1_data_EU_az000.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Katsuren haebaru Japan. The opening and closing frames show time-integrat
 
 ## West Asia (azimuth 309°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Katsuren_haebaru_Japan_fig1_data_WA_az309.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Katsuren haebaru Japan. The opening and closing frames show time-integrat
 
 ## Global (GSN) (N=13)
 
-N stations = 13. P-wave passband 0.05–0.25 Hz.
+N stations = 13. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Katsuren_haebaru_Japan_fig1_data_GLOBAL_LF.pdf)**
 

@@ -6,13 +6,15 @@ Origin 2010-06-12T19:26:50.460000Z at 7.881°, 91.936°, depth 35.0 km. [USGS ev
 
 Station coverage for the M7.5 Nicobar Islands India region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Nicobar_Islands_India_region_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/full/README.md)
+
 Nicobar Islands India region. Figure 5. All arrays for the event of 2010-06-12T19:26:50 (M 7.5). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Nicobar_Islands_India_region_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 325°) (N=172)
 
-N stations = 172. P-wave passband 0.25–1 Hz.
+N stations = 172. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Nicobar_Islands_India_region_fig1_data_EU_az325.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Nicobar Islands India region. The opening and closing frames show time-in
 
 ## Northeast China (azimuth 35°) (N=64)
 
-N stations = 64. P-wave passband 0.25–1 Hz.
+N stations = 64. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Nicobar_Islands_India_region_fig1_data_NEC_az035.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Nicobar Islands India region. The opening and closing frames show time-in
 
 ## Australia (azimuth 130°) (N=23)
 
-N stations = 23. P-wave passband 0.25–1 Hz.
+N stations = 23. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Nicobar_Islands_India_region_fig1_data_AU_az130.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Nicobar Islands India region. The opening and closing frames show time-in
 
 ## Africa (azimuth 260°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Nicobar_Islands_India_region_fig1_data_AF_az260.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Nicobar Islands India region. The opening and closing frames show time-in
 
 ## Japan and Korea (azimuth 39°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Nicobar_Islands_India_region_fig1_data_JK_az039.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Nicobar Islands India region. The opening and closing frames show time-in
 
 ## West Asia (azimuth 313°) (N=13)
 
-N stations = 13. P-wave passband 0.25–1 Hz.
+N stations = 13. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Nicobar_Islands_India_region_fig1_data_WA_az313.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Nicobar Islands India region. The opening and closing frames show time-in
 
 ## Global (GSN) (N=29)
 
-N stations = 29. P-wave passband 0.05–0.25 Hz.
+N stations = 29. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Nicobar_Islands_India_region_fig1_data_GLOBAL_LF.pdf)**
 

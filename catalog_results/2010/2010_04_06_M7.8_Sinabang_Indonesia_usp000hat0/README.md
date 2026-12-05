@@ -6,13 +6,15 @@ Origin 2010-04-06T22:15:01.580000Z at 2.383°, 97.048°, depth 31.0 km. [USGS ev
 
 Station coverage for the M7.8 Sinabang Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Sinabang_Indonesia_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.md)
+
 Sinabang Indonesia. Figure 5. All arrays for the event of 2010-04-06T22:15:01 (M 7.8). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Sinabang_Indonesia_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## Europe (azimuth 325°) (N=268)
 
-N stations = 268. P-wave passband 0.25–1 Hz.
+N stations = 268. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_EU_az325.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Northeast China (azimuth 25°) (N=44)
 
-N stations = 44. P-wave passband 0.25–1 Hz.
+N stations = 44. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_NEC_az025.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Australia (azimuth 130°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_AU_az130.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Africa (azimuth 260°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_AF_az260.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Japan and Korea (azimuth 35°) (N=19)
 
-N stations = 19. P-wave passband 0.25–1 Hz.
+N stations = 19. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_JK_az035.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## West Asia (azimuth 311°) (N=30)
 
-N stations = 30. P-wave passband 0.25–1 Hz.
+N stations = 30. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_WA_az311.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Sinabang Indonesia. The opening and closing frames show time-integrated r
 
 ## Global (GSN) (N=30)
 
-N stations = 30. P-wave passband 0.05–0.25 Hz.
+N stations = 30. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sinabang_Indonesia_fig1_data_GLOBAL_LF.pdf)**
 

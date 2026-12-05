@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Northeast China (azimuth 15°) (N=64)
 
-N stations = 64. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 64. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panubigan_Philippines_fig1_data_NEC_az015.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Panubigan Philippines. The opening and closing frames show time-integrate
 
 ## Asia (azimuth 305°) (N=79)
 
-N stations = 79. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 79. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panubigan_Philippines_fig1_data_AS_az305.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Panubigan Philippines. The opening and closing frames show time-integrate
 
 ## Australia (azimuth 135°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panubigan_Philippines_fig1_data_AU_az135.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Panubigan Philippines. The opening and closing frames show time-integrate
 
 ## West Asia (azimuth 311°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panubigan_Philippines_fig1_data_WA_az311.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Panubigan Philippines. The opening and closing frames show time-integrate
 
 ## Global (GSN) (N=20)
 
-N stations = 20. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Panubigan_Philippines_fig1_data_GLOBAL_LF.pdf)**
 

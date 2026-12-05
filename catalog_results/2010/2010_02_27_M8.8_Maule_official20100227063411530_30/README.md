@@ -6,13 +6,15 @@ Origin 2010-02-27T06:34:11.530000Z at -36.122°, -72.898°, depth 22.9 km. [USGS
 
 Station coverage for the M8.8 Maule, Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Maule_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md)
+
 Maule, Chile. Figure 5. All arrays for the event of 2010-02-27T06:34:11 (M 8.8). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Maule_fig5_arrays.pdf)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 345°) (N=803)
 
-N stations = 803. P-wave passband 0.25–1 Hz.
+N stations = 803. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withheld locations do not establish an improvement.
 
 **[Stations and P seismograms](Maule_fig1_data_NA_az345.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Maule, Chile. The opening and closing frames show time-integrated relativ
 
 ## Pacific (azimuth 230°) (N=43)
 
-N stations = 43. P-wave passband 0.25–1 Hz.
+N stations = 43. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Maule_fig1_data_PAC_az230.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Maule, Chile. The opening and closing frames show time-integrated relativ
 
 ## Antarctica (azimuth 175°) (N=51)
 
-N stations = 51. P-wave passband 0.25–1 Hz.
+N stations = 51. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Maule_fig1_data_ANT_az175.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Maule, Chile. The opening and closing frames show time-integrated relativ
 
 ## South America (azimuth 35°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Maule_fig1_data_SA_az035.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Maule, Chile. The opening and closing frames show time-integrated relativ
 
 ## Africa (azimuth 95°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz.
+N stations = 15. P-wave passband 0.25–1 Hz. Calibrated P times. Calibration earthquakes, 5 withheld locations, median error 24.1 to 7.7 km.
 
 **[Stations and P seismograms](Maule_fig1_data_AF_az095.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Maule, Chile. The opening and closing frames show time-integrated relativ
 
 ## Caribbean (azimuth 355°) (N=34)
 
-N stations = 34. P-wave passband 0.25–1 Hz.
+N stations = 34. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Maule_fig1_data_CAR_az355.pdf)**
 
@@ -156,7 +158,7 @@ Movie. Maule, Chile. The opening and closing frames show time-integrated relativ
 
 ## Global (GSN) (N=13)
 
-N stations = 13. P-wave passband 0.05–0.25 Hz.
+N stations = 13. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Maule_fig1_data_GLOBAL_LF.pdf)**
 

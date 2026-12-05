@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 40°) (N=187)
 
-N stations = 187. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 187. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_EU_az040.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Sierra El Mayor B C Mexico. The opening and closing frames show time-inte
 
 ## South America (azimuth 125°) (N=12)
 
-N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_SA_az125.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Sierra El Mayor B C Mexico. The opening and closing frames show time-inte
 
 ## Alaska (azimuth 320°) (N=74)
 
-N stations = 74. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 74. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_AK_az320.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Sierra El Mayor B C Mexico. The opening and closing frames show time-inte
 
 ## Europe (azimuth 0°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_EU_az000.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Sierra El Mayor B C Mexico. The opening and closing frames show time-inte
 
 ## Japan and Korea (azimuth 316°) (N=15)
 
-N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 15. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_JK_az316.pdf)**
 
@@ -134,7 +134,7 @@ Movie. Sierra El Mayor B C Mexico. The opening and closing frames show time-inte
 
 ## Global (GSN) (N=21)
 
-N stations = 21. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 21. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Sierra_El_Mayor_B_C_Mexico_fig1_data_GLOBAL_LF.pdf)**
 

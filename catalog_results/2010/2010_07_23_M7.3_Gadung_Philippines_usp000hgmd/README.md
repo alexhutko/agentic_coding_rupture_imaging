@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 10°) (N=77)
 
-N stations = 77. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 77. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Gadung_Philippines_fig1_data_AK_az010.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Gadung Philippines. The opening and closing frames show time-integrated r
 
 ## Europe (azimuth 305°) (N=34)
 
-N stations = 34. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 34. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Gadung_Philippines_fig1_data_EU_az305.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Gadung Philippines. The opening and closing frames show time-integrated r
 
 ## Asia (azimuth 320°) (N=26)
 
-N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Gadung_Philippines_fig1_data_AS_az320.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Gadung Philippines. The opening and closing frames show time-integrated r
 
 ## Australia (azimuth 165°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Gadung_Philippines_fig1_data_AU_az165.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Gadung Philippines. The opening and closing frames show time-integrated r
 
 ## Japan and Korea (azimuth 5°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Gadung_Philippines_fig1_data_JK_az005.pdf)**
 
