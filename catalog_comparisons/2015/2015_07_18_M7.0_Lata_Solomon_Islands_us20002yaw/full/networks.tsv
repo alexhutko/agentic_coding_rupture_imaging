@@ -1,0 +1,32 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1U	3	Mt. Paektu Seismic Network	10.7914/SN/1U_2013	https://www.fdsn.org/networks/detail/1U_2013/
+5F	5	Magnetotelluric and seismic investigation of arc melt generation, delivery, and storage beneath Okmok Volcano	10.7914/SN/5F_2015	https://www.fdsn.org/networks/detail/5F_2015/
+5K	1	Wanrong Network	10.14470/0X7560499728	https://www.fdsn.org/networks/detail/5K_2015/
+7D	1	Cascadia Initiative Community Experiment - OBS Component	10.7914/SN/7D_2011	https://www.fdsn.org/networks/detail/7D_2011/
+9C	2	Aleutian Array of Arrays	10.7914/SN/9C_2014	https://www.fdsn.org/networks/detail/9C_2014/
+AE	1	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
+AK	88	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	8	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	18	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AZ	11	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+BC	7	Red Sísmica del Noroeste de México	10.7914/SN/BC	https://www.fdsn.org/networks/detail/BC/
+C8	8	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
+CB	17	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+CC	9	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
+CN	43	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
+HV	7	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
+IC	10	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	7	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IO	1	International OGS Network	10.7914/SN/IO	https://www.fdsn.org/networks/detail/IO/
+IU	9	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IW	1	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
+JP	15	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+LB	1	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
+MI	1	USGS Northern Mariana Islands Network	10.7914/SN/MI	https://www.fdsn.org/networks/detail/MI/
+NN	21	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NY	5	Yukon-Northwest Seismic Network	10.7914/SN/NY	https://www.fdsn.org/networks/detail/NY/
+XN	1	Gorkha Earthquake 2015	10.14470/KA7560056170	https://www.fdsn.org/networks/detail/XN_2015/
+ZO	3	HiK-NET temporary experiment (RESIF-SISMOB)	10.15778/RESIF.ZO2014	https://www.fdsn.org/networks/detail/ZO_2014/

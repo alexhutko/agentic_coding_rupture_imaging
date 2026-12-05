@@ -1,4 +1,4 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-us100044lp	2015-12-07T10:04:58.310Z	38.6494	73.2011	19.87	5.4	5.7	reviewed
-us20004fzu	2015-12-09T19:17:38.330Z	38.3722	72.8574	10	5	5.4	reviewed
-us10004e8c	2016-01-13T21:37:37.050Z	38.7327	73.2032	13.3	5	5.7	reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+us100044lp	2015-12-07T10:04:58.310Z	38.6494	73.2011	19.87	5.4	5.7	reviewed	after
+us10004e8c	2016-01-13T21:37:37.050Z	38.7327	73.2032	13.3	5	5.7	reviewed	after
+us20004fzu	2015-12-09T19:17:38.330Z	38.3722	72.8574	10	5	5.4	reviewed	after

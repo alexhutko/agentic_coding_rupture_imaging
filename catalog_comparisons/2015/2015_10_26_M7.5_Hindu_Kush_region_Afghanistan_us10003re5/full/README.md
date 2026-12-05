@@ -2,7 +2,7 @@
 
 2015-10-26. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md)
 
 ![Station arrays for Hindu Kush region Afghanistan](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_station_arrays.png)
 

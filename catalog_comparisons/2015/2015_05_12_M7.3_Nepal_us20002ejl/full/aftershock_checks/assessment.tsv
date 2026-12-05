@@ -1,8 +1,9 @@
 array_or_aftershock	assessment
-EU_az315	No archived list of nearby earthquakes for this event.
-AK_az035	No archived list of nearby earthquakes for this event.
-AU_az130	No archived list of nearby earthquakes for this event.
-AF_az225	No archived list of nearby earthquakes for this event.
-AK_az000	No archived list of nearby earthquakes for this event.
-WA_az296	No archived list of nearby earthquakes for this event.
-GLOBAL_LF	No archived list of nearby earthquakes for this event.
+Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 2 (Previously selected earthquakes on disk)
+EU_az315	2 eligible nearby earthquakes in the available archived records
+AK_az035	2 eligible nearby earthquakes in the available archived records
+AU_az130	2 eligible nearby earthquakes in the available archived records
+AF_az225	2 eligible nearby earthquakes in the available archived records
+AK_az000	2 eligible nearby earthquakes in the available archived records
+WA_az296	2 eligible nearby earthquakes in the available archived records
+GLOBAL_LF	2 eligible nearby earthquakes in the available archived records

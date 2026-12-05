@@ -2,7 +2,7 @@
 
 2015-11-24. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md)
 
 ![Station arrays for Inapari Peru](2015_11_24_M7.6_Inapari_Peru_us100040ww_station_arrays.png)
 

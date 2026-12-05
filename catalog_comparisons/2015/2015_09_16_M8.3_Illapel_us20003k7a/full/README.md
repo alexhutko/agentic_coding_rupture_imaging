@@ -2,7 +2,7 @@
 
 2015-09-16. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md)
 
 ![Station arrays for Illapel, Chile](2015_09_16_M8.3_Illapel_us20003k7a_station_arrays.png)
 
