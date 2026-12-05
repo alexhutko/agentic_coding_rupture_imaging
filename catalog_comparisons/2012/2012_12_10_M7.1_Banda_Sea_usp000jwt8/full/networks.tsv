@@ -1,0 +1,34 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+2F	47	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2011/
+3E	4	Mauritius Seismic Land Station	10.14470/8R7567391163	https://www.fdsn.org/networks/detail/3E_2012/
+5C	22	TIPTIMON TAJIKISTAN	10.14470/0P7567352807	https://www.fdsn.org/networks/detail/5C_2012/
+AK	5	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	3	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	5	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AV	2	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+CK	3	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
+DY	1	Polar Seismic Italian Network	10.13127/sd/n2im7z-ttv	https://www.fdsn.org/networks/detail/DY/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
+HV	5	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
+IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	14	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	10	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	5	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+KC	1	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
+KN	9	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KR	5	Kyrgyz Digital Network	10.7914/SN/KR	https://www.fdsn.org/networks/detail/KR/
+KZ	8	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+NZ	7	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
+PF	2	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PT	6	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
+RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
+S1	2	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+TM	3	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+XL	53	Central Mongolia Seismic Experiment	10.7914/SN/XL_2012	https://www.fdsn.org/networks/detail/XL_2012/
+YV	41	RUM-RHUM	10.15778/RESIF.YV2011	https://www.fdsn.org/networks/detail/YV_2011/
+ZE	19	SELASOMA Project,  Madagascar 2012-2014	10.14470/MR7567431421	https://www.fdsn.org/networks/detail/ZE_2012/

@@ -1,5 +1,5 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000jqz0	2012-08-28T06:08:16.100Z	12.458	-88.654	35	5.5		reviewed
-usp000jqz9	2012-08-28T08:53:36.880Z	11.978	-88.706	35	5.3		reviewed
-usp000ju9e	2012-10-21T20:44:15.000Z	12.59	-88.332	38.2	5.1		reviewed
-usp000ju9c	2012-10-21T20:28:17.000Z	12.562	-88.337	36	5.4		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000jqz0	2012-08-28T06:08:16.100Z	12.458	-88.654	35	5.5		reviewed	after
+usp000ju9c	2012-10-21T20:28:17.000Z	12.562	-88.337	36	5.4		reviewed	after
+usp000jqz9	2012-08-28T08:53:36.880Z	11.978	-88.706	35	5.3		reviewed	after
+usp000ju9e	2012-10-21T20:44:15.000Z	12.59	-88.332	38.2	5.1		reviewed	after

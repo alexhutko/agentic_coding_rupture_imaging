@@ -1,0 +1,7 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+2G	1	Testing of the effectiveness of incorporating seismic data in seismic hazard assessment within a traditional field course	10.7914/SN/2G_2010	https://www.fdsn.org/networks/detail/2G_2010/
+AK	9	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	3	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+CC	6	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
+CN	12	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/

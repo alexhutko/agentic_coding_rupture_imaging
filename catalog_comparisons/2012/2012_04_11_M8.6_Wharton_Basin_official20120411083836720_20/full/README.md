@@ -2,7 +2,7 @@
 
 2012-04-11. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
 
 ![Station arrays for Wharton Basin](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_station_arrays.png)
 

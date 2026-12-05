@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000jus5	72	67	43	43	42	41
 usp000junx	72	72	2	2	2	0
-usp000juqh	72	69	2	2	2	0
-usp000jv0z	72	69	6	3	1	0
-usp000jvgy	72	69	8	6	0	0
 usp000jukb	72	70	1	1	1	0
 usp000junv	72	70	1	1	1	0
 usp000jutd	72	69	1	1	1	0
+usp000jv0z	72	69	6	3	1	0
+usp000jvgy	72	69	8	6	0	0
+usp000juqh	72	69	2	2	2	0

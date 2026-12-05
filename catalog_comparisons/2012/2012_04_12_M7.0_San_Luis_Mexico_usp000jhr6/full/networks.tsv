@@ -1,0 +1,12 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+1E	1	ELLITE		https://www.fdsn.org/networks/detail/1E_2010/
+5E	1	MINAS	10.14470/ab466166	https://www.fdsn.org/networks/detail/5E_2011/
+AK	39	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+BL	6	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+CN	9	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CU	1	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
+CX	6	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
+DR	1	Centro Nacional de Sismologia	10.7914/SN/DR	https://www.fdsn.org/networks/detail/DR/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+IQ	3	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=IQ

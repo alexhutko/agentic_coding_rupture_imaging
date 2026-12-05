@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000jus5	2012-10-30T02:49:02.270Z	52.365	-131.902	9	6.2		reviewed
-usp000junx	2012-10-28T19:03:21.850Z	52.834	-132.667	10	5.4		reviewed
-usp000juqh	2012-10-29T11:07:15.000Z	51.952	-131.182	10	5		reviewed
-usp000jv0z	2012-11-04T12:27:32.000Z	52.214	-132.557	5	5.1		reviewed
-usp000jvgy	2012-11-13T04:55:45.000Z	52.705	-132.033	22.3	5.1		reviewed
-usp000jukb	2012-10-28T06:16:52.140Z	52.335	-131.36	10	5.2		reviewed
-usp000junv	2012-10-28T18:57:31.300Z	52.472	-132.374	10	5.2		reviewed
-usp000jutd	2012-10-30T14:10:59.000Z	52.299	-132.227	10	5.1		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000jus5	2012-10-30T02:49:02.270Z	52.365	-131.902	9	6.2		reviewed	after
+usp000junx	2012-10-28T19:03:21.850Z	52.834	-132.667	10	5.4		reviewed	after
+usp000jukb	2012-10-28T06:16:52.140Z	52.335	-131.36	10	5.2		reviewed	after
+usp000junv	2012-10-28T18:57:31.300Z	52.472	-132.374	10	5.2		reviewed	after
+usp000jutd	2012-10-30T14:10:59.000Z	52.299	-132.227	10	5.1		reviewed	after
+usp000jv0z	2012-11-04T12:27:32.000Z	52.214	-132.557	5	5.1		reviewed	after
+usp000jvgy	2012-11-13T04:55:45.000Z	52.705	-132.033	22.3	5.1		reviewed	after
+usp000juqh	2012-10-29T11:07:15.000Z	51.952	-131.182	10	5		reviewed	after

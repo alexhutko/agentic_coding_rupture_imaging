@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
-usp000jehw	21	18	15	15	15	15
 usp000jed1	21	17	14	13	12	12
-usp000jebu	21	15	1	1	1	0
-usp000jg6n	21	15	0	0	0	0
+usp000jehw	21	18	15	15	15	15
 usp000jebc	21	15	0	0	0	0
+usp000jfmk	21	15	0	0	0	0
+usp000jg6n	21	15	0	0	0	0
+usp000jebu	21	15	1	1	1	0
 usp000jegg	21	15	1	1	1	0
 usp000jevr	21	16	0	0	0	0
-usp000jfmk	21	15	0	0	0	0
