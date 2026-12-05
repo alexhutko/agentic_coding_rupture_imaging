@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usc000f4zf	2013-02-10T18:39:32.140Z	-10.94	165.461	11	6		reviewed
-usc000f407	2013-02-08T14:14:07.850Z	-10.922	166.1	10	5.2		reviewed
-usc000f246	2013-02-06T06:53:20.010Z	-10.644	164.953	10.5	5.9		reviewed
-usc000f2ap	2013-02-06T11:53:55.190Z	-11.243	165.728	14	6		reviewed
-usc000f4qe	2013-02-09T23:13:38.610Z	-10.754	165.785	10	5.2		reviewed
-usc000fc4p	2013-02-23T08:59:08.690Z	-10.66	165.304	12	5.9		reviewed
-usc000f3r7	2013-02-08T04:26:15.920Z	-11.007	165.79	14	5.5		reviewed
-usp000jz1t	2013-02-06T04:23:01.360Z	-10.768	165.137	10	5.2		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usc000f2ap	2013-02-06T11:53:55.190Z	-11.243	165.728	14	6		reviewed	after
+usc000f4zf	2013-02-10T18:39:32.140Z	-10.94	165.461	11	6		reviewed	after
+usc000f246	2013-02-06T06:53:20.010Z	-10.644	164.953	10.5	5.9		reviewed	after
+usc000fc4p	2013-02-23T08:59:08.690Z	-10.66	165.304	12	5.9		reviewed	after
+usc000f3r7	2013-02-08T04:26:15.920Z	-11.007	165.79	14	5.5		reviewed	after
+usc000f407	2013-02-08T14:14:07.850Z	-10.922	166.1	10	5.2		reviewed	after
+usc000f4qe	2013-02-09T23:13:38.610Z	-10.754	165.785	10	5.2		reviewed	after
+usp000jz1t	2013-02-06T04:23:01.360Z	-10.768	165.137	10	5.2		reviewed	after

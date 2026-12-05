@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usc000juwv	2013-09-15T16:21:37.150Z	51.5751	-174.716	24.02	6.1		reviewed
-usb000je9l	2013-08-31T06:43:54.470Z	51.3674	-175.2847	25.16	5.5		reviewed
-usb000ki7c	2013-10-21T23:17:06.000Z	51.7003	-175.312	12.8	5		reviewed
-usb000ji3n	2013-08-31T06:40:56.170Z	51.2365	-174.8239	10.34	5.2		reviewed
-usb000jibm	2013-09-05T09:34:22.000Z	51.3515	-174.4606	25.3	5		reviewed
-usb000je3i	2013-08-30T21:55:42.210Z	51.525	-175.0765	25.41	5		reviewed
-usb000l6mv	2013-11-26T08:11:25.390Z	51.519	-174.425	42.2	5		reviewed
-usb000jgtm	2013-09-04T05:15:52.000Z	51.4081	-174.7284	11.4	5.2		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usc000juwv	2013-09-15T16:21:37.150Z	51.5751	-174.716	24.02	6.1		reviewed	after
+usb000je9l	2013-08-31T06:43:54.470Z	51.3674	-175.2847	25.16	5.5		reviewed	after
+usb000jgtm	2013-09-04T05:15:52.000Z	51.4081	-174.7284	11.4	5.2		reviewed	after
+usb000ji3n	2013-08-31T06:40:56.170Z	51.2365	-174.8239	10.34	5.2		reviewed	after
+usb000je3i	2013-08-30T21:55:42.210Z	51.525	-175.0765	25.41	5		reviewed	after
+usb000jibm	2013-09-05T09:34:22.000Z	51.3515	-174.4606	25.3	5		reviewed	after
+usb000ki7c	2013-10-21T23:17:06.000Z	51.7003	-175.312	12.8	5		reviewed	after
+usb000l6mv	2013-11-26T08:11:25.390Z	51.519	-174.425	42.2	5		reviewed	after

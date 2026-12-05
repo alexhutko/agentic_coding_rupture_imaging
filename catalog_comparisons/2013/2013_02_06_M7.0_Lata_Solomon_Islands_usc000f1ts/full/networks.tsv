@@ -1,0 +1,6 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+CB	1	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	5	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+JP	1	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/

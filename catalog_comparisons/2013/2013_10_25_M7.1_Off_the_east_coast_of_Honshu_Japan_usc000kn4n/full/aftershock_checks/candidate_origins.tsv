@@ -1,2 +1,2 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usc000kp6n	2013-10-27T18:13:06.440Z	37.0876	144.5734	20.16	5.5		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usc000kp6n	2013-10-27T18:13:06.440Z	37.0876	144.5734	20.16	5.5		reviewed	after

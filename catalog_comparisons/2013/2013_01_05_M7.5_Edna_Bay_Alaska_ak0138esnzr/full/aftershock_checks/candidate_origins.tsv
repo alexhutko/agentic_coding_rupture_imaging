@@ -1,4 +1,4 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-ak0131ffc3tc	2013-01-31T09:53:40.320Z	55.4365	-134.9627	14	5.9		reviewed
-ak013ne6tla	2013-01-14T14:55:49.580Z	55.0508	-134.8149	13.5	5.5		reviewed
-ak0138gzzv8	2013-01-05T12:28:27.081Z	55.0813	-134.6954	10	5.2		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+ak0131ffc3tc	2013-01-31T09:53:40.320Z	55.4365	-134.9627	14	5.9		reviewed	after
+ak013ne6tla	2013-01-14T14:55:49.580Z	55.0508	-134.8149	13.5	5.5		reviewed	after
+ak0138gzzv8	2013-01-05T12:28:27.081Z	55.0813	-134.6954	10	5.2		reviewed	after
