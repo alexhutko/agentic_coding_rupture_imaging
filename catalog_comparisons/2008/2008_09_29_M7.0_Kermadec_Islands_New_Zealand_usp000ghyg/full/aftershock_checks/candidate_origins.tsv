@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000gn2j	2008-11-06T09:11:05.990Z	-29.855	-177.441	19.4	5.9		reviewed
-usp000gjah	2008-10-04T14:50:30.670Z	-30.43	-177.252	36.6	5.3		reviewed
-usp000gpd2	2008-11-25T01:36:30.640Z	-30.244	-177.876	35	5.6		reviewed
-usp000gjz6	2008-10-11T12:23:29.800Z	-29.821	-176.902	35	5.5		reviewed
-usp000ghz9	2008-09-29T20:58:11.330Z	-29.944	-177.756	35	5		reviewed
-usp000ghz4	2008-09-29T19:49:06.550Z	-30.233	-177.458	36.1	5		reviewed
-usp000gj23	2008-10-01T03:03:24.660Z	-29.997	-177.476	17.2	5		reviewed
-usp000gj98	2008-10-04T00:03:49.810Z	-29.832	-177.602	39.3	5.1		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000gn2j	2008-11-06T09:11:05.990Z	-29.855	-177.441	19.4	5.9		reviewed	after
+usp000gpd2	2008-11-25T01:36:30.640Z	-30.244	-177.876	35	5.6		reviewed	after
+usp000gjz6	2008-10-11T12:23:29.800Z	-29.821	-176.902	35	5.5		reviewed	after
+usp000gjah	2008-10-04T14:50:30.670Z	-30.43	-177.252	36.6	5.3		reviewed	after
+usp000gj98	2008-10-04T00:03:49.810Z	-29.832	-177.602	39.3	5.1		reviewed	after
+usp000ghz4	2008-09-29T19:49:06.550Z	-30.233	-177.458	36.1	5		reviewed	after
+usp000ghz9	2008-09-29T20:58:11.330Z	-29.944	-177.756	35	5		reviewed	after
+usp000gj23	2008-10-01T03:03:24.660Z	-29.997	-177.476	17.2	5		reviewed	after

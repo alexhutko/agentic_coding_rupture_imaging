@@ -1,7 +1,7 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000g32q	23	20	20	14	12	12
-usp000fzf1	23	23	8	3	0	0
-usp000g14j	23	23	2	2	2	0
 usp000g00h	23	23	2	2	2	0
-usp000g338	23	21	9	3	1	0
+usp000fzf1	23	23	8	3	0	0
 usp000fzxc	23	23	1	1	1	0
+usp000g14j	23	23	2	2	2	0
+usp000g338	23	21	9	3	1	0
