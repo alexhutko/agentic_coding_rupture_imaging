@@ -1,9 +1,9 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000dam2	2004-12-13T12:00:12.420Z	-8.059	125.068	10	5.5		reviewed
-usp000d86m	2004-11-12T00:35:38.260Z	-8.541	124.708	10	5		reviewed
-usp000d9et	2004-11-28T01:22:17.870Z	-8.165	125.352	27.3	5.3		reviewed
-usp000d88v	2004-11-12T09:02:41.100Z	-8.25	124.68	10	5.4		reviewed
-usp000d8j7	2004-11-15T23:05:02.840Z	-8.038	124.812	10	5.2		reviewed
-usp000db5g	2004-12-21T17:01:20.870Z	-7.857	125.178	29.3	5.1		reviewed
-usp000d87v	2004-11-12T05:03:24.880Z	-8.252	124.891	10	5		reviewed
-usp000d87q	2004-11-12T04:14:47.900Z	-8.058	125.232	10	5.2		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000dam2	2004-12-13T12:00:12.420Z	-8.059	125.068	10	5.5		reviewed	after
+usp000d88v	2004-11-12T09:02:41.100Z	-8.25	124.68	10	5.4		reviewed	after
+usp000d9et	2004-11-28T01:22:17.870Z	-8.165	125.352	27.3	5.3		reviewed	after
+usp000d87q	2004-11-12T04:14:47.900Z	-8.058	125.232	10	5.2		reviewed	after
+usp000d8j7	2004-11-15T23:05:02.840Z	-8.038	124.812	10	5.2		reviewed	after
+usp000db5g	2004-12-21T17:01:20.870Z	-7.857	125.178	29.3	5.1		reviewed	after
+usp000d86m	2004-11-12T00:35:38.260Z	-8.541	124.708	10	5		reviewed	after
+usp000d87v	2004-11-12T05:03:24.880Z	-8.252	124.891	10	5		reviewed	after

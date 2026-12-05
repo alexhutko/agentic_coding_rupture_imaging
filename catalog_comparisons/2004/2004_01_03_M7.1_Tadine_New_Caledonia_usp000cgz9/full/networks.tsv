@@ -1,0 +1,27 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+AK	2	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	1	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AZ	11	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+DY	1	Polar Seismic Italian Network	10.13127/sd/n2im7z-ttv	https://www.fdsn.org/networks/detail/DY/
+ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+IC	8	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	5	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	10	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+NN	1	Nevada Seismic Network	10.7914/SN/NN	https://www.fdsn.org/networks/detail/NN/
+NR	3	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
+PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
+TW	11	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
+UO	1	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	https://www.fdsn.org/networks/detail/UO/
+US	1	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
+XE	26	Geodynamics of Indentor Corners	10.7914/SN/XE_2003	https://www.fdsn.org/networks/detail/XE_2003/
+XG	10	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
+XO	12	US-Japan Collaborative Research: Multi-scale seismic imaging of the Mariana Subduction Factory	10.7914/SN/XO_2003	https://www.fdsn.org/networks/detail/XO_2003/
+XV	1	Collaborative research of the Earth's largest icebergs	10.7914/SN/XV_2003	https://www.fdsn.org/networks/detail/XV_2003/
+YA	24	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.	10.7914/SN/YA_2003	https://www.fdsn.org/networks/detail/YA_2003/
+YY	7	Mariana Subdction Factory Experiment		https://www.fdsn.org/networks/detail/YY_2003/
+ZL	3	David Glacier 2003-2004		https://www.fdsn.org/networks/detail/ZL_2003/
+ZX	26	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/

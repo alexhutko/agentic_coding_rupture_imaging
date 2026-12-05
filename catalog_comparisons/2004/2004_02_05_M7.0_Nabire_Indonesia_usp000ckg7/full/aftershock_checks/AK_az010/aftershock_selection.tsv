@@ -1,8 +1,8 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000ckyh	28	27	7	7	6	4
-usp000ckvm	28	26	2	2	2	0
-usp000ckq8	28	24	3	3	2	2
-usp000ckzk	28	26	1	1	1	0
 usp000ckyn	28	26	8	5	5	5
-usp000ckjk	28	27	0	0	0	0
+usp000ckq8	28	24	3	3	2	2
 usp000ckyt	28	27	7	7	6	5
+usp000ckvm	28	26	2	2	2	0
+usp000ckjk	28	27	0	0	0	0
+usp000ckzk	28	26	1	1	1	0

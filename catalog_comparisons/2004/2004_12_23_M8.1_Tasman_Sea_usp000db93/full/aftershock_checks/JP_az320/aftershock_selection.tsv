@@ -1,5 +1,5 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000dcg9	24	24	5	2	2	0
-usp000db9n	24	24	0	0	0	0
-usp000dbav	24	23	6	2	2	0
 usp000db9t	24	24	6	6	6	6
+usp000dbav	24	23	6	2	2	0
+usp000db9n	24	24	0	0	0	0

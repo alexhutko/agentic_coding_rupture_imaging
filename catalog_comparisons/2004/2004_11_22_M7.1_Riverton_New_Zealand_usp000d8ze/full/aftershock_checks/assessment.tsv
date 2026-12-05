@@ -1,5 +1,6 @@
 array_or_aftershock	assessment
-JP_az325	No archived list of nearby earthquakes for this event.
-PAC_az060	No archived list of nearby earthquakes for this event.
-ANT_az160	No archived list of nearby earthquakes for this event.
-GLOBAL_LF	No archived list of nearby earthquakes for this event.
+Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 0 (Previously selected earthquakes on disk)
+JP_az325	0 eligible nearby earthquakes in the available archived records
+PAC_az060	0 eligible nearby earthquakes in the available archived records
+ANT_az160	0 eligible nearby earthquakes in the available archived records
+GLOBAL_LF	0 eligible nearby earthquakes in the available archived records
