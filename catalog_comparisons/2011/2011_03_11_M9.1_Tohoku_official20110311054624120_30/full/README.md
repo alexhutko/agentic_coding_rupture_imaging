@@ -2,7 +2,7 @@
 
 2011-03-11. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
 
 ![Station arrays for Tohoku, Japan](2011_03_11_M9.1_Tohoku_official20110311054624120_30_station_arrays.png)
 

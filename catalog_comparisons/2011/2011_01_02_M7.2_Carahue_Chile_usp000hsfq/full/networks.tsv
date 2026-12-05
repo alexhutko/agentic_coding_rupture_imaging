@@ -1,0 +1,13 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+6A	13	Walvis Ridge Passive Source Seismic Experiment	10.14470/1N134371	https://www.fdsn.org/networks/detail/6A_2010/
+BK	6	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
+BR	1	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
+CI	6	Southern California Seismic Network	10.7914/SN/CI	https://www.fdsn.org/networks/detail/CI/
+ES	6	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+NA	3	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
+NC	7	USGS Northern California Seismic Network	10.7914/SN/NC	https://www.fdsn.org/networks/detail/NC/
+NU	1	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
+PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+WI	1	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
+Y9	1	Guerrero Gap Experiment (Mexico)	10.15778/RESIF.Y92009	https://www.fdsn.org/networks/detail/Y9_2009/

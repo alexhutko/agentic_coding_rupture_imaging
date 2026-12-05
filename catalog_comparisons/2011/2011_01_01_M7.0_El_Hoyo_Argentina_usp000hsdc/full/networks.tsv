@@ -1,0 +1,12 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+6A	20	Walvis Ridge Passive Source Seismic Experiment	10.14470/1N134371	https://www.fdsn.org/networks/detail/6A_2010/
+8A	10	West Iberia Lithosphere and Astenosphere Structure	10.14470/3N7565750319	https://www.fdsn.org/networks/detail/8A_2010/
+9C	1	High Resolution Seismological Profiling across Sierra Nevad	10.14470/4P7565788335	https://www.fdsn.org/networks/detail/9C_2010/
+BR	1	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
+ES	39	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
+G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+IB	35	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
+IP	1	Instituto Superior Tecnico Broadband Seismic Network		https://www.fdsn.org/networks/detail/IP/
+MN	1	Mediterranean Very Broadband Seismographic Network	10.13127/sd/fbbbtdtd6q	https://www.fdsn.org/networks/detail/MN/
+PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
+WM	1	Western Mediterranean Seismic Network	10.14470/JZ581150	https://www.fdsn.org/networks/detail/WM/

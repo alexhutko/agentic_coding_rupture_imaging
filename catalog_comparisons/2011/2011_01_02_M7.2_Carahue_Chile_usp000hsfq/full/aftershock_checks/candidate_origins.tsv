@@ -1,2 +1,2 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000hu4k	2011-02-05T16:11:39.680Z	-37.621	-73.448	28.9	5.8		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000hu4k	2011-02-05T16:11:39.680Z	-37.621	-73.448	28.9	5.8		reviewed	after

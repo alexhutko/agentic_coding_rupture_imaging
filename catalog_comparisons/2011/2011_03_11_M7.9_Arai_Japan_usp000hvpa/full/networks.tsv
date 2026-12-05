@@ -1,0 +1,6 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+6E	3	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
+GE	2	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+HT	1	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
+IS	1	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
+RO	1	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/

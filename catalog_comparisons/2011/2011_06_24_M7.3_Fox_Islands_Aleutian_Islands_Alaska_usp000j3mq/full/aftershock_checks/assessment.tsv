@@ -1,4 +1,5 @@
 array_or_aftershock	assessment
-EU_az005	No archived list of nearby earthquakes for this event.
-NA_az070	No archived list of nearby earthquakes for this event.
-WA_az344	No archived list of nearby earthquakes for this event.
+Nearby earthquake search	prior 0 (Previously selected earthquakes on disk), after 4 (Previously selected earthquakes on disk)
+EU_az005	Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
+NA_az070	Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
+WA_az344	Usable relative P times for 0 of 4 nearby earthquakes. At least four locations are needed to test a correction.
