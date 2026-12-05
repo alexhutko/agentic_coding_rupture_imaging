@@ -1,6 +1,5 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 7C	2	The Mackenzie Mountains Transect: Active Deformation from Margin to Craton	10.7914/SN/7C_2015	https://www.fdsn.org/networks/detail/7C_2015/
-8G	9	Investigating Geophysical Unrest at Sierra Negra	10.7914/SN/8G_2018	https://www.fdsn.org/networks/detail/8G_2018/
 AK	86	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	11	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
 AU	17	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
@@ -10,7 +9,6 @@ CB	14	China National Seismic Network, Data Management Centre of China National S
 CC	6	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
 CN	45	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
 DE	1	Nanometrics Research Network		https://www.fdsn.org/networks/detail/DE/
-EC	4	Ecuador Seismic Network		https://www.fdsn.org/networks/detail/EC/
 G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
 IC	8	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/

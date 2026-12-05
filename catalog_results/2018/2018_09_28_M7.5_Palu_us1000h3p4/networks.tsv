@@ -1,7 +1,7 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 2P	2	Broadband East Coast Network	10.7914/SN/2P_2017	https://www.fdsn.org/networks/detail/2P_2017/
 3C	2	NZ3D FWI	10.7914/SN/3C_2017	https://www.fdsn.org/networks/detail/3C_2017/
-3K	3	TROODOS:  Tomography and Receiver function Observations of an Ophiolite using Data Obtained from Seismology	10.7914/SN/3K_2016	https://www.fdsn.org/networks/detail/3K_2016/
+3K	5	TROODOS:  Tomography and Receiver function Observations of an Ophiolite using Data Obtained from Seismology	10.7914/SN/3K_2016	https://www.fdsn.org/networks/detail/3K_2016/
 4O	9	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
 4S	2	STAK	10.7914/SN/4S_2018	https://www.fdsn.org/networks/detail/4S_2018/
 AK	14	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
@@ -10,7 +10,7 @@ AU	3	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.or
 AV	21	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 CB	6	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CK	1	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
-CQ	3	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
+CQ	7	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
 G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	11	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 HV	10	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
@@ -19,9 +19,9 @@ II	14	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/network
 IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
 IS	6	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
 IU	20	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-JP	5	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+JP	10	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 KC	3	Central Asian Seismic Network of CAIAG	10.7914/SN/KC	https://www.fdsn.org/networks/detail/KC/
-KO	49	Kandilli Observatory And Earthquake Research Institute (KOERI)	10.7914/SN/KO	https://www.fdsn.org/networks/detail/KO/
+KO	60	Kandilli Observatory And Earthquake Research Institute (KOERI)	10.7914/SN/KO	https://www.fdsn.org/networks/detail/KO/
 KR	9	Kyrgyz Digital Network	10.7914/SN/KR	https://www.fdsn.org/networks/detail/KR/
 KZ	8	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 MM	5	Myanmar National Seismic Network	10.7914/SN/MM	https://www.fdsn.org/networks/detail/MM/
@@ -31,12 +31,12 @@ NZ	8	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fds
 PF	8	Piton de la Fournaise Volcano Observatory Network (Reunion Island)	10.18715/reunion.PF	https://www.fdsn.org/networks/detail/PF/
 PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
 PT	2	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
-RU	8	Seismic network of the European part of the Russian Federation	10.7914/040r-yt67	https://www.fdsn.org/networks/detail/RU/
+RU	10	Seismic network of the European part of the Russian Federation	10.7914/040r-yt67	https://www.fdsn.org/networks/detail/RU/
 S1	2	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 TA	77	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TJ	5	Tajikistan National Seismic Network	10.7914/SN/TJ	https://www.fdsn.org/networks/detail/TJ/
-TU	2	Turkish National Seismic Network	10.7914/SN/TU	https://www.fdsn.org/networks/detail/TU/
-XA	31	The Caucasus Seismic Network: The Uplift and Structure of the Greater and Lesser Caucasus	10.7914/SN/XA_2017	https://www.fdsn.org/networks/detail/XA_2017/
+TU	3	Turkish National Seismic Network	10.7914/SN/TU	https://www.fdsn.org/networks/detail/TU/
+XA	33	The Caucasus Seismic Network: The Uplift and Structure of the Greater and Lesser Caucasus	10.7914/SN/XA_2017	https://www.fdsn.org/networks/detail/XA_2017/
 XF	3	Hazard in Tanzanian Rift	10.15778/RESIF.XF2018	https://www.fdsn.org/networks/detail/XF_2018/
 XN	2	Gorkha Earthquake 2015	10.14470/KA7560056170	https://www.fdsn.org/networks/detail/XN_2015/
 XO	13	AACSE: Alaska Amphibious Community seismic Experiment	10.7914/SN/XO_2018	https://www.fdsn.org/networks/detail/XO_2018/
