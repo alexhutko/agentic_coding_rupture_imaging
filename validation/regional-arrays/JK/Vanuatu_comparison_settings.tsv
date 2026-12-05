@@ -28,4 +28,4 @@ neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	none
 primary_travel_times	Ordinary 1-D P times
-calibration_assessment	No tested correction for this event, array and band
+calibration_assessment	Usable relative P times for 1 of 8 nearby earthquakes. At least four locations are needed to test a correction.
