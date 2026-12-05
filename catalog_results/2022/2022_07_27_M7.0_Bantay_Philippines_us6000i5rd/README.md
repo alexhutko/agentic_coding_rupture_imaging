@@ -62,7 +62,7 @@ Movie. Bantay Philippines. The opening and closing frames show time-integrated r
 
 ## West Asia (azimuth 313°) (N=54)
 
-N stations = 54. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 54. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 1 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Bantay_Philippines_fig1_data_WA_az313.pdf)**
 

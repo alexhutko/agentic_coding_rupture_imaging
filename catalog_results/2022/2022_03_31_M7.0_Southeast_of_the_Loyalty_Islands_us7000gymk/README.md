@@ -62,7 +62,7 @@ Movie. Southeast of the Loyalty Islands. The opening and closing frames show tim
 
 ## Southeast Asia (azimuth 281°) (N=16)
 
-N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Differential P times do not resolve the weaker horizontal direction within 20 km.
+N stations = 16. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Withholding one earthquake leaves a nearly collinear calibration geometry.
 
 **[Stations and P seismograms](Southeast_of_the_Loyalty_Islands_fig1_data_SEA_az281.pdf)**
 

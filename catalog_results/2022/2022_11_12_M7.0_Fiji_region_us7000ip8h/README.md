@@ -38,7 +38,7 @@ Movie. Fiji region. The opening and closing frames show time-integrated relative
 
 ## Southeast Asia (azimuth 274°) (N=17)
 
-N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+N stations = 17. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Fiji_region_fig1_data_SEA_az274.pdf)**
 
