@@ -227,7 +227,7 @@ def run(root):
         dots,
     )
     groups = [(e, a) for e, arr in CASES.items() for a in arr]
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(10, 8.3), gridspec_kw={"width_ratios": (1.15, 1)})
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(10, 2.3 + 0.5 * len(groups)), gridspec_kw={"width_ratios": (1.15, 1)})
     fig.subplots_adjust(left=0.267, right=0.975, top=0.92, bottom=0.24, wspace=0.27)
     fig.suptitle("Rupture locations on common stations", fontsize=15, y=0.97)
     grid = {(e, a, k): (n, x, r, j) for e, a, k, n, x, r, j in stats}

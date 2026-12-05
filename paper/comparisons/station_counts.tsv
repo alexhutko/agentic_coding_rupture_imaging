@@ -1,12 +1,12 @@
 event	array	accepted	CCC_ge_0.85	source_times	eligible_common_times
-Gorkha	EU_az315	361	339	81	34
+Gorkha	EU_az315	361	339	81	36
 Gorkha	AK_az035	36	33	81	42
 Wenchuan	EU_az320	634	543	131	60
-Wenchuan	AK_az020	101	81	131	52
-Tohoku	NA_az040	395	328	211	68
-Tohoku	EU_az330	618	474	211	130
+Wenchuan	AK_az020	101	78	131	86
+Tohoku	NA_az040	395	328	211	64
+Tohoku	EU_az330	618	474	211	132
 Wharton	EU_az325	747	671	191	49
-Wharton	AU_az120	64	49	191	31
+Wharton	AU_az120	64	37	191	34
 Maule	NA_az345	800	646	181	65
 Maule	ANT_az175	51	18	181	41
 Illapel	NA_az345	707	655	167	56

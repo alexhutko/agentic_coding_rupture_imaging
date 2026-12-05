@@ -298,7 +298,7 @@ def draw(root, plots):
         )
         for k, m in enumerate(METHODS)
     ]
-    fig, axes = plt.subplots(len(EVENTS), 2, figsize=(9, 14.2))
+    fig, axes = plt.subplots(len(EVENTS), 2, figsize=(9, 2.2 + 2 * len(EVENTS)))
     fig.subplots_adjust(
         left=0.102, right=0.976, top=0.916, bottom=0.10, hspace=0.67, wspace=0.20
     )
@@ -313,8 +313,11 @@ def draw(root, plots):
     for row, (event, (_, direction, _)) in enumerate(EVENTS.items()):
         participants = [(a, p) for (e, a), p in plots.items() if e == event]
         if len(participants) != 2:
-            for ax in axes[row]:
-                ax.set_title(event)
+            day = CASES[event][0][:10].replace("_", "-")
+            for ax, folder in zip(axes[row], sorted((root / event).glob("*/*_stations.tsv"))):
+                array = folder.parent.name
+                count = sum(sta["trial"] == "common" for sta in read(folder.parent, "stations"))
+                ax.set_title(f"{day} {event} · {regional[array.split('_')[0]]} (N={count})", fontsize=9)
                 ax.text(.5,.5,"No early isolated pulse common to both arrays",ha="center",va="center",transform=ax.transAxes,fontsize=8)
                 ax.set_axis_off()
             continue

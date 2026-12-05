@@ -10,7 +10,7 @@ The North American CS panel uses 0.5–1 Hz, the released Tohoku study band. BP 
 
 ## Second-root BP and MUSIC
 
-In this two-method comparison, at the 102 source times accepted by both P methods on both arrays, Europe (N=618) spans 294 / 273 km and North America (N=395) spans 247 / 222 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118)
+At 105 source times accepted by both P methods on both arrays, Europe (N=618) spans 302 / 275 km and North America (N=395) spans 237 / 226 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. The full-preset two-method maps use tested slowness corrections for Europe (N=618), North America (N=395). [Meng et al. (2011)](https://doi.org/10.1029/2011GL048118)
 
 ![Relative radiation paths for Tohoku](Tohoku_relative_radiation_paths.png)
 
@@ -18,12 +18,12 @@ In this two-method comparison, at the 102 source times accepted by both P method
 
 ![Two station arrays recording Tohoku](Tohoku_station_arrays.png)
 
-**Station coverage.** Colors distinguish the two arrays. Rings are epicentral distances of 30°, 60° and 90°. [Station map](Tohoku_station_arrays.pdf)
+**Station coverage.** 2011-03-11 Tohoku, Europe (N=618) and North America (N=395). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Tohoku_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Europe (N=618) | 122 | 313 / 316 | — / — |
-| North America (N=395) | 122 | 251 / 222 | — / — |
+| Europe (N=618) | 127 | 321 / 327 | — / — |
+| North America (N=395) | 122 | 256 / 228 | — / — |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 

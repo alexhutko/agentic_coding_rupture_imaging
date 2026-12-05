@@ -10,7 +10,7 @@ The waveform comparisons support the same regional band for all three P methods 
 
 ## Second-root BP and MUSIC
 
-In this two-method comparison, at the 55 source times accepted by both P methods on both arrays, Antarctica (N=51) spans 343 / 346 km and North America (N=800) spans 277 / 279 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
+At 55 source times accepted by both P methods on both arrays, Antarctica (N=51) spans 343 / 346 km and North America (N=800) spans 277 / 279 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
 
 ![Relative radiation paths for Maule](Maule_relative_radiation_paths.png)
 
@@ -18,7 +18,7 @@ In this two-method comparison, at the 55 source times accepted by both P methods
 
 ![Two station arrays recording Maule](Maule_station_arrays.png)
 
-**Station coverage.** Colors distinguish the two arrays. Rings are epicentral distances of 30°, 60° and 90°. [Station map](Maule_station_arrays.pdf)
+**Station coverage.** 2010-02-27 Maule, Antarctica (N=51) and North America (N=800). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Maule_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|

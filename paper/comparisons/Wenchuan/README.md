@@ -10,7 +10,7 @@ The waveform comparisons support the same regional band for all three P methods 
 
 ## Second-root BP and MUSIC
 
-In this two-method comparison, at the 56 source times accepted by both P methods on both arrays, Alaska (N=101) spans 165 / 150 km and Europe (N=634) spans 134 / 141 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335)
+At 56 source times accepted by both P methods on both arrays, Alaska (N=101) spans 165 / 150 km and Europe (N=634) spans 134 / 141 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335)
 
 This test uses 0.25–1 Hz on both arrays. In the four-method figure above, Alaska uses 0.2–0.6 Hz and Europe uses 0.3–1 Hz. Changing the passband changes the accepted stations. The two-method paths below are measured from the same early pulse at 21 s in Alaska. [Effect of changing the distance origin](../README.md#distance-from-a-shared-early-pulse)
 
@@ -20,7 +20,7 @@ This test uses 0.25–1 Hz on both arrays. In the four-method figure above, Alas
 
 ![Two station arrays recording Wenchuan](Wenchuan_station_arrays.png)
 
-**Station coverage.** Colors distinguish the two arrays. Rings are epicentral distances of 30°, 60° and 90°. [Station map](Wenchuan_station_arrays.pdf)
+**Station coverage.** 2008-05-12 Wenchuan, Alaska (N=101) and Europe (N=634). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Wenchuan_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|

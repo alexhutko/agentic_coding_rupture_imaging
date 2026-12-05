@@ -2,6 +2,7 @@
 """Plot locations measured before display to show how the threshold and footprint change a rupture map."""
 
 import argparse
+import ast
 from pathlib import Path
 
 import matplotlib
@@ -38,10 +39,10 @@ def plot_arrays(root, event, arrays, ev, out):
             c=color,
             linewidth=0.2,
             edgecolors="white",
-            label=f"{bp_plots.array_name(array)} · {len(stations)}",
+            label=f"{bp_plots.array_name(array)} (N={len(stations)})",
         )
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.045), frameon=False, fontsize=8, ncol=2)
-    fig.suptitle(f"M{ev['mag']:.1f} {EVENTS[event]}   ·   Stations used", fontsize=14, y=0.955)
+    fig.suptitle(f"{ev['date']} M{ev['mag']:.1f} {EVENTS[event]}   ·   Stations used", fontsize=14, y=0.955)
     fig.text(
         0.065,
         0.055,
@@ -70,17 +71,20 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
             settings = {r["quantity"]: r["value"] for r in read(d, "settings")}
             origin = events[settings["event"]]
             ev = {k: float(origin[k]) for k in ("lat", "lon", "mag")}
+            ev["date"] = origin["utc"][:10]
+            ev["date"] = origin["utc"][:10]
             if array == arrays[0]:
                 plot_arrays(root, event, arrays, ev, out)
             stations = [r for r in read(d, "stations") if r["trial"] == "common"]
             vals = [r for r in read(d, "peaks") if r["trial"] == "common"]
-            _, bearing = bp_stack.dist_az(
+            distance, bearing = bp_stack.dist_az(
                 ev["lat"],
                 ev["lon"],
                 np.array([float(s["latitude"]) for s in stations]),
                 np.array([float(s["longitude"]) for s in stations]),
             )
             az = np.degrees(np.angle(np.exp(1j * np.radians(bearing)).mean())) % 360
+            lo, hi = ast.literal_eval(settings['band_Hz'])
             w, e, s, n = map(float, settings["bounds_lon_lat"].split())
             dt = 2 / bp_stack.KM_PER_DEG
             grid = dict(
@@ -92,14 +96,14 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
                 left=0.074, right=0.978, top=0.845, bottom=0.233, hspace=0.19, wspace=0.17
             )
             fig.suptitle(
-                f"M{ev['mag']:.1f} {EVENTS[event]}   ·   {bp_plots.array_name(array)}   ·   N stations = {len(stations)}",
-                fontsize=13,
-                y=0.969,
+                f"{ev['date']} M{ev['mag']:.1f} {EVENTS[event]}\n{bp_plots.array_name(array)} (N={len(stations)})",
+                fontsize=12,
+                y=0.977,
             )
             fig.text(
                 0.5,
-                0.905,
-                "Which source locations appear on the rupture map?",
+                0.878,
+                "Effect of peak selection on the rupture map",
                 ha="center",
                 fontsize=11,
             )
@@ -168,7 +172,7 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
             cb.ax.tick_params(labelsize=7)
             footer(
                 fig,
-                f"{EVENTS[event]}, 0.25–1 Hz. Each dot marks the maximum at one source time. Black rings mark peaks above {ring_threshold:.0%}. The lower row also requires one compact half-height lobe. All panels share station data, map bounds and time colors. Stars mark the epicenter.",
+                f"{ev['date']} {EVENTS[event]}, {lo:g}–{hi:g} Hz. Stations lie {distance.min():.1f}°–{distance.max():.1f}° from the epicenter (star). Dots mark source maxima at successive times. Black rings mark peaks above {ring_threshold:.0%}. The lower row also requires one compact half-power lobe.",
             )
             for ext in ("png", "pdf"):
                 fig.savefig(destination / f"{event}_{array}_peak_thresholds.{ext}", dpi=190)

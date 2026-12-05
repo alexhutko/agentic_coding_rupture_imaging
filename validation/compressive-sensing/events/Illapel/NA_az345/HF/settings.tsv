@@ -8,7 +8,7 @@ n_stations	707
 station_weights	density weighted, 250 km
 minimum_station_spacing_km	10
 normalization_window_s	-5 32.68
-travel_time_correction	Usable relative P times for 3 of 8 measured aftershocks. Four usable locations required.
+travel_time_correction	Nearby earthquakes were evaluated at 0.25–1 Hz. No tested correction at 0.3–1 Hz
 sample_Hz	20
 band_Hz	0.3 1.0
 frequencies_Hz	0.312500 0.390625 0.468750 0.546875 0.625000 0.703125 0.781250 0.859375 0.937500
@@ -20,3 +20,4 @@ reported_source_step_s	1.0
 grid_km_east_north	2.0 2.0
 lambda_per_station	0.6
 n_aligned_windows	199
+sebp_input	none

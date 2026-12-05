@@ -10,7 +10,7 @@ The waveform comparisons support the same regional band for all three P methods 
 
 ## Second-root BP and MUSIC
 
-In this two-method comparison, at the 28 source times accepted by both P methods on both arrays, Alaska (N=36) spans 64 / 123 km and Europe (N=361) spans 148 / 57 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
+At 30 source times accepted by both P methods on both arrays, Alaska (N=36) spans 63 / 122 km and Europe (N=361) spans 201 / 57 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. The full-preset two-method maps use tested slowness corrections for Europe (N=361). [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
 
 ![Relative radiation paths for Gorkha](Gorkha_relative_radiation_paths.png)
 
@@ -18,12 +18,12 @@ In this two-method comparison, at the 28 source times accepted by both P methods
 
 ![Two station arrays recording Gorkha](Gorkha_station_arrays.png)
 
-**Station coverage.** Colors distinguish the two arrays. Rings are epicentral distances of 30°, 60° and 90°. [Station map](Gorkha_station_arrays.pdf)
+**Station coverage.** 2015-04-25 Gorkha, Alaska (N=36) and Europe (N=361). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Gorkha_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
 | Alaska (N=36) | 49 | 127 / 148 | — / — |
-| Europe (N=361) | 34 | 107 / 58 | — / — |
+| Europe (N=361) | 34 | 198 / 58 | — / — |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 

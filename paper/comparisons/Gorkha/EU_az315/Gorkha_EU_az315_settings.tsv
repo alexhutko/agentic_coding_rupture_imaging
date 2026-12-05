@@ -27,5 +27,5 @@ requested_source_end_s	70
 neighbor_radius_km	250.0
 skipped_trials	none
 sebp_input	Gorkha_Europe_transfer_SEBP.tsv
-primary_travel_times	Ordinary 1-D P times
+primary_travel_times	Aftershock-calibrated
 calibration_assessment	Published European BP picks, 4 withheld locations, median error 21.7 to 11.8 km

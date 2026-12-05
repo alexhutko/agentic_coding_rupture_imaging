@@ -10,7 +10,7 @@ European MUSIC uses the 0.5–1 Hz, 10 s window of Meng and colleagues. European
 
 ## Second-root BP and MUSIC
 
-In this two-method comparison, at the 34 source times accepted by both P methods on both arrays, Australia (N=64) spans 251 / 249 km and Europe (N=747) spans 287 / 266 km. Spans give the 5th–95th percentile along strike in BP / MUSIC order. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030)
+At 34 source times accepted by both P methods on both arrays, Australia (N=64) spans 251 / 249 km and Europe (N=747) spans 287 / 266 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030)
 
 ![Relative radiation paths for Wharton](Wharton_relative_radiation_paths.png)
 
@@ -18,7 +18,7 @@ In this two-method comparison, at the 34 source times accepted by both P methods
 
 ![Two station arrays recording Wharton](Wharton_station_arrays.png)
 
-**Station coverage.** Colors distinguish the two arrays. Rings are epicentral distances of 30°, 60° and 90°. [Station map](Wharton_station_arrays.pdf)
+**Station coverage.** 2012-04-11 Wharton, Australia (N=64) and Europe (N=747). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Wharton_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
