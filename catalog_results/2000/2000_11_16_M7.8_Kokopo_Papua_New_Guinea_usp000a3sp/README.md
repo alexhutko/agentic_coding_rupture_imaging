@@ -38,7 +38,7 @@ Movie. Kokopo Papua New Guinea. The opening and closing frames show time-integra
 
 ## Alaska (azimuth 40°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Kokopo_Papua_New_Guinea_fig1_data_AK_az040.pdf)**
 

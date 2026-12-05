@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 35°) (N=108)
 
-N stations = 108. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 108. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_NA_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Bonin Islands Japan region. The opening and closing frames show time-inte
 
 ## Europe (azimuth 320°) (N=126)
 
-N stations = 126. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 126. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_EU_az320.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Bonin Islands Japan region. The opening and closing frames show time-inte
 
 ## Europe (azimuth 0°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_EU_az000.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Bonin Islands Japan region. The opening and closing frames show time-inte
 
 ## West Asia (azimuth 305°) (N=55)
 
-N stations = 55. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 55. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_WA_az305.pdf)**
 
@@ -110,7 +110,7 @@ Movie. Bonin Islands Japan region. The opening and closing frames show time-inte
 
 ## Global (GSN) (N=28)
 
-N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 28. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Bonin_Islands_Japan_region_fig1_data_GLOBAL_LF.pdf)**
 

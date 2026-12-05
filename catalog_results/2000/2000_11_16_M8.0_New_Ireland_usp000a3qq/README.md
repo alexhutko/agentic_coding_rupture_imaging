@@ -38,7 +38,7 @@ Movie. New Ireland. The opening and closing frames show time-integrated relative
 
 ## Global (GSN) (N=24)
 
-N stations = 24. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 24. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Differential P times do not resolve the weaker horizontal direction within 20 km.
 
 **[Stations and P seismograms](New_Ireland_fig1_data_GLOBAL_LF.pdf)**
 

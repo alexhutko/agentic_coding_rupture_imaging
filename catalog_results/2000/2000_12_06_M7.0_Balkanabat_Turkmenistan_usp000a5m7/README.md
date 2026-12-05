@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 310°) (N=85)
 
-N stations = 85. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 85. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Balkanabat_Turkmenistan_fig1_data_EU_az310.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Balkanabat Turkmenistan. The opening and closing frames show time-integra
 
 ## Northeast China (azimuth 75°) (N=39)
 
-N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 39. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Balkanabat_Turkmenistan_fig1_data_NEC_az075.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Balkanabat Turkmenistan. The opening and closing frames show time-integra
 
 ## Alaska (azimuth 0°) (N=29)
 
-N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Balkanabat_Turkmenistan_fig1_data_AK_az000.pdf)**
 
@@ -86,7 +86,7 @@ Movie. Balkanabat Turkmenistan. The opening and closing frames show time-integra
 
 ## Global (GSN) (N=39)
 
-N stations = 39. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 39. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](Balkanabat_Turkmenistan_fig1_data_GLOBAL_LF.pdf)**
 

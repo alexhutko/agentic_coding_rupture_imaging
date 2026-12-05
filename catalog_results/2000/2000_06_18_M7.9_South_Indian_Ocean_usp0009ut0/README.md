@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Europe (azimuth 330°) (N=69)
 
-N stations = 69. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 69. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Indian_Ocean_fig1_data_EU_az330.pdf)**
 
@@ -38,7 +38,7 @@ Movie. South Indian Ocean. The opening and closing frames show time-integrated r
 
 ## East Asia (azimuth 15°) (N=20)
 
-N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 20. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Indian_Ocean_fig1_data_JP_az015.pdf)**
 
@@ -62,7 +62,7 @@ Movie. South Indian Ocean. The opening and closing frames show time-integrated r
 
 ## Africa (azimuth 275°) (N=11)
 
-N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Indian_Ocean_fig1_data_AF_az275.pdf)**
 
@@ -86,7 +86,7 @@ Movie. South Indian Ocean. The opening and closing frames show time-integrated r
 
 ## West Asia (azimuth 312°) (N=52)
 
-N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 52. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes in the available archived records.
 
 **[Stations and P seismograms](South_Indian_Ocean_fig1_data_WA_az312.pdf)**
 

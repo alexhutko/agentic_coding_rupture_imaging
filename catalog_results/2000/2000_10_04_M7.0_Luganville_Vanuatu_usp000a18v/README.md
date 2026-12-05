@@ -14,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## Alaska (azimuth 35°) (N=48)
 
-N stations = 48. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 48. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_AK_az035.pdf)**
 
@@ -38,7 +38,7 @@ Movie. Luganville Vanuatu. The opening and closing frames show time-integrated r
 
 ## East Asia (azimuth 320°) (N=29)
 
-N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 29. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 1 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_JP_az320.pdf)**
 
@@ -62,7 +62,7 @@ Movie. Luganville Vanuatu. The opening and closing frames show time-integrated r
 
 ## Global (GSN) (N=27)
 
-N stations = 27. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. No archived list of nearby earthquakes for this event.
+N stations = 27. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](Luganville_Vanuatu_fig1_data_GLOBAL_LF.pdf)**
 

@@ -6,11 +6,13 @@ Origin 2000-05-12T18:43:18.120000Z at -23.548°, -66.452°, depth 225.0 km. [USG
 
 Station coverage for the M7.2 San Antonio de los Cobres Argentina earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](San_Antonio_de_los_Cobres_Argentina_station_arrays.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/full/README.md)
+
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
 
 ## North America (azimuth 335°) (N=146)
 
-N stations = 146. P-wave passband 0.25–1 Hz.
+N stations = 146. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. Usable relative P times for 2 of 7 nearby earthquakes. At least four locations are needed to test a correction.
 
 **[Stations and P seismograms](San_Antonio_de_los_Cobres_Argentina_fig1_data_NA_az335.pdf)**
 
