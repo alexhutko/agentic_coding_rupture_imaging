@@ -2,7 +2,7 @@
 
 2026-06-24. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/README.md)
 
 ![Station arrays for Catia La Mar Venezuela](2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp_station_arrays.png)
 
