@@ -1,0 +1,19 @@
+network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
+5G	9	Dongbei Broadband Network	10.7914/SN/5G_2004	https://www.fdsn.org/networks/detail/5G_2004/
+AK	15	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AV	1	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+CN	1	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	6	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+IC	6	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+II	13	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
+IU	22	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+KN	9	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
+KZ	6	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
+XF	40	Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone	10.7914/SN/XF_2002	https://www.fdsn.org/networks/detail/XF_2002/
+XG	3	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
+XO	2	Eastern Black Sea Seismic Experiment		https://www.fdsn.org/networks/detail/XO_2005/
+XR	3	CSEDI: Observational and Theoretical Constraints on the Structure and Rotation of the Inner Core	10.7914/SN/XR_2004	https://www.fdsn.org/networks/detail/XR_2004/
+YS	1	Plume Lithosphere Undersea Melt Experiment		https://www.fdsn.org/networks/detail/YS_2004/

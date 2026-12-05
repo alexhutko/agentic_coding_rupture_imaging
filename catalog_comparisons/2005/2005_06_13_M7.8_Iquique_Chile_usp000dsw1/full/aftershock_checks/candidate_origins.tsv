@@ -1,4 +1,4 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000dx9y	2005-08-14T02:39:40.370Z	-19.78	-68.98	113.8	5.8		reviewed
-usp000dv7k	2005-07-15T01:07:16.520Z	-19.041	-68.752	127	5.2		reviewed
-usp000dtkd	2005-06-21T05:11:18.220Z	-19.985	-68.807	105	5.5		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000dx9y	2005-08-14T02:39:40.370Z	-19.78	-68.98	113.8	5.8		reviewed	after
+usp000dtkd	2005-06-21T05:11:18.220Z	-19.985	-68.807	105	5.5		reviewed	after
+usp000dv7k	2005-07-15T01:07:16.520Z	-19.041	-68.752	127	5.2		reviewed	after

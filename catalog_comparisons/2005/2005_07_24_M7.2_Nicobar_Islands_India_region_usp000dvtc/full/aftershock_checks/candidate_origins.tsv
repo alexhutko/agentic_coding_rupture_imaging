@@ -1,8 +1,8 @@
-id	time	latitude	longitude	depth	mag	horizontalError	status
-usp000dvv5	2005-07-25T03:26:17.600Z	8.123	91.926	31.3	5.6		reviewed
-usp000dyvs	2005-09-06T11:10:29.110Z	7.686	92.199	31.7	5.2		reviewed
-usp000dw6r	2005-07-29T12:27:01.540Z	8.381	92.328	33.5	5.3		reviewed
-usp000dvyd	2005-07-26T06:32:11.440Z	8.372	91.639	25.5	5.3		reviewed
-usp000dvuy	2005-07-25T02:17:15.570Z	7.791	92.01	30	5		reviewed
-usp000dwa4	2005-07-30T12:24:38.280Z	8.016	91.958	30	5.1		reviewed
-usp000dzcy	2005-09-13T14:32:57.820Z	8.073	91.912	30	5.5		reviewed
+id	time	latitude	longitude	depth	mag	horizontalError	status	period
+usp000dvv5	2005-07-25T03:26:17.600Z	8.123	91.926	31.3	5.6		reviewed	after
+usp000dzcy	2005-09-13T14:32:57.820Z	8.073	91.912	30	5.5		reviewed	after
+usp000dvyd	2005-07-26T06:32:11.440Z	8.372	91.639	25.5	5.3		reviewed	after
+usp000dw6r	2005-07-29T12:27:01.540Z	8.381	92.328	33.5	5.3		reviewed	after
+usp000dyvs	2005-09-06T11:10:29.110Z	7.686	92.199	31.7	5.2		reviewed	after
+usp000dwa4	2005-07-30T12:24:38.280Z	8.016	91.958	30	5.1		reviewed	after
+usp000dvuy	2005-07-25T02:17:15.570Z	7.791	92.01	30	5		reviewed	after
