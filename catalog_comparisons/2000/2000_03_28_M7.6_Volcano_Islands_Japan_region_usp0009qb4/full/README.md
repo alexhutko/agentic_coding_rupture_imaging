@@ -2,7 +2,7 @@
 
 2000-03-28. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md)
 
 ![Station arrays for Volcano Islands Japan region](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_station_arrays.png)
 

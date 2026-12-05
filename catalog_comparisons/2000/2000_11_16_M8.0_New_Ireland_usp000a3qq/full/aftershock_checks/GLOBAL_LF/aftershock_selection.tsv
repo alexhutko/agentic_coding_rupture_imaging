@@ -1,9 +1,9 @@
 aftershock	reference_stations	records	passing_SNR	passing_MCCC	consistent_first_P	passing_stack_CCC
 usp000a3ux	24	24	19	19	19	19
-usp000a6gn	24	19	3	3	3	3
-usp000a3tg	24	24	0	0	0	0
 usp000a4c1	24	24	19	19	17	17
-usp000a66b	24	22	18	18	18	18
-usp000a49b	24	24	8	7	7	7
-usp000a6ss	24	18	9	8	8	8
 usp000a4m2	24	24	13	12	12	11
+usp000a6ss	24	18	9	8	8	8
+usp000a49b	24	24	8	7	7	7
+usp000a6gn	24	19	3	3	3	3
+usp000a66b	24	22	18	18	18	18
+usp000a3tg	24	24	0	0	0	0

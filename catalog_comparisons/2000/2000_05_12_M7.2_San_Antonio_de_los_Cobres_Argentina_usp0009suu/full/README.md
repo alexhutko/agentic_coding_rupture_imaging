@@ -2,7 +2,7 @@
 
 2000-05-12. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Original BP station selection and network credits](../../../../catalog_results/2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/README.md)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/README.md)
 
 ![Station arrays for San Antonio de los Cobres Argentina](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_station_arrays.png)
 

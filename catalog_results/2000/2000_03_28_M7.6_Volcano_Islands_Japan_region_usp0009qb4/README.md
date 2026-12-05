@@ -2,6 +2,8 @@
 
 Origin 2000-03-28T11:00:22.510000Z at 22.338°, 143.730°, depth 126.5 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp0009qb4) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.pdf)
 
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md)
+
 ![Stations retained by each array](Volcano_Islands_Japan_region_station_arrays.png)
 
 Station coverage for the M7.6 Volcano Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Volcano_Islands_Japan_region_station_arrays.pdf)
@@ -12,7 +14,7 @@ Each row links the original figure or movie. The station lists and network datas
 
 ## North America (azimuth 35°) (N=91)
 
-N stations = 91. P-wave passband 0.25–1 Hz.
+N stations = 91. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Volcano_Islands_Japan_region_fig1_data_NA_az035.pdf)**
 
@@ -36,7 +38,7 @@ Movie. Volcano Islands Japan region. The opening and closing frames show time-in
 
 ## Asia (azimuth 315°) (N=64)
 
-N stations = 64. P-wave passband 0.25–1 Hz.
+N stations = 64. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Volcano_Islands_Japan_region_fig1_data_AS_az315.pdf)**
 
@@ -60,7 +62,7 @@ Movie. Volcano Islands Japan region. The opening and closing frames show time-in
 
 ## Australia (azimuth 170°) (N=14)
 
-N stations = 14. P-wave passband 0.25–1 Hz.
+N stations = 14. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Volcano_Islands_Japan_region_fig1_data_AU_az170.pdf)**
 
@@ -84,7 +86,7 @@ Movie. Volcano Islands Japan region. The opening and closing frames show time-in
 
 ## Pacific (azimuth 80°) (N=10)
 
-N stations = 10. P-wave passband 0.25–1 Hz.
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Volcano_Islands_Japan_region_fig1_data_PAC_az080.pdf)**
 
@@ -108,7 +110,7 @@ Movie. Volcano Islands Japan region. The opening and closing frames show time-in
 
 ## West Asia (azimuth 310°) (N=24)
 
-N stations = 24. P-wave passband 0.25–1 Hz.
+N stations = 24. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Volcano_Islands_Japan_region_fig1_data_WA_az310.pdf)**
 
@@ -132,7 +134,7 @@ Movie. Volcano Islands Japan region. The opening and closing frames show time-in
 
 ## Global (GSN) (N=37)
 
-N stations = 37. P-wave passband 0.05–0.25 Hz.
+N stations = 37. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 2 eligible nearby earthquakes.
 
 **[Stations and P seismograms](Volcano_Islands_Japan_region_fig1_data_GLOBAL_LF.pdf)**
 
