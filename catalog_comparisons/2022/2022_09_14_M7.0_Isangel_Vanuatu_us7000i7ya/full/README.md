@@ -2,7 +2,7 @@
 
 2022-09-14. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/README.md)
 
 ![Station arrays for Isangel Vanuatu](2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya_station_arrays.png)
 

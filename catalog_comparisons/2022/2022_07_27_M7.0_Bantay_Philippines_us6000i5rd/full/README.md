@@ -2,7 +2,7 @@
 
 2022-07-27. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/README.md)
 
 ![Station arrays for Bantay Philippines](2022_07_27_M7.0_Bantay_Philippines_us6000i5rd_station_arrays.png)
 

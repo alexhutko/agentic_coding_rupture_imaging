@@ -2,7 +2,7 @@
 
 2022-09-10. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md)
 
 ![Station arrays for Kainantu Papua New Guinea](2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd_station_arrays.png)
 

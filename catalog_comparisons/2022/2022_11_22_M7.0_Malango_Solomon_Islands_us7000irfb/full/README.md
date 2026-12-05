@@ -2,7 +2,7 @@
 
 2022-11-22. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
-[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv)
+[Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/README.md)
 
 ![Station arrays for Malango Solomon Islands](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_station_arrays.png)
 
