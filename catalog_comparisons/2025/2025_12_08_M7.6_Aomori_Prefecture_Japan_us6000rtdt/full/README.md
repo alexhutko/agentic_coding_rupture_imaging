@@ -23,6 +23,8 @@ Rupture migration by array · [BP](2025_12_08_M7.6_Aomori_Prefecture_Japan_us600
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 
+![Mainshock and independent calibration earthquakes · Europe (azimuth 325°)](EU_az325/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_EU_az325_mainshock_and_calibration.png)
+
 ## Combined arrays
 
 ![Rupture locations from equal and quality-weighted arrays](Aomori_Prefecture_equal_and_quality_weighted_arrays.png)
