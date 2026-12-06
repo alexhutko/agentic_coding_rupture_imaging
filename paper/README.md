@@ -1,5 +1,7 @@
 # Which features of rupture propagation survive a change of imaging method?
 
+The summary below reports the N=2 reference measurements. The N=3 calculations are being published by array. [Current progress](../STATUS.md).
+
 ## Abstract
 
 We compare second-root backprojection, MUSIC and compressive sensing on two arrays for each of six large earthquakes. Independent long-period moment tensors place those P-wave observations in the context of moment release. We measure the path, extent and apparent velocity of coherent P radiation. A common-band run holds the P seismograms and station shifts fixed. A second run permits a published or array-specific band for each method. Both use the same hypocenter, map limits and source clock. Wenchuan shows northeastward migration on both arrays. At Wharton Basin the arrays resolve different portions of a multifault rupture. At Tohoku the strongest MUSIC signal occurs early, long before the maximum BP power on the same stations. These examples show why the time or position of one maximum is an inadequate measure of agreement. [Six-earthquake results](comparisons/README.md) · [Three-method images](../validation/compressive-sensing/README.md)

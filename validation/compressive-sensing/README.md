@@ -1,5 +1,7 @@
 # Rupture extent and migration on common P seismograms
 
+The summary below reports the N=2 reference measurements. The N=3 calculations are being published by array. [Current progress](../../STATUS.md).
+
 The Python solver follows Yao, Gerstoft, Shearer and Mecklenbräuker and the MATLAB implementation released by Jiuxun Yin. The Illapel tests use Yin, Denolle and Yao’s reported passbands and time windows. [CS user guide](../../guides/compressive-sensing.md) · [Yao et al. (2011)](https://doi.org/10.1029/2011GL049223) · [Yin et al. (2018)](https://doi.org/10.1002/2017JB014265) · [Released code and records](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
 
 Second-root BP, MUSIC and compressive sensing use the same MCCC-shifted stations, frequency band, source grid and clock within each array. Each event has two arrays. The maps begin 10 s before origin and advance one second per frame. Open an earthquake for the P arrivals, movies, station table and measured rupture path. [Run these comparisons](../../guides/compressive-sensing.md)

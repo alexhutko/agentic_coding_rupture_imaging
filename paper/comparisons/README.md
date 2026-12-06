@@ -1,5 +1,7 @@
 # Rupture migration and moment release
 
+The summary below reports the N=2 reference measurements. The N=3 calculations are being published by array. [Current progress](../../STATUS.md).
+
 ## Four methods on six earthquakes
 
 The first three methods are second-root BP, MUSIC and compressive sensing. The main figures use a published band where it suits the array. An adjacent common-band version holds the MCCC-shifted station set fixed at Tohoku, Illapel and Wharton. At the other three events the choices coincide. Multi-CMT uses separate long-period three-component stations and estimates moment in N m. Each earthquake page has maps on the same distance scale, a movie sampled every second, and the observations behind both estimates.
