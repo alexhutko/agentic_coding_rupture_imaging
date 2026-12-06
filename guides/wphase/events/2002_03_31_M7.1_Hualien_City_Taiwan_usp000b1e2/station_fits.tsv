@@ -1,0 +1,5 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+GE.KBS.00	78.9154	11.9385	70.12	348.87	10.64	unavailable
+G.ATD.	11.5307	42.8466	75.71	276.34	2.49	unavailable
+G.KIP.	21.423	-158.015	72.6	73.94	6.72	unavailable
+GE.UGM.	-7.9125	110.5231	33.96	201.0	5.82	unavailable
