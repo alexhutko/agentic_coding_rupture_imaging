@@ -8,15 +8,17 @@ Station coverage for the M7.2 Sola Vanuatu earthquake. Colors identify the regio
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | — |
-| +30 min | 11 | 105.0° | 7.174 | 79.5% |
-| +45 min | 13 | 91.3° | 7.159 | 77.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | 7.2 | — |
+| +30 min | 11 | 105.0° | 7.174 | 7.2 | 79.5% |
+| +45 min | 13 | 91.3° | 7.159 | 7.2 | 77.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hd84&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md)
 

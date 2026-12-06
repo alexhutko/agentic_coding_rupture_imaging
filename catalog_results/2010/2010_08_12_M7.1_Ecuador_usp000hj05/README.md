@@ -8,15 +8,17 @@ Station coverage for the M7.1 Ecuador earthquake. Colors identify the regional a
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 129.9° | 7.060 | 74.4% |
-| +30 min | 13 | 87.4° | 7.062 | 64.5% |
-| +45 min | 15 | 87.4° | 7.066 | 63.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 129.9° | 7.060 | 7.1 | 74.4% |
+| +30 min | 13 | 87.4° | 7.062 | 7.1 | 64.5% |
+| +45 min | 15 | 87.4° | 7.066 | 7.1 | 63.6% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hj05&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_08_12_M7.1_Ecuador_usp000hj05/2010_08_12_M7.1_Ecuador_usp000hj05_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_08_12_M7.1_Ecuador_usp000hj05/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_08_12_M7.1_Ecuador_usp000hj05/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md)
 

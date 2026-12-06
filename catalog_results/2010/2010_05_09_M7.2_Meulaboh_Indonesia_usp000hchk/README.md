@@ -8,15 +8,17 @@ Station coverage for the M7.2 Meulaboh Indonesia earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 14 | 95.2° | 7.149 | 57.2% |
-| +45 min | 17 | 57.0° | 7.137 | 56.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7.2 | — |
+| +30 min | 14 | 95.2° | 7.149 | 7.2 | 57.2% |
+| +45 min | 17 | 57.0° | 7.137 | 7.2 | 56.5% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hchk&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md)
 

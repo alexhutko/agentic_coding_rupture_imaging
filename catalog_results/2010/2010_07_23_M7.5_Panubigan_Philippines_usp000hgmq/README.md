@@ -8,11 +8,13 @@ Station coverage for the M7.5 Panubigan Philippines earthquake. Colors identify 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 1 | — | insufficient records | — |
-| +45 min | 2 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | 7.4 | — |
+| +30 min | 1 | — | insufficient records | 7.4 | — |
+| +45 min | 2 | — | insufficient records | 7.4 | — |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hgmq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq_W_phase_station_fits.png)
 

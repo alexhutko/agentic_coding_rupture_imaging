@@ -8,15 +8,17 @@ Station coverage for the M7.8 Sungai Penuh Indonesia earthquake. Colors identify
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 14 | 55.0° | 7.800 | 75.9% |
-| +30 min | 29 | 40.0° | 7.794 | 63.9% |
-| +45 min | 31 | 40.0° | 7.793 | 73.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 14 | 55.0° | 7.800 | 7.8 | 75.9% |
+| +30 min | 29 | 40.0° | 7.794 | 7.8 | 63.9% |
+| +45 min | 31 | 40.0° | 7.793 | 7.8 | 73.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hnj4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.md)
 

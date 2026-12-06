@@ -8,15 +8,17 @@ Station coverage for the M7.4 Lebu Chile earthquake. Colors identify the regiona
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | — |
-| +30 min | 4 | — | insufficient records | — |
-| +45 min | 13 | 99.9° | 9.219 | 9.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 3 | — | insufficient records | — | — |
+| +30 min | 4 | — | insufficient records | — | — |
+| +45 min | 13 | 99.9° | 9.219 | — | 9.3% |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h7sq&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/2010_02_27_M7.4_Lebu_Chile_usp000h7sq_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md)
 

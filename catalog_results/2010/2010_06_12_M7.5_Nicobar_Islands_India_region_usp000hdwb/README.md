@@ -8,15 +8,17 @@ Station coverage for the M7.5 Nicobar Islands India region earthquake. Colors id
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 66.2° | 7.362 | 75.6% |
-| +30 min | 28 | 36.2° | 7.417 | 75.0% |
-| +45 min | 33 | 36.2° | 7.423 | 74.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 66.2° | 7.362 | 7.4 | 75.6% |
+| +30 min | 28 | 36.2° | 7.417 | 7.4 | 75.0% |
+| +45 min | 33 | 36.2° | 7.423 | 7.4 | 74.7% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hdwb&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/full/README.md)
 

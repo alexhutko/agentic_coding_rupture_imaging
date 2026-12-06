@@ -8,15 +8,17 @@ Station coverage for the M7.3 New Britain region Papua New Guinea earthquake. Co
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 115.1° | 7.456 | 82.6% |
-| +30 min | 12 | 106.4° | 7.447 | 82.9% |
-| +45 min | 13 | 106.4° | 7.418 | 68.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 115.1° | 7.456 | — | 82.6% |
+| +30 min | 12 | 106.4° | 7.447 | — | 82.9% |
+| +45 min | 13 | 106.4° | 7.418 | — | 68.8% |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hfku&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/full/README.md)
 

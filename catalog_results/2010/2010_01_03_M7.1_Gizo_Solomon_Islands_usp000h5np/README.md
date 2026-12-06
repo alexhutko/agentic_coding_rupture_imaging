@@ -8,15 +8,17 @@ Station coverage for the M7.1 Gizo Solomon Islands earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 11 | 194.0° | 7.140 | 50.1% |
-| +45 min | 13 | 186.3° | 7.142 | 42.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — | — |
+| +30 min | 11 | 194.0° | 7.140 | — | 50.1% |
+| +45 min | 13 | 186.3° | 7.142 | — | 42.4% |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h5np&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/full/README.md)
 

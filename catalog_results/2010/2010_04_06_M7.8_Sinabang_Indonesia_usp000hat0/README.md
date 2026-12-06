@@ -8,15 +8,17 @@ Station coverage for the M7.8 Sinabang Indonesia earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 155.6° | 7.608 | 48.4% |
-| +30 min | 24 | 59.8° | 7.704 | 46.8% |
-| +45 min | 29 | 29.8° | 7.703 | 47.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 155.6° | 7.608 | 7.7 | 48.4% |
+| +30 min | 24 | 59.8° | 7.704 | 7.7 | 46.8% |
+| +45 min | 29 | 29.8° | 7.703 | 7.7 | 47.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hat0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/full/README.md)
 

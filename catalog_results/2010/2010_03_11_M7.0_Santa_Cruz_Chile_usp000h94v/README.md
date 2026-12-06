@@ -8,11 +8,13 @@ Station coverage for the M7.0 Santa Cruz Chile earthquake. Colors identify the r
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 5 | — | insufficient records | — |
-| +45 min | 7 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — | — |
+| +30 min | 5 | — | insufficient records | — | — |
+| +45 min | 7 | — | insufficient records | — | — |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h94v&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v_W_phase_station_fits.png)
 

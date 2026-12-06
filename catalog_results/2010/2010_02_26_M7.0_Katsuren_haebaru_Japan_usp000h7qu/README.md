@@ -8,15 +8,17 @@ Station coverage for the M7.0 Katsuren haebaru Japan earthquake. Colors identify
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 145.3° | 6.970 | 79.1% |
-| +30 min | 18 | 125.8° | 7.045 | 64.0% |
-| +45 min | 18 | 125.8° | 7.040 | 65.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 145.3° | 6.970 | 7 | 79.1% |
+| +30 min | 18 | 125.8° | 7.045 | 7 | 64.0% |
+| +45 min | 18 | 125.8° | 7.040 | 7 | 65.6% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h7qu&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md)
 

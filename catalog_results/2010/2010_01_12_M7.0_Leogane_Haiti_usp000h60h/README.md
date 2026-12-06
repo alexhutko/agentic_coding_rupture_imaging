@@ -8,15 +8,17 @@ Station coverage for the M7.0 Leogane Haiti earthquake. Colors identify the regi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 144.5° | 7.136 | 76.6% |
-| +30 min | 15 | 62.1° | 7.144 | 77.6% |
-| +45 min | 17 | 51.9° | 7.204 | 81.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 144.5° | 7.136 | 7 | 76.6% |
+| +30 min | 15 | 62.1° | 7.144 | 7 | 77.6% |
+| +45 min | 17 | 51.9° | 7.204 | 7 | 81.4% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h60h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/2010_01_12_M7.0_Leogane_Haiti_usp000h60h_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md)
 
