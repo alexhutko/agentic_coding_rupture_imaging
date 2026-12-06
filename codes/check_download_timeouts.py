@@ -199,14 +199,13 @@ def report(today, controls, work, test_times):
         for factor in (1, 2, 3)
     ]
 
-    stopped = [
-        sum(
-            int(q.get("batches_stopped_by_search_budget", 0)) > 0
-            for q in attempts
-            if int(q["timeout_multiplier"]) == factor
+    counts_by_minute = defaultdict(dict)
+    for search in attempts:
+        counts_by_minute[search["UTC_minute"]][int(search["timeout_multiplier"])] = int(
+            search["stations_returned"]
         )
-        for factor in (1, 2, 3)
-    ]
+    standard_ahead = sum(counts[1] > counts[2] for counts in counts_by_minute.values())
+    stopped = sum(int(q["batches_stopped_by_search_budget"]) > 0 for q in attempts)
 
     def change(f):
         diff = len(found[f]) - base
@@ -223,7 +222,7 @@ def report(today, controls, work, test_times):
         "",
         f"When the timeouts were doubled, the number of stations returning waveforms {change(2)}. When the timeouts were tripled, it {change(3)}. Each station counts once, even if it returned all six minutes.",
         "",
-        "| Request timeouts | Connect | Wait for data | Finish request | Stations that returned data | Share of expected stations |",
+        "| Request timeouts | Time to connect | Wait for data | Maximum time per request | Stations that returned data | Share of expected stations |",
         "|---|---:|---:|---:|---:|---:|",
     ]
     for f, label in ((1, "Standard"), (2, "Double"), (3, "Triple")):
@@ -232,6 +231,8 @@ def report(today, controls, work, test_times):
             f"| {label} | {10 * f} s | {20 * f} s | {40 * f} s | {k:,} of {n:,} | {100 * k / n:.1f}% |"
         )
     lines += [
+        "",
+        f"Standard timeouts returned more stations than double in {standard_ahead} of {len(counts_by_minute)} individual minutes. The totals above count distinct stations across all six minutes. [Counts for each minute](test_minutes.tsv)",
         "",
         "## Which stations did we expect?",
         "",
@@ -243,7 +244,7 @@ def report(today, controls, work, test_times):
         "",
         f"All three settings started with the same list of {n:,} stations. We asked for waveforms at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.",
         "",
-        f"The six searches started {started[0]:,} waveform requests at standard timeouts, {started[1]:,} at double and {started[2]:,} at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. The 280 s budget stopped batches in {stopped[0]}, {stopped[1]} and {stopped[2]} of the six searches, respectively.",
+        f"The six searches started {started[0]:,} waveform requests at standard timeouts, {started[1]:,} at double and {started[2]:,} at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. {stopped} of {len(attempts)} searches ran out of time with requests still waiting.",
         "",
         "[Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)",
         "",

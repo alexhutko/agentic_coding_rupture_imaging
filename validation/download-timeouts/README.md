@@ -2,11 +2,13 @@
 
 When the timeouts were doubled, the number of stations returning waveforms increased by 1.19%. When the timeouts were tripled, it decreased by 3.36%. Each station counts once, even if it returned all six minutes.
 
-| Request timeouts | Connect | Wait for data | Finish request | Stations that returned data | Share of expected stations |
+| Request timeouts | Time to connect | Wait for data | Maximum time per request | Stations that returned data | Share of expected stations |
 |---|---:|---:|---:|---:|---:|
 | Standard | 10 s | 20 s | 40 s | 5,117 of 5,480 | 93.4% |
 | Double | 20 s | 40 s | 80 s | 5,178 of 5,480 | 94.5% |
 | Triple | 30 s | 60 s | 120 s | 4,945 of 5,480 | 90.2% |
+
+Standard timeouts returned more stations than double in 4 of 6 individual minutes. The totals above count distinct stations across all six minutes. [Counts for each minute](test_minutes.tsv)
 
 ## Which stations did we expect?
 
@@ -16,7 +18,7 @@ The four UTC minutes were 2026-11-15 03:29, 2026-11-15 05:52, 2026-11-22 09:37, 
 
 All three settings started with the same list of 5,480 stations. We asked for waveforms at 00:00 and 12:00 UTC on 2026-11-27, 2026-11-28 and 2026-11-29. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.
 
-The six searches started 1,142 waveform requests at standard timeouts, 953 at double and 910 at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. The 280 s budget stopped batches in 6, 6 and 6 of the six searches, respectively.
+The six searches started 1,142 waveform requests at standard timeouts, 953 at double and 910 at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. 18 of 18 searches ran out of time with requests still waiting.
 
 [Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)
 

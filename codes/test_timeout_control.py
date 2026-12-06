@@ -33,11 +33,22 @@ def test_station_returning_twice_counts_once(tmp_path):
     )
     write_table(
         tmp_path / "test_minutes.tsv",
-        ("timeout_multiplier", "waveform_requests_started"),
-        [(factor, 1) for d, m in trials for factor in (1, 2, 3)],
+        (
+            "UTC_minute",
+            "timeout_multiplier",
+            "stations_returned",
+            "waveform_requests_started",
+            "batches_stopped_by_search_budget",
+        ),
+        [
+            (f"{d}T{m // 60:02d}:00Z", factor, 2 if factor == 2 else 1, 1, 0)
+            for d, m in trials
+            for factor in (1, 2, 3)
+        ],
     )
     report(today, reference_minutes(today), tmp_path, trials)
     text = (tmp_path / "README.md").read_text()
     assert "increased by 100.00%" in text
     assert "stayed the same (0.00% change)" in text
     assert "| Standard | 10 s | 20 s | 40 s | 1 of 2 | 50.0% |" in text
+    assert "double in 0 of 6 individual minutes" in text
