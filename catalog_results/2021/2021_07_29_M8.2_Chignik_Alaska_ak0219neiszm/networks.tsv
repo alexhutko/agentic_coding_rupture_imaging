@@ -3,7 +3,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 3A	1	Reykjanes 2021	10.7914/SN/3A_2021	https://www.fdsn.org/networks/detail/3A_2021/
 6O	1	The Ohio State University School of Earth Sciences FanQuakes Project	10.7914/SN/6O_2016	https://www.fdsn.org/networks/detail/6O_2016/
 7O	1	New England Seismic Transect	10.7914/SN/7O_2018	https://www.fdsn.org/networks/detail/7O_2018/
-8A	3	Gofar_Transfrom_Fault	10.7914/SN/8A_2019	https://www.fdsn.org/networks/detail/8A_2019/
+8A	4	Gofar_Transfrom_Fault	10.7914/SN/8A_2019	https://www.fdsn.org/networks/detail/8A_2019/
 8R	2	Bedretto Underground  Laboratory for Geosciences and Geoenergies (BULGG) Seismic Network, Switzerland	10.12686/SED/NETWORKS/8R	https://www.fdsn.org/networks/detail/8R_2018/
 AC	1	Albanian Seismological Network	10.7914/SN/AC	https://www.fdsn.org/networks/detail/AC/
 AE	4	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
