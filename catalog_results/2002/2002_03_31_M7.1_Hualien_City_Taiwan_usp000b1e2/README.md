@@ -4,7 +4,7 @@ Origin 2002-03-31T06:52:50.490000Z at 24.279°, 122.179°, depth 32.8 km. [USGS 
 
 ![Stations retained by each array](Hualien_City_Taiwan_station_arrays.png)
 
-Station coverage for the M7.1 Hualien City Taiwan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Hualien_City_Taiwan_station_arrays.pdf)
+Station coverage for the M7.1 Hualien City Taiwan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hualien_City_Taiwan_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Hualien City Taiwan. The map colors accepte
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_EU_az330.pdf)**
 
-Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 330°). N stations = 136. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 330°). N stations = 136. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Hualien_City_Taiwan_fig3_velocity_EU_az330.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Hualien City Taiwan. The map colors accepte
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_AU_az125.pdf)**
 
-Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 125°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 125°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Hualien_City_Taiwan_fig3_velocity_AU_az125.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Hualien City Taiwan. The map colors accepte
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_AF_az280.pdf)**
 
-Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 280°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 280°). N stations = 52. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Hualien_City_Taiwan_fig3_velocity_AF_az280.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Hualien City Taiwan. The map colors accepte
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_AK_az020.pdf)**
 
-Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 20°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 20°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Hualien_City_Taiwan_fig3_velocity_AK_az020.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Hualien City Taiwan. The map colors accepte
 
 **[Beam power and source locations](Hualien_City_Taiwan_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 34. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Hualien City Taiwan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 34. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Hualien_City_Taiwan_fig3_velocity_GLOBAL_LF.pdf)**
 
