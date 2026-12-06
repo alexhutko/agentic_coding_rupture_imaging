@@ -8,15 +8,17 @@ Station coverage for the M7.3 Gisborne New Zealand earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 11 | 121.7° | 7.448 | 77.5% |
-| +30 min | 21 | 95.4° | 7.420 | 78.0% |
-| +45 min | 23 | 50.8° | 7.439 | 78.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 11 | 121.7° | 7.448 | 7.3 | 77.5% |
+| +30 min | 21 | 95.4° | 7.420 | 7.3 | 78.0% |
+| +45 min | 23 | 50.8° | 7.439 | 7.3 | 78.0% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000dffl&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md)
 

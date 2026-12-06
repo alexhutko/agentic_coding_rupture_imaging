@@ -8,15 +8,17 @@ Station coverage for the M7.2 Nippes Haiti earthquake. Colors identify the regio
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 114.2° | 7.120 | 81.4% |
-| +30 min | 14 | 65.5° | 7.123 | 78.1% |
-| +45 min | 11 | 92.7° | 7.114 | 81.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 114.2° | 7.120 | 7.2 | 81.4% |
+| +30 min | 14 | 65.5° | 7.123 | 7.2 | 78.1% |
+| +45 min | 11 | 92.7° | 7.114 | 7.2 | 81.9% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000f65h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/2021_08_14_M7.2_Nippes_Haiti_us6000f65h_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md)
 

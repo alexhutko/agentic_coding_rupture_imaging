@@ -8,15 +8,17 @@ Station coverage for the M7.3 Southern Qinghai China earthquake. Colors identify
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 11 | 86.0° | 7.632 | 88.2% |
-| +30 min | 21 | 50.2° | 7.620 | 86.8% |
-| +45 min | 25 | 40.2° | 7.607 | 86.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 11 | 86.0° | 7.632 | 7.3 | 88.2% |
+| +30 min | 21 | 50.2° | 7.620 | 7.3 | 86.8% |
+| +45 min | 25 | 40.2° | 7.607 | 7.3 | 86.5% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000e54r&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md)
 

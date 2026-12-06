@@ -8,15 +8,17 @@ Station coverage for the M7.1 South Sandwich Islands region earthquake. Colors i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 4 | — | insufficient records | — |
-| +45 min | 8 | 92.8° | 7.443 | 51.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7.1 | — |
+| +30 min | 4 | — | insufficient records | 7.1 | — |
+| +45 min | 8 | 92.8° | 7.443 | 7.1 | 51.1% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000f9sq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md)
 

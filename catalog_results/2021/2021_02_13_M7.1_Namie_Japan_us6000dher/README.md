@@ -8,15 +8,17 @@ Station coverage for the M7.1 Namie Japan earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | — |
-| +30 min | 15 | 85.6° | 7.074 | 52.8% |
-| +45 min | 15 | 69.7° | 7.075 | 57.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | 7.1 | — |
+| +30 min | 15 | 85.6° | 7.074 | 7.1 | 52.8% |
+| +45 min | 15 | 69.7° | 7.075 | 7.1 | 57.7% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000dher&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_02_13_M7.1_Namie_Japan_us6000dher/2021_02_13_M7.1_Namie_Japan_us6000dher_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_02_13_M7.1_Namie_Japan_us6000dher/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_02_13_M7.1_Namie_Japan_us6000dher/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md)
 

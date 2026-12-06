@@ -8,11 +8,13 @@ Station coverage for the M7.3 Vanuatu region earthquake. Colors identify the reg
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 6 | — | insufficient records | — |
-| +45 min | 6 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7.3 | — |
+| +30 min | 6 | — | insufficient records | 7.3 | — |
+| +45 min | 6 | — | insufficient records | 7.3 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000fr0b&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/2021_10_02_M7.3_Vanuatu_region_us6000fr0b_W_phase_station_fits.png)
 
