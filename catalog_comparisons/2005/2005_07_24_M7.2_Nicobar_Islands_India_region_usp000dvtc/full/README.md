@@ -6,6 +6,8 @@
 
 ![Station arrays for Nicobar Islands India region](2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc_station_arrays.png)
 
+![Radial migration for each array and method](2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc_rupture_velocity.png)
+
 Rupture migration by array · [BP](2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc_BP_fig5_arrays.pdf) · [MUSIC](2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc_MUSIC_fig5_arrays.pdf) · [CS](2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Palimbang Philippines](2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2_station_arrays.png)
 
+![Radial migration for each array and method](2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2_rupture_velocity.png)
+
 Rupture migration by array · [BP](2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2_BP_fig5_arrays.pdf) · [MUSIC](2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2_MUSIC_fig5_arrays.pdf) · [CS](2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
