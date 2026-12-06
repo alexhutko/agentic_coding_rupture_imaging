@@ -1,10 +1,12 @@
-# 2002-11-03 · M7.9 Denali, Alaska
+# 2002-11-03 · M7.9 Denali Fault, Alaska
 
 2002-11-03. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md)
 
 ![Station arrays for Denali, Alaska](2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_station_arrays.png)
+
+![Radial migration for each array and method](2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_rupture_velocity.png)
 
 [Equal and quality-weighted array locations](../../../../decisions/figures/Denali_equal_and_quality_weighted_arrays.png) · [Combined tracks](../../../../decisions/figures/Denali_combined_arrays.mp4) · [Combined tracks and velocity](../../../../decisions/figures/Denali_combined_arrays_velocity.mp4) · [Independent station-half test](../../../../decisions/figures/Kablalan_Denali_independent_station_halves.png)
 

@@ -6,6 +6,8 @@
 
 ![Station arrays for Sinabang Indonesia](2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz_station_arrays.png)
 
+![Radial migration for each array and method](2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz_rupture_velocity.png)
+
 Rupture migration by array · [BP](2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz_BP_fig5_arrays.pdf) · [MUSIC](2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz_MUSIC_fig5_arrays.pdf) · [CS](2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

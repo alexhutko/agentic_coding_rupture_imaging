@@ -6,6 +6,8 @@
 
 ![Station arrays for Merizo Village Guam](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_station_arrays.png)
 
+![Radial migration for each array and method](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_rupture_velocity.png)
+
 Rupture migration by array · [BP](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_BP_fig5_arrays.pdf) · [MUSIC](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_MUSIC_fig5_arrays.pdf) · [CS](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for South of the Fiji Islands](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_station_arrays.png)
 
+![Radial migration for each array and method](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_rupture_velocity.png)
+
 Rupture migration by array · [BP](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_BP_fig5_arrays.pdf) · [MUSIC](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_MUSIC_fig5_arrays.pdf) · [CS](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

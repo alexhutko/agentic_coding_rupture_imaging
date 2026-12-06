@@ -6,6 +6,8 @@
 
 ![Station arrays for Mindanao Philippines](2002_03_05_M7.5_Mindanao_Philippines_usp000azqw_station_arrays.png)
 
+![Radial migration for each array and method](2002_03_05_M7.5_Mindanao_Philippines_usp000azqw_rupture_velocity.png)
+
 Rupture migration by array · [BP](2002_03_05_M7.5_Mindanao_Philippines_usp000azqw_BP_fig5_arrays.pdf) · [MUSIC](2002_03_05_M7.5_Mindanao_Philippines_usp000azqw_MUSIC_fig5_arrays.pdf) · [CS](2002_03_05_M7.5_Mindanao_Philippines_usp000azqw_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

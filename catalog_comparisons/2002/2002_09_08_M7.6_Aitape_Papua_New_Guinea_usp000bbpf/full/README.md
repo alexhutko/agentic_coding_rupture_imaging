@@ -6,6 +6,8 @@
 
 ![Station arrays for Aitape Papua New Guinea](2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf_station_arrays.png)
 
+![Radial migration for each array and method](2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf_rupture_velocity.png)
+
 Rupture migration by array · [BP](2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf_BP_fig5_arrays.pdf) · [MUSIC](2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf_MUSIC_fig5_arrays.pdf) · [CS](2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
