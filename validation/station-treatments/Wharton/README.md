@@ -1,37 +1,41 @@
-# Station selection, weights and travel times at Wharton
+# 2012-04-11 M8.6 Wharton
 
-2012-04-11 M8.6 Wharton Basin, Indian Ocean, Europe. Both runs in each panel use the same 747 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Wharton_EU_az325_stations.tsv) · [Lobe measurements](Wharton_EU_az325_lobes.tsv) · [Settings](Wharton_EU_az325_settings.tsv)
+Europe (N=747). Each pair uses the same MCCC-shifted stations, full 2 km grid and one-second output. BP uses N=3. Experimental station correction from 4 nearby first-P images. The catalog uses ordinary times for this array unless the independent earthquake test passes.
 
-## MUSIC trace policy
+## BP trace normalization and weights
 
-![Wharton, Europe, MUSIC trace policy](Wharton_EU_az325_MUSIC_trace_policy.png)
+![BP trace normalization and weights · 2012-04-11 M8.6 Wharton](Wharton_EU_az325_BP_trace_policy.png)
 
-**2012-04-11 Wharton, Europe, N=747.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weighting. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with BP and MUSIC trace treatments](Wharton_EU_az325_MUSIC_trace_policy.mp4) · [Figure PDF](Wharton_EU_az325_MUSIC_trace_policy.pdf)
+Peak-P normalization and density weighting are compared with normalization by the standard deviation of the first 30 s and equal weights. [Movie](Wharton_EU_az325_BP_trace_policy.mp4) · [Figure](Wharton_EU_az325_BP_trace_policy.pdf)
 
-## BP trace policy
+## MUSIC trace normalization and weights
 
-![Wharton, Europe, BP trace policy](Wharton_EU_az325_BP_trace_policy.png)
+![MUSIC trace normalization and weights · 2012-04-11 M8.6 Wharton](Wharton_EU_az325_MUSIC_trace_policy.png)
 
-**2012-04-11 Wharton, Europe, N=747.** Peak-P normalization and density weighting compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with BP and MUSIC trace treatments](Wharton_EU_az325_BP_trace_policy.mp4) · [Figure PDF](Wharton_EU_az325_BP_trace_policy.pdf)
-
-## Station weights
-
-**Effect of station weighting by N neighbors on MUSIC.**
-
-![Wharton, Europe, Station weights](Wharton_EU_az325_MUSIC_station_weights.png)
-
-**2012-04-11 Wharton, Europe, N=747.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density weighted. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with equal and density-weighted stations](Wharton_EU_az325_MUSIC_station_weights.mp4) · [Figure PDF](Wharton_EU_az325_MUSIC_station_weights.pdf)
+The same two trace treatments are applied before MUSIC estimates the cross-spectral signal subspace. [Movie](Wharton_EU_az325_MUSIC_trace_policy.mp4) · [Figure](Wharton_EU_az325_MUSIC_trace_policy.pdf)
 
 ## BP station weights
 
-**Effect of station weighting by N neighbors on third-root BP.**
+![BP station weights · 2012-04-11 M8.6 Wharton](Wharton_EU_az325_BP_station_weights.png)
 
-![Wharton, Europe, BP station weights](Wharton_EU_az325_BP_station_weights.png)
+Peak-P amplitudes are held fixed while station weights change. Density weighting gives each station 1/(1 + N neighbors within 250 km), using inter-station distance alone. [Movie](Wharton_EU_az325_BP_station_weights.mp4) · [Figure](Wharton_EU_az325_BP_station_weights.pdf)
 
-**2012-04-11 Wharton, Europe, N=747.** BP keeps its peak-P normalization while dense station clusters share weight. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with equal and density-weighted stations](Wharton_EU_az325_BP_station_weights.mp4) · [Figure PDF](Wharton_EU_az325_BP_station_weights.pdf)
+## MUSIC station weights
 
-## Travel-time calibration
+![MUSIC station weights · 2012-04-11 M8.6 Wharton](Wharton_EU_az325_MUSIC_station_weights.png)
 
-Two of eight nearby earthquakes gave usable locations. Both preceded the mainshock. Four locations are needed to test the correction, so this array uses ordinary P times. [Counts and location errors](../../sebp/README.md#earlier-earthquakes-and-aftershocks)
+First-30-s standard deviations are held fixed while station weights change. Equal weights follow the MUSIC authors. The BP treatment reduces the weight of dense station clusters. [Movie](Wharton_EU_az325_MUSIC_station_weights.mp4) · [Figure](Wharton_EU_az325_MUSIC_station_weights.pdf)
 
-[All six earthquakes](../README.md) · [Three-method comparison](../../compressive-sensing/events/Wharton/README.md) · [Print](../../../pdfs/validation/station-treatments/Wharton/README.pdf)
+## BP with ordinary and calibrated P times
+
+![BP with ordinary and calibrated P times · 2012-04-11 M8.6 Wharton](Wharton_EU_az325_BP_slowness.png)
+
+Station corrections change the P delay used to stack each trace at each source grid point. [Movie](Wharton_EU_az325_BP_slowness.mp4) · [Figure](Wharton_EU_az325_BP_slowness.pdf)
+
+## MUSIC with ordinary and calibrated P times
+
+![MUSIC with ordinary and calibrated P times · 2012-04-11 M8.6 Wharton](Wharton_EU_az325_MUSIC_slowness.png)
+
+MUSIC uses the same corrected P delays to predict the phase at each station at each Fourier frequency. The first-P shifts, station list, weights and analysis windows are held fixed. [Movie](Wharton_EU_az325_MUSIC_slowness.mp4) · [Figure](Wharton_EU_az325_MUSIC_slowness.pdf)
+
+[All six earthquakes](../README.md) · [Station selection and alignment](../../../guides/station-selection.md)
