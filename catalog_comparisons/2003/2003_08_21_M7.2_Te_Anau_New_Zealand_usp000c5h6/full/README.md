@@ -4,6 +4,8 @@
 
 ![Rupture migration by array](2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6_rupture_velocity.png)
 
+[Time-integrated maps (PDF)](2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6_time_integrated.pdf) · [Rupture migration (PDF)](2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6_rupture_velocity.pdf)
+
 2003-08-21. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/README.md)
