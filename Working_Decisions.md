@@ -1,12 +1,12 @@
 # Working decisions
 
-## 2026-12-06 23:00 UTC · Station travel times and spatial corrections
-
-The 12-candidate test located five Wenchuan earthquakes on each array. It yielded no usable first-P image on either Denali array. Each of the 17 catalog arrays using corrected P times now has a figure comparing its mainshock rupture and the earthquakes withheld from calibration. [Six-event figure](validation/location-corrections/withheld_location_errors.png) · [Calibration earthquake spacing](validation/location-corrections/calibration_earthquake_density.png) · [Mainshock results](validation/location-corrections/README.md)
-
 <!-- current matched waveform test -->
 **Download test in progress.** All three limits have been checked for 2 of the six minutes. For 2026-11-27 12:00 UTC, 4,956, 5,305 and 5,328 stations returned waveforms with 280, 560 and 840 seconds for the search. Each count is for that minute alone. [Control station list](validation/download-timeouts/expected_stations.tsv)
 <!-- end current matched waveform test -->
+
+## 2026-12-06 23:00 UTC · Station travel times and spatial corrections
+
+The 12-candidate test located five Wenchuan earthquakes on each array. It yielded no usable first-P image on either Denali array. Each of the 17 catalog arrays using corrected P times now has a figure comparing its mainshock rupture and the earthquakes withheld from calibration. [Six-event figure](validation/location-corrections/withheld_location_errors.png) · [Calibration earthquake spacing](validation/location-corrections/calibration_earthquake_density.png) · [Mainshock results](validation/location-corrections/README.md)
 
 ## 2026-12-06 22:48 UTC · Check each calibrated array against independent earthquakes
 
@@ -23,7 +23,7 @@ At Mandalay the old West Asia overview showed a pairwise MCCC of 0.22. The small
 | Decision | Evidence or current test |
 |---|---|
 | Double and triple **all** download time limits, including the whole search. Compare 280, 560 and 840 s on the same six minutes and station list. | The four older 10× minutes returned 5,480 stations. The first test kept all searches at 280 s. [Baseline counts](validation/download-timeouts/control_minutes.tsv) · [Timeout experiment](validation/download-timeouts/README.md) |
-| Try 12 nearby earthquakes and up to 100 stations per calibration earthquake. Use independent earthquakes to compare station travel times, one spatial shift and a map of shifts. | Measuring two arrays each for Gorkha, Wenchuan, Haiti, Tohoku, Denali and Mandalay. [Earlier location tests](validation/sebp/README.md) |
+| Try 12 nearby earthquakes and up to 100 stations per calibration earthquake. Use independent earthquakes to compare station travel times, one spatial shift and a map of shifts. | Tested two arrays each for Gorkha, Wenchuan, Haiti, Tohoku, Denali and Mandalay. [Six mainshocks and two arrays per earthquake](validation/location-corrections/README.md). [Earlier location tests](validation/sebp/README.md) |
 | Use third-root BP in the station-weight and correction comparisons. MUSIC has its own spectral estimator. Show the effect of each option on the same mainshock stations. | [Weights and corrections](validation/station-treatments/README.md) · [Stacking roots](validation/bp-roots/README.md) |
 | Report calculated W-phase Mw to two decimal places. At Maule the +20, +30 and +45 min estimates are 8.71, 8.68 and 8.76. Positive variance reduction means the inversion explains some of the waveform variance. | [Maule W-phase fits](catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) · [Variance reduction](guides/wphase.md) |
 | Show the arithmetic stack below the first-P traces. Use a multicolor station correlation scale. | [First-P seismograms](validation/passband-selection/Wharton_Wenchuan_P_passbands.png) · [Data selection](guides/station-selection.md) |
