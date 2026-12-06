@@ -4,7 +4,7 @@ Origin 2014-10-09T02:14:31.440000Z at -32.108°, -110.811°, depth 16.5 km. [USG
 
 ![Stations retained by each array](Southern_East_Pacific_Rise_station_arrays.png)
 
-Station coverage for the M7.0 Southern East Pacific Rise earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Southern_East_Pacific_Rise_station_arrays.pdf)
+Station coverage for the M7.0 Southern East Pacific Rise earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southern_East_Pacific_Rise_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Southern East Pacific Rise. The map colors 
 
 **[Beam power and source locations](Southern_East_Pacific_Rise_fig2_summary_NA_az010.pdf)**
 
-Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 10°). N stations = 147. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 10°). N stations = 147. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Southern_East_Pacific_Rise_fig3_velocity_NA_az010.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Southern East Pacific Rise. The map colors 
 
 **[Beam power and source locations](Southern_East_Pacific_Rise_fig2_summary_SA_az090.pdf)**
 
-Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 90°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 90°). N stations = 125. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Southern_East_Pacific_Rise_fig3_velocity_SA_az090.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Southern East Pacific Rise. The map colors 
 
 **[Beam power and source locations](Southern_East_Pacific_Rise_fig2_summary_SA_az040.pdf)**
 
-Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 40°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 40°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Southern_East_Pacific_Rise_fig3_velocity_SA_az040.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Southern East Pacific Rise. The map colors 
 
 **[Beam power and source locations](Southern_East_Pacific_Rise_fig2_summary_AU_az245.pdf)**
 
-Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 245°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 245°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Southern_East_Pacific_Rise_fig3_velocity_AU_az245.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Southern East Pacific Rise. The map colors 
 
 **[Beam power and source locations](Southern_East_Pacific_Rise_fig2_summary_CAR_az046.pdf)**
 
-Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 46°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Southern East Pacific Rise. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 46°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Southern_East_Pacific_Rise_fig3_velocity_CAR_az046.pdf)**
 

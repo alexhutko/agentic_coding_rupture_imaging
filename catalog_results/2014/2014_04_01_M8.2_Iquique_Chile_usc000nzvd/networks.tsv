@@ -5,24 +5,24 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 5T	2	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
 6E	3	Wabash Valley Seismic Zone	10.7914/SN/6E_2013	https://www.fdsn.org/networks/detail/6E_2013/
 7A	5	Mid-Atlantic Geophysical Integrative Collaboration	10.7914/SN/7A_2013	https://www.fdsn.org/networks/detail/7A_2013/
-7D	3	Cascadia Initiative Community Experiment - OBS Component	10.7914/SN/7D_2011	https://www.fdsn.org/networks/detail/7D_2011/
+7D	2	Cascadia Initiative Community Experiment - OBS Component	10.7914/SN/7D_2011	https://www.fdsn.org/networks/detail/7D_2011/
 9H	11	TRANSCORBE	10.14470/4U7568470291	https://www.fdsn.org/networks/detail/9H_2013/
 AE	5	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
 AF	1	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 AG	5	Arkansas Seismic Network	10.7914/2eyr-kd92	https://www.fdsn.org/networks/detail/AG/
 AO	1	Arkansas Seismic Observatory		https://www.fdsn.org/networks/detail/AO/
-AZ	12	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
+AZ	13	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
 CA	2	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
 CC	8	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/
-CN	67	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CN	66	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
 CO	5	South Carolina Seismic Network	10.7914/SN/CO	https://www.fdsn.org/networks/detail/CO/
 CU	1	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
 DZ	1	REALSAS		https://www.fdsn.org/networks/detail/DZ/
 ES	45	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
-FR	3	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
+FR	2	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
 GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GL	1	Guadeloupe Seismic and Volcano Observatory Network	10.18715/guadeloupe.gl	https://www.fdsn.org/networks/detail/GL/
 IB	7	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
 NA	1	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f	https://www.fdsn.org/networks/detail/NA/
 PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
-X7	5	PYRenean Observational Portable Experiment	10.15778/RESIF.X72010	https://www.fdsn.org/networks/detail/X7_2010/
+X7	4	PYRenean Observational Portable Experiment	10.15778/RESIF.X72010	https://www.fdsn.org/networks/detail/X7_2010/

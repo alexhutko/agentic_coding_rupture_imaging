@@ -4,7 +4,7 @@ Origin 2014-04-18T14:27:24.920000Z at 17.397°, -100.972°, depth 24.0 km. [USGS
 
 ![Stations retained by each array](Coyuquilla_Norte_Mexico_station_arrays.png)
 
-Station coverage for the M7.2 Coyuquilla Norte Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Coyuquilla_Norte_Mexico_station_arrays.pdf)
+Station coverage for the M7.2 Coyuquilla Norte Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Coyuquilla_Norte_Mexico_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Coyuquilla Norte Mexico. The map colors acc
 
 **[Beam power and source locations](Coyuquilla_Norte_Mexico_fig2_summary_EU_az035.pdf)**
 
-Figure 2. Coyuquilla Norte Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 217. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Coyuquilla Norte Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 217. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Coyuquilla_Norte_Mexico_fig3_velocity_EU_az035.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Coyuquilla Norte Mexico. The map colors acc
 
 **[Beam power and source locations](Coyuquilla_Norte_Mexico_fig2_summary_SA_az135.pdf)**
 
-Figure 2. Coyuquilla Norte Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 135°). N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Coyuquilla Norte Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 135°). N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Coyuquilla_Norte_Mexico_fig3_velocity_SA_az135.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Coyuquilla Norte Mexico. The map colors acc
 
 **[Beam power and source locations](Coyuquilla_Norte_Mexico_fig2_summary_SA_az085.pdf)**
 
-Figure 2. Coyuquilla Norte Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 85°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Coyuquilla Norte Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 85°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Coyuquilla_Norte_Mexico_fig3_velocity_SA_az085.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Coyuquilla Norte Mexico. The map colors acc
 
 **[Beam power and source locations](Coyuquilla_Norte_Mexico_fig2_summary_CAR_az087.pdf)**
 
-Figure 2. Coyuquilla Norte Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 87°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Coyuquilla Norte Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 87°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Coyuquilla_Norte_Mexico_fig3_velocity_CAR_az087.pdf)**
 
