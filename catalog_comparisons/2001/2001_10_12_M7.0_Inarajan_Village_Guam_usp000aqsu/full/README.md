@@ -6,6 +6,8 @@
 
 ![Station arrays for Inarajan Village Guam](2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu_station_arrays.png)
 
+![Radial migration for each array and method](2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu_rupture_velocity.png)
+
 Rupture migration by array · [BP](2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu_BP_fig5_arrays.pdf) · [MUSIC](2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu_MUSIC_fig5_arrays.pdf) · [CS](2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

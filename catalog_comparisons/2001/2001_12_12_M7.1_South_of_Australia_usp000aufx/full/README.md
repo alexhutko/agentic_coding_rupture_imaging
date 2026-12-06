@@ -6,6 +6,8 @@
 
 ![Station arrays for South of Australia](2001_12_12_M7.1_South_of_Australia_usp000aufx_station_arrays.png)
 
+![Radial migration for each array and method](2001_12_12_M7.1_South_of_Australia_usp000aufx_rupture_velocity.png)
+
 Rupture migration by array · [BP](2001_12_12_M7.1_South_of_Australia_usp000aufx_BP_fig5_arrays.pdf) · [MUSIC](2001_12_12_M7.1_South_of_Australia_usp000aufx_MUSIC_fig5_arrays.pdf) · [CS](2001_12_12_M7.1_South_of_Australia_usp000aufx_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

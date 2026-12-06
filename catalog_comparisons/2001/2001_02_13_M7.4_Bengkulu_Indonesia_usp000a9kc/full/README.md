@@ -6,6 +6,8 @@
 
 ![Station arrays for Bengkulu Indonesia](2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc_station_arrays.png)
 
+![Radial migration for each array and method](2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc_rupture_velocity.png)
+
 Rupture migration by array · [BP](2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc_BP_fig5_arrays.pdf) · [MUSIC](2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc_MUSIC_fig5_arrays.pdf) · [CS](2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

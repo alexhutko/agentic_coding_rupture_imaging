@@ -6,6 +6,8 @@
 
 ![Station arrays for Port Olry Vanuatu](2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv_station_arrays.png)
 
+![Radial migration for each array and method](2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv_rupture_velocity.png)
+
 Rupture migration by array · [BP](2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv_BP_fig5_arrays.pdf) · [MUSIC](2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv_MUSIC_fig5_arrays.pdf) · [CS](2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

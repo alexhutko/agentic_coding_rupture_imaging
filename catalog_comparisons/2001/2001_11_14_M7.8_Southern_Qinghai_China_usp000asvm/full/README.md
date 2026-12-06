@@ -6,6 +6,8 @@
 
 ![Station arrays for Southern Qinghai China](2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm_station_arrays.png)
 
+![Radial migration for each array and method](2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm_rupture_velocity.png)
+
 Rupture migration by array · [BP](2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm_BP_fig5_arrays.pdf) · [MUSIC](2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm_MUSIC_fig5_arrays.pdf) · [CS](2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

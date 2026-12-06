@@ -1,10 +1,12 @@
-# 2001-06-23 · M8.4 Atico Peru
+# 2001-06-23 · M8.4 Arequipa, Peru
 
 2001-06-23. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/README.md)
 
 ![Station arrays for Atico Peru](2001_06_23_M8.4_Atico_Peru_official20010623203314130_33_station_arrays.png)
+
+![Radial migration for each array and method](2001_06_23_M8.4_Atico_Peru_official20010623203314130_33_rupture_velocity.png)
 
 Rupture migration by array · [BP](2001_06_23_M8.4_Atico_Peru_official20010623203314130_33_BP_fig5_arrays.pdf) · [MUSIC](2001_06_23_M8.4_Atico_Peru_official20010623203314130_33_MUSIC_fig5_arrays.pdf) · [CS](2001_06_23_M8.4_Atico_Peru_official20010623203314130_33_CS_fig5_arrays.pdf)
 

@@ -6,6 +6,8 @@
 
 ![Station arrays for Lukatan Philippines](2001_01_01_M7.5_Lukatan_Philippines_usp000a70h_station_arrays.png)
 
+![Radial migration for each array and method](2001_01_01_M7.5_Lukatan_Philippines_usp000a70h_rupture_velocity.png)
+
 Rupture migration by array · [BP](2001_01_01_M7.5_Lukatan_Philippines_usp000a70h_BP_fig5_arrays.pdf) · [MUSIC](2001_01_01_M7.5_Lukatan_Philippines_usp000a70h_MUSIC_fig5_arrays.pdf) · [CS](2001_01_01_M7.5_Lukatan_Philippines_usp000a70h_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
