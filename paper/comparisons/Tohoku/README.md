@@ -18,7 +18,7 @@ At 105 source times accepted by both P methods on both arrays, Europe (N=618) sp
 
 ![Two station arrays recording Tohoku](Tohoku_station_arrays.png)
 
-**Station coverage.** 2011-03-11 Tohoku, Europe (N=618) and North America (N=395). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Tohoku_station_arrays.pdf)
+**Station coverage.** 2011-03-11 Tohoku, Europe (N=618) and North America (N=395). Colors distinguish the two arrays. [Station map](Tohoku_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|

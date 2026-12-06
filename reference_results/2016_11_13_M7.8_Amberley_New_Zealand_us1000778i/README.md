@@ -8,7 +8,7 @@ The catalog origin is 11:02:56.340 UTC at -42.737°, 173.054°, depth 15.1 km. T
 
 ![Stations used by each array](Kaikoura_station_arrays.png)
 
-Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Vector figure](Kaikoura_station_arrays.pdf)
+Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Vector figure](Kaikoura_station_arrays.pdf)
 
 ## Regional arrays and the global stack
 

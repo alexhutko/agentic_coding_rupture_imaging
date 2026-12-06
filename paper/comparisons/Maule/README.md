@@ -18,7 +18,7 @@ At 55 source times accepted by both P methods on both arrays, Antarctica (N=51) 
 
 ![Two station arrays recording Maule](Maule_station_arrays.png)
 
-**Station coverage.** 2010-02-27 Maule, Antarctica (N=51) and North America (N=800). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Maule_station_arrays.pdf)
+**Station coverage.** 2010-02-27 Maule, Antarctica (N=51) and North America (N=800). Colors distinguish the two arrays. [Station map](Maule_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|

@@ -4,7 +4,7 @@ One long-period centroid lies about 82 km north of the hypocenter at 45 s. Its p
 
 ![Illapel long-period centroid mechanisms, moment rates and model comparison](Illapel_centroids_and_moment.png)
 
-**Centroids and moment release.** The star is the catalog hypocenter. Beachball area scales with scalar moment. A dagger marks a station-sensitive position. The separate moment-rate pulses integrate to the tabulated subevent moments. The model-order curves give residual energy divided by observed energy. [Figure PDF](Illapel_centroids_and_moment.pdf) · [Moment-rate movie, one-second time steps](Illapel_moment_release.mp4) · [Centroids and tensors](centroids.tsv) · [Moment rate in N m/s](moment_rate.tsv)
+**Centroids and moment release.** Beachball area scales with scalar moment. A dagger marks a station-sensitive position. The separate moment-rate pulses integrate to the tabulated subevent moments. The model-order curves give residual energy divided by observed energy. [Figure PDF](Illapel_centroids_and_moment.pdf) · [Moment-rate movie, one-second time steps](Illapel_moment_release.mp4) · [Centroids and tensors](centroids.tsv) · [Moment rate in N m/s](moment_rate.tsv)
 
 ![Illapel long-period stations and test seismograms](Illapel_stations_and_displacement.png)
 

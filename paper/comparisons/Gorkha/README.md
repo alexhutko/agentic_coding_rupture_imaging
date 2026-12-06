@@ -18,7 +18,7 @@ At 30 source times accepted by both P methods on both arrays, Alaska (N=36) span
 
 ![Two station arrays recording Gorkha](Gorkha_station_arrays.png)
 
-**Station coverage.** 2015-04-25 Gorkha, Alaska (N=36) and Europe (N=361). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Gorkha_station_arrays.pdf)
+**Station coverage.** 2015-04-25 Gorkha, Alaska (N=36) and Europe (N=361). Colors distinguish the two arrays. [Station map](Gorkha_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|

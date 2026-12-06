@@ -4,7 +4,7 @@ Both the W-phase inversion and the published two-source model place most of the 
 
 ![Wharton long-period centroid mechanisms, moment rates and model comparison](Wharton_centroids_and_moment.png)
 
-**Centroids and moment release.** The star is the catalog hypocenter. Beachball area scales with scalar moment. A dagger marks a station-sensitive position. The separate moment-rate pulses integrate to the tabulated subevent moments. The model-order curves give residual energy divided by observed energy. [Figure PDF](Wharton_centroids_and_moment.pdf) · [Moment-rate movie, one-second time steps](Wharton_moment_release.mp4) · [Centroids and tensors](centroids.tsv) · [Moment rate in N m/s](moment_rate.tsv)
+**Centroids and moment release.** Beachball area scales with scalar moment. A dagger marks a station-sensitive position. The separate moment-rate pulses integrate to the tabulated subevent moments. The model-order curves give residual energy divided by observed energy. [Figure PDF](Wharton_centroids_and_moment.pdf) · [Moment-rate movie, one-second time steps](Wharton_moment_release.mp4) · [Centroids and tensors](centroids.tsv) · [Moment rate in N m/s](moment_rate.tsv)
 
 ![Wharton long-period stations and test seismograms](Wharton_stations_and_displacement.png)
 

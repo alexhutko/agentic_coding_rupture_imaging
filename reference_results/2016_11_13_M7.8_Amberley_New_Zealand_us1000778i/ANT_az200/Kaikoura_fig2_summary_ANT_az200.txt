@@ -2,7 +2,7 @@ Figure 2. Kaikōura, New Zealand. Time-integrated beam power is normalized to it
 colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed
 time marks each local power maximum along a continuous track, including the strongest retained
 sample in each interval. Circle area scales with power. The red half-power contour is the point-
-source response at its strongest time, shifted on the map for visibility. The star is the epicenter.
+source response at its strongest time, shifted on the map for visibility.
 Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 39 isolated
 maxima from 11 to 114 s, weighted by beam power. Its slope is 1.60 km/s and its free intercept is
 -5.9 km. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 200°). N

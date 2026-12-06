@@ -8,7 +8,7 @@ The catalog origin is 06:28:01.570 UTC at 31.002°, 103.322°, depth 19.0 km. Th
 
 ![Stations used by each array](Wenchuan_station_arrays.png)
 
-Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Vector figure](Wenchuan_station_arrays.pdf)
+Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Vector figure](Wenchuan_station_arrays.pdf)
 
 ## Regional arrays and the global stack
 

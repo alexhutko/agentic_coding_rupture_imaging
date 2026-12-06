@@ -1,5 +1,5 @@
-2018-09-28 M7.5 Palu, Indonesia  ·  Australia. Station color gives first-P CCC for 26
-accepted stations. Circles mark 30°, 60° and 90° epicentral distance. Shading marks the
+2018-09-28 M7.5 Palu, Indonesia · Australia. Station color gives first-P CCC for 26
+accepted stations. Shading marks the
 CCC window. MCCC-shifted traces are normalized by peak amplitude.
 
 P seismograms and archived station corrections from MUSICBP (Meng, Bao and Feng).

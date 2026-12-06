@@ -4,7 +4,7 @@ One freely located centroid lies about 128 km northeast of the hypocenter, at 55
 
 ![Kaikoura long-period centroid mechanisms, moment rates and model comparison](Kaikoura_centroids_and_moment.png)
 
-**Centroids and moment release.** The star is the catalog hypocenter. Beachball area scales with scalar moment. A dagger marks a station-sensitive position. The separate moment-rate pulses integrate to the tabulated subevent moments. The model-order curves give residual energy divided by observed energy. [Figure PDF](Kaikoura_centroids_and_moment.pdf) · [Moment-rate movie, one-second time steps](Kaikoura_moment_release.mp4) · [Centroids and tensors](centroids.tsv) · [Moment rate in N m/s](moment_rate.tsv)
+**Centroids and moment release.** Beachball area scales with scalar moment. A dagger marks a station-sensitive position. The separate moment-rate pulses integrate to the tabulated subevent moments. The model-order curves give residual energy divided by observed energy. [Figure PDF](Kaikoura_centroids_and_moment.pdf) · [Moment-rate movie, one-second time steps](Kaikoura_moment_release.mp4) · [Centroids and tensors](centroids.tsv) · [Moment rate in N m/s](moment_rate.tsv)
 
 ![Kaikoura long-period stations and test seismograms](Kaikoura_stations_and_displacement.png)
 

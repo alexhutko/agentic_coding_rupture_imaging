@@ -189,8 +189,11 @@ def ai_usage(info):
 def git(*args, env=None):
     # A stalled GitHub connection can close after the server has accepted a
     # push. Repeating the same fast-forward tip is safe under the publisher lock.
-    attempts = 3 if args[0] in ("ls-remote", "push") else 1
-    for attempt in range(attempts):
+    # Readers run between catalog releases. Avoid taking a write lock merely to
+    # refresh stat information while a different publisher stages its results.
+    env = dict(os.environ if env is None else env, GIT_OPTIONAL_LOCKS="0")
+    remote = args[0] in ("ls-remote", "push")
+    for attempt in range(4):
         try:
             return subprocess.check_output(
                 ["git", *args], cwd=REPO, env=env, text=True, stderr=subprocess.PIPE
@@ -202,9 +205,10 @@ def git(*args, env=None):
                 "could not resolve", "remote end hung up", "unexpected disconnect",
                 "stream was not closed cleanly", "http 502", "http 503", "http 504",
             ))
-            if attempt + 1 == attempts or not temporary:
+            index_busy = "index.lock" in message and "file exists" in message
+            if attempt == 3 or not (index_busy or (remote and temporary)):
                 raise
-            time.sleep(2 ** (attempt + 1))
+            time.sleep((0.4 if index_busy else 2) * 2**attempt)
 
 
 def push(tip):

@@ -4,7 +4,7 @@ The M7.4 Rat Islands earthquake of 30 November 2026 provides a check on station 
 
 ![North American stations used by EarthScope for the Rat Islands earthquake](Rat_Islands_EarthScope_NA_stations.png)
 
-Red triangles mark the 51 archived stations. The star gives the epicenter and the circles give epicentral distance. [Vector figure](Rat_Islands_EarthScope_NA_stations.pdf)
+Red triangles mark the 51 archived stations. [Vector figure](Rat_Islands_EarthScope_NA_stations.pdf)
 
 | Reference earthquake | Australia | Europe | Global | North America |
 |---|---:|---:|---:|---:|

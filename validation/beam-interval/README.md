@@ -29,7 +29,7 @@ The comparisons use the same full-length, instrument-corrected seismograms at ev
 
 ![Wenchuan stations in the densest and sparsest European and Alaskan selections](Wenchuan_beam_interval_stations.png)
 
-**Figure 2.** Broadband vertical stations used for the M7.9 Wenchuan backprojections. Triangles show the densest selection tested in each region. Circles show the 25-station sets. Color gives the accepted imaging-band correlation with the P stack. Dashed curves mark epicentral distance. Each spacing is applied directly to the quality-passed array, so the sets can select different stations within the same cluster. The Alaskan azimuthal window includes stations in Arctic Canada and Greenland. [Vector map](Wenchuan_beam_interval_stations.pdf) · [Europe station selections](Wenchuan_EU_stations.tsv) · [Alaska station selections](Wenchuan_AK_stations.tsv)
+**Figure 2.** Broadband vertical stations used for the M7.9 Wenchuan backprojections. Triangles show the densest selection tested in each region. Circles show the 25-station sets. Color gives the accepted imaging-band correlation with the P stack. Each spacing is applied directly to the quality-passed array, so the sets can select different stations within the same cluster. The Alaskan azimuthal window includes stations in Arctic Canada and Greenland. [Vector map](Wenchuan_beam_interval_stations.pdf) · [Europe station selections](Wenchuan_EU_stations.tsv) · [Alaska station selections](Wenchuan_AK_stations.tsv)
 
 ## How stability is measured
 

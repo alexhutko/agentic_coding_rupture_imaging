@@ -18,7 +18,7 @@ At 34 source times accepted by both P methods on both arrays, Antarctica (N=94) 
 
 ![Two station arrays recording Illapel](Illapel_station_arrays.png)
 
-**Station coverage.** 2015-09-16 Illapel, Antarctica (N=94) and North America (N=707). Colors distinguish the two arrays. Rings mark 30°, 60° and 90° epicentral distance. [Station map](Illapel_station_arrays.pdf)
+**Station coverage.** 2015-09-16 Illapel, Antarctica (N=94) and North America (N=707). Colors distinguish the two arrays. [Station map](Illapel_station_arrays.pdf)
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|

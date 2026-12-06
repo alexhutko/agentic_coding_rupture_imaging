@@ -2,7 +2,7 @@ Figure 2. Wenchuan, China. Time-integrated beam power is normalized to its maxim
 track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks
 each local power maximum along a continuous track, including the strongest retained sample in each
 interval. Circle area scales with power. The red half-power contour is the point-source response at
-its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark
+its strongest time, shifted on the map for visibility. Gray lines mark
 constant radial speeds. The dashed line fits epicentral distance at 31 isolated maxima from 11 to
 102 s, weighted by beam power. Its slope is 2.89 km/s and its free intercept is -27.7 km. Each curve
 in panel c is normalized to its own maximum. Global (GSN). N stations = 49. Passband 0.05–0.25 Hz.

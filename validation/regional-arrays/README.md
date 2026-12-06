@@ -4,7 +4,7 @@ West Asia resolved migration at Mandalay. The other four event–array tests pas
 
 ![Stations actually used for five earthquakes](Vanuatu_Bengkulu_Illapel_Tadine_Mandalay_station_arrays.png)
 
-**Stations.** Triangles mark accepted stations. Color gives each station’s signed first-P correlation. Thin contours show epicentral distance where they cross the station map. Maps give longitude and latitude in degrees. [Vector figure](Vanuatu_Bengkulu_Illapel_Tadine_Mandalay_station_arrays.pdf) · [Measured station counts, distance ranges and resolution](arrays.tsv)
+**Stations.** Triangles mark accepted stations. Color gives each station’s signed first-P correlation. Maps give longitude and latitude in degrees. [Vector figure](Vanuatu_Bengkulu_Illapel_Tadine_Mandalay_station_arrays.pdf) · [Measured station counts, distance ranges and resolution](arrays.tsv)
 
 | Aperture | Earthquake | Recorded → accepted | Distance | Half-power width along the inferred rupture axis | Resolved migration? |
 |---|---|---:|---:|---:|---|
