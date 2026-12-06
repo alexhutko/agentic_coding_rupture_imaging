@@ -11,7 +11,7 @@ Signed N=1, N=2 and N=3 stacks use the same accepted stations, P shifts, weights
 | [2004](2004/README.md) | 16 | 76 |
 | [2005](2005/README.md) | 11 | 68 |
 | [2006](2006/README.md) | 11 | 74 |
-| 2007 | In progress | — |
+| [2007](2007/README.md) | 18 | 115 |
 | [2008](2008/README.md) | 12 | 101 |
 | [2009](2009/README.md) | 16 | 88 |
 | [2010](2010/README.md) | 24 | 114 |
@@ -28,6 +28,6 @@ Signed N=1, N=2 and N=3 stacks use the same accepted stations, P shifts, weights
 | 2021 | In progress | — |
 | [2022](2022/README.md) | 11 | 24 |
 | [2023](2023/README.md) | 19 | 63 |
-| 2024 | In progress | — |
+| [2024](2024/README.md) | 10 | 42 |
 | 2025 | In progress | — |
 | [2026](2026/README.md) | 14 | 63 |
