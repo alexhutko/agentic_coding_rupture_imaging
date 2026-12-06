@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 9,514 figures and 2,186 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 9,542 figures and 2,193 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -80,13 +80,13 @@ Select any column heading to sort the table.
 | 2004-11-26 | [Nabire Indonesia](2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/README.md) | 7.1 | 22 | 5 |
 | 2004-11-28 | [Nemuro Japan](2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/README.md) | 7.0 | 34 | 8 |
 | 2004-12-23 | [Tasman Sea](2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md) | 8.1 | 22 | 5 |
-| 2004-12-26 | [Great Sumatra-Andaman Islands](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | 22 | 5 |
+| 2004-12-26 | [Great Sumatra-Andaman Islands](2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | 26 | 6 |
 | 2004-12-26 | [Sabang Indonesia](2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/README.md) | 7.2 | 22 | 5 |
 | 2005-02-05 | [Palimbang Philippines](2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/README.md) | 7.1 | 30 | 7 |
 | 2005-03-02 | [Banda Sea](2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/README.md) | 7.1 | 22 | 5 |
 | 2005-03-28 | [Nias–Simeulue, Indonesia](2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) | 8.6 | 26 | 6 |
 | 2005-06-13 | [Iquique Chile](2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/README.md) | 7.8 | 22 | 5 |
-| 2005-06-15 | [Big Lagoon California](2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/README.md) | 7.2 | 30 | 7 |
+| 2005-06-15 | [Big Lagoon California](2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/README.md) | 7.2 | 38 | 9 |
 | 2005-07-24 | [Nicobar Islands India region](2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/README.md) | 7.2 | 38 | 9 |
 | 2005-08-16 | [Ishinomaki Japan](2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/README.md) | 7.2 | 34 | 8 |
 | 2005-09-09 | [Kokopo Papua New Guinea](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/README.md) | 7.6 | 30 | 7 |
@@ -117,9 +117,9 @@ Select any column heading to sort the table.
 | 2007-09-13 | [Padang Indonesia](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/README.md) | 7.0 | 42 | 10 |
 | 2007-09-28 | [Volcano Islands Japan region](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) | 7.5 | 30 | 7 |
 | 2007-09-30 | [Auckland Islands New Zealand region](2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/README.md) | 7.4 | 14 | 3 |
-| 2007-10-31 | [Pagan region Northern Mariana Islands](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 22 | 5 |
+| 2007-10-31 | [Pagan region Northern Mariana Islands](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 30 | 7 |
 | 2007-11-14 | [Tocopilla Chile](2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md) | 7.7 | 22 | 5 |
-| 2007-11-29 | [Basse Pointe Martinique](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 30 | 7 |
+| 2007-11-29 | [Basse Pointe Martinique](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 34 | 8 |
 | 2007-12-09 | [South of the Fiji Islands](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | 7.8 | 46 | 11 |
 | 2007-12-19 | [Adak Alaska](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/README.md) | 7.2 | 46 | 11 |
 | 2008-02-20 | [Sinabang Indonesia](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | 7.4 | 50 | 12 |
@@ -375,7 +375,7 @@ Select any column heading to sort the table.
 | 2024-06-28 | [Atiquipa Peru](2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/README.md) | 7.2 | 18 | 4 |
 | 2024-07-11 | [Sangay Philippines](2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/README.md) | 7.1 | 26 | 6 |
 | 2024-07-19 | [San Pedro de Atacama Chile](2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/README.md) | 7.4 | 18 | 4 |
-| 2024-08-08 | [Hyuganada Sea, Japan](2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 18 | 4 |
+| 2024-08-08 | [Hyuganada Sea, Japan](2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 22 | 5 |
 | 2024-08-17 | [Petropavlovsk Kamchatsky Russia](2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/README.md) | 7.0 | 18 | 4 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) | 7.0 | 30 | 7 |
 | 2024-12-17 | [Port Vila Vanuatu](2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/README.md) | 7.3 | 14 | 3 |

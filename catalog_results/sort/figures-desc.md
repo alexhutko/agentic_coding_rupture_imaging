@@ -69,6 +69,7 @@ Sorted by figures, descending.
 | 2007-04-01 | [Solomon Islands](../2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.md) | 8.1 | 38 | 9 |
 | 2005-11-14 | [Kamaishi Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) | 7.0 | 38 | 9 |
 | 2005-07-24 | [Nicobar Islands India region](../2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/README.md) | 7.2 | 38 | 9 |
+| 2005-06-15 | [Big Lagoon California](../2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/README.md) | 7.2 | 38 | 9 |
 | 2004-09-05 | [Shing Japan](../2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/README.md) | 7.4 | 38 | 9 |
 | 2025-08-22 | [Southern Drake Passage](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.md) | 7.5 | 34 | 8 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | 34 | 8 |
@@ -86,6 +87,7 @@ Sorted by figures, descending.
 | 2010-07-18 | [New Britain region Papua New Guinea](../2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) | 7.3 | 34 | 8 |
 | 2009-11-09 | [Ba Fiji](../2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/README.md) | 7.3 | 34 | 8 |
 | 2009-08-10 | [Bamboo Flat India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md) | 7.5 | 34 | 8 |
+| 2007-11-29 | [Basse Pointe Martinique](../2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 34 | 8 |
 | 2007-09-12 | [Bengkulu](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md) | 8.4 | 34 | 8 |
 | 2007-08-08 | [Rengasdengklok Indonesia](../2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) | 7.5 | 34 | 8 |
 | 2006-12-26 | [Hengchun Taiwan](../2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) | 7.1 | 34 | 8 |
@@ -120,14 +122,13 @@ Sorted by figures, descending.
 | 2010-02-26 | [Katsuren haebaru Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) | 7.0 | 30 | 7 |
 | 2009-09-02 | [Banjar Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/README.md) | 7.0 | 30 | 7 |
 | 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) | 7.0 | 30 | 7 |
-| 2007-11-29 | [Basse Pointe Martinique](../2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 30 | 7 |
+| 2007-10-31 | [Pagan region Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 30 | 7 |
 | 2007-09-28 | [Volcano Islands Japan region](../2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) | 7.5 | 30 | 7 |
 | 2007-09-02 | [Lata Solomon Islands](../2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/README.md) | 7.2 | 30 | 7 |
 | 2006-07-17 | [Singaparna Indonesia](../2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md) | 7.7 | 30 | 7 |
 | 2006-02-22 | [Chipinge Zimbabwe](../2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) | 7.0 | 30 | 7 |
 | 2006-01-27 | [Ambon Indonesia](../2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) | 7.6 | 30 | 7 |
 | 2005-09-09 | [Kokopo Papua New Guinea](../2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/README.md) | 7.6 | 30 | 7 |
-| 2005-06-15 | [Big Lagoon California](../2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/README.md) | 7.2 | 30 | 7 |
 | 2005-02-05 | [Palimbang Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/README.md) | 7.1 | 30 | 7 |
 | 2003-11-17 | [Rat Islands Aleutian Islands Alaska](../2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md) | 7.8 | 30 | 7 |
 | 2003-09-27 | [Aktash Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/README.md) | 7.3 | 30 | 7 |
@@ -172,6 +173,7 @@ Sorted by figures, descending.
 | 2007-01-21 | [Ternate Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) | 7.5 | 26 | 6 |
 | 2005-09-26 | [Yurimaguas Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) | 7.5 | 26 | 6 |
 | 2005-03-28 | [Nias–Simeulue, Indonesia](../2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) | 8.6 | 26 | 6 |
+| 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | 26 | 6 |
 | 2004-11-15 | [Pizarro Colombia](../2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/README.md) | 7.2 | 26 | 6 |
 | 2004-07-15 | [Levuka Fiji](../2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/README.md) | 7.1 | 26 | 6 |
 | 2003-10-31 | [Ishinomaki Japan](../2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/README.md) | 7.0 | 26 | 6 |
@@ -188,6 +190,7 @@ Sorted by figures, descending.
 | 2026-06-07 | [Kablalan Philippines](../2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/README.md) | 7.8 | 22 | 5 |
 | 2026-02-22 | [Kota Belud Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/README.md) | 7.1 | 22 | 5 |
 | 2025-09-18 | [Petropavlovsk Kamchatsky Russia](../2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/README.md) | 7.8 | 22 | 5 |
+| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 22 | 5 |
 | 2024-04-02 | [Hualien City Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 22 | 5 |
 | 2024-01-22 | [Aykol China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/README.md) | 7.0 | 22 | 5 |
 | 2023-12-07 | [Isangel Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) | 7.1 | 22 | 5 |
@@ -219,11 +222,9 @@ Sorted by figures, descending.
 | 2009-10-07 | [Sola Vanuatu](../2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md) | 7.8 | 22 | 5 |
 | 2009-03-19 | [Ohonua Tonga](../2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 22 | 5 |
 | 2007-11-14 | [Tocopilla Chile](../2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md) | 7.7 | 22 | 5 |
-| 2007-10-31 | [Pagan region Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 22 | 5 |
 | 2006-01-02 | [East of the South Sandwich Islands](../2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) | 7.4 | 22 | 5 |
 | 2005-06-13 | [Iquique Chile](../2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/README.md) | 7.8 | 22 | 5 |
 | 2005-03-02 | [Banda Sea](../2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/README.md) | 7.1 | 22 | 5 |
-| 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | 22 | 5 |
 | 2004-12-26 | [Sabang Indonesia](../2004/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/README.md) | 7.2 | 22 | 5 |
 | 2004-12-23 | [Tasman Sea](../2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md) | 8.1 | 22 | 5 |
 | 2004-11-26 | [Nabire Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/README.md) | 7.1 | 22 | 5 |
@@ -260,7 +261,6 @@ Sorted by figures, descending.
 | 2025-02-08 | [George Town Cayman Islands](../2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/README.md) | 7.6 | 18 | 4 |
 | 2025-01-07 | [Southern Tibetan Plateau](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) | 7.1 | 18 | 4 |
 | 2024-08-17 | [Petropavlovsk Kamchatsky Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/README.md) | 7.0 | 18 | 4 |
-| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 18 | 4 |
 | 2024-07-19 | [San Pedro de Atacama Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/README.md) | 7.4 | 18 | 4 |
 | 2024-06-28 | [Atiquipa Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/README.md) | 7.2 | 18 | 4 |
 | 2022-03-31 | [Southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 18 | 4 |

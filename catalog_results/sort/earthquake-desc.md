@@ -161,7 +161,7 @@ Sorted by earthquake, descending.
 | 2019-02-22 | [Palora Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 30 | 7 |
 | 2005-02-05 | [Palimbang Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/README.md) | 7.1 | 30 | 7 |
 | 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 50 | 12 |
-| 2007-10-31 | [Pagan region Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 22 | 5 |
+| 2007-10-31 | [Pagan region Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 30 | 7 |
 | 2007-09-13 | [Padang Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/README.md) | 7.0 | 42 | 10 |
 | 2009-03-19 | [Ohonua Tonga](../2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 22 | 5 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) | 7.0 | 30 | 7 |
@@ -296,7 +296,7 @@ Sorted by earthquake, descending.
 | 2015-11-24 | [Inapari Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) | 7.6 | 18 | 4 |
 | 2015-09-16 | [Illapel, Chile](../2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md) | 8.3 | 34 | 8 |
 | 2015-09-16 | [Illapel Chile](../2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/README.md) | 7.0 | 5 | 1 |
-| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 18 | 4 |
+| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 22 | 5 |
 | 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.md) | 7.0 | 30 | 7 |
 | 2024-04-02 | [Hualien City Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 22 | 5 |
 | 2002-03-31 | [Hualien City Taiwan](../2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/README.md) | 7.1 | 22 | 5 |
@@ -309,7 +309,7 @@ Sorted by earthquake, descending.
 | 2006-12-26 | [Hengchun Taiwan](../2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) | 7.1 | 34 | 8 |
 | 2009-05-28 | [Guanaja Honduras](../2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/README.md) | 7.3 | 10 | 2 |
 | 2011-03-11 | [Great Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | 50 | 12 |
-| 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | 22 | 5 |
+| 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | 26 | 6 |
 | 2008-11-16 | [Gorontalo Indonesia](../2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) | 7.4 | 38 | 9 |
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 22 | 5 |
 | 2010-01-03 | [Gizo Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/README.md) | 7.1 | 10 | 2 |
@@ -364,14 +364,14 @@ Sorted by earthquake, descending.
 | 2010-12-21 | [Bonin Islands Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/README.md) | 7.4 | 42 | 10 |
 | 2000-08-06 | [Bonin Islands Japan region](../2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/README.md) | 7.4 | 22 | 5 |
 | 2026-04-01 | [Bitung Indonesia](../2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/README.md) | 7.4 | 26 | 6 |
-| 2005-06-15 | [Big Lagoon California](../2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/README.md) | 7.2 | 30 | 7 |
+| 2005-06-15 | [Big Lagoon California](../2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/README.md) | 7.2 | 38 | 9 |
 | 2010-06-16 | [Biak Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/README.md) | 7.0 | 26 | 6 |
 | 2001-01-26 | [Bhach u India](../2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md) | 7.7 | 30 | 7 |
 | 2001-02-13 | [Bengkulu Indonesia](../2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/README.md) | 7.4 | 22 | 5 |
 | 2000-06-04 | [Bengkulu Indonesia](../2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/README.md) | 7.9 | 22 | 5 |
 | 2007-09-12 | [Bengkulu](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md) | 8.4 | 34 | 8 |
 | 2013-09-24 | [Bela Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 26 | 6 |
-| 2007-11-29 | [Basse Pointe Martinique](../2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 30 | 7 |
+| 2007-11-29 | [Basse Pointe Martinique](../2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 34 | 8 |
 | 2021-11-28 | [Barranca Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md) | 7.5 | 18 | 4 |
 | 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 22 | 5 |
 | 2010-07-23 | [Bantogon Philippines](../2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md) | 7.6 | 5 | 1 |
