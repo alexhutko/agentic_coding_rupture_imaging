@@ -4,7 +4,7 @@ Origin 2012-03-20T18:02:47.440000Z at 16.493°, -98.231°, depth 20.0 km. [USGS 
 
 ![Stations retained by each array](Santiago_Llano_Grande_Mexico_station_arrays.png)
 
-Station coverage for the M7.4 Santiago Llano Grande Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Santiago_Llano_Grande_Mexico_station_arrays.pdf)
+Station coverage for the M7.4 Santiago Llano Grande Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Santiago_Llano_Grande_Mexico_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Santiago Llano Grande Mexico. The map color
 
 **[Beam power and source locations](Santiago_Llano_Grande_Mexico_fig2_summary_EU_az040.pdf)**
 
-Figure 2. Santiago Llano Grande Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 5 isolated maxima from 11 to 21 s, weighted by beam power. Its slope is 11.34 km/s and its free intercept is -127.5 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 40°). N stations = 447. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Santiago Llano Grande Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 5 isolated maxima from 11 to 21 s, weighted by beam power. Its slope is 11.34 km/s and its free intercept is -127.5 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 40°). N stations = 447. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Santiago_Llano_Grande_Mexico_fig3_velocity_EU_az040.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Santiago Llano Grande Mexico. The map color
 
 **[Beam power and source locations](Santiago_Llano_Grande_Mexico_fig2_summary_AK_az340.pdf)**
 
-Figure 2. Santiago Llano Grande Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 14 isolated maxima from 17 to 44 s, weighted by beam power. Its slope is 4.39 km/s and its free intercept is -61.3 km. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 340°). N stations = 126. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Santiago Llano Grande Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 14 isolated maxima from 17 to 44 s, weighted by beam power. Its slope is 4.39 km/s and its free intercept is -61.3 km. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 340°). N stations = 126. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Santiago_Llano_Grande_Mexico_fig3_velocity_AK_az340.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Santiago Llano Grande Mexico. The map color
 
 **[Beam power and source locations](Santiago_Llano_Grande_Mexico_fig2_summary_SA_az140.pdf)**
 
-Figure 2. Santiago Llano Grande Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 140°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Santiago Llano Grande Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 140°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Santiago_Llano_Grande_Mexico_fig3_velocity_SA_az140.pdf)**
 

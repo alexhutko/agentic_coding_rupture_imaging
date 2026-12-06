@@ -4,7 +4,7 @@ Origin 2012-03-25T22:37:06.000000Z at -35.200°, -72.217°, depth 40.7 km. [USGS
 
 ![Stations retained by each array](Constitucion_Chile_station_arrays.png)
 
-Station coverage for the M7.1 Constitucion Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Constitucion_Chile_station_arrays.pdf)
+Station coverage for the M7.1 Constitucion Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Constitucion_Chile_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Constitucion Chile. The map colors accepted
 
 **[Beam power and source locations](Constitucion_Chile_fig2_summary_EU_az035.pdf)**
 
-Figure 2. Constitucion Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. Too few isolated locations follow 10 s for a radial fit. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Constitucion Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. Too few peaks for a best fit line. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 20. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Constitucion_Chile_fig3_velocity_EU_az035.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Constitucion Chile. The map colors accepted
 
 **[Beam power and source locations](Constitucion_Chile_fig2_summary_AF_az090.pdf)**
 
-Figure 2. Constitucion Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 90°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Constitucion Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 90°). N stations = 30. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Constitucion_Chile_fig3_velocity_AF_az090.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Constitucion Chile. The map colors accepted
 
 **[Beam power and source locations](Constitucion_Chile_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Constitucion Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 14. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Constitucion Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 14. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Constitucion_Chile_fig3_velocity_GLOBAL_LF.pdf)**
 
