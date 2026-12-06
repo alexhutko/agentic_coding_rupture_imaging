@@ -1,12 +1,14 @@
 # 2002-08-19 · M7.7 South of the Fiji Islands
 
+![Time-integrated rupture images and isolated peaks](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_time_integrated.png)
+
+![Rupture migration by array](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_time_integrated.pdf) · [Rupture migration (PDF)](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_rupture_velocity.pdf)
+
 2002-08-19. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md)
-
-![Time-integrated rupture images and isolated peaks for South of the Fiji Islands](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_rupture_velocity.png)
 
 ![Station arrays for South of the Fiji Islands](2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_station_arrays.png)
 
