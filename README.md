@@ -36,6 +36,8 @@ AI budget **$1,000** · CPUs **50** · RAM **500 GB** · Project disk **500 GB**
 
 ## Where to start
 
+[Working decisions and comparison figures](Working_Decisions.md)
+
 [Choose a method](guides/README.md) · [Station selection and alignment](guides/station-selection.md) · [Full-resolution results by earthquake](catalog_comparisons/README.md)
 
 **Method guides** · [Backprojection](guides/backprojection.md) · [MUSIC](guides/music.md) · [Compressive sensing](guides/compressive-sensing.md) · [Multiple centroid moment tensors](guides/multi-cmt.md). The guide tables give fast and full runtimes and the length of record needed. [Choose a method](guides/README.md) · [Four methods on six earthquakes](paper/comparisons/README.md)

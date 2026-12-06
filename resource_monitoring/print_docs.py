@@ -54,6 +54,7 @@ DOCS = (
     "metaprompt.md",
     "DECISIONS.md",
     "Current_sticking_points.md",
+    "Working_Decisions.md",
     "Project_iteration.md",
     "TILLICUM.md",
     "USAGE_CAP.txt",

@@ -1,0 +1,27 @@
+# Working decisions
+
+## 2026-12-05 16:47 PST · For review
+
+| Choice | Figures and cases |
+|---|---|
+| Time colors | Late source times end in red or yellow. [Red, Sumatra (N=239)](decisions/figures/2004-12-26_Sumatra_Andaman_Europe_late_red.png) · [Current movie](catalog_comparisons/2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/EU_az325/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_EU_az325_comparison.mp4) |
+| Map proportions and legends | Compare projections and a compact legend that fits every station symbol. [Sungai Penuh](catalog_comparisons/2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4_station_arrays.png) · [Kablalan](catalog_comparisons/2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1_station_arrays.png) |
+| Open broadband stations | Compare verified regional coverage, colored array centers and the previous UTC day’s waveform returns. [Current map](guides/figures/available_stations.png) |
+| Stations and first P | Hubbard Glacier tests the correlation window and distance range. Kamchatka tests the distance column and a bold stack. [Hubbard Glacier](catalog_comparisons/2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/NA_az100/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_NA_az100_stations_and_P.png) · [Kamchatka](catalog_comparisons/2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/EU_az335/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60_EU_az335_stations_and_P.png) |
+| Global array and polarity | Test both polarities with bounded first-P shifts on IU and II. Count the stations available, accepted and reversed. [Maule, global](catalog_comparisons/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/GLOBAL_LF/2010_02_27_M8.8_Maule_official20100227063411530_30_GLOBAL_LF_stations_and_P.png) |
+| Rupture speed and movie layout | Compare the full grid and the extent of all three tracks plus 50%, each with and without the distance–time plots. [Wenchuan](catalog_comparisons/2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/2008_05_12_M7.9_Wenchuan_usp000g650_BP_fig5_arrays.png) · [Nias–Simeulue movie](catalog_comparisons/2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/full/EU_az325/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_EU_az325_comparison.mp4) |
+| Weak arrays and combined rupture tracks | Compare the Pacific array with the stronger Denali arrays. Review the effect of weighting or excluding it. [Denali Pacific](catalog_comparisons/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/PAC_az215/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_PAC_az215_comparison.mp4) · [All Denali arrays](catalog_comparisons/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.md) · [Kablalan CS](catalog_comparisons/2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/WA_az308/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1_WA_az308_CS_fig2_summary.png) |
+| W-phase magnitude | Compare elapsed data windows against USGS Mw. Figure titles must distinguish a locally calculated magnitude from the catalog magnitude. [Existing long-period tests](validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.png) |
+| Names, catalog and BP roots | Use Kaikōura and the USGS preferred Nias–Simeulue name. Compare roots 1, 2 and 3 in the BP guide. [Catalog](catalog_comparisons/README.md) · [BP guide](guides/backprojection.md) |
+
+## Earlier decisions · Newest first
+
+| Date (2026) | Decision | Evidence |
+|---|---|---|
+| Dec 5 | Full is the catalog default. Matched panels use BP, MUSIC, CS, then CMT when available. Compare tracks on the same stations and spatial reference. | [Four-method results](paper/comparisons/README.md) · [Wenchuan, 102 Alaska stations](paper/comparisons/Wenchuan/Wenchuan_four_methods.png) |
+| Dec 4 | Test nearby earthquakes for a slowness correction. Use it only when withheld locations support it. Default to BP trace normalization and density weighting in matched P comparisons. | [Gorkha calibration](validation/sebp/Gorkha_MUSIC_mainshock_and_calibration.png) · [Station weights](validation/station-treatments/Gorkha_EU_az315_MUSIC_station_weights.png) |
+| Dec 3 | Use one-second source-time frames. Compare the earlier P with the MCCC-shifted records and mark the alignment window. Review uncertain arrays first. | [Mandalay before and after](validation/mandalay-selection/Mandalay_Europe_first_P_before_after.png) · [First-P gallery](validation/mccc-review/README.md) |
+| Dec 2 | Use a 2 km grid and increase its extent with magnitude. Use signed second-root BP, 50 Hz seismograms, 10 km minimum station spacing, and a stack interval of 0.26 times the shortest period. Retain the full Hann tapers. | [Station spacing](validation/station-spacing/Elbistan_Illapel_Mandalay_station_spacing.png) · [Time sampling](validation/beam-interval/Wenchuan_beam_interval.png) · [Hann tapers](validation/hann-trimming/Wenchuan_Hann_taper_comparison.png) |
+| Dec 1 | Search all networks for HHZ or BHZ from 30°–90°. Prefer HHZ at the same station. Define arrays by azimuth and coherence. Compare with EarthScope and use a point-source response. | [Station selection](guides/station-selection.md) · [Alaska first P](validation/tohoku-alaska/Tohoku_Alaska_first_P.png) |
+
+[Project record](Project_iteration.md) · [Scientific limitations](Current_sticking_points.md) · [Print page](pdfs/Working_Decisions.pdf)
