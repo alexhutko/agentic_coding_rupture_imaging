@@ -1,12 +1,14 @@
 # 2002-11-17 · M7.3 Dolinsk Russia
 
+![Time-integrated rupture images and isolated peaks](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_time_integrated.png)
+
+![Rupture migration by array](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_time_integrated.pdf) · [Rupture migration (PDF)](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_rupture_velocity.pdf)
+
 2002-11-17. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md)
-
-![Time-integrated rupture images and isolated peaks for Dolinsk Russia](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_rupture_velocity.png)
 
 ![Station arrays for Dolinsk Russia](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_station_arrays.png)
 
