@@ -6,7 +6,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 7E	9	PASSEQ	10.14470/2R383989	https://www.fdsn.org/networks/detail/7E_2006/
 9C	7	"IPY Project ""Continental Margin"""	10.14470/4P044426	https://www.fdsn.org/networks/detail/9C_2007/
 9H	11	Integrated observations from NEAR shore sourcES of Tsunamis: towards an early warning system	10.14470/4U972300	https://www.fdsn.org/networks/detail/9H_2007/
-AU	12	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	19	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AZ	12	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
 BA	1	UniBAS		https://www.fdsn.org/networks/detail/BA/
 BE	1	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
@@ -32,11 +32,11 @@ HP	5	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/n
 HT	11	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
 HU	1	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
 IB	42	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
-IC	4	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
+IC	6	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	15	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IM	3	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
 IS	3	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
-IU	24	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	26	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 IV	106	Italian National Seismic Network	10.13127/sd/x0fxnh7qfy	https://www.fdsn.org/networks/detail/IV/
 IW	11	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
 KN	7	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
@@ -64,16 +64,17 @@ SX	6	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/det
 TA	368	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TH	3	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=TH
 TO	13	Tectonic Observatory - MASE, VEOX , PeruSE, CCSE	10.7909/C3RN35SP	https://www.fdsn.org/networks/detail/TO/
+TW	3	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 UK	1	UK Schools Seismic Network		https://www.fdsn.org/networks/detail/UK/
 US	51	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
 UU	12	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
 WY	1	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
-X4	42	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
+X4	47	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
 X5	5	Hudson Bay Lithospheric Experiment		https://www.fdsn.org/networks/detail/X5_2007/
 XC	71	Collaborative Research: Understanding the causes of continental intraplate tectonomagmatism: A case study in the Pacific Northwest	10.7914/SN/XC_2006	https://www.fdsn.org/networks/detail/XC_2006/
 XI	1	Collision of the Burma Arc accretionary prism and foldbelt with the Ganges-Brahmaputra Delta in Bangladesh	10.7914/SN/XI_2007	https://www.fdsn.org/networks/detail/XI_2007/
 XK	26	POLENET/LAPNET	10.15778/RESIF.XK2007	https://www.fdsn.org/networks/detail/XK_2007/
-XO	11	INDEPTH IV	10.14470/KB005295	https://www.fdsn.org/networks/detail/XO_2007/
+XO	12	INDEPTH IV	10.14470/KB005295	https://www.fdsn.org/networks/detail/XO_2007/
 XQ	26	Seismic and Geodetic Investigations of Mendocino Triple Junction Dynamics	10.7914/SN/XQ_2007	https://www.fdsn.org/networks/detail/XQ_2007/
 XR	1	Seismic Investigation of Edge Driven Convection Associated with the Rio Grande Rift.	10.7914/SN/XR_2008	https://www.fdsn.org/networks/detail/XR_2008/
 XS	29	Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea	10.7914/SN/XS_2006	https://www.fdsn.org/networks/detail/XS_2006/
@@ -87,4 +88,4 @@ YM	5	Taiwan Supplement #2 to TAIGER project	10.7914/SN/YM_2006	https://www.fdsn.
 ZB	51	Sumatra Segmentation and Aftershocks Deployment	10.7914/h3xt-a129	https://www.fdsn.org/networks/detail/ZB_2007/
 ZG	13	Origin of the Columbia River Basalts and Uplift of the Wallowa Mountains	10.7914/SN/ZG_2006	https://www.fdsn.org/networks/detail/ZG_2006/
 ZO	1	ARC-Vanuatu Seismic Experiment (Volcanoes)	10.15778/RESIF.ZO2008	https://www.fdsn.org/networks/detail/ZO_2008/
-ZV	18	Northeast Tibet Plateau Seismic Experiment	10.7914/SN/ZV_2008	https://www.fdsn.org/networks/detail/ZV_2008/
+ZV	19	Northeast Tibet Plateau Seismic Experiment	10.7914/SN/ZV_2008	https://www.fdsn.org/networks/detail/ZV_2008/

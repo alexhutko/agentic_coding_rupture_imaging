@@ -4,7 +4,7 @@ Origin 2008-11-24T09:02:58.760000Z at 54.203°, 154.322°, depth 492.3 km. [USGS
 
 ![Stations retained by each array](Milkovo_Russia_station_arrays.png)
 
-Station coverage for the M7.3 Milkovo Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Milkovo_Russia_station_arrays.pdf)
+Station coverage for the M7.3 Milkovo Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Milkovo_Russia_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_NA_az045.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 45°). N stations = 833. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 45°). N stations = 833. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_NA_az045.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_EU_az335.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 480. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 480. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_EU_az335.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_AS_az255.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 255°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 255°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_AS_az255.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_AU_az205.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 205°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 205°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_AU_az205.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_AS_az285.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 285°). N stations = 41. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 285°). N stations = 41. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_AS_az285.pdf)**
 
@@ -142,7 +142,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_PAC_az150.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 150°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 150°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_PAC_az150.pdf)**
 
@@ -166,7 +166,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_SEA_az235.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 235°). N stations = 46. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 235°). N stations = 46. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_SEA_az235.pdf)**
 
@@ -190,7 +190,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_WA_az318.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 318°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 318°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_WA_az318.pdf)**
 
@@ -204,6 +204,54 @@ Milkovo Russia. Figure 4. Observed beam power (left) and the response to a point
 
 Movie. Milkovo Russia. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. West Asia (azimuth 318°). N stations = 56. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
+## East Asia (azimuth 255°) (N=46)
+
+N stations = 46. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+
+**[Stations and P seismograms](Milkovo_Russia_fig1_data_EA_az255.pdf)**
+
+Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 16 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 46 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 255°). N stations = 46. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Milkovo_Russia_fig2_summary_EA_az255.pdf)**
+
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 255°). N stations = 46. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Milkovo_Russia_fig3_velocity_EA_az255.pdf)**
+
+Milkovo Russia. Figure 3. Rupture speed estimate for the event of 2008-11-24T09:02:58, array EA_az255. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. On a measurable backward branch, dotted black and dashed purple lines show the origin-constrained and free-intercept fits to the same points. A positive backward speed denotes motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. East Asia (azimuth 255°). N stations = 46. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Milkovo_Russia_fig4_arf_EA_az255.pdf)**
+
+Milkovo Russia. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.91179 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. East Asia (azimuth 255°). N stations = 46. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Milkovo_Russia_anim_EA_az255.mp4)**
+
+Movie. Milkovo Russia. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. East Asia (azimuth 255°). N stations = 46. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Australia (azimuth 197°) (N=12)
+
+N stations = 12. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+
+**[Stations and P seismograms](Milkovo_Russia_fig1_data_AU_az197.pdf)**
+
+Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 6 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 12 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 197°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Milkovo_Russia_fig2_summary_AU_az197.pdf)**
+
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 197°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Milkovo_Russia_fig3_velocity_AU_az197.pdf)**
+
+Milkovo Russia. Figure 3. Rupture speed estimate for the event of 2008-11-24T09:02:58, array AU_az197. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. On a measurable backward branch, dotted black and dashed purple lines show the origin-constrained and free-intercept fits to the same points. A positive backward speed denotes motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Australia (azimuth 197°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Milkovo_Russia_fig4_arf_AU_az197.pdf)**
+
+Milkovo Russia. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.91179 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Australia (azimuth 197°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Milkovo_Russia_anim_AU_az197.mp4)**
+
+Movie. Milkovo Russia. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Australia (azimuth 197°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
 ## Global (GSN) (N=36)
 
 N stations = 36. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 0 eligible nearby earthquakes in the available archived records.
@@ -214,7 +262,7 @@ Figure 1. Vertical P seismograms for Milkovo Russia. The map colors accepted sta
 
 **[Beam power and source locations](Milkovo_Russia_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 36. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Milkovo Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 36. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Milkovo_Russia_fig3_velocity_GLOBAL_LF.pdf)**
 
