@@ -1,12 +1,12 @@
 #NET STA   LOC CHA      LAT       LON    DIST     AZ  CLIENT      SHIFT POL  CC_LO  CC_HI     SNR WEIGHT USED REASON
 AU   RABL  --  BHZ  -4.1912  152.1637  42.643 328.33  https://service.earthscope.org   0.89   1   0.88   0.57   401.7  1.000    1
 G    INU   00  BHZ  35.3500  137.0290  84.398 331.11  https://seisdata.epos-france.fr   0.08   1   0.94   0.58    40.6  0.333    1
-II   ERM   00  BHZ  42.0150  143.1572  88.564 338.19  https://service.earthscope.org   1.46   1   0.93   0.39     2.2  0.500    1
+II   ERM   00  BHZ  42.0150  143.1572  88.564 338.19  https://service.earthscope.org   1.46   1   0.93   0.39     2.2  0.000    0 within 10 km of a better-ranked station
 IU   GUMO  00  BHZ  13.5893  144.8684  61.734 328.57  https://service.earthscope.org  -0.14   1   0.91   0.44     9.6  0.500    1
 IU   HNR   00  HHZ  -9.4387  159.9475  35.102 337.10  https://service.earthscope.org   0.48   1   0.95   0.55    77.0  1.000    1
 IU   MAJO  00  BHZ  36.5457  138.2041  85.067 332.49  https://service.earthscope.org  -0.17   1   0.94   0.57    45.4  0.200    1
 JP   JCJ   --  BHZ  27.0957  142.1845  75.084 331.75  https://service.earthscope.org   0.00   1    nan    nan     1.8  0.000    0 SNR below 2.0
-JP   JEM   --  BHZ  42.0185  143.1535  88.568 338.19  https://service.earthscope.org   1.36   1   0.93   0.35     2.2  0.000    0 within 10 km of a better-ranked station
+JP   JEM   --  BHZ  42.0185  143.1535  88.568 338.19  https://service.earthscope.org   1.36   1   0.93   0.35     2.2  0.500    1
 JP   JGF   --  BHZ  35.6040  137.3542  84.511 331.46  https://service.earthscope.org  -0.25   1   0.90   0.48    22.3  0.333    1
 JP   JHJ2  --  BHZ  33.1153  139.8138  81.404 332.27  https://service.earthscope.org  -0.96   1   0.80   0.37     3.2  1.000    1
 JP   JHS   --  BHZ  35.0018  133.1137  85.549 328.09  https://service.earthscope.org   0.63   1   0.94   0.59    47.7  0.500    1

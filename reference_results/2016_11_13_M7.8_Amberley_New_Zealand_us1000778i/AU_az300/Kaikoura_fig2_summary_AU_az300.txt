@@ -2,7 +2,8 @@ Figure 2. Kaikōura, New Zealand. Time-integrated beam power is normalized to it
 colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed
 time marks each local power maximum along a continuous track, including the strongest retained
 sample in each interval. Circle area scales with power. The red half-power contour is the point-
-source response at its strongest time, shifted on the map for visibility.
-Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source.
-Each curve in panel c is normalized to its own maximum. Australia (azimuth 300°). N stations = 63.
-Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+source response at its strongest time, shifted on the map for visibility. Gray lines mark constant
+radial speeds. The dashed line fits epicentral distance at 58 isolated maxima from 11 to 96 s,
+weighted by beam power. Its slope is 1.43 km/s and its free intercept is -2.1 km. Each curve in
+panel c is normalized to its own maximum. Australia (azimuth 300°). N stations = 65. Passband 0.25–1
+Hz. Signed Nth-root stack, N = 3.

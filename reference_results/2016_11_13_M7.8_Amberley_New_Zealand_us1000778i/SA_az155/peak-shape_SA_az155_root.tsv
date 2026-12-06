@@ -34,129 +34,129 @@ time_s	n_half_power_lobes	main_lobe_cells	fraction_inside_array_response	assessm
 2	0	0	nan	below threshold
 3	0	0	nan	below threshold
 4	0	0	nan	below threshold
-5	1	1033	0.9806	half-power contour reaches boundary
-6	1	1284	0.9455	half-power contour reaches boundary
-7	1	1678	0.8564	half-power contour reaches boundary
-8	4	2117	0.8928	half-power contour reaches boundary
-9	4	4593	0.4204	half-power contour reaches boundary
-10	4	2139	0.9691	separate half-power lobes
-11	1	2191	0.9388	isolated
-12	1	2207	0.9950	isolated
-13	1	2257	0.9783	isolated
-14	1	2355	0.9945	isolated
-15	1	2432	0.9745	isolated
-16	1	2489	0.9807	isolated
-17	1	2544	0.9756	isolated
-18	1	2604	0.9727	isolated
-19	1	2652	0.9510	isolated
-20	1	2695	0.9555	isolated
-21	1	2767	0.9234	isolated
-22	1	2836	0.8914	isolated
-23	1	2928	0.8955	isolated
-24	4	3038	0.8423	separate half-power lobes
-25	9	3155	0.8276	separate half-power lobes
-26	4	9114	0.2736	separate half-power lobes
-27	7	3965	0.6265	separate half-power lobes
-28	1	2884	0.8752	isolated
-29	2	2712	0.9355	separate half-power lobes
-30	1	2724	0.9236	isolated
-31	1	2717	0.9507	isolated
-32	1	2763	0.8972	isolated
-33	1	2836	0.9087	isolated
-34	1	2921	0.8600	isolated
-35	1	3045	0.7993	broader than array response
-36	1	3351	0.7380	broader than array response
-37	1	3971	0.6369	broader than array response
-38	1	5118	0.5082	broader than array response
-39	1	6447	0.3935	broader than array response
-40	1	6272	0.4212	broader than array response
-41	1	5263	0.5020	broader than array response
-42	3	4414	0.5986	separate half-power lobes
-43	1	4207	0.6280	broader than array response
-44	1	4165	0.6343	broader than array response
-45	1	4208	0.6279	broader than array response
-46	1	4235	0.6238	broader than array response
-47	1	4223	0.6256	broader than array response
-48	1	4114	0.6422	broader than array response
-49	1	3901	0.6770	broader than array response
-50	1	3682	0.7151	broader than array response
-51	1	3513	0.7373	broader than array response
-52	1	3394	0.7469	broader than array response
-53	1	3363	0.7535	broader than array response
-54	1	3363	0.7565	broader than array response
-55	4	3381	0.7418	separate half-power lobes
-56	2	4421	0.5062	separate half-power lobes
-57	1	3726	0.6092	broader than array response
-58	1	3231	0.7103	broader than array response
-59	1	2842	0.8047	isolated
-60	1	2590	0.8849	isolated
-61	1	2439	0.9459	isolated
-62	1	2369	0.9730	isolated
-63	1	2320	0.9841	isolated
-64	1	2299	0.9909	isolated
-65	1	2270	0.9877	isolated
-66	1	2242	0.9973	isolated
-67	1	2213	1.0000	isolated
-68	1	2200	1.0000	isolated
-69	2	2257	0.9424	separate half-power lobes
-70	1	2746	0.7819	broader than array response
-71	5	3271	0.6338	separate half-power lobes
-72	3	2953	0.5963	separate half-power lobes
-73	2	2186	0.7772	separate half-power lobes
-74	3	3642	0.6686	separate half-power lobes
-75	2	3851	0.6637	separate half-power lobes
-76	2	4047	0.6447	separate half-power lobes
-77	2	4103	0.6383	separate half-power lobes
-78	1	4035	0.6486	broader than array response
-79	1	3837	0.6805	broader than array response
-80	1	3687	0.7166	broader than array response
-81	1	3553	0.7436	broader than array response
-82	1	3426	0.7709	broader than array response
-83	1	3290	0.8024	isolated
-84	2	3150	0.8359	separate half-power lobes
-85	1	3153	0.8214	isolated
-86	2	3286	0.7584	separate half-power lobes
-87	1	3520	0.6940	broader than array response
-88	3	3788	0.6365	separate half-power lobes
-89	2	3988	0.6229	separate half-power lobes
-90	2	3603	0.7105	separate half-power lobes
-91	2	3007	0.8198	separate half-power lobes
-92	2	2607	0.9095	separate half-power lobes
-93	2	2457	0.9251	separate half-power lobes
-94	2	2274	0.9437	half-power contour reaches boundary
-95	1	4744	0.4846	half-power contour reaches boundary
-96	2	4412	0.5165	half-power contour reaches boundary
-97	3	2646	0.9059	half-power contour reaches boundary
-98	3	2606	0.9236	half-power contour reaches boundary
-99	4	2555	0.9233	half-power contour reaches boundary
-100	3	1933	0.6865	half-power contour reaches boundary
-101	2	2483	0.6818	half-power contour reaches boundary
-102	12	3029	0.6375	half-power contour reaches boundary
-103	2	3518	0.6248	half-power contour reaches boundary
-104	2	3801	0.6198	half-power contour reaches boundary
-105	2	3932	0.5987	separate half-power lobes
-106	2	2888	0.8165	separate half-power lobes
-107	4	3016	0.7951	separate half-power lobes
-108	8	3119	0.7842	separate half-power lobes
-109	7	3221	0.7724	separate half-power lobes
-110	4	3516	0.7270	separate half-power lobes
-111	14	3787	0.6504	separate half-power lobes
-112	4	3196	0.6136	separate half-power lobes
-113	3	2680	0.7690	separate half-power lobes
-114	9	2307	0.8752	separate half-power lobes
-115	4	4161	0.5398	separate half-power lobes
-116	12	2450	0.9359	half-power contour reaches boundary
-117	7	2422	0.9377	separate half-power lobes
-118	8	2403	0.9263	half-power contour reaches boundary
-119	6	2129	0.9300	half-power contour reaches boundary
-120	2	1832	0.8996	half-power contour reaches boundary
-121	13	1462	0.8796	half-power contour reaches boundary
-122	5	1145	0.8943	half-power contour reaches boundary
-123	4	910	0.9209	half-power contour reaches boundary
-124	6	8249	0.2860	half-power contour reaches boundary
-125	4	7244	0.3237	half-power contour reaches boundary
-126	5	5373	0.4255	half-power contour reaches boundary
-127	16	4914	0.4642	half-power contour reaches boundary
+5	0	0	nan	below threshold
+6	0	0	nan	below threshold
+7	0	0	nan	below threshold
+8	0	0	nan	below threshold
+9	2	1318	1.0000	separate half-power lobes
+10	1	1381	0.9986	isolated
+11	1	1532	1.0000	isolated
+12	2	1581	1.0000	separate half-power lobes
+13	2	1753	0.9521	separate half-power lobes
+14	1	1892	0.9900	isolated
+15	1	1969	0.9959	isolated
+16	1	2083	0.9678	isolated
+17	1	2173	0.9581	isolated
+18	1	2236	0.9843	isolated
+19	1	2296	0.9464	isolated
+20	1	2334	0.9439	isolated
+21	1	2381	0.9261	isolated
+22	1	2440	0.9148	isolated
+23	1	2468	0.9060	isolated
+24	1	2533	0.9056	isolated
+25	6	2566	0.8484	separate half-power lobes
+26	16	2582	0.8621	separate half-power lobes
+27	5	1897	0.9974	separate half-power lobes
+28	1	1926	1.0000	isolated
+29	1	1994	0.9950	isolated
+30	1	2064	0.9947	isolated
+31	2	2122	0.9995	separate half-power lobes
+32	1	2163	0.9824	isolated
+33	1	2237	0.9705	isolated
+34	1	2281	0.9062	isolated
+35	1	2360	0.8907	isolated
+36	1	2550	0.8408	isolated
+37	1	3009	0.7046	broader than array response
+38	1	3947	0.5569	broader than array response
+39	1	5010	0.4136	broader than array response
+40	1	4370	0.5389	broader than array response
+41	5	3409	0.6920	separate half-power lobes
+42	2	3185	0.7303	separate half-power lobes
+43	3	3158	0.7502	separate half-power lobes
+44	1	3192	0.7400	broader than array response
+45	1	3287	0.7192	broader than array response
+46	1	3361	0.7048	broader than array response
+47	1	3395	0.6978	broader than array response
+48	2	3327	0.7115	separate half-power lobes
+49	1	3120	0.7522	broader than array response
+50	3	2893	0.7985	separate half-power lobes
+51	2	2700	0.8474	separate half-power lobes
+52	2	2563	0.8685	separate half-power lobes
+53	2	2567	0.8173	separate half-power lobes
+54	2	2592	0.8179	separate half-power lobes
+55	6	2658	0.7935	separate half-power lobes
+56	4	2321	0.8009	separate half-power lobes
+57	2	2359	0.8067	separate half-power lobes
+58	3	2255	0.8204	separate half-power lobes
+59	1	2056	0.9100	isolated
+60	1	2008	0.9452	isolated
+61	1	1959	0.9867	isolated
+62	1	1941	0.9948	isolated
+63	1	1941	0.9820	isolated
+64	1	1940	0.9974	isolated
+65	1	1910	0.9990	isolated
+66	1	1891	0.9952	isolated
+67	1	1855	0.9989	isolated
+68	2	1804	1.0000	separate half-power lobes
+69	1	1794	0.9833	isolated
+70	3	2130	0.8310	separate half-power lobes
+71	7	2641	0.6354	separate half-power lobes
+72	8	1943	0.7036	separate half-power lobes
+73	10	1161	1.0000	separate half-power lobes
+74	4	1179	1.0000	separate half-power lobes
+75	3	3361	0.6516	separate half-power lobes
+76	4	3727	0.6152	separate half-power lobes
+77	3	3762	0.6186	separate half-power lobes
+78	1	3501	0.6758	broader than array response
+79	1	3296	0.7124	broader than array response
+80	1	3105	0.7601	broader than array response
+81	1	2945	0.7864	broader than array response
+82	1	2769	0.8288	isolated
+83	1	2591	0.8730	isolated
+84	1	2426	0.9217	isolated
+85	4	2303	0.9145	separate half-power lobes
+86	1	2255	0.8878	isolated
+87	4	2348	0.7968	separate half-power lobes
+88	2	2711	0.6677	separate half-power lobes
+89	6	3046	0.6074	separate half-power lobes
+90	6	2858	0.6494	separate half-power lobes
+91	5	2243	0.8333	separate half-power lobes
+92	3	1818	0.9516	separate half-power lobes
+93	2	1702	0.9953	separate half-power lobes
+94	4	1556	0.9910	separate half-power lobes
+95	3	1488	0.9993	half-power contour reaches boundary
+96	5	1371	0.9971	half-power contour reaches boundary
+97	3	1194	1.0000	half-power contour reaches boundary
+98	6	884	1.0000	half-power contour reaches boundary
+99	5	624	1.0000	half-power contour reaches boundary
+100	8	1268	0.9046	half-power contour reaches boundary
+101	2	1591	0.9145	half-power contour reaches boundary
+102	6	2017	0.8265	half-power contour reaches boundary
+103	5	2495	0.7507	half-power contour reaches boundary
+104	8	2641	0.7175	half-power contour reaches boundary
+105	5	2268	0.7513	separate half-power lobes
+106	8	2300	0.7187	separate half-power lobes
+107	5	2246	0.7306	separate half-power lobes
+108	3	2212	0.7703	separate half-power lobes
+109	5	1985	0.8408	separate half-power lobes
+110	13	1944	0.8873	separate half-power lobes
+111	2	2406	0.7298	separate half-power lobes
+112	13	2041	0.6531	separate half-power lobes
+113	11	1551	0.7737	separate half-power lobes
+114	7	1234	0.9668	separate half-power lobes
+115	5	1103	1.0000	separate half-power lobes
+116	6	1523	0.9928	separate half-power lobes
+117	6	1594	1.0000	separate half-power lobes
+118	2	1701	0.9865	half-power contour reaches boundary
+119	2	1550	0.9200	half-power contour reaches boundary
+120	3	1328	0.7718	half-power contour reaches boundary
+121	2	1002	0.9271	half-power contour reaches boundary
+122	5	816	0.9694	half-power contour reaches boundary
+123	0	0	nan	below threshold
+124	0	0	nan	below threshold
+125	0	0	nan	below threshold
+126	0	0	nan	below threshold
+127	0	0	nan	below threshold
 128	0	0	nan	below threshold
 129	0	0	nan	below threshold
 130	0	0	nan	below threshold

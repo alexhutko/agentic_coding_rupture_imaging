@@ -5,4 +5,4 @@ column shows local maxima of its own power history. Open circles below identify 
 including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown.
 Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to
 the maximum over all times in that column. The final snapshot in each series carries a distance
-scale. Australia (azimuth 300°). N stations = 63. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+scale. Australia (azimuth 300°). N stations = 65. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.

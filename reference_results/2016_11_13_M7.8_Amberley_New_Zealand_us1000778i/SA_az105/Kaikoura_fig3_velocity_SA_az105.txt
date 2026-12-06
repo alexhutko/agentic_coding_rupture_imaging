@@ -1,4 +1,4 @@
 Figure 3. Kaikōura, New Zealand. The curve is the signed Nth-root peak beam power normalized to its
 maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate
 of rupture velocity. South America (azimuth 105°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-
-root stack, N = 2.
+root stack, N = 3.

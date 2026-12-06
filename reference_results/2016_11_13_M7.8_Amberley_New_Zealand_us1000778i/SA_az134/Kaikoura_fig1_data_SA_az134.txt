@@ -1,0 +1,6 @@
+Figure 1. Vertical P seismograms for Kaikōura, New Zealand. The map colors accepted stations by
+0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation
+window on the aligned traces. Panels b and c show the same 15 stations sampled by distance at the
+imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the arithmetic
+mean of all 51 peak-normalized traces (black). All four panels span −5 to +45 s. South America
+(azimuth 134°). N stations = 51.
