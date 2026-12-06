@@ -1,17 +1,18 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 01:00:00 UTC
-AI dollars, estimated  $673.29 cumulative | cap $1000
-AI time, estimated     max/standard 20.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              354.0413 core-h | now 1.1 busy | peak 50.9 | cap 50
-CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 01:20:19 UTC
+AI dollars, estimated  $684.64 cumulative | cap $1000
+AI time, estimated     max/standard 21.02 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              354.9218 core-h | now 3.1 busy | peak 50.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           344.34 GB | cap 500 GB
-AI estimate through    2026-12-06 00:59:56 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           345.48 GB | cap 500 GB
+AI estimate through    2026-12-06 01:20:19 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Full-preset catalog and reference comparisons published and verified.
+Phase                  Testing station coverage, rupture-track and W-phase choices for
+                       investigator review. The existing full catalog is published.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -20,6 +21,7 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies | rebuilt
                        edition
+W-phase windows        63/401 earthquakes checked | 57 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
@@ -27,10 +29,9 @@ Native BP in progress  0 imaging | 0 failed requests awaiting selection from dis
                        imaged from those cached records
 Current constraint     The catalog remains available. The investigator will select
                        scientific changes from the dated Working Decisions page.
-Questions for operator  No decision is pending from the investigator. |
-                       Current_sticking_points.md
-Developing the requested station, map, rupture-velocity and W-phase comparisons for
-                       investigator review.
+Questions for operator  The late time color and the weak-array flag await investigator
+                       review on Working_Decisions.md. | Current_sticking_points.md
+The dated investigator review is published in Working_Decisions.md.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
@@ -43,24 +44,25 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.69              559.06                 5,097
+max/standard                    21.02              570.42                 5,211
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 01:00:00 UTC
-AI dollars, estimated  $673.29 cumulative | cap $1000
-AI time, estimated     max/standard 20.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              354.0413 core-h | now 1.1 busy | peak 50.9 | cap 50
-CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 01:20:19 UTC
+AI dollars, estimated  $684.64 cumulative | cap $1000
+AI time, estimated     max/standard 21.02 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              354.9218 core-h | now 3.1 busy | peak 50.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           344.34 GB | cap 500 GB
-AI estimate through    2026-12-06 00:59:56 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           345.48 GB | cap 500 GB
+AI estimate through    2026-12-06 01:20:19 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Full-preset catalog and reference comparisons published and verified.
+Phase                  Testing station coverage, rupture-track and W-phase choices for
+                       investigator review. The existing full catalog is published.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -69,6 +71,7 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies | rebuilt
                        edition
+W-phase windows        63/401 earthquakes checked | 57 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
@@ -76,10 +79,9 @@ Native BP in progress  0 imaging | 0 failed requests awaiting selection from dis
                        imaged from those cached records
 Current constraint     The catalog remains available. The investigator will select
                        scientific changes from the dated Working Decisions page.
-Questions for operator  No decision is pending from the investigator. |
-                       Current_sticking_points.md
-Developing the requested station, map, rupture-velocity and W-phase comparisons for
-                       investigator review.
+Questions for operator  The late time color and the weak-array flag await investigator
+                       review on Working_Decisions.md. | Current_sticking_points.md
+The dated investigator review is published in Working_Decisions.md.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
@@ -92,41 +94,34 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.69              559.06                 5,097
+max/standard                    21.02              570.42                 5,211
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Developing the requested station, map, rupture-velocity and W-phase comparisons for
-investigator review.
+The dated investigator review is published in Working_Decisions.md.
 
 Publish measured alternatives and example figures on Working_Decisions.md before
 replacing catalog-wide results.
 
-The two catalogs cover 401 earthquakes. Both image 395 on 1,838 arrays. Six
-earthquakes have too few usable P records.
-
-The archived source calculations support a slowness correction on 17 arrays from 11
-mainshocks. BP, MUSIC and CS share the accepted P records. Four-way comparisons on six
-earthquakes add locally computed long-period centroid tensors.
-
-All 1,838 BP station lists match the first-P gallery. Its first section collects
-arrays with uncertain early alignments. The six reference events include maps,
-seismograms and individual method results.
+The previous full P-wave catalog is online. The current review compares independent
+station halves, polarity and distance cuts, array weights and W-phase estimates at 20,
+30 and 45 minutes.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 01:00:00 UTC
-AI dollars, estimated  $673.29 cumulative | cap $1000
-AI time, estimated     max/standard 20.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              354.0413 core-h | now 1.1 busy | peak 50.9 | cap 50
-CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 01:20:19 UTC
+AI dollars, estimated  $684.64 cumulative | cap $1000
+AI time, estimated     max/standard 21.02 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              354.9218 core-h | now 3.1 busy | peak 50.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           344.34 GB | cap 500 GB
-AI estimate through    2026-12-06 00:59:56 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           345.48 GB | cap 500 GB
+AI estimate through    2026-12-06 01:20:19 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Full-preset catalog and reference comparisons published and verified.
+Phase                  Testing station coverage, rupture-track and W-phase choices for
+                       investigator review. The existing full catalog is published.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -135,6 +130,7 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies | rebuilt
                        edition
+W-phase windows        63/401 earthquakes checked | 57 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
@@ -142,10 +138,9 @@ Native BP in progress  0 imaging | 0 failed requests awaiting selection from dis
                        imaged from those cached records
 Current constraint     The catalog remains available. The investigator will select
                        scientific changes from the dated Working Decisions page.
-Questions for operator  No decision is pending from the investigator. |
-                       Current_sticking_points.md
-Developing the requested station, map, rupture-velocity and W-phase comparisons for
-                       investigator review.
+Questions for operator  The late time color and the weak-array flag await investigator
+                       review on Working_Decisions.md. | Current_sticking_points.md
+The dated investigator review is published in Working_Decisions.md.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
@@ -158,52 +153,38 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.69              559.06                 5,097
+max/standard                    21.02              570.42                 5,211
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Developing the requested station, map, rupture-velocity and W-phase comparisons for
-investigator review.
+The dated investigator review is published in Working_Decisions.md.
 
 Publish measured alternatives and example figures on Working_Decisions.md before
 replacing catalog-wide results.
 
-The two catalogs cover 401 earthquakes. Both image 395 on 1,838 arrays. Six
-earthquakes have too few usable P records.
+The previous full P-wave catalog is online. The current review compares independent
+station halves, polarity and distance cuts, array weights and W-phase estimates at 20,
+30 and 45 minutes.
 
-The archived source calculations support a slowness correction on 17 arrays from 11
-mainshocks. BP, MUSIC and CS share the accepted P records. Four-way comparisons on six
-earthquakes add locally computed long-period centroid tensors.
-
-All 1,838 BP station lists match the first-P gallery. Its first section collects
-arrays with uncertain early alignments. The six reference events include maps,
-seismograms and individual method results.
-
-Reconciled 1,838 standalone BP movies and 7,352 comparison and individual method
-movies. All matched movie panels were decoded and checked for BP, MUSIC, CS order.
-
-Checked 8,117 standalone and 14,704 matched catalog figure PDFs, the event print
-pages, all 401 travel-time assessments and all 156,084 first-P station identities.
-
-Reference validation covered 445 date-labeled figure PDFs, 51 decoded movies and six
-four-way event comparisons. All 789 external Markdown destinations were checked.
-Original waveform providers without live replies are identified by archived data
-receipts.
+Read Working_Decisions.md for the dated comparisons, including the Denali Pacific
+flag. W-phase estimates are single-centroid fits to three-component records truncated
+before response removal. Count completed windows and archive failures separately.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 01:00:00 UTC
-AI dollars, estimated  $673.29 cumulative | cap $1000
-AI time, estimated     max/standard 20.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              354.0413 core-h | now 1.1 busy | peak 50.9 | cap 50
-CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 01:20:19 UTC
+AI dollars, estimated  $684.64 cumulative | cap $1000
+AI time, estimated     max/standard 21.02 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              354.9218 core-h | now 3.1 busy | peak 50.9 | cap 50
+CPU allocation         5 reserved (5 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           344.34 GB | cap 500 GB
-AI estimate through    2026-12-06 00:59:56 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           345.48 GB | cap 500 GB
+AI estimate through    2026-12-06 01:20:19 UTC | unpriced or missing 0
+Active worker groups   5 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Full-preset catalog and reference comparisons published and verified.
+Phase                  Testing station coverage, rupture-track and W-phase choices for
+                       investigator review. The existing full catalog is published.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -212,6 +193,7 @@ BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified 
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies | rebuilt
                        edition
+W-phase windows        63/401 earthquakes checked | 57 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
@@ -219,10 +201,9 @@ Native BP in progress  0 imaging | 0 failed requests awaiting selection from dis
                        imaged from those cached records
 Current constraint     The catalog remains available. The investigator will select
                        scientific changes from the dated Working Decisions page.
-Questions for operator  No decision is pending from the investigator. |
-                       Current_sticking_points.md
-Developing the requested station, map, rupture-velocity and W-phase comparisons for
-                       investigator review.
+Questions for operator  The late time color and the weak-array flag await investigator
+                       review on Working_Decisions.md. | Current_sticking_points.md
+The dated investigator review is published in Working_Decisions.md.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
@@ -235,37 +216,22 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.69              559.06                 5,097
+max/standard                    21.02              570.42                 5,211
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Developing the requested station, map, rupture-velocity and W-phase comparisons for
-investigator review.
+The dated investigator review is published in Working_Decisions.md.
 
 Publish measured alternatives and example figures on Working_Decisions.md before
 replacing catalog-wide results.
 
-The two catalogs cover 401 earthquakes. Both image 395 on 1,838 arrays. Six
-earthquakes have too few usable P records.
+The previous full P-wave catalog is online. The current review compares independent
+station halves, polarity and distance cuts, array weights and W-phase estimates at 20,
+30 and 45 minutes.
 
-The archived source calculations support a slowness correction on 17 arrays from 11
-mainshocks. BP, MUSIC and CS share the accepted P records. Four-way comparisons on six
-earthquakes add locally computed long-period centroid tensors.
-
-All 1,838 BP station lists match the first-P gallery. Its first section collects
-arrays with uncertain early alignments. The six reference events include maps,
-seismograms and individual method results.
-
-Reconciled 1,838 standalone BP movies and 7,352 comparison and individual method
-movies. All matched movie panels were decoded and checked for BP, MUSIC, CS order.
-
-Checked 8,117 standalone and 14,704 matched catalog figure PDFs, the event print
-pages, all 401 travel-time assessments and all 156,084 first-P station identities.
-
-Reference validation covered 445 date-labeled figure PDFs, 51 decoded movies and six
-four-way event comparisons. All 789 external Markdown destinations were checked.
-Original waveform providers without live replies are identified by archived data
-receipts.
+Read Working_Decisions.md for the dated comparisons, including the Denali Pacific
+flag. W-phase estimates are single-centroid fits to three-component records truncated
+before response removal. Count completed windows and archive failures separately.
 
 The Wharton marks at the lower distance limit represented times accepted by all three
 methods. The CS coordinates in the original figure span −59 to +88 km along 315°. The
