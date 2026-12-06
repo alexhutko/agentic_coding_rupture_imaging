@@ -38,11 +38,11 @@ HP	13	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/
 HT	17	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
 HU	4	Hungarian National Seismological Network	10.14470/UH028726	https://www.fdsn.org/networks/detail/HU/
 IC	5	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
-II	18	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+II	17	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IS	4	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
-IU	21	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	20	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 IV	151	Italian National Seismic Network	10.13127/sd/x0fxnh7qfy	https://www.fdsn.org/networks/detail/IV/
-JP	4	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+JP	3	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 KO	78	Kandilli Observatory And Earthquake Research Institute (KOERI)	10.7914/SN/KO	https://www.fdsn.org/networks/detail/KO/
 KZ	6	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 LU	5	Deployment unverified		https://www.fdsn.org/ws/networks/1/query?fdsn_code=LU
@@ -72,7 +72,6 @@ TH	6	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks
 TU	7	Turkish National Seismic Network	10.7914/SN/TU	https://www.fdsn.org/networks/detail/TU/
 TW	7	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
 X7	31	PYRenean Observational Portable Experiment	10.15778/RESIF.X72010	https://www.fdsn.org/networks/detail/X7_2010/
-XF	1	Mantle serpentinization and water cycling through the Mariana Trench and Forearc	10.7914/SN/XF_2012	https://www.fdsn.org/networks/detail/XF_2012/
 XM	3	ARGOS - Alutu and Regional Geophysical Observation Study	10.7914/SN/XM_2012	https://www.fdsn.org/networks/detail/XM_2012/
 XV	10	INVESTIGATION OF SOURCES OF INTRAPLATE VOLCANISM USING PASSCAL BROADBAND INSTRUMENTS IN MADAGASCAR, THE COMORES, AND MOZAMBIQUE	10.7914/SN/XV_2011	https://www.fdsn.org/networks/detail/XV_2011/
 YA	7	Dynamics of the Lake Kivu System	10.7914/SN/YA_2012	https://www.fdsn.org/networks/detail/YA_2012/
