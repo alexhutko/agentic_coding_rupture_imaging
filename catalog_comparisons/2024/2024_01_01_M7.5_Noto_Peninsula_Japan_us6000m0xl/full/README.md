@@ -22,6 +22,8 @@ Rupture migration by array · [BP](2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
 
+![Mainshock and independent calibration earthquakes · Europe (azimuth 325°)](EU_az325/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_EU_az325_mainshock_and_calibration.png)
+
 ## Combined arrays
 
 ![Rupture locations from equal and quality-weighted arrays](Noto_Peninsula_equal_and_quality_weighted_arrays.png)
