@@ -1,10 +1,12 @@
-# 2020-10-19 · M7.6 Sand Point Alaska
+# 2020-10-19 · M7.6 Sand Point, Alaska
 
 2020-10-19. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md)
 
 ![Station arrays for Sand Point Alaska](2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg_station_arrays.png)
+
+![Radial migration for each array and method](2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg_rupture_velocity.png)
 
 Rupture migration by array · [BP](2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg_BP_fig5_arrays.pdf) · [MUSIC](2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg_MUSIC_fig5_arrays.pdf) · [CS](2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg_CS_fig5_arrays.pdf)
 

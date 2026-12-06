@@ -6,6 +6,8 @@
 
 ![Station arrays for Lucea Jamaica](2020_01_28_M7.7_Lucea_Jamaica_us60007idc_station_arrays.png)
 
+![Radial migration for each array and method](2020_01_28_M7.7_Lucea_Jamaica_us60007idc_rupture_velocity.png)
+
 Rupture migration by array · [BP](2020_01_28_M7.7_Lucea_Jamaica_us60007idc_BP_fig5_arrays.pdf) · [MUSIC](2020_01_28_M7.7_Lucea_Jamaica_us60007idc_MUSIC_fig5_arrays.pdf) · [CS](2020_01_28_M7.7_Lucea_Jamaica_us60007idc_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

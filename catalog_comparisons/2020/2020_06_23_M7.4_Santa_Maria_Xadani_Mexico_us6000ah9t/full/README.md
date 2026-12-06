@@ -6,6 +6,8 @@
 
 ![Station arrays for Santa Maria Xadani Mexico](2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t_station_arrays.png)
 
+![Radial migration for each array and method](2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t_rupture_velocity.png)
+
 Rupture migration by array · [BP](2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t_BP_fig5_arrays.pdf) · [MUSIC](2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t_MUSIC_fig5_arrays.pdf) · [CS](2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for South of the Kermadec Islands](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_station_arrays.png)
 
+![Radial migration for each array and method](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_rupture_velocity.png)
+
 Rupture migration by array · [BP](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_BP_fig5_arrays.pdf) · [MUSIC](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_MUSIC_fig5_arrays.pdf) · [CS](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -1,10 +1,12 @@
-# 2020-07-22 · M7.8 Perryville Alaska
+# 2020-07-22 · M7.8 Perryville, Alaska
 
 2020-07-22. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md)
 
 ![Station arrays for Perryville Alaska](2020_07_22_M7.8_Perryville_Alaska_us7000asvb_station_arrays.png)
+
+![Radial migration for each array and method](2020_07_22_M7.8_Perryville_Alaska_us7000asvb_rupture_velocity.png)
 
 Rupture migration by array · [BP](2020_07_22_M7.8_Perryville_Alaska_us7000asvb_BP_fig5_arrays.pdf) · [MUSIC](2020_07_22_M7.8_Perryville_Alaska_us7000asvb_MUSIC_fig5_arrays.pdf) · [CS](2020_07_22_M7.8_Perryville_Alaska_us7000asvb_CS_fig5_arrays.pdf)
 
