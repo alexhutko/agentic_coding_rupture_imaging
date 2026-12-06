@@ -130,15 +130,15 @@ Sorted by date (utc), descending.
 | 2018-02-16 | [Pinotepa de Don Luis Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) | 7.2 | 18 | 4 |
 | 2018-01-23 | [Chiniak Alaska](../2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) | 7.9 | 34 | 8 |
 | 2018-01-14 | [Atiquipa Peru](../2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/README.md) | 7.1 | 30 | 7 |
-| 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 18 | 4 |
-| 2017-11-19 | [Tadine New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/README.md) | 7.0 | 26 | 6 |
-| 2017-11-12 | [Alabja Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 22 | 5 |
-| 2017-09-19 | [Matzaco Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | 18 | 4 |
+| 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 22 | 5 |
+| 2017-11-19 | [Tadine New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/README.md) | 7.0 | 30 | 7 |
+| 2017-11-12 | [Alabja Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 26 | 6 |
+| 2017-09-19 | [Matzaco Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | 22 | 5 |
 | 2017-09-08 | [Tehuantepec, Mexico](../2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md) | 8.2 | 18 | 4 |
 | 2017-07-17 | [Komandorskiye Ostrova Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 7.7 | 30 | 7 |
-| 2017-01-22 | [Panguna Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) | 7.9 | 22 | 5 |
+| 2017-01-22 | [Panguna Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) | 7.9 | 30 | 7 |
 | 2017-01-10 | [Tabiauan Philippines](../2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md) | 7.3 | 10 | 2 |
-| 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 14 | 3 |
+| 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 18 | 4 |
 | 2016-12-17 | [Kokopo Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 7.9 | 10 | 2 |
 | 2016-12-08 | [Kirakira Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 7.8 | 5 | 1 |
 | 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 38 | 9 |
@@ -146,13 +146,13 @@ Sorted by date (utc), descending.
 | 2016-08-29 | [North of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
 | 2016-08-19 | [South Georgia Island region](../2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | 22 | 5 |
 | 2016-08-12 | [Southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
-| 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 42 | 10 |
+| 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 50 | 12 |
 | 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | 18 | 4 |
 | 2016-04-28 | [Norsup Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 7.0 | 14 | 3 |
-| 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 18 | 4 |
+| 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 22 | 5 |
 | 2016-04-15 | [Kumamoto Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 7.0 | 14 | 3 |
 | 2016-03-02 | [Southwest of Sumatra Indonesia](../2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | 7.8 | 22 | 5 |
-| 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 42 | 10 |
+| 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 50 | 12 |
 | 2016-01-24 | [Pedro Bay Alaska](../2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) | 7.1 | 14 | 3 |
 | 2015-12-07 | [Murghob Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | 7.2 | 26 | 6 |
 | 2015-12-04 | [Southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 7.1 | 22 | 5 |

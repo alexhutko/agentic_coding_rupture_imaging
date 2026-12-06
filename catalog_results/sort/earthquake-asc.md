@@ -13,7 +13,7 @@ Sorted by earthquake, ascending.
 | 2022-09-19 | [Aguililla Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/README.md) | 7.6 | 14 | 3 |
 | 2002-09-08 | [Aitape Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | 18 | 4 |
 | 2003-09-27 | [Aktash Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/README.md) | 7.3 | 26 | 6 |
-| 2017-11-12 | [Alabja Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 22 | 5 |
+| 2017-11-12 | [Alabja Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 26 | 6 |
 | 2006-01-27 | [Ambon Indonesia](../2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) | 7.6 | 30 | 7 |
 | 2023-04-02 | [Ambunti Papua New Guinea](../2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/README.md) | 7.0 | 5 | 1 |
 | 2000-04-23 | [Anatuya Argentina](../2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/README.md) | 7.0 | 10 | 2 |
@@ -39,7 +39,7 @@ Sorted by earthquake, ascending.
 | 2009-09-02 | [Banjar Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/README.md) | 7.0 | 30 | 7 |
 | 2022-07-27 | [Bantay Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/README.md) | 7.0 | 14 | 3 |
 | 2010-07-23 | [Bantogon Philippines](../2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md) | 7.6 | 5 | 1 |
-| 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 18 | 4 |
+| 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 22 | 5 |
 | 2021-11-28 | [Barranca Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md) | 7.5 | 14 | 3 |
 | 2007-11-29 | [Basse Pointe Martinique](../2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 30 | 7 |
 | 2013-09-24 | [Bela Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 26 | 6 |
@@ -208,7 +208,7 @@ Sorted by earthquake, ascending.
 | 2009-01-03 | [Manokwari Indonesia](../2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) | 7.7 | 42 | 10 |
 | 2009-01-03 | [Manokwari Indonesia](../2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/README.md) | 7.4 | 42 | 10 |
 | 2004-10-09 | [Masachapa Nicaragua](../2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/README.md) | 7.0 | 22 | 5 |
-| 2017-09-19 | [Matzaco Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | 18 | 4 |
+| 2017-09-19 | [Matzaco Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | 22 | 5 |
 | 2004-11-11 | [Maubara Timor Leste](../2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/README.md) | 7.5 | 18 | 4 |
 | 2010-02-27 | [Maule, Chile](../2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) | 8.8 | 30 | 7 |
 | 2015-02-27 | [Maumere Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 38 | 9 |
@@ -216,10 +216,10 @@ Sorted by earthquake, ascending.
 | 2010-09-03 | [Methven New Zealand](../2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/README.md) | 7.0 | 10 | 2 |
 | 2010-05-09 | [Meulaboh Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) | 7.2 | 30 | 7 |
 | 2008-11-24 | [Milkovo Russia](../2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) | 7.3 | 46 | 11 |
-| 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 42 | 10 |
+| 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 50 | 12 |
 | 2002-03-05 | [Mindanao Philippines](../2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/README.md) | 7.5 | 30 | 7 |
 | 2026-04-20 | [Miyako Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/README.md) | 7.4 | 18 | 4 |
-| 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 18 | 4 |
+| 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 22 | 5 |
 | 2015-12-07 | [Murghob Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | 7.2 | 26 | 6 |
 | 2005-10-08 | [Muzaffar b d Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 38 | 9 |
 | 2004-02-05 | [Nabire Indonesia](../2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/README.md) | 7.0 | 22 | 5 |
@@ -252,7 +252,7 @@ Sorted by earthquake, ascending.
 | 2009-03-19 | [Ohonua Tonga](../2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 22 | 5 |
 | 2007-09-13 | [Padang Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/README.md) | 7.0 | 42 | 10 |
 | 2007-10-31 | [Pagan region Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 22 | 5 |
-| 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 42 | 10 |
+| 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 50 | 12 |
 | 2005-02-05 | [Palimbang Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/README.md) | 7.1 | 30 | 7 |
 | 2019-02-22 | [Palora Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 26 | 6 |
 | 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 34 | 8 |
@@ -260,7 +260,7 @@ Sorted by earthquake, ascending.
 | 2014-04-11 | [Panguna Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | 7.1 | 26 | 6 |
 | 2014-04-19 | [Panguna Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | 18 | 4 |
 | 2015-05-07 | [Panguna Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | 7.1 | 14 | 3 |
-| 2017-01-22 | [Panguna Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) | 7.9 | 22 | 5 |
+| 2017-01-22 | [Panguna Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) | 7.9 | 30 | 7 |
 | 2010-07-23 | [Panubigan Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/README.md) | 7.5 | 26 | 6 |
 | 2009-09-30 | [Pariaman Indonesia](../2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/README.md) | 7.6 | 26 | 6 |
 | 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md) | 7.8 | 14 | 3 |
@@ -294,7 +294,7 @@ Sorted by earthquake, ascending.
 | 2026-07-17 | [Puerto Madero Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) | 7.3 | 14 | 3 |
 | 2023-01-09 | [Pulau Pulau Tanimbar Indonesia](../2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) | 7.6 | 5 | 1 |
 | 2001-07-07 | [Punta de Bombon Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/README.md) | 7.6 | 14 | 3 |
-| 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 14 | 3 |
+| 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 18 | 4 |
 | 2003-03-17 | [Rat Islands Aleutian Islands Alaska](../2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/README.md) | 7.1 | 26 | 6 |
 | 2003-11-17 | [Rat Islands Aleutian Islands Alaska](../2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md) | 7.8 | 30 | 7 |
 | 2014-06-23 | [Rat Islands Aleutian Islands Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | 26 | 6 |
@@ -375,7 +375,7 @@ Sorted by earthquake, ascending.
 | 2003-12-27 | [Tadine New Caledonia](../2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/README.md) | 7.3 | 10 | 2 |
 | 2004-01-03 | [Tadine New Caledonia](../2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/README.md) | 7.1 | 22 | 5 |
 | 2011-01-13 | [Tadine New Caledonia](../2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/README.md) | 7.0 | 5 | 1 |
-| 2017-11-19 | [Tadine New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/README.md) | 7.0 | 26 | 6 |
+| 2017-11-19 | [Tadine New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/README.md) | 7.0 | 30 | 7 |
 | 2018-08-29 | [Tadine New Caledonia](../2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md) | 7.1 | 26 | 6 |
 | 2018-12-05 | [Tadine New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 38 | 9 |
 | 2018-02-25 | [Tari Papua New Guinea](../2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md) | 7.5 | 34 | 8 |

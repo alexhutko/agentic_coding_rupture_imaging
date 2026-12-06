@@ -36,7 +36,7 @@ Sorted by mag, descending.
 | 2000-11-16 | [New Ireland](../2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/README.md) | 8.0 | 14 | 3 |
 | 2018-09-06 | [Levuka Fiji](../2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md) | 7.9 | 22 | 5 |
 | 2018-01-23 | [Chiniak Alaska](../2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) | 7.9 | 34 | 8 |
-| 2017-01-22 | [Panguna Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) | 7.9 | 22 | 5 |
+| 2017-01-22 | [Panguna Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) | 7.9 | 30 | 7 |
 | 2016-12-17 | [Kokopo Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 7.9 | 10 | 2 |
 | 2014-06-23 | [Rat Islands Aleutian Islands Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | 26 | 6 |
 | 2011-03-11 | [Arai Japan](../2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/README.md) | 7.9 | 5 | 1 |
@@ -52,7 +52,7 @@ Sorted by mag, descending.
 | 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md) | 7.8 | 18 | 4 |
 | 2016-12-08 | [Kirakira Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 7.8 | 5 | 1 |
 | 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 38 | 9 |
-| 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 18 | 4 |
+| 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 22 | 5 |
 | 2016-03-02 | [Southwest of Sumatra Indonesia](../2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | 7.8 | 22 | 5 |
 | 2015-05-30 | [Bonin Islands Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 42 | 10 |
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 22 | 5 |
@@ -73,7 +73,7 @@ Sorted by mag, descending.
 | 2021-02-10 | [Southeast of the Loyalty Islands](../2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | 7.7 | 5 | 1 |
 | 2020-01-28 | [Lucea Jamaica](../2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) | 7.7 | 14 | 3 |
 | 2017-07-17 | [Komandorskiye Ostrova Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 7.7 | 30 | 7 |
-| 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 42 | 10 |
+| 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 50 | 12 |
 | 2014-04-03 | [Iquique Chile](../2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/README.md) | 7.7 | 18 | 4 |
 | 2013-11-17 | [Scotia Sea](../2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md) | 7.7 | 18 | 4 |
 | 2013-09-24 | [Bela Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 26 | 6 |
@@ -99,7 +99,7 @@ Sorted by mag, descending.
 | 2022-09-10 | [Kainantu Papua New Guinea](../2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) | 7.6 | 5 | 1 |
 | 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md) | 7.6 | 22 | 5 |
 | 2019-05-14 | [Kokopo Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) | 7.6 | 26 | 6 |
-| 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 14 | 3 |
+| 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 18 | 4 |
 | 2015-11-24 | [Inapari Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 7.6 | 22 | 5 |
 | 2015-11-24 | [Inapari Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) | 7.6 | 18 | 4 |
 | 2014-04-12 | [Kirakira Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md) | 7.6 | 26 | 6 |
@@ -133,7 +133,7 @@ Sorted by mag, descending.
 | 2018-12-05 | [Tadine New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 38 | 9 |
 | 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 34 | 8 |
 | 2018-02-25 | [Tari Papua New Guinea](../2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md) | 7.5 | 34 | 8 |
-| 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 18 | 4 |
+| 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 22 | 5 |
 | 2015-10-26 | [Hindu Kush region Afghanistan](../2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md) | 7.5 | 10 | 2 |
 | 2015-05-05 | [Kokopo Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/README.md) | 7.5 | 18 | 4 |
 | 2015-03-29 | [Kokopo Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/README.md) | 7.5 | 26 | 6 |
@@ -201,7 +201,7 @@ Sorted by mag, descending.
 | 2019-06-15 | [Kermadec Islands New Zealand](../2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/README.md) | 7.3 | 26 | 6 |
 | 2018-12-20 | [Ust Kamchatsk Staryy Russia](../2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/README.md) | 7.3 | 26 | 6 |
 | 2018-08-21 | [Carupano Venezuela](../2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/README.md) | 7.3 | 26 | 6 |
-| 2017-11-12 | [Alabja Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 22 | 5 |
+| 2017-11-12 | [Alabja Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 26 | 6 |
 | 2017-01-10 | [Tabiauan Philippines](../2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md) | 7.3 | 10 | 2 |
 | 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/README.md) | 7.3 | 38 | 9 |
 | 2014-10-14 | [Intipuca El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) | 7.3 | 22 | 5 |
@@ -238,7 +238,7 @@ Sorted by mag, descending.
 | 2018-02-16 | [Pinotepa de Don Luis Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) | 7.2 | 18 | 4 |
 | 2016-08-12 | [Southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
 | 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | 18 | 4 |
-| 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 42 | 10 |
+| 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 50 | 12 |
 | 2015-12-07 | [Murghob Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | 7.2 | 26 | 6 |
 | 2014-04-18 | [Coyuquilla Norte Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/README.md) | 7.2 | 18 | 4 |
 | 2013-04-19 | [Kurilsk Russia](../2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 7.2 | 26 | 6 |
@@ -289,7 +289,7 @@ Sorted by mag, descending.
 | 2018-08-29 | [Tadine New Caledonia](../2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md) | 7.1 | 26 | 6 |
 | 2018-08-24 | [Inapari Peru](../2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/README.md) | 7.1 | 22 | 5 |
 | 2018-01-14 | [Atiquipa Peru](../2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/README.md) | 7.1 | 30 | 7 |
-| 2017-09-19 | [Matzaco Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | 18 | 4 |
+| 2017-09-19 | [Matzaco Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | 22 | 5 |
 | 2016-08-29 | [North of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
 | 2016-01-24 | [Pedro Bay Alaska](../2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) | 7.1 | 14 | 3 |
 | 2015-12-04 | [Southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 7.1 | 22 | 5 |
@@ -359,7 +359,7 @@ Sorted by mag, descending.
 | 2019-03-01 | [Azangaro Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/README.md) | 7.0 | 34 | 8 |
 | 2018-12-29 | [Pondaguitan Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/README.md) | 7.0 | 30 | 7 |
 | 2018-10-10 | [Kimbe Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) | 7.0 | 22 | 5 |
-| 2017-11-19 | [Tadine New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/README.md) | 7.0 | 26 | 6 |
+| 2017-11-19 | [Tadine New Caledonia](../2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/README.md) | 7.0 | 30 | 7 |
 | 2016-09-01 | [Gisborne New Zealand · Too few usable stations for an array](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/README.md) | 7.0 | 0 | 0 |
 | 2016-04-28 | [Norsup Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 7.0 | 14 | 3 |
 | 2016-04-15 | [Kumamoto Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 7.0 | 14 | 3 |
