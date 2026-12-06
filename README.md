@@ -13,13 +13,13 @@ Each event page opens with time-integrated BP, MUSIC and compressive-sensing map
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 21:50:00 UTC
-AI dollars, estimated  $853.05 cumulative | cap $1000
-AI time, estimated     max/standard 25.37 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 22:00:00 UTC
+AI dollars, estimated  $855.64 cumulative | cap $1000
+AI time, estimated     max/standard 25.42 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.2028 core-h | now 0.2 busy | peak 51.9 | cap 50
+CPU allocation         10 reserved (10 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           376.15 GB | cap 500 GB
+Project disk           376.21 GB | cap 500 GB
 Phase                  Catalog figures and waveform timeout validation complete.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
