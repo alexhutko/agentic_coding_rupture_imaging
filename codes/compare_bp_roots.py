@@ -57,6 +57,7 @@ def root_experiment(
     band,
     pulse,
     injection,
+    make_movie=True,
 ):
     from compare_imaging import measure
 
@@ -76,6 +77,7 @@ def root_experiment(
     tracks = []
     pixels = []
     rows = []
+    fields, positions = [], []
     for root in (1, 2, 3):
         cube = bp_stack.stack(
             tr,
@@ -98,6 +100,9 @@ def root_experiment(
         label = f"N={root}"
         _, _, pos = measure([field], geometry, times, arf, valid, [0.0], [label])
         idx, rel, clean, edge = pos[label]
+        if make_movie:
+            fields.append(field)
+            positions.append(pos[label])
         good = (times >= 0) & (rel >= 0.05) & clean & ~edge
         tracks.append((times[good], glat[idx[good]], glon[idx[good]]))
         integ = field.sum(axis=0)
@@ -142,6 +147,29 @@ def root_experiment(
     )
     name = ev["id"] + "_" + array + "_BP_roots"
     save(fig, out, name)
+    if make_movie:
+        from comparison_figures import animate
+
+        title = f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {ev.get('place', '')} · {array_name(array)} (N={len(tr)})"
+        movie = out / (name + ".mp4")
+        staging = out / (name + ".part.mp4")
+        animate(
+            staging,
+            title,
+            ev,
+            grid,
+            valid,
+            az,
+            band,
+            times,
+            fields,
+            positions,
+            pixels,
+            ["Linear (N=1)", "Second root (N=2)", "Third root (N=3)"],
+            "Only the stacking root changes. Dashed lines show radial migration after 10 s.",
+            velocity=True,
+        )
+        staging.replace(movie)
     with (out / (name + ".tsv")).open("w") as f:
         writer = csv.writer(f, delimiter="\t", lineterminator="\n")
         writer.writerow(

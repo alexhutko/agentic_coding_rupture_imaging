@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Image one earthquake from public P seismograms. See guides/README.md."""
 
+import math
 import argparse
 import csv
 from datetime import datetime, timezone
@@ -253,8 +254,8 @@ def main(argv=None):
     parser.add_argument("--minutes", type=int, choices=(20,30,45), nargs="+", help="Elapsed data windows for the W-phase magnitude")
     parser.add_argument("--movie-zoom-padding", type=float, default=.5, help="Fractional margin around the observed source tracks")
     args = parser.parse_args(argv)
-    if not 0<=args.movie_zoom_padding<100:
-        parser.error("Choose a nonnegative movie margin below 100 times the rupture extent")
+    if not math.isfinite(args.movie_zoom_padding) or args.movie_zoom_padding < 0:
+        parser.error("Choose a finite, nonnegative fractional movie margin")
     if args.bp_root_comparison and args.method!="compare":
         parser.error("Use --method compare with --bp-root-comparison")
     if args.minutes and args.method!="wphase":

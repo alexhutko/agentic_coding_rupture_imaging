@@ -186,20 +186,25 @@ def report(
 
 
 def track_bounds(ev, grid, xy, padding):
-    """Include the epicenter and every plotted peak, centered on the epicenter where possible."""
-    if not np.isfinite(padding) or padding<0:
+    """Include the epicenter and all drawn peaks, up to the original array grid."""
+    if not np.isfinite(padding) or padding < 0:
         raise ValueError("Movie zoom padding must be finite and nonnegative")
-    limits=[]
-    for name,center,coords in (("lon_vec",ev["lon"],xy[0]),("lat_vec",ev["lat"],xy[1])):
-        axis=np.asarray(grid[name])
-        # Source grids may straddle the date line on a continuous longitude axis.
-        if name=="lon_vec":center+=360*round((axis.mean()-center)/360)
-        cell=float(np.median(np.diff(axis)))
-        full=(axis[0]-cell/2,axis[-1]+cell/2)
-        if len(coords):
-            radius=max(4*cell,np.max(np.abs(np.asarray(coords)-center))+cell/2)*(1+padding)
-            limits.append((max(full[0],center-radius),min(full[1],center+radius)))
-        else:limits.append(full)
+    limits = []
+    for name, center, coords in (("lon_vec", ev["lon"], xy[0]), ("lat_vec", ev["lat"], xy[1])):
+        axis = np.asarray(grid[name], dtype=float)
+        points = np.asarray(coords, dtype=float)
+        points = points[np.isfinite(points)]
+        if name == "lon_vec":
+            axis = np.degrees(np.unwrap(np.radians(axis)))
+            center += 360 * round((axis.mean() - center) / 360)
+            points = center + ((points - center + 180) % 360 - 180)
+        cell = float(np.median(np.diff(axis)))
+        full = (axis[0] - cell / 2, axis[-1] + cell / 2)
+        if len(points):
+            radius = max(4 * cell, np.max(abs(points - center)) + cell / 2) * (1 + padding)
+            limits.append((max(full[0], center - radius), min(full[1], center + radius)))
+        else:
+            limits.append(full)
     return limits
 
 
@@ -302,6 +307,7 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
         time_label=clock,
         cursor=placeholder,
         legend=placeholder,
+        metadata={"title": heading.replace("\n", " · ")},
         fps=4,
         codec="libx264",
         extra_args=[

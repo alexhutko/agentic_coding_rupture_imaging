@@ -241,7 +241,11 @@ def run(args):
     ev = state["ev"]
     ev["place"] = bp_params.event_place(ev["time"], ev.get("place", directory))
     ev["id"] = directory
-    if getattr(args,"wphase_table",None):ev["wphase_table"]=str(args.wphase_table)
+    local_wphase = project / "results/wphase" / directory / "magnitudes.tsv"
+    if getattr(args, "wphase_table", None):
+        ev["wphase_table"] = str(args.wphase_table)
+    elif local_wphase.is_file():
+        ev["wphase_table"] = str(local_wphase)
     par = state["par"]
     names = ("MUSIC",) if args.spectral_only else METHODS
     include_cs = getattr(args, "include_cs", False)
@@ -468,7 +472,8 @@ def run(args):
             from compare_bp_roots import root_experiment
 
             root_experiment(out, ev, args.array, geometry, valid, trace, t0, dt, delay, sh, weight,
-                            times, array["dt_beam"], args.step, args.window, band, par["tri_width"], injection)
+                            times, array["dt_beam"], args.step, args.window, band, par["tri_width"], injection,
+                            make_movie=not (args.no_movie or args.no_media))
             write_table(out / (prefix + "_BP_root_stations.tsv"),
                         ["station", "P_shift_s", "weight", "first_P_CCC"],
                         zip(sid, sh, weight, cc[keep]))

@@ -32,6 +32,8 @@ def test_movie_zoom_includes_distant_tracks_and_never_expands_original_grid():
     limits = track_bounds(ev, grid, ([181, 183], [10.0, 10.5]), 0.5)
     assert limits[0][0] < 180 < 183 < limits[0][1] < 185
     assert limits[1][0] < 10 < 10.5 < limits[1][1] < 12
+    wrapped = track_bounds(ev, grid, ([-179, -177], [10.0, 10.5]), 0.5)
+    assert np.allclose(wrapped, limits)
     full = track_bounds(ev, grid, ([185.9], [4.1]), 0.5)
     assert np.allclose(full[0], (173.95, 186.05))
     assert np.allclose(full[1], (3.95, 16.05))
@@ -72,3 +74,18 @@ def test_wphase_update_preserves_earlier_windows(tmp_path):
         rows = list(csv.DictReader(stream, delimiter="\t"))
     assert [r["minutes"] for r in rows] == ["20", "30", "45"]
     assert all(r["status"] == "insufficient records" for r in rows)
+
+
+def test_fixed_roster_restores_p_shifts_for_a_root_comparison(tmp_path):
+    from compare_bp_roots import frozen_p_selection
+
+    roster = tmp_path / "catalog.tsv"
+    roster.write_text(
+        "trial\tstation\taligned_P_shift_s\tfirst_P_CCC\tpolarity\n"
+        "common\tAA.A\t-0.1234\t0.73\t-1\n"
+    )
+    keep, shifts, ccc = frozen_p_selection(
+        roster, np.array(["BB.B", "AA.A"]), np.zeros(2), [1, -1], np.zeros(2)
+    )
+    assert keep.tolist() == [False, True]
+    assert shifts[1] == -0.1234 and ccc[1] == 0.73
