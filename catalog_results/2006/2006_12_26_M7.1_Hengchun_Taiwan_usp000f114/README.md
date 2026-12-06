@@ -6,6 +6,18 @@ Origin 2006-12-26T12:26:21.140000Z at 21.799°, 120.547°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.1 Hengchun Taiwan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hengchun_Taiwan_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 160.2° | 6.984 | 90.4% |
+| +30 min | 14 | 82.1° | 6.989 | 84.2% |
+| +45 min | 15 | 82.1° | 6.984 | 83.6% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md)
 
 Hengchun Taiwan. Figure 5. All arrays for the event of 2006-12-26T12:26:21 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Hengchun_Taiwan_fig5_arrays.pdf)

@@ -1,10 +1,22 @@
-# 2006-05-03 · M8.0 Tonga
+# M8.0 Tonga · 2006-05-03
 
 Origin 2006-05-03T15:26:40.290000Z at -20.187°, -174.123°, depth 55.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000eg5g) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.pdf)
 
 ![Stations retained by each array](Tonga_station_arrays.png)
 
 Station coverage for the M8.0 Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tonga_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | — |
+| +30 min | 14 | 79.4° | 7.924 | 77.5% |
+| +45 min | 24 | 50.6° | 7.938 | 79.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2006_05_03_M8.0_Tonga_usp000eg5g/2006_05_03_M8.0_Tonga_usp000eg5g_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.md)
 
