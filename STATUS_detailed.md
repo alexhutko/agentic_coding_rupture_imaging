@@ -5,14 +5,14 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 03:20:00 UTC
-AI dollars, estimated  $721.20 cumulative | cap $1000
-AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-06 03:30:00 UTC
+AI dollars, estimated  $721.76 cumulative | cap $1000
+AI time, estimated     max/standard 22.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-AI estimate through    2026-12-06 03:19:39 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 03:20:43 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -67,20 +67,20 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.12              606.98                 5,610
+max/standard                    22.13              607.54                 5,616
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 03:20:00 UTC
-AI dollars, estimated  $721.20 cumulative | cap $1000
-AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-06 03:30:00 UTC
+AI dollars, estimated  $721.76 cumulative | cap $1000
+AI time, estimated     max/standard 22.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-AI estimate through    2026-12-06 03:19:39 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 03:20:43 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -135,7 +135,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.12              606.98                 5,610
+max/standard                    22.13              607.54                 5,616
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -154,14 +154,14 @@ median absolute change from +30 to +45 minutes was 0.01 Mw.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 03:20:00 UTC
-AI dollars, estimated  $721.20 cumulative | cap $1000
-AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-06 03:30:00 UTC
+AI dollars, estimated  $721.76 cumulative | cap $1000
+AI time, estimated     max/standard 22.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-AI estimate through    2026-12-06 03:19:39 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 03:20:43 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -216,7 +216,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.12              606.98                 5,610
+max/standard                    22.13              607.54                 5,616
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -246,14 +246,14 @@ added one central U.S. station. Thirteen Australian P records passed for Gorkha.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 03:20:00 UTC
-AI dollars, estimated  $721.20 cumulative | cap $1000
-AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-06 03:30:00 UTC
+AI dollars, estimated  $721.76 cumulative | cap $1000
+AI time, estimated     max/standard 22.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-AI estimate through    2026-12-06 03:19:39 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 03:20:43 UTC | unpriced or missing 0
 Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -308,7 +308,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.12              606.98                 5,610
+max/standard                    22.13              607.54                 5,616
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
