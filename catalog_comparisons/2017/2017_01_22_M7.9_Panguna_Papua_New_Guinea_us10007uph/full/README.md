@@ -6,6 +6,8 @@
 
 ![Station arrays for Panguna Papua New Guinea](2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph_station_arrays.png)
 
+![Radial migration for each array and method](2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph_rupture_velocity.png)
+
 Rupture migration by array · [BP](2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph_BP_fig5_arrays.pdf) · [MUSIC](2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph_MUSIC_fig5_arrays.pdf) · [CS](2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

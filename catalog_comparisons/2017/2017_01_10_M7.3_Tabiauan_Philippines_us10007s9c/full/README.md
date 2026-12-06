@@ -6,6 +6,8 @@
 
 ![Station arrays for Tabiauan Philippines](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_station_arrays.png)
 
+![Radial migration for each array and method](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_rupture_velocity.png)
+
 Rupture migration by array · [BP](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_BP_fig5_arrays.pdf) · [MUSIC](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_MUSIC_fig5_arrays.pdf) · [CS](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

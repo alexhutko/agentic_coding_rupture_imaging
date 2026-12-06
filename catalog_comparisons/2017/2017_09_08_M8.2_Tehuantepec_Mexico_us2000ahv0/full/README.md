@@ -1,10 +1,12 @@
-# 2017-09-08 · M8.2 Tehuantepec Mexico
+# 2017-09-08 · M8.2 Tehuantepec, Mexico
 
 2017-09-08. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md)
 
 ![Station arrays for Tehuantepec Mexico](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_station_arrays.png)
+
+![Radial migration for each array and method](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_rupture_velocity.png)
 
 Rupture migration by array · [BP](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_BP_fig5_arrays.pdf) · [MUSIC](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_MUSIC_fig5_arrays.pdf) · [CS](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_CS_fig5_arrays.pdf)
 
