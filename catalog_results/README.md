@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 8,395 figures and 1,907 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 8,471 figures and 1,926 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -120,22 +120,22 @@ Select any column heading to sort the table.
 | 2007-10-31 | [Pagan region Northern Mariana Islands](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 22 | 5 |
 | 2007-11-14 | [Tocopilla Chile](2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md) | 7.7 | 22 | 5 |
 | 2007-11-29 | [Basse Pointe Martinique](2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 30 | 7 |
-| 2007-12-09 | [South of the Fiji Islands](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | 7.8 | 38 | 9 |
-| 2007-12-19 | [Adak Alaska](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/README.md) | 7.2 | 42 | 10 |
-| 2008-02-20 | [Sinabang Indonesia](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | 7.4 | 42 | 10 |
-| 2008-02-25 | [Sungai Penuh Indonesia](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/README.md) | 7.2 | 34 | 8 |
-| 2008-03-20 | [Hotan China](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) | 7.2 | 46 | 11 |
-| 2008-04-09 | [Isangel Vanuatu](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/README.md) | 7.3 | 38 | 9 |
-| 2008-04-12 | [Macquarie Island region](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) | 7.1 | 30 | 7 |
+| 2007-12-09 | [South of the Fiji Islands](2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | 7.8 | 46 | 11 |
+| 2007-12-19 | [Adak Alaska](2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/README.md) | 7.2 | 46 | 11 |
+| 2008-02-20 | [Sinabang Indonesia](2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | 7.4 | 50 | 12 |
+| 2008-02-25 | [Sungai Penuh Indonesia](2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/README.md) | 7.2 | 42 | 10 |
+| 2008-03-20 | [Hotan China](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) | 7.2 | 54 | 13 |
+| 2008-04-09 | [Isangel Vanuatu](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/README.md) | 7.3 | 42 | 10 |
+| 2008-04-12 | [Macquarie Island region](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) | 7.1 | 42 | 10 |
 | 2008-05-12 | [Wenchuan, China](2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 34 | 8 |
-| 2008-06-30 | [South Sandwich Islands region](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) | 7.0 | 26 | 6 |
+| 2008-06-30 | [South Sandwich Islands region](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) | 7.0 | 30 | 7 |
 | 2008-07-05 | [Sea of Okhotsk](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) | 7.7 | 34 | 8 |
 | 2008-07-19 | [Namie Japan](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/README.md) | 7.0 | 34 | 8 |
-| 2008-09-29 | [Kermadec Islands New Zealand](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/README.md) | 7.0 | 38 | 9 |
-| 2008-11-16 | [Gorontalo Indonesia](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) | 7.4 | 34 | 8 |
+| 2008-09-29 | [Kermadec Islands New Zealand](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/README.md) | 7.0 | 50 | 12 |
+| 2008-11-16 | [Gorontalo Indonesia](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) | 7.4 | 38 | 9 |
 | 2008-11-24 | [Milkovo Russia](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) | 7.3 | 38 | 9 |
 | 2009-01-03 | [Manokwari Indonesia](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) | 7.7 | 38 | 9 |
-| 2009-01-03 | [Manokwari Indonesia](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/README.md) | 7.4 | 38 | 9 |
+| 2009-01-03 | [Manokwari Indonesia](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/README.md) | 7.4 | 42 | 10 |
 | 2009-01-15 | [East of the Kuril Islands](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | 7.4 | 34 | 8 |
 | 2009-02-11 | [Sarangani Philippines](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/README.md) | 7.2 | 34 | 8 |
 | 2009-02-18 | [Kermadec Islands region](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) | 7.0 | 38 | 9 |
