@@ -1,5 +1,0 @@
-network	N_stations	name	doi	fdsn_record
-AU	36	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
-G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-IU	2	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-S1	8	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
