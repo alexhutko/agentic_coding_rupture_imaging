@@ -7,18 +7,18 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 07:00:01 UTC
-AI dollars, estimated  $785.22 cumulative | cap $1000
-AI time, estimated     max/standard 23.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              489.8676 core-h | now 41.7 busy | peak 51.9 | cap 50
-CPU allocation         44 reserved (44 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 07:10:01 UTC
+AI dollars, estimated  $793.47 cumulative | cap $1000
+AI time, estimated     max/standard 23.89 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              496.7907 core-h | now 40.4 busy | peak 51.9 | cap 50
+CPU allocation         47 reserved (47 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           376.21 GB | cap 500 GB
+Project disk           374.74 GB | cap 500 GB
 Phase                  Checking third-root backprojection on the six reference earthquakes,
                        Haiti and the Venezuela doublet.
-Native BP rebuild      132/401 completed | 130 imaged | 2 insufficient recordings | 0
+Native BP rebuild      160/401 completed | 157 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 113/401 outcomes | 106 verified on GitHub
+BP, MUSIC and CS        Full-resolution catalog 131/401 outcomes | 127 verified on GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 9,226 figures | 2,114 movies | includes
                        earlier pages
 Current constraint     The N=2 jobs were stopped at the change of production default.
