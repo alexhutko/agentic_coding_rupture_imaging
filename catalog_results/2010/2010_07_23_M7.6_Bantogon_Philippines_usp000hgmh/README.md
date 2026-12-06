@@ -6,6 +6,18 @@ Origin 2010-07-23T22:51:11.840000Z at 6.497°, 123.480°, depth 578.0 km. [USGS 
 
 Station coverage for the M7.6 Bantogon Philippines earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Bantogon_Philippines_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 14 | 55.2° | 7.578 | 63.4% |
+| +30 min | 22 | 55.2° | 7.578 | 80.3% |
+| +45 min | 22 | 55.6° | 7.582 | 57.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

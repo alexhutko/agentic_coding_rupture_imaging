@@ -6,6 +6,18 @@ Origin 2010-09-03T16:35:47.770000Z at -43.522°, 171.830°, depth 12.0 km. [USGS
 
 Station coverage for the M7.0 Methven New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Methven_New_Zealand_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 8 | 142.0° | 7.055 | 62.6% |
+| +30 min | 11 | 100.1° | 7.073 | 57.0% |
+| +45 min | 14 | 76.5° | 7.074 | 53.7% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/full/README.md)
 
 Methven New Zealand. Figure 5. All arrays for the event of 2010-09-03T16:35:47 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Methven_New_Zealand_fig5_arrays.pdf)

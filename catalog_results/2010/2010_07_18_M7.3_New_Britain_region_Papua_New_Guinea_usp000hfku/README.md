@@ -6,6 +6,18 @@ Origin 2010-07-18T13:34:59.360000Z at -5.931°, 150.590°, depth 35.0 km. [USGS 
 
 Station coverage for the M7.3 New Britain region Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](New_Britain_region_Papua_New_Guinea_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 115.1° | 7.456 | 82.6% |
+| +30 min | 12 | 106.4° | 7.447 | 82.9% |
+| +45 min | 13 | 106.4° | 7.418 | 68.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/full/README.md)
 
 New Britain region Papua New Guinea. Figure 5. All arrays for the event of 2010-07-18T13:34:59 (M 7.3). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](New_Britain_region_Papua_New_Guinea_fig5_arrays.pdf)

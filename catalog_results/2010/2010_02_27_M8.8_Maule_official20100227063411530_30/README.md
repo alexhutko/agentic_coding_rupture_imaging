@@ -1,10 +1,22 @@
-# 2010-02-27 · M8.8 Maule, Chile
+# M8.8 Maule, Chile · 2010-02-27
 
 Origin 2010-02-27T06:34:11.530000Z at -36.122°, -72.898°, depth 22.9 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20100227063411530_30) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.pdf)
 
 ![Stations retained by each array](Maule_station_arrays.png)
 
 Station coverage for the M8.8 Maule, Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Maule_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 8 | 117.0° | 8.714 | 81.3% |
+| +30 min | 36 | 69.7° | 8.683 | 71.9% |
+| +45 min | 68 | 51.9° | 8.762 | 69.6% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2010_02_27_M8.8_Maule_official20100227063411530_30/2010_02_27_M8.8_Maule_official20100227063411530_30_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md)
 
