@@ -36,7 +36,7 @@ GS	9	US Geological Survey Networks	10.7914/SN/GS	https://www.fdsn.org/networks/d
 GT	4	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
 II	8	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IM	3	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
-IU	20	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	22	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 IW	14	Intermountain West Seismic Network	10.7914/SN/IW	https://www.fdsn.org/networks/detail/IW/
 LB	3	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
 LD	27	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
@@ -52,7 +52,7 @@ NR	16	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
 NU	8	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
 NX	24	Nanometrics Research Network	10.7914/SN/NX	https://www.fdsn.org/networks/detail/NX/
 OK	9	Oklahoma Seismic Network	10.7914/SN/OK	https://www.fdsn.org/networks/detail/OK/
-ON	3	Rede Sismográfica do Sul e do Sudeste	10.7914/SN/ON	https://www.fdsn.org/networks/detail/ON/
+ON	5	Rede Sismográfica do Sul e do Sudeste	10.7914/SN/ON	https://www.fdsn.org/networks/detail/ON/
 OV	28	Observatorio Vulcanológico y Sismológico de Costa Rica	10.7914/SN/OV	https://www.fdsn.org/networks/detail/OV/
 PA	1	ChiriNet	10.7914/SN/PA	https://www.fdsn.org/networks/detail/PA/
 PB	3	Plate Boundary Observatory Borehole Seismic Network		https://www.fdsn.org/networks/detail/PB/
@@ -72,6 +72,7 @@ UO	3	Pacific Northwest Seismic Network - University of Oregon	10.7914/SN/UO	http
 US	47	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
 UU	29	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
 UW	18	Pacific Northwest Seismic Network - University of Washington	10.7914/SN/UW	https://www.fdsn.org/networks/detail/UW/
+VE	2	Red Sismológica Satelital Nacional	10.7914/SN/VE	https://www.fdsn.org/networks/detail/VE/
 WI	10	West Indies French Seismic Network	10.18715/antilles.WI	https://www.fdsn.org/networks/detail/WI/
 WM	1	Western Mediterranean Seismic Network	10.14470/JZ581150	https://www.fdsn.org/networks/detail/WM/
 WU	15	The Southern Ontario Seismic Network		https://www.fdsn.org/networks/detail/WU/
