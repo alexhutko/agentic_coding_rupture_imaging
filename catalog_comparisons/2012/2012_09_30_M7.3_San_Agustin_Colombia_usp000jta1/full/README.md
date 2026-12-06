@@ -6,6 +6,8 @@
 
 ![Station arrays for San Agustin Colombia](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_station_arrays.png)
 
+![Radial migration for each array and method](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_rupture_velocity.png)
+
 Rupture migration by array · [BP](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_BP_fig5_arrays.pdf) · [MUSIC](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_MUSIC_fig5_arrays.pdf) · [CS](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Wharton Basin Aftershock](2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb_station_arrays.png)
 
+![Radial migration for each array and method](2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb_rupture_velocity.png)
+
 Rupture migration by array · [BP](2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb_BP_fig5_arrays.pdf) · [MUSIC](2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb_MUSIC_fig5_arrays.pdf) · [CS](2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

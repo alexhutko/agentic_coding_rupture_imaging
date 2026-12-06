@@ -6,6 +6,8 @@
 
 ![Station arrays for Hojancha Costa Rica](2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw_station_arrays.png)
 
+![Radial migration for each array and method](2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw_rupture_velocity.png)
+
 Rupture migration by array · [BP](2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw_BP_fig5_arrays.pdf) · [MUSIC](2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw_MUSIC_fig5_arrays.pdf) · [CS](2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

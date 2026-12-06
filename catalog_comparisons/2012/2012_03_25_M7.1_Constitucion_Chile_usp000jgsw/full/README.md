@@ -6,6 +6,8 @@
 
 ![Station arrays for Constitucion Chile](2012_03_25_M7.1_Constitucion_Chile_usp000jgsw_station_arrays.png)
 
+![Radial migration for each array and method](2012_03_25_M7.1_Constitucion_Chile_usp000jgsw_rupture_velocity.png)
+
 Rupture migration by array · [BP](2012_03_25_M7.1_Constitucion_Chile_usp000jgsw_BP_fig5_arrays.pdf) · [MUSIC](2012_03_25_M7.1_Constitucion_Chile_usp000jgsw_MUSIC_fig5_arrays.pdf) · [CS](2012_03_25_M7.1_Constitucion_Chile_usp000jgsw_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

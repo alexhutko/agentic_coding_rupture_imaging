@@ -6,6 +6,8 @@
 
 ![Station arrays for Puerto El Triunfo El Salvador](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_station_arrays.png)
 
+![Radial migration for each array and method](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_rupture_velocity.png)
+
 Rupture migration by array · [BP](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_BP_fig5_arrays.pdf) · [MUSIC](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_MUSIC_fig5_arrays.pdf) · [CS](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

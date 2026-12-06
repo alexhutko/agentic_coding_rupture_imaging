@@ -6,6 +6,8 @@
 
 ![Station arrays for Prince Rupert Canada](2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz_station_arrays.png)
 
+![Radial migration for each array and method](2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz_rupture_velocity.png)
+
 Rupture migration by array · [BP](2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz_BP_fig5_arrays.pdf) · [MUSIC](2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz_MUSIC_fig5_arrays.pdf) · [CS](2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
