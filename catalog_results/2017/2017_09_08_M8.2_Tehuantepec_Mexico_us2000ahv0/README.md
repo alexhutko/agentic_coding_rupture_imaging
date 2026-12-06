@@ -8,15 +8,17 @@ Station coverage for the M8.2 Tehuantepec, Mexico earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 188.6° | 8.069 | 61.3% |
-| +30 min | 20 | 49.8° | 8.171 | 71.3% |
-| +45 min | 32 | 22.5° | 8.176 | 71.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 188.6° | 8.069 | 8.2 | 61.3% |
+| +30 min | 20 | 49.8° | 8.171 | 8.2 | 71.3% |
+| +45 min | 32 | 22.5° | 8.176 | 8.2 | 71.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000ahv0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md)
 

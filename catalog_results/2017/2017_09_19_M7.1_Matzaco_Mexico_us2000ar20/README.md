@@ -8,15 +8,17 @@ Station coverage for the M7.1 Matzaco Mexico earthquake. Colors identify the reg
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 158.7° | 7.126 | 80.8% |
-| +30 min | 17 | 81.2° | 7.127 | 66.3% |
-| +45 min | 17 | 95.1° | 7.133 | 82.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 158.7° | 7.126 | 7.1 | 80.8% |
+| +30 min | 17 | 81.2° | 7.127 | 7.1 | 66.3% |
+| +45 min | 17 | 95.1° | 7.133 | 7.1 | 82.8% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000ar20&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md)
 

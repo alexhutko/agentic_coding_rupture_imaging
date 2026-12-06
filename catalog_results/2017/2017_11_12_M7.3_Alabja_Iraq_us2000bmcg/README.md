@@ -8,15 +8,17 @@ Station coverage for the M7.3 Alabja Iraq earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 99.8° | 7.373 | 89.4% |
-| +30 min | 19 | 78.7° | 7.382 | 87.9% |
-| +45 min | 25 | 78.7° | 7.378 | 87.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 99.8° | 7.373 | 7.3 | 89.4% |
+| +30 min | 19 | 78.7° | 7.382 | 7.3 | 87.9% |
+| +45 min | 25 | 78.7° | 7.378 | 7.3 | 87.1% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000bmcg&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md)
 
