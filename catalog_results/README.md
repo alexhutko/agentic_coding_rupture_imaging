@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 8,950 figures and 2,045 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 9,074 figures and 2,076 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -279,32 +279,32 @@ Select any column heading to sort the table.
 | 2016-12-25 | [Quellon Chile](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 18 | 4 |
 | 2017-01-10 | [Tabiauan Philippines](2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md) | 7.3 | 10 | 2 |
 | 2017-01-22 | [Panguna Papua New Guinea](2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) | 7.9 | 30 | 7 |
-| 2017-07-17 | [Komandorskiye Ostrova Russia region](2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 7.7 | 30 | 7 |
+| 2017-07-17 | [Komandorskiye Ostrova Russia region](2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 7.7 | 34 | 8 |
 | 2017-09-08 | [Tehuantepec, Mexico](2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md) | 8.2 | 18 | 4 |
 | 2017-09-19 | [Matzaco Mexico](2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | 22 | 5 |
 | 2017-11-12 | [Alabja Iraq](2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 26 | 6 |
 | 2017-11-19 | [Tadine New Caledonia](2017/2017_11_19_M7.0_Tadine_New_Caledonia_us2000brlf/README.md) | 7.0 | 30 | 7 |
 | 2018-01-10 | [Barra Patuca Honduras](2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 22 | 5 |
 | 2018-01-14 | [Atiquipa Peru](2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/README.md) | 7.1 | 30 | 7 |
-| 2018-01-23 | [Chiniak Alaska](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) | 7.9 | 34 | 8 |
-| 2018-02-16 | [Pinotepa de Don Luis Mexico](2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) | 7.2 | 18 | 4 |
-| 2018-02-25 | [Tari Papua New Guinea](2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md) | 7.5 | 34 | 8 |
-| 2018-08-19 | [Fiji](2018/2018_08_19_M8.2_Fiji_us1000gcii/README.md) | 8.2 | 22 | 5 |
-| 2018-08-21 | [Carupano Venezuela](2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/README.md) | 7.3 | 26 | 6 |
+| 2018-01-23 | [Chiniak Alaska](2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) | 7.9 | 42 | 10 |
+| 2018-02-16 | [Pinotepa de Don Luis Mexico](2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) | 7.2 | 22 | 5 |
+| 2018-02-25 | [Tari Papua New Guinea](2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md) | 7.5 | 38 | 9 |
+| 2018-08-19 | [Fiji](2018/2018_08_19_M8.2_Fiji_us1000gcii/README.md) | 8.2 | 34 | 8 |
+| 2018-08-21 | [Carupano Venezuela](2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/README.md) | 7.3 | 30 | 7 |
 | 2018-08-24 | [Inapari Peru](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/README.md) | 7.1 | 22 | 5 |
-| 2018-08-29 | [Tadine New Caledonia](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md) | 7.1 | 26 | 6 |
-| 2018-09-06 | [Levuka Fiji](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md) | 7.9 | 22 | 5 |
+| 2018-08-29 | [Tadine New Caledonia](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md) | 7.1 | 34 | 8 |
+| 2018-09-06 | [Levuka Fiji](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md) | 7.9 | 30 | 7 |
 | 2018-09-28 | [Palu, Indonesia](2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 34 | 8 |
-| 2018-10-10 | [Kimbe Papua New Guinea](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) | 7.0 | 22 | 5 |
-| 2018-11-30 | [Point MacKenzie Alaska](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/README.md) | 7.1 | 42 | 10 |
-| 2018-12-05 | [Tadine New Caledonia](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 38 | 9 |
-| 2018-12-11 | [South Sandwich Islands region](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/README.md) | 7.1 | 26 | 6 |
-| 2018-12-20 | [Ust Kamchatsk Staryy Russia](2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/README.md) | 7.3 | 26 | 6 |
-| 2018-12-29 | [Pondaguitan Philippines](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/README.md) | 7.0 | 30 | 7 |
-| 2019-02-22 | [Palora Ecuador](2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 26 | 6 |
-| 2019-03-01 | [Azangaro Peru](2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/README.md) | 7.0 | 34 | 8 |
-| 2019-05-06 | [Bulolo Papua New Guinea](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/README.md) | 7.1 | 30 | 7 |
-| 2019-05-14 | [Kokopo Papua New Guinea](2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) | 7.6 | 26 | 6 |
+| 2018-10-10 | [Kimbe Papua New Guinea](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) | 7.0 | 26 | 6 |
+| 2018-11-30 | [Point MacKenzie Alaska](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/README.md) | 7.1 | 50 | 12 |
+| 2018-12-05 | [Tadine New Caledonia](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 50 | 12 |
+| 2018-12-11 | [South Sandwich Islands region](2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/README.md) | 7.1 | 38 | 9 |
+| 2018-12-20 | [Ust Kamchatsk Staryy Russia](2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/README.md) | 7.3 | 34 | 8 |
+| 2018-12-29 | [Pondaguitan Philippines](2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/README.md) | 7.0 | 38 | 9 |
+| 2019-02-22 | [Palora Ecuador](2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 30 | 7 |
+| 2019-03-01 | [Azangaro Peru](2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/README.md) | 7.0 | 38 | 9 |
+| 2019-05-06 | [Bulolo Papua New Guinea](2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/README.md) | 7.1 | 38 | 9 |
+| 2019-05-14 | [Kokopo Papua New Guinea](2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) | 7.6 | 30 | 7 |
 | 2019-05-26 | [Northern Peru](2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) | 8.0 | 22 | 5 |
 | 2019-06-15 | [Kermadec Islands New Zealand](2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/README.md) | 7.3 | 26 | 6 |
 | 2019-06-24 | [Banda Sea](2019/2019_06_24_M7.3_Banda_Sea_us600044zz/README.md) | 7.3 | 34 | 8 |
