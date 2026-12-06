@@ -63,7 +63,7 @@ def plot(name, source, scratch, output):
     freqlab = lambda a: ", ".join(f"{f:g}" for f in a)
     caption = (
         f"{name}, {start}–{start + 10} s from aligned P. Colors span the same minimum and maximum in all three maps. "
-        "Circles mark grid maxima, stars the epicenter and arrows the array azimuth. "
+        "Circles mark grid maxima. Arrows point toward the array. "
         f"MUSICBP sums {freqlab(freq)} Hz. The default Python calculation sums {freqlab(trials[0][1])} Hz. "
         "The right panel uses the MUSICBP frequencies on the same records."
     )

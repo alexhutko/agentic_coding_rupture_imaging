@@ -23,7 +23,7 @@ from scipy.signal import resample_poly
 from scipy.stats import spearmanr, theilslopes
 
 METHODS = ("BP", "MUSIC", "CS")
-LABELS = ("Second-root BP", "MUSIC", "Compressive sensing")
+LABELS = ("Third-root BP", "MUSIC", "Compressive sensing")
 COLORS = ("#9b4d19", "#176b88", "#723e8a")
 AXES = {
     "Tohoku": 195,
@@ -79,7 +79,7 @@ def images(p, out):
         p["times"][-1],
         bp_params.beam_interval(p["band"][1], 50),
         p["times"][1] - p["times"][0],
-        2,
+        bp_params.NROOT,
         p["width"],
         0,
         sampling="nearest",
@@ -260,7 +260,7 @@ def input_figure(name, arrays, project, cache, out, band_name="HF", cases=None):
         record_section(fig.add_subplot(gs[j+1]),data,region)
     ax.legend(loc="lower center",bbox_to_anchor=(.5,-.15),ncol=len(arrays),frameon=False,fontsize=7)
     fig.suptitle(f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {name}  ·  Stations and MCCC-shifted P seismograms",fontsize=13,y=.96)
-    fig.text(.035,.028,fill("Triangles show stations used by BP, MUSIC and CS. Rings are 30°, 60° and 90° from the epicenter. Shading marks the first P used for correlation. Traces are normalized by peak amplitude and span the accepted correlations with the stack of the other stations.",151 if len(arrays)>1 else 105),fontsize=8)
+    fig.text(.035,.028,fill("Triangles show stations used by BP, MUSIC and CS. Shading marks the first P used for correlation. Traces are normalized by peak amplitude and span the accepted correlations with the stack of the other stations.",151 if len(arrays)>1 else 105),fontsize=8)
     save(fig,out,name+"_station_arrays_and_P")
 
 def title(p, name, array):

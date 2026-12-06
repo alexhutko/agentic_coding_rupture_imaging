@@ -205,7 +205,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
         for j, key in enumerate(METHODS):
             ax = axes[i, j]
             region(ax, lat, lon, ext)
-            name = "BP (N = 2)" if key == "BP" else key
+            name = f"BP (N = {a[key].get('bp_stacking_root', '2')})" if key == "BP" else key
             ax.set_title(f"{name}  ·  {REGIONS[array.split('_')[0]]} (N={a[key]['n_stations']})", fontsize=8.5)
             ax.tick_params(labelsize=7)
             ax.xaxis.label.set_fontsize(8)

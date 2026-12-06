@@ -49,6 +49,11 @@ def overview(row):
     )
     arrays = sorted((f.parent.name, f.parent) for f in out.glob("*/*_stations.tsv"))
     if arrays:
+        from plot_integrated_comparison import event_integrals
+        settings = next(arrays[0][1].glob("*_settings.tsv"))
+        with settings.open() as stream:
+            info = {r["quantity"]:r["value"] for r in csv.DictReader(stream, delimiter="\t")}
+        event_integrals(out, event, arrays, tuple(info["methods"].split(", ")))
         event_station_figure(out, event, arrays)
         event_velocity(out, event, arrays)
         from assess_array_quality import combination
@@ -57,14 +62,13 @@ def overview(row):
     if page.is_file():
         _, remainder = page.read_text().split("\n", 1)
         text = f"# {row['utc'][:10]} · M{event['mag']:.1f} {place}\n" + remainder
-        image = f"{name}_rupture_velocity.png"
-        if arrays and image not in text:
-            location = text.index("\n", text.index("_station_arrays.png)"))
-            text = (
-                text[:location]
-                + f"\n\n![Radial migration for each array and method]({image})"
-                + text[location:]
-            )
+        if arrays:
+            suffixes = ("time_integrated.png", "rupture_velocity.png", "station_arrays.png")
+            paragraphs = [p for p in text.strip().split("\n\n")
+                          if not (p.startswith("![") and any(p.endswith(name+"_"+s+")") for s in suffixes))]
+            paragraphs[1:1] = [f"![{label}]({name}_{suffix})" for label, suffix in zip(
+                ("Time-integrated rupture images and isolated peaks", "Rupture migration", "Station arrays"), suffixes)]
+            text = "\n\n".join(paragraphs) + "\n"
         if "## Combined arrays" not in text and len(arrays) >= 2:
             text += "\n## Combined arrays\n\n" + combination_links(out) + "\n"
         wphase = "../../../../guides/wphase/events/" + name + "/README.md"

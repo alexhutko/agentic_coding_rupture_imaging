@@ -65,9 +65,8 @@ CC_MIN_GLOBAL = 0.45
 CC_MIN_REFINE = 0.60  # second alignment pass (BP band)
 XC_MAX_LAG = 5.0  # largest time shift searched in pass 1 (s)
 
-# Stacking.  N = 2 chosen by the user on 2026-11-16 (EarthScope parameter
-# file value).  Linear stacking (N = 1) is always computed as the baseline.
-NROOT = 2
+# Signed stacking root used for the production data and synthetic array response.
+NROOT = 3
 TT_MODEL = "iasp91"  # EarthScope
 T_START = -30.0  # BP start time relative to origin (s), EarthScope
 DT_OUT = 1.0  # time step of the output images (s)

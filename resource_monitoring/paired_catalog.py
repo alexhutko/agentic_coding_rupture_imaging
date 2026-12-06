@@ -37,7 +37,7 @@ from resource_monitoring.common import (
 # catalog has separate measurements, station lists, receipts and restart state.
 INCLUDE_CS = os.environ.get("RUPTURE_CATALOG_INCLUDE_CS") == "1"
 RUN = STATE / ("full-comparison-catalog" if INCLUDE_CS else "paired-catalog")
-EDITION = "full-2026-12-04"
+EDITION = "full-2026-12-06-N3"
 PUBLIC = REPO / ("catalog_comparisons" if INCLUDE_CS else "paired_results")
 DATA = PROJECT / "data/backprojection"
 PAST = PROJECT / "results/backprojection"
@@ -187,6 +187,8 @@ def verify_array(folder, prefix, preset):
     if not receipt.is_file():
         return False
     info = settings(receipt)
+    if info.get("bp_stacking_root") != "3":
+        return False
     if float(info.get("minimum_station_spacing_km", -1)) != 10 or float(info.get("source_step_s", 0)) != 1:
         return False
     if float(info["spacing_km"]) != (4 if preset == "fast" else 2):
@@ -208,7 +210,7 @@ def verify_array(folder, prefix, preset):
         "peaks.tsv",
     )
     if INCLUDE_CS:
-        if info.get("methods") != "second_root_BP, MUSIC, CS":
+        if info.get("methods") != "third_root_BP, MUSIC, CS":
             return False
         expected += ("CS_fig2_summary.pdf", "CS_fig4_resolution.pdf", "CS.mp4", "CS_solver.tsv")
     if info.get("comparison_movie_layouts")=="four":
@@ -272,7 +274,8 @@ def render_event(row, preset, rebuild=False):
         calibration_sources = list(dict.fromkeys(data[0] for data in choices.values()))
         receipt = RUN / "calibration-complete" / (name + ".json")
         previous = json.loads(receipt.read_text()) if receipt.is_file() else {}
-        if previous.get("origin_selection") != ORIGIN_SELECTION:
+        if (previous.get("origin_selection") != ORIGIN_SELECTION
+                or previous.get("arrays") != sorted(choices)):
             # Reuse only calibration records and fitted coefficients already on disk.
             # Each array independently checks band, channel coverage and withheld errors.
             outcome = calibrate(calibration_sources, calibration_dir, PROJECT / "data/restart/fdsn", offline=True)
@@ -359,7 +362,7 @@ def render_event(row, preset, rebuild=False):
         row["utc"],
         next(iter(choices.values()))[2]["place"] if choices else row["title"].split(" - ")[-1],
     )
-    names = "BP (N = 2), MUSIC and compressive sensing" if INCLUDE_CS else "Second-root BP and MUSIC"
+    names = "BP (N = 3), MUSIC and compressive sensing" if INCLUDE_CS else "Third-root BP and MUSIC"
     from network_credits import registry_index
 
     lines = [
@@ -375,9 +378,11 @@ def render_event(row, preset, rebuild=False):
         ev["id"] = name
         event_figures(scratch, ev, [(a, scratch / a) for a in choices], METHODS + (("CS",) if INCLUDE_CS else ()))
         lines += [
-            f"![Station arrays for {title}]({name}_station_arrays.png)",
+            f"![Time-integrated rupture images and isolated peaks for {title}]({name}_time_integrated.png)",
             "",
             f"![Distance from the epicenter through time for each array and method]({name}_rupture_velocity.png)",
+            "",
+            f"![Station arrays for {title}]({name}_station_arrays.png)",
             "",
             f"Rupture migration by array · [BP]({name}_BP_fig5_arrays.pdf) · [MUSIC]({name}_MUSIC_fig5_arrays.pdf)" + (f" · [CS]({name}_CS_fig5_arrays.pdf)" if INCLUDE_CS else ""),
             "",
@@ -490,20 +495,22 @@ def complete(name, preset="full"):
 
 
 def index(catalog):
-    finished = [name for name in catalog if complete(name)]
-    receipts = {name: settings(destination(name, "full") / "outcome.tsv") for name in finished}
+    receipts = {name: settings(destination(name, "full") / "outcome.tsv") for name in catalog
+                if (destination(name, "full") / "outcome.tsv").is_file()}
+    finished = [name for name, record in receipts.items() if record.get("edition") == EDITION]
     arrays = {name: int(record["arrays"]) for name, record in receipts.items()}
     imaged = sum(n > 0 for n in arrays.values())
     lines = ["# Catalog of earthquake rupture images", "",
-             "Second-root BP, MUSIC and compressive sensing use the same accepted stations. "
+             "Third-root BP, MUSIC and compressive sensing use the same accepted stations. "
              "The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, "
              "10 km minimum station separation, and weights based on neighbors within 250 km. "
              "Slowness corrections are applied where calibration earthquakes support them. "
              "Eight earthquakes also have observed long-period records and a new multi-CMT inversion. "
              "[Four methods on six common earthquakes](../paper/comparisons/README.md).", "",
-             f"Completed {len(finished)} of {len(catalog)} earthquakes. "
+             f"The N=3 edition covers {len(finished)} of {len(catalog)} earthquakes. "
+             + ("Earlier event pages identify their original stacking root. " if len(finished)<len(receipts) else "") +
              f"{imaged} produced images on {sum(arrays.values()):,} arrays. "
-             f"{len(finished)-imaged} earthquakes had too few accepted stations.", "",
+             f"{len(receipts)-imaged} earthquakes had too few accepted stations.", "",
              "[Methods and settings](../guides/README.md)", "",
              "Select a column to sort the catalog. Each heading switches between ascending and descending order.", ""]
     if receipts and all("calibrated_arrays" in row for row in receipts.values()):
@@ -514,7 +521,7 @@ def index(catalog):
     from bp_params import event_place
     from catalog_tables import sortable_catalog
     rows = []
-    for name in finished:
+    for name in receipts:
         event = catalog[name]
         title = event["title"].partition(" - ")[2] or event["title"]
         values = (event["utc"][:10], event_place(event["utc"], title), float(event["mag"]), arrays[name])
@@ -533,7 +540,7 @@ def publish(catalog):
 
     paths = index(catalog)
     # Each closed event tree is immutable. Keep pushes small enough for GitHub.
-    published = RUN / "published.json"
+    published = RUN / (EDITION + "-published.json")
     known = set(json.loads(published.read_text())) if published.exists() else set()
     pending = [p for p in paths if p not in known]
     for i in range(0, len(pending), 5):

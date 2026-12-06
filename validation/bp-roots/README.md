@@ -1,6 +1,30 @@
 # Effect of the BP stacking root
 
-EarthScope uses signed Nth-root stacking to strengthen coherent P radiation. Compare N=1, the catalog default N=2, and N=3 on identical aligned P records, station weights, travel times, grid and source times. [EarthScope backprojection software](https://github.com/iris-edu/backprojection)
+Production uses N=3. Each test below uses identical accepted P records, station weights, shifts, travel times and source grid. Take the signed Nth root of each station amplitude before summing, then restore the signed Nth power of the sum. The root controls the influence of arrivals that disagree across the array. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x) · [Maule backprojection study](https://doi.org/10.1029/2011JB008576) · [EarthScope software](https://github.com/iris-edu/backprojection)
+
+![Peak amplitude histories for the six reference earthquakes, Haiti, and both Venezuela origins](Reference_Haiti_Venezuela_peak_amplitudes.png)
+
+[Print figure](Reference_Haiti_Venezuela_peak_amplitudes.pdf) · [Measurements for every array in these earthquakes](stacking_root_measurements.tsv)
+
+| Earthquake | Array (stations) | Isolated seconds N=2 / 3 | Seconds in common | Median shift (km) | 95th percentile distance N=2 / 3 (km) | All three roots |
+|---|---|---:|---:|---:|---:|---|
+| 2008-05-12 Wenchuan | Europe (azimuth 320°) (634) | 79 / 72 | 68 | 2.8 | 240.2 / 228.6 | [Maps & curves](catalog/2008/2008_05_12_M7.9_Wenchuan_usp000g650/EU_az320/2008_05_12_M7.9_Wenchuan_usp000g650_EU_az320_BP_roots.pdf) · [Movie](catalog/2008/2008_05_12_M7.9_Wenchuan_usp000g650/EU_az320/2008_05_12_M7.9_Wenchuan_usp000g650_EU_az320_BP_roots.mp4) |
+| 2010-02-27 Maule | North America (azimuth 345°) (800) | 60 / 60 | 45 | 4.0 | 280.4 / 265.0 | [Maps & curves](catalog/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/NA_az345/2010_02_27_M8.8_Maule_official20100227063411530_30_NA_az345_BP_roots.pdf) · [Movie](catalog/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/NA_az345/2010_02_27_M8.8_Maule_official20100227063411530_30_NA_az345_BP_roots.mp4) |
+| 2011-03-11 Tohoku | North America (azimuth 40°) (395) | 89 / 102 | 84 | 4.5 | 247.5 / 242.0 | [Maps & curves](catalog/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_BP_roots.pdf) · [Movie](catalog/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_BP_roots.mp4) |
+| 2012-04-11 Wharton Basin | Europe (azimuth 325°) (747) | 38 / 41 | 32 | 2.0 | 207.3 / 218.2 | [Maps & curves](catalog/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/EU_az325/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_EU_az325_BP_roots.pdf) · [Movie](catalog/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/EU_az325/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_EU_az325_BP_roots.mp4) |
+| 2015-04-25 Gorkha | Europe (azimuth 315°) (361) | 21 / 27 | 21 | 0.0 | 112.8 / 113.8 | [Maps & curves](catalog/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/EU_az315/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_EU_az315_BP_roots.pdf) · [Movie](catalog/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/EU_az315/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_EU_az315_BP_roots.mp4) |
+| 2015-09-16 Illapel | North America (azimuth 345°) (707) | 43 / 45 | 41 | 0.0 | 121.7 / 113.6 | [Maps & curves](catalog/2015/2015_09_16_M8.3_Illapel_us20003k7a/NA_az345/2015_09_16_M8.3_Illapel_us20003k7a_NA_az345_BP_roots.pdf) · [Movie](catalog/2015/2015_09_16_M8.3_Illapel_us20003k7a/NA_az345/2015_09_16_M8.3_Illapel_us20003k7a_NA_az345_BP_roots.mp4) |
+| 2010-01-12 Haiti | Europe (azimuth 45°) (317) | 18 / 17 | 16 | 0.0 | 79.2 / 40.0 | [Maps & curves](catalog/2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/EU_az045/2010_01_12_M7.0_Leogane_Haiti_usp000h60h_EU_az045_BP_roots.pdf) · [Movie](catalog/2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/EU_az045/2010_01_12_M7.0_Leogane_Haiti_usp000h60h_EU_az045_BP_roots.mp4) |
+| 2026-06-24 San Felipe, Venezuela | Europe (azimuth 35°) (545) | 19 / 17 | 17 | 2.0 | 99.6 / 101.6 | [Maps & curves](catalog/2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/EU_az035/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_EU_az035_BP_roots.pdf) · [Movie](catalog/2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/EU_az035/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_EU_az035_BP_roots.mp4) |
+| 2026-06-24 Catia La Mar, Venezuela | North America (azimuth 0°) (35) | 29 / 30 | 27 | 4.0 | 100.8 / 99.3 | [Maps & curves](catalog/2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/NA_az000/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp_NA_az000_BP_roots.pdf) · [Movie](catalog/2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/NA_az000/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp_NA_az000_BP_roots.mp4) |
+
+Distances are measured from the hypocenter to isolated interior maxima above 5% of peak power. The same N=2 point-source contour is used for all three roots in this experiment. Position shifts use only seconds retained by both stacks. The distance percentile describes the imaged radiation and can depend on array direction. The table of measurements also gives the radial speed fitted after 10 s on the common times when sufficient peaks span at least 10 s.
+
+At Wharton the European array places a secondary pulse at 101 s with all three roots. Its relative amplitude falls from 0.82 (N=1) to 0.63 (N=2) and 0.52 (N=3). At Haiti the European N=2 and N=3 stacks have a median separation of 0 km on 16 shared seconds, yet their 95th percentile distances differ by 39 km. Agreement at the strongest pulses alone can conceal a difference in the inferred rupture extent.
+
+The M7.2 San Felipe and M7.5 Catia La Mar origins are 32 s apart. A late pulse timed from the first origin can include radiation from the second earthquake.
+
+## Additional array examples
 
 | Earthquake and array | Stations | Integrated power, rupture migration and peak amplitude |
 |---|---:|---|
@@ -11,14 +35,6 @@ EarthScope uses signed Nth-root stacking to strengthen coherent P radiation. Com
 | 2004-12-26 M9.1 Sumatra–Andaman · Europe | 239 | [Figure](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/EU_az325/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_EU_az325_BP_roots.png) · [PDF](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/EU_az325/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_EU_az325_BP_roots.pdf) · [Movie](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/EU_az325/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_EU_az325_BP_roots.mp4) · [Peak measurements](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/EU_az325/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_EU_az325_BP_roots.tsv) |
 | 2011-03-11 M9.1 Tohoku · North America | 395 | [Figure](2011_03_11_M9.1_Tohoku_official20110311054624120_30/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_BP_roots.png) · [PDF](2011_03_11_M9.1_Tohoku_official20110311054624120_30/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_BP_roots.pdf) · [Movie](2011_03_11_M9.1_Tohoku_official20110311054624120_30/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_BP_roots.mp4) · [Peak measurements](2011_03_11_M9.1_Tohoku_official20110311054624120_30/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_BP_roots.tsv) |
 
-The top maps integrate beam power through time. The middle panels show the distances of isolated peaks from the epicenter. The lower panels give relative peak beam amplitude at each second (the square root of normalized peak power). All three stacks use their own maximum. This displays when each stack detects radiation and how far the rupture can be followed.
+The top maps integrate beam power through time. The middle panels plot radial migration. The lower panels give relative RMS peak beam amplitude. Movies zoom to the retained locations when at least two stacks have ten isolated peaks spanning 10 s.
 
-Movies use a closer map when at least two stacks have ten isolated interior peaks spanning ten or more seconds. The map includes every retained location from the three stacks with a 50% margin, up to the original grid extent.
-
-![2008-05-12 Wenchuan · Europe, N=634. Peak amplitude and migration for N=1, 2 and 3](2008_05_12_M7.9_Wenchuan_usp000g650/EU_az320/2008_05_12_M7.9_Wenchuan_usp000g650_EU_az320_BP_roots.png)
-
-![2004-12-26 Sumatra–Andaman · Europe, N=239. Peak amplitude and migration for N=1, 2 and 3](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/EU_az325/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_EU_az325_BP_roots.png)
-
-![2011-03-11 Tohoku · North America, N=395. Peak amplitude and migration for N=1, 2 and 3](2011_03_11_M9.1_Tohoku_official20110311054624120_30/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_BP_roots.png)
-
-[All catalog earthquakes and arrays](catalog/README.md) · [BP method](../../guides/backprojection.md)
+[All catalog earthquakes and arrays](catalog/README.md) · [BP guide](../../guides/backprojection.md)

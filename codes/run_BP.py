@@ -5,7 +5,7 @@ The catalog hypocenter and origin time define the travel-time reference.
 Query the federated inventory, read a vertical seismogram and instrument
 response at each station, and group stations by source-to-station azimuth.
 Within each array measure static corrections from the first P arrivals,
-thin unusually dense clusters, then form the signed second-root beam.
+thin unusually dense clusters, then form the signed Nth-root beam.
 Compute the response of the same array to a point source at the hypocenter.
 Save station lists, corrections, peak histories, selected maps and illustrated results.
 See guides/backprojection.md for units and interpretation.
@@ -57,7 +57,7 @@ import sebp
 def read_command_line():
     """Define and read the command-line options."""
     p = argparse.ArgumentParser(
-        description="Teleseismic P-wave backprojection with signed second-root stacking.",
+        description="Teleseismic P-wave backprojection with signed Nth-root stacking.",
         epilog="Example: ./run_BP.py -lat -36.122 -lon -72.898 -depth 22.9 "
         "-time 2010-02-27T06:34:11.53 -mag 8.8",
     )
@@ -180,9 +180,9 @@ def read_command_line():
     )
     p.add_argument(
         "-nroot",
-        type=int, choices=(2,),
+        type=int, choices=(1, 2, 3),
         default=bp_params.NROOT,
-        help="stacking root N of the main result (2)",
+        help="stacking root N for the data and array response (default %(default)s)",
     )
     p.add_argument(
         "-twin",

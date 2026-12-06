@@ -101,7 +101,7 @@ def plot_stations(event, work, results):
     )
     caption = (
         "Symbols identify the station selections. Color gives the median stack CCC among reductions accepting each station. "
-        "Rings mark 30°, 60° and 90° from the epicenter. Shading marks the −5 to +35 s counts/velocity correlation before "
+        "Shading marks the −5 to +35 s counts/velocity correlation before "
         "station corrections. Traces are normalized by peak amplitude."
     )
     fig.text(.055, .103, fill(caption, 114), va="top", fontsize=7.6)

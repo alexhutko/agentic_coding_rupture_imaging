@@ -760,10 +760,10 @@ def arf_traces(n_sta, n_samp, t0, dt, tri_width, fmin, fmax):
     return np.tile(pulse.astype(np.float32), (n_sta, 1))
 
 
-def second_root_footprint(delays, origin_delays, valid, weights, dt, beam_step, band, triangle_width):
+def point_source_footprint(delays, origin_delays, valid, weights, dt, beam_step, band, triangle_width, nroot):
     """Image a common band-limited hypocentral pulse with the observed weights.
 
-    Integrate the squared signed second-root beam over the complete pulse at
+    Integrate the squared signed Nth-root beam over the complete pulse at
     each trial location. Removing the common delay at each grid point only
     translates that pulse in time. This compares spatial resolution with the
     source time free. Store one integrated power per point.
@@ -772,7 +772,7 @@ def second_root_footprint(delays, origin_delays, valid, weights, dt, beam_step, 
     t0 = -half_length * dt
     pulse = arf_traces(1, 2 * half_length + 1, t0, dt, triangle_width, *band)
     tau = np.array([0., beam_step])
-    prepared = prepare_stack_traces(pulse, dt, weights, tau, 2, "nearest")
+    prepared = prepare_stack_traces(pulse, dt, weights, tau, nroot, "nearest")
     extent = (0, pulse.shape[1] - 1)
     response = np.zeros(len(delays))
     for start in range(0, len(delays), 256):
@@ -783,7 +783,7 @@ def second_root_footprint(delays, origin_delays, valid, weights, dt, beam_step, 
         relative -= relative.mean(axis=1, keepdims=True)
         half_steps = int(np.ceil((abs(t0) + np.max(abs(relative))) / beam_step))
         tau = np.arange(-half_steps, half_steps + 1) * beam_step
-        (beam,) = beams_on_grid(prepared, t0, dt, relative, 0., tau, 2,
+        (beam,) = beams_on_grid(prepared, t0, dt, relative, 0., tau, nroot,
                                 "nearest", extent, root_only=True)
         response[idx] = np.sum(beam * beam, axis=1, dtype=float) * beam_step
     return response

@@ -1,6 +1,6 @@
 # Choose a rupture imaging method
 
-**[Backprojection (BP)](backprojection.md)** follows coherent teleseismic P radiation on successive source maps. Signed second-root stacking (N = 2) emphasizes arrivals shared across the array. The point-source response shows how precisely the motion can be located. Allow about 15–20 s for the cached Vanuatu example. Our Python stack follows the investigator’s Backprojection implementation and the IRIS DMC algorithm. [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [Koper et al.](https://doi.org/10.1029/2011JB008576)
+**[Backprojection (BP)](backprojection.md)** follows coherent teleseismic P radiation on successive source maps. Signed third-root stacking (N = 3) emphasizes arrivals shared across the array. The point-source response shows how precisely the motion can be located. Allow about 15–20 s for the cached Vanuatu example. Our Python stack follows the investigator’s Backprojection implementation and the IRIS DMC algorithm. [IRIS DMC software](https://doi.org/10.17611/dp/bp.code.1) · [Koper et al.](https://doi.org/10.1029/2011JB008576)
 
 **[MUSIC](music.md)** locates coherent P radiation from the phase differences across an array. A fixed reference window suppresses apparent source motion as the wave train changes. The peak measures coherence. The Vanuatu example takes about 13–17 s. The Python implementation follows Meng, Bao and Feng’s MATLAB MUSICBP. [Authors’ code](https://github.com/lsmeng/MUSICBP) · [Meng et al., reference windows](https://doi.org/10.5047/eps.2012.05.010)
 

@@ -16,8 +16,8 @@ from matplotlib.ticker import MaxNLocator
 from plot_paired_imaging import footer, save
 from scipy.signal import find_peaks
 
-LABELS = {"CS": "Compressive sensing", "second_root_BP": "Second-root BP (N = 2)", "MUSIC": "MUSIC"}
-SHORT = {"CS": "CS", "second_root_BP": "BP", "MUSIC": "MUSIC"}
+LABELS = {"CS": "Compressive sensing", "third_root_BP": "Third-root BP (N = 3)", "MUSIC": "MUSIC"}
+SHORT = {"CS": "CS", "third_root_BP": "BP", "MUSIC": "MUSIC"}
 
 
 def panel(ax, grid, ev, field, valid, az, scale=False, bounds=None):
@@ -159,7 +159,7 @@ def report(
             cb.ax.tick_params(labelsize=7)
             footer(
                 fig,
-                f"{title}. The first map shows the time-integrated second-root point-source response on the same stations and weights. Its black contour is half power. Observed snapshots show the strongest pulse and, when present, the next strongest local peak. Each snapshot uses its own maximum.",
+                f"{title}. The first map shows the time-integrated third-root point-source response on the same stations and weights. Its black contour is half power. Observed snapshots show the strongest pulse and, when present, the next strongest local peak. Each snapshot uses its own maximum.",
             )
             save(fig, out, prefix + "_" + filenames[i] + "_fig4_resolution")
     if movie:
@@ -507,8 +507,10 @@ def event_figures(out, event, arrays, methods):
     """Summarize the station aperture and rupture migration using the published tracks."""
     from matplotlib.lines import Line2D
     from review_array_tracks import event_velocity
+    from plot_integrated_comparison import event_integrals
     out=Path(out)
     name=bp_params.event_place(event["time"],event.get("place",event["id"]))
+    event_integrals(out, dict(event, place=name), arrays, methods)
     rosters=event_station_figure(out,event,arrays)
     event_velocity(out,event,arrays)
     from assess_array_quality import combination

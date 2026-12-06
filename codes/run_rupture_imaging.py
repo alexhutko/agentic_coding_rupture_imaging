@@ -101,7 +101,7 @@ def main(argv=None):
         type=str.lower,
         choices=("bp", "music", "compare", "cs", "multi-cmt", "wphase"),
         required=True,
-        help="BP (N=2), MUSIC, their comparison, CS on the six reference earthquakes, multiple long-period CMTs, or a W-phase magnitude",
+        help="BP (N=3), MUSIC, their comparison, CS on the six reference earthquakes, multiple long-period CMTs, or a W-phase magnitude",
     )
     parser.add_argument("--movie", action=argparse.BooleanOptionalAction, default=True,
                         help="write a movie for each method and array (use --no-movie for static figures)")

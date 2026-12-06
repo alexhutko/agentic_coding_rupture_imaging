@@ -105,7 +105,7 @@ class ImagingCommand(unittest.TestCase):
                 first[first.index("--trace-policy") + 1],
                 second[second.index("--trace-policy") + 1],
             )
-            self.assertEqual(tuple(METHODS), ("second_root_BP", "MUSIC"))
+            self.assertEqual(tuple(METHODS), ("third_root_BP", "MUSIC"))
 
     def test_calibration_is_for_one_event_and_array(self):
         with TemporaryDirectory() as folder:
@@ -158,11 +158,11 @@ class ImagingCommand(unittest.TestCase):
                 np.testing.assert_allclose(
                     signed["root"], both["root"], rtol=2e-6, atol=1e-7
                 )
-        power = bp_stack.second_root_footprint(
-            delays, np.zeros(3), np.ones(3, bool), weights, 0.02, 0.26, (0.25, 1.0), 1.0
+        power = bp_stack.point_source_footprint(
+            delays, np.zeros(3), np.ones(3, bool), weights, 0.02, 0.26, (0.25, 1.0), 1.0, nroot=3
         )
         self.assertEqual(int(power.argmax()), 0)
-        translated = bp_stack.second_root_footprint(
+        translated = bp_stack.point_source_footprint(
             delays + 5,
             np.zeros(3),
             np.ones(3, bool),
@@ -170,7 +170,7 @@ class ImagingCommand(unittest.TestCase):
             0.02,
             0.26,
             (0.25, 1.0),
-            1.0,
+            1.0, nroot=3,
         )
         np.testing.assert_allclose(power, translated, rtol=1e-6)
 

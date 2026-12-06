@@ -66,8 +66,9 @@ def root_experiment(
     out.mkdir(exist_ok=True, parents=True)
     glat, glon, lat, lon = geometry
     grid = dict(lat_vec=lat, lon_vec=lon)
-    arf = bp_stack.second_root_footprint(
-        delay, injection, valid, weight, dt, beam_step, band, pulse
+    # Fix the half-power footprint at N=2 throughout this controlled comparison.
+    arf = bp_stack.point_source_footprint(
+        delay, injection, valid, weight, dt, beam_step, band, pulse, nroot=2
     )
     times = np.asarray(times)
     az = float(array.rsplit("_az", 1)[1]) if "_az" in array else np.nan

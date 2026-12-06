@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare signed second-root BP (N=2) and MUSIC on one array.
+"""Compare signed third-root BP (N=3) and MUSIC on one array.
 
 Use the accepted station list and polarity corrections from a catalog BP event.
 Every estimator sees the same samples, delays, station amplitudes and weights
@@ -39,8 +39,8 @@ REFERENCES = {
         180,
     ),
 }
-METHODS = ("second_root_BP", "MUSIC")
-LABELS = ("Second-root BP (N = 2)", "MUSIC")
+METHODS = ("third_root_BP", "MUSIC")
+LABELS = ("Third-root BP (N = 3)", "MUSIC")
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -498,7 +498,7 @@ def run(args):
                 times[-1],
                 array["dt_beam"],
                 args.step,
-                2,
+                bp_params.NROOT,
                 args.window,
                 0,
                 sampling="nearest", root_only=True,
@@ -527,11 +527,11 @@ def run(args):
             floors += (0.,)
             cs_diagnostics.append((trial, " ".join(f"{f:.5f}" for f in bins), gap))
         # A noiseless MUSIC point source has a singular peak. Use a finite
-        # signed second-root point-source beam for both methods' resolution test.
+        # signed third-root point-source beam for both methods' resolution test.
         footprint_key = (keep.tobytes(), weight.tobytes(), correction)
         if footprint_key not in footprints:
-            footprints[footprint_key] = bp_stack.second_root_footprint(
-                delay, injection, valid, weight, dt, array["dt_beam"], band, par["tri_width"]
+            footprints[footprint_key] = bp_stack.point_source_footprint(
+                delay, injection, valid, weight, dt, array["dt_beam"], band, par["tri_width"], bp_params.NROOT
             )
         arf = footprints[footprint_key]
         peakrows, dots, peaks = measure(fields, geometry, times, arf, valid, floors, names)
@@ -554,11 +554,11 @@ def run(args):
                 excess = np.where(valid, np.maximum(fields[i]-floors[i],0),0)
                 treatments[method] = (excess,peaks[method],(t,x,y,h,ok),az)
             contrasts = {
-                "std_equal": [("BP_trace_policy","second_root_BP","common","BP trace policy","MUSIC trace policy"),
+                "std_equal": [("BP_trace_policy","third_root_BP","common","BP trace policy","MUSIC trace policy"),
                               ("MUSIC_trace_policy","MUSIC","common","BP trace policy","MUSIC trace policy")],
                 "std_density": [("MUSIC_station_weights","MUSIC","std_equal","Equal weights","Density weighted")],
-                "peak_equal": [("BP_station_weights","second_root_BP","common","Density weighted","Equal weights")],
-                "ordinary": [("BP_slowness","second_root_BP","common","Aftershock calibration","Ordinary P times"),
+                "peak_equal": [("BP_station_weights","third_root_BP","common","Density weighted","Equal weights")],
+                "ordinary": [("BP_slowness","third_root_BP","common","Aftershock calibration","Ordinary P times"),
                              ("MUSIC_slowness","MUSIC","common","Aftershock calibration","Ordinary P times")],
             }
             for key,method,other,first,second in contrasts.get(trial, []):
@@ -703,6 +703,7 @@ def run(args):
         [
             ("event", directory),
             ("methods", ", ".join(names)),
+            ("bp_stacking_root", bp_params.NROOT),
             ("cs_penalty_per_station", getattr(args,"cs_penalty",.6) if include_cs else "unused"),
             ("band_Hz", str(band)),
             ("fourier_bins_Hz", ",".join(f"{v:g}" for v in freq)),
@@ -714,7 +715,7 @@ def run(args):
             ("first_P_CCC_window_s", " ".join(f"{value:g}" for value in cc_window)),
             ("travel_time_model", par.get("ttmodel", "iasp91")),
             ("bounds_lon_lat", f"{lon[0]} {lon[-1]} {lat[0]} {lat[-1]}"),
-            ("point_source_response", "time-integrated signed second-root BP (N = 2), observed station weights"),
+            ("point_source_response", "time-integrated signed third-root BP (N = 3), observed station weights"),
             ("point_source_triangle_width_s", par["tri_width"]),
             ("waveform_dt_s", dt),
             ("absolute_beam_dt_s", "unused" if args.spectral_only else array["dt_beam"]),

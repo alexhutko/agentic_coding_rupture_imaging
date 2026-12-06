@@ -847,9 +847,9 @@ def fig_data(res, ev, par, phase_dist, phase_delay, out_dir, make_pdf):
     caption=(station_cc_caption(ev, omitted)
              + " "
              f"Panels b and c show the same {len(stations)} stations sampled by distance at the imaging band. "
-             f"Panels d and e show {len(overlays)} traces sampled across the accepted CCC range and the mean of all "
+             f"Panels d and e show {len(overlays)} traces sampled across the accepted CCC range and the arithmetic mean of all "
              f"{len(dist)} peak-normalized traces (black). All four panels span −5 to +{end} s."
-             +caption_tail(res,par))
+             + f" {res.get('region', array_name(res['name']))}. N stations = {len(dist)}.")
     save_figure(fig,ev,out_dir,"fig1_data_"+res["name"],caption,make_pdf)
 
 
@@ -1749,7 +1749,7 @@ def animation(res, ev, par, out_dir, fields=None):
             textwrap.fill(
                 "Movie. "
                 + ev["place"]
-                + ". The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column."
+                + ". The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column."
                 + caption_tail(res, par),
                 100,
             )

@@ -1,5 +1,9 @@
 # Working decisions
 
+## 2026-12-06 06:14 UTC
+
+Use N=3 for production BP. The first-P data figure shows individual traces and their arithmetic mean. Compare N=1, 2 and 3 on the six reference earthquakes, Haiti 2010 and both 2026 Venezuela origins. [Amplitude histories and rupture extents](validation/bp-roots/README.md)
+
 ## 2026-12-05 20:10 PST · Investigator decisions
 
 | Decision | Evidence |

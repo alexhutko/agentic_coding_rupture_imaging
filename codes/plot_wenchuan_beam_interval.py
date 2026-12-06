@@ -266,7 +266,7 @@ def main(dest):
         "European and Alaskan azimuthal windows, including stations in Greenland and Canada. "
         "Triangles show the densest selection tested in each region and circles the "
         "25-station selection. Each selection starts from all stations passing waveform quality "
-        "checks. Colors give the accepted imaging-band correlation with the stack. Dashed curves mark epicentral distance. Coastlines from Natural Earth."
+        "checks. Colors give the accepted imaging-band correlation with the stack. Coastlines from Natural Earth."
     )
     figure_files(fig, dest, "Wenchuan_beam_interval_stations", cap)
 

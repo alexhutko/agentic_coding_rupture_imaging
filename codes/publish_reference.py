@@ -101,13 +101,13 @@ def publish(src, target, archive, input_dir):
         )
         page = [
             f"# {str(ev['time'])[:10]} M{ev['mag']:.1f} {ev['place']} · {area} (N={r['n_used']})",
-            f"N stations = {r['n_used']} from {r['n_assigned']} candidates. Retained stations span {r['dist_range'][0]:.1f}°–{r['dist_range'][1]:.1f}°. The source time of the largest signed second-root beam is {power['t_max']:.0f} s after origin. {power['n_track']} one-second samples passed the peak and half-power footprint tests. The point-source response measures {majors} km. Its peak-power history spans {response['dur25']:.0f} s above 25% of maximum.",
+            f"N stations = {r['n_used']} from {r['n_assigned']} candidates. Retained stations span {r['dist_range'][0]:.1f}°–{r['dist_range'][1]:.1f}°. The source time of the largest signed beam (N={r['nroot']}) is {power['t_max']:.0f} s after origin. {power['n_track']} one-second samples passed the peak and half-power footprint tests. The point-source response measures {majors} km. Its peak-power history spans {response['dur25']:.0f} s above 25% of maximum.",
             "[All arrays for this earthquake](../README.md)",
             ARRAY_CREDITS,
         ]
         filename = peak_filename(ev, name, "root")
         shutil.copy2(src / filename, folder / filename)
-        page.extend(["## Peak power at every source time", f"[Second-root BP (N = 2)]({filename})",
+        page.extend(["## Peak power at every source time", f"[BP (N = {r['nroot']})]({filename})",
                      "Each text file has one row per second, including weak arrivals and the pre-origin noise. "
                      "`Time` is seconds from catalog origin. `Lat` and `Lon` give the strongest observed grid cell in degrees north and east. "
                      "`DataPeak` and `DataMedian` are the maximum and median observed beam power over grid cells with direct P coverage. "
@@ -123,7 +123,7 @@ def publish(src, target, archive, input_dir):
         movie = event_filename(ev, "anim_" + name)
         for ext in (".mp4", ".txt"):
             shutil.copy2(src / (movie + ext), folder / (movie + ext))
-        page.append(f"{caption(src, movie)} [Second-root BP rupture migration, {area} (N={r['n_used']})]({movie}.mp4)")
+        page.append(f"{caption(src, movie)} [BP rupture migration, {area} (N={r['n_used']})]({movie}.mp4)")
         tables = []
         for base, desc in [
             (f"stations_{name}.txt", "Station decisions and shifts"),
@@ -187,7 +187,7 @@ def publish(src, target, archive, input_dir):
                 src, dst, ev, "fig5_arrays", "Independent source images from each array"
             )
         )
-    peak_table = ["| Array | Second-root BP (N = 2) |", "|---|---|"]
+    peak_table = ["| Array | BP peak power |", "|---|---|"]
     for r in arrays:
         name = r["name"]
         peak_table.append(f"| {array_name(name)} (N={r['n_used']}) | [Peak beam power]({name}/{peak_filename(ev, name, 'root')}) |")
@@ -224,7 +224,7 @@ def publish(src, target, archive, input_dir):
     if (src / "array-results.csv").exists():
         shutil.copy2(src / "array-results.csv", dst / "array-results.csv")
         top.append(
-            "[Second-root BP measurements](array-results.csv)"
+            "[BP measurements](array-results.csv)"
         )
     notes = dst / "Interpretation.md"
     if notes.exists():

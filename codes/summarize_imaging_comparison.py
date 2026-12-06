@@ -34,9 +34,9 @@ EVENTS = {
 # Hold every factor except the named change fixed. All seven contrasts share
 # the same interior source times within each array, including the QC trial.
 CONTRASTS = {
-    "root_MUSIC": ("common", "second_root_BP", "common", "MUSIC"),
-    "root_density": ("common", "second_root_BP", "peak_equal", "second_root_BP"),
-    "root_high_CCC": ("std_equal", "second_root_BP", "high_CCC", "second_root_BP"),
+    "root_MUSIC": ("common", "third_root_BP", "common", "MUSIC"),
+    "root_density": ("common", "third_root_BP", "peak_equal", "third_root_BP"),
+    "root_high_CCC": ("std_equal", "third_root_BP", "high_CCC", "third_root_BP"),
     "MUSIC_density": ("common", "MUSIC", "peak_equal", "MUSIC"),
     "MUSIC_peak": ("common", "MUSIC", "std_density", "MUSIC"),
     "MUSIC_high_CCC": ("std_equal", "MUSIC", "high_CCC", "MUSIC"),
@@ -161,7 +161,7 @@ def run(root):
                 if r["trial"] == "common"
             )
         aa, bb = (histories[a] for a in arrays)
-        for m in ("second_root_BP", "MUSIC"):
+        for m in ("third_root_BP", "MUSIC"):
             values = []
             for k, r in aa.items():
                 if k[0] != m or k not in bb:
@@ -237,8 +237,8 @@ def run(root):
 
     yy = np.arange(len(groups))
     for k, lab, off, c, marker in [
-        ("root_density", "Second-root BP, density weighted", -0.24, "#663a78", "o"),
-        ("root_MUSIC", "Second-root BP vs MUSIC", -0.08, "#30548c", "s"),
+        ("root_density", "Third-root BP, density weighted", -0.24, "#663a78", "o"),
+        ("root_MUSIC", "Third-root BP vs MUSIC", -0.08, "#30548c", "s"),
         ("MUSIC_density", "MUSIC, density weighted", 0.08, "#9b5810", "^"),
         ("MUSIC_high_CCC", "MUSIC, stricter P selection", 0.24, "#287462", "D"),
     ]:
@@ -276,7 +276,7 @@ def run(root):
     ax.set_xticks(ticks, [str(t) for t in ticks])
     ax.set_xlabel("Median peak separation (km)")
     ax.set_title("Change in source location", fontsize=10)
-    bx.set(xlim=(-0.02, 1.03), xlabel="Median coefficient", title="Second-root BP vs MUSIC")
+    bx.set(xlim=(-0.02, 1.03), xlabel="Median coefficient", title="Third-root BP vs MUSIC")
     bx.title.set_fontsize(10)
     fig.legend(
         *ax.get_legend_handles_labels(),

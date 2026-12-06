@@ -278,7 +278,7 @@ def figures(
         im, cax=fig.add_axes([0.27, 1.15 / height, 0.49, 0.10 / height]), orientation="horizontal"
     )
     cb.set_label("Fraction of peak above the map minimum")
-    caption = f"{tname}. N stations = {len(kept)}, {band[0]:g}–{band[1]:g} Hz. Circles mark the maxima, the star the epicenter and the arrow the array. The panels use the same stations and ten-second windows measured from aligned hypocentral P. Colors span the minimum to the maximum in each map."
+    caption = f"{tname}. N stations = {len(kept)}, {band[0]:g}–{band[1]:g} Hz. Circles mark the maxima. The arrow points toward the array. The panels use the same stations and ten-second windows measured from aligned hypocentral P. Colors span the minimum to the maximum in each map."
     if archived_peak:
         caption += (
             f" The project interval starting at {archived_peak['project_start']:g} s matches the authors’ "
@@ -328,7 +328,7 @@ def figures(
     )
     trace.set_yticks([0, len(shown) - 1], [f"{min(dist):.1f}°", f"{max(dist):.1f}°"])
     trace.set_title("MCCC-shifted P seismograms", fontsize=10)
-    caption = f"{tname}. Station color gives first-P CCC for {len(kept)} accepted stations. Circles mark 30°, 60° and 90° epicentral distance. Shading marks the CCC window. MCCC-shifted traces are normalized by peak amplitude."
+    caption = f"{tname}. Station color gives first-P CCC for {len(kept)} accepted stations. Shading marks the CCC window. MCCC-shifted traces are normalized by peak amplitude."
     if len(shown) < len(kept):
         caption += f" The section displays {len(shown)} of {len(kept)} stations, sampled in order of distance."
     save(fig, out / (name + "_MUSIC_stations_and_P"), caption, 0.125)

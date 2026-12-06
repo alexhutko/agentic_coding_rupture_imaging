@@ -1,10 +1,11 @@
-"""Image a rupture with compressive sensing, second-root BP and MUSIC on common P records."""
+"""Image a rupture with compressive sensing, third-root BP and MUSIC on common P records."""
 
 import argparse
 import csv
 from pathlib import Path
 
 import bp_stack
+import bp_params
 import numpy as np
 from compare_imaging import write_table
 from cs_inversion import sparse_sources
@@ -350,6 +351,7 @@ def solve(p, out, fraction, only_centers=None):
             ("longitude", p["ev"]["lon"]),
             ("depth_km", p["ev"]["depth"]),
             ("n_stations", n),
+            ("bp_stacking_root", bp_params.NROOT),
             ("station_weights","equal" if p["weight_scheme"]=="equal" else "density weighted, 250 km"),
             ("minimum_station_spacing_km","published station list" if p["reference"] else 10),
             ("normalization_window_s",f"{p['norm_start']:g} {p['norm_end']:g}"),

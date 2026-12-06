@@ -88,7 +88,7 @@ def measure_lobes(fields, names, floors, times, geometry, event, valid, arf, tri
     resp = [(trial, *p, int(np.any(~inside[mask]))) for p in pts]
     rows, paths = [], []
     for name, field, floor in zip(names, fields, floors, strict=True):
-        if name not in ("second_root_BP", "MUSIC", "CS"):
+        if name not in ("third_root_BP", "MUSIC", "CS"):
             continue
         highest = np.max(field[:, valid.ravel()]) - floor
         for t, raw in zip(times, field, strict=True):

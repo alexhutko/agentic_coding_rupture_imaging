@@ -18,10 +18,15 @@ from rupture_velocity import draw
 from plot_paired_imaging import footer, save
 
 METHODS = (
-    ("second_root_BP", "Second-root BP"),
+    ("third_root_BP", "Third-root BP"),
     ("MUSIC", "MUSIC"),
     ("CS", "Compressive sensing"),
 )
+
+def measured_methods(codes):
+    """Name the BP root actually recorded in the peak table of this edition."""
+    orders = (("second_root_BP", "Second-root BP"), *METHODS)
+    return [(method, label) for method, label in orders if method in codes]
 
 
 def table(folder, suffix):
@@ -48,7 +53,7 @@ def load_tracks(event, arrays):
         )
         clipped = any(r["touches_boundary"] == "1" for r in arf)
         result = {}
-        for code, label in METHODS:
+        for code, label in measured_methods({r["method"] for r in peak}):
             rr = [r for r in peak if r["method"] == code]
             if not rr:
                 continue
@@ -96,7 +101,7 @@ def load_tracks(event, arrays):
 def event_velocity(out, event, arrays):
     """Plot distance from the hypocenter at each isolated maximum, grouped by array."""
     tracks = load_tracks(event, arrays)
-    names = [m for m in METHODS if any(m[0] in a["methods"] for a in tracks)]
+    names = measured_methods({code for a in tracks for code in a["methods"]})
     fig, axes = plt.subplots(
         len(tracks),
         len(names),

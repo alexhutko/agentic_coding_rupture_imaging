@@ -12,6 +12,7 @@ import hashlib
 import json
 import re
 import sys
+from functools import lru_cache
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -123,6 +124,50 @@ def station_tables(src, dst, arrays, day, registry):
     write_table(dst / "networks.tsv", DATASET_FIELDS, network_datasets(networks, day, registry))
 
 
+@lru_cache(maxsize=2)
+def wphase_catalog(stamp):
+    """Index the three W-phase deadlines by event. Refresh when the catalog changes."""
+    events = defaultdict(list)
+    with (ROOT / "guides/wphase/catalog.tsv").open() as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            events[row["event"]].append(row)
+    return events
+
+
+def wphase_section(name):
+    """Show the station counts, magnitudes and observed fits on the BP event page."""
+    base = ROOT / "guides/wphase"
+    catalog = base / "catalog.tsv"
+    folder = base / "events" / name
+    image = name + "_W_phase_station_fits.png"
+    if not catalog.is_file() or not (folder / image).is_file():
+        return ""
+    rows = wphase_catalog(catalog.stat().st_mtime_ns).get(name, [])
+    if not rows:
+        return ""
+    url = "../../../guides/wphase/events/" + name + "/"
+    lines = ["## W-phase magnitude", "",
+             "| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |",
+             "|---|---:|---:|---:|---:|"]
+    for r in sorted(rows, key=lambda row: int(row["minutes"])):
+        gap = r["azimuth_gap_deg"] + "°" if r["azimuth_gap_deg"] else "—"
+        vr = f'{100 * float(r["variance_reduction"]):.1f}%' if r["variance_reduction"] else "—"
+        solution = r["Mw"] if r["status"] == "fit" else r["status"]
+        lines.append(f'| +{r["minutes"]} min | {r["stations"]} | {gap} | {solution} | {vr} |')
+    # The station figure uses the latest deadline with an estimated tensor.
+    with (folder / "station_fits.tsv").open() as stream:
+        fitted = any(row["variance_reduction"] not in ("", "unavailable") for row in csv.DictReader(stream, delimiter="\t"))
+    description = ("Observed and calculated displacement at the poorest, median and best fitting "
+                   "accepted stations. Map colors give the station variance reduction."
+                   if fitted else "Station coverage for the W-phase estimate. No waveform fit qualified.")
+    if fitted and not any(r["status"] == "fit" for r in rows):
+        description += " The event solution failed the azimuthal coverage or overall fit test."
+    lines.extend(["", f"![W-phase stations and displacement records]({url}{image})", "",
+                  f"{description} [Station fits and full-size figure]({url}README.md) · "
+                  "[W-phase method](../../../guides/wphase.md)"])
+    return "\n".join(lines)
+
+
 def prepare(row):
     name = row["event_name"]
     info = receipt(name)
@@ -138,7 +183,7 @@ def prepare(row):
                 "[Station selection](../../../guides/station-selection.md) · [Catalog](../../README.md)\n")
         station_tables(None, dst, [], row["utc"][:10], {})
         write_table(dst / "media.tsv", ("filename", "bytes", "sha256"), [])
-        write(dst / "README.md", text, 0o644)
+        write(dst / "README.md", text + "\n" + wphase_section(name) + "\n", 0o644)
         print_docs([str((dst / "README.md").relative_to(ROOT))])
         if receipt(name) != info:
             raise RuntimeError(f"Event changed during publication: {name}")
@@ -177,6 +222,8 @@ def prepare(row):
         "![Stations retained by each array](" + preview + ")",
         caption + f" [Full-resolution station map]({station_fig})",
     ]
+    if section := wphase_section(name):
+        text.append(section)
     matched = f"catalog_comparisons/{name[:4]}/{name}/full/README.md"
     if (ROOT / matched).is_file():
         text.append(f"[BP, MUSIC and CS on the same stations](../../../{matched})")
@@ -272,9 +319,13 @@ def input_stamp(row, info):
     src = RESULTS / row["event_name"]
     # A completed catalog result is installed by renaming the whole event
     # directory. Include file stamps to notice a subsequent figure-only redraw.
-    digest = hashlib.sha256(info.get("utc", "").encode())
+    digest = hashlib.sha256(repr(sorted(info.items())).encode())
+    for p in (ROOT / "guides/wphase/catalog.tsv",
+              ROOT / "guides/wphase/events" / row["event_name"] / "station_fits.tsv"):
+        if p.is_file():
+            digest.update(str(p.stat().st_mtime_ns).encode())
     if info["state"] != "imaged":
-        return hashlib.sha256(str(sorted(info.items())).encode()).hexdigest()
+        return digest.hexdigest()
     for p in sorted(src.iterdir()):
         if p.suffix in {".txt", ".pdf", ".mp4", ".png", ".json"} and p.is_file():
             st = p.stat()

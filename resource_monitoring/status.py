@@ -438,7 +438,9 @@ def refresh():
             with outcome.open() as stream:
                 record = dict((row["quantity"], row["value"]) for row in csv.DictReader(stream, delimiter="\t"))
             count += record.get("edition") == edition
-        published_file = current_release.with_name("published.json")
+        published_file = current_release.with_name(edition+"-published.json")
+        if not published_file.exists() and edition == info.get("released_full_edition"):
+            published_file = current_release.with_name("published.json")
         if published_file.exists():
             published_full = len(json.loads(published_file.read_text()))
         confirmed_edition = info.get("released_full_edition") == edition

@@ -1,6 +1,6 @@
 # 2011 · Effect of the BP stacking root
 
-Each row compares N=1, 2 and 3 on identical aligned seismograms. The catalog uses N=2. [Method and examples](../../README.md) · [All years](../README.md)
+Each row compares N=1, 2 and 3 on identical aligned seismograms. The catalog uses N=3. [Method and examples](../../README.md) · [All years](../README.md)
 
 | Earthquake | Array | N | Maps and radial migration | Measurements |
 |---|---|---:|---|---|

@@ -25,8 +25,8 @@ EVENTS = {
     "Illapel": (320.0, "N40°W", True),
     "Maule": (20.0, "N20°E", False),
 }
-METHODS = ("second_root_BP", "MUSIC")
-COLOR = {"second_root_BP": "#a43d21", "MUSIC": "#14578a"}
+METHODS = ("third_root_BP", "MUSIC")
+COLOR = {"third_root_BP": "#a43d21", "MUSIC": "#14578a"}
 
 
 def read(folder, suffix):
@@ -294,7 +294,7 @@ def draw(root, plots):
             marker="o",
             ms=4,
             markerfacecolor=COLOR[m] if k == 0 else "white",
-            label=("Second-root BP", "MUSIC")[k],
+            label=("Third-root BP", "MUSIC")[k],
         )
         for k, m in enumerate(METHODS)
     ]

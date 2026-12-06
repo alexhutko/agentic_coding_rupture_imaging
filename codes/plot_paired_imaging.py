@@ -103,12 +103,12 @@ def products(
     height = [np.where(valid, np.maximum(v - floor, 0), 0) for v, floor in zip(fields, [nfreq if name == "MUSIC" else 0 for name in names], strict=True)]
     if correction:
         title += "  ·  aftershock calibration"
-    preferred = names.index("second_root_BP") if "second_root_BP" in names else names.index("MUSIC")
+    preferred = names.index("third_root_BP") if "third_root_BP" in names else names.index("MUSIC")
     j = int(np.argmax(height[preferred][:, valid].max(axis=1)))
     caption = (
         f"{event}, {times[j]:g} s after origin. The upper row scales each map from zero to its own peak. "
         "The lower row shows the percentile of each grid point in the same map. Circles mark the same maxima in both rows. "
-        "Stars mark the epicenter and arrows point toward the array. MUSIC is plotted above its theoretical background."
+        "Arrows point toward the array. MUSIC is plotted above its theoretical background."
     )
 
     def draw(ax, values, col, scale):
