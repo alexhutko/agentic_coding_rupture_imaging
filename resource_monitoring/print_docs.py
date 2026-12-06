@@ -51,7 +51,7 @@ def wrapped_markdown(source):
         pdf = os.path.relpath(REPO / "pdfs" / source.relative_to(REPO).with_suffix(".pdf"), source.parent)
     header = f"# {title}\n\n[Plain text]({source.name}) · [PDF]({pdf})\n\n"
     if source.name == "README_prompt":
-        header += ("[Catalog figures and movies](catalog_results/README.md) · "
+        header += ("[Working decisions](Working_Decisions.md) · [Catalog figures and movies](catalog_results/README.md) · "
                    "[Open questions](Current_sticking_points.md) · [Detailed status](STATUS_detailed.md) · "
                    "[Palu MUSIC review](validation/music-reference/README.md)\n\n")
     if source.stem.startswith("stations_"):
