@@ -1,5 +1,10 @@
 # Working decisions
 
+## 2026-12-06 23:09 UTC · Tohoku calibration earthquake spacing
+
+<!-- Tohoku density and withheld locations -->
+Checking 18 additional archived earthquakes gave 13 usable locations in Europe (N=618 stations) and 11 in North America (N=394). When each earthquake was withheld, none had three others within 100 km. A second search samples three areas along the rupture to test a local correction. [Calibration earthquake spacing](validation/location-corrections/Tohoku/additional_recordings/earthquake_spacing.png)
+
 <!-- current matched waveform test -->
 **Download test in progress.** All three limits have been checked for 2 of the six minutes. For 2026-11-27 12:00 UTC, 4,956, 5,305 and 5,328 stations returned waveforms with 280, 560 and 840 seconds for the search. Each count is for that minute alone. [Control station list](validation/download-timeouts/expected_stations.tsv)
 <!-- end current matched waveform test -->
