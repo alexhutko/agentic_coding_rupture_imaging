@@ -7,23 +7,23 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 03:10:00 UTC
-AI dollars, estimated  $719.12 cumulative | cap $1000
-AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:20:00 UTC
+AI dollars, estimated  $721.20 cumulative | cap $1000
+AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-Phase                  All 1,838 stacking-root figures and movies and the complete W-phase
-                       study are on GitHub. The independent check is reading each movie and
-                       comparing its N=2 source times with the full catalog.
+Phase                  Catalog validation complete. All 395 imaged events have station maps
+                       and radial migration. W-phase deadlines and all 1,838 BP
+                       stacking-root comparisons are published.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies | rebuilt
                        edition
-Current constraint     The catalog remains available. The investigator will select
-                       scientific changes from the dated Working Decisions page.
+Current constraint     The measurements are complete. The proposed color scale, movie
+                       layouts and weak-array treatment are ready for investigator review.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)

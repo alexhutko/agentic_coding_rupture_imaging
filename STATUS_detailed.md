@@ -5,23 +5,22 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 03:10:00 UTC
-AI dollars, estimated  $719.12 cumulative | cap $1000
-AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:20:00 UTC
+AI dollars, estimated  $721.20 cumulative | cap $1000
+AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-AI estimate through    2026-12-06 03:09:53 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+AI estimate through    2026-12-06 03:19:39 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  All 1,838 stacking-root figures and movies and the complete
-    W-phase
-                       study are on GitHub. The independent check is reading each movie
-    and
-                       comparing its N=2 source times with the full catalog.
+Phase                  Catalog validation complete. All 395 imaged events have station
+    maps
+                       and radial migration. W-phase deadlines and all 1,838 BP
+                       stacking-root comparisons are published.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -40,19 +39,24 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog remains available. The investigator will select
-                       scientific changes from the dated Working Decisions page.
-Questions for operator  The late time color and the weak-array flag await investigator
-                       review on Working_Decisions.md. | Current_sticking_points.md
-The results are published. Checking each published BP root movie and signed second-root
-    peak
-                       track.
-395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
-                       outcome pages. Catalog figures, movies and print copies match the
-                       verified local results.
-Next milestone         Verify every BP stacking-root movie, station set, and second-root
-                       time slice. The investigator can review the figures on
-                       Working_Decisions.md.
+Current constraint     The measurements are complete. The proposed color scale, movie
+                       layouts and weak-array treatment are ready for investigator
+    review.
+Questions for operator  Choose the late-time color and movie layouts, and whether to
+    flag
+                       weak arrays or adopt the tested cross-array weights.
+                       Working_Decisions.md links the alternatives. |
+                       Current_sticking_points.md
+Catalog measurements, figures, movies and quality checks published. Scientific choices
+    are
+                       open for investigator review.
+401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
+    source
+                       times, the independent N=2 control reproduced the catalog peak
+                       location.
+Next milestone         Review the late-time color, movie layout, split-array quality
+    flag
+                       and Denali weighting on Working_Decisions.md.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -63,29 +67,28 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.07              604.90                 5,587
+max/standard                    22.12              606.98                 5,610
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 03:10:00 UTC
-AI dollars, estimated  $719.12 cumulative | cap $1000
-AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:20:00 UTC
+AI dollars, estimated  $721.20 cumulative | cap $1000
+AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-AI estimate through    2026-12-06 03:09:53 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+AI estimate through    2026-12-06 03:19:39 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  All 1,838 stacking-root figures and movies and the complete
-    W-phase
-                       study are on GitHub. The independent check is reading each movie
-    and
-                       comparing its N=2 source times with the full catalog.
+Phase                  Catalog validation complete. All 395 imaged events have station
+    maps
+                       and radial migration. W-phase deadlines and all 1,838 BP
+                       stacking-root comparisons are published.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -104,19 +107,24 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog remains available. The investigator will select
-                       scientific changes from the dated Working Decisions page.
-Questions for operator  The late time color and the weak-array flag await investigator
-                       review on Working_Decisions.md. | Current_sticking_points.md
-The results are published. Checking each published BP root movie and signed second-root
-    peak
-                       track.
-395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
-                       outcome pages. Catalog figures, movies and print copies match the
-                       verified local results.
-Next milestone         Verify every BP stacking-root movie, station set, and second-root
-                       time slice. The investigator can review the figures on
-                       Working_Decisions.md.
+Current constraint     The measurements are complete. The proposed color scale, movie
+                       layouts and weak-array treatment are ready for investigator
+    review.
+Questions for operator  Choose the late-time color and movie layouts, and whether to
+    flag
+                       weak arrays or adopt the tested cross-array weights.
+                       Working_Decisions.md links the alternatives. |
+                       Current_sticking_points.md
+Catalog measurements, figures, movies and quality checks published. Scientific choices
+    are
+                       open for investigator review.
+401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
+    source
+                       times, the independent N=2 control reproduced the catalog peak
+                       location.
+Next milestone         Review the late-time color, movie layout, split-array quality
+    flag
+                       and Denali weighting on Working_Decisions.md.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -127,43 +135,41 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.07              604.90                 5,587
+max/standard                    22.12              606.98                 5,610
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-The results are published. Checking each published BP root movie and signed second-
-root peak track.
+Catalog measurements, figures, movies and quality checks published. Scientific choices
+are open for investigator review.
 
-Verify every BP stacking-root movie, station set, and second-root time slice. The
-investigator can review the figures on Working_Decisions.md.
+Review the late-time color, movie layout, split-array quality flag and Denali
+weighting on Working_Decisions.md.
 
-The full waveform catalog is published. The 395 imaged event pages now show station
-geometry and radial migration. The recovered Australian Gorkha array is a separate
-13-station test.
+401 full-preset earthquakes have outcomes. Each of the 395 imaged full event pages
+shows the station arrays and their radial migration. All 1,838 arrays have a separate
+signed N=1, 2 and 3 BP comparison.
 
-The W-phase estimates qualified for 176, 350 and 370 of 401 earthquakes at +20, +30
-and +45 minutes. Processing time was typically about four seconds with data and Green
-functions on disk.
+At +20, +30 and +45 minutes, W-phase qualified for 176, 350 and 370 earthquakes. The
+median absolute change from +30 to +45 minutes was 0.01 Mw.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 03:10:00 UTC
-AI dollars, estimated  $719.12 cumulative | cap $1000
-AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:20:00 UTC
+AI dollars, estimated  $721.20 cumulative | cap $1000
+AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-AI estimate through    2026-12-06 03:09:53 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+AI estimate through    2026-12-06 03:19:39 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  All 1,838 stacking-root figures and movies and the complete
-    W-phase
-                       study are on GitHub. The independent check is reading each movie
-    and
-                       comparing its N=2 source times with the full catalog.
+Phase                  Catalog validation complete. All 395 imaged events have station
+    maps
+                       and radial migration. W-phase deadlines and all 1,838 BP
+                       stacking-root comparisons are published.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -182,19 +188,24 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog remains available. The investigator will select
-                       scientific changes from the dated Working Decisions page.
-Questions for operator  The late time color and the weak-array flag await investigator
-                       review on Working_Decisions.md. | Current_sticking_points.md
-The results are published. Checking each published BP root movie and signed second-root
-    peak
-                       track.
-395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
-                       outcome pages. Catalog figures, movies and print copies match the
-                       verified local results.
-Next milestone         Verify every BP stacking-root movie, station set, and second-root
-                       time slice. The investigator can review the figures on
-                       Working_Decisions.md.
+Current constraint     The measurements are complete. The proposed color scale, movie
+                       layouts and weak-array treatment are ready for investigator
+    review.
+Questions for operator  Choose the late-time color and movie layouts, and whether to
+    flag
+                       weak arrays or adopt the tested cross-array weights.
+                       Working_Decisions.md links the alternatives. |
+                       Current_sticking_points.md
+Catalog measurements, figures, movies and quality checks published. Scientific choices
+    are
+                       open for investigator review.
+401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
+    source
+                       times, the independent N=2 control reproduced the catalog peak
+                       location.
+Next milestone         Review the late-time color, movie layout, split-array quality
+    flag
+                       and Denali weighting on Working_Decisions.md.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -205,49 +216,52 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.07              604.90                 5,587
+max/standard                    22.12              606.98                 5,610
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-The results are published. Checking each published BP root movie and signed second-
-root peak track.
+Catalog measurements, figures, movies and quality checks published. Scientific choices
+are open for investigator review.
 
-Verify every BP stacking-root movie, station set, and second-root time slice. The
-investigator can review the figures on Working_Decisions.md.
+Review the late-time color, movie layout, split-array quality flag and Denali
+weighting on Working_Decisions.md.
 
-The full waveform catalog is published. The 395 imaged event pages now show station
-geometry and radial migration. The recovered Australian Gorkha array is a separate
-13-station test.
+401 full-preset earthquakes have outcomes. Each of the 395 imaged full event pages
+shows the station arrays and their radial migration. All 1,838 arrays have a separate
+signed N=1, 2 and 3 BP comparison.
 
-The W-phase estimates qualified for 176, 350 and 370 of 401 earthquakes at +20, +30
-and +45 minutes. Processing time was typically about four seconds with data and Green
-functions on disk.
+At +20, +30 and +45 minutes, W-phase qualified for 176, 350 and 370 earthquakes. The
+median absolute change from +30 to +45 minutes was 0.01 Mw.
 
-The Denali and Kablalan station halves retain the production P shifts from the full
-comparison alignment. The Denali Pacific array stays visible during review.
+At all 247,121 time slices on 1,838 arrays, N=2 located the peak on the same grid
+point as the published full BP catalog. All three runs used the archived stations, P
+shifts and station weights.
 
-Read the date-stamped Working Decisions page for examples. The station and P-wave
-panels show CCC, distance and the stack of all accepted traces.
+The four comparison movie layouts were decoded on six arrays. Two-way station splits
+flag Denali Pacific. The map of 5 December verified 4,578 waveform stations after a
+second pass. The user guide and Working Decisions record the limits.
+
+Hubbard retained 64 stations with each correlation-window start. A targeted request
+added one central U.S. station. Thirteen Australian P records passed for Gorkha.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 03:10:00 UTC
-AI dollars, estimated  $719.12 cumulative | cap $1000
-AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:20:00 UTC
+AI dollars, estimated  $721.20 cumulative | cap $1000
+AI time, estimated     max/standard 22.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           357.56 GB | cap 500 GB
-AI estimate through    2026-12-06 03:09:53 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+AI estimate through    2026-12-06 03:19:39 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  All 1,838 stacking-root figures and movies and the complete
-    W-phase
-                       study are on GitHub. The independent check is reading each movie
-    and
-                       comparing its N=2 source times with the full catalog.
+Phase                  Catalog validation complete. All 395 imaged events have station
+    maps
+                       and radial migration. W-phase deadlines and all 1,838 BP
+                       stacking-root comparisons are published.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -266,19 +280,24 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The catalog remains available. The investigator will select
-                       scientific changes from the dated Working Decisions page.
-Questions for operator  The late time color and the weak-array flag await investigator
-                       review on Working_Decisions.md. | Current_sticking_points.md
-The results are published. Checking each published BP root movie and signed second-root
-    peak
-                       track.
-395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
-                       outcome pages. Catalog figures, movies and print copies match the
-                       verified local results.
-Next milestone         Verify every BP stacking-root movie, station set, and second-root
-                       time slice. The investigator can review the figures on
-                       Working_Decisions.md.
+Current constraint     The measurements are complete. The proposed color scale, movie
+                       layouts and weak-array treatment are ready for investigator
+    review.
+Questions for operator  Choose the late-time color and movie layouts, and whether to
+    flag
+                       weak arrays or adopt the tested cross-array weights.
+                       Working_Decisions.md links the alternatives. |
+                       Current_sticking_points.md
+Catalog measurements, figures, movies and quality checks published. Scientific choices
+    are
+                       open for investigator review.
+401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
+    source
+                       times, the independent N=2 control reproduced the catalog peak
+                       location.
+Next milestone         Review the late-time color, movie layout, split-array quality
+    flag
+                       and Denali weighting on Working_Decisions.md.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -289,53 +308,51 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.07              604.90                 5,587
+max/standard                    22.12              606.98                 5,610
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-The results are published. Checking each published BP root movie and signed second-
-root peak track.
+Catalog measurements, figures, movies and quality checks published. Scientific choices
+are open for investigator review.
 
-Verify every BP stacking-root movie, station set, and second-root time slice. The
-investigator can review the figures on Working_Decisions.md.
+Review the late-time color, movie layout, split-array quality flag and Denali
+weighting on Working_Decisions.md.
 
-The full waveform catalog is published. The 395 imaged event pages now show station
-geometry and radial migration. The recovered Australian Gorkha array is a separate
-13-station test.
+401 full-preset earthquakes have outcomes. Each of the 395 imaged full event pages
+shows the station arrays and their radial migration. All 1,838 arrays have a separate
+signed N=1, 2 and 3 BP comparison.
 
-The W-phase estimates qualified for 176, 350 and 370 of 401 earthquakes at +20, +30
-and +45 minutes. Processing time was typically about four seconds with data and Green
-functions on disk.
+At +20, +30 and +45 minutes, W-phase qualified for 176, 350 and 370 earthquakes. The
+median absolute change from +30 to +45 minutes was 0.01 Mw.
 
-The Denali and Kablalan station halves retain the production P shifts from the full
-comparison alignment. The Denali Pacific array stays visible during review.
+At all 247,121 time slices on 1,838 arrays, N=2 located the peak on the same grid
+point as the published full BP catalog. All three runs used the archived stations, P
+shifts and station weights.
 
-Read the date-stamped Working Decisions page for examples. The station and P-wave
-panels show CCC, distance and the stack of all accepted traces.
+The four comparison movie layouts were decoded on six arrays. Two-way station splits
+flag Denali Pacific. The map of 5 December verified 4,578 waveform stations after a
+second pass. The user guide and Working Decisions record the limits.
 
-The Wharton marks at the lower distance limit represented times accepted by all three
-methods. The CS coordinates in the original figure span −59 to +88 km along 315°. The
-timing strip is now above the plot, with its own label. The colorbars belong to the
-upper maps.
+Hubbard retained 64 stations with each correlation-window start. A targeted request
+added one central U.S. station. Thirteen Australian P records passed for Gorkha.
 
-The previous-day waveform map uses both federators, the global queue and a known
-EarthScope minute. The 2026-12-03 probe confirmed 4,724 distinct network/station pairs
-from 8,793 offered. The map draws 2,000 stations with 50 km display spacing. Only the
-plotting roster is thinned at 50 km.
+All 1,203 W-phase outcomes list stations, data windows, fit measures and USGS Mw. Low-
+variance Lebu and Lata estimates are labeled on the residual plot.
 
-The public cost estimate is reconstructed from recorded response tokens, cache usage,
-model and service tier. The active AI hours exclude tool waits. Each reporting tick
-shows dollars and hours by reasoning level and speed.
+At all 247,121 time slices on 1,838 arrays, N=2 located the peak on the same grid
+point as the published full BP catalog. All three runs used the archived stations, P
+shifts and station weights.
 
-The movie review found two superseded reduced-damping files for Wenchuan and Illapel.
-The option pages now point to the full station sets and give the measured effect of
-damping. All catalog comparison movies are also checked for the printed BP, MUSIC and
-CS headings in the requested order.
+The maps use Equal Earth or azimuthal equidistant projections. Dated station counts,
+trace–stack correlations and distances are shown with the data.
 
-The Gorkha ordinary-time and corrected MUSIC panels use 361 identical European
-stations. Validation uses four published BP locations on 362 European stations. The
-held-out median distances are 21.7478 and 11.7759 km. The correction leaves the
-mainshock onset unconstrained.
+Two halves of the Denali Pacific array failed to reproduce its CS peak inside one
+point-source radius in all 17 jointly isolated slices. For Kablalan West Asia, eight
+of 22 agreed within 49 km. Weighting reduced extreme offsets for Denali BP and CS,
+while MUSIC offsets grew.
+
+Details of the Hubbard Glacier, Gorkha and low-frequency global station searches, and
+original versus revised figures, are in the dated Working Decisions page.
 
 Time is estimated from response timestamps, excluding tool waits. Dollar estimates use
 recorded tokens, cached inputs, model and service tier. Unpriced records are omitted
