@@ -9,26 +9,26 @@ Sorted by date (utc), descending.
 | 2026-11-30 | [Attu Station Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) | 7.4 | 38 | 9 |
 | 2026-10-22 | [Nagqu China](../2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/README.md) | 7.0 | 34 | 8 |
 | 2026-10-09 | [Pitaloza Arriba Panama](../2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) | 7.7 | 14 | 3 |
-| 2026-08-14 | [Ende Indonesia](../2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) | 7.8 | 34 | 8 |
-| 2026-08-10 | [San Jose del Palmar Colombia](../2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/README.md) | 7.4 | 14 | 3 |
-| 2026-07-17 | [Puerto Madero Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) | 7.3 | 14 | 3 |
+| 2026-08-14 | [Ende Indonesia](../2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) | 7.8 | 38 | 9 |
+| 2026-08-10 | [San Jose del Palmar Colombia](../2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/README.md) | 7.4 | 18 | 4 |
+| 2026-07-17 | [Puerto Madero Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) | 7.3 | 18 | 4 |
 | 2026-06-24 | [San Felipe Venezuela](../2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) | 7.2 | 14 | 3 |
 | 2026-06-24 | [Catia La Mar Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/README.md) | 7.5 | 5 | 1 |
 | 2026-06-07 | [Kablalan Philippines](../2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/README.md) | 7.8 | 22 | 5 |
 | 2026-04-20 | [Miyako Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/README.md) | 7.4 | 18 | 4 |
 | 2026-04-01 | [Bitung Indonesia](../2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/README.md) | 7.4 | 26 | 6 |
-| 2026-03-30 | [Luganville Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/README.md) | 7.3 | 10 | 2 |
+| 2026-03-30 | [Luganville Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/README.md) | 7.3 | 14 | 3 |
 | 2026-03-24 | [Neiafu Tonga](../2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/README.md) | 7.5 | 14 | 3 |
 | 2026-02-22 | [Kota Belud Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/README.md) | 7.1 | 22 | 5 |
 | 2025-12-08 | [Aomori Prefecture, Japan](../2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md) | 7.6 | 18 | 4 |
-| 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.md) | 7.0 | 26 | 6 |
+| 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.md) | 7.0 | 30 | 7 |
 | 2025-10-10 | [Santiago Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/README.md) | 7.4 | 18 | 4 |
 | 2025-10-10 | [Drake Passage](../2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/README.md) | 7.6 | 22 | 5 |
 | 2025-09-18 | [Petropavlovsk Kamchatsky Russia](../2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/README.md) | 7.8 | 18 | 4 |
 | 2025-09-13 | [Petropavlovsk Kamchatsky Russia](../2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/README.md) | 7.4 | 18 | 4 |
-| 2025-08-22 | [Southern Drake Passage](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.md) | 7.5 | 26 | 6 |
+| 2025-08-22 | [Southern Drake Passage](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.md) | 7.5 | 34 | 8 |
 | 2025-07-29 | [Kamchatka Peninsula, Russia](../2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md) | 8.8 | 18 | 4 |
-| 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/README.md) | 7.0 | 18 | 4 |
+| 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/README.md) | 7.0 | 26 | 6 |
 | 2025-07-20 | [Eastern Kamchatka, Russia](../2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/README.md) | 7.4 | 14 | 3 |
 | 2025-07-16 | [Sand Point, Alaska](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/README.md) | 7.3 | 18 | 4 |
 | 2025-05-02 | [Drake Passage](../2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) | 7.4 | 26 | 6 |
@@ -37,13 +37,13 @@ Sorted by date (utc), descending.
 | 2025-02-08 | [George Town Cayman Islands](../2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/README.md) | 7.6 | 14 | 3 |
 | 2025-01-07 | [Southern Tibetan Plateau](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) | 7.1 | 18 | 4 |
 | 2024-12-17 | [Port Vila Vanuatu](../2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/README.md) | 7.3 | 10 | 2 |
-| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) | 7.0 | 26 | 6 |
+| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) | 7.0 | 30 | 7 |
 | 2024-08-17 | [Petropavlovsk Kamchatsky Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/README.md) | 7.0 | 18 | 4 |
 | 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 18 | 4 |
 | 2024-07-19 | [San Pedro de Atacama Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/README.md) | 7.4 | 18 | 4 |
 | 2024-07-11 | [Sangay Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/README.md) | 7.1 | 26 | 6 |
 | 2024-06-28 | [Atiquipa Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/README.md) | 7.2 | 18 | 4 |
-| 2024-04-02 | [Hualien City Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 18 | 4 |
+| 2024-04-02 | [Hualien City Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 22 | 5 |
 | 2024-01-22 | [Aykol China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/README.md) | 7.0 | 22 | 5 |
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) | 7.5 | 14 | 3 |
 | 2023-12-07 | [Isangel Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) | 7.1 | 22 | 5 |
@@ -61,7 +61,7 @@ Sorted by date (utc), descending.
 | 2023-04-02 | [Ambunti Papua New Guinea](../2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/README.md) | 7.0 | 5 | 1 |
 | 2023-03-16 | [Kermadec Islands region](../2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/README.md) | 7.0 | 14 | 3 |
 | 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md) | 7.8 | 14 | 3 |
-| 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | 42 | 10 |
+| 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | 46 | 11 |
 | 2023-01-18 | [Tobelo Indonesia](../2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) | 7.0 | 5 | 1 |
 | 2023-01-09 | [Pulau Pulau Tanimbar Indonesia](../2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) | 7.6 | 5 | 1 |
 | 2023-01-08 | [Port Olry Vanuatu](../2023/2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw/README.md) | 7.0 | 10 | 2 |
@@ -366,9 +366,9 @@ Sorted by date (utc), descending.
 | 2003-01-20 | [Kirakira Solomon Islands](../2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/README.md) | 7.3 | 22 | 5 |
 | 2002-11-17 | [Dolinsk Russia](../2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md) | 7.3 | 26 | 6 |
 | 2002-11-03 | [Denali Fault, Alaska](../2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | 7.9 | 30 | 7 |
-| 2002-11-02 | [Sinabang Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 7.4 | 18 | 4 |
+| 2002-11-02 | [Sinabang Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 7.4 | 22 | 5 |
 | 2002-10-10 | [Manokwari Indonesia](../2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) | 7.6 | 22 | 5 |
-| 2002-09-08 | [Aitape Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | 18 | 4 |
+| 2002-09-08 | [Aitape Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | 22 | 5 |
 | 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 18 | 4 |
 | 2002-08-19 | [South of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) | 7.7 | 14 | 3 |
 | 2002-06-28 | [Dongning China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/README.md) | 7.3 | 22 | 5 |

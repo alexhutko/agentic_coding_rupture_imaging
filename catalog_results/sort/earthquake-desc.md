@@ -52,7 +52,7 @@ Sorted by earthquake, descending.
 | 2001-11-14 | [Southern Qinghai China](../2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md) | 7.8 | 14 | 3 |
 | 2015-06-17 | [Southern Mid Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | 7.0 | 10 | 2 |
 | 2014-10-09 | [Southern East Pacific Rise](../2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | 7.0 | 22 | 5 |
-| 2025-08-22 | [Southern Drake Passage](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.md) | 7.5 | 26 | 6 |
+| 2025-08-22 | [Southern Drake Passage](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.md) | 7.5 | 34 | 8 |
 | 2023-05-20 | [Southeast of the Loyalty Islands](../2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) | 7.1 | 18 | 4 |
 | 2023-05-19 | [Southeast of the Loyalty Islands](../2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | 7.7 | 30 | 7 |
 | 2022-03-31 | [Southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 18 | 4 |
@@ -82,7 +82,7 @@ Sorted by earthquake, descending.
 | 2006-07-17 | [Singaparna Indonesia](../2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md) | 7.7 | 30 | 7 |
 | 2010-04-06 | [Sinabang Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 7.8 | 38 | 9 |
 | 2008-02-20 | [Sinabang Indonesia](../2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | 7.4 | 50 | 12 |
-| 2002-11-02 | [Sinabang Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 7.4 | 18 | 4 |
+| 2002-11-02 | [Sinabang Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 7.4 | 22 | 5 |
 | 2010-04-04 | [Sierra El Mayor, B.C., Mexico](../2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) | 7.2 | 30 | 7 |
 | 2003-09-25 | [Shizunai furukawach Japan](../2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/README.md) | 7.4 | 18 | 4 |
 | 2004-09-05 | [Shing Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) | 7.2 | 42 | 10 |
@@ -105,7 +105,7 @@ Sorted by earthquake, descending.
 | 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md) | 7.6 | 22 | 5 |
 | 2024-07-19 | [San Pedro de Atacama Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/README.md) | 7.4 | 18 | 4 |
 | 2012-04-12 | [San Luis Mexico](../2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/README.md) | 7.0 | 14 | 3 |
-| 2026-08-10 | [San Jose del Palmar Colombia](../2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/README.md) | 7.4 | 14 | 3 |
+| 2026-08-10 | [San Jose del Palmar Colombia](../2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/README.md) | 7.4 | 18 | 4 |
 | 2026-06-24 | [San Felipe Venezuela](../2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) | 7.2 | 14 | 3 |
 | 2000-05-12 | [San Antonio de los Cobres Argentina](../2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/README.md) | 7.2 | 5 | 1 |
 | 2012-09-30 | [San Agustin Colombia](../2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/README.md) | 7.3 | 22 | 5 |
@@ -121,7 +121,7 @@ Sorted by earthquake, descending.
 | 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 18 | 4 |
 | 2001-07-07 | [Punta de Bombon Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/README.md) | 7.6 | 14 | 3 |
 | 2023-01-09 | [Pulau Pulau Tanimbar Indonesia](../2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) | 7.6 | 5 | 1 |
-| 2026-07-17 | [Puerto Madero Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) | 7.3 | 14 | 3 |
+| 2026-07-17 | [Puerto Madero Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) | 7.3 | 18 | 4 |
 | 2012-08-27 | [Puerto El Triunfo El Salvador](../2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/README.md) | 7.3 | 5 | 1 |
 | 2001-01-13 | [Puerto El Triunfo El Salvador](../2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/README.md) | 7.7 | 18 | 4 |
 | 2012-10-28 | [Prince Rupert Canada](../2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md) | 7.8 | 30 | 7 |
@@ -164,7 +164,7 @@ Sorted by earthquake, descending.
 | 2007-10-31 | [Pagan region Northern Mariana Islands](../2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 22 | 5 |
 | 2007-09-13 | [Padang Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/README.md) | 7.0 | 42 | 10 |
 | 2009-03-19 | [Ohonua Tonga](../2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 22 | 5 |
-| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) | 7.0 | 26 | 6 |
+| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) | 7.0 | 30 | 7 |
 | 2012-01-10 | [Off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | 7.2 | 34 | 8 |
 | 2013-10-25 | [Off the east coast of Honshu Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | 30 | 7 |
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) | 7.5 | 14 | 3 |
@@ -211,11 +211,11 @@ Sorted by earthquake, descending.
 | 2002-10-10 | [Manokwari Indonesia](../2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) | 7.6 | 22 | 5 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | 34 | 8 |
 | 2022-11-22 | [Malango Solomon Islands](../2022/2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb/README.md) | 7.0 | 10 | 2 |
-| 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/README.md) | 7.0 | 18 | 4 |
+| 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/README.md) | 7.0 | 26 | 6 |
 | 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) | 7.1 | 42 | 10 |
 | 2000-05-04 | [Luwuk Indonesia](../2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/README.md) | 7.6 | 26 | 6 |
 | 2001-01-01 | [Lukatan Philippines](../2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/README.md) | 7.5 | 26 | 6 |
-| 2026-03-30 | [Luganville Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/README.md) | 7.3 | 10 | 2 |
+| 2026-03-30 | [Luganville Vanuatu](../2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/README.md) | 7.3 | 14 | 3 |
 | 2007-08-01 | [Luganville Vanuatu](../2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/README.md) | 7.2 | 26 | 6 |
 | 2000-10-04 | [Luganville Vanuatu](../2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/README.md) | 7.0 | 18 | 4 |
 | 2020-01-28 | [Lucea Jamaica](../2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) | 7.7 | 14 | 3 |
@@ -297,8 +297,8 @@ Sorted by earthquake, descending.
 | 2015-09-16 | [Illapel, Chile](../2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md) | 8.3 | 26 | 6 |
 | 2015-09-16 | [Illapel Chile](../2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/README.md) | 7.0 | 5 | 1 |
 | 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 18 | 4 |
-| 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.md) | 7.0 | 26 | 6 |
-| 2024-04-02 | [Hualien City Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 18 | 4 |
+| 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.md) | 7.0 | 30 | 7 |
+| 2024-04-02 | [Hualien City Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 22 | 5 |
 | 2002-03-31 | [Hualien City Taiwan](../2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/README.md) | 7.1 | 22 | 5 |
 | 2023-06-15 | [Houma Tonga](../2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/README.md) | 7.2 | 30 | 7 |
 | 2008-03-20 | [Hotan China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) | 7.2 | 54 | 13 |
@@ -332,8 +332,8 @@ Sorted by earthquake, descending.
 | 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 18 | 4 |
 | 2018-08-19 | [Fiji](../2018/2018_08_19_M8.2_Fiji_us1000gcii/README.md) | 8.2 | 34 | 8 |
 | 2013-11-25 | [Falkland Islands region](../2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) | 7.0 | 10 | 2 |
-| 2026-08-14 | [Ende Indonesia](../2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) | 7.8 | 34 | 8 |
-| 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | 42 | 10 |
+| 2026-08-14 | [Ende Indonesia](../2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) | 7.8 | 38 | 9 |
+| 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | 46 | 11 |
 | 2011-01-01 | [El Hoyo Argentina](../2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/README.md) | 7.0 | 10 | 2 |
 | 2013-01-05 | [Edna Bay Alaska](../2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) | 7.5 | 26 | 6 |
 | 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/README.md) | 7.1 | 18 | 4 |
@@ -401,7 +401,7 @@ Sorted by earthquake, descending.
 | 2006-01-27 | [Ambon Indonesia](../2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) | 7.6 | 30 | 7 |
 | 2017-11-12 | [Alabja Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 26 | 6 |
 | 2003-09-27 | [Aktash Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/README.md) | 7.3 | 30 | 7 |
-| 2002-09-08 | [Aitape Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | 18 | 4 |
+| 2002-09-08 | [Aitape Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | 22 | 5 |
 | 2022-09-19 | [Aguililla Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/README.md) | 7.6 | 14 | 3 |
 | 2007-12-19 | [Adak Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/README.md) | 7.2 | 46 | 11 |
 | 2021-09-08 | [Acapulco Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) | 7.0 | 14 | 3 |
