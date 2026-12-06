@@ -1,8 +1,9 @@
 Kaikōura, New Zealand. Figure 4. Observed beam power (left) and the response to a point source at
 the hypocenter (right). The synthetic P pulse is a triangle 5 s wide, filtered and stacked with the
-observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Both
-snapshot series use the observed local maxima marked on the lower left curve, including its 100%
-maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after
-origin. Snapshot color and printed percentages are relative to the maximum over all times in that
-column. The final snapshot in each series carries a distance scale. Antarctica and southern South
-America. N stations = 51. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each
+column shows local maxima of its own power history. Open circles below identify the maps above,
+including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown.
+Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to
+the maximum over all times in that column. The final snapshot in each series carries a distance
+scale. Antarctica and southern South America. N stations = 51. Passband 0.25–1 Hz. Signed Nth-root
+stack, N = 2.
