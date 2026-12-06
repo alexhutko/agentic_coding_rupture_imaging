@@ -84,6 +84,7 @@ def update():
         ]
         if not weekly.exists():
             for file in (
+                "control_minutes.tsv",
                 "expected_stations.tsv",
                 "test_minutes.tsv",
                 "station_returns.tsv",

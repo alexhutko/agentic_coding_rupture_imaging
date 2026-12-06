@@ -1,6 +1,6 @@
 """Publish reviewed catalog file types in small Git pushes and verify the remote tip.
 
-Run "sync" on sermeq. "enable" links publication to the existing ten-minute
+Run "sync" on the local host. "enable" links publication to the existing ten-minute
 reporting schedule. The reporting job releases the Git lock first. Building the
 pages and transferring Git objects both run inside the project resource guard.
 """

@@ -37,4 +37,4 @@ python3 codes/compare_musicbp_solvers.py Tohoku /path/to/MUSICBP/code scratch co
 python3 codes/plot_musicbp_solvers.py Tohoku /path/to/MUSICBP/code scratch comparison
 ```
 
-Use the project resource guard on sermeq. One reserved CPU and 4 GB RAM sufficed for each complete comparison. [Comparison driver](../../codes/compare_musicbp_solvers.py) · [Figure script](../../codes/plot_musicbp_solvers.py) · [MUSIC method and references](../../guides/music.md)
+Use the project resource guard on the local host. One reserved CPU and 4 GB RAM sufficed for each complete comparison. [Comparison driver](../../codes/compare_musicbp_solvers.py) · [Figure script](../../codes/plot_musicbp_solvers.py) · [MUSIC method and references](../../guides/music.md)

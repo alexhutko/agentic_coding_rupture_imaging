@@ -49,7 +49,7 @@ In the first six events measured with both HTTP clocks, all six known-minute che
 
 ## Watching the running catalog
 
-On sermeq, run this in a second terminal. It reads a local text file and makes no network or AI request.
+On the local host, run this in a second terminal. It reads a local text file and makes no network or AI request.
 
 ```sh
 watch -n 1 cat /home/ahutko/RUPTURE_IMAGING/current_download_requests

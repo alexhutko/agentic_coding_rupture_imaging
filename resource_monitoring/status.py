@@ -461,7 +461,7 @@ def refresh():
         phase, constraint = info["phase"], info["hold_reason"]
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
-        f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g}",
+        f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g} | Astra 6.2",
         f"AI time, estimated     {split}",
         f"Local CPU              {local['cpu_usec'] / 3.6e9:.4f} core-h | now {busy:.1f} busy | peak {local['peak_cpus']:.1f} | cap {limits.get('CPUS', 0):g}",
         f"CPU allocation         {reserved:g} reserved ({priority}) | {max(0, allowed):.1f} available incl. reserved",
@@ -577,7 +577,7 @@ def refresh():
         + "Current_sticking_points.md records open investigator decisions and the evidence "
           "needed to release a result. STATUS_detailed.txt gives the measurements and previous decisions.\n"
         + "\nWorking files\n"
-          "On sermeq use the canonical agentic_coding_rupture_imaging checkout. Read AGENTS.md, "
+          "On the local host use the canonical agentic_coding_rupture_imaging checkout. Read AGENTS.md, "
           "USAGE_CAP.txt, metaprompt.md, the private original prompt, Project_iteration.md, and "
           ".status/restart-handoff.md. Verify max in the current turn before scientific validation "
           "or iteration. Other project work requires xhigh or higher.\n"

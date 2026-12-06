@@ -1,6 +1,6 @@
 # Running backprojection on UW Tillicum
 
-The present beam calculation uses compiled CPU threads. One H200 GPU and ten H200 GPUs both leave the beam calculation on the CPUs. On sermeq the complete 51-station Kaikōura calculation took 157 s on one CPU and 88 s on four. An isolated short scan saved only 1.01 s. No elapsed-time comparison has been measured on Tillicum. Its potential benefit for this code is running independent earthquakes at once when local CPUs are occupied. Tillicum bills by allocated GPU-unit hours. A full H200 unit includes up to eight CPUs. [Complete measurements](validation/timing/README.md) · [UW scheduling and usage](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
+The present beam calculation uses compiled CPU threads. One H200 GPU and ten H200 GPUs both leave the beam calculation on the CPUs. On the local host the complete 51-station Kaikōura calculation took 157 s on one CPU and 88 s on four. An isolated short scan saved only 1.01 s. No elapsed-time comparison has been measured on Tillicum. Its potential benefit for this code is running independent earthquakes at once when local CPUs are occupied. Tillicum bills by allocated GPU-unit hours. A full H200 unit includes up to eight CPUs. [Complete measurements](validation/timing/README.md) · [UW scheduling and usage](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
 
 ## 1. Log in and make the project directory
 
@@ -77,4 +77,4 @@ conda run --no-capture-output -n rupture-bp python -u codes/run_catalog.py \
   --stage backprojection --set production --workers "$SLURM_CPUS_PER_TASK" --cpus-per-event 1
 ```
 
-Slurm enforces this allocation on Tillicum. The sermeq guard observes the local host. Before running on both systems, divide the project-wide CPU, memory and disk allowances between them, allow for both copies of the observations, and retain the requested host headroom. The simpler arrangement is to run the catalog on one host at a time. Check allocation use with `hyakusage`. [Project limits](USAGE_CAP.txt) · [UW usage and scheduling](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)
+Slurm enforces this allocation on Tillicum. resource limits on the local host account for all users. Before running on both systems, divide the project-wide CPU, memory and disk allowances between them, allow for both copies of the observations, and retain the requested host headroom. The simpler arrangement is to run the catalog on one host at a time. Check allocation use with `hyakusage`. [Project limits](USAGE_CAP.txt) · [UW usage and scheduling](https://hyak.uw.edu/docs/systems/tillicum/scheduling-jobs/)

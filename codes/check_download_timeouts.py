@@ -236,7 +236,7 @@ def report(today, controls, work, test_times):
         "",
         "## Which stations did we expect?",
         "",
-        f"We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned HHZ or BHZ samples in any of the four minutes. That gave **{n:,} expected stations**. The control used 100 s to connect, 200 s waiting for data and 400 s to finish each request. The control is repeated once per UTC day. This comparison uses the list from {today}.",
+        f"We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned HHZ or BHZ samples in any of the four minutes. That gave **{n:,} expected stations**. The **10× baseline** used 100 s to connect, 200 s waiting for data and 400 s to finish each waveform request. It allowed 600 s with no data and 2,800 s to start requests across all archives. The control is repeated once per UTC day. This comparison uses the list from {today}.",
         "",
         "The four UTC minutes were "
         + ", ".join(f"{day} {m // 60:02d}:{m % 60:02d}" for day, m in controls)
@@ -246,7 +246,7 @@ def report(today, controls, work, test_times):
         "",
         f"The six searches started {started[0]:,} waveform requests at standard timeouts, {started[1]:,} at double and {started[2]:,} at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. {stopped} of {len(attempts)} searches ran out of time with requests still waiting.",
         "",
-        "[Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)",
+        "[Station counts at the four 10× baseline minutes](control_minutes.tsv) · [Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)",
         "",
         "## Why did the earlier test give different counts?",
         "",
