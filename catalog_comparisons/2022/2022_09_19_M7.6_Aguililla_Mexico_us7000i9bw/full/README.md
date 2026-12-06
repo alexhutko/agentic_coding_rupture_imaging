@@ -6,6 +6,8 @@
 
 ![Station arrays for Aguililla Mexico](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_station_arrays.png)
 
+![Radial migration for each array and method](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_rupture_velocity.png)
+
 Rupture migration by array · [BP](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_BP_fig5_arrays.pdf) · [MUSIC](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_MUSIC_fig5_arrays.pdf) · [CS](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

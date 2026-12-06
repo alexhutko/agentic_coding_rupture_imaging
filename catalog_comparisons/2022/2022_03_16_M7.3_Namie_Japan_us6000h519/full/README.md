@@ -6,6 +6,8 @@
 
 ![Station arrays for Namie Japan](2022_03_16_M7.3_Namie_Japan_us6000h519_station_arrays.png)
 
+![Radial migration for each array and method](2022_03_16_M7.3_Namie_Japan_us6000h519_rupture_velocity.png)
+
 Rupture migration by array · [BP](2022_03_16_M7.3_Namie_Japan_us6000h519_BP_fig5_arrays.pdf) · [MUSIC](2022_03_16_M7.3_Namie_Japan_us6000h519_MUSIC_fig5_arrays.pdf) · [CS](2022_03_16_M7.3_Namie_Japan_us6000h519_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

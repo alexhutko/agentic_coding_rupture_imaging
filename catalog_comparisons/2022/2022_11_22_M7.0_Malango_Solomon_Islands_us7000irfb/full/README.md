@@ -6,6 +6,8 @@
 
 ![Station arrays for Malango Solomon Islands](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_station_arrays.png)
 
+![Radial migration for each array and method](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_rupture_velocity.png)
+
 Rupture migration by array · [BP](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_BP_fig5_arrays.pdf) · [MUSIC](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_MUSIC_fig5_arrays.pdf) · [CS](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
