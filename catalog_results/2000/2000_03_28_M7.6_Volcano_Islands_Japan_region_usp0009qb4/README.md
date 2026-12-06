@@ -6,6 +6,18 @@ Origin 2000-03-28T11:00:22.510000Z at 22.338°, 143.730°, depth 126.5 km. [USGS
 
 Station coverage for the M7.6 Volcano Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Volcano_Islands_Japan_region_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 14 | 59.9° | 7.541 | 56.7% |
+| +30 min | 31 | 52.4° | 7.551 | 57.5% |
+| +45 min | 39 | 52.4° | 7.561 | 64.5% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md)
 
 Volcano Islands Japan region. Figure 5. All arrays for the event of 2000-03-28T11:00:22 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Volcano_Islands_Japan_region_fig5_arrays.pdf)

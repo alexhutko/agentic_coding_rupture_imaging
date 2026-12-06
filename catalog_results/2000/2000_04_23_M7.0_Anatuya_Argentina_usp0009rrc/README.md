@@ -6,6 +6,18 @@ Origin 2000-04-23T09:27:23.320000Z at -28.307°, -62.990°, depth 608.5 km. [USG
 
 Station coverage for the M7.0 Anatuya Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Anatuya_Argentina_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — |
+| +30 min | 7 | — | insufficient records | — |
+| +45 min | 6 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md)
 
 Anatuya Argentina. Figure 5. All arrays for the event of 2000-04-23T09:27:23 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Anatuya_Argentina_fig5_arrays.pdf)

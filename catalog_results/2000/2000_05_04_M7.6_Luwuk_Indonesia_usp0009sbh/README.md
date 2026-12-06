@@ -6,6 +6,18 @@ Origin 2000-05-04T04:21:16.210000Z at -1.105°, 123.573°, depth 26.0 km. [USGS 
 
 Station coverage for the M7.6 Luwuk Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Luwuk_Indonesia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 9 | 120.5° | 7.920 | 87.4% |
+| +30 min | 18 | 86.9° | 7.913 | 84.9% |
+| +45 min | 26 | 63.7° | 7.901 | 85.0% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md)
 
 Luwuk Indonesia. Figure 5. All arrays for the event of 2000-05-04T04:21:16 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Luwuk_Indonesia_fig5_arrays.pdf)

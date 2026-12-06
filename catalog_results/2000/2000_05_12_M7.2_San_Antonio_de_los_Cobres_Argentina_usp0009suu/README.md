@@ -6,6 +6,18 @@ Origin 2000-05-12T18:43:18.120000Z at -23.548°, -66.452°, depth 225.0 km. [USG
 
 Station coverage for the M7.2 San Antonio de los Cobres Argentina earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](San_Antonio_de_los_Cobres_Argentina_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | — |
+| +30 min | 9 | 142.0° | 7.168 | 79.8% |
+| +45 min | 13 | 142.0° | 7.171 | 84.4% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
