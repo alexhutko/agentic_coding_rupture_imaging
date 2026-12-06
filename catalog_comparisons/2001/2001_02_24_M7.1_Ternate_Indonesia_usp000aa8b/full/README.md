@@ -1,12 +1,14 @@
 # 2001-02-24 · M7.1 Ternate Indonesia
 
+![Time-integrated rupture images and isolated peaks](2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b_time_integrated.png)
+
+![Rupture migration by array](2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b_time_integrated.pdf) · [Rupture migration (PDF)](2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b_rupture_velocity.pdf)
+
 2001-02-24. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/README.md)
-
-![Time-integrated rupture images and isolated peaks for Ternate Indonesia](2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b_rupture_velocity.png)
 
 ![Station arrays for Ternate Indonesia](2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b_station_arrays.png)
 
