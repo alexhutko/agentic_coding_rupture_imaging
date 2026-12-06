@@ -20,8 +20,8 @@ BS	11	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/ne
 C8	2	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
 CA	8	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
 CH	53	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
-CM	7	Red Sismológica Nacional de Colombia	10.7914/SN/CM	https://www.fdsn.org/networks/detail/CM/
-CN	32	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
+CM	8	Red Sismológica Nacional de Colombia	10.7914/SN/CM	https://www.fdsn.org/networks/detail/CM/
+CN	33	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
 CO	10	South Carolina Seismic Network	10.7914/SN/CO	https://www.fdsn.org/networks/detail/CO/
 CQ	2	Cyprus Broadband Seismological Network	10.7914/SN/CQ	https://www.fdsn.org/networks/detail/CQ/
 CU	1	Caribbean Network	10.7914/SN/CU	https://www.fdsn.org/networks/detail/CU/
@@ -30,7 +30,7 @@ CZ	18	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks
 DK	8	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
 DL	1	DLR/ESA LUNA Facility Seismic Network	10.7914/6bw0-a779	https://www.fdsn.org/networks/detail/DL/
 DR	2	Centro Nacional de Sismologia	10.7914/SN/DR	https://www.fdsn.org/networks/detail/DR/
-EC	2	Ecuador Seismic Network		https://www.fdsn.org/networks/detail/EC/
+EC	10	Ecuador Seismic Network		https://www.fdsn.org/networks/detail/EC/
 EE	5	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
 EI	2	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
 EP	1	UTEP Seismic Network		https://www.fdsn.org/networks/detail/EP/
@@ -62,6 +62,7 @@ NS	35	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/ne
 RO	30	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 SX	11	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
 TH	22	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/
+US	1	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/networks/detail/US/
 UT	5	Ukrainian National Seismic Network	10.7914/jcvs-1309	https://www.fdsn.org/networks/detail/UT/
 Y8	2	AdriaArray Temporary Network: Bulgaria, Moldova, Poland, Romania, Ukraine	10.7914/b1sc-0n71	https://www.fdsn.org/networks/detail/Y8_2022/
 YV	1	RUB Observational Geophysics Lab Deployment: Lower Rhine Embayment for project SIEGFRIED	10.7914/brb1-cf34	https://www.fdsn.org/networks/detail/YV_2024/

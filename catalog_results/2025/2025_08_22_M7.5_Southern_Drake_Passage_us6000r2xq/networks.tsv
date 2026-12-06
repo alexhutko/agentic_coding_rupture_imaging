@@ -1,8 +1,8 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 AF	3	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
-AU	5	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	6	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AY	2	Haitian Seismic Network		https://www.fdsn.org/networks/detail/AY/
-BL	24	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+BL	29	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
 BR	11	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
 BX	6	Botswana Seismological Network	10.7914/SN/BX	https://www.fdsn.org/networks/detail/BX/
 C	3	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
@@ -20,7 +20,7 @@ GT	4	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://ww
 II	10	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IU	4	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 JM	1	Jamaica Seismograph Network		https://www.fdsn.org/networks/detail/JM/
-M8	8	Australian Semi-Permanent Support Network	10.7914/6e8t-6g37	https://www.fdsn.org/networks/detail/M8/
+M8	9	Australian Semi-Permanent Support Network	10.7914/6e8t-6g37	https://www.fdsn.org/networks/detail/M8/
 MG	1	Permanent Seismic Network of Queretaro State, Mexico	10.7914/SN/MG	https://www.fdsn.org/networks/detail/MG/
 MQ	3	Martinique Seismic and Volcano Observatory Network	10.18715/martinique.mq	https://www.fdsn.org/networks/detail/MQ/
 MX	1	Mexican National Seismic Network	10.21766/SSNMX/SN/MX	https://www.fdsn.org/networks/detail/MX/
@@ -30,7 +30,7 @@ NA	3	Caribbean Netherlands Seismic Network	10.21944/dffa7a3f-7e3a-3b33-a436-516a
 ND	3	New CaleDonia Broadband Seismic Network	10.15778/RESIF.ND	https://www.fdsn.org/networks/detail/ND/
 NU	7	Nicaraguan Seismic Network	10.7914/SN/NU	https://www.fdsn.org/networks/detail/NU/
 NZ	8	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
-ON	1	Rede Sismográfica do Sul e do Sudeste	10.7914/SN/ON	https://www.fdsn.org/networks/detail/ON/
+ON	2	Rede Sismográfica do Sul e do Sudeste	10.7914/SN/ON	https://www.fdsn.org/networks/detail/ON/
 OV	4	Observatorio Vulcanológico y Sismológico de Costa Rica	10.7914/SN/OV	https://www.fdsn.org/networks/detail/OV/
 OZ	1	Seismology Research Centre		https://www.fdsn.org/networks/detail/OZ/
 PA	1	ChiriNet	10.7914/SN/PA	https://www.fdsn.org/networks/detail/PA/

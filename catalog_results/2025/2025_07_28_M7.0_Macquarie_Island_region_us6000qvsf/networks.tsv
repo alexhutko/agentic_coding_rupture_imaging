@@ -1,9 +1,9 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 AI	2	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
-AU	15	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	16	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 BL	3	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
 C	4	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
-C1	45	Red Sismologica Nacional	10.7914/SN/C1	https://www.fdsn.org/networks/detail/C1/
+C1	46	Red Sismologica Nacional	10.7914/SN/C1	https://www.fdsn.org/networks/detail/C1/
 CX	1	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
 G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	2	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
@@ -18,7 +18,7 @@ OI	1	Oceania International	10.7914/2jer-f064	https://www.fdsn.org/networks/detai
 PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 PT	4	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
 RI	1	National Seismic Network of Argentina	10.7914/j77s-wb89	https://www.fdsn.org/networks/detail/RI/
-S1	6	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+S1	7	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 TM	11	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
 TQ	1	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
 WA	1	West Central Argentina Network		https://www.fdsn.org/networks/detail/WA/
