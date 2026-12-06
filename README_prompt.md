@@ -6,14 +6,14 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-06 16:10:00 UTC
-AI dollars, estimated  $841.34 cumulative | cap $1000
-AI time, estimated     max/standard 25.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              561.9928 core-h | now 0.1 busy | peak 51.9 | cap 50
+RUPTURE IMAGING   2026-12-06 16:20:00 UTC
+AI dollars, estimated  $842.97 cumulative | cap $1000
+AI time, estimated     max/standard 25.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.0084 core-h | now 0.0 busy | peak 51.9 | cap 50
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.13 GB | cap 500 GB
-AI estimate through    2026-12-06 16:09:25 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 16:19:25 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -37,15 +37,18 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The remaining elapsed time is the live archive search.
+Current constraint     The 5,480-station list and all revised catalog figures are on
+    GitHub.
+                       The live waveform searches use the shared archive queue.
 Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
 Measuring waveform returns at standard, double and triple timeouts.
-Published the twelve-array full-preset paper figure and 401 W-phase event pages. Checked
-                       2,314 printed station figures.
-Next milestone         Finish the four older waveform minutes and six matched test
-    minutes,
-                       then publish the station counts.
+The four older minutes returned 5,480 distinct stations. 0 of the 18 matched searches
+    have
+                       finished.
+Next milestone         Verify the three six-minute station counts and publish the
+    measured
+                       differences.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -56,13 +59,12 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.12              727.11                 6,777
+max/standard                    25.15              728.74                 6,792
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 Resume here
-Finish the four older waveform minutes and six matched test minutes, then publish the
-    station counts.
+Verify the three six-minute station counts and publish the measured differences.
 Native BP and matched BP, MUSIC and CS on all usable arrays. The root-order review
     covers
     the six reference earthquakes, January 2010 Haiti and both June 2026 Venezuela

@@ -1,13 +1,13 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 16:10:00 UTC
-AI dollars, estimated  $841.34 cumulative | cap $1000
-AI time, estimated     max/standard 25.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              561.9928 core-h | now 0.1 busy | peak 51.9 | cap 50
+RUPTURE IMAGING   2026-12-06 16:20:00 UTC
+AI dollars, estimated  $842.97 cumulative | cap $1000
+AI time, estimated     max/standard 25.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.0084 core-h | now 0.0 busy | peak 51.9 | cap 50
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.13 GB | cap 500 GB
-AI estimate through    2026-12-06 16:09:25 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 16:19:25 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
@@ -26,13 +26,14 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The remaining elapsed time is the live archive search.
+Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
+                       The live waveform searches use the shared archive queue.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
 Measuring waveform returns at standard, double and triple timeouts.
-Published the twelve-array full-preset paper figure and 401 W-phase event pages. Checked
-                       2,314 printed station figures.
-Next milestone         Finish the four older waveform minutes and six matched test minutes,
-                       then publish the station counts.
+The four older minutes returned 5,480 distinct stations. 0 of the 18 matched searches have
+                       finished.
+Next milestone         Verify the three six-minute station counts and publish the measured
+                       differences.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -41,20 +42,20 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.12              727.11                 6,777
+max/standard                    25.15              728.74                 6,792
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 16:10:00 UTC
-AI dollars, estimated  $841.34 cumulative | cap $1000
-AI time, estimated     max/standard 25.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              561.9928 core-h | now 0.1 busy | peak 51.9 | cap 50
+RUPTURE IMAGING   2026-12-06 16:20:00 UTC
+AI dollars, estimated  $842.97 cumulative | cap $1000
+AI time, estimated     max/standard 25.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.0084 core-h | now 0.0 busy | peak 51.9 | cap 50
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.13 GB | cap 500 GB
-AI estimate through    2026-12-06 16:09:25 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 16:19:25 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
@@ -73,13 +74,14 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The remaining elapsed time is the live archive search.
+Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
+                       The live waveform searches use the shared archive queue.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
 Measuring waveform returns at standard, double and triple timeouts.
-Published the twelve-array full-preset paper figure and 401 W-phase event pages. Checked
-                       2,314 printed station figures.
-Next milestone         Finish the four older waveform minutes and six matched test minutes,
-                       then publish the station counts.
+The four older minutes returned 5,480 distinct stations. 0 of the 18 matched searches have
+                       finished.
+Next milestone         Verify the three six-minute station counts and publish the measured
+                       differences.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -88,33 +90,33 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.12              727.11                 6,777
+max/standard                    25.15              728.74                 6,792
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 Measuring waveform returns at standard, double and triple timeouts.
 
-Finish the four older waveform minutes and six matched test minutes, then publish the
-station counts.
+Verify the three six-minute station counts and publish the measured differences.
 
-The opening paper figure uses twelve published full-preset arrays.
+Completed 0 of 18 searches. All three timeout settings start with the same 5,480
+stations at the same six times.
 
-All catalog W-phase pages include the published Mww where one is available and
-identify the filter band of the three accepted example records.
+Published and verified 2,314 printed station figures. The 401 W-phase event pages
+identify the accepted fit examples and 100–500 s passband.
 
-The daily expected list comes from four waveform minutes, two from 14 days ago and two
-from 21 days ago.
+The opening paper figure uses the full catalog BP, MUSIC and CS tracks on twelve
+arrays.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 16:10:00 UTC
-AI dollars, estimated  $841.34 cumulative | cap $1000
-AI time, estimated     max/standard 25.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              561.9928 core-h | now 0.1 busy | peak 51.9 | cap 50
+RUPTURE IMAGING   2026-12-06 16:20:00 UTC
+AI dollars, estimated  $842.97 cumulative | cap $1000
+AI time, estimated     max/standard 25.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.0084 core-h | now 0.0 busy | peak 51.9 | cap 50
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.13 GB | cap 500 GB
-AI estimate through    2026-12-06 16:09:25 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 16:19:25 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
@@ -133,13 +135,14 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The remaining elapsed time is the live archive search.
+Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
+                       The live waveform searches use the shared archive queue.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
 Measuring waveform returns at standard, double and triple timeouts.
-Published the twelve-array full-preset paper figure and 401 W-phase event pages. Checked
-                       2,314 printed station figures.
-Next milestone         Finish the four older waveform minutes and six matched test minutes,
-                       then publish the station counts.
+The four older minutes returned 5,480 distinct stations. 0 of the 18 matched searches have
+                       finished.
+Next milestone         Verify the three six-minute station counts and publish the measured
+                       differences.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -148,22 +151,22 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.12              727.11                 6,777
+max/standard                    25.15              728.74                 6,792
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 Measuring waveform returns at standard, double and triple timeouts.
 
-Finish the four older waveform minutes and six matched test minutes, then publish the
-station counts.
+Verify the three six-minute station counts and publish the measured differences.
 
-The opening paper figure uses twelve published full-preset arrays.
+Completed 0 of 18 searches. All three timeout settings start with the same 5,480
+stations at the same six times.
 
-All catalog W-phase pages include the published Mww where one is available and
-identify the filter band of the three accepted example records.
+Published and verified 2,314 printed station figures. The 401 W-phase event pages
+identify the accepted fit examples and 100–500 s passband.
 
-The daily expected list comes from four waveform minutes, two from 14 days ago and two
-from 21 days ago.
+The opening paper figure uses the full catalog BP, MUSIC and CS tracks on twelve
+arrays.
 
 Compared 34,987 local files with their object hashes at the remote Git revision,
 including Figure 1 PDFs, settings and movies. The nine reference origins supplied 53
@@ -176,14 +179,14 @@ stacks.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 16:10:00 UTC
-AI dollars, estimated  $841.34 cumulative | cap $1000
-AI time, estimated     max/standard 25.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              561.9928 core-h | now 0.1 busy | peak 51.9 | cap 50
+RUPTURE IMAGING   2026-12-06 16:20:00 UTC
+AI dollars, estimated  $842.97 cumulative | cap $1000
+AI time, estimated     max/standard 25.15 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.0084 core-h | now 0.0 busy | peak 51.9 | cap 50
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.13 GB | cap 500 GB
-AI estimate through    2026-12-06 16:09:25 UTC | unpriced or missing 0
+AI estimate through    2026-12-06 16:19:25 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
@@ -202,13 +205,14 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The remaining elapsed time is the live archive search.
+Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
+                       The live waveform searches use the shared archive queue.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
 Measuring waveform returns at standard, double and triple timeouts.
-Published the twelve-array full-preset paper figure and 401 W-phase event pages. Checked
-                       2,314 printed station figures.
-Next milestone         Finish the four older waveform minutes and six matched test minutes,
-                       then publish the station counts.
+The four older minutes returned 5,480 distinct stations. 0 of the 18 matched searches have
+                       finished.
+Next milestone         Verify the three six-minute station counts and publish the measured
+                       differences.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -217,22 +221,22 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.12              727.11                 6,777
+max/standard                    25.15              728.74                 6,792
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 Measuring waveform returns at standard, double and triple timeouts.
 
-Finish the four older waveform minutes and six matched test minutes, then publish the
-station counts.
+Verify the three six-minute station counts and publish the measured differences.
 
-The opening paper figure uses twelve published full-preset arrays.
+Completed 0 of 18 searches. All three timeout settings start with the same 5,480
+stations at the same six times.
 
-All catalog W-phase pages include the published Mww where one is available and
-identify the filter band of the three accepted example records.
+Published and verified 2,314 printed station figures. The 401 W-phase event pages
+identify the accepted fit examples and 100–500 s passband.
 
-The daily expected list comes from four waveform minutes, two from 14 days ago and two
-from 21 days ago.
+The opening paper figure uses the full catalog BP, MUSIC and CS tracks on twelve
+arrays.
 
 Compared 34,987 local files with their object hashes at the remote Git revision,
 including Figure 1 PDFs, settings and movies. The nine reference origins supplied 53
