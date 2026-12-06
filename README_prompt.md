@@ -6,16 +6,16 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-06 06:50:01 UTC
-AI dollars, estimated  $782.66 cumulative | cap $1000
-AI time, estimated     max/standard 23.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              482.8122 core-h | now 45.9 busy | peak 51.9 | cap 50
-CPU allocation         47 reserved (47 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 07:00:01 UTC
+AI dollars, estimated  $785.22 cumulative | cap $1000
+AI time, estimated     max/standard 23.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              489.8676 core-h | now 41.7 busy | peak 51.9 | cap 50
+CPU allocation         44 reserved (44 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           372.97 GB | cap 500 GB
-AI estimate through    2026-12-06 06:49:21 UTC | unpriced or missing 0
-Active worker groups   47 | within limits | reasoning floor xhigh; validation and
+Project disk           376.21 GB | cap 500 GB
+AI estimate through    2026-12-06 06:59:59 UTC | unpriced or missing 0
+Active worker groups   44 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -25,9 +25,10 @@ Phase                  Checking third-root backprojection on the six reference
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      109/401 completed | 107 imaged | 2 insufficient recordings | 0
+Native BP rebuild      132/401 completed | 130 imaged | 2 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 93/401 outcomes | 89 verified on GitHub
+BP, MUSIC and CS        Full-resolution catalog 113/401 outcomes | 106 verified on
+    GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
 BP archive on GitHub   395/401 earthquakes imaged | 9,226 figures | 2,114 movies |
     includes
@@ -37,7 +38,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  12 imaging | 0 failed requests awaiting selection from disk | 12
+Native BP in progress  15 imaging | 0 failed requests awaiting selection from disk | 14
                        imaged from those cached records
 Current constraint     The N=2 jobs were stopped at the change of production default.
                        Third-root validation is in progress.
@@ -45,9 +46,9 @@ Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
 Changing production backprojection to N=3 and validating the eight-event stacking
                        comparison.
-Third-root BP: 106/401 native event outcomes; 92/401 matched event outcomes (395
-    arrays); 89
-                       matched events verified on GitHub.
+Third-root BP: 130/401 native event outcomes; 113/401 matched event outcomes (531
+    arrays);
+                       106 matched events verified on GitHub.
 Next milestone         Finish and verify third-root event and reference images, then
     retire
                        superseded products.
@@ -58,10 +59,10 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    23.69              668.43                 6,175
+max/standard                    23.76              671.00                 6,201
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
