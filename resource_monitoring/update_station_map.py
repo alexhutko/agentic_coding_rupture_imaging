@@ -16,6 +16,13 @@ from resource_monitoring.publish_catalog import git_release
 def update():
     today = datetime.now(timezone.utc).date()
     last = (today - timedelta(days=7 + (today.weekday() + 1) % 7)).isoformat()
+    # The broad map can ask for some of the same station minutes. Finish the
+    # weekly timeout comparison first, so the map cannot warm one setting's cache.
+    control = STATE / "timeout-control"
+    if ((STATE / "daily-timeout-control").is_file()
+            and not (control / ("published-week-" + last)).exists()
+            and not (control / today.isoformat() / "download-failed").exists()):
+        return
     figures = REPO / "guides/figures"
     names = (
         "available_stations.png",
