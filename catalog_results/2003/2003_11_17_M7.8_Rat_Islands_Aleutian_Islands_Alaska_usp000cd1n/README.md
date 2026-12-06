@@ -8,15 +8,17 @@ Station coverage for the M7.8 Rat Islands Aleutian Islands Alaska earthquake. Co
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 119.2° | 7.734 | 89.1% |
-| +30 min | 18 | 63.4° | 7.812 | 83.9% |
-| +45 min | 24 | 63.4° | 7.791 | 82.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 119.2° | 7.734 | 7.7 | 89.1% |
+| +30 min | 18 | 63.4° | 7.812 | 7.7 | 83.9% |
+| +45 min | 24 | 63.4° | 7.791 | 7.7 | 82.9% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000cd1n&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M7.2 Te Anau New Zealand earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | — |
-| +30 min | 15 | 52.3° | 7.198 | 64.5% |
-| +45 min | 21 | 42.3° | 7.218 | 64.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | 7.3 | — |
+| +30 min | 15 | 52.3° | 7.198 | 7.3 | 64.5% |
+| +45 min | 21 | 42.3° | 7.218 | 7.3 | 64.7% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c5h6&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md)
 

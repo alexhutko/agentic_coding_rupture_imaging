@@ -8,15 +8,17 @@ Station coverage for the M7.3 Aktash Russia earthquake. Colors identify the regi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 61.5° | 7.415 | 84.6% |
-| +30 min | 19 | 55.4° | 7.409 | 82.2% |
-| +45 min | 24 | 55.4° | 7.405 | 81.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 61.5° | 7.415 | 7.2 | 84.6% |
+| +30 min | 19 | 55.4° | 7.409 | 7.2 | 82.2% |
+| +45 min | 24 | 55.4° | 7.405 | 7.2 | 81.8% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c8sz&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/2003_09_27_M7.3_Aktash_Russia_usp000c8sz_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md)
 

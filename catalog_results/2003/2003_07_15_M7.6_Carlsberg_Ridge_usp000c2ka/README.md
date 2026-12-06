@@ -8,15 +8,17 @@ Station coverage for the M7.6 Carlsberg Ridge earthquake. Colors identify the re
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 139.7° | 7.994 | 48.8% |
-| +30 min | 25 | 49.7° | 7.851 | 46.4% |
-| +45 min | 37 | 35.1° | 7.791 | 48.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 139.7° | 7.994 | 7.6 | 48.8% |
+| +30 min | 25 | 49.7° | 7.851 | 7.6 | 46.4% |
+| +45 min | 37 | 35.1° | 7.791 | 7.6 | 48.9% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c2ka&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M8.2 Tokachi-Oki earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 12 | 63.9° | 8.247 | 82.3% |
-| +30 min | 25 | 40.0° | 8.226 | 71.9% |
-| +45 min | 30 | 38.2° | 8.222 | 71.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 12 | 63.9° | 8.247 | 8.16 | 82.3% |
+| +30 min | 25 | 40.0° | 8.226 | 8.16 | 71.9% |
+| +45 min | 30 | 38.2° | 8.222 | 8.16 | 71.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20030925195006360_27&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md)
 

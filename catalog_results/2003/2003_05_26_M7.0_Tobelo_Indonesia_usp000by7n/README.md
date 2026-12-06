@@ -8,15 +8,17 @@ Station coverage for the M7.0 Tobelo Indonesia earthquake. Colors identify the r
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 136.4° | 6.979 | 89.8% |
-| +30 min | 17 | 77.1° | 6.984 | 63.3% |
-| +45 min | 20 | 64.0° | 6.968 | 85.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 136.4° | 6.979 | 6.9 | 89.8% |
+| +30 min | 17 | 77.1° | 6.984 | 6.9 | 63.3% |
+| +45 min | 20 | 64.0° | 6.968 | 6.9 | 85.3% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000by7n&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md)
 

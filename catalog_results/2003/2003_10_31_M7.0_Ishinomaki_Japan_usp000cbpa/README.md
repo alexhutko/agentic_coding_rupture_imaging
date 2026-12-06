@@ -8,11 +8,13 @@ Station coverage for the M7.0 Ishinomaki Japan earthquake. Colors identify the r
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | — |
-| +30 min | 7 | — | insufficient records | — |
-| +45 min | 6 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | 6.9 | — |
+| +30 min | 7 | — | insufficient records | 6.9 | — |
+| +45 min | 6 | — | insufficient records | 6.9 | — |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000cbpa&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa_W_phase_station_fits.png)
 
