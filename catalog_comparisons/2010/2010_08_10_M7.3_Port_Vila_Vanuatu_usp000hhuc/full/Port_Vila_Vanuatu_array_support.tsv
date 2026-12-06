@@ -1,0 +1,7 @@
+array	method	stations	isolated	above_5pct	pre_origin_fraction	ARF_radius_km	normalized_weight
+AU_az275	second_root_BP	18	27	53	0.0301	43.6	0.5859
+AU_az275	MUSIC	18	21	49	0.2425	43.6	0.3908
+AU_az275	CS	18	20	40	0.0035	43.6	0.5171
+SEA_az278	second_root_BP	15	25	57	0.0266	45.7	0.4141
+SEA_az278	MUSIC	15	21	27	0.2047	45.7	0.6092
+SEA_az278	CS	15	32	56	0.0048	45.7	0.4829
