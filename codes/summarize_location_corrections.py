@@ -57,6 +57,74 @@ def width_errors(events, center):
     return output
 
 
+
+def compare_earthquake_spacing(original, denser, arrays, center, title,
+                             sample_names=("Previously recorded", "With additional earthquakes")):
+    """Compare the distance to the third training earthquake at each withheld location.
+
+    The same neighbor test defines coverage in the 50 and 100 km offset maps.
+    Each curve counts the held-out earthquakes supported at a given distance.
+    """
+    fig, axes = plt.subplots(1, len(arrays), figsize=(8.4, 4.9), sharey=True, squeeze=False)
+    fig.subplots_adjust(left=.085, right=.975, top=.75, bottom=.32, wspace=.12)
+    heading(fig, title + "\nSpacing of earthquakes used for location calibration", fontsize=14, y=.967)
+    measurements = []
+    colors = {"BP": "#244e86", "MUSIC": "#a44132"}
+    series = ((original, sample_names[0], "--"), (denser, sample_names[1], "-"))
+    xmax = 120.
+    last_steps = []
+    for ax, (array, label) in zip(axes.flat, arrays, strict=True):
+        totals = {method: [] for method in colors}
+        for directory, sample, linestyle in series:
+            for method in colors:
+                rows = read_rows(directory / array / (method + "_apparent.tsv"))
+                totals[method].append(len(rows))
+                points, known = [coordinates(rows, key, center) for key in ("apparent", "catalog")]
+                distances = []
+                for i, row in enumerate(rows):
+                    mask = np.arange(len(rows)) != i
+                    accepted = training_set(points[mask], known[mask])
+                    train = points[mask][accepted]
+                    if len(train) < 3:
+                        continue
+                    distance = np.sort(np.linalg.norm(train - points[i], axis=1))[2]
+                    distances.append(distance)
+                    measurements.append(dict(array=array, method=method, sample=sample,
+                                             earthquake=row["event"], third_neighbor_km=round(distance, 2)))
+                if distances:
+                    ordered = np.sort(distances)
+                    xmax = max(xmax, ordered[-1])
+                    percent = np.arange(1, len(ordered) + 1) * 100 / len(rows)
+                    ax.step(np.r_[0, ordered], np.r_[0, percent], where="post",
+                            color=colors[method], ls=linestyle, lw=1.6)
+                    last_steps.append((ax, ordered[-1], percent[-1], colors[method], linestyle))
+        counts = " · ".join(f"{method} {old} → {new}" for method, (old, new) in totals.items())
+        ax.set_title(f"{label}\nCalibration earthquakes   {counts}", fontsize=10)
+        for km in (50, 100):
+            ax.axvline(km, color=".65", lw=.8, ls=":", zorder=0)
+        ax.set_xlabel("Distance to third calibration earthquake (km)", fontsize=9)
+        ax.set_ylim(0, 103)
+        ax.grid(axis="y", color=".9", linewidth=.6)
+    xmax = 25 * np.ceil(xmax / 25)
+    for ax, distance, percent, color, linestyle in last_steps:
+        ax.plot([distance, xmax], [percent, percent], color=color, ls=linestyle, lw=1.6)
+    for ax in axes.flat:
+        ax.set_xlim(0, xmax)
+    axes.flat[0].set_ylabel("Withheld earthquakes with coverage (%)", fontsize=9)
+    handles = [Line2D([], [], color=color, label=method, lw=2) for method, color in colors.items()]
+    handles.extend(Line2D([], [], color=".26", ls=style, label=sample)
+                   for _, sample, style in series)
+    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(.5,.12), ncol=4,
+               fontsize=9, frameon=False, columnspacing=1.15)
+    fig.text(.085,.035,"Dotted lines mark 50 and 100 km. The percentage at each line gives the fraction of earthquakes\n"
+             "whose locations can be checked using three other earthquakes within that distance.", fontsize=9)
+    name = denser / "earthquake_spacing"
+    for ext in (".png", ".pdf"):
+        fig.savefig(name.with_suffix(ext), dpi=190)
+    plt.close(fig)
+    if measurements:
+        table(name.with_suffix(".tsv"), tuple(measurements[0]), measurements)
+
 def summary(source, repo):
     fig, axes = plt.subplots(2, 3, figsize=(10.9, 6.5), sharex=True)
     fig.subplots_adjust(
