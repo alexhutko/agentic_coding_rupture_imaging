@@ -1,0 +1,5 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+G.CCD.00	-75.1065	123.305	21.59	202.98	2.75	unavailable
+G.RER.00	-21.1712	55.7399	78.22	249.21	4.53	unavailable
+G.ROCAM.00	-19.7555	63.3701	75.48	256.15	2.74	unavailable
+G.SANVU.00	-15.4471	167.2032	42.77	14.51	6.67	unavailable

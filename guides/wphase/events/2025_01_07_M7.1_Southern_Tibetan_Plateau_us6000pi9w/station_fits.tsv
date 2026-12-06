@@ -1,0 +1,8 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+G.ATD.00	11.5307	42.8466	44.85	257.04	3.91	unavailable
+G.CRZF.00	-46.43	51.861	81.31	203.98	2.88	unavailable
+G.EDA.00	3.7789	10.1534	76.99	267.2	8.42	unavailable
+G.FOMA.00	-24.9757	46.9789	65.94	220.1	2.41	unavailable
+G.RER.00	-21.1712	55.7399	58.15	215.19	7.48	unavailable
+G.TAM.00	22.7915	5.5284	72.63	286.83	5.69	unavailable
+GE.EIL.	29.6699	34.9512	45.48	284.65	24.48	unavailable
