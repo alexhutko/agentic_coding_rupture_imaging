@@ -6,6 +6,8 @@
 
 ![Station arrays for Lata Solomon Islands](2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se_station_arrays.png)
 
+![Radial migration for each array and method](2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se_rupture_velocity.png)
+
 Rupture migration by array · [BP](2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se_BP_fig5_arrays.pdf) · [MUSIC](2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se_MUSIC_fig5_arrays.pdf) · [CS](2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Vaini Tonga](2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_station_arrays.png)
 
+![Radial migration for each array and method](2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_rupture_velocity.png)
+
 Rupture migration by array · [BP](2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_BP_fig5_arrays.pdf) · [MUSIC](2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_MUSIC_fig5_arrays.pdf) · [CS](2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

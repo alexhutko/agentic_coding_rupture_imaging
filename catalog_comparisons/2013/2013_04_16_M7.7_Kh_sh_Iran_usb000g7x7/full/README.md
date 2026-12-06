@@ -6,6 +6,8 @@
 
 ![Station arrays for Kh sh Iran](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_station_arrays.png)
 
+![Radial migration for each array and method](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_rupture_velocity.png)
+
 Rupture migration by array · [BP](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_BP_fig5_arrays.pdf) · [MUSIC](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_MUSIC_fig5_arrays.pdf) · [CS](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

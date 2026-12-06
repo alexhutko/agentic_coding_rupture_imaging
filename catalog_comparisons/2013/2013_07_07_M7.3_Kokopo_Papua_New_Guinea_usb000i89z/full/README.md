@@ -6,6 +6,8 @@
 
 ![Station arrays for Kokopo Papua New Guinea](2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z_station_arrays.png)
 
+![Radial migration for each array and method](2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z_rupture_velocity.png)
+
 Rupture migration by array · [BP](2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z_BP_fig5_arrays.pdf) · [MUSIC](2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z_MUSIC_fig5_arrays.pdf) · [CS](2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

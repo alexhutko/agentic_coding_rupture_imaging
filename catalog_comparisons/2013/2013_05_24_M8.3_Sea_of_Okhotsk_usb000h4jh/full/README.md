@@ -6,6 +6,8 @@
 
 ![Station arrays for Sea of Okhotsk](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_station_arrays.png)
 
+![Radial migration for each array and method](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_rupture_velocity.png)
+
 Rupture migration by array · [BP](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_BP_fig5_arrays.pdf) · [MUSIC](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_MUSIC_fig5_arrays.pdf) · [CS](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
