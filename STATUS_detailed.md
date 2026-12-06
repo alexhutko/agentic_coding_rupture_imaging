@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 18:00:00 UTC
+RUPTURE IMAGING   2026-12-06 18:10:00 UTC
 AI dollars, estimated  $853.05 cumulative | cap $1000
 AI time, estimated     max/standard 25.37 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
@@ -65,7 +65,7 @@ xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 18:00:00 UTC
+RUPTURE IMAGING   2026-12-06 18:10:00 UTC
 AI dollars, estimated  $853.05 cumulative | cap $1000
 AI time, estimated     max/standard 25.37 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
@@ -141,7 +141,7 @@ earthquakes have a recorded outcome.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 18:00:00 UTC
+RUPTURE IMAGING   2026-12-06 18:10:00 UTC
 AI dollars, estimated  $853.05 cumulative | cap $1000
 AI time, estimated     max/standard 25.37 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
@@ -226,7 +226,7 @@ figure.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 18:00:00 UTC
+RUPTURE IMAGING   2026-12-06 18:10:00 UTC
 AI dollars, estimated  $853.05 cumulative | cap $1000
 AI time, estimated     max/standard 25.37 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
