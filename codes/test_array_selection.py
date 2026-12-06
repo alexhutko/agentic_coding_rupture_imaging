@@ -15,6 +15,15 @@ import bp_plots
 
 
 class ArrayTests(unittest.TestCase):
+    def test_different_apertures_with_the_same_bearing_get_separate_files(self):
+        regional = {"name": "AU_az130", "kind": "regional", "idx": [1, 2, 3]}
+        subset = dict(regional, idx=[2, 3])
+        duplicate = dict(subset, idx=[3, 2])
+        groups = bp_data.distinct_array_names([regional, subset, duplicate])
+        self.assertEqual([g["name"] for g in groups], ["AU_az130", "AU_aperture2_az130"])
+        self.assertIn("aperture 2", bp_plots.array_name(groups[1]["name"]))
+        self.assertEqual([g["idx"] for g in groups], [[1, 2, 3], [2, 3]])
+
     def test_japan_and_korea_share_an_aperture_only_for_available_direct_p(self):
         sta = {
             "lat": np.array([36., 38., 35., 36., 26., 10.]),

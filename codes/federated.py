@@ -133,6 +133,7 @@ async def transfer(url, params, payload, kind, run, count):
             raise DownloadStopped(f"{center}: suppressed an automatic HTTP retry")
         async with run.queue.pace(run, center, kind, "headers"):
             record["headers_utc"] = utc(time.time())
+            record["request_headers_s"] = round(time.monotonic()-began,3)
 
     tracing.on_request_start.append(on_start)
     tracing.on_request_headers_sent.append(on_headers)
@@ -157,6 +158,7 @@ async def transfer(url, params, payload, kind, run, count):
                 reply = requests.Response()
                 record["status"] = reply.status_code = incoming.status
                 reply.url = str(incoming.url)
+                reply.transfer_timing = record
                 reply.headers = CaseInsensitiveDict(incoming.headers)
                 reply.reason = incoming.reason
                 if incoming.status == 429:
@@ -427,7 +429,7 @@ class Cache:
             ),
             (
                 "download_requests.tsv",
-                "started_utc headers_utc finished_utc center service channels status bytes wait_s elapsed_s response_headers_s max_payload_idle_s outcome",
+                "started_utc headers_utc finished_utc center service channels status bytes wait_s elapsed_s request_headers_s response_headers_s max_payload_idle_s outcome",
                 sorted(self.run.history, key=lambda row: row["started_utc"]),
             ),
         ]

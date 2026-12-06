@@ -103,6 +103,6 @@ if __name__=="__main__":
     parser.add_argument("array_dir",type=Path)
     parser.add_argument("dest",type=Path)
     parser.add_argument("--title",required=True)
-    parser.add_argument("--yellow",action="store_true",help="Keep the catalog time colors.")
+    parser.add_argument("--yellow",action="store_true",help="Reproduce the earlier yellow-ended time scale for comparison.")
     args=parser.parse_args()
     draw(args.array_dir,args.dest,args.title,red=not args.yellow)

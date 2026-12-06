@@ -14,6 +14,27 @@ from compare_earthscope import read_station_list
 
 
 class ResultFigureTests(unittest.TestCase):
+    def test_time_scale_and_caption_clear_the_velocity_legend(self):
+        from matplotlib.cm import ScalarMappable
+        from matplotlib.colors import to_hex
+        from plot_paired_imaging import footer
+        from source_time_colors import SOURCE_TIME
+
+        self.assertEqual(to_hex(SOURCE_TIME(1.0)), "#cf2029")
+        for size in [(9.0, 4.0), (6.4, 6.4)]:
+            fig, ax = plt.subplots(figsize=size)
+            fig.subplots_adjust(bottom=.13)
+            cb = fig.colorbar(ScalarMappable(cmap=SOURCE_TIME), ax=ax,
+                              orientation="horizontal", fraction=.05, pad=.12)
+            cb.set_label("Time after origin (s)")
+            label = footer(fig, "Locations from two or more arrays. " * 6, left_axis=ax)
+            fig.canvas.draw()
+            renderer = fig.canvas.get_renderer()
+            self.assertLess(label.get_window_extent(renderer).y1,
+                            cb.ax.get_tightbbox(renderer).y0)
+            self.assertAlmostEqual(label.get_position()[0], ax.get_position().x0)
+            plt.close(fig)
+
     def test_saved_maps_and_peak_histories_do_not_require_complete_fields(self):
         """Every source second remains in the tables; only selected seconds have maps."""
         seconds = np.arange(13.)

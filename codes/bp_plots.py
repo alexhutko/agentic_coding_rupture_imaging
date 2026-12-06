@@ -474,6 +474,8 @@ ARRAY_NAMES = {
 
 def array_name(code):
     region = ARRAY_NAMES.get(code.split("_")[0], code)
+    if "_aperture" in code:
+        region += " aperture " + code.split("_aperture", 1)[1].split("_", 1)[0]
     return region + (
         " (azimuth " + format(float(code.split("_az")[1]), ".1f").rstrip("0").rstrip(".") + "°)" if "_az" in code else ""
     )

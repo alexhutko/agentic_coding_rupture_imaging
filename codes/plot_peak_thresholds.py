@@ -24,7 +24,7 @@ import csv
 def plot_arrays(root, event, arrays, ev, out):
     """Show both accepted apertures relative to the epicenter on a geographic base."""
     fig, ax = plt.subplots(figsize=(5.9, 5.9))
-    fig.subplots_adjust(left=0.08, right=0.92, top=0.87, bottom=0.23)
+    fig.subplots_adjust(left=0.08, right=0.92, top=0.87, bottom=0.13)
     bp_plots.station_projection(ax, ev)
     for array, color in zip(arrays, ("#ad3430", "#285988"), strict=True):
         stations = [r for r in read(root / event / array, "stations") if r["trial"] == "common"]
@@ -44,12 +44,6 @@ def plot_arrays(root, event, arrays, ev, out):
         )
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.045), frameon=False, fontsize=8, ncol=2)
     fig.suptitle(f"{ev['date']} M{ev['mag']:.1f} {EVENTS[event]}   ·   Stations used", fontsize=14, y=0.955)
-    fig.text(
-        0.065,
-        0.055,
-        f"{EVENTS[event]}. Triangles mark the accepted vertical P stations. The star marks the\nepicenter, at the center of the equal-distance projection. Circles are at 30°, 60° and 90°.",
-        fontsize=8,
-    )
     for ext in ("png", "pdf"):
         fig.savefig(out / event / f"{event}_station_arrays.{ext}", dpi=190)
     plt.close(fig)
@@ -93,7 +87,7 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
             )
             fig, axes = plt.subplots(2, len(METHODS), figsize=(6.8, 6.6))
             fig.subplots_adjust(
-                left=0.074, right=0.978, top=0.845, bottom=0.233, hspace=0.19, wspace=0.17
+                left=0.074, right=0.978, top=0.845, bottom=0.133, hspace=0.19, wspace=0.17
             )
             fig.suptitle(
                 f"{ev['date']} M{ev['mag']:.1f} {EVENTS[event]}\n{bp_plots.array_name(array)} (N={len(stations)})",
@@ -172,7 +166,7 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
             cb.ax.tick_params(labelsize=7)
             footer(
                 fig,
-                f"{ev['date']} {EVENTS[event]}, {lo:g}–{hi:g} Hz. Stations lie {distance.min():.1f}°–{distance.max():.1f}° from the epicenter (star). Dots mark source maxima at successive times. Black rings mark peaks above {ring_threshold:.0%}. The lower row also requires one compact half-power lobe.",
+                f"{ev['date']} {EVENTS[event]}, {lo:g}–{hi:g} Hz. Stations lie {distance.min():.1f}°–{distance.max():.1f}° from the epicenter. Dots mark source maxima at successive times. Black rings mark peaks above {ring_threshold:.0%}. The lower row also requires one compact half-power lobe.",
             )
             for ext in ("png", "pdf"):
                 fig.savefig(destination / f"{event}_{array}_peak_thresholds.{ext}", dpi=190)

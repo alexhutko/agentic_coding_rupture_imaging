@@ -390,7 +390,7 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
         0.055,
         0.018,
         fill(
-            "Contours enclose 20, 50 and 80% of each method’s maximum time integral. Colored circles follow isolated half-height lobes. The star is the epicenter and arrows point to the array. The strip above the distance plot marks shared detections after 10 s. Each strength curve is scaled to its own maximum. "
+            "Contours enclose 20, 50 and 80% of each method’s maximum time integral. Colored circles follow isolated half-height lobes. Arrows point toward the array. The strip above the distance plot marks shared detections after 10 s. Each strength curve is scaled to its own maximum. "
             f"Epicentral distances are {dist.min():.1f}°–{dist.max():.1f}°.",
             165,
         ),
@@ -403,9 +403,10 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
 def movie(p, out, name, array, fields, series, mask, tag):
     """Animate three simultaneous source maps, bookended by their time integrals."""
     fig, axs = plt.subplots(1, 3, figsize=(10.8, 4.8), dpi=100)
-    fig.subplots_adjust(left=0.055, right=0.97, bottom=0.22, top=0.79, wspace=0.18)
-    fig.suptitle(title(p, name, array), fontsize=13, y=0.965)
-    heading = fig.text(0.5, 0.865, "", ha="center", fontsize=10)
+    fig.subplots_adjust(left=0.055, right=0.97, bottom=0.23, top=0.75, wspace=0.18)
+    from comparison_figures import calculated_magnitude
+    fig.suptitle(title(p, name, array)+"\nCalculated W-phase Mw = "+calculated_magnitude(p["ev"]), fontsize=12, y=0.944)
+    heading = fig.text(0.5, 0.815, "", ha="center", fontsize=10)
     artists = []
     dots = []
     strength_labels, trails = [], []
@@ -457,13 +458,8 @@ def movie(p, out, name, array, fields, series, mask, tag):
     bar = fig.colorbar(artists[0], cax=cax, orientation="horizontal")
     bar.ax.tick_params(labelsize=7)
     bar.set_label("Strength relative to this panel and frame", fontsize=8)
-    fig.text(
-        0.5,
-        0.018,
-        "Star marks the epicenter. Circles mark isolated lobes. Small dots mark other maxima. Integrated maps show the accepted path colored by time.",
-        ha="center",
-        fontsize=8,
-    )
+    from plot_paired_imaging import footer
+    footer(fig, "Circles mark isolated lobes. Small dots mark other maxima. Integrated maps show the accepted path colored by time.", left_axis=axs[0])
     w, h = fig.canvas.get_width_height()
     cmd = [
         "ffmpeg",

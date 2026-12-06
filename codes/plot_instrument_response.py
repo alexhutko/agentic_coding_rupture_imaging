@@ -232,7 +232,7 @@ def plot(event, work, results):
         f"M{ev['mag']:.1f} {ev['place']}, {region}, {array['fmin']:g}–{array['fmax']:g} Hz. "
         "Shading shows the counts image divided by its own maximum at the indicated second after origin. "
         "Contours mark half the peak power of each calibration. Circles and crosses locate their "
-        "maxima on a 0.5 km search. The star is the epicenter. The blue dashed line marks the plate boundary."
+        "maxima on a 0.5 km search. The blue dashed line marks the plate boundary."
     )
     if region == "GSN":
         caption += " Multiple half-power lobes allow the strongest grid point to change between distant locations."

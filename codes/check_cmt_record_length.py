@@ -76,7 +76,7 @@ def figure(root):
         ax.tick_params(labelsize=7)
     cb=fig.colorbar(ScalarMappable(norm=norm,cmap=cmap),cax=fig.add_axes([.32,.197,.36,.023]),orientation="horizontal")
     cb.set_label("Centroid time after origin (s)",fontsize=9)
-    caption(fig,"Lower-hemisphere beachballs show the deviatoric mechanisms. Area is proportional to scalar moment on the same scale in all panels. The star marks the hypocenter. The first-hour fit's northernmost centroid moves 1,131 km when fitted to separate stations.")
+    caption(fig,"Lower-hemisphere beachballs show the deviatoric mechanisms. Area is proportional to scalar moment on the same scale in all panels. The first-hour fit's northernmost centroid moves 1,131 km when fitted to separate stations.")
     save(fig,early,"Sumatra_first_hour_nine_hours_and_Tsai")
 
 

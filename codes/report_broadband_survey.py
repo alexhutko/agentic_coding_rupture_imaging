@@ -220,7 +220,8 @@ def report(work, out):
         zorder=3,
     )
     x, y = geo.xy(-98.4, 38.9)
-    ax.plot(x, y, "+", ms=14, mew=2.3, color="#173958", zorder=4)
+    ax.plot(x, y, "+", ms=16, mew=4.1, color="white", zorder=4)
+    ax.plot(x, y, "+", ms=14, mew=2.3, color=REGIONS["North America"][1], zorder=5)
     interior = (32 <= lat) & (lat <= 47) & (-110 <= lon) & (lon <= -87)
     ax.set_title(
         f"North America   ·   {interior.sum():,} returned stations in the central US (32–47°N, 110–87°W)",

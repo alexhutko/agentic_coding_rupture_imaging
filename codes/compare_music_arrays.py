@@ -160,7 +160,7 @@ def movie(out, prefix, ev, region, n, lat, lon, az, centers, maps, rows):
     fig.text(
         0.05,
         0.013,
-        "Star: epicenter. Arrow: array azimuth. Circle: maximum of this window.",
+        "The arrow points toward the array. The circle marks the MUSIC peak.",
         fontsize=7,
     )
     w, h = fig.canvas.get_width_height()
@@ -379,7 +379,7 @@ def run(name, code, root, out, options=None):
     )
     bx.set_yticklabels([station[i].split(".")[1] for i in ids], fontsize=6.5)
     bx.set_title("MCCC-shifted vertical P seismograms", fontsize=9)
-    cap = "Distances are relative to the catalog epicenter. Traces shown span the accepted range of first-P stack CCC, printed at right."
+    cap = "Traces shown span the accepted range of first-P stack CCC, printed at right."
     fig.text(0.05, 0.03, cap, fontsize=7)
     fig.savefig(out / (prefix + "_data.png"), dpi=190)
     fig.savefig(out / (prefix + "_data.pdf"))

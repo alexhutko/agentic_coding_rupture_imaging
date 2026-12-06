@@ -190,7 +190,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
     fig.subplots_adjust(
         left=0.055, right=0.975, top=0.835, bottom=0.185, hspace=0.48, wspace=0.32
     )
-    fig.suptitle(event_title(event), fontsize=16, y=0.978, fontweight="bold")
+    fig.suptitle(event_title(event), fontsize=15, y=0.951, fontweight="bold")
     phase = fig.text(
         0.5,
         0.90,
@@ -294,14 +294,8 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
     )
     cb.set_label("Time after origin (s)", fontsize=8, labelpad=1)
     cb.ax.tick_params(labelsize=7)
-    fig.text(
-        0.5,
-        0.025,
-        "P-wave panels show centers of compact sources. Arrows point toward each array. The star marks the catalog hypocenter.\n"
-        "Beachball area gives subevent moment on the integrated maps and moment rate in each time slice. † Location sensitive to station selection.",
-        ha="center",
-        fontsize=8,
-    )
+    from plot_paired_imaging import footer
+    footer(fig, "P-wave panels show centers of compact sources. Arrows point toward each array. Beachball area gives subevent moment on the integrated maps and moment rate in each time slice. A dagger marks a location sensitive to station selection.", left_axis=axes[0,0])
     stem = tag + "_four_methods" + ("_common_band" if policy == "common" else "")
     fig.savefig(out / (stem + ".pdf"))
     fig.savefig(out / (stem + ".png"), dpi=190)

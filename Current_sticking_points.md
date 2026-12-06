@@ -2,6 +2,10 @@
 
 **Investigator review.** The dated [Working Decisions](Working_Decisions.md) page has side-by-side evidence for time colors, movie layouts, first-P polarity, station coverage, and flagging weak arrays. The Denali Pacific result remains visible pending that decision. [Live status](STATUS_detailed.md)
 
+## 5 December 2026 · Array quality
+
+The catalog keeps weak arrays for inspection. The Denali Pacific CS result has zero agreeing locations in 17 seconds when both station halves have isolated peaks. Tohoku North America has 42 in 42. The comparison gives the number of stations, the denominator and the location differences. The cutoff for excluding an array remains an investigator decision. [Station-split figures and measurements](validation/cs-array-quality/README.md)
+
 ## Where interpretation remains uncertain
 
 | Earthquake and observations | What the data support |

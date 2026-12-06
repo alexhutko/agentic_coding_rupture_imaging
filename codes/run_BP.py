@@ -1275,6 +1275,7 @@ def main():
                     min_sep=0.0,
                 )
             )
+    jobs = bp_data.distinct_array_names(jobs)
     if args.only_array:
         jobs = [job for job in jobs if job["name"] == args.only_array]
     if not jobs:

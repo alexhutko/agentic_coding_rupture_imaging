@@ -132,7 +132,7 @@ def movie(args):
         f"M7.9 Wenchuan, China, 12 May 2008. {REGION[region]} with 100 stations (top) and 25 (bottom). "
         "Columns show the full Hann tapers and four cutoffs applied to both the 5 s power estimate and the 10 s power average. "
         "Each one-second map shows 0.25–1 Hz second-root beam power relative to that run’s event maximum. "
-        "The open circle marks a compact isolated maximum above 5%, the small dot marks other maxima, the star is the epicenter and the arrow points toward the array. "
+        "The open circle marks a compact isolated maximum above 5%, the small dot marks other maxima, and the arrow points toward the array. "
         "Dashed blue lines show mapped plate boundaries. The opening and closing maps give the time sum scaled to its own maximum. All maps share the same geographic bounds.\n"
     )
     print(stem, flush=True)
@@ -241,7 +241,7 @@ def snapshots(inputs, work, dest):
     caption = (
         "M7.9 Wenchuan, China, 12 May 2008. Left to right, full Hann tapers and 20% and 50% cutoffs on both the 5 s and 10 s averages. "
         "The upper panels show 0.25–1 Hz second-root beam power for the 100-station Alaskan array at 27 s, scaled to each run’s event maximum as in the movies. "
-        "Brown contours mark 12% power, the first light-brown color measured in this test. The star is the epicenter. "
+        "Brown contours mark 12% power, the first light-brown color measured in this test. "
         "Lower panels enlarge the weak 99 s source from the 100-station European array. All three use the largest power at 99 s across the three panels as their common color scale. "
         "Circles mark each 2 km grid maximum, crosses in the lower panels mark the untrimmed 2 km grid location, and arrows point toward the array.\n"
     )

@@ -9,6 +9,8 @@
 | Include equal and quality-weighted array locations and both combined movies wherever two arrays resolve a common source time. Flag weak results for review. | [Denali](decisions/figures/Denali_equal_and_quality_weighted_arrays.png) · [Independent CS station halves](validation/cs-array-quality/README.md) |
 | Test calibrated P times on Wenchuan, Tohoku and Sumatra–Andaman as well as Gorkha. | [Withheld locations](validation/sebp/README.md#four-mainshocks) |
 | Show station fits for each W-phase magnitude, use ±0.8 for the residual plots and order earthquakes by magnitude. | [W-phase guide](guides/wphase.md) |
+| Compare BP stack orders on Tohoku and Sumatra. Use a closer map for a well-defined track and include relative peak amplitude through time. | [BP roots, amplitude histories and movies](validation/bp-roots/README.md) |
+| Recheck Australian waveform availability for Gorkha. | [13 and 47 stations, P records and three-method movies](validation/gorkha-australia/README.md#expanded-australian-array) |
 
 ## 2026-12-05 19:10 PST · For review
 

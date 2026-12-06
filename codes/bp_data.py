@@ -311,6 +311,35 @@ def geographic_arrays(sta, available, names, halfwidth, min_n):
     return result
 
 
+def distinct_array_names(jobs):
+    """Keep distinct station apertures that have the same rounded source azimuth.
+
+    At Nicobar a 28-station azimuth window and the 24 stations inside Australia
+    both received the name AU_az130. Each needs its own station list and image.
+    The first array keeps its established name. Repeated copies of the same
+    regional station set produce only one image.
+    """
+    apertures = set()
+    names = set()
+    selected = []
+    for job in jobs:
+        stations = (job["name"], job["kind"], frozenset(job["idx"]))
+        if stations in apertures:
+            continue
+        apertures.add(stations)
+        name = job["name"]
+        if name in names:
+            region, bearing = name.rsplit("_az", 1)
+            number = 2
+            while f"{region}_aperture{number}_az{bearing}" in names:
+                number += 1
+            name = f"{region}_aperture{number}_az{bearing}"
+            job = dict(job, name=name)
+        names.add(name)
+        selected.append(job)
+    return selected
+
+
 def fixed_arrays(sta, available, ev, names, az_halfwidth, min_n):
     """
     Arrays as in the EarthScope archive: stations within az_halfwidth of
