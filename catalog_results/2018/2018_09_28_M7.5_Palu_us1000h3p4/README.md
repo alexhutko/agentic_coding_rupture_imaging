@@ -6,6 +6,18 @@ Origin 2018-09-28T10:02:45.250000Z at -0.256°, 119.846°, depth 20.0 km. [USGS 
 
 Station coverage for the M7.5 Palu, Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Palu_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | — |
+| +30 min | 11 | 99.3° | 7.741 | 64.6% |
+| +45 min | 17 | 60.2° | 7.731 | 63.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2018_09_28_M7.5_Palu_us1000h3p4/2018_09_28_M7.5_Palu_us1000h3p4_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_09_28_M7.5_Palu_us1000h3p4/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_09_28_M7.5_Palu_us1000h3p4/full/README.md)
 
 [Development arrays and independent comparisons](../../../reference_results/2018_09_28_M7.5_Palu_us1000h3p4/README.md)

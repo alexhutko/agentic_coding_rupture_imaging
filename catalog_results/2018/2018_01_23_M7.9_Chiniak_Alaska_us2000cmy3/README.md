@@ -6,6 +6,18 @@ Origin 2018-01-23T09:31:40.890000Z at 56.004°, -149.166°, depth 14.1 km. [USGS
 
 Station coverage for the M7.9 Chiniak Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Chiniak_Alaska_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 11 | 104.2° | 7.950 | 84.8% |
+| +30 min | 33 | 66.7° | 8.011 | 70.8% |
+| +45 min | 40 | 44.9° | 7.990 | 70.4% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/full/README.md)
 
 Chiniak Alaska. Figure 5. All arrays for the event of 2018-01-23T09:31:40 (M 7.9). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Chiniak_Alaska_fig5_arrays.pdf)
