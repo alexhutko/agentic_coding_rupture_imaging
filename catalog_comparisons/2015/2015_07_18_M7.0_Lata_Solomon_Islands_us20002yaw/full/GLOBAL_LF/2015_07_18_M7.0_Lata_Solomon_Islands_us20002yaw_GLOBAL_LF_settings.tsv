@@ -1,6 +1,7 @@
 quantity	value
 event	2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.05, 0.25)
 fourier_bins_Hz	0.05,0.1,0.15,0.2,0.25
@@ -12,12 +13,14 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-4.34 6.66
 travel_time_model	iasp91
 bounds_lon_lat	164.17164984015494 166.11015015984503 -11.354523140570194 -9.447876859429805
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	1.9952623149688788
 waveform_dt_s	0.02
 absolute_beam_dt_s	1.04
 window_s	40.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	25
 minimum_first_P_CCC	0.45
