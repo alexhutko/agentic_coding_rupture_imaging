@@ -54,8 +54,8 @@ Sorted by mag, descending.
 | 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 38 | 9 |
 | 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 18 | 4 |
 | 2016-03-02 | [Southwest of Sumatra Indonesia](../2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | 7.8 | 22 | 5 |
-| 2015-05-30 | [Bonin Islands Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 38 | 9 |
-| 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 14 | 3 |
+| 2015-05-30 | [Bonin Islands Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 42 | 10 |
+| 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 22 | 5 |
 | 2012-10-28 | [Prince Rupert Canada](../2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md) | 7.8 | 30 | 7 |
 | 2010-10-25 | [Sungai Penuh Indonesia](../2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md) | 7.8 | 30 | 7 |
 | 2010-04-06 | [Sinabang Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 7.8 | 38 | 9 |
@@ -100,7 +100,7 @@ Sorted by mag, descending.
 | 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md) | 7.6 | 22 | 5 |
 | 2019-05-14 | [Kokopo Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) | 7.6 | 26 | 6 |
 | 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 14 | 3 |
-| 2015-11-24 | [Inapari Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 7.6 | 18 | 4 |
+| 2015-11-24 | [Inapari Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 7.6 | 22 | 5 |
 | 2015-11-24 | [Inapari Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) | 7.6 | 18 | 4 |
 | 2014-04-12 | [Kirakira Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md) | 7.6 | 26 | 6 |
 | 2012-09-05 | [Hojancha Costa Rica](../2012/2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw/README.md) | 7.6 | 14 | 3 |
@@ -163,7 +163,7 @@ Sorted by mag, descending.
 | 2021-03-04 | [Kermadec Islands New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 34 | 8 |
 | 2020-06-23 | [Santa Maria Xadani Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/README.md) | 7.4 | 14 | 3 |
 | 2020-06-18 | [South of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 18 | 4 |
-| 2016-08-19 | [South Georgia Island region](../2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | 18 | 4 |
+| 2016-08-19 | [South Georgia Island region](../2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | 22 | 5 |
 | 2014-04-13 | [Kirakira Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | 7.4 | 22 | 5 |
 | 2013-05-23 | [Vaini Tonga](../2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | 7.4 | 14 | 3 |
 | 2012-11-07 | [Champerico Guatemala](../2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/README.md) | 7.4 | 22 | 5 |
@@ -203,7 +203,7 @@ Sorted by mag, descending.
 | 2018-08-21 | [Carupano Venezuela](../2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/README.md) | 7.3 | 26 | 6 |
 | 2017-11-12 | [Alabja Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/README.md) | 7.3 | 22 | 5 |
 | 2017-01-10 | [Tabiauan Philippines](../2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md) | 7.3 | 10 | 2 |
-| 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/README.md) | 7.3 | 30 | 7 |
+| 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/README.md) | 7.3 | 38 | 9 |
 | 2014-10-14 | [Intipuca El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) | 7.3 | 22 | 5 |
 | 2013-07-15 | [South Sandwich Islands region](../2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) | 7.3 | 18 | 4 |
 | 2013-07-07 | [Kokopo Papua New Guinea](../2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/README.md) | 7.3 | 22 | 5 |
@@ -237,7 +237,7 @@ Sorted by mag, descending.
 | 2019-07-14 | [Sofifi Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | 7.2 | 26 | 6 |
 | 2018-02-16 | [Pinotepa de Don Luis Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) | 7.2 | 18 | 4 |
 | 2016-08-12 | [Southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
-| 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | 14 | 3 |
+| 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | 18 | 4 |
 | 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 42 | 10 |
 | 2015-12-07 | [Murghob Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | 7.2 | 26 | 6 |
 | 2014-04-18 | [Coyuquilla Norte Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/README.md) | 7.2 | 18 | 4 |
@@ -293,7 +293,7 @@ Sorted by mag, descending.
 | 2016-08-29 | [North of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
 | 2016-01-24 | [Pedro Bay Alaska](../2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) | 7.1 | 14 | 3 |
 | 2015-12-04 | [Southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 7.1 | 22 | 5 |
-| 2015-10-20 | [Port Olry Vanuatu](../2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) | 7.1 | 18 | 4 |
+| 2015-10-20 | [Port Olry Vanuatu](../2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) | 7.1 | 22 | 5 |
 | 2015-05-07 | [Panguna Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | 7.1 | 14 | 3 |
 | 2015-02-13 | [Northern Mid Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 30 | 7 |
 | 2014-11-15 | [Ternate Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 38 | 9 |
@@ -364,8 +364,8 @@ Sorted by mag, descending.
 | 2016-04-28 | [Norsup Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 7.0 | 14 | 3 |
 | 2016-04-15 | [Kumamoto Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 7.0 | 14 | 3 |
 | 2015-09-16 | [Illapel Chile](../2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/README.md) | 7.0 | 5 | 1 |
-| 2015-07-27 | [Abepura Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 7.0 | 30 | 7 |
-| 2015-07-18 | [Lata Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/README.md) | 7.0 | 18 | 4 |
+| 2015-07-27 | [Abepura Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 7.0 | 34 | 8 |
+| 2015-07-18 | [Lata Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/README.md) | 7.0 | 26 | 6 |
 | 2015-06-17 | [Southern Mid Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | 7.0 | 10 | 2 |
 | 2015-02-27 | [Maumere Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 38 | 9 |
 | 2014-10-09 | [Southern East Pacific Rise](../2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | 7.0 | 22 | 5 |

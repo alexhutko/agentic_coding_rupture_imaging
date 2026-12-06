@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 8,854 figures and 2,021 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 8,902 figures and 2,033 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -245,19 +245,19 @@ Select any column heading to sort the table.
 | 2015-02-13 | [Northern Mid Atlantic Ridge](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 30 | 7 |
 | 2015-02-27 | [Maumere Indonesia](2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 38 | 9 |
 | 2015-03-29 | [Kokopo Papua New Guinea](2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/README.md) | 7.5 | 26 | 6 |
-| 2015-04-25 | [Gorkha, Nepal](2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 14 | 3 |
+| 2015-04-25 | [Gorkha, Nepal](2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 22 | 5 |
 | 2015-05-05 | [Kokopo Papua New Guinea](2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/README.md) | 7.5 | 18 | 4 |
 | 2015-05-07 | [Panguna Papua New Guinea](2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | 7.1 | 14 | 3 |
-| 2015-05-12 | [Nepal](2015/2015_05_12_M7.3_Nepal_us20002ejl/README.md) | 7.3 | 30 | 7 |
-| 2015-05-30 | [Bonin Islands Japan region](2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 38 | 9 |
+| 2015-05-12 | [Nepal](2015/2015_05_12_M7.3_Nepal_us20002ejl/README.md) | 7.3 | 38 | 9 |
+| 2015-05-30 | [Bonin Islands Japan region](2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 42 | 10 |
 | 2015-06-17 | [Southern Mid Atlantic Ridge](2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | 7.0 | 10 | 2 |
-| 2015-07-18 | [Lata Solomon Islands](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/README.md) | 7.0 | 18 | 4 |
-| 2015-07-27 | [Abepura Indonesia](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 7.0 | 30 | 7 |
+| 2015-07-18 | [Lata Solomon Islands](2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/README.md) | 7.0 | 26 | 6 |
+| 2015-07-27 | [Abepura Indonesia](2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 7.0 | 34 | 8 |
 | 2015-09-16 | [Illapel, Chile](2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md) | 8.3 | 26 | 6 |
 | 2015-09-16 | [Illapel Chile](2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/README.md) | 7.0 | 5 | 1 |
-| 2015-10-20 | [Port Olry Vanuatu](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) | 7.1 | 18 | 4 |
+| 2015-10-20 | [Port Olry Vanuatu](2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) | 7.1 | 22 | 5 |
 | 2015-10-26 | [Hindu Kush region Afghanistan](2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md) | 7.5 | 10 | 2 |
-| 2015-11-24 | [Inapari Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 7.6 | 18 | 4 |
+| 2015-11-24 | [Inapari Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 7.6 | 22 | 5 |
 | 2015-11-24 | [Inapari Peru](2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) | 7.6 | 18 | 4 |
 | 2015-12-04 | [Southeast Indian Ridge](2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 7.1 | 22 | 5 |
 | 2015-12-07 | [Murghob Tajikistan](2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | 7.2 | 26 | 6 |
@@ -267,10 +267,10 @@ Select any column heading to sort the table.
 | 2016-04-15 | [Kumamoto Japan](2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 7.0 | 14 | 3 |
 | 2016-04-16 | [Muisne Ecuador](2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 18 | 4 |
 | 2016-04-28 | [Norsup Vanuatu](2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 7.0 | 14 | 3 |
-| 2016-05-28 | [South Sandwich Islands region](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | 14 | 3 |
+| 2016-05-28 | [South Sandwich Islands region](2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | 18 | 4 |
 | 2016-07-29 | [Pagan region Northern Mariana Islands](2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 42 | 10 |
 | 2016-08-12 | [Southeast of the Loyalty Islands](2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
-| 2016-08-19 | [South Georgia Island region](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | 18 | 4 |
+| 2016-08-19 | [South Georgia Island region](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | 22 | 5 |
 | 2016-08-29 | [North of Ascension Island](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
 | 2016-09-01 | [Gisborne New Zealand · Too few usable stations for an array](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/README.md) | 7.0 | 0 | 0 |
 | 2016-11-13 | [Kaikōura, New Zealand](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 38 | 9 |
