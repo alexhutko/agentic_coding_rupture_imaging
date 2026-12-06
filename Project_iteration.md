@@ -4,7 +4,7 @@ The dated notes document successive implementations, including the withdrawn Pal
 
 ## 6 December 2026 UTC · Map geometry, P-window selection and array repeatability
 
-The investigator identified stretched maps, a clipped Alaska symbol, missing Australian stations for Gorkha, and a weak Denali Pacific image. The [dated working decisions](Working_Decisions.md) compare the original and revised figures. The Hubbard Glacier test separates missing seismograms from rejection by CCC. The Denali test compares disjoint station halves and checks combined tracks against field-mapped surface rupture. Full event pages now include radial migration for every retained array.
+The investigator identified stretched maps, a clipped Alaska symbol, missing Australian stations for Gorkha, and a weak Denali Pacific image. The [dated working decisions](Working_Decisions.md) compare the original and revised figures. The Hubbard Glacier test separates missing seismograms from rejection by CCC. The Denali test compares disjoint station halves and checks combined tracks against field-mapped surface rupture. Full event pages now include radial migration for every retained array. A second-root control reproduced the catalog peak at all 247,121 source times across 1,838 arrays. The W-phase guide now reports coverage and errors for each of the 401 earthquakes.
 
 ## December 5, 2026 UTC · Source time and station availability
 
