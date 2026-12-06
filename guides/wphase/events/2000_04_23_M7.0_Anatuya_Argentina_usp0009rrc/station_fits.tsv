@@ -1,0 +1,7 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+II.EFI.00	-51.6753	-58.0637	23.63	172.33	4.82	unavailable
+II.NNA.00	-11.9875	-76.8422	20.77	318.65	12.5	unavailable
+II.SHEL.00	-15.9594	-5.7455	54.0	89.68	3.15	unavailable
+IU.DWPF.00	28.1103	-81.4327	58.82	340.93	3.14	unavailable
+IU.PAYG.00	-0.6742	-90.2861	37.91	311.72	8.29	unavailable
+IU.SDV.00	8.8839	-70.634	37.7	347.59	2.15	unavailable
