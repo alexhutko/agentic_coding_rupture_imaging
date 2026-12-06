@@ -11,7 +11,7 @@ DK	3	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/network
 EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
 ES	11	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 FR	2	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
-G	9	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+G	10	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	26	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GR	19	German Regional Seismic Network	10.25928/mbx6-hr74	https://www.fdsn.org/networks/detail/GR/
 H2	1	Hawaii 2 Observatory		https://www.fdsn.org/networks/detail/H2/
@@ -20,7 +20,7 @@ IC	10	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/n
 II	9	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IM	1	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
 IS	1	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
-IU	30	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	32	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 KN	10	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
 LB	1	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
 LD	7	Lamont-Doherty Cooperative Seismographic Network	10.7914/SN/LD	https://www.fdsn.org/networks/detail/LD/
@@ -33,7 +33,7 @@ NR	11	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
 NS	3	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 OE	5	Austrian Seismic Network	10.7914/SN/OE	https://www.fdsn.org/networks/detail/OE/
 PN	10	PEPP-Indiana		https://www.fdsn.org/networks/detail/PN/
-PS	1	Pacific21		https://www.fdsn.org/networks/detail/PS/
+PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 SL	3	Seismic Network of the Republic of Slovenia	10.7914/SN/SL	https://www.fdsn.org/networks/detail/SL/
 SP	14	South Carolina Earth Physics Project	10.7914/SN/SP	https://www.fdsn.org/networks/detail/SP/
 TW	10	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org/networks/detail/TW/
@@ -50,7 +50,7 @@ YL	6	Himalayan Seismotectonics, Nepal and Tibet	10.7914/SN/YL_2001	https://www.f
 ZC	8	TEDESE		https://www.fdsn.org/networks/detail/ZC_2001/
 ZI	5	Polynesian Lithosphere and Upper Mantle Experiment (PLUME)	10.15778/RESIF.ZI2001	https://www.fdsn.org/networks/detail/ZI_2001/
 ZO	6	Transalp II		https://www.fdsn.org/networks/detail/ZO_2002/
-ZQ	19	NCISP2	10.7914/SN/ZQ_2001	https://www.fdsn.org/networks/detail/ZQ_2001/
+ZQ	21	NCISP2	10.7914/SN/ZQ_2001	https://www.fdsn.org/networks/detail/ZQ_2001/
 ZS	7	CENMOVE		https://www.fdsn.org/networks/detail/ZS_2002/
 ZV	19	BOHEMA		https://www.fdsn.org/networks/detail/ZV_2001/
 ZZ	12	CYCLADES	10.14470/MM7557265463	https://www.fdsn.org/networks/detail/ZZ_2002/
