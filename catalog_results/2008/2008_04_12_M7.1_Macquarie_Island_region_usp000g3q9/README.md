@@ -8,15 +8,17 @@ Station coverage for the M7.1 Macquarie Island region earthquake. Colors identif
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 11 | 78.7° | 7.322 | 48.6% |
-| +45 min | 15 | 78.7° | 7.361 | 44.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 7 | — |
+| +30 min | 11 | 78.7° | 7.322 | 7 | 48.6% |
+| +45 min | 15 | 78.7° | 7.361 | 7 | 44.0% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000g3q9&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md)
 

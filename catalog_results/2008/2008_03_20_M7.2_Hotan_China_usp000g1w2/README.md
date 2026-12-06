@@ -8,15 +8,17 @@ Station coverage for the M7.2 Hotan China earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 14 | 98.5° | 7.167 | 84.3% |
-| +30 min | 22 | 81.1° | 7.158 | 77.9% |
-| +45 min | 23 | 81.1° | 7.159 | 75.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 14 | 98.5° | 7.167 | 7 | 84.3% |
+| +30 min | 22 | 81.1° | 7.158 | 7 | 77.9% |
+| +45 min | 23 | 81.1° | 7.159 | 7 | 75.5% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000g1w2&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_03_20_M7.2_Hotan_China_usp000g1w2/2008_03_20_M7.2_Hotan_China_usp000g1w2_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md)
 

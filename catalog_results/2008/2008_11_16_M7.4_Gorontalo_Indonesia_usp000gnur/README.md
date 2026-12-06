@@ -8,15 +8,17 @@ Station coverage for the M7.4 Gorontalo Indonesia earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 72.7° | 7.309 | 93.6% |
-| +30 min | 21 | 62.2° | 7.304 | 77.9% |
-| +45 min | 23 | 62.2° | 7.304 | 82.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 72.7° | 7.309 | 7.4 | 93.6% |
+| +30 min | 21 | 62.2° | 7.304 | 7.4 | 77.9% |
+| +45 min | 23 | 62.2° | 7.304 | 7.4 | 82.9% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gnur&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md)
 

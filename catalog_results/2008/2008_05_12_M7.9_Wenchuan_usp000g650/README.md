@@ -8,15 +8,17 @@ Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the re
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 18 | 66.8° | 7.882 | 73.9% |
-| +30 min | 37 | 37.3° | 7.859 | 63.3% |
-| +45 min | 54 | 25.6° | 7.823 | 73.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 18 | 66.8° | 7.882 | 8 | 73.9% |
+| +30 min | 37 | 37.3° | 7.859 | 8 | 63.3% |
+| +45 min | 54 | 25.6° | 7.823 | 8 | 73.1% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000g650&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_05_12_M7.9_Wenchuan_usp000g650/2008_05_12_M7.9_Wenchuan_usp000g650_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/README.md)
 
