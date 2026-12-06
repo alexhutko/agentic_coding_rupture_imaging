@@ -330,6 +330,7 @@ def run(folder, array, center, output):
                         east_km=pred[0] if valid else "",
                         north_km=pred[1] if valid else "",
                         error_km=np.linalg.norm(pred - target) if valid else "",
+                        supported=int(valid),
                     )
                 )
         fields = (
@@ -344,6 +345,7 @@ def run(folder, array, center, output):
             "east_km",
             "north_km",
             "error_km",
+            "supported",
         )
         table(output / (method + "_withheld.tsv"), fields, rows)
         table(

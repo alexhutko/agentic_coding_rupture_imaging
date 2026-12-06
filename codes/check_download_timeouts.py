@@ -237,6 +237,8 @@ def report(today, controls, work, test_times):
         )
     lines += [
         "",
+         "After 280, 560 or 840 s, no new request starts. A download already in progress can take up to 20, 40 or 60 s more, respectively.",
+        "",
         f"Standard timeouts returned more stations than double in {standard_ahead} of {len(counts_by_minute)} individual minutes. The totals above count distinct stations across all six minutes. [Counts for each minute](test_minutes.tsv)",
         "",
         "## Which stations did we expect?",
@@ -255,7 +257,7 @@ def report(today, controls, work, test_times):
         "",
         "## What happened when every search stopped at 280 seconds?",
         "",
-        "In the earlier comparison the same six UTC minutes returned 5,117 stations at standard timeouts, 5,178 at double (+1.19%) and 4,945 at triple (−3.36%). All 18 searches hit the same 280 s limit. [Counts for each minute](fixed_budget_minutes.tsv) · [Station-by-station returns](fixed_budget_station_returns.tsv)",
+        "The November 27–29, 2026 comparison returned 5,117 stations at standard timeouts, 5,178 at double (+1.19%) and 4,945 at triple (−3.36%). All 18 searches hit the same 280 s limit. [Counts for each minute](fixed_budget_minutes.tsv) · [Station-by-station returns](fixed_budget_station_returns.tsv)",
         "",
         "## Why did the earlier test give different counts?",
         "",

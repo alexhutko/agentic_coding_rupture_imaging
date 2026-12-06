@@ -10,7 +10,7 @@ import sys
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from resource_monitoring.common import REPO, PROJECT, STATE, write
+from resource_monitoring.common import REPO, PROJECT, STATE, lock as file_lock, write
 from resource_monitoring.print_docs import print_docs
 from resource_monitoring.publish_catalog import git_release
 
@@ -115,28 +115,35 @@ def update():
             target / "daily_expected_stations.tsv",
             target / "daily_control_minutes.tsv",
         ]
-        if not weekly.exists():
-            for file in (
-                "control_minutes.tsv",
-                "expected_stations.tsv",
-                "test_minutes.tsv",
-                "station_returns.tsv",
-                "README.md",
-            ):
-                write(target / file, (work / file).read_bytes(), 0o644)
-                files.append(target / file)
-            doc = "validation/download-timeouts/README.md"
-            decisions = REPO / "Working_Decisions.md"
-            update_working_decisions(decisions, target / "station_returns.tsv", week, datetime.now(timezone.utc))
-            print_docs([doc, decisions.name])
-            files.extend([REPO / "pdfs/validation/download-timeouts/README.pdf", decisions,
-                          REPO / "pdfs/Working_Decisions.pdf"])
-        tip = git_release(
-            [str(p.relative_to(REPO)) for p in files],
-            f"Publish the {today} waveform control and measured station returns",
-        )
+        weekly_report = not weekly.exists()
+        with file_lock(STATE / "working-decisions.lock"):
+            if weekly_report:
+                for file in (
+                    "control_minutes.tsv",
+                    "expected_stations.tsv",
+                    "test_minutes.tsv",
+                    "station_returns.tsv",
+                    "README.md",
+                ):
+                    write(target / file, (work / file).read_bytes(), 0o644)
+                    files.append(target / file)
+                guide = "validation/download-timeouts/README.md"
+                decisions = REPO / "Working_Decisions.md"
+                update_working_decisions(
+                    decisions, target / "station_returns.tsv", week, datetime.now(timezone.utc)
+                )
+                print_docs([guide, decisions.name])
+                files.extend([
+                    REPO / "pdfs/validation/download-timeouts/README.pdf",
+                    decisions,
+                    REPO / "pdfs/Working_Decisions.pdf",
+                ])
+            tip = git_release(
+                [str(p.relative_to(REPO)) for p in files],
+                f"Publish the {today} waveform control and measured station returns",
+            )
         write(work / "published", tip + "\n")
-        if not weekly.exists():
+        if weekly_report:
             write(weekly, str(today) + " " + tip + "\n")
 
 

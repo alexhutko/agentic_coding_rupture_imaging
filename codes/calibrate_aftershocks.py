@@ -355,7 +355,7 @@ def validate(event, array, roster, band, records, directory, model_cache):
                     uncorrected_offset_km=error,
                 )
             )
-    table(directory / "location_quality.tsv", ("event", "coherent_first_P", "result", "location_error_km"), quality)
+    table(directory / "location_quality.tsv", ("event", "coherent_first_P", "location_error_km", "result"), quality)
     if pairs:
         table(directory / "locations.tsv", tuple(pairs[0]), pairs)
     if len(pairs) < 4:

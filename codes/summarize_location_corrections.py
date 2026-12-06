@@ -51,6 +51,7 @@ def width_errors(events, center):
                 ordinary_km=np.linalg.norm(apparent[i] - catalog[i]),
                 error_50_km=errors[0] if np.isfinite(errors[0]) else "",
                 error_100_km=errors[1] if np.isfinite(errors[1]) else "",
+                supported_at_both_lengths=int(np.isfinite(errors).all()),
             )
         )
     return output
@@ -213,6 +214,7 @@ def summary(source, repo):
         y=0.97,
     )
     descriptive = []
+    density_max = max((float(v[k]) for v in widths if v["error_50_km"] != "" and v["error_100_km"] != "" for k in ("error_50_km","error_100_km")), default=1.)
     for axis, method in zip(ax, ("BP", "MUSIC"), strict=True):
         selected = [v for v in widths if v["method"] == method]
         sizes = [
@@ -244,7 +246,7 @@ def summary(source, repo):
                 zorder=2,
             )
             descriptive.append(
-                f"{method} had {len(matched)} paired tests, with median errors of {med[0]:.1f} and {med[1]:.1f} km at 50 and 100 km."
+                f"{method} had {len(matched)} paired {'test' if len(matched)==1 else 'tests'}, with median errors of {med[0]:.1f} and {med[1]:.1f} km at 50 and 100 km."
             )
         else:
             axis.text(
@@ -268,7 +270,8 @@ def summary(source, repo):
             ],
             ylabel="Withheld epicentral error (km)",
         )
-        axis.set_title(f"{method} · {len(matched)} paired comparisons", fontsize=10)
+        axis.set_ylim(0, max(1., 1.15*density_max))
+        axis.set_title(f"{method} · {len(matched)} paired {'comparison' if len(matched)==1 else 'comparisons'}", fontsize=10)
         axis.tick_params(labelsize=8)
     fig.text(
         0.09,
