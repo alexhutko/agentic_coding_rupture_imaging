@@ -4,6 +4,8 @@ A first-P pick on a broadband seismogram can fall on another cycle after filteri
 
 ![Frequency dependence of MCCC-aligned P at Wharton and Wenchuan](Wharton_Wenchuan_P_passbands.png)
 
+The bold bottom trace is the arithmetic stack of every accepted first P in that panel. Only a sample of individual traces is shown.
+
 **2012-04-11 M8.6 Wharton Basin, Australia (N=59 and 64), and 2008-05-12 M7.9 Wenchuan, Alaska (N=102 in both bands).** Each row shows the same seven stations after MCCC. Shading marks the correlation window. Numbers give each trace’s correlation with the stack of the other accepted stations. The amplitude scale is the same in both panels after peak normalization. [Figure PDF](Wharton_Wenchuan_P_passbands.pdf) · [Band measurements for twelve station sets](band_survey.tsv)
 
 | Earthquake and array | Band (Hz) | Accepted | Median first-P CCC | Median peak SNR |

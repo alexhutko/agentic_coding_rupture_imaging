@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-06 22:30 UTC · Taiwan passband
+
+For M8.4 Bengkulu, Taiwan retained 27 stations at 0.25–1 Hz, 15 at 0.5–1.5 Hz and 13 at 0.5–2 Hz. None of the three bands produced an isolated interior peak above 5% in BP, MUSIC or CS. Keep 0.25–1 Hz as the starting band for this array. [Point-source responses](validation/regional-arrays/TW/Bengkulu_Taiwan_point_source_passbands.png) · [Seismograms and movies](validation/regional-arrays/README.md)
+
+At Mandalay the old West Asia overview showed a pairwise MCCC of 0.22. The smallest correlation with the aligned stack was 0.67 in that matched run. Use the stack correlation for regional station colors. [Mandalay alignment measurements](validation/passband-selection/Mandalay_West_Asia_alignment.tsv)
+
 ## 2026-12-06 22:09 UTC · Download limits, calibration and figure conventions
 
 | Decision | Evidence or current test |
@@ -8,7 +14,7 @@
 | Try 12 nearby earthquakes and up to 100 stations per calibration earthquake. Use independent earthquakes to compare station travel times, one spatial shift and a map of shifts. | Measuring two arrays each for Gorkha, Wenchuan, Haiti, Tohoku, Denali and Mandalay. [Earlier location tests](validation/sebp/README.md) |
 | Use third-root BP in the station-weight and correction comparisons. MUSIC has its own spectral estimator. Show the effect of each option on the same mainshock stations. | [Weights and corrections](validation/station-treatments/README.md) · [Stacking roots](validation/bp-roots/README.md) |
 | Report calculated W-phase Mw to two decimal places. At Maule the +20, +30 and +45 min estimates are 8.71, 8.68 and 8.76. Positive variance reduction means the inversion explains some of the waveform variance. | [Maule W-phase fits](catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) · [Variance reduction](guides/wphase.md) |
-| Show the arithmetic stack below the first-P traces. Use a multicolor station correlation scale. | [First-P seismograms](validation/passbands/Wharton_Wenchuan_P_passbands.png) · [Data selection](guides/station-selection.md) |
+| Show the arithmetic stack below the first-P traces. Use a multicolor station correlation scale. | [First-P seismograms](validation/passband-selection/Wharton_Wenchuan_P_passbands.png) · [Data selection](guides/station-selection.md) |
 
 ## 2026-12-06 06:14 UTC
 
@@ -50,7 +56,7 @@ Use N=3 for production BP. The first-P data figure shows individual traces and t
 | Dec 5 | Full is the catalog default. Matched panels use BP, MUSIC, CS, then CMT when available. Compare tracks on the same stations and spatial reference. | [Four-method results](paper/comparisons/README.md) · [Wenchuan, 102 Alaska stations](paper/comparisons/Wenchuan/Wenchuan_four_methods.png) |
 | Dec 4 | Test nearby earthquakes for a slowness correction. Use it only when withheld locations support it. Default to BP trace normalization and density weighting in matched P comparisons. | [Gorkha calibration](validation/sebp/Gorkha_MUSIC_mainshock_and_calibration.png) · [Station weights](validation/station-treatments/Gorkha_EU_az315_MUSIC_station_weights.png) |
 | Dec 4 | Compare rupture direction, extent and speed on the same stations. CS power and MUSIC power are relative. Use beachballs for moment tensors and compare their locations with published solutions. | [Published centroid comparison](validation/multi-cmt/Wharton_Kaikoura_Sumatra_published_centroids.png) · [MUSIC timing](validation/music-timing/Tohoku_MUSIC_timing.png) |
-| Dec 4 | Try Alaska, Japan–Korea, Australia, Taiwan, South America and other coherent arrays when direct P is available. Verify open data by requesting seismograms. | [Regional station maps](validation/regional-arrays/Vanuatu_Bengkulu_Illapel_Tadine_Mandalay_station_arrays.png) · [Asian archives and access](guides/asian-arrays.md) |
+| Dec 4 | Try Alaska, Japan–Korea, Australia, Taiwan, South America and other coherent arrays when direct P is available. Verify open data by requesting seismograms. | [Regional station maps](validation/regional-arrays/Regional_arrays_M7.8_and_larger.png) · [Asian archives and access](guides/asian-arrays.md) |
 | Dec 3 | Use one-second source-time frames. Compare the earlier P with the MCCC-shifted records and mark the alignment window. Review uncertain arrays first. | [Mandalay before and after](validation/mandalay-selection/Mandalay_Europe_first_P_before_after.png) · [First-P gallery](validation/mccc-review/README.md) |
 | Dec 3 | Check slow first arrivals on a longer-period first pass. Compare alternative windows and bands on the same stations. | [Kaikōura first arrivals](validation/kaikoura/Kaikoura_first_arrivals.png) · [Wharton and Wenchuan frequency tests](validation/passband-selection/Wharton_Wenchuan_P_passbands.png) |
 | Dec 2 | Check sample interpolation and instrument response against the location and timing of resolved peaks. | [Two source-time slices](validation/sampling/Wenchuan_Mandalay_paired_snapshots.png) · [Wenchuan](validation/instrument-response/Wenchuan_instrument_response.png) · [Maule GSN](validation/instrument-response/Maule_instrument_response.png) |

@@ -1,0 +1,16 @@
+measurement	value
+mainshock	2025-03-28 M7.7 Mandalay
+array	West Asia
+accepted_stations	212
+first_alignment_band_Hz	0.05–0.25
+maximum_first_pair_lag_s	5
+second_alignment_band_Hz	0.25–1.0
+maximum_residual_pair_lag_s	1
+first_abs_median_s	0.794
+first_abs_max_s	2.811
+second_abs_median_s	0.142
+second_abs_max_s	0.840
+native_map_min	0.719
+old_regional_overview_minimum_pairwise_MCCC	0.22
+old_matched_imaging_band_minimum_stack_CCC	0.670
+current_catalog_imaging_band_minimum_stack_CCC	0.554

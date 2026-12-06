@@ -1,5 +1,6 @@
 """Publish one daily historical waveform control and one matched timeout test per week."""
 
+import csv
 import fcntl
 import os
 from datetime import datetime, timedelta, timezone
@@ -12,6 +13,38 @@ if __package__ in (None, ""):
 from resource_monitoring.common import REPO, PROJECT, STATE, write
 from resource_monitoring.print_docs import print_docs
 from resource_monitoring.publish_catalog import git_release
+
+
+def update_working_decisions(page, station_returns, week, completed):
+    """Record a completed weekly comparison once, ahead of the older decisions."""
+    marker = f"<!-- matched-timeouts {week} -->"
+    original = page.read_text()
+    if marker in original:
+        return
+    with station_returns.open() as stream:
+        reader = csv.DictReader(stream, delimiter="\t")
+        fields = reader.fieldnames or []
+        columns = [[name for name in fields if name.endswith(f"_{factor}x")] for factor in (1, 2, 3)]
+        if any(len(names) != 6 for names in columns):
+            raise ValueError("Working decisions needs six completed minutes at each setting")
+        totals = [0, 0, 0]
+        expected = 0
+        for row in reader:
+            expected += 1
+            for i, names in enumerate(columns):
+                totals[i] += any(row[name] == "1" for name in names)
+    if not expected:
+        raise ValueError("No stations in the completed timeout comparison")
+    line = (f"## {completed:%Y-%m-%d %H:%M} UTC · Waveform download limits\n\n"
+            f"{marker}\n"
+            f"For the test week ending {week}, **{totals[0]:,}, {totals[1]:,} and {totals[2]:,}** of "
+            f"{expected:,} expected stations returned waveforms at the standard, double and triple limits. "
+            "The searches had 280, 560 and 840 seconds, respectively. "
+            "[Six minutes and station counts](validation/download-timeouts/README.md)\n\n")
+    title, separator, body = original.partition("\n\n")
+    if not separator:
+        raise ValueError("Working Decisions page has no heading")
+    write(page, title + separator + line + body, 0o644)
 
 
 def update():
@@ -93,8 +126,11 @@ def update():
                 write(target / file, (work / file).read_bytes(), 0o644)
                 files.append(target / file)
             doc = "validation/download-timeouts/README.md"
-            print_docs([doc])
-            files.append(REPO / "pdfs/validation/download-timeouts/README.pdf")
+            decisions = REPO / "Working_Decisions.md"
+            update_working_decisions(decisions, target / "station_returns.tsv", week, datetime.now(timezone.utc))
+            print_docs([doc, decisions.name])
+            files.extend([REPO / "pdfs/validation/download-timeouts/README.pdf", decisions,
+                          REPO / "pdfs/Working_Decisions.pdf"])
         tip = git_release(
             [str(p.relative_to(REPO)) for p in files],
             f"Publish the {today} waveform control and measured station returns",

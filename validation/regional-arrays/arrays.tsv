@@ -1,6 +1,7 @@
-code	region	event_label	event_id	array	N_recorded	N_BP	distance_min_deg	distance_max_deg	BP_half_power_width_along_strike_km	spatially_resolved	temporally_resolved	resolved	catalog_events_with_10_accepted_in_footprint
-JK	Japan and Korea	2009 M7.7 Vanuatu	2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	JK_az331	24	21	54.3	67.8	192	False	True	False	54
-TW	Taiwan	2007 M8.4 Bengkulu	2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34	TW_az033	35	27	32.7	35.2	nan	False	False	False	26
-CAR	Caribbean	2015 M8.3 Illapel	2015_09_16_M8.3_Illapel_us20003k7a	CAR_az356	154	41	40.4	52.8	188	False	False	False	33
-SEA	Southeast Asia	2018 M7.5 Tadine	2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt	SEA_az293	88	80	50.9	86.6	105	False	True	False	64
-WA	West Asia	2025 M7.7 Mandalay	2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s	WA_az304	269	212	35.8	61.2	65	True	True	True	142
+event_id	array	region	earthquake	stations	station_file
+2026_08_14_M7.8_Ende_Indonesia_us6000tkt2	JK_az016	Japan and Korea	Ende	11	catalog_comparisons/2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/full/JK_az016/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_JK_az016_stations.tsv
+2016_11_13_M7.8_Amberley_New_Zealand_us1000778i	JK_az329	Japan and Korea	Kaikōura	16	catalog_comparisons/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/JK_az329/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_JK_az329_stations.tsv
+2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34	TW_az033	Taiwan	Bengkulu	27	catalog_comparisons/2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/TW_az033/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_TW_az033_stations.tsv
+2015_09_16_M8.3_Illapel_us20003k7a	CAR_az356	Caribbean	Illapel	41	catalog_comparisons/2015/2015_09_16_M8.3_Illapel_us20003k7a/full/CAR_az356/2015_09_16_M8.3_Illapel_us20003k7a_CAR_az356_stations.tsv
+2016_11_13_M7.8_Amberley_New_Zealand_us1000778i	SEA_az298	Southeast Asia	Kaikōura	42	catalog_comparisons/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/SEA_az298/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_SEA_az298_stations.tsv
+2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60	WA_az321	West Asia	Kamchatka	83	catalog_comparisons/2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/WA_az321/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60_WA_az321_stations.tsv

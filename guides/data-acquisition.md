@@ -12,6 +12,8 @@ For waveform credit, use the recording network and deployment active on the eart
 
 A process whose command starts with `resources.py --cpus 1 --ram-gb 5` supervises an event worker. Those numbers limit the worker to one core and 5 GB. The supervisor usually sleeps while the child downloads, computes or draws figures. Before launching a child it briefly locks the shared reservation file to account for other jobs. Check `current_download_requests` for active HTTP transfers, including the center, event or aftershock ID and request type. The full catalog admits at most three new aftershock sequences at a time. Events with a completed calibration assessment can start imaging while those sequences are in progress. [Controller](../resource_monitoring/paired_catalog.py) · [Resource accounting](../resource_monitoring/resources.py)
 
+The timeout comparison requests the same six waveform minutes at all three settings. The whole-search limits are 280, 560 and 840 seconds. The independent 10× reference allows 2,800 seconds. [Measured station returns and the reference list](../validation/download-timeouts/README.md)
+
 ## Request limits
 
 | Operation | Catalog setting |
