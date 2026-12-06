@@ -6,6 +6,18 @@ Origin 2009-09-30T10:16:09.250000Z at -0.720°, 99.867°, depth 81.0 km. [USGS e
 
 Station coverage for the M7.6 Pariaman Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pariaman_Indonesia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 14 | 117.8° | 7.472 | 77.2% |
+| +30 min | 27 | 35.1° | 7.478 | 75.7% |
+| +45 min | 28 | 35.1° | 7.479 | 76.0% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/full/README.md)
 
 Pariaman Indonesia. Figure 5. All arrays for the event of 2009-09-30T10:16:09 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Pariaman_Indonesia_fig5_arrays.pdf)
