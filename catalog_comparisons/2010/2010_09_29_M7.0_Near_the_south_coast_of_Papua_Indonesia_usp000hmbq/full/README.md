@@ -6,6 +6,8 @@
 
 ![Station arrays for Near the south coast of Papua Indonesia](2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq_station_arrays.png)
 
+![Radial migration for each array and method](2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq_rupture_velocity.png)
+
 Rupture migration by array · [BP](2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq_BP_fig5_arrays.pdf) · [MUSIC](2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq_MUSIC_fig5_arrays.pdf) · [CS](2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

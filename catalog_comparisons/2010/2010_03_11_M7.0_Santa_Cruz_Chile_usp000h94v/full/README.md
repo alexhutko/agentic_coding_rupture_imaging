@@ -6,6 +6,8 @@
 
 ![Station arrays for Santa Cruz Chile](2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v_station_arrays.png)
 
+![Radial migration for each array and method](2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v_rupture_velocity.png)
+
 Rupture migration by array · [BP](2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v_BP_fig5_arrays.pdf) · [MUSIC](2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v_MUSIC_fig5_arrays.pdf) · [CS](2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

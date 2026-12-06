@@ -6,6 +6,8 @@
 
 ![Station arrays for Biak Indonesia](2010_06_16_M7.0_Biak_Indonesia_usp000he3f_station_arrays.png)
 
+![Radial migration for each array and method](2010_06_16_M7.0_Biak_Indonesia_usp000he3f_rupture_velocity.png)
+
 Rupture migration by array · [BP](2010_06_16_M7.0_Biak_Indonesia_usp000he3f_BP_fig5_arrays.pdf) · [MUSIC](2010_06_16_M7.0_Biak_Indonesia_usp000he3f_MUSIC_fig5_arrays.pdf) · [CS](2010_06_16_M7.0_Biak_Indonesia_usp000he3f_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Maule, Chile](2010_02_27_M8.8_Maule_official20100227063411530_30_station_arrays.png)
 
+![Radial migration for each array and method](2010_02_27_M8.8_Maule_official20100227063411530_30_rupture_velocity.png)
+
 Rupture migration by array · [BP](2010_02_27_M8.8_Maule_official20100227063411530_30_BP_fig5_arrays.pdf) · [MUSIC](2010_02_27_M8.8_Maule_official20100227063411530_30_MUSIC_fig5_arrays.pdf) · [CS](2010_02_27_M8.8_Maule_official20100227063411530_30_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

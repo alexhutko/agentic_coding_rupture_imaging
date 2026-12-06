@@ -6,6 +6,8 @@
 
 ![Station arrays for Meulaboh Indonesia](2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk_station_arrays.png)
 
+![Radial migration for each array and method](2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk_rupture_velocity.png)
+
 Rupture migration by array · [BP](2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk_BP_fig5_arrays.pdf) · [MUSIC](2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk_MUSIC_fig5_arrays.pdf) · [CS](2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

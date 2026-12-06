@@ -6,6 +6,8 @@
 
 ![Station arrays for Methven New Zealand](2010_09_03_M7.0_Methven_New_Zealand_usp000hk46_station_arrays.png)
 
+![Radial migration for each array and method](2010_09_03_M7.0_Methven_New_Zealand_usp000hk46_rupture_velocity.png)
+
 Rupture migration by array · [BP](2010_09_03_M7.0_Methven_New_Zealand_usp000hk46_BP_fig5_arrays.pdf) · [MUSIC](2010_09_03_M7.0_Methven_New_Zealand_usp000hk46_MUSIC_fig5_arrays.pdf) · [CS](2010_09_03_M7.0_Methven_New_Zealand_usp000hk46_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
