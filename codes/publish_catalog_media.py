@@ -156,7 +156,7 @@ def prepare(row):
     if ev["id"] != name or not arrays:
         raise ValueError(f"Invalid render state for {name}")
     for a in arrays:
-        if not re.fullmatch(r"[A-Za-z0-9_]+", a["name"]):
+        if not re.fullmatch(r"[A-Za-z0-9_]+(?:_az[0-9]{1,3}\.[0-9]+)?", a["name"]):
             raise ValueError("Invalid array name")
     # Only the installed event is read. An event replacement changes its
     # receipt, so a worker cannot mark an older selection as the new release.

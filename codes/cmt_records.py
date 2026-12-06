@@ -99,7 +99,7 @@ def discover(fed, event, count, wphase=False):
     return station_order(sites.values(), count, (30, 52, 78) if wphase else (45, 72, 95))
 
 
-def download(event, dest, long_orbit=False, count=84, skip_first=0, record_end_s=None):
+def download(event, dest, long_orbit=False, count=84, skip_first=0, record_end_s=None, available_through=None):
     """Try EarthScope first, then the other providers advertised for missing stations."""
     import hashlib
 
@@ -113,17 +113,27 @@ def download(event, dest, long_orbit=False, count=84, skip_first=0, record_end_s
                 "No three-component LH stations returned by the federation"
             )
         origin = UTCDateTime(event["utc"])
-        a, b = str(origin - 1200), str(origin + (record_end_s or (34000 if long_orbit else 5100)))
-        missing = {k: set(s["channels"]) for k, s in enumerate(sites)}
+        end_s = record_end_s or (34000 if long_orbit else 5100)
+        end = str(origin + end_s)
+        cached = available_through or {}
+        def channel_id(site, channel):
+            return ".".join((site["net"], site["sta"], site["loc"].replace("--", ""), channel))
+
+        missing = {k: {ch for ch in site["channels"]
+                       if cached.get(channel_id(site, ch), -1200) < end_s - 2}
+                   for k, site in enumerate(sites)}
 
         def query(job):
             host, group, attempt = job
-            lines = [
-                (k, ch, " ".join((s["net"], s["sta"], s["loc"], ch, a, b)))
-                for k in group
-                for s in [sites[k]]
-                for ch in sorted(missing[k])
-            ]
+            lines = []
+            for k in group:
+                site = sites[k]
+                for ch in sorted(missing[k]):
+                    # Request only the missing tail when a rapid estimate is updated.
+                    # The overlap also joins records whose one-second clocks differ slightly.
+                    begin = max(-1200, cached.get(channel_id(site, ch), -1200) - 2)
+                    lines.append((k, ch, " ".join((site["net"], site["sta"], site["loc"],
+                                                   ch, str(origin + begin), end))))
             if not lines:
                 return {}
             body = "".join(row + "\n" for _, _, row in lines)

@@ -1,0 +1,7 @@
+event	GCMT	lag_s	accepted	reversed	away_from_nodes	agree	predicted_positive	predicted_negative	reference_sign
+Maule	C201002270634A	2	14	0	12	12	12	0	1
+Maule	C201002270634A	5	13	1	11	10	11	0	1
+Tohoku	M201103110546A	2	41	4	34	32	29	5	1
+Tohoku	M201103110546A	5	40	3	33	32	29	4	1
+Wharton Basin	C201204110838A	2	14	2	7	7	7	0	1
+Wharton Basin	C201204110838A	5	19	2	7	7	7	0	1

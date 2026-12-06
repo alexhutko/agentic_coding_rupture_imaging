@@ -532,6 +532,12 @@ def refresh():
             lines.insert(next(i for i,v in enumerate(lines) if v.startswith("Development subsets")),
                          f"W-phase windows        {assessed}/{len(catalog)} earthquakes checked | {usable} accepted at +45 min")
     simple = wrap_lines("\n".join(lines), width=92, continuation="                       ")
+    if info.get("bp_roots_catalog"):
+        site = REPO / "validation/bp-roots/catalog"
+        rendered = sum(1 for _ in site.glob("[0-9][0-9][0-9][0-9]/*/*/*_BP_root_stations.tsv"))
+        peak_catalog = REPO / "catalog_comparisons"
+        total = sum(1 for _ in peak_catalog.glob("[0-9][0-9][0-9][0-9]/*/full/*/*_peaks.tsv"))
+        simple += f"\nBP stacking roots      {rendered:,}/{total:,} arrays compared at N=1, 2 and 3."
     usage_rows = ["AI effort / service       Active hours       Estimated USD      Priced responses"]
     for group in sorted(usage["hours"]):
         usage_rows.append(f"{group.replace('.', '/'):<26} {usage['hours'][group]:>10.2f} {usage['dollars_by_level'].get(group,0):>19.2f} {usage['priced_responses'].get(group,0):>21,d}")

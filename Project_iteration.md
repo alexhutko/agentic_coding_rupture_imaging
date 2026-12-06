@@ -2,6 +2,10 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## 6 December 2026 UTC · Map geometry, P-window selection and array repeatability
+
+The investigator identified stretched maps, a clipped Alaska symbol, missing Australian stations for Gorkha, and a weak Denali Pacific image. The [dated working decisions](Working_Decisions.md) compare the original and revised figures. The Hubbard Glacier test separates missing seismograms from rejection by CCC. The Denali test compares disjoint station halves and checks combined tracks against field-mapped surface rupture. Full event pages now include radial migration for every retained array.
+
 ## December 5, 2026 UTC · Source time and station availability
 
 For the 2011-03-11 Tohoku earthquake the regional-band traces from North America (N=148) give three distinct times of strongest radiation. Comparing the timing diagnostic directly with each named track exposed two mislabeled method rows and captions from an earlier station selection. The corrected 0.3–1 Hz peaks are at 91 s for second-root BP, 6 s for MUSIC and 79 s for CS. In a prescribed-pulse test, delaying the signal by 12 s shifted the peaks of BP and MUSIC by 12 s. The early observed MUSIC maximum is associated with coherent phases across the array. [Observed and prescribed source times](validation/music-timing/README.md)

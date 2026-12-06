@@ -18,6 +18,8 @@ waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	10
 minimum_first_P_CCC	0.55

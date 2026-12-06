@@ -24,6 +24,10 @@ def plots(checks, out):
     all_stations = read(hub / "stations.tsv")
     results = read(hub / "trials.tsv")
     accepted = read(hub / "accepted.tsv")
+    recovered = hub / "recovered/review"
+    additional = (
+        read(recovered / "trials.tsv") if (recovered / "trials.tsv").exists() else []
+    )
     pool = [q for q in all_stations if q["stage"] == "offered"]
     keep = [
         q
@@ -54,6 +58,25 @@ def plots(checks, out):
             zorder=2 + size / 20,
             label=stage,
         )
+    if additional:
+        original_ids = {
+            r["station"] for r in all_stations if r["stage"] == "downloaded"
+        }
+        new = [
+            r
+            for r in read(recovered / "stations.tsv")
+            if r["stage"] == "targeted download" and r["station"] not in original_ids
+        ]
+        geo.stations(
+            [float(r["longitude"]) for r in new],
+            [float(r["latitude"]) for r in new],
+            s=46,
+            marker="+",
+            c="#873951",
+            linewidths=1.2,
+            zorder=6,
+            label="Recovered",
+        )
     geo.line(
         [-104, -91, -91, -104, -104],
         [33, 33, 49, 49, 33],
@@ -65,7 +88,7 @@ def plots(checks, out):
     ax.legend(
         loc="lower center",
         bbox_to_anchor=(0.5, -0.14),
-        ncol=3,
+        ncol=4,
         frameon=False,
         fontsize=7,
         columnspacing=0.65,
@@ -99,7 +122,7 @@ def plots(checks, out):
     )
     footer(
         fig,
-        "Box: 33–49°N, 104–91°W. The map includes offered and downloaded stations in this box and in the published 75°–125° swath. Only 14 of 218 stations in the box had downloaded seismograms. Changing the correlation window cannot recover missing observations.",
+        "Box: 33–49°N, 104–91°W. The map includes offered and downloaded stations in this box and in the published 75°–125° swath. Only 14 of 218 stations in the box had downloaded seismograms. The bars use the original seismograms. A targeted request recovered US.KSU1 and US.ECSD, adding US.KSU1 to the 90° array.",
     )
     save(fig, out, "Hubbard_Glacier_station_coverage_and_windows")
     fig, axes = plt.subplots(1, 3, figsize=(9.7, 4.4), sharey=True)
@@ -159,10 +182,18 @@ def plots(checks, out):
     save(fig, out, "GSN_Maule_Tohoku_Wharton_polarity_and_windows")
     with (out / "GSN_and_Hubbard_trials.tsv").open("w") as f:
         wr = csv.DictWriter(
-            f, fieldnames=results[0], delimiter="\t", lineterminator="\n"
+            f,
+            fieldnames=["station_pool", *results[0]],
+            delimiter="\t",
+            lineterminator="\n",
         )
         wr.writeheader()
-        wr.writerows(controls + results)
+        for label, trials in (
+            ("downloaded IU and II", controls),
+            ("original regional download", results),
+            ("with targeted records", additional),
+        ):
+            wr.writerows(dict(station_pool=label, **r) for r in trials)
 
 
 if __name__ == "__main__":

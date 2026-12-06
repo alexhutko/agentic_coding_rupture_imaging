@@ -9,4 +9,6 @@ EarthScope uses signed Nth-root stacking to strengthen coherent P radiation. Lin
 | 2008-05-12 Wenchuan · EU_az320 | 634 | [Figure](2008_05_12_M7.9_Wenchuan_usp000g650/EU_az320/2008_05_12_M7.9_Wenchuan_usp000g650_EU_az320_BP_roots.png) · [Peak locations](2008_05_12_M7.9_Wenchuan_usp000g650/EU_az320/2008_05_12_M7.9_Wenchuan_usp000g650_EU_az320_BP_roots.tsv) |
 | 2026-06-07 Kablalan · WA_az308 | 53 | [Figure](2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/WA_az308/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1_WA_az308_BP_roots.png) · [Peak locations](2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/WA_az308/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1_WA_az308_BP_roots.tsv) |
 
+[Catalog comparisons for all years](catalog/README.md). All three roots use the same half-power contour of the N=2 point-source response to select map dots.
+
 Use `run_rupture_imaging --method compare --event Wenchuan --array Alaska --bp-root-comparison` for a new earthquake. The map dots and the radial speed fit use isolated peaks above 5%.

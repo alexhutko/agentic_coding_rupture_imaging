@@ -5,15 +5,15 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2000_02_25_M7.1_Vanuatu_region_usp0009nxg	20	pending											7.1	mwc		causal_triangle_1		—
 2000_02_25_M7.1_Vanuatu_region_usp0009nxg	30	pending											7.1	mwc		causal_triangle_1		—
 2000_02_25_M7.1_Vanuatu_region_usp0009nxg	45	pending											7.1	mwc		causal_triangle_1		—
-2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4	20	pending											7.6	mwc		causal_triangle_1		—
-2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4	30	pending											7.6	mwc		causal_triangle_1		—
-2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4	45	pending											7.6	mwc		causal_triangle_1		—
+2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4	20	fit	14	20.9	38.8	59.9	126.5	130	4	4	0.567	7.541	7.6	mwc	-0.059	causal_triangle_1	5.353	—
+2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4	30	fit	31	20.9	65.0	52.4	126.5	130	4	4	0.575	7.551	7.6	mwc	-0.049	causal_triangle_1	5.134	—
+2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4	45	fit	39	20.9	88.8	52.4	126.5	130	4	4	0.645	7.561	7.6	mwc	-0.039	causal_triangle_1	5.479	—
 2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc	20	pending											7	mwb		causal_triangle_1		—
 2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc	30	pending											7	mwb		causal_triangle_1		—
 2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc	45	pending											7	mwb		causal_triangle_1		—
-2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh	20	pending											7.6	mwc		causal_triangle_1		—
-2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh	30	pending											7.6	mwc		causal_triangle_1		—
-2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh	45	pending											7.6	mwc		causal_triangle_1		—
+2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh	20	fit	9	21.5	41.5	120.5	26.0	25	12	12	0.874	7.920	7.6	mwc	0.320	causal_triangle_1	5.047	—
+2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh	30	fit	18	21.5	66.1	86.9	26.0	25	12	12	0.849	7.913	7.6	mwc	0.313	causal_triangle_1	4.868	—
+2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh	45	fit	26	21.5	88.9	63.7	26.0	25	12	12	0.850	7.901	7.6	mwc	0.301	causal_triangle_1	5.062	—
 2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu	20	pending											7.2	mwc		causal_triangle_1		—
 2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu	30	pending											7.2	mwc		causal_triangle_1		—
 2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu	45	pending											7.2	mwc		causal_triangle_1		—
@@ -44,9 +44,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7	20	pending											7	mwc		causal_triangle_1		—
 2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7	30	pending											7	mwc		causal_triangle_1		—
 2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7	45	pending											7	mwc		causal_triangle_1		—
-2001_01_01_M7.5_Lukatan_Philippines_usp000a70h	20	pending											7.5	mwc		causal_triangle_1		—
-2001_01_01_M7.5_Lukatan_Philippines_usp000a70h	30	pending											7.5	mwc		causal_triangle_1		—
-2001_01_01_M7.5_Lukatan_Philippines_usp000a70h	45	pending											7.5	mwc		causal_triangle_1		—
+2001_01_01_M7.5_Lukatan_Philippines_usp000a70h	20	fit	12	21.7	40.8	68.4	33.0	35	12	12	0.751	7.607	7.5	mwc	0.107	causal_triangle_1	4.904	—
+2001_01_01_M7.5_Lukatan_Philippines_usp000a70h	30	fit	24	21.7	65.1	52.8	33.0	35	12	12	0.707	7.623	7.5	mwc	0.123	causal_triangle_1	4.431	—
+2001_01_01_M7.5_Lukatan_Philippines_usp000a70h	45	fit	32	21.7	84.9	45.0	33.0	35	12	12	0.705	7.613	7.5	mwc	0.113	causal_triangle_1	5.033	—
 2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv	20	pending											7.1	mwb		causal_triangle_1		—
 2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv	30	pending											7.1	mwb		causal_triangle_1		—
 2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv	45	pending											7.1	mwb		causal_triangle_1		—
@@ -68,18 +68,18 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2001_06_23_M8.4_Atico_Peru_official20010623203314130_33	20	insufficient records	5				33.0	35					8.4	mww		causal_triangle_1		Only 5 stations passed coverage and noise checks
 2001_06_23_M8.4_Atico_Peru_official20010623203314130_33	30	fit	13	22.6	65.9	76.1	33.0	35	60	48	0.601	8.322	8.4	mww	-0.078	causal_triangle_1		—
 2001_06_23_M8.4_Atico_Peru_official20010623203314130_33	45	fit	27	22.6	90.0	70.6	33.0	35	60	48	0.392	8.223	8.4	mww	-0.177	causal_triangle_1		—
-2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40	20	pending											7.6	mwc		causal_triangle_1		—
-2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40	30	pending											7.6	mwc		causal_triangle_1		—
-2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40	45	pending											7.6	mwc		causal_triangle_1		—
+2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40	20	fit	10	22.3	37.2	82.7	33.0	35	12	4	0.880	7.579	7.6	mwc	-0.021	causal_triangle_1	3.787	—
+2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40	30	fit	18	22.3	68.2	63.4	33.0	35	12	12	0.859	7.580	7.6	mwc	-0.020	causal_triangle_1	3.52	—
+2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40	45	fit	27	22.3	89.9	58.2	33.0	35	12	12	0.856	7.581	7.6	mwc	-0.019	causal_triangle_1	3.874	—
 2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn	20	pending											7.1	mwc		causal_triangle_1		—
 2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn	30	pending											7.1	mwc		causal_triangle_1		—
 2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn	45	pending											7.1	mwc		causal_triangle_1		—
 2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu	20	pending											7	mwc		causal_triangle_1		—
 2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu	30	pending											7	mwc		causal_triangle_1		—
 2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu	45	pending											7	mwc		causal_triangle_1		—
-2001_10_19_M7.5_Kendari_Indonesia_usp000ar78	20	pending											7.5	mwc		causal_triangle_1		—
-2001_10_19_M7.5_Kendari_Indonesia_usp000ar78	30	pending											7.5	mwc		causal_triangle_1		—
-2001_10_19_M7.5_Kendari_Indonesia_usp000ar78	45	pending											7.5	mwc		causal_triangle_1		—
+2001_10_19_M7.5_Kendari_Indonesia_usp000ar78	20	fit	10	23.7	38.8	60.2	33.0	35	4	4	0.677	7.511	7.5	mwc	0.011	causal_triangle_1	4.703	—
+2001_10_19_M7.5_Kendari_Indonesia_usp000ar78	30	fit	20	23.7	68.2	49.7	33.0	35	4	4	0.637	7.512	7.5	mwc	0.012	causal_triangle_1	4.55	—
+2001_10_19_M7.5_Kendari_Indonesia_usp000ar78	45	fit	23	23.7	90.0	49.7	33.0	35	4	4	0.682	7.534	7.5	mwc	0.034	causal_triangle_1	4.826	—
 2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5	20	pending											7	mwc		causal_triangle_1		—
 2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5	30	pending											7	mwc		causal_triangle_1		—
 2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5	45	pending											7	mwc		causal_triangle_1		—
@@ -131,9 +131,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq	20	pending											7.3	mwc		causal_triangle_1		—
 2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq	30	pending											7.3	mwc		causal_triangle_1		—
 2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq	45	pending											7.3	mwc		causal_triangle_1		—
-2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr	20	pending											7.6	mwb		causal_triangle_1		—
-2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr	30	pending											7.6	mwb		causal_triangle_1		—
-2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr	45	pending											7.6	mwb		causal_triangle_1		—
+2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr	20	fit	12	21.2	41.3	185.8	24.0	23.2	12	4	0.509	7.362	7.6	mwb	-0.238	causal_triangle_1	4.654	—
+2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr	30	fit	23	21.2	67.4	47.3	24.0	23.2	12	4	0.707	7.335	7.6	mwb	-0.265	causal_triangle_1	4.454	—
+2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr	45	fit	27	21.2	80.8	47.3	24.0	23.2	12	4	0.743	7.323	7.6	mwb	-0.277	causal_triangle_1	5.198	—
 2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs	20	pending											7.1	mwb		causal_triangle_1		—
 2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs	30	pending											7.1	mwb		causal_triangle_1		—
 2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs	45	pending											7.1	mwb		causal_triangle_1		—
@@ -146,12 +146,12 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag	20	pending											7.1	mwc		causal_triangle_1		—
 2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag	30	pending											7.1	mwc		causal_triangle_1		—
 2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag	45	pending											7.1	mwc		causal_triangle_1		—
-2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka	20	pending											7.6	mwc		causal_triangle_1		—
-2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka	30	pending											7.6	mwc		causal_triangle_1		—
-2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka	45	pending											7.6	mwc		causal_triangle_1		—
-2003_08_04_M7.6_Scotia_Sea_usp000c41f	20	pending											7.6	mwc		causal_triangle_1		—
-2003_08_04_M7.6_Scotia_Sea_usp000c41f	30	pending											7.6	mwc		causal_triangle_1		—
-2003_08_04_M7.6_Scotia_Sea_usp000c41f	45	pending											7.6	mwc		causal_triangle_1		—
+2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka	20	fit	8	29.0	41.6	139.7	10.0	10	12	12	0.488	7.994	7.6	mwc	0.394	causal_triangle_1	4.685	—
+2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka	30	fit	25	29.0	66.2	49.7	10.0	10	12	12	0.464	7.851	7.6	mwc	0.251	causal_triangle_1	4.903	—
+2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka	45	fit	37	29.0	87.4	35.1	10.0	10	12	12	0.489	7.791	7.6	mwc	0.191	causal_triangle_1	5.102	—
+2003_08_04_M7.6_Scotia_Sea_usp000c41f	20	insufficient records	6				10.0	10					7.6	mwc		causal_triangle_1	4.454	Only 6 stations passed coverage and noise checks
+2003_08_04_M7.6_Scotia_Sea_usp000c41f	30	fit	15	25.4	67.8	94.7	10.0	10	4	4	0.714	7.456	7.6	mwc	-0.144	causal_triangle_1	5.977	—
+2003_08_04_M7.6_Scotia_Sea_usp000c41f	45	fit	31	25.4	85.5	41.3	10.0	10	4	4	0.707	7.446	7.6	mwc	-0.154	causal_triangle_1	6.521	—
 2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6	20	pending											7.2	mwc		causal_triangle_1		—
 2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6	30	pending											7.2	mwc		causal_triangle_1		—
 2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6	45	pending											7.2	mwc		causal_triangle_1		—
@@ -197,9 +197,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h	20	pending											7	mwc		causal_triangle_1		—
 2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h	30	pending											7	mwc		causal_triangle_1		—
 2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h	45	pending											7	mwc		causal_triangle_1		—
-2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g	20	pending											7.5	mwc		causal_triangle_1		—
-2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g	30	pending											7.5	mwc		causal_triangle_1		—
-2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g	45	pending											7.5	mwc		causal_triangle_1		—
+2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g	20	fit	8	25.6	38.8	96.6	10.0	10	4	4	0.845	7.434	7.5	mwc	-0.066	causal_triangle_1	4.611	—
+2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g	30	fit	12	25.6	67.7	69.7	10.0	10	4	4	0.862	7.426	7.5	mwc	-0.074	causal_triangle_1	4.163	—
+2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g	45	fit	17	25.6	87.5	69.7	10.0	10	4	4	0.856	7.418	7.5	mwc	-0.082	causal_triangle_1	4.38	—
 2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx	20	pending											7.2	mwb		causal_triangle_1		—
 2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx	30	pending											7.2	mwb		causal_triangle_1		—
 2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx	45	pending											7.2	mwb		causal_triangle_1		—
@@ -242,15 +242,15 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2	20	pending											7.2	mwc		causal_triangle_1		—
 2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2	30	pending											7.2	mwc		causal_triangle_1		—
 2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2	45	pending											7.2	mwc		causal_triangle_1		—
-2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j	20	pending											7.6	mwc		causal_triangle_1		—
-2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j	30	pending											7.6	mwc		causal_triangle_1		—
-2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j	45	pending											7.6	mwc		causal_triangle_1		—
-2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h	20	pending											7.5	mwb		causal_triangle_1		—
-2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h	30	pending											7.5	mwb		causal_triangle_1		—
-2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h	45	pending											7.5	mwb		causal_triangle_1		—
-2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e	20	pending											7.6	mwc		causal_triangle_1		—
-2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e	30	pending											7.6	mwc		causal_triangle_1		—
-2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e	45	pending											7.6	mwc		causal_triangle_1		—
+2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j	20	insufficient records	6				90.0	90					7.6	mwc		causal_triangle_1	3.254	Only 6 stations passed coverage and noise checks
+2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j	30	fit	14	21.4	68.5	68.5	90.0	90	12	12	0.753	7.591	7.6	mwc	-0.009	causal_triangle_1	4.079	—
+2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j	45	fit	20	21.4	87.3	58.7	90.0	90	12	12	0.748	7.588	7.6	mwc	-0.012	causal_triangle_1	4.195	—
+2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h	20	fit	9	25.3	40.3	86.4	115.0	120	4	4	0.833	7.513	7.5	mwb	0.013	causal_triangle_1	4.397	—
+2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h	30	fit	17	25.3	61.6	80.5	115.0	120	4	4	0.802	7.505	7.5	mwb	0.005	causal_triangle_1	3.908	—
+2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h	45	fit	25	25.3	90.0	80.5	115.0	120	4	4	0.778	7.506	7.5	mwb	0.006	causal_triangle_1	4.429	—
+2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e	20	fit	11	24.2	41.7	123.1	26.0	25	4	4	0.418	7.568	7.6	mwc	-0.032	causal_triangle_1	5.024	—
+2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e	30	fit	18	24.2	59.9	70.9	26.0	25	4	4	0.713	7.587	7.6	mwc	-0.013	causal_triangle_1	4.85	—
+2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e	45	fit	22	24.2	82.9	70.9	26.0	25	4	4	0.667	7.597	7.6	mwc	-0.003	causal_triangle_1	5.078	—
 2005_11_14_M7.0_Kamaishi_Japan_usp000e462	20	pending											7	mwc		causal_triangle_1		—
 2005_11_14_M7.0_Kamaishi_Japan_usp000e462	30	pending											7	mwc		causal_triangle_1		—
 2005_11_14_M7.0_Kamaishi_Japan_usp000e462	45	pending											7	mwc		causal_triangle_1		—
@@ -260,15 +260,15 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2006_01_02_M7.2_Fiji_region_usp000e7f0	20	pending											7.2	mwc		causal_triangle_1		—
 2006_01_02_M7.2_Fiji_region_usp000e7f0	30	pending											7.2	mwc		causal_triangle_1		—
 2006_01_02_M7.2_Fiji_region_usp000e7f0	45	pending											7.2	mwc		causal_triangle_1		—
-2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys	20	pending											7.6	mwc		causal_triangle_1		—
-2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys	30	pending											7.6	mwc		causal_triangle_1		—
-2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys	45	pending											7.6	mwc		causal_triangle_1		—
+2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys	20	fit	10	25.2	41.0	111.7	397.0	400	4	4	0.894	7.653	7.6	mwc	0.053	causal_triangle_1	89.211	—
+2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys	30	fit	22	25.2	65.3	66.9	397.0	400	4	4	0.870	7.643	7.6	mwc	0.043	causal_triangle_1	5.421	—
+2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys	45	fit	28	25.2	88.9	44.8	397.0	400	4	4	0.869	7.644	7.6	mwc	0.044	causal_triangle_1	5.822	—
 2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh	20	pending											7	mwb		causal_triangle_1		—
 2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh	30	pending											7	mwb		causal_triangle_1		—
 2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh	45	pending											7	mwb		causal_triangle_1		—
-2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h	20	pending											7.6	mwc		causal_triangle_1		—
-2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h	30	pending											7.6	mwc		causal_triangle_1		—
-2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h	45	pending											7.6	mwc		causal_triangle_1		—
+2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h	20	fit	10	20.5	41.6	110.0	22.0	23.2	12	12	0.873	7.571	7.6	mwc	-0.029	causal_triangle_1	5.066	—
+2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h	30	fit	26	20.5	65.9	50.1	22.0	23.2	12	12	0.828	7.584	7.6	mwc	-0.016	causal_triangle_1	4.75	—
+2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h	45	fit	30	20.5	84.8	50.1	22.0	23.2	12	12	0.837	7.583	7.6	mwc	-0.017	causal_triangle_1	5.135	—
 2006_05_03_M8.0_Tonga_usp000eg5g	20	insufficient records	6				55.0	55					8	mwc		causal_triangle_1		Only 6 stations passed coverage and noise checks
 2006_05_03_M8.0_Tonga_usp000eg5g	30	fit	14	27.8	63.2	79.4	55.0	55	24	4	0.775	7.924	8	mwc	-0.076	causal_triangle_1		—
 2006_05_03_M8.0_Tonga_usp000eg5g	45	fit	24	27.8	84.0	50.6	55.0	55	24	4	0.791	7.938	8	mwc	-0.062	causal_triangle_1		—
@@ -362,9 +362,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv	20	pending											7	mwc		causal_triangle_1		—
 2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv	30	pending											7	mwc		causal_triangle_1		—
 2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv	45	pending											7	mwc		causal_triangle_1		—
-2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0	20	pending											7.7	mwc		causal_triangle_1		—
-2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0	30	pending											7.7	mwc		causal_triangle_1		—
-2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0	45	pending											7.7	mwc		causal_triangle_1		—
+2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0	20	fit	10	20.6	42.7	97.3	632.8	630	12	12	0.880	7.648	7.7	mwc	-0.052	causal_triangle_1	88.668	—
+2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0	30	fit	22	20.6	63.4	97.3	632.8	630	4	4	0.674	7.641	7.7	mwc	-0.059	causal_triangle_1	3.753	—
+2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0	45	fit	28	20.6	86.5	66.0	632.8	630	4	4	0.698	7.641	7.7	mwc	-0.059	causal_triangle_1	4.113	—
 2008_07_19_M7.0_Namie_Japan_usp000gcjg	20	pending											7	mwc		causal_triangle_1		—
 2008_07_19_M7.0_Namie_Japan_usp000gcjg	30	pending											7	mwc		causal_triangle_1		—
 2008_07_19_M7.0_Namie_Japan_usp000gcjg	45	pending											7	mwc		causal_triangle_1		—
@@ -392,9 +392,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x	20	pending											7	mwc		causal_triangle_1		—
 2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x	30	pending											7	mwc		causal_triangle_1		—
 2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x	45	pending											7	mwc		causal_triangle_1		—
-2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p	20	pending											7.6	mwc		causal_triangle_1		—
-2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p	30	pending											7.6	mwc		causal_triangle_1		—
-2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p	45	pending											7.6	mwc		causal_triangle_1		—
+2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p	20	fit	8	20.3	39.8	123.6	31.0	30	4	4	0.775	7.666	7.6	mwc	0.066	causal_triangle_1	4.249	—
+2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p	30	fit	15	20.3	65.0	93.6	31.0	30	12	12	0.843	7.633	7.6	mwc	0.033	causal_triangle_1	3.912	—
+2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p	45	fit	23	20.3	89.6	58.1	31.0	30	12	12	0.811	7.636	7.6	mwc	0.036	causal_triangle_1	4.354	—
 2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	20	pending											7.3	mwc		causal_triangle_1		—
 2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	30	pending											7.3	mwc		causal_triangle_1		—
 2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	45	pending											7.3	mwc		causal_triangle_1		—
@@ -413,12 +413,12 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2009_09_29_M8.1_Samoa_usp000h1ys	20	fit	10	21.5	40.4	103.2	18.0	17.4	24	4	0.519	7.945	8.1	mwc	-0.155	causal_triangle_1		—
 2009_09_29_M8.1_Samoa_usp000h1ys	30	fit	18	21.5	67.2	101.8	18.0	17.4	24	4	0.767	7.977	8.1	mwc	-0.123	causal_triangle_1		—
 2009_09_29_M8.1_Samoa_usp000h1ys	45	fit	31	21.5	83.6	57.1	18.0	17.4	24	4	0.762	7.972	8.1	mwc	-0.128	causal_triangle_1		—
-2009_09_30_M7.6_Pariaman_Indonesia_usp000h237	20	pending											7.6	mwc		causal_triangle_1		—
-2009_09_30_M7.6_Pariaman_Indonesia_usp000h237	30	pending											7.6	mwc		causal_triangle_1		—
-2009_09_30_M7.6_Pariaman_Indonesia_usp000h237	45	pending											7.6	mwc		causal_triangle_1		—
-2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	20	pending											7.7	mww		causal_triangle_1		—
-2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	30	pending											7.7	mww		causal_triangle_1		—
-2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	45	pending											7.7	mww		causal_triangle_1		—
+2009_09_30_M7.6_Pariaman_Indonesia_usp000h237	20	fit	14	25.9	38.8	117.8	81.0	80	4	4	0.772	7.472	7.6	mwc	-0.128	causal_triangle_1	5.864	—
+2009_09_30_M7.6_Pariaman_Indonesia_usp000h237	30	fit	27	25.9	68.4	35.1	81.0	80	4	4	0.757	7.478	7.6	mwc	-0.122	causal_triangle_1	5.054	—
+2009_09_30_M7.6_Pariaman_Indonesia_usp000h237	45	fit	28	25.9	78.6	35.1	81.0	80	4	4	0.760	7.479	7.6	mwc	-0.121	causal_triangle_1	5.695	—
+2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	20	fit	9	20.6	41.5	96.6	45.0	45	12	12	0.835	7.593	7.7	mww	-0.107	causal_triangle_1	88.987	—
+2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	30	fit	17	20.6	66.1	95.5	45.0	45	12	12	0.829	7.576	7.7	mww	-0.124	causal_triangle_1	5.103	—
+2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9	45	fit	21	20.6	84.3	83.4	45.0	45	12	12	0.813	7.583	7.7	mww	-0.117	causal_triangle_1	5.208	—
 2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd	20	insufficient records	2				35.0	35					7.8	mwc		causal_triangle_1	4.006	Only 2 stations passed coverage and noise checks
 2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd	30	fit	12	20.7	65.6	191.7	35.0	35	12	12	0.406	7.787	7.8	mwc	-0.013	causal_triangle_1	4.977	—
 2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd	45	fit	16	20.7	84.6	140.5	35.0	35	12	12	0.395	7.800	7.8	mwc	0.000	causal_triangle_1	4.983	—
@@ -470,9 +470,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2010_07_23_M7.3_Gadung_Philippines_usp000hgmd	20	pending											7.3	mwc		causal_triangle_1		—
 2010_07_23_M7.3_Gadung_Philippines_usp000hgmd	30	pending											7.3	mwc		causal_triangle_1		—
 2010_07_23_M7.3_Gadung_Philippines_usp000hgmd	45	pending											7.3	mwc		causal_triangle_1		—
-2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh	20	pending											7.6	mwc		causal_triangle_1		—
-2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh	30	pending											7.6	mwc		causal_triangle_1		—
-2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh	45	pending											7.6	mwc		causal_triangle_1		—
+2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh	20	fit	14	22.2	42.7	55.2	578.0	580	4	4	0.634	7.578	7.6	mwc	-0.022	causal_triangle_1	3.96	—
+2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh	30	fit	22	22.2	66.7	55.2	578.0	580	4	4	0.803	7.578	7.6	mwc	-0.022	causal_triangle_1	3.796	—
+2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh	45	fit	22	22.2	81.3	55.6	578.0	580	4	4	0.578	7.582	7.6	mwc	-0.018	causal_triangle_1	3.876	—
 2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	20	pending											7.5	mwc		causal_triangle_1		—
 2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	30	pending											7.5	mwc		causal_triangle_1		—
 2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq	45	pending											7.5	mwc		causal_triangle_1		—
@@ -530,9 +530,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq	20	pending											7.3	mww		causal_triangle_1		—
 2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq	30	pending											7.3	mww		causal_triangle_1		—
 2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq	45	pending											7.3	mww		causal_triangle_1		—
-2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	20	pending											7.6	mww		causal_triangle_1		—
-2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	30	pending											7.6	mww		causal_triangle_1		—
-2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	45	pending											7.6	mww		causal_triangle_1		—
+2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	20	insufficient records	5				17.0	17.4					7.6	mww		causal_triangle_1	2.817	Only 5 stations passed coverage and noise checks
+2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	30	fit	17	27.2	58.3	61.0	17.0	17.4	12	12	0.764	7.711	7.6	mww	0.111	causal_triangle_1	3.816	—
+2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	45	fit	24	27.2	88.8	58.0	17.0	17.4	12	12	0.730	7.697	7.6	mww	0.097	causal_triangle_1	3.749	—
 2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp	20	pending											7	mww		causal_triangle_1		—
 2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp	30	pending											7	mww		causal_triangle_1		—
 2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp	45	pending											7	mww		causal_triangle_1		—
@@ -581,18 +581,18 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6	20	pending											7	mww		causal_triangle_1		—
 2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6	30	pending											7	mww		causal_triangle_1		—
 2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6	45	pending											7	mww		causal_triangle_1		—
-2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h	20	pending											7.7	mww		causal_triangle_1		—
-2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h	30	pending											7.7	mww		causal_triangle_1		—
-2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h	45	pending											7.7	mww		causal_triangle_1		—
+2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h	20	insufficient records	6				583.2	580					7.7	mww		causal_triangle_1	2.671	Only 6 stations passed coverage and noise checks
+2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h	30	fit	17	22.6	69.1	64.7	583.2	580	12	4	0.787	7.630	7.7	mww	-0.070	causal_triangle_1	3.69	—
+2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h	45	fit	20	22.6	85.9	54.2	583.2	580	12	12	0.785	7.636	7.7	mww	-0.064	causal_triangle_1	3.707	—
 2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm	20	pending											7.3	mww		causal_triangle_1		—
 2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm	30	pending											7.3	mww		causal_triangle_1		—
 2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm	45	pending											7.3	mww		causal_triangle_1		—
-2012_08_31_M7.6_Sulangan_Philippines_usp000jr83	20	pending											7.6	mww		causal_triangle_1		—
-2012_08_31_M7.6_Sulangan_Philippines_usp000jr83	30	pending											7.6	mww		causal_triangle_1		—
-2012_08_31_M7.6_Sulangan_Philippines_usp000jr83	45	pending											7.6	mww		causal_triangle_1		—
-2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw	20	pending											7.6	mww		causal_triangle_1		—
-2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw	30	pending											7.6	mww		causal_triangle_1		—
-2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw	45	pending											7.6	mww		causal_triangle_1		—
+2012_08_31_M7.6_Sulangan_Philippines_usp000jr83	20	fit	15	21.4	39.5	53.2	28.0	30	4	4	0.847	7.623	7.6	mww	0.023	causal_triangle_1	4.135	—
+2012_08_31_M7.6_Sulangan_Philippines_usp000jr83	30	fit	30	21.4	67.9	42.8	28.0	30	4	4	0.801	7.609	7.6	mww	0.009	causal_triangle_1	3.482	—
+2012_08_31_M7.6_Sulangan_Philippines_usp000jr83	45	fit	33	21.4	78.9	42.8	28.0	30	4	4	0.796	7.612	7.6	mww	0.012	causal_triangle_1	3.747	—
+2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw	20	fit	9	25.4	32.7	171.2	35.0	35	12	12	0.358	7.488	7.6	mww	-0.112	causal_triangle_1	3.782	—
+2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw	30	fit	14	25.4	60.1	108.8	35.0	35	12	12	0.732	7.574	7.6	mww	-0.026	causal_triangle_1	3.39	—
+2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw	45	fit	22	25.4	89.0	53.8	35.0	35	12	12	0.744	7.574	7.6	mww	-0.026	causal_triangle_1	3.509	—
 2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1	20	pending											7.3	mww		causal_triangle_1		—
 2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1	30	pending											7.3	mww		causal_triangle_1		—
 2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1	45	pending											7.3	mww		causal_triangle_1		—
@@ -626,9 +626,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2013_04_06_M7.0_Abepura_Indonesia_usb000g13s	20	pending											7	mww		causal_triangle_1		—
 2013_04_06_M7.0_Abepura_Indonesia_usb000g13s	30	pending											7	mww		causal_triangle_1		—
 2013_04_06_M7.0_Abepura_Indonesia_usb000g13s	45	pending											7	mww		causal_triangle_1		—
-2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7	20	pending											7.7	mww		causal_triangle_1		—
-2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7	30	pending											7.7	mww		causal_triangle_1		—
-2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7	45	pending											7.7	mww		causal_triangle_1		—
+2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7	20	fit	16	25.5	40.2	59.5	80.0	80	4	4	0.860	7.668	7.7	mww	-0.032	causal_triangle_1	86.415	—
+2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7	30	fit	26	25.5	65.6	44.0	80.0	80	4	4	0.837	7.677	7.7	mww	-0.023	causal_triangle_1	2.625	—
+2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7	45	fit	29	25.5	80.8	35.5	80.0	80	4	4	0.835	7.679	7.7	mww	-0.021	causal_triangle_1	2.903	—
 2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8	20	pending											7.2	mww		causal_triangle_1		—
 2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8	30	pending											7.2	mww		causal_triangle_1		—
 2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8	45	pending											7.2	mww		causal_triangle_1		—
@@ -647,9 +647,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2013_08_30_M7.0_Atka_Alaska_usb000jdt7	20	pending											7	mww		causal_triangle_1		—
 2013_08_30_M7.0_Atka_Alaska_usb000jdt7	30	pending											7	mww		causal_triangle_1		—
 2013_08_30_M7.0_Atka_Alaska_usb000jdt7	45	pending											7	mww		causal_triangle_1		—
-2013_09_24_M7.7_Bela_Pakistan_usb000jyiv	20	pending											7.7	mww		causal_triangle_1		—
-2013_09_24_M7.7_Bela_Pakistan_usb000jyiv	30	pending											7.7	mww		causal_triangle_1		—
-2013_09_24_M7.7_Bela_Pakistan_usb000jyiv	45	pending											7.7	mww		causal_triangle_1		—
+2013_09_24_M7.7_Bela_Pakistan_usb000jyiv	20	fit	18	21.4	39.8	43.6	15.0	15	12	12	0.693	7.926	7.7	mww	0.226	causal_triangle_1	3.692	—
+2013_09_24_M7.7_Bela_Pakistan_usb000jyiv	30	fit	28	21.4	65.4	37.5	15.0	15	4	4	0.655	7.764	7.7	mww	0.064	causal_triangle_1	3.389	—
+2013_09_24_M7.7_Bela_Pakistan_usb000jyiv	45	fit	31	21.4	81.3	32.5	15.0	15	12	12	0.796	7.834	7.7	mww	0.134	causal_triangle_1	3.325	—
 2013_09_25_M7.1_Atiquipa_Peru_usb000jzma	20	pending											7.1	mww		causal_triangle_1		—
 2013_09_25_M7.1_Atiquipa_Peru_usb000jzma	30	pending											7.1	mww		causal_triangle_1		—
 2013_09_25_M7.1_Atiquipa_Peru_usb000jzma	45	pending											7.1	mww		causal_triangle_1		—
@@ -659,24 +659,24 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n	20	pending											7.1	mww		causal_triangle_1		—
 2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n	30	pending											7.1	mww		causal_triangle_1		—
 2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n	45	pending											7.1	mww		causal_triangle_1		—
-2013_11_17_M7.7_Scotia_Sea_usb000l0gq	20	pending											7.7	mww		causal_triangle_1		—
-2013_11_17_M7.7_Scotia_Sea_usb000l0gq	30	pending											7.7	mww		causal_triangle_1		—
-2013_11_17_M7.7_Scotia_Sea_usb000l0gq	45	pending											7.7	mww		causal_triangle_1		—
+2013_11_17_M7.7_Scotia_Sea_usb000l0gq	20	fit	8	27.0	35.4	104.9	10.0	10	12	12	0.851	7.962	7.7	mww	0.262	causal_triangle_1	2.932	—
+2013_11_17_M7.7_Scotia_Sea_usb000l0gq	30	fit	19	27.0	68.3	64.6	10.0	10	24	24	0.768	7.660	7.7	mww	-0.040	causal_triangle_1	2.426	—
+2013_11_17_M7.7_Scotia_Sea_usb000l0gq	45	fit	27	27.0	86.2	47.3	10.0	10	24	24	0.761	7.661	7.7	mww	-0.039	causal_triangle_1	2.69	—
 2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn	20	pending											7	mww		causal_triangle_1		—
 2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn	30	pending											7	mww		causal_triangle_1		—
 2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn	45	pending											7	mww		causal_triangle_1		—
 2014_04_01_M8.2_Iquique_Chile_usc000nzvd	20	insufficient records	3				25.0	25					8.2	mww		causal_triangle_1		Only 3 stations passed coverage and noise checks
 2014_04_01_M8.2_Iquique_Chile_usc000nzvd	30	fit	9	26.8	61.7	122.7	25.0	25	40	24	0.919	8.138	8.2	mww	-0.062	causal_triangle_1		—
 2014_04_01_M8.2_Iquique_Chile_usc000nzvd	45	fit	19	26.8	87.5	60.8	25.0	25	40	24	0.920	8.130	8.2	mww	-0.070	causal_triangle_1		—
-2014_04_03_M7.7_Iquique_Chile_usc000p27i	20	pending											7.7	mww		causal_triangle_1		—
-2014_04_03_M7.7_Iquique_Chile_usc000p27i	30	pending											7.7	mww		causal_triangle_1		—
-2014_04_03_M7.7_Iquique_Chile_usc000p27i	45	pending											7.7	mww		causal_triangle_1		—
+2014_04_03_M7.7_Iquique_Chile_usc000p27i	20	fit	8	27.7	36.6	94.3	22.4	23.2	12	4	0.938	7.675	7.7	mww	-0.025	causal_triangle_1	3.276	—
+2014_04_03_M7.7_Iquique_Chile_usc000p27i	30	fit	17	27.7	63.0	62.2	22.4	23.2	12	12	0.744	7.656	7.7	mww	-0.044	causal_triangle_1	2.91	—
+2014_04_03_M7.7_Iquique_Chile_usc000p27i	45	fit	21	27.7	81.6	62.2	22.4	23.2	12	12	0.912	7.656	7.7	mww	-0.044	causal_triangle_1	3.213	—
 2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9	20	pending											7.1	mww		causal_triangle_1		—
 2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9	30	pending											7.1	mww		causal_triangle_1		—
 2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9	45	pending											7.1	mww		causal_triangle_1		—
-2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5	20	pending											7.6	mww		causal_triangle_1		—
-2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5	30	pending											7.6	mww		causal_triangle_1		—
-2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5	45	pending											7.6	mww		causal_triangle_1		—
+2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5	20	fit	13	23.4	41.8	80.9	22.56	23.2	4	4	0.929	7.517	7.6	mww	-0.083	causal_triangle_1	3.071	—
+2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5	30	fit	20	23.4	64.9	53.0	22.56	23.2	4	4	0.924	7.526	7.6	mww	-0.074	causal_triangle_1	2.579	—
+2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5	45	fit	25	23.4	82.9	53.0	22.56	23.2	4	4	0.809	7.525	7.6	mww	-0.075	causal_triangle_1	2.881	—
 2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj	20	pending											7.4	mww		causal_triangle_1		—
 2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj	30	pending											7.4	mww		causal_triangle_1		—
 2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj	45	pending											7.4	mww		causal_triangle_1		—
@@ -746,12 +746,12 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5	20	pending											7.5	mww		causal_triangle_1		—
 2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5	30	pending											7.5	mww		causal_triangle_1		—
 2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5	45	pending											7.5	mww		causal_triangle_1		—
-2015_11_24_M7.6_Inapari_Peru_us100040ww	20	pending											7.6	mww		causal_triangle_1		—
-2015_11_24_M7.6_Inapari_Peru_us100040ww	30	pending											7.6	mww		causal_triangle_1		—
-2015_11_24_M7.6_Inapari_Peru_us100040ww	45	pending											7.6	mww		causal_triangle_1		—
-2015_11_24_M7.6_Inapari_Peru_us100040x6	20	pending											7.6	mww		causal_triangle_1		—
-2015_11_24_M7.6_Inapari_Peru_us100040x6	30	pending											7.6	mww		causal_triangle_1		—
-2015_11_24_M7.6_Inapari_Peru_us100040x6	45	pending											7.6	mww		causal_triangle_1		—
+2015_11_24_M7.6_Inapari_Peru_us100040ww	20	insufficient records	7				606.21	610					7.6	mww		causal_triangle_1	2.163	Only 7 stations passed coverage and noise checks
+2015_11_24_M7.6_Inapari_Peru_us100040ww	30	fit	11	21.6	71.0	63.6	606.21	610	4	4	0.703	7.564	7.6	mww	-0.036	causal_triangle_1	97.022	—
+2015_11_24_M7.6_Inapari_Peru_us100040ww	45	fit	16	21.6	89.7	59.9	606.21	610	4	4	0.752	7.561	7.6	mww	-0.039	causal_triangle_1	3.169	—
+2015_11_24_M7.6_Inapari_Peru_us100040x6	20	fit	8	21.3	43.0	113.9	620.56	620	4	4	0.600	7.699	7.6	mww	0.099	causal_triangle_1	97.18	—
+2015_11_24_M7.6_Inapari_Peru_us100040x6	30	fit	15	21.3	71.5	59.7	620.56	620	4	4	0.566	7.700	7.6	mww	0.100	causal_triangle_1	2.96	—
+2015_11_24_M7.6_Inapari_Peru_us100040x6	45	fit	20	21.3	85.3	59.5	620.56	620	4	4	0.567	7.693	7.6	mww	0.093	causal_triangle_1	3.234	—
 2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2	20	pending											7.1	mww		causal_triangle_1		—
 2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2	30	pending											7.1	mww		causal_triangle_1		—
 2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2	45	pending											7.1	mww		causal_triangle_1		—
@@ -779,9 +779,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	20	pending											7.2	mww		causal_triangle_1		—
 2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	30	pending											7.2	mww		causal_triangle_1		—
 2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	45	pending											7.2	mww		causal_triangle_1		—
-2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg	20	pending											7.7	mww		causal_triangle_1		—
-2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg	30	pending											7.7	mww		causal_triangle_1		—
-2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg	45	pending											7.7	mww		causal_triangle_1		—
+2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg	20	fit	14	21.7	37.0	84.5	196.0	200	4	4	0.912	7.710	7.7	mww	0.010	causal_triangle_1	88.745	—
+2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg	30	fit	30	21.7	66.6	38.7	196.0	200	4	4	0.826	7.712	7.7	mww	0.012	causal_triangle_1	3.533	—
+2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg	45	fit	33	21.7	78.3	37.5	196.0	200	4	4	0.817	7.711	7.7	mww	0.011	causal_triangle_1	3.718	—
 2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h	20	pending											7.2	mww		causal_triangle_1		—
 2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h	30	pending											7.2	mww		causal_triangle_1		—
 2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h	45	pending											7.2	mww		causal_triangle_1		—
@@ -803,18 +803,18 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8	20	fit	10	20.2	36.7	141.5	94.54	90	24	24	0.724	7.826	7.9	mww	-0.074	causal_triangle_1		—
 2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8	30	fit	25	20.2	68.5	34.8	94.54	90	24	24	0.705	7.799	7.9	mww	-0.101	causal_triangle_1		—
 2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8	45	fit	37	20.2	88.6	30.6	94.54	90	24	24	0.691	7.795	7.9	mww	-0.105	causal_triangle_1		—
-2016_12_25_M7.6_Quellon_Chile_us10007mn3	20	pending											7.6	mww		causal_triangle_1		—
-2016_12_25_M7.6_Quellon_Chile_us10007mn3	30	pending											7.6	mww		causal_triangle_1		—
-2016_12_25_M7.6_Quellon_Chile_us10007mn3	45	pending											7.6	mww		causal_triangle_1		—
+2016_12_25_M7.6_Quellon_Chile_us10007mn3	20	insufficient records	6				38.0	40					7.6	mww		causal_triangle_1	1.892	Only 6 stations passed coverage and noise checks
+2016_12_25_M7.6_Quellon_Chile_us10007mn3	30	fit	15	26.0	67.8	75.0	38.0	40	4	4	0.530	7.526	7.6	mww	-0.074	causal_triangle_1	2.98	—
+2016_12_25_M7.6_Quellon_Chile_us10007mn3	45	fit	23	26.0	86.2	48.8	38.0	40	4	4	0.511	7.516	7.6	mww	-0.084	causal_triangle_1	2.925	—
 2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c	20	pending											7.3	mww		causal_triangle_1		—
 2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c	30	pending											7.3	mww		causal_triangle_1		—
 2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c	45	pending											7.3	mww		causal_triangle_1		—
 2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph	20	fit	10	23.9	41.7	90.1	135.0	140	4	4	0.837	7.859	7.9	mww	-0.041	causal_triangle_1		—
 2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph	30	fit	25	23.9	67.4	77.8	135.0	140	4	4	0.796	7.857	7.9	mww	-0.043	causal_triangle_1		—
 2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph	45	fit	36	23.9	89.6	55.3	135.0	140	4	4	0.788	7.855	7.9	mww	-0.045	causal_triangle_1		—
-2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42	20	pending											7.7	mww		causal_triangle_1		—
-2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42	30	pending											7.7	mww		causal_triangle_1		—
-2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42	45	pending											7.7	mww		causal_triangle_1		—
+2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42	20	fit	12	21.7	41.2	81.3	10.0	10	40	24	0.783	7.685	7.7	mww	-0.015	causal_triangle_1	3.535	—
+2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42	30	fit	24	21.7	66.2	63.1	10.0	10	40	24	0.713	7.682	7.7	mww	-0.018	causal_triangle_1	3.329	—
+2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42	45	fit	34	21.7	86.0	62.8	10.0	10	40	24	0.693	7.681	7.7	mww	-0.019	causal_triangle_1	3.624	—
 2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0	20	fit	10	22.5	41.7	188.6	47.39	45.6	12	12	0.613	8.069	8.2	mww	-0.131	causal_triangle_1		—
 2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0	30	fit	20	22.5	68.6	49.8	47.39	45.6	24	24	0.713	8.171	8.2	mww	-0.029	causal_triangle_1		—
 2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0	45	fit	32	22.5	88.8	22.5	47.39	45.6	24	24	0.712	8.176	8.2	mww	-0.024	causal_triangle_1		—
@@ -887,9 +887,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb	20	pending											7.1	mww		causal_triangle_1		—
 2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb	30	pending											7.1	mww		causal_triangle_1		—
 2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb	45	pending											7.1	mww		causal_triangle_1		—
-2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy	20	pending											7.6	mww		causal_triangle_1		—
-2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy	30	pending											7.6	mww		causal_triangle_1		—
-2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy	45	pending											7.6	mww		causal_triangle_1		—
+2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy	20	fit	8	28.4	40.7	179.2	10.0	10	4	4	0.839	7.786	7.6	mww	0.186	causal_triangle_1	3.888	—
+2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy	30	fit	22	28.4	68.7	63.0	10.0	10	4	4	0.757	7.675	7.6	mww	0.075	causal_triangle_1	3.702	—
+2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy	45	fit	30	28.4	87.9	29.4	10.0	10	4	4	0.760	7.664	7.6	mww	0.064	causal_triangle_1	3.49	—
 2019_05_26_M8.0_Navarro_Peru_us60003sc0	20	fit	9	25.1	39.2	84.3	122.57	120	24	24	0.812	8.032	8	mww	0.032	causal_triangle_1		—
 2019_05_26_M8.0_Navarro_Peru_us60003sc0	30	fit	20	25.1	68.8	73.6	122.57	120	24	24	0.788	8.000	8	mww	-0.000	causal_triangle_1		—
 2019_05_26_M8.0_Navarro_Peru_us60003sc0	45	fit	34	25.1	84.3	49.3	122.57	120	24	24	0.746	8.006	8	mww	0.006	causal_triangle_1		—
@@ -908,9 +908,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2019_11_14_M7.1_Ternate_Indonesia_us60006bjl	20	pending											7.1	mww		causal_triangle_1		—
 2019_11_14_M7.1_Ternate_Indonesia_us60006bjl	30	pending											7.1	mww		causal_triangle_1		—
 2019_11_14_M7.1_Ternate_Indonesia_us60006bjl	45	pending											7.1	mww		causal_triangle_1		—
-2020_01_28_M7.7_Lucea_Jamaica_us60007idc	20	pending											7.7	mww		causal_triangle_1		—
-2020_01_28_M7.7_Lucea_Jamaica_us60007idc	30	pending											7.7	mww		causal_triangle_1		—
-2020_01_28_M7.7_Lucea_Jamaica_us60007idc	45	pending											7.7	mww		causal_triangle_1		—
+2020_01_28_M7.7_Lucea_Jamaica_us60007idc	20	fit	8	23.0	30.1	102.9	14.86	15	12	12	0.901	7.692	7.7	mww	-0.008	causal_triangle_1	3.415	—
+2020_01_28_M7.7_Lucea_Jamaica_us60007idc	30	fit	22	23.0	66.7	83.3	14.86	15	12	12	0.852	7.704	7.7	mww	0.004	causal_triangle_1	3.079	—
+2020_01_28_M7.7_Lucea_Jamaica_us60007idc	45	fit	27	23.0	88.9	66.6	14.86	15	12	12	0.839	7.710	7.7	mww	0.010	causal_triangle_1	3.257	—
 2020_02_13_M7.0_Kurilsk_Russia_us70007pa9	20	pending											7	mww		causal_triangle_1		—
 2020_02_13_M7.0_Kurilsk_Russia_us70007pa9	30	pending											7	mww		causal_triangle_1		—
 2020_02_13_M7.0_Kurilsk_Russia_us70007pa9	45	pending											7	mww		causal_triangle_1		—
@@ -929,18 +929,18 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2020_07_22_M7.8_Perryville_Alaska_us7000asvb	20	fit	12	21.1	39.2	87.4	28.0	30	24	24	0.629	7.682	7.8	mww	-0.118	causal_triangle_1	3.317	—
 2020_07_22_M7.8_Perryville_Alaska_us7000asvb	30	fit	26	21.1	64.9	69.2	28.0	30	24	24	0.662	7.692	7.8	mww	-0.108	causal_triangle_1	2.965	—
 2020_07_22_M7.8_Perryville_Alaska_us7000asvb	45	fit	31	21.1	79.7	61.6	28.0	30	24	24	0.683	7.696	7.8	mww	-0.104	causal_triangle_1	3.196	—
-2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg	20	pending											7.6	mww		causal_triangle_1		—
-2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg	30	pending											7.6	mww		causal_triangle_1		—
-2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg	45	pending											7.6	mww		causal_triangle_1		—
+2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg	20	fit	9	21.8	37.2	177.0	28.37	30	12	12	0.761	7.545	7.6	mww	-0.055	causal_triangle_1	4.853	—
+2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg	30	fit	24	21.8	65.1	71.5	28.37	30	12	12	0.608	7.569	7.6	mww	-0.031	causal_triangle_1	4.593	—
+2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg	45	fit	30	21.8	80.0	78.8	28.37	30	12	12	0.728	7.571	7.6	mww	-0.029	causal_triangle_1	4.534	—
 2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0	20	pending											7	mww		causal_triangle_1		—
 2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0	30	pending											7	mww		causal_triangle_1		—
 2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0	45	pending											7	mww		causal_triangle_1		—
 2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e	20	pending											7	mww		causal_triangle_1		—
 2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e	30	pending											7	mww		causal_triangle_1		—
 2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e	45	pending											7	mww		causal_triangle_1		—
-2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77	20	pending											7.7	mww		causal_triangle_1		—
-2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77	30	pending											7.7	mww		causal_triangle_1		—
-2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77	45	pending											7.7	mww		causal_triangle_1		—
+2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77	20	fit	10	22.0	39.1	90.3	10.0	10	24	24	0.680	7.647	7.7	mww	-0.053	causal_triangle_1	4.547	—
+2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77	30	fit	22	22.0	67.2	78.0	10.0	10	24	24	0.637	7.639	7.7	mww	-0.061	causal_triangle_1	4.021	—
+2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77	45	fit	32	22.0	86.5	34.3	10.0	10	24	24	0.827	7.641	7.7	mww	-0.059	causal_triangle_1	4.2	—
 2021_02_13_M7.1_Namie_Japan_us6000dher	20	pending											7.1	mww		causal_triangle_1		—
 2021_02_13_M7.1_Namie_Japan_us6000dher	30	pending											7.1	mww		causal_triangle_1		—
 2021_02_13_M7.1_Namie_Japan_us6000dher	45	pending											7.1	mww		causal_triangle_1		—
@@ -1004,114 +1004,114 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2022_07_27_M7.0_Bantay_Philippines_us6000i5rd	20	pending											7	mww		causal_triangle_1		—
 2022_07_27_M7.0_Bantay_Philippines_us6000i5rd	30	pending											7	mww		causal_triangle_1		—
 2022_07_27_M7.0_Bantay_Philippines_us6000i5rd	45	pending											7	mww		causal_triangle_1		—
-2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd	20	pending											7.6	mww		causal_triangle_1		—
-2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd	30	pending											7.6	mww		causal_triangle_1		—
-2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd	45	pending											7.6	mww		causal_triangle_1		—
+2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd	20	fit	13	24.8	41.7	134.4	116.0	120	4	4	0.786	7.543	7.6	mww	-0.057	causal_triangle_1	4.1	—
+2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd	30	fit	32	24.8	67.2	30.4	116.0	120	4	4	0.648	7.577	7.6	mww	-0.023	causal_triangle_1	3.773	—
+2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd	45	fit	36	24.8	88.5	30.4	116.0	120	4	4	0.653	7.576	7.6	mww	-0.024	causal_triangle_1	3.9	—
 2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya	20	pending											7	mww		causal_triangle_1		—
 2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya	30	pending											7	mww		causal_triangle_1		—
 2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya	45	pending											7	mww		causal_triangle_1		—
-2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw	20	pending											7.6	mww		causal_triangle_1		—
-2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw	30	pending											7.6	mww		causal_triangle_1		—
-2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw	45	pending											7.6	mww		causal_triangle_1		—
+2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw	20	insufficient records	5				26.943	25					7.6	mww		causal_triangle_1	1.918	Only 5 stations passed coverage and noise checks
+2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw	30	fit	14	22.5	68.2	92.2	26.943	25	24	12	0.497	7.499	7.6	mww	-0.101	causal_triangle_1	3.23	—
+2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw	45	fit	19	22.5	85.6	79.7	26.943	25	24	24	0.718	7.508	7.6	mww	-0.092	causal_triangle_1	3.305	—
 2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi	20	pending											7	mwb		causal_triangle_1		—
 2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi	30	pending											7	mwb		causal_triangle_1		—
 2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi	45	pending											7	mwb		causal_triangle_1		—
-2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l	20	pending											7.3	mww		causal_triangle_1		—
-2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l	30	pending											7.3	mww		causal_triangle_1		—
-2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l	45	pending											7.3	mww		causal_triangle_1		—
-2022_11_12_M7.0_Fiji_region_us7000ip8h	20	pending											7	mww		causal_triangle_1		—
-2022_11_12_M7.0_Fiji_region_us7000ip8h	30	pending											7	mww		causal_triangle_1		—
-2022_11_12_M7.0_Fiji_region_us7000ip8h	45	pending											7	mww		causal_triangle_1		—
-2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb	20	pending											7	mww		causal_triangle_1		—
-2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb	30	pending											7	mww		causal_triangle_1		—
-2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb	45	pending											7	mww		causal_triangle_1		—
-2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw	20	pending											7	mww		causal_triangle_1		—
-2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw	30	pending											7	mww		causal_triangle_1		—
-2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw	45	pending											7	mww		causal_triangle_1		—
-2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j	20	pending											7.6	mww		causal_triangle_1		—
-2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j	30	pending											7.6	mww		causal_triangle_1		—
-2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j	45	pending											7.6	mww		causal_triangle_1		—
-2023_01_18_M7.0_Tobelo_Indonesia_us7000j553	20	pending											7	mwc		causal_triangle_1		—
-2023_01_18_M7.0_Tobelo_Indonesia_us7000j553	30	pending											7	mwc		causal_triangle_1		—
-2023_01_18_M7.0_Tobelo_Indonesia_us7000j553	45	pending											7	mwc		causal_triangle_1		—
+2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l	20	insufficient records	7				37.0	35					7.3	mww		causal_triangle_1	2.617	Only 7 stations passed coverage and noise checks
+2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l	30	fit	12	20.1	67.1	95.4	37.0	35	4	4	0.670	7.255	7.3	mww	-0.045	causal_triangle_1	3.716	—
+2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l	45	fit	19	20.1	83.0	56.3	37.0	35	4	4	0.681	7.256	7.3	mww	-0.044	causal_triangle_1	3.732	—
+2022_11_12_M7.0_Fiji_region_us7000ip8h	20	insufficient records	3				579.0	580					7	mww		causal_triangle_1	2.317	Only 3 stations passed coverage and noise checks
+2022_11_12_M7.0_Fiji_region_us7000ip8h	30	insufficient records	7				579.0	580					7	mww		causal_triangle_1	2.26	Only 7 stations passed coverage and noise checks
+2022_11_12_M7.0_Fiji_region_us7000ip8h	45	insufficient records	5				579.0	580					7	mww		causal_triangle_1	2.402	Only 5 stations passed coverage and noise checks
+2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb	20	insufficient records	5				14.0	15					7	mww		causal_triangle_1	1.991	Only 5 stations passed coverage and noise checks
+2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb	30	fit	9	27.2	62.6	105.3	14.0	15	4	4	0.749	7.081	7	mww	0.081	causal_triangle_1	3.072	—
+2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb	45	fit	10	27.2	80.2	88.1	14.0	15	4	4	0.729	7.095	7	mww	0.095	causal_triangle_1	3.067	—
+2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw	20	insufficient records	7				29.0	30					7	mww		causal_triangle_1	3.68	Only 7 stations passed coverage and noise checks
+2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw	30	fit	11	20.3	63.2	134.9	29.0	30	4	4	0.894	7.129	7	mww	0.129	causal_triangle_1	4.482	—
+2023_01_08_M7.0_Port_Olry_Vanuatu_us7000j2yw	45	fit	13	20.3	78.1	101.1	29.0	30	4	4	0.697	7.128	7	mww	0.128	causal_triangle_1	4.73	—
+2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j	20	fit	12	20.4	38.8	55.5	104.95	100	4	4	0.703	7.583	7.6	mww	-0.017	causal_triangle_1	89.934	—
+2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j	30	fit	30	20.4	68.1	32.1	104.95	100	4	4	0.712	7.592	7.6	mww	-0.008	causal_triangle_1	3.517	—
+2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j	45	fit	38	20.4	83.6	32.0	104.95	100	4	4	0.717	7.593	7.6	mww	-0.007	causal_triangle_1	3.46	—
+2023_01_18_M7.0_Tobelo_Indonesia_us7000j553	20	fit	10	20.7	36.7	114.8	29.708	30	4	4	0.836	7.151	7	mwc	0.151	causal_triangle_1	3.671	—
+2023_01_18_M7.0_Tobelo_Indonesia_us7000j553	30	fit	17	20.7	61.0	73.4	29.708	30	4	4	0.800	7.141	7	mwc	0.141	causal_triangle_1	3.217	—
+2023_01_18_M7.0_Tobelo_Indonesia_us7000j553	45	fit	20	20.7	78.1	71.8	29.708	30	4	4	0.803	7.140	7	mwc	0.140	causal_triangle_1	3.368	—
 2023_02_06_M7.8_Pazarcik_us6000jllz	20	fit	8	20.4	32.6	129.6	10.0	10	24	24	0.824	7.842	7.8	mww	0.042	causal_triangle_1	3.76	—
 2023_02_06_M7.8_Pazarcik_us6000jllz	30	fit	21	20.4	59.1	82.5	10.0	10	24	24	0.784	7.869	7.8	mww	0.069	causal_triangle_1	3.309	—
 2023_02_06_M7.8_Pazarcik_us6000jllz	45	fit	25	20.4	78.4	82.5	10.0	10	24	24	0.767	7.863	7.8	mww	0.063	causal_triangle_1	3.452	—
 2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa	20	insufficient records	6				7.432	8.0					7.5	mww		causal_triangle_1		Only 6 stations passed coverage and noise checks
 2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa	30	fit	11	29.4	62.5	81.2	7.432	8.0	4	4	0.869	7.699	7.5	mww	0.199	causal_triangle_1		—
 2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa	45	fit	14	29.4	79.1	55.3	7.432	8.0	4	4	0.836	7.709	7.5	mww	0.209	causal_triangle_1		—
-2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd	20	pending											7	mww		causal_triangle_1		—
-2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd	30	pending											7	mww		causal_triangle_1		—
-2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd	45	pending											7	mww		causal_triangle_1		—
-2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id	20	pending											7	mww		causal_triangle_1		—
-2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id	30	pending											7	mww		causal_triangle_1		—
-2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id	45	pending											7	mww		causal_triangle_1		—
-2023_04_14_M7.0_Java_Indonesia_us6000k49j	20	pending											7	mww		causal_triangle_1		—
-2023_04_14_M7.0_Java_Indonesia_us6000k49j	30	pending											7	mww		causal_triangle_1		—
-2023_04_14_M7.0_Java_Indonesia_us6000k49j	45	pending											7	mww		causal_triangle_1		—
-2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg	20	pending											7.1	mww		causal_triangle_1		—
-2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg	30	pending											7.1	mww		causal_triangle_1		—
-2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg	45	pending											7.1	mww		causal_triangle_1		—
-2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3	20	pending											7.1	mww		causal_triangle_1		—
-2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3	30	pending											7.1	mww		causal_triangle_1		—
-2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3	45	pending											7.1	mww		causal_triangle_1		—
-2023_05_10_M7.6_Hihifo_Tonga_us6000kawn	20	pending											7.6	mww		causal_triangle_1		—
-2023_05_10_M7.6_Hihifo_Tonga_us6000kawn	30	pending											7.6	mww		causal_triangle_1		—
-2023_05_10_M7.6_Hihifo_Tonga_us6000kawn	45	pending											7.6	mww		causal_triangle_1		—
-2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n	20	pending											7.7	mww		causal_triangle_1		—
-2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n	30	pending											7.7	mww		causal_triangle_1		—
-2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n	45	pending											7.7	mww		causal_triangle_1		—
-2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce	20	pending											7.1	mww		causal_triangle_1		—
-2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce	30	pending											7.1	mww		causal_triangle_1		—
-2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce	45	pending											7.1	mww		causal_triangle_1		—
-2023_06_15_M7.2_Houma_Tonga_us7000k8qh	20	pending											7.2	mww		causal_triangle_1		—
-2023_06_15_M7.2_Houma_Tonga_us7000k8qh	30	pending											7.2	mww		causal_triangle_1		—
-2023_06_15_M7.2_Houma_Tonga_us7000k8qh	45	pending											7.2	mww		causal_triangle_1		—
-2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30	20	pending											7.2	mww		causal_triangle_1		—
-2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30	30	pending											7.2	mww		causal_triangle_1		—
-2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30	45	pending											7.2	mww		causal_triangle_1		—
-2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx	20	pending											7.1	mww		causal_triangle_1		—
-2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx	30	pending											7.1	mww		causal_triangle_1		—
-2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx	45	pending											7.1	mww		causal_triangle_1		—
-2023_11_08_M7.1_Banda_Sea_us7000l9h4	20	pending											7.1	mww		causal_triangle_1		—
-2023_11_08_M7.1_Banda_Sea_us7000l9h4	30	pending											7.1	mww		causal_triangle_1		—
-2023_11_08_M7.1_Banda_Sea_us7000l9h4	45	pending											7.1	mww		causal_triangle_1		—
-2023_12_02_M7.6_Gamut_Philippines_us7000lff4	20	pending											7.6	mww		causal_triangle_1		—
-2023_12_02_M7.6_Gamut_Philippines_us7000lff4	30	pending											7.6	mww		causal_triangle_1		—
-2023_12_02_M7.6_Gamut_Philippines_us7000lff4	45	pending											7.6	mww		causal_triangle_1		—
-2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp	20	pending											7.1	mww		causal_triangle_1		—
-2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp	30	pending											7.1	mww		causal_triangle_1		—
-2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp	45	pending											7.1	mww		causal_triangle_1		—
-2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl	20	pending											7.5	mww		causal_triangle_1		—
-2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl	30	pending											7.5	mww		causal_triangle_1		—
-2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl	45	pending											7.5	mww		causal_triangle_1		—
-2024_01_22_M7.0_Aykol_China_us7000lsze	20	pending											7	mww		causal_triangle_1		—
-2024_01_22_M7.0_Aykol_China_us7000lsze	30	pending											7	mww		causal_triangle_1		—
-2024_01_22_M7.0_Aykol_China_us7000lsze	45	pending											7	mww		causal_triangle_1		—
-2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4	20	pending											7.4	mww		causal_triangle_1		—
-2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4	30	pending											7.4	mww		causal_triangle_1		—
-2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4	45	pending											7.4	mww		causal_triangle_1		—
-2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq	20	pending											7.2	mww		causal_triangle_1		—
-2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq	30	pending											7.2	mww		causal_triangle_1		—
-2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq	45	pending											7.2	mww		causal_triangle_1		—
-2024_07_11_M7.1_Sangay_Philippines_us7000myfa	20	pending											7.1	mww		causal_triangle_1		—
-2024_07_11_M7.1_Sangay_Philippines_us7000myfa	30	pending											7.1	mww		causal_triangle_1		—
-2024_07_11_M7.1_Sangay_Philippines_us7000myfa	45	pending											7.1	mww		causal_triangle_1		—
-2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	20	pending											7.4	mww		causal_triangle_1		—
-2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	30	pending											7.4	mww		causal_triangle_1		—
-2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	45	pending											7.4	mww		causal_triangle_1		—
-2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith	20	pending											7.1	mww		causal_triangle_1		—
-2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith	30	pending											7.1	mww		causal_triangle_1		—
-2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith	45	pending											7.1	mww		causal_triangle_1		—
-2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8	20	pending											7	mww		causal_triangle_1		—
-2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8	30	pending											7	mww		causal_triangle_1		—
-2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8	45	pending											7	mww		causal_triangle_1		—
-2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651	20	pending											7	mw		causal_triangle_1		—
-2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651	30	pending											7	mw		causal_triangle_1		—
-2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651	45	pending											7	mw		causal_triangle_1		—
-2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3	20	pending											7.3	mww		causal_triangle_1		—
-2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3	30	pending											7.3	mww		causal_triangle_1		—
-2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3	45	pending											7.3	mww		causal_triangle_1		—
+2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd	20	insufficient records	2				10.0	10					7	mww		causal_triangle_1	2.612	Only 2 stations passed coverage and noise checks
+2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd	30	insufficient records	7				10.0	10					7	mww		causal_triangle_1	2.277	Only 7 stations passed coverage and noise checks
+2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd	45	fit	8	27.3	86.1	115.2	10.0	10	4	4	0.422	6.956	7	mww	-0.044	causal_triangle_1	3.755	—
+2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id	20	fit	9	26.1	41.7	146.1	70.0	70	4	4	0.781	7.102	7	mww	0.102	causal_triangle_1	92.344	—
+2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id	30	fit	17	26.1	64.0	105.9	70.0	70	4	4	0.800	7.094	7	mww	0.094	causal_triangle_1	3.539	—
+2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id	45	fit	21	26.1	86.1	91.4	70.0	70	4	4	0.796	7.092	7	mww	0.092	causal_triangle_1	3.595	—
+2023_04_14_M7.0_Java_Indonesia_us6000k49j	20	insufficient records	5				597.0	600					7	mww		causal_triangle_1	2.443	Only 5 stations passed coverage and noise checks
+2023_04_14_M7.0_Java_Indonesia_us6000k49j	30	fit	10	25.0	56.5	78.3	597.0	600	4	4	0.916	7.062	7	mww	0.062	causal_triangle_1	3.851	—
+2023_04_14_M7.0_Java_Indonesia_us6000k49j	45	fit	12	25.0	83.3	78.3	597.0	600	4	4	0.868	7.062	7	mww	0.062	causal_triangle_1	3.765	—
+2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg	20	insufficient records	2				46.755	45.6					7.1	mww		causal_triangle_1	3.212	Only 2 stations passed coverage and noise checks
+2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg	30	insufficient records	6				46.755	45.6					7.1	mww		causal_triangle_1	3.2	Only 6 stations passed coverage and noise checks
+2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg	45	insufficient records	7				46.755	45.6					7.1	mww		causal_triangle_1	3.286	Only 7 stations passed coverage and noise checks
+2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3	20	insufficient records	5				34.0	35					7.1	mww		causal_triangle_1	4.158	Only 5 stations passed coverage and noise checks
+2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3	30	fit	17	26.1	60.5	88.1	34.0	35	4	4	0.694	7.003	7.1	mww	-0.097	causal_triangle_1	5.585	—
+2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3	45	fit	17	26.1	79.8	88.1	34.0	35	4	4	0.709	7.010	7.1	mww	-0.090	causal_triangle_1	5.214	—
+2023_05_10_M7.6_Hihifo_Tonga_us6000kawn	20	insufficient records	7				210.0	210					7.6	mww		causal_triangle_1	2.462	Only 7 stations passed coverage and noise checks
+2023_05_10_M7.6_Hihifo_Tonga_us6000kawn	30	fit	13	24.0	68.4	124.1	210.0	210	4	4	0.845	7.514	7.6	mww	-0.086	causal_triangle_1	93.521	—
+2023_05_10_M7.6_Hihifo_Tonga_us6000kawn	45	fit	20	24.0	85.7	63.7	210.0	210	4	4	0.798	7.514	7.6	mww	-0.086	causal_triangle_1	3.421	—
+2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n	20	fit	9	20.5	37.5	148.1	18.053	17.4	12	12	0.890	7.746	7.7	mww	0.046	causal_triangle_1	3.864	—
+2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n	30	fit	18	20.5	66.4	118.6	18.053	17.4	12	12	0.838	7.687	7.7	mww	-0.013	causal_triangle_1	3.486	—
+2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n	45	fit	23	20.5	87.1	80.6	18.053	17.4	12	12	0.863	7.684	7.7	mww	-0.016	causal_triangle_1	3.64	—
+2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce	20	insufficient records	5				27.309	25					7.1	mww		causal_triangle_1	2.546	Only 5 stations passed coverage and noise checks
+2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce	30	fit	9	21.9	66.2	118.8	27.309	25	4	4	0.914	7.191	7.1	mww	0.091	causal_triangle_1	3.412	—
+2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce	45	fit	11	21.9	79.3	118.8	27.309	25	4	4	0.904	7.188	7.1	mww	0.088	causal_triangle_1	3.193	—
+2023_06_15_M7.2_Houma_Tonga_us7000k8qh	20	insufficient records	3				179.0	180					7.2	mww		causal_triangle_1	2.328	Only 3 stations passed coverage and noise checks
+2023_06_15_M7.2_Houma_Tonga_us7000k8qh	30	poor coverage or fit	8	25.8	65.1	223.1	179.0	180	12	12	0.484	7.144	7.2	mww	-0.056	causal_triangle_1	89.35	—
+2023_06_15_M7.2_Houma_Tonga_us7000k8qh	45	fit	12	25.8	78.7	170.9	179.0	180	12	12	0.337	7.141	7.2	mww	-0.059	causal_triangle_1	3.108	—
+2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30	20	fit	8	26.4	35.7	106.4	25.0	25	4	4	0.814	7.127	7.2	mww	-0.073	causal_triangle_1	3.515	—
+2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30	30	fit	17	26.4	57.5	106.4	25.0	25	4	4	0.816	7.104	7.2	mww	-0.096	causal_triangle_1	3.029	—
+2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30	45	fit	18	26.4	78.1	102.7	25.0	25	4	4	0.876	7.089	7.2	mww	-0.111	causal_triangle_1	3.309	—
+2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx	20	fit	8	20.1	41.2	74.5	500.0	500	4	4	0.769	7.093	7.1	mww	-0.007	causal_triangle_1	91.541	—
+2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx	30	fit	16	20.1	66.6	67.7	500.0	500	4	4	0.750	7.089	7.1	mww	-0.011	causal_triangle_1	3.245	—
+2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx	45	fit	19	20.1	81.4	67.7	500.0	500	4	4	0.732	7.090	7.1	mww	-0.010	causal_triangle_1	3.463	—
+2023_11_08_M7.1_Banda_Sea_us7000l9h4	20	fit	10	25.0	39.6	65.4	6.0	5	4	4	0.655	7.470	7.1	mww	0.370	causal_triangle_1	3.45	—
+2023_11_08_M7.1_Banda_Sea_us7000l9h4	30	fit	23	25.0	68.7	41.0	6.0	5	4	4	0.651	7.418	7.1	mww	0.318	causal_triangle_1	3.212	—
+2023_11_08_M7.1_Banda_Sea_us7000l9h4	45	fit	25	25.0	79.4	40.8	6.0	5	4	4	0.650	7.428	7.1	mww	0.328	causal_triangle_1	3.237	—
+2023_12_02_M7.6_Gamut_Philippines_us7000lff4	20	fit	14	23.7	41.0	80.3	40.0	40	12	12	0.645	7.589	7.6	mww	-0.011	causal_triangle_1	3.493	—
+2023_12_02_M7.6_Gamut_Philippines_us7000lff4	30	fit	28	23.7	68.5	80.3	40.0	40	12	12	0.628	7.594	7.6	mww	-0.006	causal_triangle_1	3.222	—
+2023_12_02_M7.6_Gamut_Philippines_us7000lff4	45	fit	32	23.7	89.0	76.7	40.0	40	12	12	0.632	7.593	7.6	mww	-0.007	causal_triangle_1	3.269	—
+2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp	20	fit	8	23.1	41.6	115.5	48.0	50	4	4	0.373	7.031	7.1	mww	-0.069	causal_triangle_1	86.101	—
+2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp	30	fit	10	23.1	63.5	121.9	48.0	50	4	4	0.890	7.054	7.1	mww	-0.046	causal_triangle_1	4.234	—
+2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp	45	fit	13	23.1	86.2	80.8	48.0	50	4	4	0.826	7.042	7.1	mww	-0.058	causal_triangle_1	4.361	—
+2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl	20	fit	14	21.5	38.9	53.2	10.0	10	24	24	0.805	7.499	7.5	mww	-0.001	causal_triangle_1	4.317	—
+2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl	30	fit	26	21.5	65.7	53.2	10.0	10	24	24	0.819	7.507	7.5	mww	0.007	causal_triangle_1	3.777	—
+2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl	45	fit	29	21.5	87.8	53.2	10.0	10	24	24	0.826	7.509	7.5	mww	0.009	causal_triangle_1	4.167	—
+2024_01_22_M7.0_Aykol_China_us7000lsze	20	fit	12	24.8	39.4	59.3	13.0	12.8	4	4	0.787	6.955	7	mww	-0.045	causal_triangle_1	3.515	—
+2024_01_22_M7.0_Aykol_China_us7000lsze	30	fit	16	24.8	65.7	65.0	13.0	12.8	4	4	0.816	6.954	7	mww	-0.046	causal_triangle_1	3.293	—
+2024_01_22_M7.0_Aykol_China_us7000lsze	45	fit	17	24.8	65.7	65.0	13.0	12.8	4	4	0.809	6.958	7	mww	-0.042	causal_triangle_1	3.856	—
+2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4	20	fit	12	21.7	38.6	79.6	40.0	40	4	4	0.863	7.392	7.4	mww	-0.008	causal_triangle_1	2.871	—
+2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4	30	fit	20	21.7	67.0	79.6	40.0	40	4	4	0.844	7.389	7.4	mww	-0.011	causal_triangle_1	2.662	—
+2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4	45	fit	24	21.7	78.6	77.3	40.0	40	4	4	0.853	7.391	7.4	mww	-0.009	causal_triangle_1	2.865	—
+2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq	20	insufficient records	4				24.0	23.2					7.2	mww		causal_triangle_1	1.722	Only 4 stations passed coverage and noise checks
+2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq	30	fit	8	24.7	64.7	147.6	24.0	23.2	4	4	0.850	7.127	7.2	mww	-0.073	causal_triangle_1	2.593	—
+2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq	45	fit	13	24.7	87.1	74.1	24.0	23.2	4	4	0.716	7.130	7.2	mww	-0.070	causal_triangle_1	2.573	—
+2024_07_11_M7.1_Sangay_Philippines_us7000myfa	20	insufficient records	6				639.503	640					7.1	mww		causal_triangle_1	2.389	Only 6 stations passed coverage and noise checks
+2024_07_11_M7.1_Sangay_Philippines_us7000myfa	30	fit	11	22.6	66.6	112.3	639.503	640	4	4	0.927	7.085	7.1	mww	-0.015	causal_triangle_1	90.536	—
+2024_07_11_M7.1_Sangay_Philippines_us7000myfa	45	fit	11	22.6	66.6	112.3	639.503	640	4	4	0.930	7.086	7.1	mww	-0.014	causal_triangle_1	3.19	—
+2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	20	insufficient records	7				127.291	130					7.4	mww		causal_triangle_1	1.738	Only 7 stations passed coverage and noise checks
+2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	30	fit	16	29.5	58.6	64.1	127.291	130	4	4	0.820	7.369	7.4	mww	-0.031	causal_triangle_1	86.768	—
+2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	45	fit	23	29.5	84.7	58.8	127.291	130	4	4	0.690	7.370	7.4	mww	-0.030	causal_triangle_1	2.755	—
+2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith	20	insufficient records	4				24.0	23.2					7.1	mww		causal_triangle_1	2.302	Only 4 stations passed coverage and noise checks
+2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith	30	fit	11	28.5	65.8	140.6	24.0	23.2	4	4	0.697	7.067	7.1	mww	-0.033	causal_triangle_1	3.247	—
+2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith	45	fit	12	28.5	84.3	83.2	24.0	23.2	4	4	0.718	7.077	7.1	mww	-0.023	causal_triangle_1	3.228	—
+2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8	20	fit	9	23.2	33.8	153.8	29.0	30	4	4	0.732	7.087	7	mww	0.087	causal_triangle_1	4.458	—
+2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8	30	fit	17	23.2	66.8	103.2	29.0	30	4	4	0.642	7.098	7	mww	0.098	causal_triangle_1	4.067	—
+2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8	45	fit	18	23.2	81.6	82.0	29.0	30	4	4	0.646	7.091	7	mww	0.091	causal_triangle_1	4.274	—
+2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651	20	insufficient records	7				10.0	10					7	mw		causal_triangle_1	2.539	Only 7 stations passed coverage and noise checks
+2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651	30	fit	13	21.0	62.0	103.3	10.0	10	4	4	0.823	7.148	7	mw	0.148	causal_triangle_1	3.462	—
+2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651	45	fit	20	21.0	83.8	73.2	10.0	10	4	4	0.622	7.131	7	mw	0.131	causal_triangle_1	3.505	—
+2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3	20	insufficient records	5				54.372	55					7.3	mww		causal_triangle_1	3.814	Only 5 stations passed coverage and noise checks
+2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3	30	fit	9	30.5	52.9	108.8	54.372	55	4	4	0.520	7.128	7.3	mww	-0.172	causal_triangle_1	4.682	—
+2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3	45	fit	13	30.5	86.1	75.9	54.372	55	4	4	0.559	7.142	7.3	mww	-0.158	causal_triangle_1	4.817	—
 2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w	20	insufficient records	0				10.0	10					7.1	mww		causal_triangle_1		Only 0 stations passed coverage and noise checks
 2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w	30	insufficient records	4				10.0	10					7.1	mww		causal_triangle_1		Only 4 stations passed coverage and noise checks
 2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w	45	insufficient records	7				10.0	10					7.1	mww		causal_triangle_1		Only 7 stations passed coverage and noise checks
@@ -1160,9 +1160,9 @@ event	minutes	status	stations	minimum_distance_deg	maximum_distance_deg	azimuth_
 2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt	20	insufficient records	0				40.72	40					7.6	mww		causal_triangle_1		Only 0 stations passed coverage and noise checks
 2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt	30	fit	9	42.6	67.3	99.6	40.72	40	4	4	0.750	7.650	7.6	mww	0.050	causal_triangle_1		—
 2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt	45	fit	14	42.6	85.9	80.2	40.72	40	4	4	0.787	7.643	7.6	mww	0.043	causal_triangle_1		—
-2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz	20	pending											7.1	mww		causal_triangle_1		—
-2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz	30	pending											7.1	mww		causal_triangle_1		—
-2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz	45	pending											7.1	mww		causal_triangle_1		—
+2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz	20	insufficient records	7				629.0	630					7.1	mww		causal_triangle_1	2.784	Only 7 stations passed coverage and noise checks
+2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz	30	fit	12	31.1	65.2	88.8	629.0	630	4	4	0.640	7.097	7.1	mww	-0.003	causal_triangle_1	64.835	—
+2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz	45	fit	12	31.1	65.2	88.8	629.0	630	4	4	0.626	7.096	7.1	mww	-0.004	causal_triangle_1	3.918	—
 2026_03_24_M7.5_Neiafu_Tonga_us7000s789	20	insufficient records	6				234.0	230					7.5	mww		causal_triangle_1	2.56	Only 6 stations passed coverage and noise checks
 2026_03_24_M7.5_Neiafu_Tonga_us7000s789	30	fit	9	24.6	61.1	89.4	234.0	230	12	12	0.811	7.524	7.5	mww	0.024	causal_triangle_1	3.501	—
 2026_03_24_M7.5_Neiafu_Tonga_us7000s789	45	fit	17	24.6	88.0	68.8	234.0	230	12	12	0.767	7.528	7.5	mww	0.028	causal_triangle_1	3.454	—

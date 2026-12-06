@@ -339,6 +339,12 @@ def run(args):
     # Cached rosters may predate thinning. Apply the same spacing to all three estimators.
     snr_for_ties = snr if getattr(args, "frequency_band", None) else np.ones(len(ids))
     keep_p = spaced_stations(slat, slon, ids, keep_p, cc, snr_for_ties, args.station_spacing_km)
+    frozen = None
+    if getattr(args, "bp_root_comparison", False) and args.station_list:
+        from compare_bp_roots import frozen_p_selection
+        frozen = frozen_p_selection(args.station_list, ids, shift, pol, cc)
+        if frozen is not None:
+            keep_p, shift, cc = frozen
     if keep_p.sum() < 4:
         raise ValueError("Fewer than four stations pass the signed first-P correlation in the imaging band")
     table = bp_stack.tt_table(
@@ -360,7 +366,7 @@ def run(args):
     out.mkdir(parents=True, exist_ok=True)
     prefix = f"{args.event}_{args.array}"
     prekeep = keep_p.copy()
-    if args.station_list:
+    if args.station_list and frozen is None:
         with args.station_list.open() as f:
             station_rows = list(csv.DictReader(f, delimiter="\t"))
         requested = {r["station"] for r in station_rows}
@@ -458,10 +464,14 @@ def run(args):
         )
         delay = np.ascontiguousarray(all_delays[:, keep])
         injection = sebp.apply_table(delay, glat, glon, ev, args.array, sid, correction)
-        if getattr(args,"bp_root_comparison",False):
+        if getattr(args, "bp_root_comparison", False):
             from compare_bp_roots import root_experiment
-            root_experiment(out,ev,args.array,geometry,valid,trace,t0,dt,delay,sh,weight,
-                            times,array["dt_beam"],args.step,args.window,band,par["tri_width"],injection)
+
+            root_experiment(out, ev, args.array, geometry, valid, trace, t0, dt, delay, sh, weight,
+                            times, array["dt_beam"], args.step, args.window, band, par["tri_width"], injection)
+            write_table(out / (prefix + "_BP_root_stations.tsv"),
+                        ["station", "P_shift_s", "weight", "first_P_CCC"],
+                        zip(sid, sh, weight, cc[keep]))
             return
         # Use the same time window at every candidate source. BP averages squared
         # beams with a Hann taper. MUSIC and CS retain their own spectral estimators.

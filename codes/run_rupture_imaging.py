@@ -264,7 +264,8 @@ def main(argv=None):
         if not (args.event or args.example):
             parser.error("Supply an event name or ID, or use --example")
         event=catalog_event(args.event or "Tohoku")
-        dest=run_event(event,args.work.resolve(),args.minutes or (20,30,45),args.offline)
+        cutoffs = args.minutes or ((20,) if args.preset == "fast" else (45,))
+        dest=run_event(event,args.work.resolve(),cutoffs,args.offline)
         print(dest/"magnitudes.tsv")
         return
     if args.p_band and (not 0 < args.p_band[0] < args.p_band[1] or args.method == "multi-cmt" or args.all_methods):

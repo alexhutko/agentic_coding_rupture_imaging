@@ -1,46 +1,55 @@
-event	array	max_distance_deg	policy	window	start_s	end_s	downloaded	SNR_passed	accepted	central_US	flipped	azimuth_gap_deg	median_CCC
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	recorded polarity	original	1.86	12.86	38	35	19	0	0	167.5	0.986
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	recorded polarity	from zero	0.0	12.86	38	35	19	0	0	167.5	0.981
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	recorded polarity	from -5 s	-5.0	12.86	38	35	19	0	0	167.5	0.98
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	recorded polarity	from -5 s, extended	-5.0	20.0	38	35	19	0	0	167.5	0.968
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 5 s	original	1.3	12.3	38	35	13	0	1	173.1	0.989
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 5 s	from zero	0.0	12.3	38	35	13	0	1	173.1	0.986
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 5 s	from -5 s	-5.0	12.3	38	35	13	0	1	173.1	0.976
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 5 s	from -5 s, extended	-5.0	20.0	38	35	13	0	1	173.1	0.97
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 2 s	original	1.86	12.86	38	35	14	0	0	173.1	0.99
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 2 s	from zero	0.0	12.86	38	35	14	0	0	173.1	0.989
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 2 s	from -5 s	-5.0	12.86	38	35	14	0	0	173.1	0.984
-2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 2 s	from -5 s, extended	-5.0	20.0	38	35	14	0	0	173.1	0.982
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	recorded polarity	original	5.04	16.04	61	59	34	0	0	161.2	0.982
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	recorded polarity	from zero	0.0	16.04	61	59	34	0	0	161.2	0.982
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	recorded polarity	from -5 s	-5.0	16.04	61	59	34	0	0	161.2	0.982
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	recorded polarity	from -5 s, extended	-5.0	20.0	61	59	33	0	0	190.6	0.949
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 5 s	original	4.84	15.84	61	59	40	0	3	75.2	0.963
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 5 s	from zero	0.0	15.84	61	59	40	0	3	75.2	0.953
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 5 s	from -5 s	-5.0	15.84	61	59	40	0	3	75.2	0.953
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 5 s	from -5 s, extended	-5.0	20.0	61	59	36	0	0	112.7	0.941
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 2 s	original	4.84	15.84	61	59	41	0	4	75.2	0.959
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 2 s	from zero	0.0	15.84	61	59	41	0	4	75.2	0.947
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 2 s	from -5 s	-5.0	15.84	61	59	41	0	4	75.2	0.947
-2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 2 s	from -5 s, extended	-5.0	20.0	61	59	36	0	1	116.7	0.935
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	recorded polarity	original	0.96	11.96	57	57	19	0	0	264.1	0.87
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	recorded polarity	from zero	0.0	11.96	57	57	19	0	0	264.1	0.878
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	recorded polarity	from -5 s	-5.0	11.96	57	57	19	0	0	264.1	0.913
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	recorded polarity	from -5 s, extended	-5.0	20.0	57	57	18	0	0	264.1	0.961
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 5 s	original	1.6	12.6	57	57	21	0	4	194.6	0.849
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 5 s	from zero	0.0	12.6	57	57	21	0	4	194.6	0.845
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 5 s	from -5 s	-5.0	12.6	57	57	19	0	2	194.6	0.876
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 5 s	from -5 s, extended	-5.0	20.0	57	57	21	0	4	194.6	0.865
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 2 s	original	0.8	11.8	57	57	14	0	2	223.2	0.84
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 2 s	from zero	0.0	11.8	57	57	14	0	2	223.2	0.851
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 2 s	from -5 s	-5.0	11.8	57	57	14	0	2	223.2	0.909
-2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 2 s	from -5 s, extended	-5.0	20.0	57	57	16	0	4	223.2	0.9
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	original	3.98	11.78	92	92	50	8	0	323.6	0.914
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	from zero	0.0	11.78	92	92	50	8	0	323.6	0.908
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	from -5 s	-5.0	11.78	92	92	50	8	0	323.6	0.904
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	original	4.02	11.82	107	107	62	8	0	318.9	0.9
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	from zero	0.0	11.82	107	107	62	8	0	318.9	0.894
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	from -5 s	-5.0	11.82	107	107	61	8	0	318.9	0.893
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	original	2.58	10.38	122	122	64	7	0	316.7	0.918
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	from zero	0.0	10.38	122	122	64	7	0	316.7	0.913
-2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	from -5 s	-5.0	10.38	122	122	64	7	0	316.7	0.908
+station_pool	event	array	max_distance_deg	policy	window	start_s	end_s	downloaded	SNR_passed	accepted	central_US	flipped	azimuth_gap_deg	median_CCC
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	recorded polarity	original	1.86	12.86	38	35	19	0	0	167.5	0.986
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	recorded polarity	from zero	0.0	12.86	38	35	19	0	0	167.5	0.981
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	recorded polarity	from -5 s	-5.0	12.86	38	35	19	0	0	167.5	0.98
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	recorded polarity	from -5 s, extended	-5.0	20.0	38	35	19	0	0	167.5	0.968
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 5 s	original	1.3	12.3	38	35	13	0	1	173.1	0.989
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 5 s	from zero	0.0	12.3	38	35	13	0	1	173.1	0.986
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 5 s	from -5 s	-5.0	12.3	38	35	13	0	1	173.1	0.976
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 5 s	from -5 s, extended	-5.0	20.0	38	35	13	0	1	173.1	0.97
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 2 s	original	1.86	12.86	38	35	14	0	0	173.1	0.99
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 2 s	from zero	0.0	12.86	38	35	14	0	0	173.1	0.989
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 2 s	from -5 s	-5.0	12.86	38	35	14	0	0	173.1	0.984
+downloaded IU and II	2010_02_27_M8.8_Maule_official20100227063411530_30	IU+II	90	flip allowed, 2 s	from -5 s, extended	-5.0	20.0	38	35	14	0	0	173.1	0.982
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	recorded polarity	original	5.04	16.04	61	59	34	0	0	161.2	0.982
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	recorded polarity	from zero	0.0	16.04	61	59	34	0	0	161.2	0.982
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	recorded polarity	from -5 s	-5.0	16.04	61	59	34	0	0	161.2	0.982
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	recorded polarity	from -5 s, extended	-5.0	20.0	61	59	33	0	0	190.6	0.949
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 5 s	original	4.84	15.84	61	59	40	0	3	75.2	0.963
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 5 s	from zero	0.0	15.84	61	59	40	0	3	75.2	0.953
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 5 s	from -5 s	-5.0	15.84	61	59	40	0	3	75.2	0.953
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 5 s	from -5 s, extended	-5.0	20.0	61	59	36	0	0	112.7	0.941
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 2 s	original	4.84	15.84	61	59	41	0	4	75.2	0.959
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 2 s	from zero	0.0	15.84	61	59	41	0	4	75.2	0.947
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 2 s	from -5 s	-5.0	15.84	61	59	41	0	4	75.2	0.947
+downloaded IU and II	2011_03_11_M9.1_Tohoku_official20110311054624120_30	IU+II	90	flip allowed, 2 s	from -5 s, extended	-5.0	20.0	61	59	36	0	1	116.7	0.935
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	recorded polarity	original	0.96	11.96	57	57	19	0	0	264.1	0.87
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	recorded polarity	from zero	0.0	11.96	57	57	19	0	0	264.1	0.878
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	recorded polarity	from -5 s	-5.0	11.96	57	57	19	0	0	264.1	0.913
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	recorded polarity	from -5 s, extended	-5.0	20.0	57	57	18	0	0	264.1	0.961
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 5 s	original	1.6	12.6	57	57	21	0	4	194.6	0.849
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 5 s	from zero	0.0	12.6	57	57	21	0	4	194.6	0.845
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 5 s	from -5 s	-5.0	12.6	57	57	19	0	2	194.6	0.876
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 5 s	from -5 s, extended	-5.0	20.0	57	57	21	0	4	194.6	0.865
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 2 s	original	0.8	11.8	57	57	14	0	2	223.2	0.84
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 2 s	from zero	0.0	11.8	57	57	14	0	2	223.2	0.851
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 2 s	from -5 s	-5.0	11.8	57	57	14	0	2	223.2	0.909
+downloaded IU and II	2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20	IU+II	90	flip allowed, 2 s	from -5 s, extended	-5.0	20.0	57	57	16	0	4	223.2	0.9
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	original	3.98	11.78	92	92	50	8	0	323.6	0.914
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	from zero	0.0	11.78	92	92	50	8	0	323.6	0.908
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	from -5 s	-5.0	11.78	92	92	50	8	0	323.6	0.904
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	original	4.02	11.82	107	107	62	8	0	318.9	0.9
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	from zero	0.0	11.82	107	107	62	8	0	318.9	0.894
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	from -5 s	-5.0	11.82	107	107	61	8	0	318.9	0.893
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	original	2.58	10.38	122	122	64	7	0	316.7	0.918
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	from zero	0.0	10.38	122	122	64	7	0	316.7	0.913
+original regional download	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	from -5 s	-5.0	10.38	122	122	64	7	0	316.7	0.908
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	original	3.98	11.78	94	94	50	8	0	323.6	0.914
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	from zero	0.0	11.78	94	94	50	8	0	323.6	0.908
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	55	regional	from -5 s	-5.0	11.78	94	94	50	8	0	323.6	0.904
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	original	4.02	11.82	109	109	62	8	0	318.9	0.9
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	from zero	0.0	11.82	109	109	62	8	0	318.9	0.894
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	70	regional	from -5 s	-5.0	11.82	109	109	61	8	0	318.9	0.893
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	original	2.58	10.38	124	124	65	8	0	316.7	0.918
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	from zero	0.0	10.38	124	124	65	8	0	316.7	0.913
+with targeted records	2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1	North America	90	regional	from -5 s	-5.0	10.38	124	124	65	8	0	316.7	0.907

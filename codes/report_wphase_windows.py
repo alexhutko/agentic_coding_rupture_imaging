@@ -12,6 +12,132 @@ import matplotlib.pyplot as plt
 from wphase_magnitude import COLUMNS, MINUTES, SOURCE_MODEL
 
 
+def distance_coverage(rows, checks, out):
+    """Show which epicentral distances have a complete W-phase window by each deadline."""
+    from collections import defaultdict
+    from network_credits import DATASET_FIELDS, network_datasets, registry_index
+
+    windows = []
+    networks = defaultdict(set)
+    registry = registry_index()
+    distances, ready = [], []
+    for row in rows:
+        if row["status"] not in ("fit", "poor coverage or fit"):
+            continue
+        name = row["event"]
+        roster = checks / name / (str(row["minutes"]) + "min_stations.tsv")
+        if not roster.is_file():
+            raise FileNotFoundError(roster)
+        codes = defaultdict(set)
+        with roster.open() as stream:
+            for obs in csv.DictReader(stream, delimiter="\t"):
+                windows.append(
+                    (
+                        name,
+                        row["minutes"],
+                        *(
+                            obs[k]
+                            for k in (
+                                "station",
+                                "distance_deg",
+                                "azimuth_deg",
+                                "P_s",
+                                "W_end_s",
+                                "SNR",
+                            )
+                        ),
+                    )
+                )
+                net, station = obs["station"].split(".")[:2]
+                codes[net].add(station)
+                if int(row["minutes"]) == 45:
+                    distances.append(float(obs["distance_deg"]))
+                    ready.append((float(obs["W_end_s"]) + 100) / 60)
+        for net, _, title, doi, url in network_datasets(
+            codes, name[:10].replace("_", "-"), registry
+        ):
+            networks[(net, title, doi, url)].update(codes[net])
+    with (out / "station_windows.tsv").open("w") as stream:
+        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+        writer.writerow(
+            (
+                "event",
+                "minutes",
+                "station",
+                "distance_deg",
+                "azimuth_deg",
+                "P_s",
+                "W_end_s",
+                "SNR",
+            )
+        )
+        writer.writerows(windows)
+    with (out / "recording_networks.tsv").open("w") as stream:
+        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+        writer.writerow(DATASET_FIELDS)
+        for (net, title, doi, url), sites in sorted(networks.items()):
+            writer.writerow((net, len(sites), title, doi, url))
+
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.6, 3.8), width_ratios=(1.18, 1))
+    fig.subplots_adjust(left=0.095, right=0.97, top=0.80, bottom=0.26, wspace=0.35)
+    fig.suptitle(
+        "When can a station contribute to a W-phase magnitude?", y=0.96, fontsize=13
+    )
+    ax.scatter(
+        distances,
+        ready,
+        s=2.4,
+        color="#375d73",
+        alpha=0.23,
+        edgecolor="none",
+        rasterized=True,
+    )
+    for m in MINUTES:
+        ax.axhline(m, linewidth=0.7, ls="--", color="#9b693f")
+        ax.text(21, m + 0.55, f"{m} min", fontsize=7, color="#865832")
+    ax.set(
+        xlabel="Epicentral distance (°)",
+        ylabel="Minutes after origin",
+        xlim=(20, 91),
+        ylim=(9, 47.3),
+    )
+    ax.set_title("End of the W-phase window + 100 s", fontsize=9)
+    for y, m in enumerate(MINUTES):
+        subset = [r for r in rows if int(r["minutes"]) == m and r["status"] == "fit"]
+        if not subset:
+            continue
+        far = np.array([float(r["maximum_distance_deg"]) for r in subset])
+        lo, med, hi = np.percentile(far, [10, 50, 90])
+        bx.plot([lo, hi], [y, y], lw=3.2, color="#94b8c5", solid_capstyle="round")
+        bx.plot(med, y, "o", color="#295a6e", ms=6)
+        bx.annotate(
+            f"{med:.0f}°",
+            (med, y),
+            xytext=(0, 7),
+            textcoords="offset points",
+            ha="center",
+            fontsize=8,
+        )
+    bx.set(
+        xlim=(20, 91),
+        ylim=(-0.4, 2.65),
+        yticks=range(3),
+        yticklabels=["+20 min", "+30 min", "+45 min"],
+        xlabel="Epicentral distance (°)",
+    )
+    bx.set_title("Farthest station in each accepted fit", fontsize=9)
+    fig.text(
+        0.5,
+        0.055,
+        "Left: station–earthquake pairs in the 45-minute inversions. Right: median and 10th–90th percentiles across earthquakes.",
+        ha="center",
+        fontsize=8,
+    )
+    for ext in ("png", "pdf"):
+        fig.savefig(out / ("W_phase_data_by_distance." + ext), dpi=180)
+    plt.close(fig)
+
+
 def summarize(catalog, checks, out):
     out.mkdir(parents=True, exist_ok=True)
     with catalog.open() as f:
@@ -62,6 +188,12 @@ def summarize(catalog, checks, out):
     fig, axes = plt.subplots(3, 1, figsize=(8.7, 6.7), sharex=True)
     fig.subplots_adjust(left=0.105, right=0.97, top=0.86, bottom=0.15, hspace=0.27)
     offsets = {e["event_name"]: i + 1 for i, e in enumerate(events)}
+    comparable = [
+        abs(float(r["Mw_minus_USGS"]))
+        for r in rows
+        if r.get("Mw_minus_USGS") and r["USGS_type"].lower().startswith("mw")
+    ]
+    limit = max([0.62] + [a + 0.05 for a in comparable])
     for m, ax in zip(MINUTES, axes, strict=True):
         window = [r for r in rows if int(r["minutes"]) == m]
         fits = [
@@ -105,8 +237,21 @@ def summarize(catalog, checks, out):
             fontsize=9,
         )
         ax.set_ylabel("ΔMw", fontsize=9)
-        lim = max([0.62] + [abs(float(r["Mw_minus_USGS"])) + 0.05 for r in fits + poor])
-        ax.set_ylim(-lim, lim)
+        ax.set_ylim(-limit, limit)
+        unavailable = [
+            offsets[r["event"]]
+            for r in window
+            if r["status"] in ("insufficient records", "archive unavailable")
+        ]
+        ax.plot(
+            unavailable,
+            np.full(len(unavailable), 0.018),
+            "|",
+            color=".49",
+            ms=3.2,
+            transform=ax.get_xaxis_transform(),
+            clip_on=True,
+        )
 
         def pct(e):
             return f"{(abs(delta) <= e).mean():.0%}" if len(delta) else "—"
@@ -142,13 +287,14 @@ def summarize(catalog, checks, out):
     fig.text(
         0.5,
         0.038,
-        "Each vertical position is a measured residual. Empty positions have no comparable solution. The station list grows with the available record.",
+        "Ticks at the lower border mark checked earthquakes with too few usable observations. Each position on the horizontal axis is one catalog earthquake.",
         ha="center",
         fontsize=7.6,
     )
     for ext in ("png", "pdf"):
         fig.savefig(out / ("W_phase_elapsed_time_residuals." + ext), dpi=190)
     plt.close(fig)
+    distance_coverage(rows, checks, out)
     guide = out.parent / "wphase.md"
     lines = [
         "# W-phase moment magnitude",
@@ -157,8 +303,12 @@ def summarize(catalog, checks, out):
         "",
         "Choose **20, 30 or 45 minutes after origin**. The earlier solution uses closer stations whose W-phase windows have already ended. Each cutoff is applied to raw counts before response removal. Cached data allow all three estimates to be made without waiting for another earthquake.",
         "",
-        "| Available data | Events checked | Accepted Mw comparisons | Weak fits | Too few records | Archive unavailable | Accepted / checked | Within ±0.4 | Within ±0.2 | Median ΔMw | Median N |",
-        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+        "| Data through | Accepted / checked | Poor fit or azimuth coverage | Too few records | Archive unavailable |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    accuracy = [
+        "| Data through | Comparisons with USGS Mw | Within ±0.4 | Within ±0.2 | Median ΔMw | Median stations |",
+        "|---|---:|---:|---:|---:|---:|",
     ]
     for (
         m,
@@ -174,11 +324,13 @@ def summarize(catalog, checks, out):
         stations,
     ) in results:
         lines.append(
-            f"| +{m} min | {checked} | {n} | {weak} | {missing} | {unavailable} | {coverage} | {a} | {b} | {med} | {stations} |"
+            f"| +{m} min | {n}/{checked} ({coverage}) | {weak} | {missing} | {unavailable} |"
         )
+        accuracy.append(f"| +{m} min | {n} | {a} | {b} | {med} | {stations} |")
+    lines += ["", *accuracy]
     lines += [
         "",
-        "Accepted / checked counts how often a usable comparison was available. The two accuracy percentages use only accepted fits with a USGS moment magnitude. Weak fits and unavailable records are counted separately. Coverage and accuracy must both be considered when choosing a time limit. A USGS W-phase magnitude can use some of the same observations.",
+        "The accuracy percentages use only qualifying fits with a USGS moment magnitude. The USGS W-phase solution may use some of the same seismograms.",
         "",
         "![W-phase magnitude residuals by earthquake and elapsed time](wphase/W_phase_elapsed_time_residuals.png)",
         "",
@@ -186,14 +338,43 @@ def summarize(catalog, checks, out):
         "",
         "[All catalog events and data windows](wphase/catalog.tsv) · [Full-size residual figure](wphase/W_phase_elapsed_time_residuals.pdf)",
         "",
+        "## Choosing a deadline",
+        "",
+        "Use +20 min for an early estimate when at least eight stations span the source, +30 min for a routine update, and +45 min when more distant stations add coverage. Distance follows from the P travel time, the length of the W-phase window and the 100 s filter margin.",
+        "",
+        "![Record length and farthest accepted station at three deadlines](wphase/W_phase_data_by_distance.png)",
+        "",
+        "[Station windows and SNR](wphase/station_windows.tsv) · [Recording networks, dataset DOIs and FDSN records](wphase/recording_networks.tsv)",
+        "",
         "## Calculate a magnitude",
         "",
         "`run_rupture_imaging --method wphase --event Tohoku --minutes 30`",
+        "",
+        "Fast requests +20 min and full requests +45 min. To measure all three, add `--minutes 20 30 45`. A later update retains earlier estimates and requests the missing part of an already downloaded channel.",
         "",
         "Records span 20°–90°. Fit P to P + 15 seconds per degree in the 100–500 s band. The search varies centroid time and duration at the catalog hypocenter, with the triangular source constrained to start at or after the origin. At least eight stations, positive variance reduction and an azimuthal gap no larger than 200° are required for a reported magnitude. Inspect the station coverage for one-sided geometries. A single centroid can underestimate long or complex ruptures.",
         "",
         "[Multiple-centroid inversion](multi-cmt.md) · [Settings and examples](README.md) · [Print guide](../pdfs/guides/wphase.pdf)",
     ]
+    fits = {
+        m: {
+            r["event"]: float(r["Mw"])
+            for r in rows
+            if int(r["minutes"]) == m and r["status"] == "fit"
+        }
+        for m in MINUTES
+    }
+    shared = sorted(fits[30].keys() & fits[45].keys())
+    if shared:
+        difference = [abs(fits[45][event] - fits[30][event]) for event in shared]
+        where = lines.index(
+            "![Record length and farthest accepted station at three deadlines](wphase/W_phase_data_by_distance.png)"
+        )
+        lines[where:where] = [
+            f"Waiting from +30 to +45 min yielded a qualifying solution for {len(fits[45].keys() - fits[30].keys())} additional earthquakes. "
+            f"For the {len(shared)} with both estimates, the median absolute change was {np.median(difference):.02f} magnitude units and the 90th percentile was {np.percentile(difference, 90):.02f}.",
+            "",
+        ]
     time_rows = []
     for m in MINUTES:
         measure = [

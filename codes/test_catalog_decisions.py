@@ -49,3 +49,26 @@ def test_late_onset_and_noise_in_first_ten_seconds():
 def test_two_equal_array_locations_have_their_midpoint():
     points = np.array([[0.0, 0.0], [20.0, 10.0]])
     assert np.allclose(weighted_median_position(points, [1.0, 1.0]), [10.0, 5.0])
+
+
+def test_wphase_update_preserves_earlier_windows(tmp_path):
+    import csv
+    from wphase_magnitude import rows_for_event
+
+    # No raw records is a legitimate historical outcome, including on a later update.
+    event = dict(
+        event_name="test",
+        depth_km=10,
+        mag=7,
+        mag_type="mww",
+        utc="2020-01-01T00:00:00Z",
+        lat=10,
+        lon=20,
+    )
+    out = tmp_path / "results"
+    for minutes in (45, 20, 30, 20):
+        rows_for_event(event, [tmp_path / "raw"], tmp_path / "Greens", out, [minutes])
+    with (out / "magnitudes.tsv").open() as stream:
+        rows = list(csv.DictReader(stream, delimiter="\t"))
+    assert [r["minutes"] for r in rows] == ["20", "30", "45"]
+    assert all(r["status"] == "insufficient records" for r in rows)

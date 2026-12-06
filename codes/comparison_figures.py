@@ -219,7 +219,8 @@ def calculated_magnitude(event):
         with table.open() as f:
             row=next((r for r in csv.DictReader(f,delimiter="\t")
                       if r["event"]==name and r["minutes"]=="45"),{})
-        if row.get("status")=="fit":return f"{float(row['Mw']):.2f} (45 min)"
+        if row:
+            return f"{float(row['Mw']):.2f} (45 min)" if row.get("status") == "fit" else "unavailable"
     return "unavailable"
 
 

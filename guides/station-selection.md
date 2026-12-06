@@ -16,7 +16,7 @@ We test the first P against pre-P noise, then align the pulse by multichannel cr
 
 ## Where are the missing North American stations?
 
-For Hubbard Glacier (2025-12-06, M7.0), the archive offered 218 stations in the central U.S. box. Before the original download reached its time limit, it returned 14, including none of 20 N4 and seven US stations. The published North America array had 122 candidate records and retained 64. Moving the start of the correlation window from +2.58 s to zero or −5 s retained 64 in each case, seven in the central box. Limiting distance to 55° retained 50 stations, eight in the box. A targeted download recovered US.KSU1 and US.ECSD. Repeating the 90° test with 124 records retained 65, eight in the box. In this example, download coverage explains more of the gap than the correlation window.
+For Hubbard Glacier (2025-12-06, M7.0), the archive offered 218 stations in the central U.S. box. Before the original download reached its time limit, it returned 14, including none of 20 N4 and seven US stations. The published North America array had 122 candidate records and retained 64. Moving the start of the correlation window from +2.58 s to zero or −5 s retained 64 in each case, seven in the central box. Limiting distance to 55° retained 50 stations, eight in the box. A targeted download recovered US.KSU1 and US.ECSD. Repeating the 90° test with 124 records added US.KSU1 and retained 65, eight in the box. In this example, download coverage explains more of the gap than the correlation window.
 
 ![Hubbard Glacier station coverage and distance and window tests](../decisions/figures/Hubbard_Glacier_station_coverage_and_windows.png)
 
@@ -25,5 +25,9 @@ For Hubbard Glacier (2025-12-06, M7.0), the archive offered 218 stations in the 
 Try IU and II throughout the direct-P annulus. Compare both signs at bounded lags, then require the signed trace to agree with the stack of the other stations. The figure holds the 0.05–0.25 Hz band, SNR threshold, 10 km spacing and the observed station pool fixed. Allowing reversals helped Tohoku, reduced the number retained for Maule, and depended on the window for Wharton. Use `--gsn-polarity allow` or `recorded` and `--gsn-max-lag 2` or `5` on the master command to make the comparison. The default allows reversal at up to 5 s.
 
 ![GSN polarity and lag controls on three large earthquakes](../decisions/figures/GSN_Maule_Tohoku_Wharton_polarity_and_windows.png)
+
+At Tohoku, the published centroid mechanism predicts both P polarities among the accepted stations. Away from nodal planes, 32 of 34 signs agree at ±2 s and 32 of 33 at ±5 s. The comparable Maule and Wharton stations sample just one predicted sign, so these two events give little independent evidence for reversals. Compare the first pulse where the rupture mechanism changes along strike. [Global CMT project, Ekström et al. (2012)](https://doi.org/10.1016/j.pepi.2012.04.002) · [Station signs and takeoff angles](../decisions/figures/GSN_station_polarities.tsv)
+
+![Measured first-P signs against three Global CMT focal mechanisms](../decisions/figures/Maule_Tohoku_Wharton_GSN_P_polarity.png)
 
 For Gorkha, a targeted download recovered Australian seismograms after the original download omitted the region. Thirteen of the 16 records passed selection. [Australian P arrivals and rupture images](../validation/gorkha-australia/README.md)

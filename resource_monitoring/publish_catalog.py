@@ -111,7 +111,7 @@ def release():
             allowed.update(
                 n[:-4] + ".png" for n in media if n.endswith("_station_arrays.pdf")
             )
-            if any(not re.fullmatch(r"[A-Za-z0-9_]+\.(?:mp4|pdf)", n) for n in media):
+            if any(not re.fullmatch(r"[A-Za-z0-9_]+(?:_az[0-9]{1,3}\.[0-9]+)?\.(?:mp4|pdf)", n) for n in media):
                 raise ValueError("Unexpected figure name")
             entries = list(event.iterdir())
             if {p.name for p in entries} != allowed or any(

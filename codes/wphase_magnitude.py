@@ -48,6 +48,15 @@ COLUMNS = (
 
 
 def rows_for_event(event, raw_dirs, green_dir, out, cutoffs=MINUTES):
+    """Retain earlier elapsed-time estimates when updating an earthquake."""
+    out = Path(out)
+    out.mkdir(parents=True, exist_ok=True)
+    with (out / "window-updates.lock").open("a") as guard:
+        fcntl.flock(guard, fcntl.LOCK_EX)
+        return fit_windows(event, raw_dirs, green_dir, out, sorted(set(cutoffs)))
+
+
+def fit_windows(event, raw_dirs, green_dir, out, cutoffs):
     out = Path(out)
     out.mkdir(exist_ok=True, parents=True)
     depth = float(event["depth_km"])
@@ -137,13 +146,70 @@ def rows_for_event(event, raw_dirs, green_dir, out, cutoffs=MINUTES):
             )
         rec["processing_s"] = round(time.monotonic() - started, 3)
         results.append(rec)
+    table = out / "magnitudes.tsv"
+    stored = {}
+    if table.is_file():
+        with table.open() as stream:
+            stored = {
+                int(r["minutes"]): r
+                for r in csv.DictReader(stream, delimiter="\t")
+                if r.get("source_model") == SOURCE_MODEL
+            }
+    stored.update((int(r["minutes"]), r) for r in results)
     tmp = out / "magnitudes.tmp"
-    with tmp.open("w") as f:
-        w = csv.DictWriter(f, COLUMNS, delimiter="\t", lineterminator="\n")
-        w.writeheader()
-        w.writerows(results)
-    tmp.replace(out / "magnitudes.tsv")
+    with tmp.open("w") as stream:
+        writer = csv.DictWriter(stream, COLUMNS, delimiter="\t", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(stored[m] for m in sorted(stored))
+    tmp.replace(table)
     return results
+
+
+def recorded_until(folders, utc):
+    """Last contiguous sample per response-backed LH channel, in seconds after origin."""
+    from collections import defaultdict
+    from obspy import UTCDateTime, read_inventory
+    from federated import read_mseed
+
+    origin = UTCDateTime(utc)
+    segments = defaultdict(list)
+    responses = set()
+    for folder in folders:
+        for xml in folder.glob("*.xml"):
+            for net in read_inventory(str(xml)):
+                for station in net:
+                    for channel in station:
+                        if channel.response is not None and channel.is_active(
+                            time=origin
+                        ):
+                            responses.add(
+                                ".".join(
+                                    (
+                                        net.code,
+                                        station.code,
+                                        channel.location_code,
+                                        channel.code,
+                                    )
+                                )
+                            )
+        for path in folder.glob("*.mseed"):
+            for trace in read_mseed(str(path), headonly=True):
+                if trace.stats.channel.startswith("LH"):
+                    segments[trace.id].append(
+                        (trace.stats.starttime - origin, trace.stats.endtime - origin)
+                    )
+    ends = {}
+    for channel, series in segments.items():
+        if channel not in responses:
+            continue
+        last = -1000
+        for start, end in sorted(series):
+            if start > last + 1.1:
+                break
+            last = max(last, end)
+        if last > 0:
+            ends[channel] = last
+    return ends
 
 
 def run_event(event, work, cutoffs, offline=False):
@@ -160,10 +226,59 @@ def run_event(event, work, cutoffs, offline=False):
         work / "data/longperiod" / name,
         raw,
     ]
-    if not offline and not any(
-        any(p.glob("*.mseed")) and any(p.glob("*.xml")) for p in candidates
-    ):
-        download(event, raw, count=55, record_end_s=60 * max(cutoffs))
+    out = work / "results/wphase" / name
+    out.mkdir(parents=True, exist_ok=True)
+    if not offline:
+        from collections import defaultdict
+        from requests import RequestException
+        from federated import atomic
+
+        raw.mkdir(parents=True, exist_ok=True)
+        with (raw / "download.lock").open("a") as guard:
+            fcntl.flock(guard, fcntl.LOCK_EX)
+            requested = 60 * max(cutoffs)
+            marker = raw / "requested_through_s.txt"
+            if not marker.exists() or int(marker.read_text()) < requested:
+                ends = recorded_until(candidates, event["utc"])
+                through = defaultdict(set)
+                for sid, end in ends.items():
+                    station, _, channel = sid.rpartition(".")
+                    if end >= requested - 2:
+                        through[station].add(channel)
+                complete = sum(
+                    "LHZ" in channels
+                    and ({"LHN", "LHE"} <= channels or {"LH1", "LH2"} <= channels)
+                    for channels in through.values()
+                )
+                if complete < 8 or marker.exists():
+                    try:
+                        download(
+                            event,
+                            raw,
+                            count=55,
+                            record_end_s=requested,
+                            available_through=ends,
+                        )
+                    except RequestException as exc:
+                        atomic(
+                            out / "download-result.txt",
+                            (
+                                type(exc).__name__ + ": waveform archive unavailable\n"
+                            ).encode(),
+                        )
+                    except ValueError as exc:
+                        if (
+                            str(exc)
+                            != "No three-component LH stations returned by the federation"
+                        ):
+                            raise
+                        atomic(
+                            out / "download-result.txt",
+                            b"No three-component stations in the archive reply\n",
+                        )
+                    else:
+                        atomic(marker, f"{requested}\n".encode())
+                        (out / "download-result.txt").unlink(missing_ok=True)
     green = work / "data/multicmt/greens"
     green.mkdir(exist_ok=True, parents=True)
     if not (green / "qssp").is_file() and not offline:

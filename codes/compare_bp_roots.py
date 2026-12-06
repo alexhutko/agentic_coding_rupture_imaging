@@ -12,6 +12,32 @@ from plot_paired_imaging import footer, save
 from rupture_velocity import draw, distance_km
 
 
+def frozen_p_selection(path, ids, shifts, signs, ccc):
+    """Restore published P shifts and the accepted station set for a root-only comparison."""
+    with Path(path).open() as stream:
+        reader = csv.DictReader(stream, delimiter="\t")
+        fields = {"aligned_P_shift_s", "first_P_CCC", "polarity", "trial", "station"}
+        if not fields.issubset(reader.fieldnames or ()):
+            return None
+        rows = {row["station"]: row for row in reader if row["trial"] == "common"}
+    if not rows or not rows.keys() <= set(ids):
+        raise ValueError(
+            "Published root-comparison roster is empty or a seismogram is missing"
+        )
+    keep = np.isin(ids, list(rows))
+    shifts, ccc = (
+        np.array(shifts, dtype=float, copy=True),
+        np.array(ccc, dtype=float, copy=True),
+    )
+    for i in np.flatnonzero(keep):
+        row = rows[ids[i]]
+        if int(row["polarity"]) != signs[i]:
+            raise ValueError(f"Stored waveform polarity differs for {ids[i]}")
+        shifts[i] = float(row["aligned_P_shift_s"])
+        ccc[i] = float(row["first_P_CCC"])
+    return keep, shifts, ccc
+
+
 def root_experiment(
     out,
     ev,
