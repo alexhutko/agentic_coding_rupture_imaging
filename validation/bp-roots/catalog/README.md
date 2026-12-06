@@ -25,7 +25,7 @@ Signed N=1, N=2 and N=3 stacks use the same accepted stations, P shifts, weights
 | 2018 | In progress | — |
 | [2019](2019/README.md) | 10 | 64 |
 | [2020](2020/README.md) | 9 | 34 |
-| 2021 | In progress | — |
+| [2021](2021/README.md) | 18 | 81 |
 | [2022](2022/README.md) | 11 | 24 |
 | [2023](2023/README.md) | 19 | 63 |
 | [2024](2024/README.md) | 10 | 42 |
