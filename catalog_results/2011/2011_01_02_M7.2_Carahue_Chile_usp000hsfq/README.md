@@ -8,11 +8,13 @@ Station coverage for the M7.2 Carahue Chile earthquake. Colors identify the regi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 2 | — | insufficient records | — |
-| +45 min | 6 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | 7.2 | — |
+| +30 min | 2 | — | insufficient records | 7.2 | — |
+| +45 min | 6 | — | insufficient records | 7.2 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hsfq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/2011_01_02_M7.2_Carahue_Chile_usp000hsfq_W_phase_station_fits.png)
 

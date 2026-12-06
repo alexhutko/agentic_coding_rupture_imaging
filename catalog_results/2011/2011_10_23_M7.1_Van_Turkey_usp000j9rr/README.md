@@ -8,15 +8,17 @@ Station coverage for the M7.1 Van Turkey earthquake. Colors identify the regiona
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 246.4° | poor coverage or fit | 80.5% |
-| +30 min | 16 | 129.2° | 7.237 | 77.0% |
-| +45 min | 22 | 67.4° | 7.227 | 76.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 246.4° | poor coverage or fit | 7.1 | 80.5% |
+| +30 min | 16 | 129.2° | 7.237 | 7.1 | 77.0% |
+| +45 min | 22 | 67.4° | 7.227 | 7.1 | 76.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j9rr&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_10_23_M7.1_Van_Turkey_usp000j9rr/2011_10_23_M7.1_Van_Turkey_usp000j9rr_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_10_23_M7.1_Van_Turkey_usp000j9rr/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_10_23_M7.1_Van_Turkey_usp000j9rr/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md)
 

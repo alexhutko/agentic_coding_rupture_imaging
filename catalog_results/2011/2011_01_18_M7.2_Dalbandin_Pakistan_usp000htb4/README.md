@@ -8,15 +8,17 @@ Station coverage for the M7.2 Dalbandin Pakistan earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 161.5° | 7.177 | 89.6% |
-| +30 min | 24 | 53.6° | 7.180 | 85.8% |
-| +45 min | 24 | 68.0° | 7.181 | 84.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 161.5° | 7.177 | 7.2 | 89.6% |
+| +30 min | 24 | 53.6° | 7.180 | 7.2 | 85.8% |
+| +45 min | 24 | 68.0° | 7.181 | 7.2 | 84.4% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000htb4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md)
 

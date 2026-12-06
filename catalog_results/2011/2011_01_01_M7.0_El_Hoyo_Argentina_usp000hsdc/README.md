@@ -8,11 +8,13 @@ Station coverage for the M7.0 El Hoyo Argentina earthquake. Colors identify the 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 4 | — | insufficient records | — |
-| +45 min | 6 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7 | — |
+| +30 min | 4 | — | insufficient records | 7 | — |
+| +45 min | 6 | — | insufficient records | 7 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hsdc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc_W_phase_station_fits.png)
 

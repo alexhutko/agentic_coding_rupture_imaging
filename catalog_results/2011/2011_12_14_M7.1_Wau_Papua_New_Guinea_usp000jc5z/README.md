@@ -8,15 +8,17 @@ Station coverage for the M7.1 Wau Papua New Guinea earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 109.7° | 7.093 | 71.7% |
-| +30 min | 14 | 94.3° | 7.074 | 65.3% |
-| +45 min | 16 | 94.3° | 7.073 | 64.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 109.7° | 7.093 | 7.1 | 71.7% |
+| +30 min | 14 | 94.3° | 7.074 | 7.1 | 65.3% |
+| +45 min | 16 | 94.3° | 7.073 | 7.1 | 64.7% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jc5z&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md)
 

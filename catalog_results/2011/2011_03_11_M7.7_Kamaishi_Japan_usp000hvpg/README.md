@@ -8,11 +8,13 @@ Station coverage for the M7.7 Kamaishi Japan earthquake. Color gives the signed 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 1 | — | insufficient records | — |
-| +45 min | 0 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — | — |
+| +30 min | 1 | — | insufficient records | — | — |
+| +45 min | 0 | — | insufficient records | — | — |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hvpg&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg_W_phase_station_fits.png)
 
