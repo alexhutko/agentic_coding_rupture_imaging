@@ -14,6 +14,27 @@ from compare_earthscope import read_station_list
 
 
 class ResultFigureTests(unittest.TestCase):
+    def test_event_page_leads_with_integral_and_migration_once(self):
+        from resource_monitoring.refresh_event_overview import lead_with_rupture_images
+
+        previous = ("# Event\n\nMethods and credits.\n\n![Stations](Event_station_arrays.png)"
+                    "\n\n![Earlier velocity caption](Event_rupture_velocity.png)\n")
+        result = lead_with_rupture_images(previous, "Event")
+        panels = [p for p in result.split("\n\n") if p.startswith("![")]
+        self.assertEqual([p.split("](")[1].rstrip(")\n") for p in panels],
+                         ["Event_time_integrated.png", "Event_rupture_velocity.png", "Event_station_arrays.png"])
+        self.assertEqual(lead_with_rupture_images(result, "Event"), result)
+
+    def test_wphase_coverage_without_station_fits(self):
+        from publish_catalog_media import wphase_section
+
+        wharton = wphase_section("2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20")
+        self.assertIn("| +45 min | 69 | 20.2° | 8.423 |", wharton)
+        self.assertIn("poorest, median and best", wharton)
+        coverage = wphase_section("2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc")
+        self.assertIn("No waveform fit qualified", coverage)
+        self.assertNotIn("poorest, median and best", coverage)
+
     def test_time_scale_and_caption_clear_the_velocity_legend(self):
         from matplotlib.cm import ScalarMappable
         from matplotlib.colors import to_hex

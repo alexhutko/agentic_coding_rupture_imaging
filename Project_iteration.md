@@ -2,6 +2,12 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## 6 December 2026 · P seismograms and stacking root
+
+The Wharton European Figure 1 caption incorrectly described an Nth-root stack. Its black curves are arithmetic means of the peak-normalized, MCCC-shifted records. Production rupture images now use N=3 for the observed and synthetic beams. The matched root experiment shows how much a secondary pulse or apparent rupture extent can change even when its strongest locations agree. [Wharton data and W-phase fits](catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) · [Three-root comparison](validation/bp-roots/README.md)
+
+Event comparison pages lead with time-integrated radiation and its time-colored track, followed by rupture migration. Native event pages report W-phase station counts and display poor, median and good waveform fits where a tensor could be estimated. [Wharton method comparison](catalog_comparisons/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/full/README.md)
+
 ## 5 December 2026 · Station coverage, rupture tracks and W-phase fits
 
 The investigator adopted the red late-time scale, proportioned station maps, the combined-array comparisons and a five-second polarity search limited to the GSN. The station-availability map requires waveform returns at two UTC hours on three days, with measured timeout losses. Weak CS arrays require comparison on independent stations. The W-phase residual plot and individual observed and calculated seismograms now provide independent checks on the reported magnitude. [Investigator decisions](Working_Decisions.md)

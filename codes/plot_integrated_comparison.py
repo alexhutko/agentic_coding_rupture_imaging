@@ -17,12 +17,9 @@ from matplotlib.cm import ScalarMappable
 from matplotlib.ticker import MaxNLocator
 import numpy as np
 from pypdf import PdfReader
+from PIL import Image
 import bp_plots
 import bp_stack
-
-
-METHODS = (("third_root_BP", "BP", "Third-root BP (N = 3)"),
-           ("MUSIC", "MUSIC", "MUSIC"), ("CS", "CS", "Compressive sensing"))
 
 
 def time_colors(red):
@@ -35,11 +32,27 @@ def read_table(path):
         return list(csv.DictReader(f, delimiter="\t"))
 
 
+def source_grid(info, latitude):
+    """Recover every grid center from the archived bounds and spacing in km."""
+    west, east, south, north = map(float, info["bounds_lon_lat"].split())
+    dy = float(info["spacing_km"]) / bp_stack.KM_PER_DEG
+    dx = dy / np.cos(np.radians(latitude))
+    return {
+        "lon_vec": np.linspace(west, east, 1 + round((east - west) / dx)),
+        "lat_vec": np.linspace(south, north, 1 + round((north - south) / dy)),
+    }
+
+
 def integrated_map(array_dir, method):
     pdf = next(array_dir.glob("*_" + method + "_fig2_summary.pdf"))
     images = PdfReader(pdf).pages[0].images
     # The two horizontal color bars are much shorter than the map.
-    return np.asarray(max(images, key=lambda x: x.image.height).image.convert("RGB"))
+    raster = max(images, key=lambda x: x.image.height).image.convert("RGBA")
+    return np.asarray(
+        Image.alpha_composite(Image.new("RGBA", raster.size, "white"), raster).convert(
+            "RGB"
+        )
+    )
 
 
 def event_integrals(out, event, arrays, methods):
@@ -55,75 +68,152 @@ def event_integrals(out, event, arrays, methods):
 
     columns = [(m, "BP" if m.endswith("_BP") else m) for m in methods]
     measurements = []
-    latest = 1.
+    latest = 1.0
     for name, folder in arrays:
         folder = Path(folder)
-        info = {r["quantity"]: r["value"] for r in read_table(next(folder.glob("*_settings.tsv")))}
-        west, east, south, north = map(float, info["bounds_lon_lat"].split())
-        dy = float(info["spacing_km"]) / bp_stack.KM_PER_DEG
-        dx = dy / np.cos(np.radians(event["lat"]))
-        grid = {"lon_vec": np.linspace(west, east, 1 + round((east-west)/dx)),
-                "lat_vec": np.linspace(south, north, 1 + round((north-south)/dy))}
-        peaks = [r for r in read_table(next(folder.glob("*_peaks.tsv"))) if r["trial"] == "common"]
+        info = {
+            r["quantity"]: r["value"]
+            for r in read_table(next(folder.glob("*_settings.tsv")))
+        }
+        grid = source_grid(info, event["lat"])
+        peaks = [
+            r
+            for r in read_table(next(folder.glob("*_peaks.tsv")))
+            if r["trial"] == "common"
+        ]
         available = {r["method"] for r in peaks}
         if not all(m in available for m, _ in columns):
-            raise ValueError(f"Method identifiers differ from the peak table for {name}: {available}")
-        dots = [r for r in peaks if r["method"] in methods and float(r["source_time_s"]) >= 0
-                and float(r["relative_height"]) >= .05 and r["isolated"] == "1" and r["edge"] == "0"]
+            raise ValueError(
+                f"Method identifiers differ from the peak table for {name}: {available}"
+            )
+        dots = [
+            r
+            for r in peaks
+            if r["method"] in methods
+            and float(r["source_time_s"]) >= 0
+            and float(r["relative_height"]) >= 0.05
+            and r["isolated"] == "1"
+            and r["edge"] == "0"
+        ]
         latest = max([latest] + [float(r["source_time_s"]) for r in dots])
-        measurements.append((name, folder, info, grid, dots))
+        az = np.nan
+        if name != "GLOBAL_LF":
+            stations = [
+                r
+                for r in read_table(next(folder.glob("*_stations.tsv")))
+                if r["trial"] == "common"
+            ]
+            _, bearings = bp_stack.dist_az(
+                event["lat"],
+                event["lon"],
+                np.array([float(r["latitude"]) for r in stations]),
+                np.array([float(r["longitude"]) for r in stations]),
+            )
+            az = np.rad2deg(np.angle(np.mean(np.exp(1j * np.deg2rad(bearings))))) % 360
+        measurements.append((name, folder, info, grid, dots, az))
 
     norm = Normalize(0, latest)
-    height = 2.18 * len(arrays) + 1.63
-    fig, axes = plt.subplots(len(arrays), len(columns), figsize=(3.00*len(columns)+.45, height), squeeze=False)
-    fig.subplots_adjust(left=.105, right=.965, bottom=1.06/height, top=1-.58/height,
-                        wspace=.24, hspace=.42)
-    for row, (name, folder, info, grid, dots) in enumerate(measurements):
+    height = 2.50 * len(arrays) + 1.63
+    fig, axes = plt.subplots(
+        len(arrays),
+        len(columns),
+        figsize=(2.65 * len(columns) + 0.45, height),
+        squeeze=False,
+    )
+    fig.subplots_adjust(
+        left=0.105,
+        right=0.965,
+        bottom=1.06 / height,
+        top=1 - 0.58 / height,
+        wspace=0.25,
+        hspace=0.32,
+    )
+    for row, (name, folder, info, grid, dots, az) in enumerate(measurements):
         for col, (method, short) in enumerate(columns):
-            ax = axes[row,col]
-            ax.imshow(integrated_map(folder, short), origin="upper", extent=bp_plots.map_extent(grid),
-                      interpolation="nearest", zorder=1)
-            bp_plots.draw_base(ax, grid, event, scale=col==len(columns)-1)
-            if "_az" in name:
-                bp_plots.array_arrow(ax, float(name.rsplit("_az",1)[1]), "")
+            ax = axes[row, col]
+            ax.imshow(
+                integrated_map(folder, short),
+                origin="upper",
+                extent=bp_plots.map_extent(grid),
+                interpolation="nearest",
+                zorder=1,
+            )
+            bp_plots.draw_base(ax, grid, event, scale=col == len(columns) - 1)
+            if np.isfinite(az):
+                bp_plots.array_arrow(ax, az, "")
             positions = [r for r in dots if r["method"] == method]
-            ax.scatter([float(r["longitude"]) for r in positions], [float(r["latitude"]) for r in positions],
-                       c=[float(r["source_time_s"]) for r in positions], norm=norm, cmap=SOURCE_TIME,
-                       s=10, edgecolors="white", linewidths=.35, zorder=9)
+            ax.scatter(
+                [float(r["longitude"]) for r in positions],
+                [float(r["latitude"]) for r in positions],
+                c=[float(r["source_time_s"]) for r in positions],
+                norm=norm,
+                cmap=SOURCE_TIME,
+                s=10,
+                edgecolors="white",
+                linewidths=0.35,
+                zorder=9,
+            )
             ax.set(xlabel="", ylabel="")
             if col == 0:
-                ax.set_title(f"{array_name(name)} (N={info['accepted_stations']})", fontsize=8, loc="left", pad=3)
-            ax.xaxis.set_major_locator(MaxNLocator(3)); ax.yaxis.set_major_locator(MaxNLocator(3))
+                ax.set_title(
+                    f"{array_name(name)} (N={info['accepted_stations']})",
+                    fontsize=8,
+                    loc="left",
+                    pad=3,
+                )
+            ax.xaxis.set_major_locator(MaxNLocator(3))
+            ax.yaxis.set_major_locator(MaxNLocator(3))
             ax.tick_params(labelsize=7, pad=1)
             if row == 0:
                 root = info.get("bp_stacking_root", "2")
-                label = f"BP (N={root})" if short=="BP" else "Compressive sensing" if short=="CS" else short
+                label = (
+                    f"BP (N={root})"
+                    if short == "BP"
+                    else "Compressive sensing"
+                    if short == "CS"
+                    else short
+                )
                 rect = ax.get_position(original=True)
-                fig.text((rect.x0+rect.x1)/2,1-.41/height,label,ha="center",fontsize=10)
-    for x, cmap, limits, label in ((.12,bp_plots.POWER_CMAP,Normalize(0,1),"Relative time integral"),
-                                   (.59,SOURCE_TIME,norm,"Time after origin (s)")):
-        bar = fig.colorbar(ScalarMappable(norm=limits,cmap=cmap),cax=fig.add_axes([x,.66/height,.28,.075/height]),orientation="horizontal")
-        bar.set_label(label,fontsize=8); bar.ax.tick_params(labelsize=7)
-    fig.suptitle(f"{str(event['time'])[:10]}   M{event['mag']:.1f} {event['place']}   ·   Time-integrated rupture images",
-                 y=1-.075/height,fontsize=13)
-    footer(fig, "Each map is scaled to its own maximum time integral. Dots mark isolated interior peaks after origin above 5% of the event maximum for that method and array.")
-    save(fig, Path(out), event["id"]+"_time_integrated")
+                fig.text(
+                    (rect.x0 + rect.x1) / 2,
+                    1 - 0.41 / height,
+                    label,
+                    ha="center",
+                    fontsize=10,
+                )
+    for x, cmap, limits, label in (
+        (0.12, bp_plots.POWER_CMAP, Normalize(0, 1), "Relative time integral"),
+        (0.59, SOURCE_TIME, norm, "Time after origin (s)"),
+    ):
+        bar = fig.colorbar(
+            ScalarMappable(norm=limits, cmap=cmap),
+            cax=fig.add_axes([x, 0.66 / height, 0.28, 0.075 / height]),
+            orientation="horizontal",
+        )
+        bar.set_label(label, fontsize=8)
+        bar.ax.tick_params(labelsize=7)
+    fig.suptitle(
+        f"{str(event['time'])[:10]}   M{event['mag']:.1f} {event['place']}   ·   Time-integrated rupture images",
+        y=1 - 0.075 / height,
+        fontsize=13,
+    )
+    footer(
+        fig,
+        "Each map is scaled to its own maximum time integral. Dots mark isolated interior peaks after origin above 5% of the event maximum for that method and array.",
+    )
+    save(fig, Path(out), event["id"] + "_time_integrated")
 
 
 def draw(array_dir, dest, title, red=True):
     settings = {r["quantity"]: r["value"] for r in read_table(next(array_dir.glob("*_settings.tsv")))}
     evrow = next(r for r in read_table_csv() if r["event_name"] == settings["event"])
     ev = {"lat": float(evrow["lat"]), "lon": float(evrow["lon"])}
-    west, east, south, north = map(float, settings["bounds_lon_lat"].split())
     peaks = [r for r in read_table(next(array_dir.glob("*_peaks.tsv"))) if r["trial"] == "common"]
-    def cell_spacing(key):
-        points = np.unique([float(r[key]) for r in peaks if np.isfinite(float(r[key]))])
-        adjacent = np.diff(points)
-        return min(adjacent[adjacent > 1e-6])
-    # Map bounds in the settings are the centers of the outer grid cells.
-    dx, dy = cell_spacing("longitude"), cell_spacing("latitude")
-    grid = {"lon_vec": np.linspace(west, east, round((east-west)/dx)+1),
-            "lat_vec": np.linspace(south, north, round((north-south)/dy)+1)}
+    grid = source_grid(settings, ev["lat"])
+    recorded_bp = next(m for m in settings["methods"].split(", ") if m.endswith("_BP"))
+    order = {"second_root_BP": 2, "third_root_BP": 3}[recorded_bp]
+    methods = ((recorded_bp, "BP", f"BP (N = {order})"),
+               ("MUSIC", "MUSIC", "MUSIC"), ("CS", "CS", "Compressive sensing"))
     stations = read_table(next(array_dir.glob("*_stations.tsv")))
     _, bearings = bp_stack.dist_az(ev["lat"], ev["lon"], np.array([float(r["latitude"]) for r in stations]),
                                    np.array([float(r["longitude"]) for r in stations]))
@@ -137,7 +227,7 @@ def draw(array_dir, dest, title, red=True):
     fig.suptitle(title, y=.966, fontsize=14)
     fig.text(.5,.885,f"Time-integrated image  ·  N={settings['accepted_stations']}  ·  "+
              '–'.join(settings['band_Hz'].strip('()').replace(' ','').split(','))+" Hz  ·  "+settings["primary_travel_times"]+" P times", ha="center",size=10)
-    for ax,(method,short,label) in zip(axes,METHODS):
+    for ax,(method,short,label) in zip(axes,methods):
         ax.imshow(integrated_map(array_dir,short), origin="upper", extent=bp_plots.map_extent(grid),
                   interpolation="nearest", zorder=1)
         bp_plots.draw_base(ax,grid,ev,scale=short=="CS")

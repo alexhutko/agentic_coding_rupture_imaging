@@ -386,6 +386,7 @@ def image(job):
                 )
                 params = products["par"]
                 settings = {
+                    "bp_stacking_root": params["nroot"],
                     "waveform_sample_hz": params["sample_rate"],
                     "trace_delay_method": params.get("sampling", "interpolated"),
                 }

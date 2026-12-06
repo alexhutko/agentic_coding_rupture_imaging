@@ -424,7 +424,11 @@ def render_event(row, preset, rebuild=False):
     )
     page = (dest / "README.md").relative_to(REPO)
     lines.extend(["", f"[Print this event page]({os.path.relpath(REPO / 'pdfs' / page.with_suffix('.pdf'), dest)})"])
-    (scratch / "README.md").write_text("\n".join(lines) + "\n")
+    text = "\n".join(lines) + "\n"
+    if choices:
+        from resource_monitoring.refresh_event_overview import lead_with_rupture_images
+        text = lead_with_rupture_images(text, name)
+    (scratch / "README.md").write_text(text)
     dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists():
         # Exchange complete event directories on the same Linux filesystem.

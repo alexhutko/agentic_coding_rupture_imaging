@@ -503,12 +503,23 @@ def event_station_figure(out, event, arrays):
     return rosters
 
 
+def by_station_count(arrays):
+    """Use the largest accepted array first in both event-wide figures."""
+    def key(item):
+        name, folder = item
+        with next(Path(folder).glob("*_settings.tsv")).open() as stream:
+            info = {r["quantity"]:r["value"] for r in csv.DictReader(stream, delimiter="\t")}
+        return -int(info["accepted_stations"]), name
+    return sorted(arrays, key=key)
+
+
 def event_figures(out, event, arrays, methods):
     """Summarize the station aperture and rupture migration using the published tracks."""
     from matplotlib.lines import Line2D
     from review_array_tracks import event_velocity
     from plot_integrated_comparison import event_integrals
     out=Path(out)
+    arrays=by_station_count(arrays)
     name=bp_params.event_place(event["time"],event.get("place",event["id"]))
     event_integrals(out, dict(event, place=name), arrays, methods)
     rosters=event_station_figure(out,event,arrays)

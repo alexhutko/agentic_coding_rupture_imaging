@@ -15,7 +15,7 @@ from resource_monitoring.common import REPO, write
 
 sys.path.insert(0, str(REPO / "codes"))
 from bp_params import event_place
-from comparison_figures import event_station_figure
+from comparison_figures import by_station_count, event_station_figure
 from review_array_tracks import event_velocity
 
 
@@ -29,6 +29,18 @@ def combination_links(folder):
         f"[Combined tracks]({prefix}_combined_tracks.tsv) · [Array weights]({prefix}_array_support.tsv) · "
         f"[Movie]({prefix}_combined_arrays.mp4) · [Movie with rupture velocity]({prefix}_combined_arrays_velocity.mp4)"
     )
+
+
+def lead_with_rupture_images(text, name):
+    """Put the measured time integrals and migration directly under the event title."""
+    suffixes = ("time_integrated.png", "rupture_velocity.png")
+    prints = f"[Time-integrated maps (PDF)]({name}_time_integrated.pdf) · [Rupture migration (PDF)]({name}_rupture_velocity.pdf)"
+    paragraphs = [p for p in text.strip().split("\n\n") if p != prints
+                  and not (p.startswith("![") and any(p.endswith(name+"_"+s+")") for s in suffixes))]
+    paragraphs[1:1] = [f"![{label}]({name}_{suffix})" for label, suffix in zip(
+        ("Time-integrated rupture images and isolated peaks", "Rupture migration by array"), suffixes)]
+    paragraphs.insert(3, prints)
+    return "\n\n".join(paragraphs) + "\n"
 
 
 def overview(row):
@@ -47,7 +59,7 @@ def overview(row):
         lat=float(row["lat"]),
         lon=float(row["lon"]),
     )
-    arrays = sorted((f.parent.name, f.parent) for f in out.glob("*/*_stations.tsv"))
+    arrays = by_station_count([(f.parent.name, f.parent) for f in out.glob("*/*_stations.tsv")])
     if arrays:
         from plot_integrated_comparison import event_integrals
         settings = next(arrays[0][1].glob("*_settings.tsv"))
@@ -63,12 +75,7 @@ def overview(row):
         _, remainder = page.read_text().split("\n", 1)
         text = f"# {row['utc'][:10]} · M{event['mag']:.1f} {place}\n" + remainder
         if arrays:
-            suffixes = ("time_integrated.png", "rupture_velocity.png", "station_arrays.png")
-            paragraphs = [p for p in text.strip().split("\n\n")
-                          if not (p.startswith("![") and any(p.endswith(name+"_"+s+")") for s in suffixes))]
-            paragraphs[1:1] = [f"![{label}]({name}_{suffix})" for label, suffix in zip(
-                ("Time-integrated rupture images and isolated peaks", "Rupture migration", "Station arrays"), suffixes)]
-            text = "\n\n".join(paragraphs) + "\n"
+            text = lead_with_rupture_images(text, name)
         if "## Combined arrays" not in text and len(arrays) >= 2:
             text += "\n## Combined arrays\n\n" + combination_links(out) + "\n"
         wphase = "../../../../guides/wphase/events/" + name + "/README.md"
