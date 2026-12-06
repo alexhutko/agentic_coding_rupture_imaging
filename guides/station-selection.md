@@ -8,6 +8,8 @@ Stations at 30°–90° epicentral distance record direct P. We request both HHZ
 
 We test the first P against pre-P noise, then align the pulse by multichannel cross-correlation (MCCC). For each station, we correlate its shifted trace with a stack of the other stations in the imaging band. The matched catalog requires a signed correlation of at least 0.55 on regional arrays or 0.45 on the low-frequency global array. Within 10 km we retain the better correlated station. The station map starts its color scale at the lowest accepted correlation. [VanDecar and Crosson (1990), BSSA 80, 150–169; author’s account, chapter 3](https://digital.lib.washington.edu/bitstreams/b26231a2-5575-4599-a854-987d54967300/download#page=39)
 
+At Maule, extending the Pacific array’s correlation window from 6.84–14.64 s to 0–14.64 s after predicted P changed the accepted set from 42 to 40 stations. Three were dropped and one was added at the same 0.55 cutoff. The current N=1, 2 and 3 comparison freezes that selection and its P shifts. [Maule Pacific array](../validation/bp-roots/catalog/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/PAC_az230/2010_02_27_M8.8_Maule_official20100227063411530_30_PAC_az230_BP_roots.pdf)
+
 ![Regional P arrivals on the same stations in two bands](../validation/passband-selection/Wharton_Wenchuan_P_passbands.png)
 
 **Frequency choice.** Compare the shaded first P with the preceding noise at the same stations. An array with a distinct low-frequency first arrival can lose coherence at higher frequencies. The high-frequency trace set can therefore shrink even though the geographic aperture is similar. [Band choices and individual arrays](../validation/compressive-sensing/README.md) · [Catalog record sections](../validation/mccc-review/README.md)
@@ -32,4 +34,4 @@ At Tohoku, the published centroid mechanism predicts both P polarities among the
 
 ![Measured first-P signs against three Global CMT focal mechanisms](../decisions/figures/Maule_Tohoku_Wharton_GSN_P_polarity.png)
 
-For Gorkha, a targeted download recovered Australian seismograms after the original download omitted the region. Thirteen of the 16 records passed selection. [Australian P arrivals and rupture images](../validation/gorkha-australia/README.md)
+For Gorkha, a longer download recovered enough Australian P records to form two overlapping arrays. The regional array retained 48 stations and the continental array retained 47 after quality checks and 10 km thinning. [Australian P arrivals and rupture images](../validation/gorkha-australia/README.md)
