@@ -1,7 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
 AZ	4	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
-C8	1	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
 CA	1	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
 CH	10	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
 EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
@@ -29,14 +28,14 @@ US	8	United States National Seismic Network	10.7914/SN/US	https://www.fdsn.org/n
 UU	3	University of Utah Regional Seismic Network	10.7914/SN/UU	https://www.fdsn.org/networks/detail/UU/
 WY	1	Yellowstone National Park Seismograph Network	10.7914/SN/WY	https://www.fdsn.org/networks/detail/WY/
 XB	1	Magdalena Ridge Observatory site noise study	10.7914/SN/XB_2003	https://www.fdsn.org/networks/detail/XB_2003/
-XE	10	Geodynamics of Indentor Corners	10.7914/SN/XE_2003	https://www.fdsn.org/networks/detail/XE_2003/
+XE	13	Geodynamics of Indentor Corners	10.7914/SN/XE_2003	https://www.fdsn.org/networks/detail/XE_2003/
 XF	11	Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone	10.7914/SN/XF_2002	https://www.fdsn.org/networks/detail/XF_2002/
 XH	1	Integrated Seismological Studies of Crust and Upper Mantle Structure in Western Anatolia	10.7914/SN/XH_2002	https://www.fdsn.org/networks/detail/XH_2002/
 XL	4	COnsortium for Arizona Reconnaissance Seismic Experiment		https://www.fdsn.org/networks/detail/XL_2002/
 XZ	2	DHOFAR Seismic Experiment	10.7914/SN/XZ_2003	https://www.fdsn.org/networks/detail/XZ_2003/
-YA	4	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.	10.7914/SN/YA_2003	https://www.fdsn.org/networks/detail/YA_2003/
+YA	6	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.	10.7914/SN/YA_2003	https://www.fdsn.org/networks/detail/YA_2003/
 YR	1	Petrophysical and Seismic Properties of Faroes Basalts		https://www.fdsn.org/networks/detail/YR_2003/
-YT	1	MOBAL 03	10.15778/RESIF.YT2003	https://www.fdsn.org/networks/detail/YT_2003/
+YT	4	MOBAL 03	10.15778/RESIF.YT2003	https://www.fdsn.org/networks/detail/YT_2003/
 ZH	4	NW Zagros Transet	10.15778/RESIF.ZH2003	https://www.fdsn.org/networks/detail/ZH_2003/
 ZO	1	Transalp II		https://www.fdsn.org/networks/detail/ZO_2002/
 ZR	2	DESERT		https://www.fdsn.org/networks/detail/ZR_2000/

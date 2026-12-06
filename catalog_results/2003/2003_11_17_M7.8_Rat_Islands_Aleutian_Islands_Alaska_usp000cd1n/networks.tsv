@@ -14,7 +14,7 @@ HF	1	Swedish Seismic Array Network		https://www.fdsn.org/networks/detail/HF/
 IC	7	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	10	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
 IM	3	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
-IU	16	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+IU	17	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 KN	9	Kyrgyz Seismic Telemetry Network	10.7914/SN/KN	https://www.fdsn.org/networks/detail/KN/
 KZ	1	Kazakhstan Network	10.7914/SN/KZ	https://www.fdsn.org/networks/detail/KZ/
 LB	2	Leo Brady Network		https://www.fdsn.org/networks/detail/LB/
@@ -40,7 +40,7 @@ XE	42	Geodynamics of Indentor Corners	10.7914/SN/XE_2003	https://www.fdsn.org/ne
 XF	18	Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone	10.7914/SN/XF_2002	https://www.fdsn.org/networks/detail/XF_2002/
 XG	10	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
 XL	1	COnsortium for Arizona Reconnaissance Seismic Experiment		https://www.fdsn.org/networks/detail/XL_2002/
-XO	13	US-Japan Collaborative Research: Multi-scale seismic imaging of the Mariana Subduction Factory	10.7914/SN/XO_2003	https://www.fdsn.org/networks/detail/XO_2003/
+XO	12	US-Japan Collaborative Research: Multi-scale seismic imaging of the Mariana Subduction Factory	10.7914/SN/XO_2003	https://www.fdsn.org/networks/detail/XO_2003/
 YA	22	Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.	10.7914/SN/YA_2003	https://www.fdsn.org/networks/detail/YA_2003/
 YB	1	Puerto Plata, Dominican Republic Aftershock Study - RAMP	10.7914/SN/YB_2003	https://www.fdsn.org/networks/detail/YB_2003/
 YI	9	Retreating-Trench, Extension, and Accretion LTectonics: A Multidisciplinary Study of the Northern Apennines	10.7914/SN/YI_2003	https://www.fdsn.org/networks/detail/YI_2003/
@@ -50,5 +50,5 @@ ZH	9	NW Zagros Transet	10.15778/RESIF.ZH2003	https://www.fdsn.org/networks/detai
 ZO	4	Transalp II		https://www.fdsn.org/networks/detail/ZO_2002/
 ZS	7	CENMOVE		https://www.fdsn.org/networks/detail/ZS_2002/
 ZV	22	BOHEMA		https://www.fdsn.org/networks/detail/ZV_2001/
-ZX	12	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/
+ZX	14	NCISP3	10.7914/SN/ZX_2003	https://www.fdsn.org/networks/detail/ZX_2003/
 ZZ	4	CYCLADES	10.14470/MM7557265463	https://www.fdsn.org/networks/detail/ZZ_2002/
