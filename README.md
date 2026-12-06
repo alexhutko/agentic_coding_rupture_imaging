@@ -7,19 +7,19 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 07:20:01 UTC
-AI dollars, estimated  $798.14 cumulative | cap $1000
-AI time, estimated     max/standard 24.01 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              503.4270 core-h | now 43.1 busy | peak 51.9 | cap 50
-CPU allocation         46 reserved (46 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 07:30:00 UTC
+AI dollars, estimated  $801.27 cumulative | cap $1000
+AI time, estimated     max/standard 24.09 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              509.0975 core-h | now 37.7 busy | peak 51.9 | cap 50
+CPU allocation         42 reserved (42 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           376.75 GB | cap 500 GB
+Project disk           377.22 GB | cap 500 GB
 Phase                  Recalculating the 401-event third-root BP catalog and the matched BP,
                        MUSIC and CS comparisons. Verifying the published reference figures
                        and movies.
-Native BP rebuild      169/401 completed | 166 imaged | 3 insufficient recordings | 0
+Native BP rebuild      187/401 completed | 184 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 174/401 outcomes | 151 verified on GitHub
+BP, MUSIC and CS        Full-resolution catalog 210/401 outcomes | 194 verified on GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 9,226 figures | 2,114 movies | includes
                        earlier pages
 Current constraint     The native and matched catalog jobs are running on cached
