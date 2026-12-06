@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 12:40:00 UTC
+RUPTURE IMAGING   2026-12-06 12:50:00 UTC
 AI dollars, estimated  $826.55 cumulative | cap $1000
 AI time, estimated     max/standard 24.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              555.6111 core-h | now 0.0 busy | peak 51.9 | cap 50
@@ -68,7 +68,7 @@ xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 12:40:00 UTC
+RUPTURE IMAGING   2026-12-06 12:50:00 UTC
 AI dollars, estimated  $826.55 cumulative | cap $1000
 AI time, estimated     max/standard 24.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              555.6111 core-h | now 0.0 busy | peak 51.9 | cap 50
@@ -147,7 +147,7 @@ followed by rupture velocity. Each of the 1,840 arrays has four comparison movie
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 12:40:00 UTC
+RUPTURE IMAGING   2026-12-06 12:50:00 UTC
 AI dollars, estimated  $826.55 cumulative | cap $1000
 AI time, estimated     max/standard 24.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              555.6111 core-h | now 0.0 busy | peak 51.9 | cap 50
@@ -235,7 +235,7 @@ stacks.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 12:40:00 UTC
+RUPTURE IMAGING   2026-12-06 12:50:00 UTC
 AI dollars, estimated  $826.55 cumulative | cap $1000
 AI time, estimated     max/standard 24.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              555.6111 core-h | now 0.0 busy | peak 51.9 | cap 50
