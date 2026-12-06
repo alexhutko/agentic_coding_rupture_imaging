@@ -10,6 +10,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 AK	65	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	10	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
 BL	9	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+BR	1	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
 BW	1	BayernNetz	10.7914/SN/BW	https://www.fdsn.org/networks/detail/BW/
 CA	14	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
 CC	10	Cascade Chain Volcano Monitoring	10.7914/SN/CC	https://www.fdsn.org/networks/detail/CC/

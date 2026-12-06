@@ -4,7 +4,7 @@ Origin 2012-09-05T14:42:07.800000Z at 10.085°, -85.315°, depth 35.0 km. [USGS 
 
 ![Stations retained by each array](Hojancha_Costa_Rica_station_arrays.png)
 
-Station coverage for the M7.6 Hojancha Costa Rica earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Hojancha_Costa_Rica_station_arrays.pdf)
+Station coverage for the M7.6 Hojancha Costa Rica earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hojancha_Costa_Rica_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Hojancha Costa Rica. The map colors accepte
 
 **[Beam power and source locations](Hojancha_Costa_Rica_fig2_summary_EU_az040.pdf)**
 
-Figure 2. Hojancha Costa Rica. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 40°). N stations = 293. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Hojancha Costa Rica. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 40°). N stations = 293. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Hojancha_Costa_Rica_fig3_velocity_EU_az040.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Hojancha Costa Rica. The map colors accepte
 
 **[Beam power and source locations](Hojancha_Costa_Rica_fig2_summary_AK_az335.pdf)**
 
-Figure 2. Hojancha Costa Rica. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 335°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Hojancha Costa Rica. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 335°). N stations = 67. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Hojancha_Costa_Rica_fig3_velocity_AK_az335.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Hojancha Costa Rica. The map colors accepte
 
 **[Beam power and source locations](Hojancha_Costa_Rica_fig2_summary_SA_az145.pdf)**
 
-Figure 2. Hojancha Costa Rica. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 17 isolated maxima from 22 to 80 s, weighted by beam power. Its slope is -0.95 km/s and its free intercept is 127.8 km. Each curve in panel c is normalized to its own maximum. South America (azimuth 145°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Hojancha Costa Rica. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 17 isolated maxima from 22 to 80 s, weighted by beam power. Its slope is -0.95 km/s and its free intercept is 127.8 km. Each curve in panel c is normalized to its own maximum. South America (azimuth 145°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Hojancha_Costa_Rica_fig3_velocity_SA_az145.pdf)**
 

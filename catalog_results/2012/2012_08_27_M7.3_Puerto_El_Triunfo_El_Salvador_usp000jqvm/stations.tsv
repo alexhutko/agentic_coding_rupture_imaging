@@ -1,7 +1,6 @@
 array	network	station	location	channel	latitude	longitude
 AK_az335	2G	IUGFS	--	BHZ	45.7284	-111.9708
 AK_az335	AK	SGA	--	BHZ	60.5341	-145.2082
-AK_az335	AK	SII	--	BHZ	56.5593	-154.1842
 AK_az335	AK	SKN	--	BHZ	61.9800	-151.5317
 AK_az335	AK	SSP	--	BHZ	60.1791	-142.8388
 AK_az335	AK	TGL	--	BHZ	60.7541	-142.8292
