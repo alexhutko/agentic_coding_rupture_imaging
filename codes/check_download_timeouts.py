@@ -235,11 +235,36 @@ def report(today, controls, work, test_times):
         lines.append(
             f"| {label} | {10 * f} s | {20 * f} s | {40 * f} s | {280 * f} s | {k:,} of {n:,} | {100 * k / n:.1f}% |"
         )
+    above_one_percent = {
+        factor: sum(
+            counts[factor] * 100 > counts[1] * 101
+            for counts in counts_by_minute.values()
+            if counts[1] > 0
+        )
+        for factor in (2, 3)
+    }
+    comparable = sum(counts[1] > 0 for counts in counts_by_minute.values())
     lines += [
         "",
-         "After 280, 560 or 840 s, no new request starts. A download already in progress can take up to 20, 40 or 60 s more, respectively.",
+        "After 280, 560 or 840 s, no new request starts. A download already in progress can take up to 20, 40 or 60 s more, respectively.",
         "",
-        f"Standard timeouts returned more stations than double in {standard_ahead} of {len(counts_by_minute)} individual minutes. The totals above count distinct stations across all six minutes. [Counts for each minute](test_minutes.tsv)",
+        "## Stations returning each minute",
+        "",
+        "| UTC minute | 280 s | 560 s | 840 s |",
+        "|---|---:|---:|---:|",
+    ]
+    for stamp, counts in sorted(counts_by_minute.items()):
+        utc = stamp.replace("T", " ").removesuffix("Z")
+        lines.append(f"| {utc} | {counts[1]:,} | {counts[2]:,} | {counts[3]:,} |")
+    lines += [
+        "",
+        f"Doubling the limits returned more than 1% additional stations in {above_one_percent[2]} of {comparable} minutes. "
+        f"Tripling them did so in {above_one_percent[3]} of {comparable}. "
+        f"Standard timeouts returned more stations than double in {standard_ahead} of {len(counts_by_minute)} individual minutes. [Request counts](test_minutes.tsv)",
+        "",
+        f"Across the six minutes, {len(found[2] - found[1]):,} stations returned only at double in the comparison with standard, "
+        f"and {len(found[1] - found[2]):,} returned only at standard. "
+        "An archive can answer differently on successive requests for the same historical data.",
         "",
         "## Which stations did we expect?",
         "",
@@ -266,15 +291,6 @@ def report(today, controls, work, test_times):
         "[November survey counts](timeout_yield.tsv) · [Stations verified in the November survey](available_stations.png) · [Timing individual transfers](timed_transfers.tsv)",
         "",
     ]
-    first = lines.index("## Which stations did we expect?")
-    by_minute = ["## Stations returning each minute", "",
-                 "| UTC minute | 280 s | 560 s | 840 s |", "|---|---:|---:|---:|"]
-    for stamp, counts in sorted(counts_by_minute.items()):
-        by_minute.append(f"| {stamp.replace('T', ' ').removesuffix('Z')} | {counts[1]:,} | {counts[2]:,} | {counts[3]:,} |")
-    by_minute += ["", f"Across all six minutes, {len(found[2] - found[1]):,} stations returned at double limits that did not return at standard limits. "
-                  f"{len(found[1] - found[2]):,} returned at standard but did not return at double. "
-                  "An archive can answer differently on successive requests for the same historical data.", ""]
-    lines[first:first] = by_minute
     (work / "README.md").write_text("\n".join(lines))
 
 

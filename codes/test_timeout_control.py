@@ -52,6 +52,8 @@ def test_station_returning_twice_counts_once(tmp_path):
     assert "stayed the same (0.00% change)" in text
     assert "| Standard | 10 s | 20 s | 40 s | 280 s | 1 of 2 | 50.0% |" in text
     assert "double in 0 of 6 individual minutes" in text
+    assert "more than 1% additional stations in 6 of 6 minutes" in text
+    assert "Tripling them did so in 0 of 6" in text
 
     from datetime import datetime, timezone
     from resource_monitoring.update_download_timeouts import update_working_decisions
