@@ -99,3 +99,17 @@ def test_frozen_selection_reads_its_original_correlation_window(tmp_path):
     settings.write_text("quantity\tvalue\nfirst_P_CCC_window_s\t0.9 8.7\n"
                         "record_section_CCC_window_s\t0 8.7\n")
     assert published_correlation_window(station_table) == (0.9, 8.7)
+
+def test_antarctic_array_keeps_distances_from_the_pole():
+    from station_maps import StationMap
+
+    fig, ax = plt.subplots()
+    lon = np.array([-135, -45, 45, 135], dtype=float)
+    lat = np.array([-68, -68, -68, -68], dtype=float)
+    geo = StationMap(ax, lon, lat)
+    x, y = geo.xy(lon, lat)
+    xp, yp = geo.xy(0, -90)
+    radii = np.hypot(x - xp, y - yp)
+    assert np.ptp(radii) < 0.01 and np.all((2400 < radii) & (radii < 2500))
+    assert np.isclose(np.ptp(x), np.ptp(y))
+    plt.close(fig)

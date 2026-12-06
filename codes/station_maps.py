@@ -1,7 +1,8 @@
 """Geographic projections and legends for teleseismic station maps.
 
 Use an azimuthal equidistant projection for a single regional footprint. Use
-Equal Earth when the stations span continents. Both axes have the same scale
+a pole-centered view when high-latitude stations surround a pole, and Equal Earth
+for arrays spread across continents. Both axes have the same scale
 in projected kilometres, independent of the space left by the page layout.
 """
 
@@ -33,6 +34,28 @@ def region_for(lat, lon):
     return None
 
 
+def longitude_coverage(lon):
+    """Width and midpoint of the shortest longitude interval containing the stations."""
+    lon360 = np.sort(np.unique(np.asarray(lon, dtype=float) % 360))
+    if not len(lon360):
+        return 360.0, 0.0
+    gaps = np.diff(np.r_[lon360, lon360[0] + 360])
+    i = np.argmax(gaps)
+    width = 360 - gaps[i]
+    middle = (lon360[(i + 1) % len(lon360)] + width / 2 + 180) % 360 - 180
+    return width, middle
+
+
+def polar_center(width, lat):
+    """Identify stations that span many meridians within one polar region."""
+    if width > 112 and len(lat):
+        if np.max(lat) <= -45:
+            return -90
+        if np.min(lat) >= 45:
+            return 90
+    return None
+
+
 class StationMap:
     """Place meridians, coastlines, stations and distance rings on one projection."""
 
@@ -40,19 +63,16 @@ class StationMap:
         self.ax = ax
         lon = np.asarray(lon, dtype=float)
         lat = np.asarray(lat, dtype=float)
-        lon360 = np.sort(np.unique(lon % 360))
-        if len(lon360):
-            i = np.argmax(np.diff(np.r_[lon360, lon360[0] + 360]))
-            spread = 360 - np.diff(np.r_[lon360, lon360[0] + 360])[i]
-            mid = (lon360[(i + 1) % len(lon360)] + spread / 2 + 180) % 360 - 180
-        else:
-            spread, mid = 360.0, 0.0
+        spread, mid = longitude_coverage(lon)
         lat0 = float((min(lat) + max(lat)) / 2) if len(lat) else 0.0
         if center is not None:
             mid, lat0 = center
         wide = world or spread > 112 or (len(lat) and np.ptp(lat) > 78)
         if world:
             mid = 0.0
+        pole = None if world else polar_center(spread, lat)
+        if pole is not None:
+            wide, lat0 = False, pole
         self.mid = mid
         crs = (
             f"+proj=eqearth +lon_0={mid} +datum=WGS84"
@@ -81,12 +101,12 @@ class StationMap:
         for meridian in np.arange(-180, 180, 30):
             self.line(
                 np.full(151, meridian),
-                np.linspace(-75, 75, 151),
+                np.linspace(-89.9, 89.9, 151) if pole is not None else np.linspace(-75, 75, 151),
                 color=".90",
                 lw=0.38,
                 zorder=0.1,
             )
-        for parallel in range(-60, 61, 30):
+        for parallel in (range(-75, 76, 15) if pole is not None else range(-60, 61, 30)):
             self.line(
                 mid + np.linspace(-179.95, 179.95, 361),
                 np.full(361, parallel),
