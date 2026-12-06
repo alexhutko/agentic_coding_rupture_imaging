@@ -30,20 +30,20 @@ The three P-wave methods use iasp91. Multi-CMT uses PREM. A constant translation
 
 ## Catalog coverage
 
-The frozen catalog includes 401 earthquakes. Each usable array has third-root BP, MUSIC and CS images made with the same P seismograms, station shifts and grid. Both ordinary and corrected P times are published where independent earthquakes support a slowness correction. The catalog index gives current station sets and completed outcomes. The six four-method reference comparisons also include independent long-period moment tensor inversions. [Matched catalog](../catalog_comparisons/README.md) · [Standalone BP](../catalog_results/README.md) · [Four-method comparisons](comparisons/README.md)
+All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP imaged 395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395 on 1,840 arrays. The three P methods share station lists, time shifts and a 2 km source grid. Nearby calibration earthquakes supported slowness corrections on 17 arrays from 11 mainshocks. The six reference comparisons also include long-period centroid moment tensors. [Matched catalog](../catalog_comparisons/README.md) · [Standalone BP](../catalog_results/README.md) · [Four-method comparisons](comparisons/README.md)
 
 ## AI effort and cost
 
 The project ledger reports estimated active AI hours, responses and API dollars by model reasoning level and speed. It uses recorded input, cached input and output tokens. Time spent waiting for local computations is counted separately from active AI time. The estimate is refreshed every ten minutes. [Current ledger](../STATUS_detailed.md)
 
-**Estimated AI effort through 2026-12-05 03:01 UTC.**
+**Estimated AI effort through 2026-12-06 09:09 UTC.**
 
 | Reasoning | Speed | Active hours | Estimated API dollars |
 |---|---|---:|---:|
-| max | standard | 20.38 | $550.80 |
+| max | standard | 24.58 | $709.34 |
 | xhigh | standard | 4.50 | $109.76 |
 | xhigh | fast | 0.08 | $4.46 |
-| **Total** | | **24.96** | **$665.03** |
+| **Total** | | **29.16** | **$823.57** |
 
 ![Cumulative active AI hours and estimated API dollars by reasoning level and service tier](AI_effort.png)
 

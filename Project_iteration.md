@@ -1,5 +1,9 @@
 # Project iteration
 
+## Third-root catalog verification
+
+All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP imaged 395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395 on 1,840 arrays. Independent N=3 controls reproduced the peak coordinates and normalized power at 247,443 one-second time slices on the accepted stations. All 2,198 native seismogram PDFs identify the arithmetic mean of the normalized P records. The stacking-order comparison has 1,840 station arrays, with separate peak-amplitude histories for N=1, 2 and 3. The six reference earthquakes, Haiti and both Venezuela origins account for 53 array controls. [Stacking roots](validation/bp-roots/README.md) · [Wharton Basin](catalog_comparisons/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/full/README.md)
+
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
 ## 6 December 2026 · P seismograms and stacking root
