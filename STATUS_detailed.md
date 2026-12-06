@@ -5,23 +5,23 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 03:00:00 UTC
-AI dollars, estimated  $716.59 cumulative | cap $1000
-AI time, estimated     max/standard 22.00 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              383.4123 core-h | now 1.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:10:00 UTC
+AI dollars, estimated  $719.12 cumulative | cap $1000
+AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           357.00 GB | cap 500 GB
-AI estimate through    2026-12-06 02:59:54 UTC | unpriced or missing 0
+Project disk           357.56 GB | cap 500 GB
+AI estimate through    2026-12-06 03:09:53 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  The W-phase study covers 401 earthquakes. The N=1/2/3 BP
-    comparison
-                       is finishing its catalog movies and checks against the published
-    N=2
-                       tracks.
+Phase                  All 1,838 stacking-root figures and movies and the complete
+    W-phase
+                       study are on GitHub. The independent check is reading each movie
+    and
+                       comparing its N=2 source times with the full catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -44,8 +44,9 @@ Current constraint     The catalog remains available. The investigator will sele
                        scientific changes from the dated Working Decisions page.
 Questions for operator  The late time color and the weak-array flag await investigator
                        review on Working_Decisions.md. | Current_sticking_points.md
-All 1,203 W-phase estimates have outcomes. The BP stacking-root catalog is in its final
-                       comparison and publication stage.
+The results are published. Checking each published BP root movie and signed second-root
+    peak
+                       track.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
@@ -62,29 +63,29 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.00              602.37                 5,558
+max/standard                    22.07              604.90                 5,587
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 03:00:00 UTC
-AI dollars, estimated  $716.59 cumulative | cap $1000
-AI time, estimated     max/standard 22.00 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              383.4123 core-h | now 1.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:10:00 UTC
+AI dollars, estimated  $719.12 cumulative | cap $1000
+AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           357.00 GB | cap 500 GB
-AI estimate through    2026-12-06 02:59:54 UTC | unpriced or missing 0
+Project disk           357.56 GB | cap 500 GB
+AI estimate through    2026-12-06 03:09:53 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  The W-phase study covers 401 earthquakes. The N=1/2/3 BP
-    comparison
-                       is finishing its catalog movies and checks against the published
-    N=2
-                       tracks.
+Phase                  All 1,838 stacking-root figures and movies and the complete
+    W-phase
+                       study are on GitHub. The independent check is reading each movie
+    and
+                       comparing its N=2 source times with the full catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -107,8 +108,9 @@ Current constraint     The catalog remains available. The investigator will sele
                        scientific changes from the dated Working Decisions page.
 Questions for operator  The late time color and the weak-array flag await investigator
                        review on Working_Decisions.md. | Current_sticking_points.md
-All 1,203 W-phase estimates have outcomes. The BP stacking-root catalog is in its final
-                       comparison and publication stage.
+The results are published. Checking each published BP root movie and signed second-root
+    peak
+                       track.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
@@ -125,12 +127,12 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.00              602.37                 5,558
+max/standard                    22.07              604.90                 5,587
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-All 1,203 W-phase estimates have outcomes. The BP stacking-root catalog is in its
-final comparison and publication stage.
+The results are published. Checking each published BP root movie and signed second-
+root peak track.
 
 Verify every BP stacking-root movie, station set, and second-root time slice. The
 investigator can review the figures on Working_Decisions.md.
@@ -145,23 +147,23 @@ functions on disk.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 03:00:00 UTC
-AI dollars, estimated  $716.59 cumulative | cap $1000
-AI time, estimated     max/standard 22.00 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              383.4123 core-h | now 1.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:10:00 UTC
+AI dollars, estimated  $719.12 cumulative | cap $1000
+AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           357.00 GB | cap 500 GB
-AI estimate through    2026-12-06 02:59:54 UTC | unpriced or missing 0
+Project disk           357.56 GB | cap 500 GB
+AI estimate through    2026-12-06 03:09:53 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  The W-phase study covers 401 earthquakes. The N=1/2/3 BP
-    comparison
-                       is finishing its catalog movies and checks against the published
-    N=2
-                       tracks.
+Phase                  All 1,838 stacking-root figures and movies and the complete
+    W-phase
+                       study are on GitHub. The independent check is reading each movie
+    and
+                       comparing its N=2 source times with the full catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -184,8 +186,9 @@ Current constraint     The catalog remains available. The investigator will sele
                        scientific changes from the dated Working Decisions page.
 Questions for operator  The late time color and the weak-array flag await investigator
                        review on Working_Decisions.md. | Current_sticking_points.md
-All 1,203 W-phase estimates have outcomes. The BP stacking-root catalog is in its final
-                       comparison and publication stage.
+The results are published. Checking each published BP root movie and signed second-root
+    peak
+                       track.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
@@ -202,12 +205,12 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.00              602.37                 5,558
+max/standard                    22.07              604.90                 5,587
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-All 1,203 W-phase estimates have outcomes. The BP stacking-root catalog is in its
-final comparison and publication stage.
+The results are published. Checking each published BP root movie and signed second-
+root peak track.
 
 Verify every BP stacking-root movie, station set, and second-root time slice. The
 investigator can review the figures on Working_Decisions.md.
@@ -228,23 +231,23 @@ panels show CCC, distance and the stack of all accepted traces.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 03:00:00 UTC
-AI dollars, estimated  $716.59 cumulative | cap $1000
-AI time, estimated     max/standard 22.00 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              383.4123 core-h | now 1.0 busy | peak 50.9 | cap 50
-CPU allocation         1 reserved (1 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 03:10:00 UTC
+AI dollars, estimated  $719.12 cumulative | cap $1000
+AI time, estimated     max/standard 22.07 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              384.0773 core-h | now 2.0 busy | peak 50.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           357.00 GB | cap 500 GB
-AI estimate through    2026-12-06 02:59:54 UTC | unpriced or missing 0
+Project disk           357.56 GB | cap 500 GB
+AI estimate through    2026-12-06 03:09:53 UTC | unpriced or missing 0
 Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  The W-phase study covers 401 earthquakes. The N=1/2/3 BP
-    comparison
-                       is finishing its catalog movies and checks against the published
-    N=2
-                       tracks.
+Phase                  All 1,838 stacking-root figures and movies and the complete
+    W-phase
+                       study are on GitHub. The independent check is reading each movie
+    and
+                       comparing its N=2 source times with the full catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -267,8 +270,9 @@ Current constraint     The catalog remains available. The investigator will sele
                        scientific changes from the dated Working Decisions page.
 Questions for operator  The late time color and the weak-array flag await investigator
                        review on Working_Decisions.md. | Current_sticking_points.md
-All 1,203 W-phase estimates have outcomes. The BP stacking-root catalog is in its final
-                       comparison and publication stage.
+The results are published. Checking each published BP root movie and signed second-root
+    peak
+                       track.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
@@ -285,12 +289,12 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.00              602.37                 5,558
+max/standard                    22.07              604.90                 5,587
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-All 1,203 W-phase estimates have outcomes. The BP stacking-root catalog is in its
-final comparison and publication stage.
+The results are published. Checking each published BP root movie and signed second-
+root peak track.
 
 Verify every BP stacking-root movie, station set, and second-root time slice. The
 investigator can review the figures on Working_Decisions.md.
