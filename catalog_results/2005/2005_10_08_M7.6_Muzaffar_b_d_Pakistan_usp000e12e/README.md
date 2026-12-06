@@ -8,15 +8,17 @@ Station coverage for the M7.6 Muzaffar b d Pakistan earthquake. Colors identify 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 11 | 123.1° | 7.568 | 41.8% |
-| +30 min | 18 | 70.9° | 7.587 | 71.3% |
-| +45 min | 22 | 70.9° | 7.597 | 66.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 11 | 123.1° | 7.568 | 7.6 | 41.8% |
+| +30 min | 18 | 70.9° | 7.587 | 7.6 | 71.3% |
+| +45 min | 22 | 70.9° | 7.597 | 7.6 | 66.7% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e12e&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M8.6 Nias–Simeulue, Indonesia earthquake. Colors iden
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | — |
-| +30 min | 21 | 38.0° | 8.512 | 67.0% |
-| +45 min | 30 | 30.3° | 8.485 | 67.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 3 | — | insufficient records | 8.6 | — |
+| +30 min | 21 | 38.0° | 8.512 | 8.6 | 67.0% |
+| +45 min | 30 | 30.3° | 8.485 | 8.6 | 67.8% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20050328160936530_30&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M7.0 Kamaishi Japan earthquake. Colors identify the reg
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | — |
-| +30 min | 13 | 169.7° | 6.947 | 68.2% |
-| +45 min | 15 | 116.7° | 6.942 | 63.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | 7 | — |
+| +30 min | 13 | 169.7° | 6.947 | 7 | 68.2% |
+| +45 min | 15 | 116.7° | 6.942 | 7 | 63.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e462&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/2005_11_14_M7.0_Kamaishi_Japan_usp000e462_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/full/README.md)
 
