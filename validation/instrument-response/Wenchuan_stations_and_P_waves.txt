@@ -1,4 +1,3 @@
 Symbols identify the station selections. Color gives the median stack CCC among
-reductions accepting each station.
-Shading marks the −5 to +35 s counts/velocity correlation before station corrections.
-Traces are normalized by peak amplitude.
+reductions accepting each station. Shading marks the −5 to +35 s counts/velocity
+correlation before station corrections. Traces are normalized by peak amplitude.

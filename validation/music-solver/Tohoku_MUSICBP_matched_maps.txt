@@ -1,7 +1,7 @@
 Tohoku, 60–70 s from aligned P. Colors span the same minimum and maximum in all three
-maps. Circles mark grid maxima. Arrows point toward the array.
-MUSICBP sums 0.2, 0.4, 0.6, 0.8, 1 Hz. The default Python calculation sums 0.3, 0.5,
-0.7, 0.9 Hz. The right panel uses the MUSICBP frequencies on the same records.
+maps. Circles mark grid maxima. Arrows point toward the array. MUSICBP sums 0.2, 0.4,
+0.6, 0.8, 1 Hz. The default Python calculation sums 0.3, 0.5, 0.7, 0.9 Hz. The right
+panel uses the MUSICBP frequencies on the same records.
 
 P records from the USArray Transportable Array and the United States National Seismic Network.
 SAC files from MUSICBP by Meng, Bao and Feng. Meng et al. (2011), doi:10.1029/2011GL048118.
