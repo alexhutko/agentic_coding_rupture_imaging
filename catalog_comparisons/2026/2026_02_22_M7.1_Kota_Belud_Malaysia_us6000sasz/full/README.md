@@ -6,6 +6,8 @@
 
 ![Station arrays for Kota Belud Malaysia](2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz_station_arrays.png)
 
+![Radial migration for each array and method](2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz_rupture_velocity.png)
+
 Rupture migration by array · [BP](2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz_BP_fig5_arrays.pdf) · [MUSIC](2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz_MUSIC_fig5_arrays.pdf) · [CS](2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

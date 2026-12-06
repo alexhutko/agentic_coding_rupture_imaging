@@ -6,6 +6,8 @@
 
 ![Station arrays for Pitaloza Arriba Panama](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k_station_arrays.png)
 
+![Radial migration for each array and method](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k_rupture_velocity.png)
+
 Rupture migration by array · [BP](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k_BP_fig5_arrays.pdf) · [MUSIC](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k_MUSIC_fig5_arrays.pdf) · [CS](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

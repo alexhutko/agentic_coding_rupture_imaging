@@ -6,6 +6,8 @@
 
 ![Station arrays for Ende Indonesia](2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_station_arrays.png)
 
+![Radial migration for each array and method](2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_rupture_velocity.png)
+
 Rupture migration by array · [BP](2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_BP_fig5_arrays.pdf) · [MUSIC](2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_MUSIC_fig5_arrays.pdf) · [CS](2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Bitung Indonesia](2026_04_01_M7.4_Bitung_Indonesia_us6000slss_station_arrays.png)
 
+![Radial migration for each array and method](2026_04_01_M7.4_Bitung_Indonesia_us6000slss_rupture_velocity.png)
+
 Rupture migration by array · [BP](2026_04_01_M7.4_Bitung_Indonesia_us6000slss_BP_fig5_arrays.pdf) · [MUSIC](2026_04_01_M7.4_Bitung_Indonesia_us6000slss_MUSIC_fig5_arrays.pdf) · [CS](2026_04_01_M7.4_Bitung_Indonesia_us6000slss_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
