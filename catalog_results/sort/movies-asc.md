@@ -163,7 +163,6 @@ Sorted by movies, ascending.
 | 2022-03-16 | [Namie Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) | 7.3 | 18 | 4 |
 | 2022-03-31 | [Southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 18 | 4 |
 | 2023-05-20 | [Southeast of the Loyalty Islands](../2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) | 7.1 | 18 | 4 |
-| 2023-12-07 | [Isangel Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) | 7.1 | 18 | 4 |
 | 2024-04-02 | [Hualien City Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 18 | 4 |
 | 2024-06-28 | [Atiquipa Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/README.md) | 7.2 | 18 | 4 |
 | 2024-07-19 | [San Pedro de Atacama Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/README.md) | 7.4 | 18 | 4 |
@@ -232,9 +231,8 @@ Sorted by movies, ascending.
 | 2021-08-11 | [Pondaguitan Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/README.md) | 7.1 | 22 | 5 |
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | 22 | 5 |
 | 2021-08-14 | [Nippes Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 7.2 | 22 | 5 |
-| 2023-05-19 | [Southeast of the Loyalty Islands](../2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | 7.7 | 22 | 5 |
-| 2023-06-15 | [Houma Tonga](../2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/README.md) | 7.2 | 22 | 5 |
 | 2023-12-02 | [Gamut Philippines](../2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/README.md) | 7.6 | 22 | 5 |
+| 2023-12-07 | [Isangel Vanuatu](../2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) | 7.1 | 22 | 5 |
 | 2024-01-22 | [Aykol China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/README.md) | 7.0 | 22 | 5 |
 | 2025-10-10 | [Drake Passage](../2025/2025_10_10_M7.6_Drake_Passage_us6000rgf4/README.md) | 7.6 | 22 | 5 |
 | 2026-02-22 | [Kota Belud Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/README.md) | 7.1 | 22 | 5 |
@@ -324,6 +322,8 @@ Sorted by movies, ascending.
 | 2019-02-22 | [Palora Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 30 | 7 |
 | 2019-05-14 | [Kokopo Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) | 7.6 | 30 | 7 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) | 7.3 | 30 | 7 |
+| 2023-05-19 | [Southeast of the Loyalty Islands](../2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | 7.7 | 30 | 7 |
+| 2023-06-15 | [Houma Tonga](../2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/README.md) | 7.2 | 30 | 7 |
 | 2004-11-28 | [Nemuro Japan](../2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/README.md) | 7.0 | 34 | 8 |
 | 2005-08-16 | [Ishinomaki Japan](../2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/README.md) | 7.2 | 34 | 8 |
 | 2005-11-14 | [Kamaishi Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) | 7.0 | 34 | 8 |
@@ -383,7 +383,6 @@ Sorted by movies, ascending.
 | 2009-01-03 | [Manokwari Indonesia](../2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/README.md) | 7.4 | 42 | 10 |
 | 2009-01-15 | [East of the Kuril Islands](../2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | 7.4 | 42 | 10 |
 | 2010-12-21 | [Bonin Islands Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/README.md) | 7.4 | 42 | 10 |
-| 2011-03-11 | [Great Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | 42 | 10 |
 | 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 42 | 10 |
 | 2015-05-30 | [Bonin Islands Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 42 | 10 |
 | 2018-01-23 | [Chiniak Alaska](../2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) | 7.9 | 42 | 10 |
@@ -401,6 +400,7 @@ Sorted by movies, ascending.
 | 2008-02-20 | [Sinabang Indonesia](../2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | 7.4 | 50 | 12 |
 | 2008-09-29 | [Kermadec Islands New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/README.md) | 7.0 | 50 | 12 |
 | 2009-02-18 | [Kermadec Islands region](../2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) | 7.0 | 50 | 12 |
+| 2011-03-11 | [Great Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | 50 | 12 |
 | 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 50 | 12 |
 | 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 50 | 12 |
 | 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 50 | 12 |

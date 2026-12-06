@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 9,266 figures and 2,124 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 9,294 figures and 2,131 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -180,7 +180,7 @@ Select any column heading to sort the table.
 | 2011-01-13 | [Tadine New Caledonia](2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/README.md) | 7.0 | 5 | 1 |
 | 2011-01-18 | [Dalbandin Pakistan](2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/README.md) | 7.2 | 26 | 6 |
 | 2011-03-09 | [Funato Japan](2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/README.md) | 7.3 | 10 | 2 |
-| 2011-03-11 | [Great Tohoku, Japan](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | 42 | 10 |
+| 2011-03-11 | [Great Tohoku, Japan](2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | 50 | 12 |
 | 2011-03-11 | [Arai Japan](2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/README.md) | 7.9 | 5 | 1 |
 | 2011-03-11 | [Kamaishi Japan](2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/README.md) | 7.7 | 5 | 1 |
 | 2011-04-07 | [Ishinomaki Japan](2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/README.md) | 7.1 | 14 | 3 |
@@ -361,14 +361,14 @@ Select any column heading to sort the table.
 | 2023-04-24 | [Kermadec Islands New Zealand](2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/README.md) | 7.1 | 14 | 3 |
 | 2023-04-24 | [Teluk Dalam Indonesia](2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/README.md) | 7.1 | 10 | 2 |
 | 2023-05-10 | [Hihifo Tonga](2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/README.md) | 7.6 | 5 | 1 |
-| 2023-05-19 | [Southeast of the Loyalty Islands](2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | 7.7 | 22 | 5 |
+| 2023-05-19 | [Southeast of the Loyalty Islands](2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | 7.7 | 30 | 7 |
 | 2023-05-20 | [Southeast of the Loyalty Islands](2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) | 7.1 | 18 | 4 |
-| 2023-06-15 | [Houma Tonga](2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/README.md) | 7.2 | 22 | 5 |
+| 2023-06-15 | [Houma Tonga](2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/README.md) | 7.2 | 30 | 7 |
 | 2023-07-16 | [Sand Point, Alaska](2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/README.md) | 7.2 | 14 | 3 |
 | 2023-08-28 | [Gili Air Indonesia](2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/README.md) | 7.1 | 26 | 6 |
 | 2023-11-08 | [Banda Sea](2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/README.md) | 7.1 | 5 | 1 |
 | 2023-12-02 | [Gamut Philippines](2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/README.md) | 7.6 | 22 | 5 |
-| 2023-12-07 | [Isangel Vanuatu](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) | 7.1 | 18 | 4 |
+| 2023-12-07 | [Isangel Vanuatu](2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) | 7.1 | 22 | 5 |
 | 2024-01-01 | [Noto Peninsula, Japan](2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) | 7.5 | 14 | 3 |
 | 2024-01-22 | [Aykol China](2024/2024_01_22_M7.0_Aykol_China_us7000lsze/README.md) | 7.0 | 22 | 5 |
 | 2024-04-02 | [Hualien City Taiwan](2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 18 | 4 |
