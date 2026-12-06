@@ -7,3 +7,5 @@
 No array passed first-P selection.
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.pdf)
+
+[W-phase magnitude, station coverage and waveform fits](../../../../guides/wphase/events/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/README.md)
