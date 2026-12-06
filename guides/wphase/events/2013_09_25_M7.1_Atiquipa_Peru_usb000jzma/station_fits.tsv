@@ -1,0 +1,7 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+CU.ANWB.00	17.6684	-61.7856	35.58	21.16	2.71	unavailable
+G.PPTF.00	-17.5896	-149.5652	71.44	256.43	2.03	unavailable
+II.BORG.00	64.7474	-21.3268	89.86	20.08	5.3	unavailable
+IU.BBSR.00	32.3713	-64.6963	48.85	11.04	5.07	unavailable
+IU.PAYG.00	-0.6742	-90.2861	21.66	312.58	8.89	unavailable
+TA.V57A.	35.8875	-79.7758	51.68	354.55	3.46	unavailable

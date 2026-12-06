@@ -1,0 +1,5 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+G.PPTF.00	-17.5896	-149.5652	43.99	104.42	2.61	unavailable
+II.WRAB.00	-19.9335	134.3594	31.51	248.96	4.78	unavailable
+IU.GUMO.00	13.5893	144.8684	31.55	318.89	2.9	unavailable
+IU.MBWA.00	-21.159	119.7313	45.23	250.65	2.29	unavailable
