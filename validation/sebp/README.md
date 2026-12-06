@@ -2,6 +2,8 @@
 
 First-P alignment fixes the mainshock hypocenter as a reference. A second earthquake at a known location shows how much the array mislocates a source away from that reference. Several earthquakes spread around the rupture let us estimate how the P time at each station changes as the source moves north and east. The fit can change the length, direction and speed of the imaged rupture. One spatial translation could only move the whole image. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034) · [Authors’ SEBP implementation](https://github.com/lsmeng/MUSICBP/tree/SEBP)
 
+[Test of three correction methods](../location-corrections/README.md) compares station times, a constant map shift and a local map of shifts for six mainshocks and two arrays per event.
+
 ## Four mainshocks
 
 ![Location errors for Gorkha, Sumatra–Andaman, Tohoku and Wenchuan](Gorkha_Sumatra_Tohoku_Wenchuan_withheld_locations.png)
@@ -11,7 +13,7 @@ First-P alignment fixes the mainshock hypocenter as a reference. A second earthq
 | 2015-04-25 Gorkha · Europe (N=361) | 3/4 improved. Median error 21.7 → 11.8 km. | [Earthquake locations](../../validation/sebp/Gorkha_Europe_withheld.tsv) |
 | 2004-12-26 Sumatra–Andaman · Europe (N=239) | 5/6 improved. Median error 31.1 → 10.2 km. | [Earthquake locations](../../catalog_comparisons/2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/aftershock_checks/EU_az325/withheld.tsv) |
 | 2011-03-11 Tohoku · Europe (N=618) | 5/6 improved. Median error 39.9 → 8.9 km. | [Earthquake locations](../../catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/aftershock_checks/EU_az330/withheld.tsv) |
-| 2011-03-11 Tohoku · North America (N=395) | 3/5 improved. Median error 27.3 → 19.5 km. | [Earthquake locations](../../catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/aftershock_checks/NA_az040/withheld.tsv) |
+| 2011-03-11 Tohoku · North America (N=395 in the original test) | 3/5 improved. Median error 27.3 → 19.5 km. | [Earthquake locations](../../catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/aftershock_checks/NA_az040/withheld.tsv) |
 | 2008-05-12 Wenchuan · Europe (N=634) | 3 measured locations. Insufficient geometry for a withheld test. | [Earthquake locations](../../catalog_comparisons/2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/aftershock_checks/EU_az320/locations.tsv) |
 | 2008-05-12 Wenchuan · Alaska (N=101) | 3 measured locations. Insufficient geometry for a withheld test. | [Earthquake locations](../../catalog_comparisons/2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/aftershock_checks/AK_az020/locations.tsv) |
 
@@ -28,7 +30,7 @@ Each pair uses the same stations, first-P shifts, weights, source grid and times
 | 2015-04-25 Gorkha · Europe (N=361) | 18.3 km (24) | 17.1 km (21) | [BP figure](mainshock/Bharatpur_EU_az315/BP_slowness.pdf) · [BP movie](mainshock/Bharatpur_EU_az315/BP_slowness.mp4) · [MUSIC figure](mainshock/Bharatpur_EU_az315/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Bharatpur_EU_az315/MUSIC_slowness.mp4) |
 | 2004-12-26 Sumatra–Andaman · Europe (N=239) | 26.3 km (67) | 21.5 km (9) | [BP figure](mainshock/Sumatra_Andaman_EU_az325/BP_slowness.pdf) · [BP movie](mainshock/Sumatra_Andaman_EU_az325/BP_slowness.mp4) · [MUSIC figure](mainshock/Sumatra_Andaman_EU_az325/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Sumatra_Andaman_EU_az325/MUSIC_slowness.mp4) |
 | 2011-03-11 Tohoku · Europe (N=618) | 23.3 km (57) | 20.0 km (7) | [BP figure](mainshock/Tohoku_EU_az330/BP_slowness.pdf) · [BP movie](mainshock/Tohoku_EU_az330/BP_slowness.mp4) · [MUSIC figure](mainshock/Tohoku_EU_az330/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Tohoku_EU_az330/MUSIC_slowness.mp4) |
-| 2011-03-11 Tohoku · North America (N=395) | 33.2 km (95) | 34.1 km (34) | [BP figure](mainshock/Tohoku_NA_az040/BP_slowness.pdf) · [BP movie](mainshock/Tohoku_NA_az040/BP_slowness.mp4) · [MUSIC figure](mainshock/Tohoku_NA_az040/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Tohoku_NA_az040/MUSIC_slowness.mp4) |
+| 2011-03-11 Tohoku · North America (N=395 in the original test) | 33.2 km (95) | 34.1 km (34) | [BP figure](mainshock/Tohoku_NA_az040/BP_slowness.pdf) · [BP movie](mainshock/Tohoku_NA_az040/BP_slowness.mp4) · [MUSIC figure](mainshock/Tohoku_NA_az040/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Tohoku_NA_az040/MUSIC_slowness.mp4) |
 | 2008-05-12 Wenchuan · Europe (N=634) and Alaska (N=101) | Ordinary only | Ordinary only | Three usable calibration earthquakes per array. Median ordinary location errors are 8.8 km in Europe and 5.6 km in Alaska. |
 
 ![Ordinary and corrected BP for the 2004 Sumatra–Andaman earthquake, European array](mainshock/Sumatra_Andaman_EU_az325/BP_slowness.png)
@@ -63,7 +65,7 @@ A prior-only Noto search returned five reviewed earthquakes, including the 5 May
 
 ![Returned and accepted European P records for nearby earthquakes at Wenchuan and Wharton](Wenchuan_Wharton_calibration_records.png)
 
-**M7.9 Wenchuan and M8.6 Wharton Basin, European arrays.** Gray bars count the mainshock stations that returned seismograms for each nearby earthquake. Blue bars count coherent first P arrivals after alignment. The numbers on the right give the distance from the ordinary P location to its catalog epicenter. Wenchuan had 59–71 records per event, but only three aftershocks could be located. The earlier earthquake returned 62 records and yielded no accepted picks. At Wharton the two usable events both preceded the mainshock. Neither array had the four locations needed to test a correction. [Figure PDF](Wenchuan_Wharton_calibration_records.pdf) · [Wenchuan selection](Wenchuan_nearby_events/aftershock_selection.tsv) · [Wenchuan locations](Wenchuan_nearby_events/locations.tsv) · [Wharton selection](Wharton_nearby_events/aftershock_selection.tsv)
+**M7.9 Wenchuan and M8.6 Wharton Basin, European arrays.** Gray bars count the mainshock stations that returned seismograms for each nearby earthquake. Blue bars count coherent first P arrivals after alignment. The numbers on the right give the distance from the ordinary P location to its catalog epicenter. The original Wenchuan test tried eight earthquakes. Three yielded 42, 57 and 17 coherent P arrivals. Only 1, 6 and 7 stations passed the signal-to-noise threshold for three other earthquakes. For the last two, 14 and 15 stations passed that threshold, but their aligned first arrivals were inconsistent. This explains why an array with 59–71 seismograms per earthquake gave only three locations. At Wharton the two usable events both preceded the mainshock. Neither array had the four locations needed to test a correction. [Figure PDF](Wenchuan_Wharton_calibration_records.pdf) · [Wenchuan selection](Wenchuan_nearby_events/aftershock_selection.tsv) · [Wenchuan locations](Wenchuan_nearby_events/locations.tsv) · [Wharton selection](Wharton_nearby_events/aftershock_selection.tsv)
 
 ## Applying a transferred correction to mainshock waveforms
 

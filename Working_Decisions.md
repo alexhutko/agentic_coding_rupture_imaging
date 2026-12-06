@@ -1,5 +1,9 @@
 # Working decisions
 
+## 2026-12-06 23:00 UTC · Station travel times and spatial corrections
+
+The 12-candidate test located five Wenchuan earthquakes on each array. It yielded no usable first-P image on either Denali array. Each of the 17 catalog arrays using corrected P times now has a figure comparing its mainshock rupture and the earthquakes withheld from calibration. [Six-event figure](validation/location-corrections/withheld_location_errors.png) · [Calibration earthquake spacing](validation/location-corrections/calibration_earthquake_density.png) · [Mainshock results](validation/location-corrections/README.md)
+
 <!-- current matched waveform test -->
 **Download test in progress.** All three limits have been checked for 2 of the six minutes. For 2026-11-27 12:00 UTC, 4,956, 5,305 and 5,328 stations returned waveforms with 280, 560 and 840 seconds for the search. Each count is for that minute alone. [Control station list](validation/download-timeouts/expected_stations.tsv)
 <!-- end current matched waveform test -->
