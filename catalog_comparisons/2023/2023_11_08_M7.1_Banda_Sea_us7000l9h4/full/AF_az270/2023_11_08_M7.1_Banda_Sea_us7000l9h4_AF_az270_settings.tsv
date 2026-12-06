@@ -1,6 +1,7 @@
 quantity	value
 event	2023_11_08_M7.1_Banda_Sea_us7000l9h4
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
@@ -9,15 +10,17 @@ clock	catalog origin and full-array mean differential P time
 depth_km	6.0
 spacing_km	2.0
 minimum_station_spacing_km	10.0
-first_P_CCC_window_s	7.24 15.04
+first_P_CCC_window_s	0 15.04
 travel_time_model	iasp91
 bounds_lon_lat	128.46056414450902 130.632635855491 -7.49523374404173 -5.3367662559582705
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.238721138568338
 waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	12
 minimum_first_P_CCC	0.55
