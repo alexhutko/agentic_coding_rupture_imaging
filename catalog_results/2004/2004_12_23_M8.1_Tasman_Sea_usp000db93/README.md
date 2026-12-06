@@ -1,10 +1,22 @@
-# 2004-12-23 · M8.1 Tasman Sea
+# M8.1 Tasman Sea · 2004-12-23
 
 Origin 2004-12-23T14:59:04.410000Z at -49.312°, 161.345°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000db93) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.pdf)
 
 ![Stations retained by each array](Tasman_Sea_station_arrays.png)
 
 Station coverage for the M8.1 Tasman Sea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tasman_Sea_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 115.8° | 8.161 | 66.0% |
+| +30 min | 22 | 67.9° | 8.189 | 64.7% |
+| +45 min | 35 | 35.4° | 8.140 | 57.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2004_12_23_M8.1_Tasman_Sea_usp000db93/2004_12_23_M8.1_Tasman_Sea_usp000db93_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md)
 
