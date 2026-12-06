@@ -2,20 +2,20 @@
 
 Both arrays record northward radiation. One long-period centroid lies about 82 km north of the hypocenter at 45 s. [Four-method figure and movie](../../../../paper/comparisons/Illapel/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Illapel/README.md)
 
-Antarctica (N=94, 0.3–1 Hz) has 31 common source times and speeds of -0.80 / -0.76 / — km/s (BP / MUSIC / CS). North America (N=707, 0.3–1 Hz) has 47 common source times.
+Antarctica (N=94, 0.3–1 Hz) has 32 shared source times. Speeds are -0.87 / -0.63 / — km/s in BP / MUSIC / CS order. North America (N=707, 0.3–1 Hz) has 47 shared source times.
 
 ![Illapel, accepted stations and aligned P arrivals](Illapel_station_arrays_and_P.png)
 
-**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Gray shading marks first P. The same traces enter all three images. [Figure PDF](Illapel_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md)
+**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Shading marks the correlation window. The same traces enter all three images. [Figure PDF](Illapel_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2015/2015_09_16_M8.3_Illapel_us20003k7a/README.md)
 
 ## Migration measured on the same source times
 
-Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as second-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
+Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as third-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
 
 | Array and band | N stations | Shared times | Time after origin (s) | Span, BP / MUSIC / CS (km) | Speed, BP / MUSIC / CS (km/s) |
 |---|---:|---:|---:|---|---|
-| Antarctica, 0.3–1 Hz | 94 | 31 | 21–67 | 32 / 25 / 14 | -0.80 / -0.76 / — |
-| North America, 0.3–1 Hz | 707 | 47 | 10–74 | 47 / 49 / 53 | — / — / — |
+| Antarctica, 0.3–1 Hz | 94 | 32 | 21–67 | 37 / 25 / 15 | -0.87 / -0.63 / — |
+| North America, 0.3–1 Hz | 707 | 47 | 10–74 | 51 / 49 / 55 | — / — / — |
 
 ## Antarctica (N=94), 0.3–1 Hz
 
@@ -51,7 +51,7 @@ Distances are the 10th to 90th percentiles of positions projected along the indi
 
 ## Frequency and damping tests
 
-**2015-09-16 Illapel, North America (N=707).** Reduced CS damping (0.4), 0.3–1 Hz. On the same 707 stations, the CS migration span grows from 53 to 58 km as damping falls from 0.6 to 0.4 times the station count. The three methods share 47 and 49 source times, respectively. Both fits leave the CS speed unresolved. [Default damping](NA_az345/HF/migration.tsv) · [Reduced damping](NA_az345/HF-lambda04/migration.tsv) · [Map and time histories](NA_az345/HF-lambda04/Illapel_NA_az345_HF-lambda04_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az345/HF-lambda04/Illapel_NA_az345_HF-lambda04_rupture.mp4) · [Aligned P seismograms](NA_az345/HF-lambda04/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az345/HF-lambda04/stations.tsv) · [Rejected stations](NA_az345/HF-lambda04/rejected_stations.tsv) · [Positions and strength](NA_az345/HF-lambda04/track.tsv) · [Settings](NA_az345/HF-lambda04/settings.tsv)
+**2015-09-16 Illapel, North America (N=707).** Reduced CS damping (0.4), 0.3–1 Hz. With the same 707 stations, reducing damping from 0.6 to 0.4 times the station count changes the shared time count from 47 to 44 and the CS along-strike span from 55 to 64 km. [Default damping](NA_az345/HF/migration.tsv) · [Reduced damping](NA_az345/HF-lambda04/migration.tsv) · [Map and time histories](NA_az345/HF-lambda04/Illapel_NA_az345_HF-lambda04_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az345/HF-lambda04/Illapel_NA_az345_HF-lambda04_rupture.mp4) · [Aligned P seismograms](NA_az345/HF-lambda04/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az345/HF-lambda04/stations.tsv) · [Rejected stations](NA_az345/HF-lambda04/rejected_stations.tsv) · [Positions and strength](NA_az345/HF-lambda04/track.tsv) · [Settings](NA_az345/HF-lambda04/settings.tsv)
 
 
 **2015-09-16 Illapel, North America (N=655).** Published high-frequency band, 0.5–1 Hz. [Map and time histories](NA_az345/published-HF/Illapel_NA_az345_published-HF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az345/published-HF/Illapel_NA_az345_published-HF_rupture.mp4) · [Aligned P seismograms](NA_az345/published-HF/Illapel_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az345/published-HF/stations.tsv) · [Rejected stations](NA_az345/published-HF/rejected_stations.tsv) · [Positions and strength](NA_az345/published-HF/track.tsv) · [Settings](NA_az345/published-HF/settings.tsv)

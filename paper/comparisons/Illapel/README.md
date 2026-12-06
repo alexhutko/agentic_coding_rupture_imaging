@@ -8,13 +8,13 @@
 
 CS uses the 0.08–0.5 Hz, 14 s window of Yin, Denolle and Yao. BP and MUSIC use 0.3–1 Hz. Their North American study band is also applied to the Antarctic array here. Each panel gives the actual band and accepted station count. [Study parameters](https://doi.org/10.1002/2017JB014265) · [Same band, identical stations](Illapel_four_methods_common_band.png) · [BP, MUSIC, CS and multi-CMT on a common P-wave band](Illapel_four_methods_common_band.mp4)
 
-## Second-root BP and MUSIC
+## Third-root BP and MUSIC
 
-At 34 source times accepted by both P methods on both arrays, Antarctica (N=94) spans 21 / 22 km and North America (N=707) spans 76 / 61 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
+At 34 source times accepted by both methods on both arrays, Antarctica (N=94) spans 20 / 22 km and North America (N=707) spans 73 / 61 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
 ![Relative radiation paths for Illapel](Illapel_relative_radiation_paths.png)
 
-**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Illapel_relative_radiation_paths.pdf)
+**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols third-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Illapel_relative_radiation_paths.pdf)
 
 ![Two station arrays recording Illapel](Illapel_station_arrays.png)
 
@@ -22,8 +22,8 @@ At 34 source times accepted by both P methods on both arrays, Antarctica (N=94) 
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Antarctica (N=94) | 41 | 27 / 22 | — / — |
-| North America (N=707) | 57 | 127 / 115 | 1.87 / 1.85 |
+| Antarctica (N=94) | 41 | 28 / 22 | — / — |
+| North America (N=707) | 54 | 119 / 111 | 1.86 / 1.83 |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 

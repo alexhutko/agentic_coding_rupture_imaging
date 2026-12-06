@@ -8,13 +8,13 @@
 
 European MUSIC uses the 0.5–1 Hz, 10 s window of Meng and colleagues. European BP and CS use 0.3–1 Hz. All three retain 0.2–0.6 Hz in Australia. Each panel gives the actual band and accepted station count. [Study parameters](https://tectonics.caltech.edu/slip_history/2012_Sumatra/back_projection/) · [Same band, identical stations](Wharton_four_methods_common_band.png) · [BP, MUSIC, CS and multi-CMT on a common P-wave band](Wharton_four_methods_common_band.mp4)
 
-## Second-root BP and MUSIC
+## Third-root BP and MUSIC
 
-At 34 source times accepted by both P methods on both arrays, Australia (N=64) spans 251 / 249 km and Europe (N=747) spans 287 / 266 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030)
+At 24 source times accepted by both methods on both arrays, Australia (N=64) spans 58 / 50 km and Europe (N=747) spans 100 / 92 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Meng et al. (2012)](https://doi.org/10.1126/science.1224030)
 
 ![Relative radiation paths for Wharton](Wharton_relative_radiation_paths.png)
 
-**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Wharton_relative_radiation_paths.pdf)
+**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols third-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Wharton_relative_radiation_paths.pdf)
 
 ![Two station arrays recording Wharton](Wharton_station_arrays.png)
 
@@ -22,8 +22,8 @@ At 34 source times accepted by both P methods on both arrays, Australia (N=64) s
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Australia (N=64) | 42 | 248 / 247 | — / — |
-| Europe (N=747) | 53 | 278 / 261 | — / — |
+| Australia (N=64) | 26 | 58 / 50 | — / — |
+| Europe (N=747) | 51 | 272 / 261 | — / — |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 

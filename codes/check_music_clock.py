@@ -5,6 +5,7 @@ import csv
 from pathlib import Path
 import numpy as np
 from scipy.signal import resample_poly
+import bp_params
 from bp_stack import bandpass, stack
 from compare_imaging import write_table
 from cs_figures import source_clock
@@ -35,7 +36,7 @@ def histories(data, delay, amplitude_scale=1.0):
         p["times"][-1],
         0.26,
         1.0,
-        2,
+        bp_params.NROOT,
         p["width"],
         0,
         sampling="nearest",
@@ -168,7 +169,7 @@ def timing_figure(out, suite):
                 *zip(*yy),
                 color=colors[method],
                 lw=1.25,
-                label=("Second-root BP" if method == "BP" else method),
+                label=(f"BP (N={bp_params.NROOT})" if method == "BP" else method),
             )
         ax.axvspan(-10, 0, color=".93")
         ax.set(

@@ -8,13 +8,13 @@
 
 The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Gorkha_band_stations.tsv)
 
-## Second-root BP and MUSIC
+## Third-root BP and MUSIC
 
-At 30 source times accepted by both P methods on both arrays, Alaska (N=36) spans 63 / 122 km and Europe (N=361) spans 201 / 57 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. The full-preset two-method maps use tested slowness corrections for Europe (N=361). [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
+At 27 source times accepted by both methods on both arrays, Alaska (N=36) spans 74 / 123 km and Europe (N=361) spans 55 / 56 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. The full-preset two-method maps use tested slowness corrections for Europe (N=361). [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034)
 
 ![Relative radiation paths for Gorkha](Gorkha_relative_radiation_paths.png)
 
-**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Gorkha_relative_radiation_paths.pdf)
+**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols third-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Gorkha_relative_radiation_paths.pdf)
 
 ![Two station arrays recording Gorkha](Gorkha_station_arrays.png)
 
@@ -22,8 +22,8 @@ At 30 source times accepted by both P methods on both arrays, Alaska (N=36) span
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Alaska (N=36) | 49 | 127 / 148 | — / — |
-| Europe (N=361) | 34 | 198 / 58 | — / — |
+| Alaska (N=36) | 48 | 136 / 149 | — / — |
+| Europe (N=361) | 30 | 56 / 58 | — / — |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 

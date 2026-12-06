@@ -2,20 +2,20 @@
 
 European P waves follow east-southeastward rupture. The global displacement supports one dominant centroid southeast of the hypocenter at 25 s. [Four-method figure and movie](../../../../paper/comparisons/Gorkha/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Gorkha/README.md)
 
-Alaska (N=36, 0.3–1 Hz) has 17 common source times. Europe (N=362, 0.3–1 Hz) has 29 common source times and speeds of — / 2.06 / 2.44 km/s (BP / MUSIC / CS).
+Alaska (N=36, 0.3–1 Hz) has 19 shared source times. Europe (N=362, 0.3–1 Hz) has 28 shared source times. Speeds are — / 2.11 / 2.35 km/s in BP / MUSIC / CS order.
 
 ![Gorkha, accepted stations and aligned P arrivals](Gorkha_station_arrays_and_P.png)
 
-**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Gray shading marks first P. The same traces enter all three images. [Figure PDF](Gorkha_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md)
+**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Shading marks the correlation window. The same traces enter all three images. [Figure PDF](Gorkha_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md)
 
 ## Migration measured on the same source times
 
-Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as second-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
+Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as third-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
 
 | Array and band | N stations | Shared times | Time after origin (s) | Span, BP / MUSIC / CS (km) | Speed, BP / MUSIC / CS (km/s) |
 |---|---:|---:|---:|---|---|
-| Alaska, 0.3–1 Hz | 36 | 17 | 10–34 | 49 / 37 / 42 | — / — / — |
-| Europe, 0.3–1 Hz | 362 | 29 | 20–48 | 52 / 50 / 60 | — / 2.06 / 2.44 |
+| Alaska, 0.3–1 Hz | 36 | 19 | 10–34 | 39 / 32 / 40 | — / — / — |
+| Europe, 0.3–1 Hz | 362 | 28 | 20–47 | 51 / 50 / 58 | — / 2.11 / 2.35 |
 
 ## Alaska (N=36), 0.3–1 Hz
 

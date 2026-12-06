@@ -37,7 +37,7 @@ The published MUSIC implementation gives each station equal weight. EarthScope B
 
 ## BP station weights
 
-**Effect of station weighting by N neighbors on second-root BP.**
+**Effect of station weighting by N neighbors on third-root BP.**
 
 ![Gorkha, Europe, BP station weights](Gorkha_EU_az315_BP_station_weights.png)
 

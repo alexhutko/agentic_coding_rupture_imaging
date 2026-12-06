@@ -24,7 +24,7 @@
 
 ## BP station weights
 
-**Effect of station weighting by N neighbors on second-root BP.**
+**Effect of station weighting by N neighbors on third-root BP.**
 
 ![Tohoku, North America, BP station weights](Tohoku_NA_az040_BP_station_weights.png)
 

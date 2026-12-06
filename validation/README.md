@@ -38,7 +38,7 @@ An event request has 10 s to connect, 20 s without incoming bytes and 40 s total
 
 [Six earthquakes with common station weights and source times](../paper/comparisons/README.md) · [Direct comparison with the authors’ MUSICBP solver](music-solver/README.md) · [Published example data](music-reference/README.md) · [Array aperture and migration](music-arrays/README.md) · [SEBP aftershock calibration](sebp/README.md)
 
-[Second-root BP, MUSIC and compressive sensing on twelve arrays](compressive-sensing/README.md) · [Authors’ code and matched Tohoku stations](compressive-sensing/author-reference.md) · [Single-frequency pilot](compressive-sensing/pilot.md)
+[Third-root BP, MUSIC and compressive sensing on twelve arrays](compressive-sensing/README.md) · [Authors’ code and matched Tohoku stations](compressive-sensing/author-reference.md) · [Single-frequency pilot](compressive-sensing/pilot.md)
 
 [Recording network citations](network_citations.tsv) · [Print this index](../pdfs/validation/README.pdf)
 

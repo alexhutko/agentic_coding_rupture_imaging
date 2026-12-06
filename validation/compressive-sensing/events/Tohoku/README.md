@@ -1,21 +1,21 @@
 # 2011-03-11 Tohoku, Japan, M9.1
 
-On 148 North American stations at 0.3–1 Hz, MUSIC peaks at 6 s and second-root BP at 91 s. The largest long-period moment centroid is at 60 s. The two late long-period centroids are poorly located. [Four-method figure and movie](../../../../paper/comparisons/Tohoku/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Tohoku/README.md)
+On 148 North American stations at 0.3–1 Hz, MUSIC peaks at 6 s and third-root BP at 91 s. The largest long-period moment centroid is at 60 s. The two late long-period centroids are poorly located. [Four-method figure and movie](../../../../paper/comparisons/Tohoku/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Tohoku/README.md)
 
-Europe (N=616, 0.3–1 Hz) has 53 common source times. North America (N=148, 0.3–1 Hz) has 55 common source times.
+Europe (N=616, 0.3–1 Hz) has 55 shared source times. North America (N=148, 0.3–1 Hz) has 55 shared source times.
 
 ![Tohoku, accepted stations and aligned P arrivals](Tohoku_station_arrays_and_P.png)
 
-**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Gray shading marks first P. The same traces enter all three images. [Figure PDF](Tohoku_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
+**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Shading marks the correlation window. The same traces enter all three images. [Figure PDF](Tohoku_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md)
 
 ## Migration measured on the same source times
 
-Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as second-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
+Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as third-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
 
 | Array and band | N stations | Shared times | Time after origin (s) | Span, BP / MUSIC / CS (km) | Speed, BP / MUSIC / CS (km/s) |
 |---|---:|---:|---:|---|---|
-| Europe, 0.3–1 Hz | 616 | 53 | 13–114 | 95 / 95 / 72 | — / — / — |
-| North America, 0.3–1 Hz | 148 | 55 | 23–144 | 180 / 188 / 203 | — / — / — |
+| Europe, 0.3–1 Hz | 616 | 55 | 13–114 | 97 / 93 / 71 | — / — / — |
+| North America, 0.3–1 Hz | 148 | 55 | 23–144 | 183 / 196 / 203 | — / — / — |
 
 ## Europe (N=616), 0.3–1 Hz
 
@@ -57,6 +57,6 @@ Distances are the 10th to 90th percentiles of positions projected along the indi
 **2011-03-11 Tohoku, North America (N=148).** Published low-frequency band, 0.05–0.2 Hz. [Map and time histories](NA_az040/published-LF/Tohoku_NA_az040_published-LF_rupture.pdf) · [Rupture migration from BP, MUSIC and CS](NA_az040/published-LF/Tohoku_NA_az040_published-LF_rupture.mp4) · [Aligned P seismograms](NA_az040/published-LF/Tohoku_station_arrays_and_P.png) · [Accepted stations, shifts, CCC and SNR](NA_az040/published-LF/stations.tsv) · [Rejected stations](NA_az040/published-LF/rejected_stations.tsv) · [Positions and strength](NA_az040/published-LF/track.tsv) · [Settings](NA_az040/published-LF/settings.tsv)
 
 
-At 0.3–1 Hz (N=148), median station SNR was 10 at the 6 s MUSIC peak and 197 at the 91 s second-root BP peak. The fraction of spectral energy matching a single source was 0.88 and 0.45, respectively. [Timing and spectral measurements](../../../music-timing/README.md)
+The measured signal-to-noise ratios and coherence at each maximum are given separately. [Timing and spectral measurements](../../../music-timing/README.md)
 
 [Six-earthquake comparison](../../README.md) · [Print this page](../../../../pdfs/validation/compressive-sensing/events/Tohoku/README.pdf)

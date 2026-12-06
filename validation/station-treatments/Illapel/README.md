@@ -24,7 +24,7 @@
 
 ## BP station weights
 
-**Effect of station weighting by N neighbors on second-root BP.**
+**Effect of station weighting by N neighbors on third-root BP.**
 
 ![Illapel, North America, BP station weights](Illapel_NA_az345_BP_station_weights.png)
 

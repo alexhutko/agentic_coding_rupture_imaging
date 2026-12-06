@@ -1,6 +1,6 @@
 # Why MUSIC peaks early at Tohoku
 
-At the 2011-03-11 M9.1 Tohoku earthquake, the same North American stations give different times of strongest radiation. At 0.3–1 Hz (N=148), MUSIC peaks at **6 s**, CS at **79 s** and second-root BP at **91 s**. At 0.1–0.2 Hz (N=144) the times are 8, 116 and 113 s, respectively. First-P alignment favors the first coherent arrival. Later radiation can be stronger at each station while sources at different locations overlap. [Tohoku stations and images](../compressive-sensing/events/Tohoku/README.md) · [Meng et al.](https://doi.org/10.1029/2011JB008702)
+At the 2011-03-11 M9.1 Tohoku earthquake, the same North American stations give different times of strongest radiation. At 0.3–1 Hz (N=148), MUSIC peaks at 6 s, CS at 79 s and third-root BP at 91 s. At 0.1–0.2 Hz (N=144), MUSIC peaks at 8 s, CS at 116 s and third-root BP at 113 s. First-P alignment favors the first coherent arrival. Later radiation can be stronger at each station while sources at different locations overlap. [Tohoku stations and images](../compressive-sensing/events/Tohoku/README.md) · [Meng et al.](https://doi.org/10.1029/2011JB008702)
 
 ![Measured Tohoku histories and timing checks](Tohoku_MUSIC_timing.png)
 
@@ -8,14 +8,14 @@ At the 2011-03-11 M9.1 Tohoku earthquake, the same North American stations give 
 
 ## Was the early signal stronger relative to the noise?
 
-At 0.3–1 Hz, median station SNR was **10 at the 6 s MUSIC peak and 197 at the 91 s BP peak**. The fraction of spectral energy fitting the phases of a single source fell from 0.88 to 0.45. The early pulse was more coherent across the array. The prescribed-pulse test found no fixed shift capable of explaining the 85 s separation.
+At 0.3–1 Hz the median station SNR is 10 at the 6 s MUSIC peak and 197 at the 91 s BP peak. The fraction of spectral energy consistent with a single point source falls from 0.88 to 0.46. The early signal is weaker but more coherent across the array.
 
 | Band and station count | Peak of | Time after origin | Median station RMS SNR | Fraction of energy matching a point source |
 |---|---|---:|---:|---:|
-| 0.3–1 Hz (N=148) | Second-root BP | 91 s | 197.1 | 0.45 |
+| 0.3–1 Hz (N=148) | Third-root BP | 91 s | 197.1 | 0.46 |
 | 0.3–1 Hz (N=148) | MUSIC | 6 s | 10.0 | 0.88 |
 | 0.3–1 Hz (N=148) | CS | 79 s | 164.7 | 0.19 |
-| 0.1–0.2 Hz (N=144) | Second-root BP | 113 s | 160.0 | 0.81 |
+| 0.1–0.2 Hz (N=144) | Third-root BP | 113 s | 160.0 | 0.81 |
 | 0.1–0.2 Hz (N=144) | MUSIC | 8 s | 19.5 | 0.88 |
 | 0.1–0.2 Hz (N=144) | CS | 116 s | 163.0 | 0.75 |
 

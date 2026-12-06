@@ -8,15 +8,15 @@
 
 The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Wenchuan_band_stations.tsv)
 
-## Second-root BP and MUSIC
+## Third-root BP and MUSIC
 
-At 56 source times accepted by both P methods on both arrays, Alaska (N=101) spans 165 / 150 km and Europe (N=634) spans 134 / 141 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335)
+At 53 source times accepted by both methods on both arrays, Alaska (N=101) spans 152 / 148 km and Europe (N=634) spans 133 / 137 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Xu et al. (2009)](https://doi.org/10.1029/2008GC002335)
 
-This test uses 0.25–1 Hz on both arrays. In the four-method figure above, Alaska uses 0.2–0.6 Hz and Europe uses 0.3–1 Hz. Changing the passband changes the accepted stations. The two-method paths below are measured from the same early pulse at 21 s in Alaska. [Effect of changing the distance origin](../README.md#distance-from-a-shared-early-pulse)
+This test uses 0.25–1 Hz on both arrays. In the four-method figure above, Alaska uses 0.2–0.6 Hz and Europe uses 0.3–1 Hz. Changing the passband changes the accepted stations. The two-method paths below are measured from the same early pulse at 4 s in Alaska. [Effect of changing the distance origin](../README.md#distance-from-a-shared-early-pulse)
 
 ![Relative radiation paths for Wenchuan](Wenchuan_relative_radiation_paths.png)
 
-**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Wenchuan_relative_radiation_paths.pdf)
+**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols third-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Wenchuan_relative_radiation_paths.pdf)
 
 ![Two station arrays recording Wenchuan](Wenchuan_station_arrays.png)
 
@@ -24,8 +24,8 @@ This test uses 0.25–1 Hz on both arrays. In the four-method figure above, Alas
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Alaska (N=101) | 90 | 285 / 271 | 2.84 / 2.81 |
-| Europe (N=634) | 62 | 135 / 147 | 2.72 / 2.82 |
+| Alaska (N=101) | 82 | 289 / 272 | 2.81 / 2.81 |
+| Europe (N=634) | 62 | 135 / 147 | 2.67 / 2.82 |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 

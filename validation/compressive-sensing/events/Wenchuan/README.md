@@ -2,20 +2,20 @@
 
 Both P arrays follow northeastward rupture at about 3 km/s. Moment release also progresses northeastward. The late centroid moves 90 km when the long-period stations change. [Four-method figure and movie](../../../../paper/comparisons/Wenchuan/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Wenchuan/README.md)
 
-Alaska (N=102, 0.2–0.6 Hz) has 51 common source times and speeds of 2.89 / 2.65 / 2.69 km/s (BP / MUSIC / CS). Europe (N=611, 0.3–1 Hz) has 48 common source times and speeds of 2.79 / 2.89 / 3.02 km/s (BP / MUSIC / CS).
+Alaska (N=102, 0.2–0.6 Hz) has 51 shared source times. Speeds are 2.81 / 2.65 / 2.69 km/s in BP / MUSIC / CS order. Europe (N=611, 0.3–1 Hz) has 49 shared source times. Speeds are 2.76 / 2.90 / 3.01 km/s in BP / MUSIC / CS order.
 
 ![Wenchuan, accepted stations and aligned P arrivals](Wenchuan_station_arrays_and_P.png)
 
-**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Gray shading marks first P. The same traces enter all three images. [Figure PDF](Wenchuan_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md)
+**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Shading marks the correlation window. The same traces enter all three images. [Figure PDF](Wenchuan_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md)
 
 ## Migration measured on the same source times
 
-Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as second-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
+Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as third-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
 
 | Array and band | N stations | Shared times | Time after origin (s) | Span, BP / MUSIC / CS (km) | Speed, BP / MUSIC / CS (km/s) |
 |---|---:|---:|---:|---|---|
-| Alaska, 0.2–0.6 Hz | 102 | 51 | 16–100 | 197 / 167 / 165 | 2.89 / 2.65 / 2.69 |
-| Europe, 0.3–1 Hz | 611 | 48 | 10–63 | 129 / 131 / 142 | 2.79 / 2.89 / 3.02 |
+| Alaska, 0.2–0.6 Hz | 102 | 51 | 16–100 | 191 / 167 / 165 | 2.81 / 2.65 / 2.69 |
+| Europe, 0.3–1 Hz | 611 | 49 | 10–63 | 125 / 131 / 141 | 2.76 / 2.90 / 3.01 |
 
 ## Alaska (N=102), 0.2–0.6 Hz
 

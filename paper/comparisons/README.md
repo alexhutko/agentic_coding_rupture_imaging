@@ -1,10 +1,8 @@
 # Rupture migration and moment release
 
-The summary below reports the N=2 reference measurements. The N=3 calculations are being published by array. [Current progress](../../STATUS.md).
-
 ## Four methods on six earthquakes
 
-The first three methods are second-root BP, MUSIC and compressive sensing. The main figures use a published band where it suits the array. An adjacent common-band version holds the MCCC-shifted station set fixed at Tohoku, Illapel and Wharton. At the other three events the choices coincide. Multi-CMT uses separate long-period three-component stations and estimates moment in N m. Each earthquake page has maps on the same distance scale, a movie sampled every second, and the observations behind both estimates.
+The first three methods are third-root BP, MUSIC and compressive sensing. The main figures use a published band where it suits the array. An adjacent common-band version holds the MCCC-shifted station set fixed at Tohoku, Illapel and Wharton. At the other three events the choices coincide. Multi-CMT uses separate long-period three-component stations and estimates moment in N m. Each earthquake page has maps on the same distance scale, a movie sampled every second, and the observations behind both estimates.
 
 ![Four methods at Wenchuan](Wenchuan/Wenchuan_four_methods.png)
 
@@ -22,11 +20,11 @@ The first three methods are second-root BP, MUSIC and compressive sensing. The m
 
 **Only the distance origin changes between these two figures.** Each method uses its position at the labeled pulse as zero. A panel without a shared, isolated pulse is left blank. Dates, station counts, passbands, detections and source times follow the preceding figure. [Vector figure](Six_earthquakes_migration_relative_to_first_pulse.pdf)
 
-**2008-05-12 Wenchuan, Alaska.** The earlier three-method figure used 0.2–0.6 Hz, 102 stations, a 4 km grid and distance from the hypocenter. The separate BP/MUSIC study used 0.25–1 Hz, 101 stations and a 2 km grid. It set each track to zero at 21 s and displayed only times accepted by both methods. For BP, subtracting the 21 s position alone moves the distance origin about 37 km northeast. Both comparisons found northeastward migration. In the current 2 km, 0.2–0.6 Hz run the same 51 accepted times give BP 2.89, MUSIC 2.65 and CS 2.69 km/s. [Wenchuan, Alaska (N=102), measured tracks](../../validation/compressive-sensing/events/Wenchuan/AK_az020/HF/track.tsv) · [Independent full-station BP/MUSIC study](Six_earthquakes_rupture_migration.pdf)
+**2008-05-12 Wenchuan, Alaska.** On the 2 km grid, the 0.2–0.6 Hz calculation with 102 stations gives speeds of 2.81 / 2.65 / 2.69 km/s for BP, MUSIC and CS on 51 shared source times. The separate 0.25–1 Hz BP/MUSIC comparison uses 101 stations and measures distance from a common early pulse. Both arrays follow northeastward migration. [Wenchuan, Alaska (N=102), measured tracks](../../validation/compressive-sensing/events/Wenchuan/AK_az020/HF/track.tsv) · [Independent full-station BP/MUSIC study](Six_earthquakes_rupture_migration.pdf)
 
 ## Independent BP and MUSIC station-set experiment
 
-Six earthquakes were recorded on two independent arrays each. Within an array, second-root BP and MUSIC share the station list, MCCC shifts, band, weights, P travel times, depth and 2 km grid. Where nearby earthquakes validate a slowness correction, the two methods share it. The quantity compared here is the path of coherent P radiation. Its strength does not give slip or moment.
+Six earthquakes were recorded on two independent arrays each. Within an array, third-root BP and MUSIC share the station list, MCCC shifts, band, weights, P travel times, depth and 2 km grid. Where nearby earthquakes validate a slowness correction, the two methods share it. The quantity compared here is the path of coherent P radiation. Its strength does not give slip or moment.
 
 **Rupture migration.** Each array and method is referred to its position at the same early pulse. Filled symbols give BP, open symbols MUSIC. Gaps separate the times when the dominant patch could be followed. The same distance limits apply to both arrays of each event. [Vector figure](Six_earthquakes_rupture_migration.pdf) · [Relative coordinates](relative_coordinates.tsv)
 
@@ -37,6 +35,6 @@ Six earthquakes were recorded on two independent arrays each. Within an array, s
 | [2010-02-27 M8.8 Maule, Chile](Maule/README.md) | Antarctica (N=51), North America (N=800) | Both methods find an extended rupture. |
 | [2012-04-11 M8.6 Wharton Basin, Indian Ocean](Wharton/README.md) | Australia (N=64), Europe (N=747) | Europe has a substantially longer track when either array may contribute times independently. |
 | [2008-05-12 M7.9 Wenchuan, China](Wenchuan/README.md) | Alaska (N=101), Europe (N=634) | Both arrays resolve northeastward propagation. |
-| [2015-09-16 M8.3 Illapel, Chile](Illapel/README.md) | Antarctica (N=94), North America (N=707) | North America gives about 1.9 km/s toward the northwest over its resolved regional-band sequence. |
+| [2015-09-16 M8.3 Illapel, Chile](Illapel/README.md) | Antarctica (N=94), North America (N=707) | North America resolves a northwestward branch. The event page gives its speed for each method. |
 
 [Three-method comparison for the same six earthquakes](../../validation/compressive-sensing/README.md) · [Station and travel-time options](../../validation/station-treatments/README.md) · [Both arrays on identical source times](common_array_tracks.tsv) · [Per-array spans and speeds](rupture_tracks.tsv) · [Point-source model check](relative_travel_times.tsv) · [Threshold sensitivity](dot_counts.tsv) · [Peak diagnostics](Six_earthquakes_peak_diagnostics.pdf) · [Print](../../pdfs/paper/comparisons/README.pdf)

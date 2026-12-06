@@ -2,20 +2,20 @@
 
 Both P arrays resolve along-strike radiation. A second long-period source improves the waveform fit, but moves 80 km when the stations change. [Four-method figure and movie](../../../../paper/comparisons/Maule/README.md#four-methods) · [Long-period moment tensors](../../../multi-cmt/events/Maule/README.md)
 
-Antarctica (N=47, 0.3–1 Hz) has 47 common source times. North America (N=794, 0.3–1 Hz) has 27 common source times.
+Antarctica (N=47, 0.3–1 Hz) has 46 shared source times. North America (N=794, 0.3–1 Hz) has 26 shared source times.
 
 ![Maule, accepted stations and aligned P arrivals](Maule_station_arrays_and_P.png)
 
-**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Gray shading marks first P. The same traces enter all three images. [Figure PDF](Maule_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md)
+**Stations and MCCC-shifted P seismograms.** Each panel samples the accepted station correlations from low to high. The numbers are signed correlations with the stack of the other stations in the band shown. Shading marks the correlation window. The same traces enter all three images. [Figure PDF](Maule_station_arrays_and_P.pdf) · [Recording networks](../../../../catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md)
 
 ## Migration measured on the same source times
 
-Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as second-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
+Distances are the 10th to 90th percentiles of positions projected along the indicated direction. Read the three values as third-root BP / MUSIC / CS. A dash indicates insufficient coverage or an unresolved velocity. Neighboring one-second images share waveform samples.
 
 | Array and band | N stations | Shared times | Time after origin (s) | Span, BP / MUSIC / CS (km) | Speed, BP / MUSIC / CS (km/s) |
 |---|---:|---:|---:|---|---|
-| Antarctica, 0.3–1 Hz | 47 | 47 | 11–108 | 281 / 288 / 272 | — / — / — |
-| North America, 0.3–1 Hz | 794 | 27 | 11–95 | 237 / 224 / 240 | — / — / — |
+| Antarctica, 0.3–1 Hz | 47 | 46 | 11–108 | 280 / 281 / 265 | — / — / — |
+| North America, 0.3–1 Hz | 794 | 26 | 11–95 | 232 / 225 / 238 | — / — / — |
 
 ## Antarctica (N=47), 0.3–1 Hz
 

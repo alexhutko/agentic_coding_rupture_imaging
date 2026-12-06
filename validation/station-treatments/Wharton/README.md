@@ -24,7 +24,7 @@
 
 ## BP station weights
 
-**Effect of station weighting by N neighbors on second-root BP.**
+**Effect of station weighting by N neighbors on third-root BP.**
 
 ![Wharton, Europe, BP station weights](Wharton_EU_az325_BP_station_weights.png)
 

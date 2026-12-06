@@ -1,25 +1,23 @@
 # Rupture extent and migration on common P seismograms
 
-The summary below reports the N=2 reference measurements. The N=3 calculations are being published by array. [Current progress](../../STATUS.md).
-
 The Python solver follows Yao, Gerstoft, Shearer and Mecklenbräuker and the MATLAB implementation released by Jiuxun Yin. The Illapel tests use Yin, Denolle and Yao’s reported passbands and time windows. [CS user guide](../../guides/compressive-sensing.md) · [Yao et al. (2011)](https://doi.org/10.1029/2011GL049223) · [Yin et al. (2018)](https://doi.org/10.1002/2017JB014265) · [Released code and records](https://github.com/yinjiuxun/CSBP/tree/a7cd021c9037928c745497a61fd18e399ff7f37a)
 
-Second-root BP, MUSIC and compressive sensing use the same MCCC-shifted stations, frequency band, source grid and clock within each array. Each event has two arrays. The maps begin 10 s before origin and advance one second per frame. Open an earthquake for the P arrivals, movies, station table and measured rupture path. [Run these comparisons](../../guides/compressive-sensing.md)
+Third-root BP, MUSIC and compressive sensing use the same MCCC-shifted stations, frequency band, source grid and clock within each array. Each event has two arrays. The maps begin 10 s before origin and advance one second per frame. Open an earthquake for the P arrivals, movies, station table and measured rupture path. [Run these comparisons](../../guides/compressive-sensing.md)
 
 The same six earthquakes now include independent long-period moment tensors. The four-method figures have both P arrays on common map limits and the moment-rate history in N m/s. [Four-method figures and movies](../../paper/comparisons/README.md#four-methods-on-six-earthquakes)
 
 | Earthquake | Common observations on the two arrays |
 |---|---|
-| [2011-03-11 Tohoku](events/Tohoku/README.md) | Europe (N=616, 0.3–1 Hz) has 53 common source times. North America (N=148, 0.3–1 Hz) has 55 common source times. |
-| [2015-09-16 Illapel](events/Illapel/README.md) | Antarctica (N=94, 0.3–1 Hz) has 31 common source times and speeds of -0.80 / -0.76 / — km/s (BP / MUSIC / CS). North America (N=707, 0.3–1 Hz) has 47 common source times. |
-| [2015-04-25 Gorkha](events/Gorkha/README.md) | Alaska (N=36, 0.3–1 Hz) has 17 common source times. Europe (N=362, 0.3–1 Hz) has 29 common source times and speeds of — / 2.06 / 2.44 km/s (BP / MUSIC / CS). |
-| [2012-04-11 Wharton](events/Wharton/README.md) | Australia (N=64, 0.2–0.6 Hz) has 27 common source times. Europe (N=744, 0.3–1 Hz) has 27 common source times. |
-| [2008-05-12 Wenchuan](events/Wenchuan/README.md) | Alaska (N=102, 0.2–0.6 Hz) has 51 common source times and speeds of 2.89 / 2.65 / 2.69 km/s (BP / MUSIC / CS). Europe (N=611, 0.3–1 Hz) has 48 common source times and speeds of 2.79 / 2.89 / 3.02 km/s (BP / MUSIC / CS). |
-| [2010-02-27 Maule](events/Maule/README.md) | Antarctica (N=47, 0.3–1 Hz) has 47 common source times. North America (N=794, 0.3–1 Hz) has 27 common source times. |
+| [2011-03-11 Tohoku](events/Tohoku/README.md) | Europe (N=616, 0.3–1 Hz) has 55 shared source times. North America (N=148, 0.3–1 Hz) has 55 shared source times. |
+| [2015-09-16 Illapel](events/Illapel/README.md) | Antarctica (N=94, 0.3–1 Hz) has 32 shared source times. Speeds are -0.87 / -0.63 / — km/s in BP / MUSIC / CS order. North America (N=707, 0.3–1 Hz) has 47 shared source times. |
+| [2015-04-25 Gorkha](events/Gorkha/README.md) | Alaska (N=36, 0.3–1 Hz) has 19 shared source times. Europe (N=362, 0.3–1 Hz) has 28 shared source times. Speeds are — / 2.11 / 2.35 km/s in BP / MUSIC / CS order. |
+| [2012-04-11 Wharton](events/Wharton/README.md) | Australia (N=64, 0.2–0.6 Hz) has 25 shared source times. Europe (N=744, 0.3–1 Hz) has 22 shared source times. |
+| [2008-05-12 Wenchuan](events/Wenchuan/README.md) | Alaska (N=102, 0.2–0.6 Hz) has 51 shared source times. Speeds are 2.81 / 2.65 / 2.69 km/s in BP / MUSIC / CS order. Europe (N=611, 0.3–1 Hz) has 49 shared source times. Speeds are 2.76 / 2.90 / 3.01 km/s in BP / MUSIC / CS order. |
+| [2010-02-27 Maule](events/Maule/README.md) | Antarctica (N=47, 0.3–1 Hz) has 46 shared source times. North America (N=794, 0.3–1 Hz) has 26 shared source times. |
 
 ![Illapel rupture on common North American stations](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.png)
 
-**2015-09-16 M8.3 Illapel, North America (N=690), 0.08–0.5 Hz.** On 53 common times from 13 to 99 s, northwestward speeds are BP 2.22, MUSIC 1.43, CS 1.02 km/s. Contours enclose 20%, 50% and 80% of each method’s maximum integrated radiation. [Illapel rupture imaged by BP, MUSIC and CS](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
+**2015-09-16 M8.3 Illapel, North America (N=690), 0.08–0.5 Hz.** At 53 shared times from 13 to 99 s, the northwestward speeds are 2.09 / 1.43 / 1.02 km/s in BP / MUSIC / CS order. Contours enclose 20%, 50% and 80% of each method’s maximum integrated radiation. [Illapel rupture imaged by BP, MUSIC and CS](events/Illapel/NA_az345/LF/Illapel_NA_az345_LF_rupture.mp4) · [Yin, Denolle and Yao (2018)](https://doi.org/10.1002/2017JB014265)
 
 ## Reading the tracks
 

@@ -8,13 +8,13 @@
 
 The waveform comparisons support the same regional band for all three P methods on these arrays. Each panel gives the accepted station count. [Station overlap and passbands](Maule_band_stations.tsv)
 
-## Second-root BP and MUSIC
+## Third-root BP and MUSIC
 
-At 55 source times accepted by both P methods on both arrays, Antarctica (N=51) spans 343 / 346 km and North America (N=800) spans 277 / 279 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
+At 46 source times accepted by both methods on both arrays, Antarctica (N=51) spans 344 / 303 km and North America (N=800) spans 301 / 279 km. Spans are the 5th–95th percentiles along strike in BP / MUSIC order. Both arrays use ordinary iasp91 P times. [Koper et al. (2012)](https://doi.org/10.1029/2011JB008576)
 
 ![Relative radiation paths for Maule](Maule_relative_radiation_paths.png)
 
-**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols second-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Maule_relative_radiation_paths.pdf)
+**Rupture path.** Each method is referred to its centroid at the same early pulse. Open symbols show MUSIC, filled symbols third-root BP. Lines join consecutive one-second observations. Outline width is one measure of the array’s ability to separate neighboring sources. [Vector figure](Maule_relative_radiation_paths.pdf)
 
 ![Two station arrays recording Maule](Maule_station_arrays.png)
 
@@ -22,8 +22,8 @@ At 55 source times accepted by both P methods on both arrays, Antarctica (N=51) 
 
 | Array | Common times within array | Span, BP / MUSIC (km) | Speed, BP / MUSIC (km/s) |
 |---|---:|---|---|
-| Antarctica (N=51) | 75 | 381 / 331 | — / — |
-| North America (N=800) | 75 | 274 / 278 | — / — |
+| Antarctica (N=51) | 68 | 358 / 309 | — / — |
+| North America (N=800) | 71 | 281 / 279 | — / — |
 
 The span is the 5th to 95th percentile of projected positions at times with one resolved interior patch in both methods. A dash marks a velocity the common observations cannot constrain.
 
