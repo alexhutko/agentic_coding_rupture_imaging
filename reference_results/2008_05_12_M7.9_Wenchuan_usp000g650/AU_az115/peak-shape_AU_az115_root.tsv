@@ -33,75 +33,75 @@ time_s	n_half_power_lobes	main_lobe_cells	fraction_inside_array_response	assessm
 1	0	0	nan	below threshold
 2	0	0	nan	below threshold
 3	0	0	nan	below threshold
-4	1	212	1.0000	isolated
-5	1	221	1.0000	isolated
-6	1	216	1.0000	isolated
-7	1	226	1.0000	isolated
-8	1	219	1.0000	isolated
-9	1	220	1.0000	isolated
-10	1	224	1.0000	isolated
-11	1	230	1.0000	isolated
-12	1	240	1.0000	isolated
-13	1	250	1.0000	isolated
-14	1	261	1.0000	isolated
-15	1	279	1.0000	isolated
-16	1	302	1.0000	isolated
-17	5	679	0.5037	half-power contour reaches boundary
-18	4	384	0.9167	half-power contour reaches boundary
-19	1	371	0.9488	isolated
-20	1	367	0.9918	isolated
-21	1	362	0.9807	isolated
-22	1	360	0.9361	isolated
-23	1	358	0.9609	isolated
-24	1	357	0.9832	isolated
-25	1	356	0.9972	isolated
-26	1	358	0.9860	isolated
-27	1	395	0.9494	isolated
-28	3	1124	0.3621	separate half-power lobes
-29	1	558	0.7419	broader than array response
-30	1	504	0.8115	isolated
-31	1	494	0.8259	isolated
-32	1	496	0.8448	isolated
-33	1	490	0.8510	isolated
-34	1	483	0.8654	isolated
-35	1	476	0.8529	isolated
-36	2	457	0.9147	separate half-power lobes
-37	2	443	0.8555	separate half-power lobes
-38	2	459	0.8148	separate half-power lobes
-39	3	470	0.7383	separate half-power lobes
-40	6	371	0.9542	half-power contour reaches boundary
-41	7	382	0.8822	half-power contour reaches boundary
-42	5	409	0.9071	separate half-power lobes
-43	5	384	0.9323	separate half-power lobes
-44	5	370	0.9432	separate half-power lobes
-45	6	356	0.9775	separate half-power lobes
-46	6	654	0.6254	separate half-power lobes
-47	6	453	0.8962	separate half-power lobes
-48	1	433	0.9607	isolated
-49	1	428	0.9579	isolated
-50	1	430	0.9023	isolated
-51	1	430	0.9093	isolated
-52	1	424	0.9552	isolated
-53	1	443	0.9165	isolated
-54	1	445	0.9416	isolated
-55	1	472	0.8750	isolated
-56	1	472	0.9025	isolated
-57	1	486	0.8663	isolated
-58	1	491	0.8737	isolated
-59	1	497	0.8652	isolated
-60	1	498	0.8614	isolated
-61	1	491	0.8615	isolated
-62	1	481	0.8607	isolated
-63	1	474	0.8608	isolated
-64	1	451	0.8825	isolated
-65	1	427	0.9040	isolated
-66	1	403	0.9355	isolated
-67	1	386	0.9715	isolated
-68	1	365	0.9863	isolated
-69	1	340	1.0000	isolated
-70	3	350	0.9971	separate half-power lobes
-71	7	557	0.7325	separate half-power lobes
-72	3	543	0.7238	separate half-power lobes
+4	1	172	1.0000	isolated
+5	1	176	1.0000	isolated
+6	1	187	1.0000	isolated
+7	1	181	1.0000	isolated
+8	1	177	1.0000	isolated
+9	1	171	1.0000	isolated
+10	1	172	1.0000	isolated
+11	1	180	1.0000	isolated
+12	1	185	1.0000	isolated
+13	1	191	1.0000	isolated
+14	1	195	1.0000	isolated
+15	1	206	1.0000	isolated
+16	1	214	1.0000	isolated
+17	3	413	0.6029	separate half-power lobes
+18	1	282	0.9504	isolated
+19	1	289	0.9446	isolated
+20	1	285	1.0000	isolated
+21	1	281	0.9893	isolated
+22	1	283	1.0000	isolated
+23	1	281	0.9822	isolated
+24	1	277	1.0000	isolated
+25	1	268	1.0000	isolated
+26	1	265	1.0000	isolated
+27	1	259	1.0000	isolated
+28	5	514	0.5584	separate half-power lobes
+29	2	389	0.7532	separate half-power lobes
+30	1	334	0.9162	isolated
+31	1	334	0.9371	isolated
+32	1	338	0.8787	isolated
+33	1	344	0.9157	isolated
+34	1	344	0.9331	isolated
+35	1	334	0.9910	isolated
+36	1	316	0.9968	isolated
+37	3	286	0.9965	separate half-power lobes
+38	2	245	1.0000	separate half-power lobes
+39	5	221	0.9819	separate half-power lobes
+40	8	211	1.0000	separate half-power lobes
+41	0	0	nan	below threshold
+42	0	0	nan	below threshold
+43	0	0	nan	below threshold
+44	0	0	nan	below threshold
+45	0	0	nan	below threshold
+46	0	0	nan	below threshold
+47	1	312	0.9904	isolated
+48	1	313	0.9649	isolated
+49	1	314	0.9713	isolated
+50	1	310	0.9677	isolated
+51	1	312	0.9968	isolated
+52	1	316	0.9905	isolated
+53	1	328	0.9695	isolated
+54	1	336	0.9851	isolated
+55	1	346	0.9335	isolated
+56	1	363	0.9118	isolated
+57	1	360	0.9639	isolated
+58	1	353	0.9575	isolated
+59	1	349	0.9713	isolated
+60	1	340	0.9618	isolated
+61	1	341	0.9560	isolated
+62	1	319	0.9279	isolated
+63	1	309	0.9806	isolated
+64	1	305	0.9869	isolated
+65	1	286	0.9685	isolated
+66	1	276	1.0000	isolated
+67	1	273	0.9963	isolated
+68	1	262	0.9962	isolated
+69	1	245	0.9796	isolated
+70	0	0	nan	below threshold
+71	0	0	nan	below threshold
+72	0	0	nan	below threshold
 73	0	0	nan	below threshold
 74	0	0	nan	below threshold
 75	0	0	nan	below threshold
@@ -131,12 +131,12 @@ time_s	n_half_power_lobes	main_lobe_cells	fraction_inside_array_response	assessm
 99	0	0	nan	below threshold
 100	0	0	nan	below threshold
 101	0	0	nan	below threshold
-102	1	340	0.9912	isolated
-103	1	325	0.9846	isolated
-104	1	318	0.9686	isolated
-105	1	317	1.0000	isolated
-106	1	312	0.9840	isolated
-107	1	320	0.9844	isolated
+102	0	0	nan	below threshold
+103	1	217	1.0000	isolated
+104	1	219	0.9954	isolated
+105	1	206	1.0000	isolated
+106	1	195	1.0000	isolated
+107	2	187	1.0000	separate half-power lobes
 108	0	0	nan	below threshold
 109	0	0	nan	below threshold
 110	0	0	nan	below threshold

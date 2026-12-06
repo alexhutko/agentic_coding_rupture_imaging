@@ -6,4 +6,4 @@ including each series’ 100% maximum. Up to six pulses separated by at least 5 
 Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to
 the maximum over all times in that column. The final snapshot in each series carries a distance
 scale. Southeast Asia (azimuth 184°). N stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N
-= 2.
+= 3.

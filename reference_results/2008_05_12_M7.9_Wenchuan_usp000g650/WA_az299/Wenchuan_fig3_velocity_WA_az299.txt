@@ -10,4 +10,4 @@ motion away from the epicenter. Dash-dotted lines: the two ends used for the rup
 which 90% of the summed power of the points lies. None of these is drawn if the source is not
 resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a
 stationary point source would show. The slope measures apparent migration along this axis. West Asia
-(azimuth 299°). N stations = 59. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+(azimuth 299°). N stations = 59. Passband 0.25–1 Hz. Signed Nth-root stack, N = 3.

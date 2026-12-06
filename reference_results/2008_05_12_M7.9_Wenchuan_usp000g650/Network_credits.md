@@ -1,6 +1,6 @@
 # Recording networks for Wenchuan, China
 
-On 2008-05-12, 904 distinct network–station pairs contributed P records to the published backprojections. A station used in two arrays counts once. Each array page gives the exact channels and station decisions. [Array results](README.md)
+On 2008-05-12, 895 distinct network–station pairs contributed P records to the published backprojections. A station used in two arrays counts once. Each array page gives the exact channels and station decisions. [Array results](README.md)
 
 Dataset identifiers belong to the recording networks. The linked FDSN records provide the operators and their preferred citations. Temporary deployments were matched by network code and date. [FDSN registry](https://www.fdsn.org/ws/networks/) · [Registry extract used here](../../catalog/network_citations.tsv)
 
@@ -17,14 +17,14 @@ Dataset identifiers belong to the recording networks. The linked FDSN records pr
 | AF | 3 | [AfricaArray](https://www.fdsn.org/networks/detail/AF/) | [10.7914/SN/AF](https://doi.org/10.7914/SN/AF) |
 | AK | 21 | [Alaska Geophysical Network](https://www.fdsn.org/networks/detail/AK/) | [10.7914/SN/AK](https://doi.org/10.7914/SN/AK) |
 | AT | 7 | [National Tsunami Warning Center Alaska Seismic Network](https://www.fdsn.org/networks/detail/AT/) | [10.7914/SN/AT](https://doi.org/10.7914/SN/AT) |
-| AU | 14 | [Australian National Seismograph Network](https://www.fdsn.org/networks/detail/AU/) | [10.26186/144675](https://doi.org/10.26186/144675) |
+| AU | 19 | [Australian National Seismograph Network](https://www.fdsn.org/networks/detail/AU/) | [10.26186/144675](https://doi.org/10.26186/144675) |
 | AV | 4 | [Alaska Volcano Observatory](https://www.fdsn.org/networks/detail/AV/) | [10.7914/SN/AV](https://doi.org/10.7914/SN/AV) |
 | BE | 2 | [Belgian Seismic Network](https://www.fdsn.org/networks/detail/BE/) | [10.7914/SN/BE](https://doi.org/10.7914/SN/BE) |
 | CA | 15 | [Catalan Seismic Network](https://www.fdsn.org/networks/detail/CA/) | [10.7914/SN/CA](https://doi.org/10.7914/SN/CA) |
 | CH | 28 | [Switzerland Seismological Network](https://www.fdsn.org/networks/detail/CH/) | [10.12686/sed/networks/ch](https://doi.org/10.12686/sed/networks/ch) |
 | CN | 9 | [Canadian National Seismograph Network](https://www.fdsn.org/networks/detail/CN/) | [10.7914/SN/CN](https://doi.org/10.7914/SN/CN) |
 | CZ | 6 | [Czech Regional Seismic Network](https://www.fdsn.org/networks/detail/CZ/) | [10.7914/SN/CZ](https://doi.org/10.7914/SN/CZ) |
-| DK | 6 | [Danish Seismological Network](https://www.fdsn.org/networks/detail/DK/) | [10.7914/nw3x-df02](https://doi.org/10.7914/nw3x-df02) |
+| DK | 3 | [Danish Seismological Network](https://www.fdsn.org/networks/detail/DK/) | [10.7914/nw3x-df02](https://doi.org/10.7914/nw3x-df02) |
 | EE | 2 | [Estonian National Seismic Network (EESN)](https://www.fdsn.org/networks/detail/EE/) | [10.14470/RR425351](https://doi.org/10.14470/RR425351) |
 | EI | 2 | [Irish National Seismic Network](https://www.fdsn.org/networks/detail/EI/) | [10.7914/SN/EI](https://doi.org/10.7914/SN/EI) |
 | ES | 28 | [Spanish Digital Seismic Network](https://www.fdsn.org/networks/detail/ES/) | [10.7914/SN/ES](https://doi.org/10.7914/SN/ES) |
@@ -32,7 +32,7 @@ Dataset identifiers belong to the recording networks. The linked FDSN records pr
 | FR | 9 | [RESIF and other broad-band and accelerometric permanent networks in metropolitan France](https://www.fdsn.org/networks/detail/FR/) | [10.15778/RESIF.FR](https://doi.org/10.15778/RESIF.FR) |
 | G | 5 | [GEOSCOPE - French Global Network of Seismological Broadband Stations](https://www.fdsn.org/networks/detail/G/) | [10.18715/GEOSCOPE.G](https://doi.org/10.18715/GEOSCOPE.G) |
 | GB | 8 | [Great Britain Seismograph Network](https://www.fdsn.org/networks/detail/GB/) | [10.7914/av8j-nc83](https://doi.org/10.7914/av8j-nc83) |
-| GE | 37 | [GEOFON](https://www.fdsn.org/networks/detail/GE/) | [10.14470/TR560404](https://doi.org/10.14470/TR560404) |
+| GE | 34 | [GEOFON](https://www.fdsn.org/networks/detail/GE/) | [10.14470/TR560404](https://doi.org/10.14470/TR560404) |
 | GR | 26 | [German Regional Seismic Network](https://www.fdsn.org/networks/detail/GR/) | [10.25928/mbx6-hr74](https://doi.org/10.25928/mbx6-hr74) |
 | GU | 1 | [Regional Seismic Network of North Western Italy](https://www.fdsn.org/networks/detail/GU/) | [10.7914/SN/GU](https://doi.org/10.7914/SN/GU) |
 | HA | 2 | [Hellenic Unified Seismological Network](https://www.fdsn.org/networks/detail/HA/) | [10.7914/SN/HA](https://doi.org/10.7914/SN/HA) |
@@ -51,7 +51,7 @@ Dataset identifiers belong to the recording networks. The linked FDSN records pr
 | MN | 13 | [Mediterranean Very Broadband Seismographic Network](https://www.fdsn.org/networks/detail/MN/) | [10.13127/sd/fbbbtdtd6q](https://doi.org/10.13127/sd/fbbbtdtd6q) |
 | MT | 1 | [French Landslide Observatory / OMIV: Permanent seismological records on unstable slopes](https://www.fdsn.org/networks/detail/MT/) | [10.15778/RESIF.MT](https://doi.org/10.15778/RESIF.MT) |
 | NL | 7 | [Netherlands Seismic and Acoustic Network](https://www.fdsn.org/networks/detail/NL/) | [10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5](https://doi.org/10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5) |
-| NO | 16 | [NORSAR Station Network](https://www.fdsn.org/networks/detail/NO/) | [10.21348/d.no.0001](https://doi.org/10.21348/d.no.0001) |
+| NO | 8 | [NORSAR Station Network](https://www.fdsn.org/networks/detail/NO/) | [10.21348/d.no.0001](https://doi.org/10.21348/d.no.0001) |
 | NS | 5 | [University of Bergen Seismic Network](https://www.fdsn.org/networks/detail/NS/) | [10.7914/SN/NS](https://doi.org/10.7914/SN/NS) |
 | OE | 12 | [Austrian Seismic Network](https://www.fdsn.org/networks/detail/OE/) | [10.7914/SN/OE](https://doi.org/10.7914/SN/OE) |
 | PM | 3 | [Portuguese National Seismic Network](https://www.fdsn.org/networks/detail/PM/) | [10.7914/SN/PM](https://doi.org/10.7914/SN/PM) |

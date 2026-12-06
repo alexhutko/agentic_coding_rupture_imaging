@@ -1,5 +1,7 @@
 # 2008-05-12 M7.9 Wenchuan, China · Europe (azimuth 0°) (N=16)
 
+**Fixed-input N=2 control.** [Current European N=3 result](../EU_az320/README.md).
+
 N stations = 16 from 18 candidates. Retained stations span 59.3°–80.3°. The source time of the largest signed second-root beam is 31 s after origin. 10 one-second samples passed the peak and half-power footprint tests. The point-source response measures 294 × 109 km. Its peak-power history spans 14 s above 25% of maximum.
 
 [All arrays for this earthquake](../README.md)

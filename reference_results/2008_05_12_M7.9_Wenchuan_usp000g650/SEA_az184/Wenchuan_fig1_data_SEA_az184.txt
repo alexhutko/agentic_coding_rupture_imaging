@@ -1,6 +1,6 @@
 Figure 1. Vertical P seismograms for Wenchuan, China. The map colors accepted stations by 0.02–1 Hz
 first-P correlation with the stack of the other stations. Shading marks the correlation window on
 the aligned traces. Panels b and c show the same 8 stations sampled by distance at the imaging band.
-Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 35 peak-
-normalized traces (black). All four panels span −5 to +30 s. Southeast Asia (azimuth 184°). N
-stations = 35. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Panels d and e show 12 traces sampled across the accepted CCC range and the arithmetic mean of all
+35 peak-normalized traces (black). All four panels span −5 to +30 s. Southeast Asia (azimuth 184°).
+N stations = 35.
