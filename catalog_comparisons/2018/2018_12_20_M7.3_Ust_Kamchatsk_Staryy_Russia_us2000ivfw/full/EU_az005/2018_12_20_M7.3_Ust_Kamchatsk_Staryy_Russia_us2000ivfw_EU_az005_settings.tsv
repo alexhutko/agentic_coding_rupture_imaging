@@ -1,6 +1,7 @@
 quantity	value
 event	2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
@@ -12,12 +13,14 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-2.92 4.88
 travel_time_model	iasp91
 bounds_lon_lat	162.37287996859803 167.02572003140196 53.7688450490152 56.4309549509848
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.818382931264452
 waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	16
 minimum_first_P_CCC	0.55
