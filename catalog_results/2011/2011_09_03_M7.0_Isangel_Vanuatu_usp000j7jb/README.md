@@ -4,7 +4,7 @@ Origin 2011-09-03T22:55:40.920000Z at -20.671°, 169.716°, depth 185.1 km. [USG
 
 ![Stations retained by each array](Isangel_Vanuatu_station_arrays.png)
 
-Station coverage for the M7.0 Isangel Vanuatu earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Isangel_Vanuatu_station_arrays.pdf)
+Station coverage for the M7.0 Isangel Vanuatu earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Isangel_Vanuatu_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md)
 
@@ -20,7 +20,7 @@ Figure 1. Vertical P seismograms for Isangel Vanuatu. The map colors accepted st
 
 **[Beam power and source locations](Isangel_Vanuatu_fig2_summary_AU_az275.pdf)**
 
-Figure 2. Isangel Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 275°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Isangel Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 275°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Isangel_Vanuatu_fig3_velocity_AU_az275.pdf)**
 

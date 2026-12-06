@@ -4,7 +4,7 @@ Origin 2011-03-11T06:15:40.280000Z at 36.281°, 141.111°, depth 42.6 km. [USGS 
 
 ![Stations retained by each array](Arai_Japan_station_arrays.png)
 
-Station coverage for the M7.9 Arai Japan earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Arai_Japan_station_arrays.pdf)
+Station coverage for the M7.9 Arai Japan earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Arai_Japan_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md)
 
@@ -20,7 +20,7 @@ Figure 1. Vertical P seismograms for Arai Japan. The map colors accepted station
 
 **[Beam power and source locations](Arai_Japan_fig2_summary_WA_az313.pdf)**
 
-Figure 2. Arai Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 313°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Arai Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 313°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Arai_Japan_fig3_velocity_WA_az313.pdf)**
 

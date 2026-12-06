@@ -4,7 +4,7 @@ Origin 2011-01-13T16:16:41.540000Z at -20.628°, 168.471°, depth 9.0 km. [USGS 
 
 ![Stations retained by each array](Tadine_New_Caledonia_station_arrays.png)
 
-Station coverage for the M7.0 Tadine New Caledonia earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tadine_New_Caledonia_station_arrays.pdf)
+Station coverage for the M7.0 Tadine New Caledonia earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Tadine_New_Caledonia_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md)
 
@@ -20,7 +20,7 @@ Figure 1. Vertical P seismograms for Tadine New Caledonia. The map colors accept
 
 **[Beam power and source locations](Tadine_New_Caledonia_fig2_summary_AK_az030.pdf)**
 
-Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 30°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Tadine New Caledonia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 30°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Tadine_New_Caledonia_fig3_velocity_AK_az030.pdf)**
 

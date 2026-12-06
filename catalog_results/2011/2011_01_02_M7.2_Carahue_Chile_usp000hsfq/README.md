@@ -4,7 +4,7 @@ Origin 2011-01-02T20:20:17.780000Z at -38.355°, -73.326°, depth 24.0 km. [USGS
 
 ![Stations retained by each array](Carahue_Chile_station_arrays.png)
 
-Station coverage for the M7.2 Carahue Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Carahue_Chile_station_arrays.pdf)
+Station coverage for the M7.2 Carahue Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Carahue_Chile_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Carahue Chile. The map colors accepted stat
 
 **[Beam power and source locations](Carahue_Chile_fig2_summary_NA_az325.pdf)**
 
-Figure 2. Carahue Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 325°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Carahue Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 325°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Carahue_Chile_fig3_velocity_NA_az325.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Carahue Chile. The map colors accepted stat
 
 **[Beam power and source locations](Carahue_Chile_fig2_summary_SA_az035.pdf)**
 
-Figure 2. Carahue Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 35°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Carahue Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 35°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Carahue_Chile_fig3_velocity_SA_az035.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Carahue Chile. The map colors accepted stat
 
 **[Beam power and source locations](Carahue_Chile_fig2_summary_AF_az125.pdf)**
 
-Figure 2. Carahue Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 125°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Carahue Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 125°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Carahue_Chile_fig3_velocity_AF_az125.pdf)**
 

@@ -4,7 +4,7 @@ Origin 2011-09-15T19:31:04.080000Z at -21.611°, -179.528°, depth 644.6 km. [US
 
 ![Stations retained by each array](Fiji_region_station_arrays.png)
 
-Station coverage for the M7.3 Fiji region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Fiji_region_station_arrays.pdf)
+Station coverage for the M7.3 Fiji region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Fiji_region_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_09_15_M7.3_Fiji_region_usp000j83e/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Fiji region. The map colors accepted statio
 
 **[Beam power and source locations](Fiji_region_fig2_summary_AK_az020.pdf)**
 
-Figure 2. Fiji region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 20°). N stations = 48. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Fiji region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 20°). N stations = 48. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Fiji_region_fig3_velocity_AK_az020.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Fiji region. The map colors accepted statio
 
 **[Beam power and source locations](Fiji_region_fig2_summary_AU_az270.pdf)**
 
-Figure 2. Fiji region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 270°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Fiji region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 270°). N stations = 16. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Fiji_region_fig3_velocity_AU_az270.pdf)**
 

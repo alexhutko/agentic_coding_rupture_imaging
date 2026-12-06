@@ -4,7 +4,7 @@ Origin 2011-06-24T03:09:39.470000Z at 52.050°, -171.836°, depth 52.0 km. [USGS
 
 ![Stations retained by each array](Fox_Islands_Aleutian_Islands_Alaska_station_arrays.png)
 
-Station coverage for the M7.3 Fox Islands Aleutian Islands Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Fox_Islands_Aleutian_Islands_Alaska_station_arrays.pdf)
+Station coverage for the M7.3 Fox Islands Aleutian Islands Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Fox_Islands_Aleutian_Islands_Alaska_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Fox Islands Aleutian Islands Alaska. The ma
 
 **[Beam power and source locations](Fox_Islands_Aleutian_Islands_Alaska_fig2_summary_EU_az005.pdf)**
 
-Figure 2. Fox Islands Aleutian Islands Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 5°). N stations = 490. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Fox Islands Aleutian Islands Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 5°). N stations = 490. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Fox_Islands_Aleutian_Islands_Alaska_fig3_velocity_EU_az005.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Fox Islands Aleutian Islands Alaska. The ma
 
 **[Beam power and source locations](Fox_Islands_Aleutian_Islands_Alaska_fig2_summary_NA_az070.pdf)**
 
-Figure 2. Fox Islands Aleutian Islands Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 70°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Fox Islands Aleutian Islands Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 70°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Fox_Islands_Aleutian_Islands_Alaska_fig3_velocity_NA_az070.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Fox Islands Aleutian Islands Alaska. The ma
 
 **[Beam power and source locations](Fox_Islands_Aleutian_Islands_Alaska_fig2_summary_WA_az344.pdf)**
 
-Figure 2. Fox Islands Aleutian Islands Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 344°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Fox Islands Aleutian Islands Alaska. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 344°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Fox_Islands_Aleutian_Islands_Alaska_fig3_velocity_WA_az344.pdf)**
 

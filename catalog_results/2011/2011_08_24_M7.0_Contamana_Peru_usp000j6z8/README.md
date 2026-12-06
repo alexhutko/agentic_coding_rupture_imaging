@@ -4,7 +4,7 @@ Origin 2011-08-24T17:46:11.650000Z at -7.641°, -74.525°, depth 147.0 km. [USGS
 
 ![Stations retained by each array](Contamana_Peru_station_arrays.png)
 
-Station coverage for the M7.0 Contamana Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Contamana_Peru_station_arrays.pdf)
+Station coverage for the M7.0 Contamana Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Contamana_Peru_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_08_24_M7.0_Contamana_Peru_usp000j6z8/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Contamana Peru. The map colors accepted sta
 
 **[Beam power and source locations](Contamana_Peru_fig2_summary_EU_az035.pdf)**
 
-Figure 2. Contamana Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 297. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Contamana Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 297. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Contamana_Peru_fig3_velocity_EU_az035.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Contamana Peru. The map colors accepted sta
 
 **[Beam power and source locations](Contamana_Peru_fig2_summary_AF_az120.pdf)**
 
-Figure 2. Contamana Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 120°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Contamana Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 120°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Contamana_Peru_fig3_velocity_AF_az120.pdf)**
 

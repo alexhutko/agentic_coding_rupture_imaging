@@ -1,6 +1,3 @@
 # M7.1 Port Vila Vanuatu · 2011-08-20
 
 Too few usable stations for an array. No array supplied enough accepted direct P waves for a full-preset image. [Earthquake origin](https://earthquake.usgs.gov/earthquakes/eventpage/usp000j6rj) · [Station selection](../../../guides/station-selection.md) · [Catalog](../../README.md)
-
-
-[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md)

@@ -4,7 +4,7 @@ Origin 2011-01-01T09:56:58.120000Z at -26.803°, -63.136°, depth 576.8 km. [USG
 
 ![Stations retained by each array](El_Hoyo_Argentina_station_arrays.png)
 
-Station coverage for the M7.0 El Hoyo Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](El_Hoyo_Argentina_station_arrays.pdf)
+Station coverage for the M7.0 El Hoyo Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](El_Hoyo_Argentina_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for El Hoyo Argentina. The map colors accepted 
 
 **[Beam power and source locations](El_Hoyo_Argentina_fig2_summary_EU_az025.pdf)**
 
-Figure 2. El Hoyo Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 25°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. El Hoyo Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 25°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](El_Hoyo_Argentina_fig3_velocity_EU_az025.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for El Hoyo Argentina. The map colors accepted 
 
 **[Beam power and source locations](El_Hoyo_Argentina_fig2_summary_AF_az080.pdf)**
 
-Figure 2. El Hoyo Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 80°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. El Hoyo Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 80°). N stations = 22. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](El_Hoyo_Argentina_fig3_velocity_AF_az080.pdf)**
 
