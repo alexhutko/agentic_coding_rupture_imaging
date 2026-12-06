@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 8,315 figures and 1,887 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 8,395 figures and 1,907 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -87,35 +87,35 @@ Select any column heading to sort the table.
 | 2005-03-28 | [Nias–Simeulue, Indonesia](2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) | 8.6 | 18 | 4 |
 | 2005-06-13 | [Iquique Chile](2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/README.md) | 7.8 | 22 | 5 |
 | 2005-06-15 | [Big Lagoon California](2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/README.md) | 7.2 | 30 | 7 |
-| 2005-07-24 | [Nicobar Islands India region](2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/README.md) | 7.2 | 30 | 7 |
+| 2005-07-24 | [Nicobar Islands India region](2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/README.md) | 7.2 | 38 | 9 |
 | 2005-08-16 | [Ishinomaki Japan](2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/README.md) | 7.2 | 34 | 8 |
 | 2005-09-09 | [Kokopo Papua New Guinea](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/README.md) | 7.6 | 30 | 7 |
 | 2005-09-26 | [Yurimaguas Peru](2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) | 7.5 | 22 | 5 |
 | 2005-10-08 | [Muzaffar b d Pakistan](2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 38 | 9 |
 | 2005-11-14 | [Kamaishi Japan](2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) | 7.0 | 34 | 8 |
 | 2006-01-02 | [East of the South Sandwich Islands](2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) | 7.4 | 18 | 4 |
-| 2006-01-02 | [Fiji region](2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/README.md) | 7.2 | 34 | 8 |
+| 2006-01-02 | [Fiji region](2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/README.md) | 7.2 | 46 | 11 |
 | 2006-01-27 | [Ambon Indonesia](2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) | 7.6 | 30 | 7 |
-| 2006-02-22 | [Chipinge Zimbabwe](2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) | 7.0 | 26 | 6 |
+| 2006-02-22 | [Chipinge Zimbabwe](2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) | 7.0 | 30 | 7 |
 | 2006-04-20 | [Tilichiki Russia](2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 38 | 9 |
 | 2006-05-03 | [Tonga](2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 34 | 8 |
 | 2006-05-16 | [Kermadec Islands region](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/README.md) | 7.4 | 34 | 8 |
-| 2006-07-17 | [Singaparna Indonesia](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md) | 7.7 | 26 | 6 |
+| 2006-07-17 | [Singaparna Indonesia](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md) | 7.7 | 30 | 7 |
 | 2006-08-20 | [Scotia Sea](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/README.md) | 7.0 | 14 | 3 |
 | 2006-11-15 | [Kuril Islands](2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 42 | 10 |
-| 2006-12-26 | [Hengchun Taiwan](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) | 7.1 | 30 | 7 |
+| 2006-12-26 | [Hengchun Taiwan](2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) | 7.1 | 34 | 8 |
 | 2007-01-13 | [Kuril Islands](2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.md) | 8.1 | 42 | 10 |
-| 2007-01-21 | [Ternate Indonesia](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) | 7.5 | 22 | 5 |
-| 2007-03-25 | [Isangel Vanuatu](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/README.md) | 7.1 | 10 | 2 |
-| 2007-04-01 | [Solomon Islands](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.md) | 8.1 | 34 | 8 |
-| 2007-08-01 | [Luganville Vanuatu](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/README.md) | 7.2 | 22 | 5 |
-| 2007-08-08 | [Rengasdengklok Indonesia](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) | 7.5 | 30 | 7 |
+| 2007-01-21 | [Ternate Indonesia](2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) | 7.5 | 26 | 6 |
+| 2007-03-25 | [Isangel Vanuatu](2007/2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4/README.md) | 7.1 | 14 | 3 |
+| 2007-04-01 | [Solomon Islands](2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.md) | 8.1 | 38 | 9 |
+| 2007-08-01 | [Luganville Vanuatu](2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/README.md) | 7.2 | 26 | 6 |
+| 2007-08-08 | [Rengasdengklok Indonesia](2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) | 7.5 | 34 | 8 |
 | 2007-08-15 | [Pisco, Peru](2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/README.md) | 8.0 | 18 | 4 |
-| 2007-09-02 | [Lata Solomon Islands](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/README.md) | 7.2 | 26 | 6 |
+| 2007-09-02 | [Lata Solomon Islands](2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/README.md) | 7.2 | 30 | 7 |
 | 2007-09-12 | [Bengkulu](2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md) | 8.4 | 34 | 8 |
-| 2007-09-12 | [Sungai Penuh Indonesia](2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/README.md) | 7.9 | 34 | 8 |
-| 2007-09-13 | [Padang Indonesia](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/README.md) | 7.0 | 34 | 8 |
-| 2007-09-28 | [Volcano Islands Japan region](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) | 7.5 | 22 | 5 |
+| 2007-09-12 | [Sungai Penuh Indonesia](2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/README.md) | 7.9 | 42 | 10 |
+| 2007-09-13 | [Padang Indonesia](2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/README.md) | 7.0 | 42 | 10 |
+| 2007-09-28 | [Volcano Islands Japan region](2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) | 7.5 | 30 | 7 |
 | 2007-09-30 | [Auckland Islands New Zealand region](2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/README.md) | 7.4 | 14 | 3 |
 | 2007-10-31 | [Pagan region Northern Mariana Islands](2007/2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh/README.md) | 7.2 | 22 | 5 |
 | 2007-11-14 | [Tocopilla Chile](2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md) | 7.7 | 22 | 5 |
