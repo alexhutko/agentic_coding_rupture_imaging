@@ -8,15 +8,17 @@ Station coverage for the M7.0 Chipinge Zimbabwe earthquake. Colors identify the 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | — |
-| +30 min | 16 | 78.0° | 7.040 | 30.5% |
-| +45 min | 21 | 40.3° | 7.086 | 54.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | 7 | — |
+| +30 min | 16 | 78.0° | 7.040 | 7 | 30.5% |
+| +45 min | 21 | 40.3° | 7.086 | 7 | 54.3% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000eamh&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/full/README.md)
 

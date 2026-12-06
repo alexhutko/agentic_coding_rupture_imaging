@@ -8,15 +8,17 @@ Station coverage for the M7.6 Ambon Indonesia earthquake. Colors identify the re
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 111.7° | 7.653 | 89.4% |
-| +30 min | 22 | 66.9° | 7.643 | 87.0% |
-| +45 min | 28 | 44.8° | 7.644 | 86.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 111.7° | 7.653 | 7.7 | 89.4% |
+| +30 min | 22 | 66.9° | 7.643 | 7.7 | 87.0% |
+| +45 min | 28 | 44.8° | 7.644 | 7.7 | 86.9% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e8ys&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/full/README.md)
 
