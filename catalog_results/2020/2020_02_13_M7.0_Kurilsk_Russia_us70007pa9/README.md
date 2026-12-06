@@ -4,7 +4,19 @@ Origin 2020-02-13T10:33:44.406000Z at 45.616°, 148.959°, depth 143.0 km. [USGS
 
 ![Stations retained by each array](Kurilsk_Russia_station_arrays.png)
 
-Station coverage for the M7.0 Kurilsk Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kurilsk_Russia_station_arrays.pdf)
+Station coverage for the M7.0 Kurilsk Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kurilsk_Russia_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — |
+| +30 min | 9 | 157.7° | 6.916 | 52.4% |
+| +45 min | 9 | 157.7° | 6.918 | 52.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md)
 
@@ -22,7 +34,7 @@ Figure 1. Vertical P seismograms for Kurilsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Kurilsk_Russia_fig2_summary_EU_az335.pdf)**
 
-Figure 2. Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 457. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 335°). N stations = 457. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kurilsk_Russia_fig3_velocity_EU_az335.pdf)**
 
@@ -46,7 +58,7 @@ Figure 1. Vertical P seismograms for Kurilsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Kurilsk_Russia_fig2_summary_AK_az040.pdf)**
 
-Figure 2. Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 40°). N stations = 137. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 40°). N stations = 137. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kurilsk_Russia_fig3_velocity_AK_az040.pdf)**
 
@@ -70,7 +82,7 @@ Figure 1. Vertical P seismograms for Kurilsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Kurilsk_Russia_fig2_summary_AU_az190.pdf)**
 
-Figure 2. Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 190°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 190°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kurilsk_Russia_fig3_velocity_AU_az190.pdf)**
 
@@ -94,7 +106,7 @@ Figure 1. Vertical P seismograms for Kurilsk Russia. The map colors accepted sta
 
 **[Beam power and source locations](Kurilsk_Russia_fig2_summary_WA_az317.pdf)**
 
-Figure 2. Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 317°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kurilsk Russia. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 317°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kurilsk_Russia_fig3_velocity_WA_az317.pdf)**
 

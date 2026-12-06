@@ -4,7 +4,19 @@ Origin 2020-07-17T02:50:22.178000Z at -7.836°, 147.770°, depth 73.0 km. [USGS 
 
 ![Stations retained by each array](Popondetta_Papua_New_Guinea_station_arrays.png)
 
-Station coverage for the M7.0 Popondetta Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Popondetta_Papua_New_Guinea_station_arrays.pdf)
+Station coverage for the M7.0 Popondetta Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Popondetta_Papua_New_Guinea_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 9 | 168.2° | 6.989 | 36.9% |
+| +30 min | 19 | 58.5° | 7.037 | 39.8% |
+| +45 min | 17 | 79.5° | 7.055 | 52.0% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md)
 
@@ -22,7 +34,7 @@ Figure 1. Vertical P seismograms for Popondetta Papua New Guinea. The map colors
 
 **[Beam power and source locations](Popondetta_Papua_New_Guinea_fig2_summary_AK_az010.pdf)**
 
-Figure 2. Popondetta Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 10°). N stations = 145. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Popondetta Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 10°). N stations = 145. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Popondetta_Papua_New_Guinea_fig3_velocity_AK_az010.pdf)**
 
@@ -46,7 +58,7 @@ Figure 1. Vertical P seismograms for Popondetta Papua New Guinea. The map colors
 
 **[Beam power and source locations](Popondetta_Papua_New_Guinea_fig2_summary_AU_az135.pdf)**
 
-Figure 2. Popondetta Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 135°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Popondetta Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 135°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Popondetta_Papua_New_Guinea_fig3_velocity_AU_az135.pdf)**
 
@@ -70,7 +82,7 @@ Figure 1. Vertical P seismograms for Popondetta Papua New Guinea. The map colors
 
 **[Beam power and source locations](Popondetta_Papua_New_Guinea_fig2_summary_AF_az240.pdf)**
 
-Figure 2. Popondetta Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 240°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Popondetta Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 240°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Popondetta_Papua_New_Guinea_fig3_velocity_AF_az240.pdf)**
 
