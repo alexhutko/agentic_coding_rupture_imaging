@@ -68,7 +68,7 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 
 ![Open broadband stations with returned waveforms on the previous UTC day](figures/available_stations.png)
 
-**Current station availability.** Each triangle returned a vertical broadband waveform during the dated test minute. The display uses 50 km spacing. Earthquake imaging uses 10 km. Crosses mark the North America, Europe, Australia and Alaska centers. [Full map, station list and search details](station-availability.md)
+**Current station availability.** Each triangle returned a vertical broadband waveform during the dated test minute. The display uses 50 km spacing. Earthquake imaging uses 10 km. Matching crosses mark the centers for Alaska, North America, Europe, East Asia, Australia and South America. [Full map, station list and search details](station-availability.md)
 
 ## Choose corrections and weights
 
