@@ -1,9 +1,14 @@
 # Working decisions
 
+## 2026-12-06 23:59 UTC · Correct the Spanish waveform archive address
+
+<!-- Spain broadband route -->
+Four 10× control minutes returned 59 additional stations after correcting the Spanish archive address. The verified list now contains 5,539 stations. The 5,480-station test below used the original list. All 18 searches are being repeated on the wider list. [Four-minute check](validation/download-timeouts/fallback_archive_check.tsv) · [Timeout results](validation/download-timeouts/README.md)
+
 ## 2026-12-06 23:54 UTC · Waveform download limits
 
 <!-- matched-timeouts 2026-11-29 -->
-For the test week ending 2026-11-29, **5,387, 5,391 and 5,391** of 5,480 expected stations returned waveforms at the standard, double and triple limits. The searches had 280, 560 and 840 seconds, respectively. [Six minutes and station counts](validation/download-timeouts/README.md)
+For the test week ending 2026-11-29, **5,387, 5,391 and 5,391** of 5,480 expected stations returned waveforms at the standard, double and triple limits. The searches had 280, 560 and 840 seconds, respectively. Doubling yielded over 1% more stations in 5 of 6 minutes, with gains up to 10.9%. [Counts for this 5,480-station test](validation/download-timeouts/original_5480_test_minutes.tsv)
 
 ## 2026-12-06 23:09 UTC · Tohoku calibration earthquake spacing
 
