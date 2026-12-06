@@ -137,6 +137,8 @@ def run(today, work, cache, test_end=None):
             path = compare / f"{day}_{m // 60:02d}00UTC_{factor}x"
             calls = read_table(path / "download_requests.tsv")
             attempts = sum(q["service"] == "waveform" for q in calls)
+            batches = read_table(path / "requests.tsv")
+            budget_stopped = sum("budget" in q["outcome"].lower() for q in batches)
             summary.append(
                 (
                     time,
@@ -145,6 +147,7 @@ def run(today, work, cache, test_end=None):
                     len(roster),
                     len(hits),
                     attempts,
+                    budget_stopped,
                     sum(q["status"] == "429" for q in calls),
                 )
             )
@@ -157,6 +160,7 @@ def run(today, work, cache, test_end=None):
             "stations_requested",
             "stations_returned",
             "waveform_requests_started",
+            "batches_stopped_by_search_budget",
             "HTTP_429",
         ),
         summary,
@@ -185,6 +189,24 @@ def report(today, controls, work, test_times):
             if any(r[k] == "1" for k in cols)
         }
     base = len(found[1])
+    attempts = read_table(work / "test_minutes.tsv")
+    started = [
+        sum(
+            int(q["waveform_requests_started"])
+            for q in attempts
+            if int(q["timeout_multiplier"]) == factor
+        )
+        for factor in (1, 2, 3)
+    ]
+
+    stopped = [
+        sum(
+            int(q.get("batches_stopped_by_search_budget", 0)) > 0
+            for q in attempts
+            if int(q["timeout_multiplier"]) == factor
+        )
+        for factor in (1, 2, 3)
+    ]
 
     def change(f):
         diff = len(found[f]) - base
@@ -219,9 +241,9 @@ def report(today, controls, work, test_times):
         + ", ".join(f"{day} {m // 60:02d}:{m % 60:02d}" for day, m in controls)
         + ".",
         "",
-        f"We then requested the same {n:,} stations at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.",
+        f"All three settings started with the same list of {n:,} stations. We asked for waveforms at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.",
         "",
-        "A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. The table measures the number of stations the complete search delivered under each setting.",
+        f"The six searches started {started[0]:,} waveform requests at standard timeouts, {started[1]:,} at double and {started[2]:,} at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. The 280 s budget stopped batches in {stopped[0]}, {stopped[1]} and {stopped[2]} of the six searches, respectively.",
         "",
         "[Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)",
         "",

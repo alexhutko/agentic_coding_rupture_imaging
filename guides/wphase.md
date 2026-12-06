@@ -18,6 +18,8 @@ Choose **20, 30 or 45 minutes after origin**. The earlier solution uses closer s
 
 The accuracy percentages use only qualifying fits with a USGS moment magnitude. The USGS W-phase solution may use some of the same seismograms.
 
+Event pages also give the catalog W-phase magnitude (Mww) beside each calculation. ComCat identifies the contributing agency. [Published W-phase magnitudes and sources](wphase/usgs_wphase.tsv)
+
 ![W-phase magnitude residuals by earthquake and elapsed time](wphase/W_phase_elapsed_time_residuals.png)
 
 Use the 45-minute qualifying fit for the calculated Mw in comparison movie titles. The USGS catalog magnitude remains in the earthquake heading. The file below gives every event, station count, azimuthal gap, distance range, centroid delay, variance reduction and magnitude type.

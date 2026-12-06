@@ -19,14 +19,14 @@ def update():
     root = STATE / "timeout-control"
     root.mkdir(exist_ok=True)
     work = root / today.isoformat()
-    if (work / "published").exists():
+    if (work / "published").exists() or (work / "download-failed").exists():
         return
     with (root / "daily.lock").open("a") as lock:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             return
-        if (work / "published").exists():
+        if (work / "published").exists() or (work / "download-failed").exists():
             return
         week = today - timedelta(days=7 + (today.weekday() + 1) % 7)
         weekly = root / ("published-week-" + str(week))
@@ -42,7 +42,7 @@ def update():
         if not weekly.exists():
             args += ["--test-end", str(week)]
         py = str(STATE / "science-env/bin/python")
-        subprocess.run(
+        result = subprocess.run(
             [
                 "nice",
                 "-n",
@@ -60,9 +60,17 @@ def update():
                 *args,
             ],
             cwd=REPO,
-            check=True,
+            check=False,
             env=dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1"),
         )
+        if result.returncode:
+            write(
+                work / "download-failed",
+                f"UTC day {today}; waveform check exited {result.returncode}\n",
+            )
+            raise RuntimeError(
+                f"Waveform survey stopped on {today}. See the download receipts."
+            )
         roster = (work / "expected_stations.tsv").read_bytes()
         write(target / "daily_expected_stations.tsv", roster, 0o644)
         write(

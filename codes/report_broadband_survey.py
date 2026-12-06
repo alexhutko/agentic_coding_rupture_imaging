@@ -1,6 +1,5 @@
 """Map observed broadband stations and compare randomized timeout assignments."""
 
-from collections import Counter
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -21,8 +20,6 @@ def report(work, out):
         )
     sites = {}
     unique = {k: set() for k in (1, 2, 3)}
-    attempts = Counter()
-    hits = Counter()
     offered = set()
     by_minute = []
     dates = set()
@@ -51,11 +48,9 @@ def report(work, out):
         for q in rows:
             key = q["network"], q["station"]
             offered.add(key)
-            attempts[arm] += 1
             if q["confirmed"] != "1":
                 continue
             ok += 1
-            hits[arm] += 1
             unique[arm].add(key)
             es += "earthscope" in q["returned_by"]
             item = (
@@ -240,29 +235,10 @@ def report(work, out):
     baseline = unique[1]
     write_table(
         out / "timeout_yield.tsv",
-        (
-            "timeout_factor",
-            "assigned_station_minutes",
-            "returned_station_minutes",
-            "distinct_stations",
-            "only_at_this_limit_vs_standard",
-            "only_at_standard",
-            "net_difference_pct_of_standard",
-        ),
-        [
-            (
-                i,
-                attempts[i],
-                hits[i],
-                len(unique[i]),
-                len(unique[i] - baseline),
-                len(baseline - unique[i]),
-                round(
-                    100 * (len(unique[i]) - len(baseline)) / max(len(baseline), 1), 2
-                ),
-            )
-            for i in (1, 2, 3)
-        ],
+        ("timeout_multiplier", "stations_returning_waveforms", "change_in_station_count", "percent_change_from_standard"),
+        [(factor, len(unique[factor]), len(unique[factor]) - len(baseline),
+          round(100 * (len(unique[factor]) - len(baseline)) / len(baseline), 2) if baseline else "")
+         for factor in (1, 2, 3)],
     )
     return len(sites)
 

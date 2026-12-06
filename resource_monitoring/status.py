@@ -680,7 +680,8 @@ if __name__ == "__main__":
         refresh()
     if action == "tick" and (STATE / "daily-timeout-control").is_file():
         day = datetime.now(timezone.utc).date().isoformat()
-        if not (STATE / "timeout-control" / day / "published").exists():
+        control = STATE / "timeout-control" / day
+        if not any((control / name).exists() for name in ("published", "download-failed")):
             with (STATE / "timeout-control.log").open("a") as log:
                 subprocess.Popen([sys.executable, str(REPO / "resource_monitoring/update_download_timeouts.py")],
                                  cwd=REPO, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)

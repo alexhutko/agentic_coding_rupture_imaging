@@ -1,4 +1,4 @@
-timeout_factor	assigned_station_minutes	returned_station_minutes	distinct_stations	only_at_this_limit_vs_standard	only_at_standard	net_difference_pct_of_standard
-1	15796	9281	5243	0	0	0.0
-2	15796	9240	5385	170	28	2.71
-3	15796	8224	5055	157	345	-3.59
+timeout_multiplier	stations_returning_waveforms	change_in_station_count	percent_change_from_standard
+1	5243	0	0.0
+2	5385	142	2.71
+3	5055	-188	-3.59

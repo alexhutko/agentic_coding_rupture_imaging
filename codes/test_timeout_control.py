@@ -1,0 +1,43 @@
+"""Check the dates, station denominator and distinct-station counts of the archive test."""
+
+from datetime import date, timedelta
+
+from check_download_timeouts import reference_minutes, report
+from survey_broadband import write_table
+
+
+def test_daily_reference_minutes():
+    today = date(2026, 12, 6)
+    picks = reference_minutes(today)
+    assert picks == reference_minutes(today)
+    assert len(set(picks)) == 4
+    assert sorted((today - day).days for day, minute in picks) == [14, 14, 21, 21]
+    assert all(0 <= minute < 1440 for day, minute in picks)
+
+
+def test_station_returning_twice_counts_once(tmp_path):
+    today = date(2026, 12, 6)
+    trials = [
+        (today - timedelta(days=days), minute)
+        for days in (9, 8, 7)
+        for minute in (0, 720)
+    ]
+    columns = [
+        f"{d}T{m // 60:02d}:00Z_{factor}x" for d, m in trials for factor in (1, 2, 3)
+    ]
+    # A returns at every setting and time. B adds a return only at double.
+    write_table(
+        tmp_path / "station_returns.tsv",
+        ("network", "station", *columns),
+        [("XX", "A", *([1] * 18)), ("XX", "B", *([0, 1, 0] * 6))],
+    )
+    write_table(
+        tmp_path / "test_minutes.tsv",
+        ("timeout_multiplier", "waveform_requests_started"),
+        [(factor, 1) for d, m in trials for factor in (1, 2, 3)],
+    )
+    report(today, reference_minutes(today), tmp_path, trials)
+    text = (tmp_path / "README.md").read_text()
+    assert "increased by 100.00%" in text
+    assert "stayed the same (0.00% change)" in text
+    assert "| Standard | 10 s | 20 s | 40 s | 1 of 2 | 50.0% |" in text
