@@ -1,0 +1,8 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+BK.RAMR.00	35.636	-120.8698	33.79	314.8	7.11	unavailable
+G.PPTF.00	-17.5896	-149.5652	64.97	242.81	4.68	unavailable
+CI.GOR.	33.1537	-117.2292	29.92	313.97	4.17	unavailable
+CI.SLR.	33.8336	-116.7974	30.0	315.5	3.62	unavailable
+DK.NUUG.	71.5384	-53.1996	62.03	13.03	2.81	unavailable
+EI.VAL.	51.9394	-10.2442	73.98	39.59	8.74	unavailable
+WM.AVE.	33.2981	-7.4133	77.91	58.49	2.54	unavailable

@@ -1,0 +1,6 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+CU.BBGH.00	13.1434	-59.5588	49.55	16.29	2.25	unavailable
+IU.KOWA.00	14.4967	-4.014	81.27	65.49	5.31	unavailable
+IU.SNZO.00	-41.3087	174.7043	82.21	224.39	9.06	unavailable
+PM.PMOZ.	32.823	-17.1972	85.08	43.82	2.11	unavailable
+ZD.FS13.	-12.6673	-71.3438	22.45	2.23	2.25	unavailable
