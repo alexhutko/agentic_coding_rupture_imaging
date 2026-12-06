@@ -7,6 +7,7 @@ Mw, Mwc or Mwb has a different meaning even when its numeric value is similar.
 import argparse
 import csv
 from functools import lru_cache
+from importlib.resources import files
 import json
 from pathlib import Path
 from urllib.parse import urlencode
@@ -14,6 +15,8 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT / "guides/wphase/usgs_wphase.tsv"
+if not TABLE.parent.is_dir():
+    TABLE = Path(str(files("rupture_imaging_wphase").joinpath("usgs_wphase.tsv")))
 SERVICE = "https://earthquake.usgs.gov/fdsnws/event/1/query"
 
 
