@@ -68,7 +68,7 @@ Sorted by mag, descending.
 | 2000-11-17 | [Kokopo Papua New Guinea](../2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/README.md) | 7.8 | 18 | 4 |
 | 2000-11-16 | [Kokopo Papua New Guinea](../2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/README.md) | 7.8 | 18 | 4 |
 | 2026-10-09 | [Pitaloza Arriba Panama](../2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) | 7.7 | 18 | 4 |
-| 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | 34 | 8 |
+| 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | 42 | 10 |
 | 2023-05-19 | [Southeast of the Loyalty Islands](../2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) | 7.7 | 30 | 7 |
 | 2021-02-10 | [Southeast of the Loyalty Islands](../2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | 7.7 | 5 | 1 |
 | 2020-01-28 | [Lucea Jamaica](../2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) | 7.7 | 14 | 3 |
