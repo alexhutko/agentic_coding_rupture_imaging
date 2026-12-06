@@ -6,6 +6,18 @@ Origin 2001-10-19T03:28:44.460000Z at -4.102°, 123.907°, depth 33.0 km. [USGS 
 
 Station coverage for the M7.5 Kendari Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kendari_Indonesia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 60.2° | 7.511 | 67.7% |
+| +30 min | 20 | 49.7° | 7.512 | 63.7% |
+| +45 min | 23 | 49.7° | 7.534 | 68.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/full/README.md)
 
 Kendari Indonesia. Figure 5. All arrays for the event of 2001-10-19T03:28:44 (M 7.5). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Kendari_Indonesia_fig5_arrays.pdf)

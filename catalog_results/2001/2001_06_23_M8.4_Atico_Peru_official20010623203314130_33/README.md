@@ -1,10 +1,22 @@
-# 2001-06-23 · M8.4 Arequipa, Peru
+# M8.4 Arequipa, Peru · 2001-06-23
 
 Origin 2001-06-23T20:33:14.130000Z at -16.265°, -73.641°, depth 33.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20010623203314130_33) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/README.pdf)
 
 ![Stations retained by each array](Atico_Peru_station_arrays.png)
 
 Station coverage for the M8.4 Atico Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Atico_Peru_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — |
+| +30 min | 13 | 76.1° | 8.322 | 60.1% |
+| +45 min | 27 | 70.6° | 8.223 | 39.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md)
 

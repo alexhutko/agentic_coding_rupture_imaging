@@ -6,6 +6,18 @@ Origin 2001-08-21T06:52:06.250000Z at -36.813°, -179.575°, depth 33.0 km. [USG
 
 Station coverage for the M7.1 Gisborne New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Gisborne_New_Zealand_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | — |
+| +30 min | 9 | 101.8° | 7.436 | 70.8% |
+| +45 min | 12 | 89.5° | 7.421 | 63.7% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/full/README.md)
 
 Gisborne New Zealand. Figure 5. All arrays for the event of 2001-08-21T06:52:06 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Gisborne_New_Zealand_fig5_arrays.pdf)

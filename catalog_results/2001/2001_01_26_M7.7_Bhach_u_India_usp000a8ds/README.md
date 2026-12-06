@@ -6,6 +6,18 @@ Origin 2001-01-26T03:16:40.500000Z at 23.419°, 70.232°, depth 16.0 km. [USGS e
 
 Station coverage for the M7.7 Bhach u India earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bhach_u_India_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 13 | 181.0° | 7.541 | 74.7% |
+| +30 min | 30 | 57.9° | 7.518 | 72.3% |
+| +45 min | 36 | 39.1° | 7.525 | 73.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/2001_01_26_M7.7_Bhach_u_India_usp000a8ds_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md)
 
 Bhach u India. Figure 5. All arrays for the event of 2001-01-26T03:16:40 (M 7.7). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Bhach_u_India_fig5_arrays.pdf)
