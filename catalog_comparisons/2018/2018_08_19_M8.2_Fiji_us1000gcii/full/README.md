@@ -6,6 +6,8 @@
 
 ![Station arrays for Fiji](2018_08_19_M8.2_Fiji_us1000gcii_station_arrays.png)
 
+![Radial migration for each array and method](2018_08_19_M8.2_Fiji_us1000gcii_rupture_velocity.png)
+
 Rupture migration by array · [BP](2018_08_19_M8.2_Fiji_us1000gcii_BP_fig5_arrays.pdf) · [MUSIC](2018_08_19_M8.2_Fiji_us1000gcii_MUSIC_fig5_arrays.pdf) · [CS](2018_08_19_M8.2_Fiji_us1000gcii_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

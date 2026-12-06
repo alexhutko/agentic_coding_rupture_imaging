@@ -6,6 +6,8 @@
 
 ![Station arrays for Pinotepa de Don Luis Mexico](2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km_station_arrays.png)
 
+![Radial migration for each array and method](2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km_rupture_velocity.png)
+
 Rupture migration by array · [BP](2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km_BP_fig5_arrays.pdf) · [MUSIC](2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km_MUSIC_fig5_arrays.pdf) · [CS](2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
