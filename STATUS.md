@@ -3,21 +3,21 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-06 23:10:00 UTC
-AI dollars, estimated  $890.43 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.44 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              580.1941 core-h | now 2.0 busy | peak 51.9 | cap 50
-CPU allocation         6 reserved (6 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 23:20:00 UTC
+AI dollars, estimated  $891.31 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.46 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              580.5815 core-h | now 1.1 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           386.53 GB | cap 500 GB
-AI estimate through    2026-12-06 23:09:07 UTC | unpriced or missing 0
-Active worker groups   3 | within limits | reasoning floor xhigh; validation and
+Project disk           389.11 GB | cap 500 GB
+AI estimate through    2026-12-06 23:19:13 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Scaling the whole download search to 280, 560 and 840 s and
-    measuring
-                       three corrections on withheld earthquake locations.
+Phase                  Measuring whole-search timeouts and testing closer earthquake
+    spacing
+                       for independently checked location corrections.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -43,15 +43,13 @@ Current constraint     The complete catalog is published. The six-minute timeout
 Questions for operator  No investigator decision is needed for the current tests. |
                        Current_sticking_points.md
 Validating download time limits, earthquake location corrections and figure changes.
-The 10× waveform control returned 5,480 stations. All 17 catalog arrays using calibrated
-    P
-                       times now show the independent earthquake errors alongside the
-                       mainshock image.
-Next milestone         Finish all six waveform minutes at 280, 560 and 840 s, compare
-    the
-                       station counts, and publish them on Working Decisions. Complete
-    the
-                       two-array tests of station-time and map corrections.
+The six two-array calibration tests and the six station-treatment comparisons are
+    published.
+                       The matched download repeat uses 5,480 verified stations.
+Next milestone         Finish the six matched waveform minutes and the larger
+                       nearby-earthquake sample. Working_Decisions.md records the
+    verified
+                       measurements and pending cases.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -62,7 +60,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.44              776.20                 7,317
+max/standard                    26.46              777.08                 7,333
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 ```
