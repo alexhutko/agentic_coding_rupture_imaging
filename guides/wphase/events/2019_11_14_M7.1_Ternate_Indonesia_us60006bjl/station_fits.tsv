@@ -1,0 +1,5 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+G.CAN.00	-35.3187	148.9963	42.39	152.24	17.62	unavailable
+G.PAF.00	-49.351	70.2107	69.98	215.34	2.1	unavailable
+GE.HMDM.	6.7731	73.1822	53.31	277.19	2.28	unavailable
+GE.LHMI.	5.2288	96.9472	29.63	277.69	8.26	unavailable
