@@ -1,37 +1,41 @@
-# Station selection, weights and travel times at Wenchuan
+# 2008-05-12 M7.9 Wenchuan
 
-2008-05-12 M7.9 Wenchuan, China, Europe. Both runs in each panel use the same 634 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Wenchuan_EU_az320_stations.tsv) · [Lobe measurements](Wenchuan_EU_az320_lobes.tsv) · [Settings](Wenchuan_EU_az320_settings.tsv)
+Europe (N=634). Each pair uses the same MCCC-shifted stations, full 2 km grid and one-second output. BP uses N=3. Experimental station correction from 5 nearby first-P images. The catalog uses ordinary times for this array unless the independent earthquake test passes.
 
-## MUSIC trace policy
+## BP trace normalization and weights
 
-![Wenchuan, Europe, MUSIC trace policy](Wenchuan_EU_az320_MUSIC_trace_policy.png)
+![BP trace normalization and weights · 2008-05-12 M7.9 Wenchuan](Wenchuan_EU_az320_BP_trace_policy.png)
 
-**2008-05-12 Wenchuan, Europe, N=634.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weighting. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with BP and MUSIC trace treatments](Wenchuan_EU_az320_MUSIC_trace_policy.mp4) · [Figure PDF](Wenchuan_EU_az320_MUSIC_trace_policy.pdf)
+Peak-P normalization and density weighting are compared with normalization by the standard deviation of the first 30 s and equal weights. [Movie](Wenchuan_EU_az320_BP_trace_policy.mp4) · [Figure](Wenchuan_EU_az320_BP_trace_policy.pdf)
 
-## BP trace policy
+## MUSIC trace normalization and weights
 
-![Wenchuan, Europe, BP trace policy](Wenchuan_EU_az320_BP_trace_policy.png)
+![MUSIC trace normalization and weights · 2008-05-12 M7.9 Wenchuan](Wenchuan_EU_az320_MUSIC_trace_policy.png)
 
-**2008-05-12 Wenchuan, Europe, N=634.** Peak-P normalization and density weighting compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with BP and MUSIC trace treatments](Wenchuan_EU_az320_BP_trace_policy.mp4) · [Figure PDF](Wenchuan_EU_az320_BP_trace_policy.pdf)
-
-## Station weights
-
-**Effect of station weighting by N neighbors on MUSIC.**
-
-![Wenchuan, Europe, Station weights](Wenchuan_EU_az320_MUSIC_station_weights.png)
-
-**2008-05-12 Wenchuan, Europe, N=634.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density weighted. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with equal and density-weighted stations](Wenchuan_EU_az320_MUSIC_station_weights.mp4) · [Figure PDF](Wenchuan_EU_az320_MUSIC_station_weights.pdf)
+The same two trace treatments are applied before MUSIC estimates the cross-spectral signal subspace. [Movie](Wenchuan_EU_az320_MUSIC_trace_policy.mp4) · [Figure](Wenchuan_EU_az320_MUSIC_trace_policy.pdf)
 
 ## BP station weights
 
-**Effect of station weighting by N neighbors on third-root BP.**
+![BP station weights · 2008-05-12 M7.9 Wenchuan](Wenchuan_EU_az320_BP_station_weights.png)
 
-![Wenchuan, Europe, BP station weights](Wenchuan_EU_az320_BP_station_weights.png)
+Peak-P amplitudes are held fixed while station weights change. Density weighting gives each station 1/(1 + N neighbors within 250 km), using inter-station distance alone. [Movie](Wenchuan_EU_az320_BP_station_weights.mp4) · [Figure](Wenchuan_EU_az320_BP_station_weights.pdf)
 
-**2008-05-12 Wenchuan, Europe, N=634.** BP keeps its peak-P normalization while dense station clusters share weight. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with equal and density-weighted stations](Wenchuan_EU_az320_BP_station_weights.mp4) · [Figure PDF](Wenchuan_EU_az320_BP_station_weights.pdf)
+## MUSIC station weights
 
-## Travel-time calibration
+![MUSIC station weights · 2008-05-12 M7.9 Wenchuan](Wenchuan_EU_az320_MUSIC_station_weights.png)
 
-Seven aftershocks and one earlier earthquake returned records at 59–71 of the 72 mainshock stations searched. Only three aftershocks had enough coherent first P arrivals to relocate. Their offsets from the catalog were 3.7–10.0 km. Four locations are needed to test the correction, so this array uses ordinary P times. [Records and locations](../../sebp/README.md#earlier-earthquakes-and-aftershocks)
+First-30-s standard deviations are held fixed while station weights change. Equal weights follow the MUSIC authors. The BP treatment reduces the weight of dense station clusters. [Movie](Wenchuan_EU_az320_MUSIC_station_weights.mp4) · [Figure](Wenchuan_EU_az320_MUSIC_station_weights.pdf)
 
-[All six earthquakes](../README.md) · [Three-method comparison](../../compressive-sensing/events/Wenchuan/README.md) · [Print](../../../pdfs/validation/station-treatments/Wenchuan/README.pdf)
+## BP with ordinary and calibrated P times
+
+![BP with ordinary and calibrated P times · 2008-05-12 M7.9 Wenchuan](Wenchuan_EU_az320_BP_slowness.png)
+
+Station corrections change the P delay used to stack each trace at each source grid point. [Movie](Wenchuan_EU_az320_BP_slowness.mp4) · [Figure](Wenchuan_EU_az320_BP_slowness.pdf)
+
+## MUSIC with ordinary and calibrated P times
+
+![MUSIC with ordinary and calibrated P times · 2008-05-12 M7.9 Wenchuan](Wenchuan_EU_az320_MUSIC_slowness.png)
+
+MUSIC uses the same corrected P delays to predict the phase at each station at each Fourier frequency. The first-P shifts, station list, weights and analysis windows are held fixed. [Movie](Wenchuan_EU_az320_MUSIC_slowness.mp4) · [Figure](Wenchuan_EU_az320_MUSIC_slowness.pdf)
+
+[All six earthquakes](../README.md) · [Station selection and alignment](../../../guides/station-selection.md)
