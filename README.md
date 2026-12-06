@@ -13,20 +13,20 @@ Each event page opens with time-integrated BP, MUSIC and compressive-sensing map
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 16:00:00 UTC
-AI dollars, estimated  $840.00 cumulative | cap $1000
-AI time, estimated     max/standard 25.09 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              561.9549 core-h | now 0.5 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 16:10:00 UTC
+AI dollars, estimated  $841.34 cumulative | cap $1000
+AI time, estimated     max/standard 25.12 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              561.9928 core-h | now 0.1 busy | peak 51.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           375.52 GB | cap 500 GB
-Phase                  Live waveform controls and publication checks.
+Project disk           376.13 GB | cap 500 GB
+Phase                  Checking how many stations return waveforms at each timeout.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 9,562 figures | 2,198 movies | rebuilt
                        edition
-Current constraint     The live archive measurements and figure redraws are in progress.
+Current constraint     The remaining elapsed time is the live archive search.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
