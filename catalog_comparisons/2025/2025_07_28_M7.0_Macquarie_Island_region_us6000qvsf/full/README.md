@@ -6,6 +6,8 @@
 
 ![Station arrays for Macquarie Island region](2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf_station_arrays.png)
 
+![Radial migration for each array and method](2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf_rupture_velocity.png)
+
 Rupture migration by array · [BP](2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf_BP_fig5_arrays.pdf) · [MUSIC](2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf_MUSIC_fig5_arrays.pdf) · [CS](2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

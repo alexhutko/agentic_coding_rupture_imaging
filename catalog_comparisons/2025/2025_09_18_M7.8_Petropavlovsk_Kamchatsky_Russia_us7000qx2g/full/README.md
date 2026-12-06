@@ -6,6 +6,8 @@
 
 ![Station arrays for Petropavlovsk Kamchatsky Russia](2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g_station_arrays.png)
 
+![Radial migration for each array and method](2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g_rupture_velocity.png)
+
 Rupture migration by array · [BP](2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g_BP_fig5_arrays.pdf) · [MUSIC](2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g_MUSIC_fig5_arrays.pdf) · [CS](2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -1,10 +1,12 @@
-# 2025-07-20 · M7.4 Eastern Kamchatka Russia
+# 2025-07-20 · M7.4 Eastern Kamchatka, Russia
 
 2025-07-20. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/README.md)
 
 ![Station arrays for Eastern Kamchatka Russia](2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl_station_arrays.png)
+
+![Radial migration for each array and method](2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl_rupture_velocity.png)
 
 Rupture migration by array · [BP](2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl_BP_fig5_arrays.pdf) · [MUSIC](2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl_MUSIC_fig5_arrays.pdf) · [CS](2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl_CS_fig5_arrays.pdf)
 

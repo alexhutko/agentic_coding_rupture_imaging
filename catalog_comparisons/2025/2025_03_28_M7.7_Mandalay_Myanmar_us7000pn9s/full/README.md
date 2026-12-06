@@ -1,10 +1,12 @@
-# 2025-03-28 · M7.7 Mandalay, Myanmar
+# 2025-03-28 · M7.7 Mandalay, Burma (Myanmar)
 
 2025-03-28. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md)
 
 ![Station arrays for Mandalay, Myanmar](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_station_arrays.png)
+
+![Radial migration for each array and method](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_rupture_velocity.png)
 
 Rupture migration by array · [BP](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_BP_fig5_arrays.pdf) · [MUSIC](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_MUSIC_fig5_arrays.pdf) · [CS](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_CS_fig5_arrays.pdf)
 

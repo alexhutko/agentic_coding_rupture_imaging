@@ -6,6 +6,8 @@
 
 ![Station arrays for Pangai Tonga](2025_03_30_M7.0_Pangai_Tonga_us7000pntq_station_arrays.png)
 
+![Radial migration for each array and method](2025_03_30_M7.0_Pangai_Tonga_us7000pntq_rupture_velocity.png)
+
 Rupture migration by array · [BP](2025_03_30_M7.0_Pangai_Tonga_us7000pntq_BP_fig5_arrays.pdf) · [MUSIC](2025_03_30_M7.0_Pangai_Tonga_us7000pntq_MUSIC_fig5_arrays.pdf) · [CS](2025_03_30_M7.0_Pangai_Tonga_us7000pntq_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

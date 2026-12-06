@@ -1,10 +1,12 @@
-# 2025-12-08 · M7.6 Aomori Prefecture Japan
+# 2025-12-08 · M7.6 Aomori Prefecture, Japan
 
 2025-12-08. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md)
 
 ![Station arrays for Aomori Prefecture Japan](2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_station_arrays.png)
+
+![Radial migration for each array and method](2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_rupture_velocity.png)
 
 Rupture migration by array · [BP](2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_BP_fig5_arrays.pdf) · [MUSIC](2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_MUSIC_fig5_arrays.pdf) · [CS](2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_CS_fig5_arrays.pdf)
 

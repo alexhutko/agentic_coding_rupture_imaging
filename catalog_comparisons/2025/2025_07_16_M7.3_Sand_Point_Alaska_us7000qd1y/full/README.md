@@ -1,10 +1,12 @@
-# 2025-07-16 · M7.3 Sand Point Alaska
+# 2025-07-16 · M7.3 Sand Point, Alaska
 
 2025-07-16. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/README.md)
 
 ![Station arrays for Sand Point Alaska](2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y_station_arrays.png)
+
+![Radial migration for each array and method](2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y_rupture_velocity.png)
 
 Rupture migration by array · [BP](2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y_BP_fig5_arrays.pdf) · [MUSIC](2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y_MUSIC_fig5_arrays.pdf) · [CS](2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y_CS_fig5_arrays.pdf)
 
