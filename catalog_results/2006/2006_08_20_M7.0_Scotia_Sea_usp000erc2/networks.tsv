@@ -1,11 +1,15 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1B	15	UGANDA		https://www.fdsn.org/networks/detail/1B_2006/
+8F	8	West--Fissure- and Atacama-Fault Seismic Network, Northern Chile	10.14470/3S7550699980	https://www.fdsn.org/networks/detail/8F_2005/
 AF	1	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 AU	5	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+BL	1	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+CX	3	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
 ER	1	Mount Erebus Volcano Observatory Seismic Network	10.7914/bm06-aw19	https://www.fdsn.org/networks/detail/ER/
-G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
-GT	1	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
-II	2	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
-IU	3	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+GT	2	Global Telemetered Seismograph Network (USAF/USGS)	10.7914/SN/GT	https://www.fdsn.org/networks/detail/GT/
+II	3	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/
+IU	5	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
 NZ	3	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
 XB	26	Broadband Seismic Investigation of the Cameroon Volcanic Line	10.7914/SN/XB_2005	https://www.fdsn.org/networks/detail/XB_2005/
