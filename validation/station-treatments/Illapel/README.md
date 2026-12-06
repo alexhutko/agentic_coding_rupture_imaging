@@ -1,37 +1,41 @@
-# Station selection, weights and travel times at Illapel
+# 2015-09-16 M8.3 Illapel
 
-2015-09-16 M8.3 Illapel, Chile, North America. Both runs in each panel use the same 707 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Illapel_NA_az345_stations.tsv) · [Lobe measurements](Illapel_NA_az345_lobes.tsv) · [Settings](Illapel_NA_az345_settings.tsv)
+North America (N=707). Each pair uses the same MCCC-shifted stations, full 2 km grid and one-second output. BP uses N=3. Experimental station correction from 4 nearby first-P images. The catalog uses ordinary times for this array unless the independent earthquake test passes.
 
-## MUSIC trace policy
+## BP trace normalization and weights
 
-![Illapel, North America, MUSIC trace policy](Illapel_NA_az345_MUSIC_trace_policy.png)
+![BP trace normalization and weights · 2015-09-16 M8.3 Illapel](Illapel_NA_az345_BP_trace_policy.png)
 
-**2015-09-16 Illapel, North America, N=707.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weighting. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with BP and MUSIC trace treatments](Illapel_NA_az345_MUSIC_trace_policy.mp4) · [Figure PDF](Illapel_NA_az345_MUSIC_trace_policy.pdf)
+Peak-P normalization and density weighting are compared with normalization by the standard deviation of the first 30 s and equal weights. [Movie](Illapel_NA_az345_BP_trace_policy.mp4) · [Figure](Illapel_NA_az345_BP_trace_policy.pdf)
 
-## BP trace policy
+## MUSIC trace normalization and weights
 
-![Illapel, North America, BP trace policy](Illapel_NA_az345_BP_trace_policy.png)
+![MUSIC trace normalization and weights · 2015-09-16 M8.3 Illapel](Illapel_NA_az345_MUSIC_trace_policy.png)
 
-**2015-09-16 Illapel, North America, N=707.** Peak-P normalization and density weighting compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with BP and MUSIC trace treatments](Illapel_NA_az345_BP_trace_policy.mp4) · [Figure PDF](Illapel_NA_az345_BP_trace_policy.pdf)
-
-## Station weights
-
-**Effect of station weighting by N neighbors on MUSIC.**
-
-![Illapel, North America, Station weights](Illapel_NA_az345_MUSIC_station_weights.png)
-
-**2015-09-16 Illapel, North America, N=707.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density weighted. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with equal and density-weighted stations](Illapel_NA_az345_MUSIC_station_weights.mp4) · [Figure PDF](Illapel_NA_az345_MUSIC_station_weights.pdf)
+The same two trace treatments are applied before MUSIC estimates the cross-spectral signal subspace. [Movie](Illapel_NA_az345_MUSIC_trace_policy.mp4) · [Figure](Illapel_NA_az345_MUSIC_trace_policy.pdf)
 
 ## BP station weights
 
-**Effect of station weighting by N neighbors on third-root BP.**
+![BP station weights · 2015-09-16 M8.3 Illapel](Illapel_NA_az345_BP_station_weights.png)
 
-![Illapel, North America, BP station weights](Illapel_NA_az345_BP_station_weights.png)
+Peak-P amplitudes are held fixed while station weights change. Density weighting gives each station 1/(1 + N neighbors within 250 km), using inter-station distance alone. [Movie](Illapel_NA_az345_BP_station_weights.mp4) · [Figure](Illapel_NA_az345_BP_station_weights.pdf)
 
-**2015-09-16 Illapel, North America, N=707.** BP keeps its peak-P normalization while dense station clusters share weight. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with equal and density-weighted stations](Illapel_NA_az345_BP_station_weights.mp4) · [Figure PDF](Illapel_NA_az345_BP_station_weights.pdf)
+## MUSIC station weights
 
-## Travel-time calibration
+![MUSIC station weights · 2015-09-16 M8.3 Illapel](Illapel_NA_az345_MUSIC_station_weights.png)
 
-Usable relative P times for 3 of 8 measured aftershocks. Four usable locations are needed to test the correction. Ordinary P times were used.
+First-30-s standard deviations are held fixed while station weights change. Equal weights follow the MUSIC authors. The BP treatment reduces the weight of dense station clusters. [Movie](Illapel_NA_az345_MUSIC_station_weights.mp4) · [Figure](Illapel_NA_az345_MUSIC_station_weights.pdf)
 
-[All six earthquakes](../README.md) · [Three-method comparison](../../compressive-sensing/events/Illapel/README.md) · [Print](../../../pdfs/validation/station-treatments/Illapel/README.pdf)
+## BP with ordinary and calibrated P times
+
+![BP with ordinary and calibrated P times · 2015-09-16 M8.3 Illapel](Illapel_NA_az345_BP_slowness.png)
+
+Station corrections change the P delay used to stack each trace at each source grid point. [Movie](Illapel_NA_az345_BP_slowness.mp4) · [Figure](Illapel_NA_az345_BP_slowness.pdf)
+
+## MUSIC with ordinary and calibrated P times
+
+![MUSIC with ordinary and calibrated P times · 2015-09-16 M8.3 Illapel](Illapel_NA_az345_MUSIC_slowness.png)
+
+MUSIC uses the same corrected P delays to predict the phase at each station at each Fourier frequency. The first-P shifts, station list, weights and analysis windows are held fixed. [Movie](Illapel_NA_az345_MUSIC_slowness.mp4) · [Figure](Illapel_NA_az345_MUSIC_slowness.pdf)
+
+[All six earthquakes](../README.md) · [Station selection and alignment](../../../guides/station-selection.md)
