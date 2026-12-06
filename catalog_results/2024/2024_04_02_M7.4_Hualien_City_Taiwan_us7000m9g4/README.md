@@ -8,15 +8,17 @@ Station coverage for the M7.4 Hualien City Taiwan earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 12 | 79.6° | 7.392 | 86.3% |
-| +30 min | 20 | 79.6° | 7.389 | 84.4% |
-| +45 min | 24 | 77.3° | 7.391 | 85.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 12 | 79.6° | 7.392 | 7.4 | 86.3% |
+| +30 min | 20 | 79.6° | 7.389 | 7.4 | 84.4% |
+| +45 min | 24 | 77.3° | 7.391 | 7.4 | 85.3% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000m9g4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md)
 

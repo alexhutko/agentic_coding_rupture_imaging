@@ -8,15 +8,17 @@ Station coverage for the M7.1 Sangay Philippines earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | — |
-| +30 min | 11 | 112.3° | 7.085 | 92.7% |
-| +45 min | 11 | 112.3° | 7.086 | 93.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | 7.1 | — |
+| +30 min | 11 | 112.3° | 7.085 | 7.1 | 92.7% |
+| +45 min | 11 | 112.3° | 7.086 | 7.1 | 93.0% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000myfa&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/2024_07_11_M7.1_Sangay_Philippines_us7000myfa_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M7.0 Petropavlovsk Kamchatsky Russia earthquake. Colors
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 153.8° | 7.087 | 73.2% |
-| +30 min | 17 | 103.2° | 7.098 | 64.2% |
-| +45 min | 18 | 82.0° | 7.091 | 64.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 153.8° | 7.087 | 7 | 73.2% |
+| +30 min | 17 | 103.2° | 7.098 | 7 | 64.2% |
+| +45 min | 18 | 82.0° | 7.091 | 7 | 64.6% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000n7n8&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md)
 
