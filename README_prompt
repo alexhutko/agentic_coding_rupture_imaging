@@ -1,16 +1,16 @@
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-06 17:40:00 UTC
-AI dollars, estimated  $851.87 cumulative | cap $1000
-AI time, estimated     max/standard 25.33 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              562.1685 core-h | now 0.1 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 17:48:23 UTC
+AI dollars, estimated  $852.84 cumulative | cap $1000
+AI time, estimated     max/standard 25.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.15 GB | cap 500 GB
-AI estimate through    2026-12-06 17:39:27 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
+AI estimate through    2026-12-06 17:48:08 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Checking how many stations return waveforms at each timeout.
+Phase                  Catalog figures and waveform timeout validation complete.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -25,14 +25,15 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
-                       The live waveform searches use the shared archive queue.
+Current constraint     All requested measurements, figures and publication checks for this
+                       revision are complete.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
-Measuring waveform returns at standard, double and triple timeouts.
-The four older minutes returned 5,480 distinct stations. 16 of the 18 matched searches have
-                       finished.
-Next milestone         Verify the three six-minute station counts and publish the measured
-                       differences.
+Full catalog and publication checks complete.
+The four historical waveform minutes returned 5,480 distinct stations. The same six test
+                       minutes returned 5,117 stations at standard timeouts, 5,178 at double
+                       and 4,945 at triple.
+Next milestone         Daily historical waveform controls and ten-minute operating reports
+                       continue automatically.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -41,12 +42,12 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.33              737.65                 6,914
+max/standard                    25.36              738.62                 6,936
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 Resume here
-Verify the three six-minute station counts and publish the measured differences.
+Daily historical waveform controls and ten-minute operating reports continue automatically.
 Native BP and matched BP, MUSIC and CS on all usable arrays. The root-order review covers
     the six reference earthquakes, January 2010 Haiti and both June 2026 Venezuela origins.
 Current_sticking_points.md records open investigator decisions and the evidence needed to

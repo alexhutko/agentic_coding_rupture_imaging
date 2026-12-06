@@ -1,17 +1,17 @@
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 17:40:00 UTC
-AI dollars, estimated  $851.87 cumulative | cap $1000
-AI time, estimated     max/standard 25.33 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              562.1685 core-h | now 0.1 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 17:48:23 UTC
+AI dollars, estimated  $852.84 cumulative | cap $1000
+AI time, estimated     max/standard 25.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.15 GB | cap 500 GB
-AI estimate through    2026-12-06 17:39:27 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
+AI estimate through    2026-12-06 17:48:08 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Checking how many stations return waveforms at each timeout.
+Phase                  Catalog figures and waveform timeout validation complete.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -26,14 +26,15 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
-                       The live waveform searches use the shared archive queue.
+Current constraint     All requested measurements, figures and publication checks for this
+                       revision are complete.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
-Measuring waveform returns at standard, double and triple timeouts.
-The four older minutes returned 5,480 distinct stations. 16 of the 18 matched searches have
-                       finished.
-Next milestone         Verify the three six-minute station counts and publish the measured
-                       differences.
+Full catalog and publication checks complete.
+The four historical waveform minutes returned 5,480 distinct stations. The same six test
+                       minutes returned 5,117 stations at standard timeouts, 5,178 at double
+                       and 4,945 at triple.
+Next milestone         Daily historical waveform controls and ten-minute operating reports
+                       continue automatically.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -42,24 +43,24 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.33              737.65                 6,914
+max/standard                    25.36              738.62                 6,936
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 17:40:00 UTC
-AI dollars, estimated  $851.87 cumulative | cap $1000
-AI time, estimated     max/standard 25.33 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              562.1685 core-h | now 0.1 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 17:48:23 UTC
+AI dollars, estimated  $852.84 cumulative | cap $1000
+AI time, estimated     max/standard 25.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.15 GB | cap 500 GB
-AI estimate through    2026-12-06 17:39:27 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
+AI estimate through    2026-12-06 17:48:08 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Checking how many stations return waveforms at each timeout.
+Phase                  Catalog figures and waveform timeout validation complete.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -74,14 +75,15 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
-                       The live waveform searches use the shared archive queue.
+Current constraint     All requested measurements, figures and publication checks for this
+                       revision are complete.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
-Measuring waveform returns at standard, double and triple timeouts.
-The four older minutes returned 5,480 distinct stations. 16 of the 18 matched searches have
-                       finished.
-Next milestone         Verify the three six-minute station counts and publish the measured
-                       differences.
+Full catalog and publication checks complete.
+The four historical waveform minutes returned 5,480 distinct stations. The same six test
+                       minutes returned 5,117 stations at standard timeouts, 5,178 at double
+                       and 4,945 at triple.
+Next milestone         Daily historical waveform controls and ten-minute operating reports
+                       continue automatically.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -90,37 +92,40 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.33              737.65                 6,914
+max/standard                    25.36              738.62                 6,936
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Measuring waveform returns at standard, double and triple timeouts.
+Full catalog and publication checks complete.
 
-Verify the three six-minute station counts and publish the measured differences.
+Daily historical waveform controls and ten-minute operating reports continue
+automatically.
 
-Completed 16 of 18 searches. All three timeout settings start with the same 5,480
-stations at the same six times.
+The four historical waveform minutes returned 5,480 distinct stations. The same six
+test minutes returned 5,117 stations at standard timeouts, 5,178 at double and 4,945
+at triple.
 
-Published and verified 2,314 printed station figures. The 401 W-phase event pages
-identify the accepted fit examples and 100–500 s passband.
+All 401 BP event pages list W-phase coverage and the catalog Mww when available.
+ComCat reports Mww for 383 events. The paper's opening figure uses twelve full-preset
+catalog arrays.
 
-The opening paper figure uses the full catalog BP, MUSIC and CS tracks on twelve
-arrays.
+Matched BP, MUSIC and CS images cover 395 earthquakes on 1,840 arrays. All 401
+earthquakes have a recorded outcome.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 17:40:00 UTC
-AI dollars, estimated  $851.87 cumulative | cap $1000
-AI time, estimated     max/standard 25.33 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              562.1685 core-h | now 0.1 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 17:48:23 UTC
+AI dollars, estimated  $852.84 cumulative | cap $1000
+AI time, estimated     max/standard 25.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.15 GB | cap 500 GB
-AI estimate through    2026-12-06 17:39:27 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
+AI estimate through    2026-12-06 17:48:08 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Checking how many stations return waveforms at each timeout.
+Phase                  Catalog figures and waveform timeout validation complete.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -135,14 +140,15 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
-                       The live waveform searches use the shared archive queue.
+Current constraint     All requested measurements, figures and publication checks for this
+                       revision are complete.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
-Measuring waveform returns at standard, double and triple timeouts.
-The four older minutes returned 5,480 distinct stations. 16 of the 18 matched searches have
-                       finished.
-Next milestone         Verify the three six-minute station counts and publish the measured
-                       differences.
+Full catalog and publication checks complete.
+The four historical waveform minutes returned 5,480 distinct stations. The same six test
+                       minutes returned 5,117 stations at standard timeouts, 5,178 at double
+                       and 4,945 at triple.
+Next milestone         Daily historical waveform controls and ten-minute operating reports
+                       continue automatically.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -151,46 +157,49 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.33              737.65                 6,914
+max/standard                    25.36              738.62                 6,936
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Measuring waveform returns at standard, double and triple timeouts.
+Full catalog and publication checks complete.
 
-Verify the three six-minute station counts and publish the measured differences.
+Daily historical waveform controls and ten-minute operating reports continue
+automatically.
 
-Completed 16 of 18 searches. All three timeout settings start with the same 5,480
-stations at the same six times.
+The four historical waveform minutes returned 5,480 distinct stations. The same six
+test minutes returned 5,117 stations at standard timeouts, 5,178 at double and 4,945
+at triple.
 
-Published and verified 2,314 printed station figures. The 401 W-phase event pages
-identify the accepted fit examples and 100–500 s passband.
+All 401 BP event pages list W-phase coverage and the catalog Mww when available.
+ComCat reports Mww for 383 events. The paper's opening figure uses twelve full-preset
+catalog arrays.
 
-The opening paper figure uses the full catalog BP, MUSIC and CS tracks on twelve
-arrays.
+Matched BP, MUSIC and CS images cover 395 earthquakes on 1,840 arrays. All 401
+earthquakes have a recorded outcome.
 
-Compared 34,987 local files with their object hashes at the remote Git revision,
-including Figure 1 PDFs, settings and movies. The nine reference origins supplied 53
-same-station array checks against the independent N=3 calculation.
+Two minutes were drawn 14 days earlier and two 21 days earlier. The control used
+100/200/400 s connect/read/request limits. All three test settings requested the same
+station list at 00 and 12 UTC on three dates. Verified 22 EarthScope waveform
+preflights.
 
-The six literature comparison earthquakes have new BP, MUSIC, CS and multi-CMT
-summaries. The Venezuela doublet is treated as two origins 32 s apart. The explicitly
-labeled root-sensitivity runs keep the same N=2 resolving footprint for all three
-stacks.
+Checked 2,314 printed station figures, the W-phase entries for all 401 earthquakes,
+both magnitude-sorted indexes and the twelve full-preset sources for the lead paper
+figure.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 17:40:00 UTC
-AI dollars, estimated  $851.87 cumulative | cap $1000
-AI time, estimated     max/standard 25.33 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              562.1685 core-h | now 0.1 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 17:48:23 UTC
+AI dollars, estimated  $852.84 cumulative | cap $1000
+AI time, estimated     max/standard 25.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.15 GB | cap 500 GB
-AI estimate through    2026-12-06 17:39:27 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and iteration
+AI estimate through    2026-12-06 17:48:08 UTC | unpriced or missing 0
+Active worker groups   0 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
-Phase                  Checking how many stations return waveforms at each timeout.
+Phase                  Catalog figures and waveform timeout validation complete.
 Catalog                401 events = 9 original references + 2 additional comparisons + 390
                        catalog-only
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
@@ -205,14 +214,15 @@ Development subsets    3 frozen event images | 0 imaging | separate from final e
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The 5,480-station list and all revised catalog figures are on GitHub.
-                       The live waveform searches use the shared archive queue.
+Current constraint     All requested measurements, figures and publication checks for this
+                       revision are complete.
 Questions for operator  No outstanding investigator decision. | Current_sticking_points.md
-Measuring waveform returns at standard, double and triple timeouts.
-The four older minutes returned 5,480 distinct stations. 16 of the 18 matched searches have
-                       finished.
-Next milestone         Verify the three six-minute station counts and publish the measured
-                       differences.
+Full catalog and publication checks complete.
+The four historical waveform minutes returned 5,480 distinct stations. The same six test
+                       minutes returned 5,117 stations at standard timeouts, 5,178 at double
+                       and 4,945 at triple.
+Next milestone         Daily historical waveform controls and ten-minute operating reports
+                       continue automatically.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took 15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
                        (fast/full). On one CPU Sumatra multi-CMT took 10/33 s with one hour
@@ -221,37 +231,46 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.33              737.65                 6,914
+max/standard                    25.36              738.62                 6,936
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Measuring waveform returns at standard, double and triple timeouts.
+Full catalog and publication checks complete.
 
-Verify the three six-minute station counts and publish the measured differences.
+Daily historical waveform controls and ten-minute operating reports continue
+automatically.
 
-Completed 16 of 18 searches. All three timeout settings start with the same 5,480
-stations at the same six times.
+The four historical waveform minutes returned 5,480 distinct stations. The same six
+test minutes returned 5,117 stations at standard timeouts, 5,178 at double and 4,945
+at triple.
 
-Published and verified 2,314 printed station figures. The 401 W-phase event pages
-identify the accepted fit examples and 100–500 s passband.
+All 401 BP event pages list W-phase coverage and the catalog Mww when available.
+ComCat reports Mww for 383 events. The paper's opening figure uses twelve full-preset
+catalog arrays.
 
-The opening paper figure uses the full catalog BP, MUSIC and CS tracks on twelve
-arrays.
+Matched BP, MUSIC and CS images cover 395 earthquakes on 1,840 arrays. All 401
+earthquakes have a recorded outcome.
 
-Compared 34,987 local files with their object hashes at the remote Git revision,
-including Figure 1 PDFs, settings and movies. The nine reference origins supplied 53
-same-station array checks against the independent N=3 calculation.
+Two minutes were drawn 14 days earlier and two 21 days earlier. The control used
+100/200/400 s connect/read/request limits. All three test settings requested the same
+station list at 00 and 12 UTC on three dates. Verified 22 EarthScope waveform
+preflights.
 
-The six literature comparison earthquakes have new BP, MUSIC, CS and multi-CMT
-summaries. The Venezuela doublet is treated as two origins 32 s apart. The explicitly
-labeled root-sensitivity runs keep the same N=2 resolving footprint for all three
-stacks.
+Checked 2,314 printed station figures, the W-phase entries for all 401 earthquakes,
+both magnitude-sorted indexes and the twelve full-preset sources for the lead paper
+figure.
 
-Verify catalog W-phase magnitudes from ComCat, keeping the contributing agency and the
-magnitude type.
+Two minutes were drawn 14 days earlier and two 21 days earlier. The control used
+100/200/400 s connect/read/request limits. All three test settings requested the same
+station list at 00 and 12 UTC on three dates. Verified 22 EarthScope waveform
+preflights.
 
-The paper uses the station roster, one-second tracks and passband from each full
-catalog array. Independent controls retain their labeled settings.
+Checked 2,314 printed station figures, the W-phase entries for all 401 earthquakes,
+both magnitude-sorted indexes and the twelve full-preset sources for the lead paper
+figure.
+
+Compared 6,733 local scientific files with their GitHub object hashes. The historical
+control is repeated once per UTC day and the matched comparison once per survey week.
 
 Time is estimated from response timestamps, excluding tool waits. Dollar estimates use
 recorded tokens, cached inputs, model and service tier. Unpriced records are omitted
