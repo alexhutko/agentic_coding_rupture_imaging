@@ -8,15 +8,17 @@ Station coverage for the M7.6 Inapari Peru earthquake. Colors identify the regio
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 113.9° | 7.699 | 60.0% |
-| +30 min | 15 | 59.7° | 7.700 | 56.6% |
-| +45 min | 20 | 59.5° | 7.693 | 56.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 113.9° | 7.699 | 7.6 | 60.0% |
+| +30 min | 15 | 59.7° | 7.700 | 7.6 | 56.6% |
+| +45 min | 20 | 59.5° | 7.693 | 7.6 | 56.7% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us100040x6&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_11_24_M7.6_Inapari_Peru_us100040x6/2015_11_24_M7.6_Inapari_Peru_us100040x6_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_11_24_M7.6_Inapari_Peru_us100040x6/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.md)
 

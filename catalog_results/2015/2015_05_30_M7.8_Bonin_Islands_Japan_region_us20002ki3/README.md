@@ -8,15 +8,17 @@ Station coverage for the M7.8 Bonin Islands Japan region earthquake. Colors iden
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 14 | 56.0° | 7.805 | 61.3% |
-| +30 min | 28 | 56.0° | 7.793 | 77.8% |
-| +45 min | 32 | 26.1° | 7.793 | 78.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 14 | 56.0° | 7.805 | 7.8 | 61.3% |
+| +30 min | 28 | 56.0° | 7.793 | 7.8 | 77.8% |
+| +45 min | 32 | 26.1° | 7.793 | 7.8 | 78.4% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002ki3&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md)
 

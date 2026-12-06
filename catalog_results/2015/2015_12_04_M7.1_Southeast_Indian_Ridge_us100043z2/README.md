@@ -8,15 +8,17 @@ Station coverage for the M7.1 Southeast Indian Ridge earthquake. Colors identify
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 98.6° | 7.180 | 81.4% |
-| +30 min | 21 | 77.9° | 7.168 | 66.4% |
-| +45 min | 23 | 77.9° | 7.165 | 68.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 98.6° | 7.180 | 7.1 | 81.4% |
+| +30 min | 21 | 77.9° | 7.168 | 7.1 | 66.4% |
+| +45 min | 23 | 77.9° | 7.165 | 7.1 | 68.5% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us100043z2&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/full/README.md)
 

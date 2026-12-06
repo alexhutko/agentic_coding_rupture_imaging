@@ -8,11 +8,13 @@ Station coverage for the M7.0 Illapel Chile earthquake. Color gives the signed l
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 0 | — | insufficient records | — |
-| +45 min | 5 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | 7 | — |
+| +30 min | 0 | — | insufficient records | 7 | — |
+| +45 min | 5 | — | insufficient records | 7 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20003k7w&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_09_16_M7.0_Illapel_Chile_us20003k7w/2015_09_16_M7.0_Illapel_Chile_us20003k7w_W_phase_station_fits.png)
 

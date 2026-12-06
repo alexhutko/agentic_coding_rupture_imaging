@@ -8,15 +8,17 @@ Station coverage for the M7.1 Panguna Papua New Guinea earthquake. Colors identi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 201.2° | poor coverage or fit | 53.8% |
-| +30 min | 13 | 84.8° | 7.087 | 70.3% |
-| +45 min | 15 | 84.8° | 7.086 | 69.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 201.2° | poor coverage or fit | 7.1 | 53.8% |
+| +30 min | 13 | 84.8° | 7.087 | 7.1 | 70.3% |
+| +45 min | 15 | 84.8° | 7.086 | 7.1 | 69.7% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002das&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md)
 
