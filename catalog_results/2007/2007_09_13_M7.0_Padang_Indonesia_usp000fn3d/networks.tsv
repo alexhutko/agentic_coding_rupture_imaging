@@ -6,7 +6,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 7E	77	PASSEQ	10.14470/2R383989	https://www.fdsn.org/networks/detail/7E_2006/
 AF	1	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	13	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	15	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 CR	2	Croatian Seismograph Network	10.7914/SN/CR	https://www.fdsn.org/networks/detail/CR/
 CZ	6	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
 EE	3	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
@@ -39,7 +39,7 @@ TW	7	Broadband Array in Taiwan for Seismology	10.7914/SN/TW	https://www.fdsn.org
 X4	50	Deep Structure of the Northeastern Tibet Collision Zone: INDEPTH IV	10.7914/SN/X4_2007	https://www.fdsn.org/networks/detail/X4_2007/
 XG	6	A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area	10.7914/SN/XG_2002	https://www.fdsn.org/networks/detail/XG_2002/
 XK	16	POLENET/LAPNET	10.15778/RESIF.XK2007	https://www.fdsn.org/networks/detail/XK_2007/
-XO	14	INDEPTH IV	10.14470/KB005295	https://www.fdsn.org/networks/detail/XO_2007/
+XO	15	INDEPTH IV	10.14470/KB005295	https://www.fdsn.org/networks/detail/XO_2007/
 XS	27	Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea	10.7914/SN/XS_2006	https://www.fdsn.org/networks/detail/XS_2006/
 XW	16	Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XW2007	https://www.fdsn.org/networks/detail/XW_2007/
 XY	20	Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain	10.15778/RESIF.XY2007	https://www.fdsn.org/networks/detail/XY_2007/
