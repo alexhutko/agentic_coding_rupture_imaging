@@ -22,15 +22,17 @@ The accuracy percentages use only qualifying fits with a USGS moment magnitude. 
 
 Use the 45-minute qualifying fit for the calculated Mw in comparison movie titles. The USGS catalog magnitude remains in the earthquake heading. The file below gives every event, station count, azimuthal gap, distance range, centroid delay, variance reduction and magnitude type.
 
-[All catalog events and data windows](wphase/catalog.tsv) · [Full-size residual figure](wphase/W_phase_elapsed_time_residuals.pdf)
+[Station maps and waveform fits by earthquake](wphase/events/README.md) · [All catalog events and data windows](wphase/catalog.tsv) · [Full-size residual figure](wphase/W_phase_elapsed_time_residuals.pdf)
 
 Two aftershocks give large errors. At +45 min Lebu gave Mw 9.22 (USGS 7.4), 87 min after the Mw 8.8 Maule mainshock. Lata gave Mw 7.82 (USGS 7.1), 11 min after the Mw 8.0 Santa Cruz mainshock. The two fits explain only 9% and 0.8% of the waveform variance. Long-period motion from the preceding earthquakes may contribute. [USGS Lebu](https://earthquake.usgs.gov/earthquakes/eventpage/usp000h7sq) · [USGS Lata](https://earthquake.usgs.gov/earthquakes/eventpage/usc000f1se)
 
 ## Choosing a deadline
 
-Use +20 min for an early estimate when at least eight stations span the source, +30 min for a routine update, and +45 min when more distant stations add coverage. Distance follows from the P travel time, the length of the W-phase window and the 100 s filter margin.
+The time contours depend on epicentral distance and source depth in PREM, independent of azimuth. They mark the end of P + 15 s per degree plus a 100 s filter margin, up to 90°. The inversion separately requires eight distinct stations, a largest azimuthal gap of 200° or less and positive overall variance reduction. Any public network with suitable three-component LH records can contribute.
 
-Waiting from +30 to +45 min yielded a qualifying solution for 20 additional earthquakes. For the 350 with both estimates, the median absolute change was 0.01 magnitude units and the 90th percentile was 0.03.
+From +20 to +30 min, 174 additional earthquakes qualified. For the 176 earthquakes with both estimates, the median absolute change in Mw was 0.01 and the 90th percentile was 0.07.
+
+From +30 to +45 min, 20 additional earthquakes qualified. For the 350 earthquakes with both estimates, the median absolute change in Mw was 0.01 and the 90th percentile was 0.03.
 
 ![Record length and farthest accepted station at three deadlines](wphase/W_phase_data_by_distance.png)
 
@@ -38,9 +40,9 @@ Waiting from +30 to +45 min yielded a qualifying solution for 20 additional eart
 
 ### Processing time on one CPU
 
-These timings start with downloaded records and include response removal, filtering and the tensor search. A missing Green-function depth has to be calculated once. The data window adds real-time latency.
+Wall time starts with the records on disk and ends after response removal, filtering and fitting the tensor. Each row counts qualifying earthquakes with a saved timing. Half finished within the third column and nine out of ten within the fourth. The first earthquake at a new Green-function depth also pays the cost of calculating those synthetics.
 
-| Elapsed waveform data | Timed fits | Median | 90th percentile |
+| Records through | Earthquakes timed | Wall time for 50% | Wall time for 90% |
 |---|---:|---:|---:|
 | +20 min | 144 | 4.5 s | 86.6 s |
 | +30 min | 286 | 4.4 s | 6.7 s |
