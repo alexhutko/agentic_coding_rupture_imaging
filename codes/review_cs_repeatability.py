@@ -148,7 +148,7 @@ def draw(cases, out):
     )
     lines += [
         "",
-        f"The two Denali Pacific subarrays each have five stations. They both yield isolated peaks in {denali['both_isolated']} seconds, but none of the locations agree within the point-source footprint. Their median separation is {denali['median_separation_km']:.0f} km. A velocity estimated from that array alone is poorly constrained.",
+        f"The Denali Pacific station halves contain {denali['first_half']} and {denali['second_half']} stations. At {denali['both_isolated']} seconds both locate an isolated peak. At {denali['within_half_power_contour']} of those seconds the positions agree within the point-source footprint. The median separation is {denali['median_separation_km']:.0f} km.",
         "",
         f"For Tohoku recorded in North America, {tohoku['within_half_power_contour']} of {tohoku['both_isolated']} jointly isolated seconds agree, with a median separation of {tohoku['median_separation_km']:.0f} km. Wenchuan recorded in Europe gives agreement in {wenchuan['within_half_power_contour']} of {wenchuan['both_isolated']} jointly isolated seconds. These numbers support those parts of the track. They do not establish the rupture extent during the remaining seconds.",
         "",
