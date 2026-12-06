@@ -13,9 +13,9 @@ Each event page opens with time-integrated BP, MUSIC and compressive-sensing map
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 17:48:23 UTC
-AI dollars, estimated  $852.84 cumulative | cap $1000
-AI time, estimated     max/standard 25.36 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+RUPTURE IMAGING   2026-12-06 17:50:00 UTC
+AI dollars, estimated  $853.05 cumulative | cap $1000
+AI time, estimated     max/standard 25.37 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              562.1908 core-h | now 0.0 busy | peak 51.9 | cap 50
 CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
