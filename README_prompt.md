@@ -6,20 +6,21 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-06 01:40:00 UTC
-AI dollars, estimated  $695.81 cumulative | cap $1000
-AI time, estimated     max/standard 21.34 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              356.4277 core-h | now 5.3 busy | peak 50.9 | cap 50
-CPU allocation         7 reserved (7 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 01:50:00 UTC
+AI dollars, estimated  $700.65 cumulative | cap $1000
+AI time, estimated     max/standard 21.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              358.9188 core-h | now 19.7 busy | peak 50.9 | cap 50
+CPU allocation         22 reserved (22 nice + 0 non-nice) | 50.0 available incl.
+    reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           348.09 GB | cap 500 GB
-AI estimate through    2026-12-06 01:39:50 UTC | unpriced or missing 0
-Active worker groups   7 | within limits | reasoning floor xhigh; validation and
+Project disk           349.37 GB | cap 500 GB
+AI estimate through    2026-12-06 01:49:53 UTC | unpriced or missing 0
+Active worker groups   22 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Testing station coverage, rupture-track and W-phase choices for
-                       investigator review. The existing full catalog is published.
+Phase                  All 395 imaged full event pages have station maps and radial
+                       migration. W-phase and N=1/2/3 BP comparisons are in progress.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -31,7 +32,7 @@ Catalog validation     401/401 travel-time checks | 401/401 first-P window check
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
     rebuilt
                        edition
-W-phase windows        142/401 earthquakes checked | 135 accepted at +45 min
+W-phase windows        182/401 earthquakes checked | 172 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -42,12 +43,13 @@ Current constraint     The catalog remains available. The investigator will sele
                        scientific changes from the dated Working Decisions page.
 Questions for operator  The late time color and the weak-array flag await investigator
                        review on Working_Decisions.md. | Current_sticking_points.md
-The dated investigator review is published in Working_Decisions.md.
+Reviewing array quality and completing the W-phase and BP stacking-root catalogs.
 395 of 401 earthquakes imaged on 1,838 arrays. All six insufficient cases have public
                        outcome pages. Catalog figures, movies and print copies match the
                        verified local results.
-Next milestone         Publish measured alternatives and example figures on
-                       Working_Decisions.md before replacing catalog-wide results.
+Next milestone         Finish the 20/30/45-minute catalog and the separate BP
+    stacking-root
+                       atlas. Investigator choices are on Working_Decisions.md.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -55,16 +57,16 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
+BP stacking roots      416/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    21.34              581.59                 5,328
+max/standard                    21.51              586.43                 5,373
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 Resume here
-Publish measured alternatives and example figures on Working_Decisions.md before
-    replacing
-    catalog-wide results.
+Finish the 20/30/45-minute catalog and the separate BP stacking-root atlas. Investigator
+    choices are on Working_Decisions.md.
 Six four-method earthquakes, two further long-period benchmarks, station-treatment and
     parameter controls, then all 401 catalog earthquakes.
 Current_sticking_points.md records open investigator decisions and the evidence needed

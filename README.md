@@ -7,15 +7,15 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 01:40:00 UTC
-AI dollars, estimated  $695.81 cumulative | cap $1000
-AI time, estimated     max/standard 21.34 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              356.4277 core-h | now 5.3 busy | peak 50.9 | cap 50
-CPU allocation         7 reserved (7 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 01:50:00 UTC
+AI dollars, estimated  $700.65 cumulative | cap $1000
+AI time, estimated     max/standard 21.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              358.9188 core-h | now 19.7 busy | peak 50.9 | cap 50
+CPU allocation         22 reserved (22 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           348.09 GB | cap 500 GB
-Phase                  Testing station coverage, rupture-track and W-phase choices for
-                       investigator review. The existing full catalog is published.
+Project disk           349.37 GB | cap 500 GB
+Phase                  All 395 imaged full event pages have station maps and radial
+                       migration. W-phase and N=1/2/3 BP comparisons are in progress.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
