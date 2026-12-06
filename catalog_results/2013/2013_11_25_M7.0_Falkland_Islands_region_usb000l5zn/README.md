@@ -8,15 +8,17 @@ Station coverage for the M7.0 Falkland Islands region earthquake. Colors identif
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | — |
-| +30 min | 10 | 108.6° | 7.083 | 67.6% |
-| +45 min | 10 | 108.6° | 7.089 | 67.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | 7 | — |
+| +30 min | 10 | 108.6° | 7.083 | 7 | 67.6% |
+| +45 min | 10 | 108.6° | 7.089 | 7 | 67.6% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000l5zn&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md)
 

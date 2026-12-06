@@ -8,15 +8,17 @@ Station coverage for the M7.5 Edna Bay Alaska earthquake. Colors identify the re
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 11 | 106.6° | 7.703 | 64.6% |
-| +30 min | 21 | 89.0° | 7.708 | 53.5% |
-| +45 min | 26 | 37.3° | 7.793 | 49.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 11 | 106.6° | 7.703 | 7.5 | 64.6% |
+| +30 min | 21 | 89.0° | 7.708 | 7.5 | 53.5% |
+| +45 min | 26 | 37.3° | 7.793 | 7.5 | 49.4% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak0138esnzr&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md)
 

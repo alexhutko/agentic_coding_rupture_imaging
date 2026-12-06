@@ -8,15 +8,17 @@ Station coverage for the M8.3 Sea of Okhotsk earthquake. Colors identify the reg
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | — |
-| +30 min | 14 | 80.5° | 8.325 | 91.7% |
-| +45 min | 30 | 75.4° | 8.322 | 90.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 3 | — | insufficient records | 8.3 | — |
+| +30 min | 14 | 80.5° | 8.325 | 8.3 | 91.7% |
+| +45 min | 30 | 75.4° | 8.322 | 8.3 | 90.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000h4jh&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md)
 

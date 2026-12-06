@@ -8,15 +8,17 @@ Station coverage for the M7.7 Bela Pakistan earthquake. Colors identify the regi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 18 | 43.6° | 7.926 | 69.3% |
-| +30 min | 28 | 37.5° | 7.764 | 65.5% |
-| +45 min | 31 | 32.5° | 7.834 | 79.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 18 | 43.6° | 7.926 | 7.7 | 69.3% |
+| +30 min | 28 | 37.5° | 7.764 | 7.7 | 65.5% |
+| +45 min | 31 | 32.5° | 7.834 | 7.7 | 79.6% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000jyiv&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md)
 

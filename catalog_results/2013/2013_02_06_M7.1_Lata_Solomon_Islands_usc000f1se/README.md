@@ -8,15 +8,17 @@ Station coverage for the M7.1 Lata Solomon Islands earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 14 | 70.2° | 8.102 | 1.3% |
-| +45 min | 22 | 60.9° | 7.817 | 0.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7.1 | — |
+| +30 min | 14 | 70.2° | 8.102 | 7.1 | 1.3% |
+| +45 min | 22 | 60.9° | 7.817 | 7.1 | 0.8% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000f1se&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/full/README.md)
 

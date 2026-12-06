@@ -8,11 +8,13 @@ Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | — |
-| +30 min | 6 | — | insufficient records | — |
-| +45 min | 6 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | 7.1 | — |
+| +30 min | 6 | — | insufficient records | 7.1 | — |
+| +45 min | 6 | — | insufficient records | 7.1 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000jzma&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_W_phase_station_fits.png)
 

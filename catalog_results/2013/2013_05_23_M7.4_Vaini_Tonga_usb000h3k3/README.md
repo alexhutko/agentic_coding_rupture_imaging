@@ -8,15 +8,17 @@ Station coverage for the M7.4 Vaini Tonga earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 9 | 132.7° | 7.377 | 76.5% |
-| +45 min | 13 | 49.7° | 7.381 | 71.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 7.4 | — |
+| +30 min | 9 | 132.7° | 7.377 | 7.4 | 76.5% |
+| +45 min | 13 | 49.7° | 7.381 | 7.4 | 71.6% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000h3k3&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/full/README.md)
 

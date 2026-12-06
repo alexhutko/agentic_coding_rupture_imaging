@@ -8,15 +8,17 @@ Station coverage for the M8.0 Santa Cruz Islands earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 83.0° | 7.929 | 74.6% |
-| +30 min | 24 | 33.4° | 7.797 | 77.9% |
-| +45 min | 31 | 33.4° | 7.789 | 77.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 83.0° | 7.929 | 8 | 74.6% |
+| +30 min | 24 | 33.4° | 7.797 | 8 | 77.9% |
+| +45 min | 31 | 33.4° | 7.789 | 8 | 77.9% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000f1s0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md)
 
