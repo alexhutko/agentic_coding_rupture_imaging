@@ -1,6 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 2H	1	Interim Broadband Monitoring of the Mount Erebus Volcano	10.7914/SN/2H_2016	https://www.fdsn.org/networks/detail/2H_2016/
-4O	15	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
+4O	21	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
 6C	26	Myanmar subduction to collision imaging array	10.14470/1P7564636194	https://www.fdsn.org/networks/detail/6C_2018/
 7S	7	Dense Westland Arrays Researching Fault Segmentation: What controls earthquake segmentation along New Zealand's Alpine Fault?	10.7914/SN/8N_2019	https://www.fdsn.org/networks/detail/7S_2019/
 AK	84	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
