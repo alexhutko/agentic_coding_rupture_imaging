@@ -4,7 +4,7 @@ Origin 2010-08-12T11:54:15.580000Z at -1.266°, -77.306°, depth 206.7 km. [USGS
 
 ![Stations retained by each array](Ecuador_station_arrays.png)
 
-Station coverage for the M7.1 Ecuador earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Ecuador_station_arrays.pdf)
+Station coverage for the M7.1 Ecuador earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ecuador_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Ecuador. The map colors accepted stations b
 
 **[Beam power and source locations](Ecuador_fig2_summary_EU_az035.pdf)**
 
-Figure 2. Ecuador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 193. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Ecuador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 35°). N stations = 193. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Ecuador_fig3_velocity_EU_az035.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Ecuador. The map colors accepted stations b
 
 **[Beam power and source locations](Ecuador_fig2_summary_SA_az150.pdf)**
 
-Figure 2. Ecuador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 150°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Ecuador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 150°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Ecuador_fig3_velocity_SA_az150.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Ecuador. The map colors accepted stations b
 
 **[Beam power and source locations](Ecuador_fig2_summary_NA_az340.pdf)**
 
-Figure 2. Ecuador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Ecuador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Ecuador_fig3_velocity_NA_az340.pdf)**
 
@@ -83,3 +83,27 @@ Ecuador. Figure 4. Observed beam power (left) and the response to a point source
 **[Animation](Ecuador_anim_NA_az340.mp4)**
 
 Movie. Ecuador. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. North America (azimuth 340°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## South America (azimuth 171°) (N=27)
+
+N stations = 27. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+
+**[Stations and P seismograms](Ecuador_fig1_data_SA_az171.pdf)**
+
+Figure 1. Vertical P seismograms for Ecuador. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 12 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 27 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 171°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Ecuador_fig2_summary_SA_az171.pdf)**
+
+Figure 2. Ecuador. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 171°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Ecuador_fig3_velocity_SA_az171.pdf)**
+
+Figure 3. Ecuador. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. South America (azimuth 171°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Ecuador_fig4_arf_SA_az171.pdf)**
+
+Ecuador. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.98359 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 171°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Ecuador_anim_SA_az171.mp4)**
+
+Movie. Ecuador. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. South America (azimuth 171°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

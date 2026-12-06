@@ -1,5 +1,5 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-1G	14	Seismic Imaging of the Ordos Plateau	10.7914/SN/1G_2010	https://www.fdsn.org/networks/detail/1G_2010/
+1G	15	Seismic Imaging of the Ordos Plateau	10.7914/SN/1G_2010	https://www.fdsn.org/networks/detail/1G_2010/
 5C	1	Dynamics of Lake-Calving Glaciers: Yakutat Glacier, Alaska	10.7914/SN/5C_2009	https://www.fdsn.org/networks/detail/5C_2009/
 5G	11	Dongbei Broadband Network	10.7914/SN/5G_2004	https://www.fdsn.org/networks/detail/5G_2004/
 AK	33	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
@@ -32,7 +32,7 @@ XZ	15	Collaborative Research: St. Elias Erosion/Tectonics Project	10.7914/SN/XZ_
 Y2	18	Collaborative Research: Imaging the Upper Mantle Beneath the Western Tibetan Plateau	10.7914/SN/Y2_2007	https://www.fdsn.org/networks/detail/Y2_2007/
 YL	10	Lau Basin OBS Experiment		https://www.fdsn.org/networks/detail/YL_2009/
 YO	1	Tidewater glacier and ice marginal dynamic behavior	10.7914/SN/YO_2010	https://www.fdsn.org/networks/detail/YO_2010/
-YP	67	Collaborative Research: Northeast China Extended Seismic Array: Deep subduction, mantle dynamics and lithospheric evolution beneath Northeast China	10.7914/SN/YP_2009	https://www.fdsn.org/networks/detail/YP_2009/
+YP	72	Collaborative Research: Northeast China Extended Seismic Array: Deep subduction, mantle dynamics and lithospheric evolution beneath Northeast China	10.7914/SN/YP_2009	https://www.fdsn.org/networks/detail/YP_2009/
 YT	8	IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets	10.7914/SN/YT_2007	https://www.fdsn.org/networks/detail/YT_2007/
 Z6	1	Forsyth Deployment near the South Shatsky Fracture Zone		https://www.fdsn.org/networks/detail/Z6_2009/
 Z8	1	Deep Geothermal HADES seismic array	10.7914/SN/Z8_2009	https://www.fdsn.org/networks/detail/Z8_2009/

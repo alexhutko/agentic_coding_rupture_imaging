@@ -1,7 +1,7 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1E	5	ELLITE		https://www.fdsn.org/networks/detail/1E_2010/
 1M	2	Irish Seismological Lithospheric Experi­ment /  Irish Seismological Upper Mantle Experiment	10.14470/6Z7558576550	https://www.fdsn.org/networks/detail/1M_2003/
-3A	9	Maule Aftershock Deployment (UK)		https://www.fdsn.org/networks/detail/3A_2010/
+3A	11	Maule Aftershock Deployment (UK)		https://www.fdsn.org/networks/detail/3A_2010/
 3E	6	Exploring Seismic Velocity of Sediments in the Mississippi Embayment	10.7914/SN/3E_2010	https://www.fdsn.org/networks/detail/3E_2010/
 4F	10	Askja 2007	10.7914/SN/4F_2007	https://www.fdsn.org/networks/detail/4F_2007/
 8A	15	West Iberia Lithosphere and Astenosphere Structure	10.14470/3N7565750319	https://www.fdsn.org/networks/detail/8A_2010/

@@ -4,7 +4,7 @@ Origin 2010-08-10T05:23:44.980000Z at -17.541°, 168.069°, depth 25.0 km. [USGS
 
 ![Stations retained by each array](Port_Vila_Vanuatu_station_arrays.png)
 
-Station coverage for the M7.3 Port Vila Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Port_Vila_Vanuatu_station_arrays.pdf)
+Station coverage for the M7.3 Port Vila Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Port_Vila_Vanuatu_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Port Vila Vanuatu. The map colors accepted 
 
 **[Beam power and source locations](Port_Vila_Vanuatu_fig2_summary_AU_az275.pdf)**
 
-Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 10 isolated maxima from 20 to 55 s, weighted by beam power. Its slope is 1.81 km/s and its free intercept is 29.0 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 275°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 10 isolated maxima from 20 to 55 s, weighted by beam power. Its slope is 1.81 km/s and its free intercept is 29.0 km. Each curve in panel c is normalized to its own maximum. Australia (azimuth 275°). N stations = 18. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Port_Vila_Vanuatu_fig3_velocity_AU_az275.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Port Vila Vanuatu. The map colors accepted 
 
 **[Beam power and source locations](Port_Vila_Vanuatu_fig2_summary_SEA_az278.pdf)**
 
-Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 278°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Port Vila Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 278°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Port_Vila_Vanuatu_fig3_velocity_SEA_az278.pdf)**
 
