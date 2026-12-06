@@ -92,10 +92,12 @@ def first_p_sections(directories, output, waveform_dir=None):
 
 def plot(directories, output):
     cases, rows, accepted = [], [], {}
+    stack_orders = set()
     for folder in directories:
         state = json.loads((folder / "render-state.json").read_text())
         (a,) = state["arrays"]
         ev = state["ev"]
+        stack_orders.add(a["nroot"])
         with np.load(folder / "plot_Alaska.npz") as data:
             broad, _, dt = display_bands(
                 data["tr_bb"], data["tr_bp"], float(data["tr_dt"])
@@ -152,6 +154,9 @@ def plot(directories, output):
                     "spatial_extent_resolved": int(a["m_root"]["resolved"]),
                 }
             )
+    if len(stack_orders) != 1:
+        raise ValueError("Use the same stacking root for every passband.")
+    (order,) = stack_orders
     write_tsv(output / "Tohoku_Alaska_passbands.tsv", list(rows[0]), rows)
     fixed = read_table(output / "Tohoku_Alaska_common_snapshots.tsv")
     seconds = sorted({int(r["time_s"]) for r in fixed})
@@ -303,7 +308,7 @@ def plot(directories, output):
         ev,
         output,
         "Alaska_frequency_comparison",
-        "2011-03-11 M9.1 Tohoku, Japan. (a) Stations accepted in at least one band. Color gives the median first-P CCC across the bands that accepted each station. (b) One-second second-root peak beam power, normalized to each independently selected array’s maximum. (c) Half-power contour at the strongest point-source time for each of those arrays. The arrow points toward Alaska. Dashed blue lines follow the Japan Trench. (d) Global maxima at the labeled source times on the common stations, using identical shifts, weights and time windows. Gray lines join estimates for the same second. Multiple half-power lobes can make a maximum ambiguous. See the table of lobe counts.",
+        f"2011-03-11 M9.1 Tohoku, Japan. (a) Stations accepted in at least one band. Color gives the median first-P CCC across the bands that accepted each station. (b) One-second peak BP power (N={order}), normalized to each independently selected array’s maximum. (c) Half-power contour at the strongest point-source time for each of those arrays. The arrow points toward Alaska. Dashed blue lines follow the Japan Trench. (d) Global maxima at the labeled source times on the common stations, using identical shifts, weights and time windows. Gray lines join estimates for the same second. Multiple half-power lobes can make a maximum ambiguous. See the table of lobe counts.",
         True,
     )
 
