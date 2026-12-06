@@ -1,12 +1,22 @@
-# 2005-03-28 · M8.6 Nias–Simeulue, Indonesia
-
-[USGS event name](https://earthquake.usgs.gov/earthquakes/eventpage/official20050328160936530_30/executive)
+# M8.6 Nias–Simeulue, Indonesia · 2005-03-28
 
 Origin 2005-03-28T16:09:36.530000Z at 2.085°, 97.108°, depth 30.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20050328160936530_30) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.pdf)
 
 ![Stations retained by each array](Singkil_Indonesia_station_arrays.png)
 
 Station coverage for the M8.6 Singkil Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Singkil_Indonesia_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 3 | — | insufficient records | — |
+| +30 min | 21 | 38.0° | 8.512 | 67.0% |
+| +45 min | 30 | 30.3° | 8.485 | 67.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/full/README.md)
 
