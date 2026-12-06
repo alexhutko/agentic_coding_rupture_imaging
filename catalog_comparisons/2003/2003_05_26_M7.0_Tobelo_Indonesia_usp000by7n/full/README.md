@@ -6,6 +6,8 @@
 
 ![Station arrays for Tobelo Indonesia](2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n_station_arrays.png)
 
+![Radial migration for each array and method](2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n_rupture_velocity.png)
+
 Rupture migration by array · [BP](2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n_BP_fig5_arrays.pdf) · [MUSIC](2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n_MUSIC_fig5_arrays.pdf) · [CS](2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

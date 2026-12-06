@@ -6,6 +6,8 @@
 
 ![Station arrays for Aktash Russia](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_station_arrays.png)
 
+![Radial migration for each array and method](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_rupture_velocity.png)
+
 Rupture migration by array · [BP](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_BP_fig5_arrays.pdf) · [MUSIC](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_MUSIC_fig5_arrays.pdf) · [CS](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

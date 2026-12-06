@@ -6,6 +6,8 @@
 
 ![Station arrays for Cruzeiro do Sul Brazil](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_station_arrays.png)
 
+![Radial migration for each array and method](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_rupture_velocity.png)
+
 Rupture migration by array · [BP](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_BP_fig5_arrays.pdf) · [MUSIC](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_MUSIC_fig5_arrays.pdf) · [CS](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

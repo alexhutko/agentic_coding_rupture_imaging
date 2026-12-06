@@ -6,6 +6,8 @@
 
 ![Station arrays for Shizunai furukawach Japan](2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb_station_arrays.png)
 
+![Radial migration for each array and method](2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb_rupture_velocity.png)
+
 Rupture migration by array · [BP](2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb_BP_fig5_arrays.pdf) · [MUSIC](2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb_MUSIC_fig5_arrays.pdf) · [CS](2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
