@@ -138,6 +138,8 @@ def run(today, work, cache, test_end=None):
             path = compare / f"{day}_{m // 60:02d}00UTC_{factor}x"
             calls = read_table(path / "download_requests.tsv")
             attempts = sum(q["service"] == "waveform" for q in calls)
+            preflight = read_table(path / "download_checks.tsv")
+            verified = any(q["purpose"] == "event preflight" and q["result"] == "verified" for q in preflight)
             batches = read_table(path / "requests.tsv")
             budget_stopped = sum("budget" in q["outcome"].lower() for q in batches)
             summary.append(
@@ -152,6 +154,7 @@ def run(today, work, cache, test_end=None):
                     attempts,
                     budget_stopped,
                     sum(q["status"] == "429" for q in calls),
+                    int(verified),
                 )
             )
     write_table(
@@ -167,6 +170,7 @@ def run(today, work, cache, test_end=None):
             "waveform_requests_started",
             "batches_stopped_by_search_budget",
             "HTTP_429",
+            "EarthScope_control_verified",
         ),
         summary,
     )
@@ -209,6 +213,8 @@ def report(today, controls, work, test_times):
         counts_by_minute[search["UTC_minute"]][int(search["timeout_multiplier"])] = int(
             search["stations_returned"]
         )
+    verified = sum(q.get("EarthScope_control_verified") == "1" for q in attempts)
+    throttled = sum(int(q.get("HTTP_429", 0)) for q in attempts)
     standard_ahead = sum(counts[1] > counts[2] for counts in counts_by_minute.values())
     stopped = sum(int(q["batches_stopped_by_search_budget"]) > 0 for q in attempts)
 
@@ -275,6 +281,8 @@ def report(today, controls, work, test_times):
         + ".",
         "",
         f"All three settings started with the same list of {n:,} stations. We asked for waveforms at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.",
+        "",
+        f"EarthScope returned the known waveform minute before {verified} of {len(attempts)} searches. The archives returned {throttled} HTTP 429 rate-limit responses. [Per-search checks](test_minutes.tsv)",
         "",
         f"The six searches started {started[0]:,} waveform requests at standard timeouts, {started[1]:,} at double and {started[2]:,} at triple. Time limits for a search with no incoming data were 60, 120 and 180 s. Across all settings, {stopped} of {len(attempts)} searches reached their respective time limits with requests still waiting.",
         "",

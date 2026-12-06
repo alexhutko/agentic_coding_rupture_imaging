@@ -39,9 +39,11 @@ def test_station_returning_twice_counts_once(tmp_path):
             "stations_returned",
             "waveform_requests_started",
             "batches_stopped_by_search_budget",
+            "HTTP_429",
+            "EarthScope_control_verified",
         ),
         [
-            (f"{d}T{m // 60:02d}:00Z", factor, 2 if factor == 2 else 1, 1, 0)
+            (f"{d}T{m // 60:02d}:00Z", factor, 2 if factor == 2 else 1, 1, 0, 0, 1)
             for d, m in trials
             for factor in (1, 2, 3)
         ],
@@ -51,6 +53,7 @@ def test_station_returning_twice_counts_once(tmp_path):
     assert "increased by 100.00%" in text
     assert "stayed the same (0.00% change)" in text
     assert "| Standard | 10 s | 20 s | 40 s | 280 s | 1 of 2 | 50.0% |" in text
+    assert "before 18 of 18 searches" in text
     assert "double in 0 of 6 individual minutes" in text
     assert "more than 1% additional stations in 6 of 6 minutes" in text
     assert "Tripling them did so in 0 of 6" in text
