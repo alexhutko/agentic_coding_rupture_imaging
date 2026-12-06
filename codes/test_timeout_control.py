@@ -52,3 +52,15 @@ def test_station_returning_twice_counts_once(tmp_path):
     assert "stayed the same (0.00% change)" in text
     assert "| Standard | 10 s | 20 s | 40 s | 280 s | 1 of 2 | 50.0% |" in text
     assert "double in 0 of 6 individual minutes" in text
+
+    from datetime import datetime, timezone
+    from resource_monitoring.update_download_timeouts import update_working_decisions
+
+    decisions = tmp_path / "Working_Decisions.md"
+    decisions.write_text("# Working decisions\n\n## Earlier decision\n")
+    now = datetime(2026, 12, 6, 22, tzinfo=timezone.utc)
+    for _ in range(2):
+        update_working_decisions(decisions, tmp_path / "station_returns.tsv", trials[-1][0], now)
+    assert decisions.read_text().count("Waveform download limits") == 1
+    assert "**1, 2 and 1** of 2 expected" in decisions.read_text()
+    assert decisions.read_text().endswith("## Earlier decision\n")

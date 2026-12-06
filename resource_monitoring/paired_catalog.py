@@ -395,6 +395,10 @@ def render_event(row, preset, rebuild=False):
                 "",
                 "[Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)",
             ]
+            for array in usable_arrays:
+                figure = Path(array) / f"{name}_{array}_mainshock_and_calibration.png"
+                if (scratch / figure).is_file():
+                    lines.extend(["", f"![Mainshock and independent calibration earthquakes · {array}]({figure})"])
             if (scratch / "aftershock_checks/origin_search_coverage.tsv").is_file():
                 lines.append("[Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)")
     else:

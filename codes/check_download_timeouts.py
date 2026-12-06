@@ -264,6 +264,15 @@ def report(today, controls, work, test_times):
         "[November survey counts](timeout_yield.tsv) · [Stations verified in the November survey](available_stations.png) · [Timing individual transfers](timed_transfers.tsv)",
         "",
     ]
+    first = lines.index("## Which stations did we expect?")
+    by_minute = ["## Stations returning each minute", "",
+                 "| UTC minute | 280 s | 560 s | 840 s |", "|---|---:|---:|---:|"]
+    for stamp, counts in sorted(counts_by_minute.items()):
+        by_minute.append(f"| {stamp.replace('T', ' ').removesuffix('Z')} | {counts[1]:,} | {counts[2]:,} | {counts[3]:,} |")
+    by_minute += ["", f"Across all six minutes, {len(found[2] - found[1]):,} stations returned at double limits that did not return at standard limits. "
+                  f"{len(found[1] - found[2]):,} returned at standard but did not return at double. "
+                  "An archive can answer differently on successive requests for the same historical data.", ""]
+    lines[first:first] = by_minute
     (work / "README.md").write_text("\n".join(lines))
 
 

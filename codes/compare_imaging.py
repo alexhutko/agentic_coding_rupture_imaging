@@ -425,6 +425,10 @@ def run(args):
             # The reported default keeps its tested correction. Recompute the
             # uncorrected arm explicitly, changing only the station travel times.
             trials.append(("ordinary", standard[1], standard[2], prekeep, None))
+    elif opt["sebp_table"] and opt["auto_sebp_dir"] and not (args.no_media or args.spectral_only):
+        # The catalog calibration figure compares identical mainshock records with
+        # and without the tested station travel-time correction.
+        trials.append(("ordinary", standard[1], standard[2], prekeep, None))
     lobes, outlines, point_response = [], [], []
     peaks_rows = []
     counts = []
@@ -755,6 +759,16 @@ def run(args):
             ("calibration_assessment", calibration_note),
         ],
     )
+
+    if (opt["sebp_table"] and opt["auto_sebp_dir"] and not (args.no_media or args.spectral_only)
+            and any(v[0] == "ordinary" for v in trials)):
+        from bp_plots import array_name
+        from plot_event_calibration import draw, withheld_file
+        checks = withheld_file(opt["sebp_table"], opt["auto_sebp_dir"], ev["id"], args.array)
+        peaks = out / (prefix + "_peaks.tsv")
+        title = f"{str(ev['time'])[:10]} M{ev['mag']:.1f} " + bp_params.event_place(ev["time"], ev.get("place") or ev["id"])
+        draw(out / (prefix + "_mainshock_and_calibration"), ev, args.array, title,
+             array.get("region") or array_name(args.array), int(prekeep.sum()), peaks, peaks, checks)
 
 
 if __name__ == "__main__":

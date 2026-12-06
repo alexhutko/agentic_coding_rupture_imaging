@@ -327,15 +327,22 @@ def validate(event, array, roster, band, records, directory, model_cache):
     for name in ("sebp.tsv", "withheld.tsv", "locations.tsv", "calibration_period.txt"):
         (directory / name).unlink(missing_ok=True)
     pairs = []
+    quality = []
     for origin, picks, travel in records:
+        audit = dict(event=origin["id"], coherent_first_P=len(picks), result="", location_error_km="")
+        quality.append(audit)
         if len(picks) < 8:
+            audit["result"] = "Fewer than eight accepted first P arrivals"
             continue
         try:
             y, x, error, edge = locate(origin, picks, travel)
         except ValueError as exc:
             if "do not resolve" in str(exc):
+                audit["result"] = str(exc)
                 continue
             raise
+        audit["location_error_km"] = error
+        audit["result"] = "Reached search boundary" if edge else "Used in location test"
         if not edge:
             pairs.append(
                 dict(
@@ -348,6 +355,7 @@ def validate(event, array, roster, band, records, directory, model_cache):
                     uncorrected_offset_km=error,
                 )
             )
+    table(directory / "location_quality.tsv", ("event", "coherent_first_P", "result", "location_error_km"), quality)
     if pairs:
         table(directory / "locations.tsv", tuple(pairs[0]), pairs)
     if len(pairs) < 4:
@@ -537,7 +545,7 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                             raise
                         note = str(exc)
                 else:
-                    for filename in ("sebp.tsv", "band.tsv", "withheld.tsv", "locations.tsv", "calibration_period.txt"):
+                    for filename in ("sebp.tsv", "band.tsv", "withheld.tsv", "locations.tsv", "location_quality.tsv", "calibration_period.txt"):
                         (dest / filename).unlink(missing_ok=True)
                     note = reason
                 receipts.append((name, note))
