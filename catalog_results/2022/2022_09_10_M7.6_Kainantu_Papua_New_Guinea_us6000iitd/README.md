@@ -8,15 +8,17 @@ Station coverage for the M7.6 Kainantu Papua New Guinea earthquake. Color gives 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 134.4° | 7.543 | 78.6% |
-| +30 min | 32 | 30.4° | 7.577 | 64.8% |
-| +45 min | 36 | 30.4° | 7.576 | 65.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 134.4° | 7.543 | 7.6 | 78.6% |
+| +30 min | 32 | 30.4° | 7.577 | 7.6 | 64.8% |
+| +45 min | 36 | 30.4° | 7.576 | 7.6 | 65.3% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000iitd&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md)
 

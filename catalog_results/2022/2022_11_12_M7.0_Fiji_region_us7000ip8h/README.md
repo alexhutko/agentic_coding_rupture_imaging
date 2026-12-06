@@ -8,11 +8,13 @@ Station coverage for the M7.0 Fiji region earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | — |
-| +30 min | 7 | — | insufficient records | — |
-| +45 min | 5 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 3 | — | insufficient records | 7 | — |
+| +30 min | 7 | — | insufficient records | 7 | — |
+| +45 min | 5 | — | insufficient records | 7 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000ip8h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_11_12_M7.0_Fiji_region_us7000ip8h/2022_11_12_M7.0_Fiji_region_us7000ip8h_W_phase_station_fits.png)
 

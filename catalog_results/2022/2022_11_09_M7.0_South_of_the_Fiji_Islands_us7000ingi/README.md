@@ -8,11 +8,13 @@ Station coverage for the M7.0 South of the Fiji Islands earthquake. Color gives 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 3 | — | insufficient records | — |
-| +45 min | 6 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — | — |
+| +30 min | 3 | — | insufficient records | — | — |
+| +45 min | 6 | — | insufficient records | — | — |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000ingi&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi_W_phase_station_fits.png)
 
