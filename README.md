@@ -7,19 +7,19 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 06:20:01 UTC
-AI dollars, estimated  $764.77 cumulative | cap $1000
-AI time, estimated     max/standard 23.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              459.9479 core-h | now 46.5 busy | peak 51.9 | cap 50
-CPU allocation         48 reserved (48 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 06:30:01 UTC
+AI dollars, estimated  $771.14 cumulative | cap $1000
+AI time, estimated     max/standard 23.40 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              467.9175 core-h | now 48.1 busy | peak 51.9 | cap 50
+CPU allocation         49 reserved (49 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           369.44 GB | cap 500 GB
-Phase                  Changing production backprojection to N=3 and validating the
-                       eight-event stacking comparison.
-Native BP rebuild      37/401 completed | 37 imaged | 0 insufficient recordings | 0
+Project disk           371.50 GB | cap 500 GB
+Phase                  Checking third-root backprojection on the six reference earthquakes,
+                       Haiti and the Venezuela doublet.
+Native BP rebuild      55/401 completed | 55 imaged | 0 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 20/401 outcomes | 17 verified on GitHub
-BP archive on GitHub   395/401 earthquakes imaged | 9,074 figures | 2,076 movies | includes
+BP, MUSIC and CS        Full-resolution catalog 37/401 outcomes | 37 verified on GitHub
+BP archive on GitHub   395/401 earthquakes imaged | 9,126 figures | 2,089 movies | includes
                        earlier pages
 Current constraint     The N=2 jobs were stopped at the change of production default.
                        Third-root validation is in progress.
