@@ -1,0 +1,8 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+G.CAN.00	-35.3187	148.9963	28.35	250.39	23.97	unavailable
+G.PPTF.00	-17.5896	-149.5652	28.57	70.87	4.77	unavailable
+IU.GUMO.00	13.5893	144.8684	56.27	314.89	4.16	unavailable
+IU.MBWA.00	-21.159	119.7313	56.41	263.33	34.37	unavailable
+IU.NWAO.00	-32.9277	117.239	54.68	249.0	11.53	unavailable
+IU.PET.00	53.0233	158.6499	85.14	346.0	2.15	unavailable
+YT.BYRD.	-80.017	-119.4738	55.34	169.6	2.35	unavailable
