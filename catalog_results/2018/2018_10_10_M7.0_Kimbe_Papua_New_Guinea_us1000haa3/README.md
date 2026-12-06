@@ -8,15 +8,17 @@ Station coverage for the M7.0 Kimbe Papua New Guinea earthquake. Colors identify
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 134.9° | 6.949 | 34.3% |
-| +30 min | 13 | 90.2° | 6.958 | 44.0% |
-| +45 min | 15 | 90.2° | 6.939 | 44.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 134.9° | 6.949 | 7 | 34.3% |
+| +30 min | 13 | 90.2° | 6.958 | 7 | 44.0% |
+| +45 min | 15 | 90.2° | 6.939 | 7 | 44.6% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000haa3&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md)
 

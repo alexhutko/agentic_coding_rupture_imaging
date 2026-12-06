@@ -8,15 +8,17 @@ Station coverage for the M7.2 Pinotepa de Don Luis Mexico earthquake. Colors ide
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | — |
-| +30 min | 11 | 132.5° | 7.106 | 45.2% |
-| +45 min | 11 | 127.1° | 7.110 | 45.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | 7.2 | — |
+| +30 min | 11 | 132.5° | 7.106 | 7.2 | 45.2% |
+| +45 min | 11 | 127.1° | 7.110 | 7.2 | 45.0% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000d3km&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/full/README.md)
 

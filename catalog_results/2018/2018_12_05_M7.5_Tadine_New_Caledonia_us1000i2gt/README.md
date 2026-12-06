@@ -8,15 +8,17 @@ Station coverage for the M7.5 Tadine New Caledonia earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | — |
-| +30 min | 16 | 83.5° | 7.467 | 78.8% |
-| +45 min | 23 | 65.0° | 7.492 | 76.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | 7.5 | — |
+| +30 min | 16 | 83.5° | 7.467 | 7.5 | 78.8% |
+| +45 min | 23 | 65.0° | 7.492 | 7.5 | 76.8% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000i2gt&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/full/README.md)
 
