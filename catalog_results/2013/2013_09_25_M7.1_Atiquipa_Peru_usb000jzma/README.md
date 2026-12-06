@@ -4,7 +4,7 @@ Origin 2013-09-25T16:42:43.170000Z at -15.838°, -74.511°, depth 40.0 km. [USGS
 
 ![Stations retained by each array](Atiquipa_Peru_station_arrays.png)
 
-Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Atiquipa_Peru_station_arrays.pdf)
+Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Atiquipa_Peru_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_EU_az030.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 135. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 135. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_EU_az030.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_NA_az340.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 90. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_NA_az340.pdf)**
 

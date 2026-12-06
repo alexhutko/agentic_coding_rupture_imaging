@@ -2,7 +2,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1C	1	Seismic Characterization of Menengai Crater, Kenya	10.7914/SN/1C_2011	https://www.fdsn.org/networks/detail/1C_2011/
 3E	4	Mauritius Seismic Land Station	10.14470/8R7567391163	https://www.fdsn.org/networks/detail/3E_2012/
 6D	1	Telica Seismic and Deformation Network	10.7914/SN/6D_2009	https://www.fdsn.org/networks/detail/6D_2009/
-8G	15	MEJIPE	10.7914/SN/8G_2013	https://www.fdsn.org/networks/detail/8G_2013/
+8G	16	MEJIPE	10.7914/SN/8G_2013	https://www.fdsn.org/networks/detail/8G_2013/
 AF	2	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 BL	6	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
 C	4	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/

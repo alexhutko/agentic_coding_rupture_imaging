@@ -1,15 +1,15 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-1G	5	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
+1G	6	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
 2F	47	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2011/
 4A	3	Pollino Seismic Experiment	10.14470/9N904956	https://www.fdsn.org/networks/detail/4A_2012/
-5C	7	TIPTIMON TAJIKISTAN	10.14470/0P7567352807	https://www.fdsn.org/networks/detail/5C_2012/
-5T	9	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
+5C	6	TIPTIMON TAJIKISTAN	10.14470/0P7567352807	https://www.fdsn.org/networks/detail/5C_2012/
+5T	8	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
 6D	1	Telica Seismic and Deformation Network	10.7914/SN/6D_2009	https://www.fdsn.org/networks/detail/6D_2009/
 9J	1	Illgraben	10.14470/4W615776	https://www.fdsn.org/networks/detail/9J_2012/
 AG	1	Arkansas Seismic Network	10.7914/2eyr-kd92	https://www.fdsn.org/networks/detail/AG/
 BA	1	UniBAS		https://www.fdsn.org/networks/detail/BA/
 BE	2	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
-BS	4	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
+BS	3	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
 BW	1	BayernNetz	10.7914/SN/BW	https://www.fdsn.org/networks/detail/BW/
 CA	8	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
 CB	18	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
@@ -26,7 +26,7 @@ EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn
 EI	2	Irish National Seismic Network	10.7914/SN/EI	https://www.fdsn.org/networks/detail/EI/
 ES	24	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 ET	1	CERI Southern Appalachian Seismic Network	10.7914/878r-3059	https://www.fdsn.org/networks/detail/ET/
-G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+G	3	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GB	16	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
 GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 GO	4	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
@@ -36,7 +36,7 @@ HA	7	Hellenic Unified Seismological Network	10.7914/SN/HA	https://www.fdsn.org/n
 HE	3	Finnish National Seismic Network	10.14470/UR044600	https://www.fdsn.org/networks/detail/HE/
 HL	28	Hellenic Unified Seismological Network	10.7914/SN/HL	https://www.fdsn.org/networks/detail/HL/
 HP	6	Hellenic Unified Seismological Network	10.7914/SN/HP	https://www.fdsn.org/networks/detail/HP/
-HT	12	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
+HT	11	Hellenic Unified Seismological Network	10.7914/SN/HT	https://www.fdsn.org/networks/detail/HT/
 IB	21	IberArray	10.7914/SN/IB	https://www.fdsn.org/networks/detail/IB/
 IC	2	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	12	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/

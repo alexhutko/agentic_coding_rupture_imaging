@@ -1,4 +1,5 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-2F	46	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2011/
+2F	47	LONGMEN	10.14470/7S7567431325	https://www.fdsn.org/networks/detail/2F_2011/
+G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	2	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
 XA	23	GANSSER: Swiss BB seismic experiment in Bhutan	10.12686/sed/networks/xa	https://www.fdsn.org/networks/detail/XA_2013/
