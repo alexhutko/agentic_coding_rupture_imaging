@@ -12,7 +12,9 @@ The survey requested data at 00:00 and 12:00 UTC on November 27–29, 2026. At a
 
 ## Comparing the same stations
 
-A new test is underway. The daily control requests four randomly selected minutes, two from 14 days ago and two from 21 days ago. It allows ten times the standard timeouts. A permanent station joins the expected list if it returns HHZ or BHZ waveform samples at least once.
+The daily control requests four randomly selected minutes, two from 14 days ago and two from 21 days ago. It allows ten times the standard timeouts. A permanent station joins the expected list if it returns HHZ or BHZ waveform samples at least once.
+
+The four older minutes returned **5,480 distinct stations**. The weekly comparison is now requesting this list. [Expected stations](daily_expected_stations.tsv) · [Four control minutes and station counts](daily_control_minutes.tsv)
 
 The weekly test requests that same list at the same six times under standard, double and triple timeouts. Each setting goes first twice. EarthScope is asked first, followed by the other federated archives for missing stations. [Download rules](../../guides/data-acquisition.md)
 
