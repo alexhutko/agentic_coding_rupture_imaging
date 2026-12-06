@@ -1,10 +1,12 @@
-# 2024-12-05 · M7.0 Offshore Cape Mendocino California
+# 2024-12-05 · M7.0 Offshore Cape Mendocino, California
 
 2024-12-05. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md)
 
 ![Station arrays for Offshore Cape Mendocino California](2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651_station_arrays.png)
+
+![Radial migration for each array and method](2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651_rupture_velocity.png)
 
 Rupture migration by array · [BP](2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651_BP_fig5_arrays.pdf) · [MUSIC](2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651_MUSIC_fig5_arrays.pdf) · [CS](2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651_CS_fig5_arrays.pdf)
 

@@ -6,6 +6,8 @@
 
 ![Station arrays for Aykol China](2024_01_22_M7.0_Aykol_China_us7000lsze_station_arrays.png)
 
+![Radial migration for each array and method](2024_01_22_M7.0_Aykol_China_us7000lsze_rupture_velocity.png)
+
 Rupture migration by array · [BP](2024_01_22_M7.0_Aykol_China_us7000lsze_BP_fig5_arrays.pdf) · [MUSIC](2024_01_22_M7.0_Aykol_China_us7000lsze_MUSIC_fig5_arrays.pdf) · [CS](2024_01_22_M7.0_Aykol_China_us7000lsze_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

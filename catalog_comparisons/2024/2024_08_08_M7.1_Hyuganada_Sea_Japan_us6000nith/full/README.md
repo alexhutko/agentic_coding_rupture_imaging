@@ -1,10 +1,12 @@
-# 2024-08-08 · M7.1 Hyuganada Sea Japan
+# 2024-08-08 · M7.1 Hyuganada Sea, Japan
 
 2024-08-08. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md)
 
 ![Station arrays for Hyuganada Sea Japan](2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith_station_arrays.png)
+
+![Radial migration for each array and method](2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith_rupture_velocity.png)
 
 Rupture migration by array · [BP](2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith_BP_fig5_arrays.pdf) · [MUSIC](2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith_MUSIC_fig5_arrays.pdf) · [CS](2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith_CS_fig5_arrays.pdf)
 

@@ -1,10 +1,12 @@
-# 2024-01-01 · M7.5 Noto Peninsula Japan
+# 2024-01-01 · M7.5 Noto Peninsula, Japan
 
 2024-01-01. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md)
 
 ![Station arrays for Noto Peninsula Japan](2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_station_arrays.png)
+
+![Radial migration for each array and method](2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_rupture_velocity.png)
 
 Rupture migration by array · [BP](2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_BP_fig5_arrays.pdf) · [MUSIC](2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_MUSIC_fig5_arrays.pdf) · [CS](2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_CS_fig5_arrays.pdf)
 

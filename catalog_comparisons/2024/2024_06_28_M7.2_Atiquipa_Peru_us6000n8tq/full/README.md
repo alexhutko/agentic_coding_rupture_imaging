@@ -6,6 +6,8 @@
 
 ![Station arrays for Atiquipa Peru](2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq_station_arrays.png)
 
+![Radial migration for each array and method](2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq_rupture_velocity.png)
+
 Rupture migration by array · [BP](2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq_BP_fig5_arrays.pdf) · [MUSIC](2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq_MUSIC_fig5_arrays.pdf) · [CS](2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
