@@ -99,6 +99,19 @@ def current_root_roster(output, reference):
     return True
 
 
+def has_peak_amplitude_panel(figure):
+    """Older root comparisons plotted migration alone on the lower axes."""
+    from pypdf import PdfReader
+    from pypdf.errors import PdfReadError
+
+    try:
+        with figure.open("rb") as stream:
+            page = PdfReader(stream).pages[0]
+            return "Relative peak amplitude" in " ".join(page.extract_text().split())
+    except (OSError, ValueError, IndexError, PdfReadError):
+        return False
+
+
 def current_movie(movie, magnitude):
     if not movie.is_file():
         return False
@@ -173,6 +186,7 @@ def year_figures(year, publish, only_event=None, page_only=False):
             if (
                 not all(p.is_file() and p.stat().st_size > 0 for p in expected)
                 or not current_root_roster(expected[-1], roster)
+                or not has_peak_amplitude_panel(out / (prefix + "roots.pdf"))
                 or not current_movie(movie, magnitude)
             ):
                 if page_only:

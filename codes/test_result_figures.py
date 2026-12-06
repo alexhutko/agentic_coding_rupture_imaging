@@ -14,6 +14,22 @@ from compare_earthscope import read_station_list
 
 
 class ResultFigureTests(unittest.TestCase):
+    def test_root_comparison_requires_the_amplitude_history(self):
+        from resource_monitoring.bp_root_catalog import has_peak_amplitude_panel
+
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "roots.pdf"
+            fig, axes = plt.subplots()
+            try:
+                axes.set_ylabel("Epicentral distance (km)")
+                fig.savefig(path)
+                self.assertFalse(has_peak_amplitude_panel(path))
+                axes.set_ylabel("Relative peak amplitude")
+                fig.savefig(path)
+                self.assertTrue(has_peak_amplitude_panel(path))
+            finally:
+                plt.close(fig)
+
     def test_event_page_leads_with_integral_and_migration_once(self):
         from resource_monitoring.refresh_event_overview import lead_with_rupture_images
 

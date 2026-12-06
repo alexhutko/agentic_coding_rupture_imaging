@@ -232,7 +232,9 @@ def compare_pair(f1, f2, p1, p2, geometry, times, valid):
 
 
 def run(args):
-    directory, bounds, end = (args.event, None, None) if args.event_dir else REFERENCES.get(args.event, (args.event, None, None))
+    # A named reference retains its published map bounds, source duration and
+    # catalog identifier when its saved P alignment is read from another directory.
+    directory, bounds, end = REFERENCES.get(args.event, (args.event, None, None))
     project = args.project.resolve()
     event = args.event_dir or project / "results/backprojection" / directory
     alignment = event / "alignment.json"
