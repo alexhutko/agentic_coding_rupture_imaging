@@ -3,7 +3,13 @@
 from datetime import date, timedelta
 
 from check_download_timeouts import reference_minutes, report
-from survey_broadband import write_table
+from survey_broadband import archive_root, write_table
+
+
+def test_archive_hostname_beginning_with_fdsnws():
+    service = "https://fdsnws.example.es/fdsnws/dataselect/1/query"
+    assert archive_root(service) == "https://fdsnws.example.es"
+    assert archive_root("https://example.org/archive/") == "https://example.org/archive"
 
 
 def test_daily_reference_minutes():
@@ -68,4 +74,5 @@ def test_station_returning_twice_counts_once(tmp_path):
         update_working_decisions(decisions, tmp_path / "station_returns.tsv", trials[-1][0], now)
     assert decisions.read_text().count("Waveform download limits") == 1
     assert "**1, 2 and 1** of 2 expected" in decisions.read_text()
+    assert "over 1% more stations in 6 of 6" in decisions.read_text()
     assert decisions.read_text().endswith("## Earlier decision\n")

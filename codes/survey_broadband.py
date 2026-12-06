@@ -23,7 +23,12 @@ from download_queue import DownloadRun, center_name
 from federated import Cache, Federation, EARTHSCOPE_WAVEFORM, read_mseed
 from plot_available_stations import permanent_network
 
-ES = EARTHSCOPE_WAVEFORM.split("/fdsnws")[0]
+def archive_root(service):
+    """Strip an FDSN service path while retaining hostnames beginning with fdsnws."""
+    return service.partition("/fdsnws/")[0].rstrip("/")
+
+
+ES = archive_root(EARTHSCOPE_WAVEFORM)
 FIELDS = (
     "network",
     "station",
@@ -76,7 +81,7 @@ def inventory(root, days, out):
                 continue
             service = host or fed.service(None, None, n, s, l, ch, dc) or ES
             site = (n, s, l or "--", ch, float(lat), float(lon))
-            answer[(*site, service.split("/fdsnws")[0].rstrip("/"))] = True
+            answer[(*site, archive_root(service))] = True
 
     # A routing outage must not remove EarthScope's own national networks.
     try:

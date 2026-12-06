@@ -1,5 +1,7 @@
 # How long should a waveform request wait?
 
+**Correction to the station list.** The Spanish archive address was cut short when the station inventory was built. Rechecking the four 10× control minutes recovered 59 additional stations, bringing the verified list from 5,480 to 5,539. The two Spanish stations on the original list returned in all 18 searches. The measurements below used the original list. All 18 searches are being repeated with the corrected list. [Spanish station check](fallback_archive_check.tsv)
+
 When the time allowed for each request and the whole search was doubled, the number of stations returning waveforms increased by 0.07%. When both were tripled, it increased by 0.07%. Each station counts once, even if it returned all six minutes.
 
 | Request timeouts | Time to connect | Wait for data | Maximum time per request | Time for the whole search | Stations that returned data | Share of expected stations |

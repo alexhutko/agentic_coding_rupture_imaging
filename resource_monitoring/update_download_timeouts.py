@@ -24,22 +24,34 @@ def update_working_decisions(page, station_returns, week, completed):
     with station_returns.open() as stream:
         reader = csv.DictReader(stream, delimiter="\t")
         fields = reader.fieldnames or []
-        columns = [[name for name in fields if name.endswith(f"_{factor}x")] for factor in (1, 2, 3)]
-        if any(len(names) != 6 for names in columns):
+        minutes = sorted(name[:-3] for name in fields if name.endswith("_1x"))
+        columns = [[f"{minute}_{factor}x" for minute in minutes] for factor in (1, 2, 3)]
+        if len(minutes) != 6 or any(name not in fields for row in columns for name in row):
             raise ValueError("Working decisions needs six completed minutes at each setting")
         totals = [0, 0, 0]
+        per_minute = [[0] * len(minutes) for _ in columns]
         expected = 0
         for row in reader:
             expected += 1
             for i, names in enumerate(columns):
-                totals[i] += any(row[name] == "1" for name in names)
+                returns = [row[name] == "1" for name in names]
+                totals[i] += any(returns)
+                for j, returned in enumerate(returns):
+                    per_minute[i][j] += returned
     if not expected:
         raise ValueError("No stations in the completed timeout comparison")
+    paired = [(a, b) for a, b in zip(per_minute[0], per_minute[1], strict=True) if a]
+    differences = [(b / a - 1) * 100 for a, b in paired]
+    single_minute = ""
+    if paired:
+        gained = sum(100 * b > 101 * a for a, b in paired)
+        single_minute = (f"For individual minutes, doubling returned over 1% more stations in {gained} of "
+                         f"{len(paired)}. Changes ranged from {min(differences):.1f}% to {max(differences):.1f}%. ")
     line = (f"## {completed:%Y-%m-%d %H:%M} UTC · Waveform download limits\n\n"
             f"{marker}\n"
             f"For the test week ending {week}, **{totals[0]:,}, {totals[1]:,} and {totals[2]:,}** of "
             f"{expected:,} expected stations returned waveforms at the standard, double and triple limits. "
-            "The searches had 280, 560 and 840 seconds, respectively. "
+            f"The searches had 280, 560 and 840 seconds, respectively. {single_minute}"
             "[Six minutes and station counts](validation/download-timeouts/README.md)\n\n")
     title, separator, body = original.partition("\n\n")
     if not separator:
