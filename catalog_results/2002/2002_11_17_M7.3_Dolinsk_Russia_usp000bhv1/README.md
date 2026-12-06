@@ -8,15 +8,17 @@ Station coverage for the M7.3 Dolinsk Russia earthquake. Colors identify the reg
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 115.9° | 7.264 | 94.5% |
-| +30 min | 16 | 78.4° | 7.255 | 88.9% |
-| +45 min | 21 | 48.3° | 7.253 | 80.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 115.9° | 7.264 | 7.3 | 94.5% |
+| +30 min | 16 | 78.4° | 7.255 | 7.3 | 88.9% |
+| +45 min | 21 | 48.3° | 7.253 | 7.3 | 80.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bhv1&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/full/README.md)
 

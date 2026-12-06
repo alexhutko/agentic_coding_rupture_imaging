@@ -8,15 +8,17 @@ Station coverage for the M7.9 Denali Fault, Alaska earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 17 | 55.8° | 8.238 | 57.0% |
-| +45 min | 31 | 46.9° | 8.161 | 55.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7.9 | — |
+| +30 min | 17 | 55.8° | 8.238 | 7.9 | 57.0% |
+| +45 min | 31 | 46.9° | 8.161 | 7.9 | 55.1% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak002e435qpj&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.md)
 

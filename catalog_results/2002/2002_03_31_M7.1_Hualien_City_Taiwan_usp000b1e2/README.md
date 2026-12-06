@@ -8,11 +8,13 @@ Station coverage for the M7.1 Hualien City Taiwan earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 1 | — | insufficient records | — |
-| +30 min | 1 | — | insufficient records | — |
-| +45 min | 4 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 1 | — | insufficient records | 7 | — |
+| +30 min | 1 | — | insufficient records | 7 | — |
+| +45 min | 4 | — | insufficient records | 7 | — |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000b1e2&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2_W_phase_station_fits.png)
 

@@ -8,15 +8,17 @@ Station coverage for the M7.1 Merizo Village Guam earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 6 | — | insufficient records | — |
-| +45 min | 8 | 127.7° | 6.890 | 54.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7 | — |
+| +30 min | 6 | — | insufficient records | 7 | — |
+| +45 min | 8 | 127.7° | 6.890 | 7 | 54.7% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000b37m&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/full/README.md)
 

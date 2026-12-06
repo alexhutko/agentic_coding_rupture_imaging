@@ -8,15 +8,17 @@ Station coverage for the M7.7 Fiji region earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 14 | 93.0° | 7.627 | 84.3% |
-| +45 min | 21 | 93.0° | 7.621 | 81.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7.6 | — |
+| +30 min | 14 | 93.0° | 7.627 | 7.6 | 84.3% |
+| +45 min | 21 | 93.0° | 7.621 | 7.6 | 81.4% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ba6g&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_08_19_M7.7_Fiji_region_usp000ba6g/2002_08_19_M7.7_Fiji_region_usp000ba6g_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/full/README.md)
 

@@ -8,11 +8,13 @@ Station coverage for the M7.2 Port Vila Vanuatu earthquake. Colors identify the 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 1 | — | insufficient records | — |
-| +30 min | 1 | — | insufficient records | — |
-| +45 min | 2 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 1 | — | insufficient records | 7.2 | — |
+| +30 min | 1 | — | insufficient records | 7.2 | — |
+| +45 min | 2 | — | insufficient records | 7.2 | — |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000avpw&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_W_phase_station_fits.png)
 
