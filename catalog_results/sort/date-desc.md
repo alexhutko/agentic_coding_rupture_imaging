@@ -167,37 +167,37 @@ Sorted by date (utc), descending.
 | 2015-06-17 | [Southern Mid Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/README.md) | 7.0 | 10 | 2 |
 | 2015-05-30 | [Bonin Islands Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 38 | 9 |
 | 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/README.md) | 7.3 | 30 | 7 |
-| 2015-05-07 | [Panguna Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | 7.1 | 10 | 2 |
-| 2015-05-05 | [Kokopo Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/README.md) | 7.5 | 14 | 3 |
+| 2015-05-07 | [Panguna Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | 7.1 | 14 | 3 |
+| 2015-05-05 | [Kokopo Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/README.md) | 7.5 | 18 | 4 |
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 14 | 3 |
-| 2015-03-29 | [Kokopo Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/README.md) | 7.5 | 22 | 5 |
-| 2015-02-27 | [Maumere Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 30 | 7 |
-| 2015-02-13 | [Northern Mid Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 26 | 6 |
-| 2014-11-15 | [Ternate Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 34 | 8 |
-| 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | 7.1 | 18 | 4 |
-| 2014-10-14 | [Intipuca El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) | 7.3 | 18 | 4 |
+| 2015-03-29 | [Kokopo Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/README.md) | 7.5 | 26 | 6 |
+| 2015-02-27 | [Maumere Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 38 | 9 |
+| 2015-02-13 | [Northern Mid Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 30 | 7 |
+| 2014-11-15 | [Ternate Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 38 | 9 |
+| 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | 7.1 | 26 | 6 |
+| 2014-10-14 | [Intipuca El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) | 7.3 | 22 | 5 |
 | 2014-10-09 | [Southern East Pacific Rise](../2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) | 7.0 | 22 | 5 |
-| 2014-06-23 | [Rat Islands Aleutian Islands Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | 22 | 5 |
-| 2014-04-19 | [Panguna Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | 14 | 3 |
+| 2014-06-23 | [Rat Islands Aleutian Islands Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | 26 | 6 |
+| 2014-04-19 | [Panguna Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | 18 | 4 |
 | 2014-04-18 | [Coyuquilla Norte Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/README.md) | 7.2 | 18 | 4 |
-| 2014-04-13 | [Kirakira Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | 7.4 | 18 | 4 |
-| 2014-04-12 | [Kirakira Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md) | 7.6 | 22 | 5 |
-| 2014-04-11 | [Panguna Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | 7.1 | 22 | 5 |
+| 2014-04-13 | [Kirakira Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | 7.4 | 22 | 5 |
+| 2014-04-12 | [Kirakira Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md) | 7.6 | 26 | 6 |
+| 2014-04-11 | [Panguna Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | 7.1 | 26 | 6 |
 | 2014-04-03 | [Iquique Chile](../2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/README.md) | 7.7 | 18 | 4 |
 | 2014-04-01 | [Iquique, Chile](../2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/README.md) | 8.2 | 10 | 2 |
 | 2013-11-25 | [Falkland Islands region](../2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) | 7.0 | 10 | 2 |
-| 2013-11-17 | [Scotia Sea](../2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md) | 7.7 | 14 | 3 |
-| 2013-10-25 | [Off the east coast of Honshu Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | 26 | 6 |
+| 2013-11-17 | [Scotia Sea](../2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md) | 7.7 | 18 | 4 |
+| 2013-10-25 | [Off the east coast of Honshu Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | 30 | 7 |
 | 2013-10-15 | [Sagbayan Philippines](../2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/README.md) | 7.1 | 14 | 3 |
 | 2013-09-25 | [Atiquipa Peru](../2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/README.md) | 7.1 | 10 | 2 |
-| 2013-09-24 | [Bela Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 22 | 5 |
-| 2013-08-30 | [Atka Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) | 7.0 | 18 | 4 |
+| 2013-09-24 | [Bela Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 26 | 6 |
+| 2013-08-30 | [Atka Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) | 7.0 | 22 | 5 |
 | 2013-07-15 | [South Sandwich Islands region](../2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) | 7.3 | 18 | 4 |
 | 2013-07-07 | [Kokopo Papua New Guinea](../2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/README.md) | 7.3 | 22 | 5 |
-| 2013-05-24 | [Sea of Okhotsk](../2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) | 8.3 | 22 | 5 |
+| 2013-05-24 | [Sea of Okhotsk](../2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) | 8.3 | 26 | 6 |
 | 2013-05-23 | [Vaini Tonga](../2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | 7.4 | 14 | 3 |
 | 2013-04-19 | [Kurilsk Russia](../2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 7.2 | 26 | 6 |
-| 2013-04-16 | [Kh sh Iran](../2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) | 7.7 | 30 | 7 |
+| 2013-04-16 | [Kh sh Iran](../2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) | 7.7 | 38 | 9 |
 | 2013-04-06 | [Abepura Indonesia](../2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/README.md) | 7.0 | 34 | 8 |
 | 2013-02-08 | [Lata Solomon Islands](../2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/README.md) | 7.1 | 14 | 3 |
 | 2013-02-06 | [Santa Cruz Islands](../2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.md) | 8.0 | 10 | 2 |

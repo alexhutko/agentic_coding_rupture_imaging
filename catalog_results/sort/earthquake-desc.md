@@ -26,7 +26,7 @@ Sorted by earthquake, descending.
 | 2003-05-26 | [Tobelo Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/README.md) | 7.0 | 22 | 5 |
 | 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 38 | 9 |
 | 2019-11-14 | [Ternate Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/README.md) | 7.1 | 34 | 8 |
-| 2014-11-15 | [Ternate Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 34 | 8 |
+| 2014-11-15 | [Ternate Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 38 | 9 |
 | 2007-01-21 | [Ternate Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) | 7.5 | 26 | 6 |
 | 2001-02-24 | [Ternate Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/README.md) | 7.1 | 30 | 7 |
 | 2023-04-24 | [Teluk Dalam Indonesia](../2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/README.md) | 7.1 | 10 | 2 |
@@ -88,9 +88,9 @@ Sorted by earthquake, descending.
 | 2004-09-05 | [Shing Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) | 7.2 | 42 | 10 |
 | 2004-09-05 | [Shing Japan](../2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/README.md) | 7.4 | 38 | 9 |
 | 2020-03-25 | [Severo Kurilsk Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md) | 7.5 | 22 | 5 |
-| 2013-05-24 | [Sea of Okhotsk](../2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) | 8.3 | 22 | 5 |
+| 2013-05-24 | [Sea of Okhotsk](../2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) | 8.3 | 26 | 6 |
 | 2008-07-05 | [Sea of Okhotsk](../2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) | 7.7 | 42 | 10 |
-| 2013-11-17 | [Scotia Sea](../2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md) | 7.7 | 14 | 3 |
+| 2013-11-17 | [Scotia Sea](../2013/2013_11_17_M7.7_Scotia_Sea_usb000l0gq/README.md) | 7.7 | 18 | 4 |
 | 2006-08-20 | [Scotia Sea](../2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/README.md) | 7.0 | 14 | 3 |
 | 2003-08-04 | [Scotia Sea](../2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/README.md) | 7.6 | 10 | 2 |
 | 2009-02-11 | [Sarangani Philippines](../2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/README.md) | 7.2 | 38 | 9 |
@@ -115,7 +115,7 @@ Sorted by earthquake, descending.
 | 2004-11-22 | [Riverton New Zealand](../2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/README.md) | 7.1 | 18 | 4 |
 | 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/README.md) | 7.1 | 18 | 4 |
 | 2007-08-08 | [Rengasdengklok Indonesia](../2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) | 7.5 | 34 | 8 |
-| 2014-06-23 | [Rat Islands Aleutian Islands Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | 22 | 5 |
+| 2014-06-23 | [Rat Islands Aleutian Islands Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | 26 | 6 |
 | 2003-11-17 | [Rat Islands Aleutian Islands Alaska](../2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md) | 7.8 | 30 | 7 |
 | 2003-03-17 | [Rat Islands Aleutian Islands Alaska](../2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/README.md) | 7.1 | 26 | 6 |
 | 2016-12-25 | [Quellon Chile](../2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 14 | 3 |
@@ -153,9 +153,9 @@ Sorted by earthquake, descending.
 | 2009-09-30 | [Pariaman Indonesia](../2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/README.md) | 7.6 | 26 | 6 |
 | 2010-07-23 | [Panubigan Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/README.md) | 7.5 | 26 | 6 |
 | 2017-01-22 | [Panguna Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) | 7.9 | 22 | 5 |
-| 2015-05-07 | [Panguna Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | 7.1 | 10 | 2 |
-| 2014-04-19 | [Panguna Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | 14 | 3 |
-| 2014-04-11 | [Panguna Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | 7.1 | 22 | 5 |
+| 2015-05-07 | [Panguna Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) | 7.1 | 14 | 3 |
+| 2014-04-19 | [Panguna Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | 18 | 4 |
+| 2014-04-11 | [Panguna Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | 7.1 | 26 | 6 |
 | 2025-03-30 | [Pangai Tonga](../2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/README.md) | 7.0 | 10 | 2 |
 | 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 34 | 8 |
 | 2019-02-22 | [Palora Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 26 | 6 |
@@ -166,10 +166,10 @@ Sorted by earthquake, descending.
 | 2009-03-19 | [Ohonua Tonga](../2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 22 | 5 |
 | 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) | 7.0 | 26 | 6 |
 | 2012-01-10 | [Off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | 7.2 | 34 | 8 |
-| 2013-10-25 | [Off the east coast of Honshu Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | 26 | 6 |
+| 2013-10-25 | [Off the east coast of Honshu Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | 30 | 7 |
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) | 7.5 | 14 | 3 |
 | 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) | 8.0 | 22 | 5 |
-| 2015-02-13 | [Northern Mid Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 26 | 6 |
+| 2015-02-13 | [Northern Mid Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 30 | 7 |
 | 2016-08-29 | [North of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
 | 2016-04-28 | [Norsup Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 7.0 | 14 | 3 |
 | 2021-08-14 | [Nippes Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 7.2 | 18 | 4 |
@@ -201,7 +201,7 @@ Sorted by earthquake, descending.
 | 2010-05-09 | [Meulaboh Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) | 7.2 | 30 | 7 |
 | 2010-09-03 | [Methven New Zealand](../2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/README.md) | 7.0 | 10 | 2 |
 | 2002-04-26 | [Merizo Village Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/README.md) | 7.1 | 22 | 5 |
-| 2015-02-27 | [Maumere Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 30 | 7 |
+| 2015-02-27 | [Maumere Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 38 | 9 |
 | 2010-02-27 | [Maule, Chile](../2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) | 8.8 | 30 | 7 |
 | 2004-11-11 | [Maubara Timor Leste](../2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/README.md) | 7.5 | 18 | 4 |
 | 2017-09-19 | [Matzaco Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/README.md) | 7.1 | 18 | 4 |
@@ -238,21 +238,21 @@ Sorted by earthquake, descending.
 | 2017-07-17 | [Komandorskiye Ostrova Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 7.7 | 30 | 7 |
 | 2019-05-14 | [Kokopo Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) | 7.6 | 26 | 6 |
 | 2016-12-17 | [Kokopo Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 7.9 | 10 | 2 |
-| 2015-05-05 | [Kokopo Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/README.md) | 7.5 | 14 | 3 |
-| 2015-03-29 | [Kokopo Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/README.md) | 7.5 | 22 | 5 |
+| 2015-05-05 | [Kokopo Papua New Guinea](../2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/README.md) | 7.5 | 18 | 4 |
+| 2015-03-29 | [Kokopo Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/README.md) | 7.5 | 26 | 6 |
 | 2013-07-07 | [Kokopo Papua New Guinea](../2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/README.md) | 7.3 | 22 | 5 |
 | 2005-09-09 | [Kokopo Papua New Guinea](../2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/README.md) | 7.6 | 30 | 7 |
 | 2000-11-17 | [Kokopo Papua New Guinea](../2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/README.md) | 7.8 | 14 | 3 |
 | 2000-11-16 | [Kokopo Papua New Guinea](../2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/README.md) | 7.8 | 18 | 4 |
 | 2000-10-29 | [Kokopo Papua New Guinea](../2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/README.md) | 7.0 | 18 | 4 |
 | 2016-12-08 | [Kirakira Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 7.8 | 5 | 1 |
-| 2014-04-13 | [Kirakira Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | 7.4 | 18 | 4 |
-| 2014-04-12 | [Kirakira Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md) | 7.6 | 22 | 5 |
+| 2014-04-13 | [Kirakira Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | 7.4 | 22 | 5 |
+| 2014-04-12 | [Kirakira Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/README.md) | 7.6 | 26 | 6 |
 | 2003-01-20 | [Kirakira Solomon Islands](../2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/README.md) | 7.3 | 22 | 5 |
 | 2018-10-10 | [Kimbe Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) | 7.0 | 22 | 5 |
 | 2010-08-04 | [Kimbe Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/README.md) | 7.0 | 30 | 7 |
 | 2001-10-31 | [Kimbe Papua New Guinea](../2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/README.md) | 7.0 | 10 | 2 |
-| 2013-04-16 | [Kh sh Iran](../2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) | 7.7 | 30 | 7 |
+| 2013-04-16 | [Kh sh Iran](../2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) | 7.7 | 38 | 9 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.md) | 8.1 | 14 | 3 |
 | 2011-07-06 | [Kermadec Islands region · Too few usable stations for an array](../2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/README.md) | 7.6 | 0 | 0 |
 | 2023-03-16 | [Kermadec Islands region](../2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/README.md) | 7.0 | 14 | 3 |
@@ -289,7 +289,7 @@ Sorted by earthquake, descending.
 | 2014-04-01 | [Iquique, Chile](../2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/README.md) | 8.2 | 10 | 2 |
 | 2014-04-03 | [Iquique Chile](../2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/README.md) | 7.7 | 18 | 4 |
 | 2005-06-13 | [Iquique Chile](../2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/README.md) | 7.8 | 22 | 5 |
-| 2014-10-14 | [Intipuca El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) | 7.3 | 18 | 4 |
+| 2014-10-14 | [Intipuca El Salvador](../2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) | 7.3 | 22 | 5 |
 | 2001-10-12 | [Inarajan Village Guam](../2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/README.md) | 7.0 | 26 | 6 |
 | 2018-08-24 | [Inapari Peru](../2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/README.md) | 7.1 | 22 | 5 |
 | 2015-11-24 | [Inapari Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/README.md) | 7.6 | 18 | 4 |
@@ -326,7 +326,7 @@ Sorted by earthquake, descending.
 | 2011-06-24 | [Fox Islands Aleutian Islands Alaska](../2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/README.md) | 7.3 | 14 | 3 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) | 7.3 | 26 | 6 |
 | 2022-11-12 | [Fiji region](../2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/README.md) | 7.0 | 10 | 2 |
-| 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | 7.1 | 18 | 4 |
+| 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | 7.1 | 26 | 6 |
 | 2011-09-15 | [Fiji region](../2011/2011_09_15_M7.3_Fiji_region_usp000j83e/README.md) | 7.3 | 10 | 2 |
 | 2006-01-02 | [Fiji region](../2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/README.md) | 7.2 | 46 | 11 |
 | 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 18 | 4 |
@@ -370,7 +370,7 @@ Sorted by earthquake, descending.
 | 2001-02-13 | [Bengkulu Indonesia](../2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/README.md) | 7.4 | 22 | 5 |
 | 2000-06-04 | [Bengkulu Indonesia](../2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/README.md) | 7.9 | 22 | 5 |
 | 2007-09-12 | [Bengkulu](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md) | 8.4 | 34 | 8 |
-| 2013-09-24 | [Bela Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 22 | 5 |
+| 2013-09-24 | [Bela Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 26 | 6 |
 | 2007-11-29 | [Basse Pointe Martinique](../2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) | 7.4 | 30 | 7 |
 | 2021-11-28 | [Barranca Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md) | 7.5 | 14 | 3 |
 | 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 18 | 4 |
@@ -389,7 +389,7 @@ Sorted by earthquake, descending.
 | 2024-01-22 | [Aykol China](../2024/2024_01_22_M7.0_Aykol_China_us7000lsze/README.md) | 7.0 | 22 | 5 |
 | 2007-09-30 | [Auckland Islands New Zealand region](../2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/README.md) | 7.4 | 14 | 3 |
 | 2026-11-30 | [Attu Station Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) | 7.4 | 38 | 9 |
-| 2013-08-30 | [Atka Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) | 7.0 | 18 | 4 |
+| 2013-08-30 | [Atka Alaska](../2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) | 7.0 | 22 | 5 |
 | 2024-06-28 | [Atiquipa Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/README.md) | 7.2 | 18 | 4 |
 | 2018-01-14 | [Atiquipa Peru](../2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/README.md) | 7.1 | 30 | 7 |
 | 2013-09-25 | [Atiquipa Peru](../2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/README.md) | 7.1 | 10 | 2 |
