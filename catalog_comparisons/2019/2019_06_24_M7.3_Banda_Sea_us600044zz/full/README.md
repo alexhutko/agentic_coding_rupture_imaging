@@ -6,6 +6,8 @@
 
 ![Station arrays for Banda Sea](2019_06_24_M7.3_Banda_Sea_us600044zz_station_arrays.png)
 
+![Radial migration for each array and method](2019_06_24_M7.3_Banda_Sea_us600044zz_rupture_velocity.png)
+
 Rupture migration by array · [BP](2019_06_24_M7.3_Banda_Sea_us600044zz_BP_fig5_arrays.pdf) · [MUSIC](2019_06_24_M7.3_Banda_Sea_us600044zz_MUSIC_fig5_arrays.pdf) · [CS](2019_06_24_M7.3_Banda_Sea_us600044zz_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
