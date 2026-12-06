@@ -1,0 +1,8 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+G.RER.00	-21.1712	55.7399	78.16	248.63	2.43	unavailable
+IC.QIZ.00	19.0291	109.8445	30.25	311.61	3.25	unavailable
+IU.CTAO.00	-20.0882	146.2545	23.07	147.49	8.02	unavailable
+IU.YSS.00	46.9587	142.7604	48.17	8.69	4.28	unavailable
+G.NOUC.	-22.0986	166.3066	38.54	125.83	2.23	unavailable
+PS.PATS.	6.8367	158.3152	26.05	72.92	2.3	unavailable
+YV.NSKI.	60.6622	-151.277	83.48	28.67	2.72	unavailable
