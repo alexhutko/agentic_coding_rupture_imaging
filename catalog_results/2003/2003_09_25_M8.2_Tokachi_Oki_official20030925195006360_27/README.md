@@ -1,10 +1,22 @@
-# 2003-09-25 · M8.2 Tokachi-Oki
+# M8.2 Tokachi-Oki · 2003-09-25
 
 Origin 2003-09-25T19:50:06.360000Z at 41.815°, 143.910°, depth 27.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20030925195006360_27) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.pdf)
 
 ![Stations retained by each array](Tokachi_Oki_station_arrays.png)
 
 Station coverage for the M8.2 Tokachi Oki earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tokachi_Oki_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 12 | 63.9° | 8.247 | 82.3% |
+| +30 min | 25 | 40.0° | 8.226 | 71.9% |
+| +45 min | 30 | 38.2° | 8.222 | 71.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md)
 

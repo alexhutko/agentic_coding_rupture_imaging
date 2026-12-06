@@ -6,6 +6,18 @@ Origin 2003-06-20T06:19:38.910000Z at -7.606°, -71.722°, depth 558.1 km. [USGS
 
 Station coverage for the M7.1 Cruzeiro do Sul Brazil earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Cruzeiro_do_Sul_Brazil_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | — |
+| +30 min | 7 | — | insufficient records | — |
+| +45 min | 9 | 91.8° | 7.034 | 72.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/full/README.md)
 
 Cruzeiro do Sul Brazil. Figure 5. All arrays for the event of 2003-06-20T06:19:38 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Cruzeiro_do_Sul_Brazil_fig5_arrays.pdf)
