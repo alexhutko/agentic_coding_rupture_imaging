@@ -1,13 +1,13 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
-4O	14	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
-6C	25	Myanmar subduction to collision imaging array	10.14470/1P7564636194	https://www.fdsn.org/networks/detail/6C_2018/
+4O	18	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
+6C	26	Myanmar subduction to collision imaging array	10.14470/1P7564636194	https://www.fdsn.org/networks/detail/6C_2018/
 7A	10	CATENA	10.14470/2N7564774946	https://www.fdsn.org/networks/detail/7A_2019/
 7S	6	Dense Westland Arrays Researching Fault Segmentation: What controls earthquake segmentation along New Zealand's Alpine Fault?	10.7914/SN/8N_2019	https://www.fdsn.org/networks/detail/7S_2019/
 AK	40	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	6	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
 AU	4	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	42	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
-CB	14	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+CB	18	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CK	1	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
 G	6	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	1	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/

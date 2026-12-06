@@ -1,6 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1T	1	Temporal seismological network Mayotte	10.15778/resif.1t2018	https://www.fdsn.org/networks/detail/1T_2018/
-4O	13	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
+4O	19	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
 6C	27	Myanmar subduction to collision imaging array	10.14470/1P7564636194	https://www.fdsn.org/networks/detail/6C_2018/
 7A	9	CATENA	10.14470/2N7564774946	https://www.fdsn.org/networks/detail/7A_2019/
 7S	7	Dense Westland Arrays Researching Fault Segmentation: What controls earthquake segmentation along New Zealand's Alpine Fault?	10.7914/SN/8N_2019	https://www.fdsn.org/networks/detail/7S_2019/
@@ -31,8 +31,9 @@ PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 PT	1	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
 QM	2	Comoros Archipelago Seismic and Volcano Network	10.18715/MAYOTTE.QM	https://www.fdsn.org/networks/detail/QM/
 RM	1	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
-S1	11	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+S1	13	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 TA	81	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TJ	4	Tajikistan National Seismic Network	10.7914/SN/TJ	https://www.fdsn.org/networks/detail/TJ/
 TM	3	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
+TQ	1	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
 ZF	1	Riviere des Pluies	10.15778/RESIF.ZF2015	https://www.fdsn.org/networks/detail/ZF_2015/

@@ -6,6 +6,18 @@ Origin 2019-05-06T21:19:37.983000Z at -6.975°, 146.449°, depth 146.0 km. [USGS
 
 Station coverage for the M7.1 Bulolo Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bulolo_Papua_New_Guinea_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | — |
+| +30 min | 17 | 67.8° | 7.112 | 60.1% |
+| +45 min | 19 | 88.2° | 7.118 | 72.5% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md)
 
 Bulolo Papua New Guinea. Figure 5. All arrays for the event of 2019-05-06T21:19:37 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Bulolo_Papua_New_Guinea_fig5_arrays.pdf)
