@@ -1,0 +1,182 @@
+time_s	n_half_power_lobes	main_lobe_cells	fraction_inside_array_response	assessment
+-30	0	0	nan	below threshold
+-29	0	0	nan	below threshold
+-28	0	0	nan	below threshold
+-27	0	0	nan	below threshold
+-26	0	0	nan	below threshold
+-25	0	0	nan	below threshold
+-24	0	0	nan	below threshold
+-23	0	0	nan	below threshold
+-22	0	0	nan	below threshold
+-21	0	0	nan	below threshold
+-20	0	0	nan	below threshold
+-19	0	0	nan	below threshold
+-18	0	0	nan	below threshold
+-17	0	0	nan	below threshold
+-16	0	0	nan	below threshold
+-15	0	0	nan	below threshold
+-14	2	184	1.0000	half-power contour reaches boundary
+-13	1	268	1.0000	half-power contour reaches boundary
+-12	1	395	0.9949	half-power contour reaches boundary
+-11	1	546	0.9744	half-power contour reaches boundary
+-10	2	668	0.9970	half-power contour reaches boundary
+-9	2	775	0.9935	half-power contour reaches boundary
+-8	1	766	0.9987	isolated
+-7	2	678	0.9794	separate half-power lobes
+-6	2	700	1.0000	separate half-power lobes
+-5	1	738	1.0000	isolated
+-4	1	776	0.9923	isolated
+-3	1	744	0.9960	isolated
+-2	1	778	1.0000	isolated
+-1	1	796	1.0000	isolated
+0	1	810	1.0000	isolated
+1	1	816	0.9902	isolated
+2	1	828	1.0000	isolated
+3	1	824	0.9988	isolated
+4	1	823	1.0000	isolated
+5	1	824	1.0000	isolated
+6	1	820	1.0000	isolated
+7	1	818	1.0000	isolated
+8	1	820	0.9976	isolated
+9	1	812	1.0000	isolated
+10	1	806	1.0000	isolated
+11	1	796	0.9987	isolated
+12	1	777	1.0000	isolated
+13	1	790	0.9962	isolated
+14	1	795	1.0000	isolated
+15	1	790	0.9937	isolated
+16	2	787	0.9517	separate half-power lobes
+17	2	786	0.9669	separate half-power lobes
+18	2	793	0.9748	separate half-power lobes
+19	2	855	0.9415	separate half-power lobes
+20	4	934	0.8929	separate half-power lobes
+21	1	1641	0.4241	broader than array response
+22	1	1530	0.4333	broader than array response
+23	2	1365	0.4784	half-power contour reaches boundary
+24	3	1277	0.4886	half-power contour reaches boundary
+25	18	1309	0.5202	half-power contour reaches boundary
+26	10	1176	0.5680	half-power contour reaches boundary
+27	7	1067	0.6139	half-power contour reaches boundary
+28	4	948	0.6951	half-power contour reaches boundary
+29	7	1543	0.4537	half-power contour reaches boundary
+30	2	1563	0.3928	separate half-power lobes
+31	2	1468	0.4033	separate half-power lobes
+32	1	1426	0.5484	broader than array response
+33	1	1249	0.5564	broader than array response
+34	6	715	0.9762	separate half-power lobes
+35	4	702	0.9972	separate half-power lobes
+36	3	653	0.9985	separate half-power lobes
+37	6	633	1.0000	separate half-power lobes
+38	8	612	1.0000	separate half-power lobes
+39	1	610	1.0000	isolated
+40	1	564	1.0000	isolated
+41	1	534	1.0000	half-power contour reaches boundary
+42	1	450	1.0000	half-power contour reaches boundary
+43	1	347	1.0000	half-power contour reaches boundary
+44	1	240	1.0000	half-power contour reaches boundary
+45	1	173	1.0000	half-power contour reaches boundary
+46	1	141	1.0000	half-power contour reaches boundary
+47	1	135	1.0000	half-power contour reaches boundary
+48	17	149	1.0000	half-power contour reaches boundary
+49	0	0	nan	below threshold
+50	0	0	nan	below threshold
+51	0	0	nan	below threshold
+52	0	0	nan	below threshold
+53	0	0	nan	below threshold
+54	0	0	nan	below threshold
+55	0	0	nan	below threshold
+56	0	0	nan	below threshold
+57	0	0	nan	below threshold
+58	0	0	nan	below threshold
+59	0	0	nan	below threshold
+60	0	0	nan	below threshold
+61	0	0	nan	below threshold
+62	0	0	nan	below threshold
+63	0	0	nan	below threshold
+64	0	0	nan	below threshold
+65	0	0	nan	below threshold
+66	10	504	1.0000	separate half-power lobes
+67	3	533	1.0000	half-power contour reaches boundary
+68	4	519	1.0000	half-power contour reaches boundary
+69	2	478	1.0000	half-power contour reaches boundary
+70	1	387	1.0000	half-power contour reaches boundary
+71	1	307	1.0000	half-power contour reaches boundary
+72	1	221	1.0000	half-power contour reaches boundary
+73	0	0	nan	below threshold
+74	0	0	nan	below threshold
+75	0	0	nan	below threshold
+76	0	0	nan	below threshold
+77	0	0	nan	below threshold
+78	0	0	nan	below threshold
+79	0	0	nan	below threshold
+80	0	0	nan	below threshold
+81	0	0	nan	below threshold
+82	0	0	nan	below threshold
+83	0	0	nan	below threshold
+84	0	0	nan	below threshold
+85	0	0	nan	below threshold
+86	0	0	nan	below threshold
+87	0	0	nan	below threshold
+88	0	0	nan	below threshold
+89	0	0	nan	below threshold
+90	0	0	nan	below threshold
+91	0	0	nan	below threshold
+92	0	0	nan	below threshold
+93	0	0	nan	below threshold
+94	0	0	nan	below threshold
+95	0	0	nan	below threshold
+96	0	0	nan	below threshold
+97	0	0	nan	below threshold
+98	0	0	nan	below threshold
+99	0	0	nan	below threshold
+100	0	0	nan	below threshold
+101	0	0	nan	below threshold
+102	0	0	nan	below threshold
+103	0	0	nan	below threshold
+104	0	0	nan	below threshold
+105	0	0	nan	below threshold
+106	0	0	nan	below threshold
+107	0	0	nan	below threshold
+108	0	0	nan	below threshold
+109	0	0	nan	below threshold
+110	0	0	nan	below threshold
+111	0	0	nan	below threshold
+112	0	0	nan	below threshold
+113	0	0	nan	below threshold
+114	0	0	nan	below threshold
+115	0	0	nan	below threshold
+116	0	0	nan	below threshold
+117	0	0	nan	below threshold
+118	0	0	nan	below threshold
+119	0	0	nan	below threshold
+120	0	0	nan	below threshold
+121	0	0	nan	below threshold
+122	0	0	nan	below threshold
+123	0	0	nan	below threshold
+124	0	0	nan	below threshold
+125	0	0	nan	below threshold
+126	0	0	nan	below threshold
+127	0	0	nan	below threshold
+128	0	0	nan	below threshold
+129	0	0	nan	below threshold
+130	0	0	nan	below threshold
+131	0	0	nan	below threshold
+132	0	0	nan	below threshold
+133	0	0	nan	below threshold
+134	0	0	nan	below threshold
+135	0	0	nan	below threshold
+136	0	0	nan	below threshold
+137	0	0	nan	below threshold
+138	0	0	nan	below threshold
+139	0	0	nan	below threshold
+140	0	0	nan	below threshold
+141	0	0	nan	below threshold
+142	0	0	nan	below threshold
+143	0	0	nan	below threshold
+144	0	0	nan	below threshold
+145	0	0	nan	below threshold
+146	0	0	nan	below threshold
+147	0	0	nan	below threshold
+148	0	0	nan	below threshold
+149	0	0	nan	below threshold
+150	0	0	nan	below threshold

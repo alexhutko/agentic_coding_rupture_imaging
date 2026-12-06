@@ -92,7 +92,7 @@ S1   AUAYR --  HHZ -19.5774  147.4088  33.138 127.05  https://service.earthscope
 S1   AUBRN --  HHZ -41.0405  145.8684  46.950 152.99  https://service.earthscope.org  -1.14   1   0.65   0.38    10.7  0.000    0 ambiguous first P arrival
 S1   AUDCS --  HHZ -32.2334  148.6278  41.829 142.28  https://service.earthscope.org   0.90   1   0.58   0.44    52.7  0.000    0 ambiguous first P arrival
 S1   AUHPC --  HHZ -38.1068  142.3183  42.972 153.75  https://service.earthscope.org   0.00   1  -0.67    nan     6.2  0.000    0 polarity reversed
-S1   AUJCS --  HHZ -33.2047  138.6098  37.226 153.53  https://service.earthscope.org   3.17   1   0.81   0.54    58.3  1.000    1
+S1   AUJCS --  HHZ -33.2047  138.6098  37.226 153.53  https://service.earthscope.org   3.17   1   0.81   0.54    58.3  0.000    0 low correlation with aligned P stack
 S1   AUKHS --  HHZ -33.4642  151.3827  44.365 141.30  https://service.earthscope.org   0.05   1   0.84   0.55    17.4  0.000    0 low correlation with aligned P stack
 S1   AUKSC --  HHZ -37.9684  145.1584  44.178 150.99  https://service.earthscope.org   0.00   1    nan    nan     0.6  0.000    0 SNR below 2.0
 S1   AULRC --  HHZ -29.4262  147.9790  39.512 139.72  https://service.earthscope.org   3.41   1   0.76   0.55    73.0  0.000    0 low correlation with aligned P stack

@@ -1,6 +1,6 @@
 # Recording networks for Palu, Indonesia
 
-On 2018-09-28, 444 distinct network–station pairs contributed P records to the published backprojections. A station used in two arrays counts once. Each array page gives the exact channels and station decisions. [Array results](README.md)
+On 2018-09-28, 474 distinct network–station pairs contributed P records to the published backprojections. A station used in two arrays counts once. Each array page gives the exact channels and station decisions. [Array results](README.md)
 
 Dataset identifiers belong to the recording networks. The linked FDSN records provide the operators and their preferred citations. Temporary deployments were matched by network code and date. [FDSN registry](https://www.fdsn.org/ws/networks/) · [Registry extract used here](../../catalog/network_citations.tsv)
 
@@ -9,18 +9,18 @@ Dataset identifiers belong to the recording networks. The linked FDSN records pr
 | 2P | 2 | [Broadband East Coast Network](https://www.fdsn.org/networks/detail/2P_2017/) | [10.7914/SN/2P_2017](https://doi.org/10.7914/SN/2P_2017) |
 | 3C | 2 | [NZ3D FWI](https://www.fdsn.org/networks/detail/3C_2017/) | [10.7914/SN/3C_2017](https://doi.org/10.7914/SN/3C_2017) |
 | 3K | 5 | [TROODOS:  Tomography and Receiver function Observations of an Ophiolite using Data Obtained from Seismology](https://www.fdsn.org/networks/detail/3K_2016/) | [10.7914/SN/3K_2016](https://doi.org/10.7914/SN/3K_2016) |
-| 4O | 9 | [Longmen P](https://www.fdsn.org/networks/detail/4O_2018/) | [10.14470/9B7563261622](https://doi.org/10.14470/9B7563261622) |
-| 4S | 2 | [STAK](https://www.fdsn.org/networks/detail/4S_2018/) | [10.7914/SN/4S_2018](https://doi.org/10.7914/SN/4S_2018) |
+| 4O | 15 | [Longmen P](https://www.fdsn.org/networks/detail/4O_2018/) | [10.14470/9B7563261622](https://doi.org/10.14470/9B7563261622) |
+| 4S | 3 | [STAK](https://www.fdsn.org/networks/detail/4S_2018/) | [10.7914/SN/4S_2018](https://doi.org/10.7914/SN/4S_2018) |
 | AK | 14 | [Alaska Geophysical Network](https://www.fdsn.org/networks/detail/AK/) | [10.7914/SN/AK](https://doi.org/10.7914/SN/AK) |
 | AT | 2 | [National Tsunami Warning Center Alaska Seismic Network](https://www.fdsn.org/networks/detail/AT/) | [10.7914/SN/AT](https://doi.org/10.7914/SN/AT) |
-| AU | 3 | [Australian National Seismograph Network](https://www.fdsn.org/networks/detail/AU/) | [10.26186/144675](https://doi.org/10.26186/144675) |
+| AU | 14 | [Australian National Seismograph Network](https://www.fdsn.org/networks/detail/AU/) | [10.26186/144675](https://doi.org/10.26186/144675) |
 | AV | 21 | [Alaska Volcano Observatory](https://www.fdsn.org/networks/detail/AV/) | [10.7914/SN/AV](https://doi.org/10.7914/SN/AV) |
-| CB | 6 | [China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA](https://www.fdsn.org/networks/detail/CB/) | [10.7914/SN/CB](https://doi.org/10.7914/SN/CB) |
+| CB | 15 | [China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA](https://www.fdsn.org/networks/detail/CB/) | [10.7914/SN/CB](https://doi.org/10.7914/SN/CB) |
 | CK | 1 | [CAREMON Central Asian Cross-border network](https://www.fdsn.org/networks/detail/CK/) | No DOI listed |
 | CQ | 7 | [Cyprus Broadband Seismological Network](https://www.fdsn.org/networks/detail/CQ/) | [10.7914/SN/CQ](https://doi.org/10.7914/SN/CQ) |
 | G | 5 | [GEOSCOPE - French Global Network of Seismological Broadband Stations](https://www.fdsn.org/networks/detail/G/) | [10.18715/GEOSCOPE.G](https://doi.org/10.18715/GEOSCOPE.G) |
 | GE | 11 | [GEOFON](https://www.fdsn.org/networks/detail/GE/) | [10.14470/TR560404](https://doi.org/10.14470/TR560404) |
-| HV | 10 | [Hawaiian Volcano Observatory Network](https://www.fdsn.org/networks/detail/HV/) | [10.7914/SN/HV](https://doi.org/10.7914/SN/HV) |
+| HV | 8 | [Hawaiian Volcano Observatory Network](https://www.fdsn.org/networks/detail/HV/) | [10.7914/SN/HV](https://doi.org/10.7914/SN/HV) |
 | IC | 9 | [New China Digital Seismograph Network](https://www.fdsn.org/networks/detail/IC/) | [10.7914/SN/IC](https://doi.org/10.7914/SN/IC) |
 | II | 14 | [Global Seismograph Network - II](https://www.fdsn.org/networks/detail/II/) | [10.7914/SN/II](https://doi.org/10.7914/SN/II) |
 | IM | 1 | [International Miscellaneous Stations](https://www.fdsn.org/networks/detail/IM/) | [10.7914/vefq-vh75](https://doi.org/10.7914/vefq-vh75) |
@@ -39,7 +39,7 @@ Dataset identifiers belong to the recording networks. The linked FDSN records pr
 | PS | 1 | [Pacific21](https://www.fdsn.org/networks/detail/PS/) | No DOI listed |
 | PT | 2 | [Pacific Tsunami Warning Seismic System](https://www.fdsn.org/networks/detail/PT/) | [10.7914/SN/PT](https://doi.org/10.7914/SN/PT) |
 | RU | 10 | [Seismic network of the European part of the Russian Federation](https://www.fdsn.org/networks/detail/RU/) | [10.7914/040r-yt67](https://doi.org/10.7914/040r-yt67) |
-| S1 | 2 | [Australian Seismometers in Schools](https://www.fdsn.org/networks/detail/S1/) | [10.7914/SN/S1](https://doi.org/10.7914/SN/S1) |
+| S1 | 7 | [Australian Seismometers in Schools](https://www.fdsn.org/networks/detail/S1/) | [10.7914/SN/S1](https://doi.org/10.7914/SN/S1) |
 | TA | 77 | [USArray Transportable Array](https://www.fdsn.org/networks/detail/TA/) | [10.7914/SN/TA](https://doi.org/10.7914/SN/TA) |
 | TJ | 5 | [Tajikistan National Seismic Network](https://www.fdsn.org/networks/detail/TJ/) | [10.7914/SN/TJ](https://doi.org/10.7914/SN/TJ) |
 | TU | 3 | [Turkish National Seismic Network](https://www.fdsn.org/networks/detail/TU/) | [10.7914/SN/TU](https://doi.org/10.7914/SN/TU) |

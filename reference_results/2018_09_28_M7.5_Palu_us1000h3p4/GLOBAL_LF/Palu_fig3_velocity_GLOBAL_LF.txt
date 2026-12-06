@@ -1,4 +1,4 @@
 Figure 3. Palu, Indonesia. The curve is the signed Nth-root peak beam power normalized to its
 maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate
 of rupture velocity. Global (GSN). N stations = 31. Passband 0.05–0.25 Hz. Signed Nth-root stack, N
-= 2.
+= 3.

@@ -1,7 +1,16 @@
-## What the Palu arrays resolve
+# Interpretation
 
-The 2018-09-28 M7.5 Palu rupture propagated southward. Bao et al. obtained 4.1 km/s with slowness-enhanced backprojection and compared that estimate with surface offsets. Early and late maxima alone give little constraint on the intervening path. [Bao et al. (2019)](https://www.nature.com/articles/s41561-018-0297-z)
+2018-09-28 M7.5 Palu, Indonesia. The table compares the N=3 maxima with the half-power dimensions of the point-source response at the same stations.
 
-**Asia (azimuth 320°) (N=190).** N stations = 190 from 317 candidates. Retained stations span 30.2°–89.6°. The source time of the largest signed second-root beam is 17 s after origin. 25 one-second samples passed the peak and half-power footprint tests. The point-source response measures 67 × 45 km. Its peak-power history spans 10 s above 25% of maximum. [Station map, P seismograms and beam power](AS_az320/README.md)
-
-**Australia (azimuth 135°) (N=23).** N stations = 23 from 118 candidates. Retained stations span 37.2°–65.5°. The source time of the largest signed second-root beam is 7 s after origin. 8 one-second samples passed the peak and half-power footprint tests. The point-source response measures 136 × 52 km. Its peak-power history spans 30 s above 25% of maximum. [Station map, P seismograms and beam power](AU_az135/README.md)
+| Array (stations) | Strongest pulse (s) | Isolated seconds | Point-source dimensions (km) | Resolved migration |
+|---|---:|---:|---:|---|
+| Alaska (azimuth 15°) (N=140) | 7 | 21 | 64 × 49 | Insufficient spatial resolution |
+| Asia (azimuth 320°) (N=190) | 17 | 32 | 62 × 41 | Along-axis extent 162 km |
+| Australia (azimuth 135°) (N=22) | 8 | 6 | 122 × 58 | Insufficient spatial resolution |
+| Africa (azimuth 260°) (N=27) | 27 | 16 | 83 × 66 | Insufficient spatial resolution |
+| Pacific (azimuth 85°) (N=19) | 8 | 21 | 70 × 37 | Along-axis extent 199 km |
+| Japan and Korea (azimuth 20°) (N=13) | 11 | 24 | 201 × 93 | Insufficient spatial resolution |
+| West Asia (azimuth 309°) (N=137) | 17 | 18 | 129 × 83 | Insufficient spatial resolution |
+| East Asia (azimuth 355°) (N=27) | 18 | 11 | 178 × 48 | Insufficient spatial resolution |
+| Australia (azimuth 146°) (N=18) | 6 | 18 | 317 × 57 | Insufficient spatial resolution |
+| Global (GSN) (N=31) | 18 | 0 | 56 × 38 | Insufficient spatial resolution |

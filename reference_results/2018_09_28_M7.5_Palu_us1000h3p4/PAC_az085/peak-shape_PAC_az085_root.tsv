@@ -19,164 +19,164 @@ time_s	n_half_power_lobes	main_lobe_cells	fraction_inside_array_response	assessm
 -13	0	0	nan	below threshold
 -12	0	0	nan	below threshold
 -11	0	0	nan	below threshold
--10	1	117	0.9573	half-power contour reaches boundary
--9	2	126	0.8730	half-power contour reaches boundary
--8	2	136	0.8088	half-power contour reaches boundary
--7	2	150	0.7267	half-power contour reaches boundary
--6	2	225	0.9778	half-power contour reaches boundary
--5	3	263	0.8859	half-power contour reaches boundary
--4	3	302	0.8046	half-power contour reaches boundary
--3	4	352	0.8920	half-power contour reaches boundary
--2	3	428	0.7220	half-power contour reaches boundary
--1	7	514	0.4747	half-power contour reaches boundary
-0	6	415	0.6241	half-power contour reaches boundary
-1	7	399	0.6165	half-power contour reaches boundary
-2	11	346	0.6994	half-power contour reaches boundary
-3	3	497	0.9376	half-power contour reaches boundary
-4	3	503	0.9523	half-power contour reaches boundary
-5	3	520	0.9442	half-power contour reaches boundary
-6	1	536	0.9534	isolated
-7	1	548	0.9544	isolated
-8	1	556	0.9622	isolated
-9	1	558	0.9462	isolated
-10	1	556	0.9730	isolated
-11	1	558	0.9534	isolated
-12	1	563	0.8721	isolated
-13	3	585	0.8581	half-power contour reaches boundary
-14	5	637	0.8210	half-power contour reaches boundary
-15	5	738	0.7344	half-power contour reaches boundary
-16	4	834	0.6643	half-power contour reaches boundary
-17	2	157	1.0000	half-power contour reaches boundary
-18	2	175	1.0000	half-power contour reaches boundary
-19	10	213	0.9906	half-power contour reaches boundary
-20	21	592	0.7939	half-power contour reaches boundary
-21	5	500	0.9340	half-power contour reaches boundary
-22	7	580	0.8552	half-power contour reaches boundary
-23	7	490	0.9959	half-power contour reaches boundary
-24	8	860	0.6233	half-power contour reaches boundary
-25	4	682	0.7478	half-power contour reaches boundary
-26	4	673	0.7727	separate half-power lobes
-27	2	740	0.6892	separate half-power lobes
-28	1	673	0.7192	broader than array response
-29	1	550	0.8127	isolated
-30	1	487	0.9630	isolated
-31	1	460	0.9891	isolated
-32	1	469	0.9744	isolated
-33	2	483	0.9917	separate half-power lobes
-34	6	580	0.8948	half-power contour reaches boundary
-35	3	447	0.9239	half-power contour reaches boundary
-36	3	995	0.4734	half-power contour reaches boundary
-37	3	933	0.5230	half-power contour reaches boundary
-38	3	929	0.5156	separate half-power lobes
-39	2	391	0.9847	separate half-power lobes
-40	2	394	0.9848	separate half-power lobes
-41	2	412	0.9515	separate half-power lobes
-42	5	452	0.8761	half-power contour reaches boundary
-43	6	580	0.8138	half-power contour reaches boundary
-44	8	676	0.3846	half-power contour reaches boundary
-45	4	589	0.6503	half-power contour reaches boundary
-46	3	532	0.8026	half-power contour reaches boundary
-47	2	515	0.8485	half-power contour reaches boundary
-48	2	512	0.9297	half-power contour reaches boundary
-49	4	498	0.9699	half-power contour reaches boundary
-50	4	489	0.9591	half-power contour reaches boundary
-51	13	334	0.9431	half-power contour reaches boundary
-52	17	305	0.9672	half-power contour reaches boundary
-53	16	240	1.0000	half-power contour reaches boundary
-54	21	285	0.9789	half-power contour reaches boundary
-55	11	360	0.9583	half-power contour reaches boundary
-56	12	443	0.9458	half-power contour reaches boundary
-57	10	424	0.9057	half-power contour reaches boundary
-58	5	356	0.9803	half-power contour reaches boundary
-59	10	330	1.0000	half-power contour reaches boundary
-60	17	326	0.9877	half-power contour reaches boundary
-61	10	163	1.0000	half-power contour reaches boundary
-62	4	189	1.0000	half-power contour reaches boundary
-63	4	219	1.0000	half-power contour reaches boundary
-64	5	249	1.0000	half-power contour reaches boundary
-65	5	281	1.0000	half-power contour reaches boundary
-66	3	301	1.0000	half-power contour reaches boundary
-67	7	309	1.0000	half-power contour reaches boundary
-68	11	319	1.0000	half-power contour reaches boundary
-69	11	347	1.0000	separate half-power lobes
-70	3	306	1.0000	separate half-power lobes
-71	3	283	1.0000	separate half-power lobes
-72	4	276	1.0000	half-power contour reaches boundary
-73	5	245	1.0000	half-power contour reaches boundary
-74	5	229	1.0000	half-power contour reaches boundary
-75	7	207	1.0000	half-power contour reaches boundary
-76	6	185	1.0000	half-power contour reaches boundary
-77	8	164	1.0000	half-power contour reaches boundary
-78	11	239	1.0000	half-power contour reaches boundary
-79	12	227	1.0000	half-power contour reaches boundary
-80	8	487	1.0000	half-power contour reaches boundary
-81	8	520	0.9577	separate half-power lobes
-82	6	547	0.9378	half-power contour reaches boundary
-83	4	565	0.9292	half-power contour reaches boundary
-84	4	500	0.9660	half-power contour reaches boundary
-85	4	474	0.9937	separate half-power lobes
-86	2	427	1.0000	separate half-power lobes
-87	3	385	1.0000	half-power contour reaches boundary
-88	9	360	1.0000	half-power contour reaches boundary
-89	9	345	1.0000	half-power contour reaches boundary
-90	8	374	1.0000	half-power contour reaches boundary
-91	7	412	1.0000	half-power contour reaches boundary
-92	10	484	0.9380	half-power contour reaches boundary
-93	13	697	0.7288	half-power contour reaches boundary
-94	20	527	0.6774	half-power contour reaches boundary
-95	15	473	0.8647	half-power contour reaches boundary
-96	19	445	0.9281	half-power contour reaches boundary
-97	11	527	0.8767	half-power contour reaches boundary
-98	9	497	0.9235	half-power contour reaches boundary
-99	9	444	0.9640	half-power contour reaches boundary
-100	1	421	0.9549	isolated
-101	2	397	0.9899	separate half-power lobes
-102	2	395	0.9620	separate half-power lobes
-103	2	394	0.9797	separate half-power lobes
-104	5	402	0.9353	separate half-power lobes
-105	10	537	0.8324	half-power contour reaches boundary
-106	10	598	0.8813	half-power contour reaches boundary
-107	8	678	0.8024	half-power contour reaches boundary
-108	10	645	0.8450	half-power contour reaches boundary
-109	6	388	0.8247	half-power contour reaches boundary
-110	6	418	0.7751	half-power contour reaches boundary
-111	7	456	0.6689	half-power contour reaches boundary
-112	9	506	0.6028	half-power contour reaches boundary
-113	17	897	0.5396	half-power contour reaches boundary
-114	6	88	1.0000	half-power contour reaches boundary
-115	5	101	1.0000	half-power contour reaches boundary
-116	2	115	1.0000	half-power contour reaches boundary
-117	1	135	1.0000	half-power contour reaches boundary
-118	4	148	1.0000	half-power contour reaches boundary
-119	7	165	1.0000	half-power contour reaches boundary
-120	7	111	1.0000	half-power contour reaches boundary
-121	3	403	1.0000	half-power contour reaches boundary
-122	1	350	1.0000	isolated
-123	1	312	1.0000	isolated
-124	1	290	1.0000	isolated
-125	1	277	1.0000	isolated
-126	2	278	1.0000	separate half-power lobes
-127	3	377	0.7798	separate half-power lobes
-128	4	299	1.0000	half-power contour reaches boundary
-129	6	318	0.9874	half-power contour reaches boundary
-130	14	323	0.9752	half-power contour reaches boundary
-131	11	338	0.9349	half-power contour reaches boundary
-132	16	983	0.5402	half-power contour reaches boundary
-133	5	935	0.5508	half-power contour reaches boundary
-134	7	938	0.5629	half-power contour reaches boundary
-135	12	970	0.5433	half-power contour reaches boundary
-136	15	921	0.4745	half-power contour reaches boundary
-137	11	359	0.9192	half-power contour reaches boundary
-138	4	399	0.8872	half-power contour reaches boundary
-139	4	454	0.8414	half-power contour reaches boundary
-140	5	518	0.9015	half-power contour reaches boundary
-141	6	490	0.9245	half-power contour reaches boundary
-142	3	488	0.9078	separate half-power lobes
-143	5	458	0.9432	half-power contour reaches boundary
-144	6	385	1.0000	half-power contour reaches boundary
-145	4	363	1.0000	half-power contour reaches boundary
-146	3	352	1.0000	half-power contour reaches boundary
-147	3	355	1.0000	half-power contour reaches boundary
-148	6	353	1.0000	half-power contour reaches boundary
-149	5	394	1.0000	half-power contour reaches boundary
-150	4	413	1.0000	separate half-power lobes
+-10	1	88	1.0000	half-power contour reaches boundary
+-9	1	93	1.0000	half-power contour reaches boundary
+-8	2	95	0.9789	half-power contour reaches boundary
+-7	2	100	0.9300	half-power contour reaches boundary
+-6	3	130	1.0000	half-power contour reaches boundary
+-5	3	153	1.0000	half-power contour reaches boundary
+-4	2	179	1.0000	half-power contour reaches boundary
+-3	2	201	1.0000	half-power contour reaches boundary
+-2	4	231	0.9740	half-power contour reaches boundary
+-1	8	336	0.6250	half-power contour reaches boundary
+0	13	295	0.6508	half-power contour reaches boundary
+1	9	216	0.8056	half-power contour reaches boundary
+2	8	180	0.9500	half-power contour reaches boundary
+3	4	415	0.9373	half-power contour reaches boundary
+4	2	439	0.9271	half-power contour reaches boundary
+5	1	464	0.9181	isolated
+6	1	468	0.9359	isolated
+7	1	487	0.9281	isolated
+8	1	492	0.9228	isolated
+9	1	493	0.9351	isolated
+10	1	497	0.9537	isolated
+11	1	487	0.9548	isolated
+12	1	476	0.9328	isolated
+13	1	477	0.8994	isolated
+14	3	515	0.8699	separate half-power lobes
+15	4	598	0.7090	separate half-power lobes
+16	4	689	0.6633	half-power contour reaches boundary
+17	5	791	0.4488	half-power contour reaches boundary
+18	3	121	1.0000	half-power contour reaches boundary
+19	2	782	0.4719	half-power contour reaches boundary
+20	17	379	0.9842	half-power contour reaches boundary
+21	7	376	0.9787	half-power contour reaches boundary
+22	17	392	0.9719	half-power contour reaches boundary
+23	14	339	0.9617	half-power contour reaches boundary
+24	8	324	0.9722	half-power contour reaches boundary
+25	8	341	0.9032	half-power contour reaches boundary
+26	5	381	0.9423	separate half-power lobes
+27	2	549	0.7505	separate half-power lobes
+28	2	530	0.7132	separate half-power lobes
+29	2	416	0.8918	separate half-power lobes
+30	1	373	0.9973	isolated
+31	1	364	1.0000	isolated
+32	1	357	1.0000	isolated
+33	2	365	1.0000	separate half-power lobes
+34	6	425	0.9765	half-power contour reaches boundary
+35	7	297	0.9865	half-power contour reaches boundary
+36	3	886	0.4402	half-power contour reaches boundary
+37	4	854	0.4883	half-power contour reaches boundary
+38	4	817	0.4982	separate half-power lobes
+39	3	330	0.9909	separate half-power lobes
+40	4	337	0.9970	separate half-power lobes
+41	4	330	0.9939	separate half-power lobes
+42	2	361	0.9252	half-power contour reaches boundary
+43	2	530	0.7377	half-power contour reaches boundary
+44	3	572	0.5455	half-power contour reaches boundary
+45	4	348	0.8649	half-power contour reaches boundary
+46	2	345	0.8841	half-power contour reaches boundary
+47	3	364	0.9286	half-power contour reaches boundary
+48	2	369	0.9160	half-power contour reaches boundary
+49	3	372	0.9919	half-power contour reaches boundary
+50	6	364	0.9890	half-power contour reaches boundary
+51	5	210	1.0000	half-power contour reaches boundary
+52	9	186	1.0000	separate half-power lobes
+53	18	172	1.0000	half-power contour reaches boundary
+54	13	112	1.0000	half-power contour reaches boundary
+55	15	319	0.9749	half-power contour reaches boundary
+56	15	346	0.9827	half-power contour reaches boundary
+57	3	290	0.9862	separate half-power lobes
+58	3	253	1.0000	separate half-power lobes
+59	5	246	1.0000	separate half-power lobes
+60	10	246	1.0000	half-power contour reaches boundary
+61	7	102	1.0000	half-power contour reaches boundary
+62	3	128	1.0000	half-power contour reaches boundary
+63	3	147	1.0000	half-power contour reaches boundary
+64	6	171	1.0000	half-power contour reaches boundary
+65	4	192	1.0000	half-power contour reaches boundary
+66	3	252	1.0000	half-power contour reaches boundary
+67	3	272	1.0000	half-power contour reaches boundary
+68	7	270	1.0000	half-power contour reaches boundary
+69	6	261	1.0000	half-power contour reaches boundary
+70	5	238	1.0000	separate half-power lobes
+71	2	233	1.0000	separate half-power lobes
+72	6	208	1.0000	half-power contour reaches boundary
+73	2	198	1.0000	half-power contour reaches boundary
+74	1	193	1.0000	half-power contour reaches boundary
+75	4	173	1.0000	half-power contour reaches boundary
+76	6	154	1.0000	half-power contour reaches boundary
+77	10	132	1.0000	half-power contour reaches boundary
+78	11	177	1.0000	half-power contour reaches boundary
+79	8	181	1.0000	separate half-power lobes
+80	11	185	1.0000	separate half-power lobes
+81	8	454	0.9868	separate half-power lobes
+82	7	470	0.9681	separate half-power lobes
+83	6	469	0.9638	half-power contour reaches boundary
+84	8	409	0.9829	half-power contour reaches boundary
+85	2	388	0.9407	separate half-power lobes
+86	2	341	1.0000	separate half-power lobes
+87	2	304	1.0000	separate half-power lobes
+88	2	273	1.0000	half-power contour reaches boundary
+89	5	258	1.0000	half-power contour reaches boundary
+90	11	303	0.9868	half-power contour reaches boundary
+91	12	315	1.0000	half-power contour reaches boundary
+92	10	330	0.9727	half-power contour reaches boundary
+93	15	228	1.0000	half-power contour reaches boundary
+94	23	235	1.0000	half-power contour reaches boundary
+95	22	309	0.9968	half-power contour reaches boundary
+96	18	361	0.9086	half-power contour reaches boundary
+97	11	427	0.8642	half-power contour reaches boundary
+98	9	395	0.9089	half-power contour reaches boundary
+99	1	341	0.9677	isolated
+100	1	317	0.9874	isolated
+101	1	290	1.0000	isolated
+102	1	279	1.0000	isolated
+103	1	261	1.0000	isolated
+104	3	243	1.0000	separate half-power lobes
+105	6	447	0.9016	half-power contour reaches boundary
+106	7	423	0.9314	separate half-power lobes
+107	4	388	0.9485	half-power contour reaches boundary
+108	6	468	0.8590	half-power contour reaches boundary
+109	8	438	0.9041	half-power contour reaches boundary
+110	5	408	0.8946	half-power contour reaches boundary
+111	8	725	0.6841	half-power contour reaches boundary
+112	9	673	0.6033	half-power contour reaches boundary
+113	9	650	0.6277	half-power contour reaches boundary
+114	5	81	1.0000	half-power contour reaches boundary
+115	6	92	1.0000	half-power contour reaches boundary
+116	1	108	1.0000	half-power contour reaches boundary
+117	3	124	1.0000	half-power contour reaches boundary
+118	4	134	1.0000	half-power contour reaches boundary
+119	5	144	1.0000	half-power contour reaches boundary
+120	3	87	1.0000	half-power contour reaches boundary
+121	3	271	1.0000	half-power contour reaches boundary
+122	1	247	1.0000	isolated
+123	1	240	1.0000	isolated
+124	1	226	1.0000	isolated
+125	1	216	1.0000	isolated
+126	2	210	1.0000	separate half-power lobes
+127	3	202	1.0000	separate half-power lobes
+128	3	191	1.0000	separate half-power lobes
+129	6	206	1.0000	separate half-power lobes
+130	17	228	1.0000	half-power contour reaches boundary
+131	25	242	1.0000	half-power contour reaches boundary
+132	8	830	0.5530	half-power contour reaches boundary
+133	2	791	0.5601	half-power contour reaches boundary
+134	2	794	0.5932	half-power contour reaches boundary
+135	3	748	0.4719	half-power contour reaches boundary
+136	4	634	0.5158	half-power contour reaches boundary
+137	10	193	1.0000	half-power contour reaches boundary
+138	6	226	1.0000	half-power contour reaches boundary
+139	9	325	0.9569	half-power contour reaches boundary
+140	4	316	1.0000	half-power contour reaches boundary
+141	2	312	1.0000	separate half-power lobes
+142	4	316	1.0000	separate half-power lobes
+143	7	306	1.0000	half-power contour reaches boundary
+144	6	291	1.0000	half-power contour reaches boundary
+145	6	179	1.0000	half-power contour reaches boundary
+146	5	283	1.0000	half-power contour reaches boundary
+147	5	304	1.0000	half-power contour reaches boundary
+148	5	299	1.0000	half-power contour reaches boundary
+149	4	306	1.0000	separate half-power lobes
+150	2	311	1.0000	separate half-power lobes
