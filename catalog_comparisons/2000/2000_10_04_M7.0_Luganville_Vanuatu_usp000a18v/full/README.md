@@ -6,6 +6,8 @@
 
 ![Station arrays for Luganville Vanuatu](2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v_station_arrays.png)
 
+![Radial migration for each array and method](2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v_rupture_velocity.png)
+
 Rupture migration by array · [BP](2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v_BP_fig5_arrays.pdf) · [MUSIC](2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v_MUSIC_fig5_arrays.pdf) · [CS](2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

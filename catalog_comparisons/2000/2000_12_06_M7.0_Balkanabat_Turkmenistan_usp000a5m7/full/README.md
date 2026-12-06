@@ -6,6 +6,8 @@
 
 ![Station arrays for Balkanabat Turkmenistan](2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7_station_arrays.png)
 
+![Radial migration for each array and method](2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7_rupture_velocity.png)
+
 Rupture migration by array · [BP](2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7_BP_fig5_arrays.pdf) · [MUSIC](2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7_MUSIC_fig5_arrays.pdf) · [CS](2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

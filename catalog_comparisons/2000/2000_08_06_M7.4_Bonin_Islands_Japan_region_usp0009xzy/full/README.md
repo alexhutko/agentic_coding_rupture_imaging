@@ -6,6 +6,8 @@
 
 ![Station arrays for Bonin Islands Japan region](2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy_station_arrays.png)
 
+![Radial migration for each array and method](2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy_rupture_velocity.png)
+
 Rupture migration by array · [BP](2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy_BP_fig5_arrays.pdf) · [MUSIC](2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy_MUSIC_fig5_arrays.pdf) · [CS](2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

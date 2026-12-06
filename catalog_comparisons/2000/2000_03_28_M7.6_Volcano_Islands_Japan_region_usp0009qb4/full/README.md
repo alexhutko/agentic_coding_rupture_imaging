@@ -6,6 +6,8 @@
 
 ![Station arrays for Volcano Islands Japan region](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_station_arrays.png)
 
+![Radial migration for each array and method](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_rupture_velocity.png)
+
 Rupture migration by array · [BP](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_BP_fig5_arrays.pdf) · [MUSIC](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_MUSIC_fig5_arrays.pdf) · [CS](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

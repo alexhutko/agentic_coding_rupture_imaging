@@ -6,6 +6,8 @@
 
 ![Station arrays for Vanuatu region](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_station_arrays.png)
 
+![Radial migration for each array and method](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_rupture_velocity.png)
+
 Rupture migration by array · [BP](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_BP_fig5_arrays.pdf) · [MUSIC](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_MUSIC_fig5_arrays.pdf) · [CS](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
