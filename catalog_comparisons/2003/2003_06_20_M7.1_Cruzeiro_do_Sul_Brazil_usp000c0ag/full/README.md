@@ -4,6 +4,8 @@
 
 ![Rupture migration by array](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_rupture_velocity.png)
 
+[Time-integrated maps (PDF)](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_time_integrated.pdf) · [Rupture migration (PDF)](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_rupture_velocity.pdf)
+
 2003-06-20. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2003/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/README.md)
