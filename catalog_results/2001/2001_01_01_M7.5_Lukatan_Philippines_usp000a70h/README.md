@@ -4,7 +4,7 @@ Origin 2001-01-01T06:57:04.170000Z at 6.898°, 126.579°, depth 33.0 km. [USGS e
 
 ![Stations retained by each array](Lukatan_Philippines_station_arrays.png)
 
-Station coverage for the M7.5 Lukatan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Lukatan_Philippines_station_arrays.pdf)
+Station coverage for the M7.5 Lukatan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Lukatan_Philippines_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_01_01_M7.5_Lukatan_Philippines_usp000a70h/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Lukatan Philippines. The map colors accepte
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_AS_az325.pdf)**
 
-Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 325°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 325°). N stations = 69. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Lukatan_Philippines_fig3_velocity_AS_az325.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Lukatan Philippines. The map colors accepte
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_AK_az050.pdf)**
 
-Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 50°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 50°). N stations = 21. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Lukatan_Philippines_fig3_velocity_AK_az050.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Lukatan Philippines. The map colors accepte
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_AF_az275.pdf)**
 
-Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 275°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 275°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Lukatan_Philippines_fig3_velocity_AF_az275.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Lukatan Philippines. The map colors accepte
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_WA_az304.pdf)**
 
-Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 304°). N stations = 62. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 304°). N stations = 62. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Lukatan_Philippines_fig3_velocity_WA_az304.pdf)**
 
@@ -108,6 +108,30 @@ Lukatan Philippines. Figure 4. Observed beam power (left) and the response to a 
 
 Movie. Lukatan Philippines. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. West Asia (azimuth 304°). N stations = 62. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
+## East Asia (azimuth 351°) (N=26)
+
+N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+
+**[Stations and P seismograms](Lukatan_Philippines_fig1_data_EA_az351.pdf)**
+
+Figure 1. Vertical P seismograms for Lukatan Philippines. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 4 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak- normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 351°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Lukatan_Philippines_fig2_summary_EA_az351.pdf)**
+
+Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 351°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Lukatan_Philippines_fig3_velocity_EA_az351.pdf)**
+
+Figure 3. Lukatan Philippines. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. East Asia (azimuth 351°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Lukatan_Philippines_fig4_arf_EA_az351.pdf)**
+
+Lukatan Philippines. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.54813 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. East Asia (azimuth 351°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Lukatan_Philippines_anim_EA_az351.mp4)**
+
+Movie. Lukatan Philippines. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. East Asia (azimuth 351°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
 ## Global (GSN) (N=38)
 
 N stations = 38. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 6 nearby earthquakes. At least four locations are needed to test a correction.
@@ -118,7 +142,7 @@ Figure 1. Vertical P seismograms for Lukatan Philippines. The map colors accepte
 
 **[Beam power and source locations](Lukatan_Philippines_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 38. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Lukatan Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 38. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Lukatan_Philippines_fig3_velocity_GLOBAL_LF.pdf)**
 
