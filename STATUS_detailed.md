@@ -5,16 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 05:00:01 UTC
+RUPTURE IMAGING   2026-12-06 05:10:01 UTC
 AI dollars, estimated  $749.23 cumulative | cap $1000
 AI time, estimated     max/standard 22.86 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              416.7290 core-h | now 35.2 busy | peak 50.9 | cap 50
-CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              422.4480 core-h | now 36.4 busy | peak 50.9 | cap 50
+CPU allocation         37 reserved (37 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           362.20 GB | cap 500 GB
+Project disk           362.78 GB | cap 500 GB
 AI estimate through    2026-12-06 04:45:51 UTC | unpriced or missing 0
-Active worker groups   36 | within limits | reasoning floor xhigh; validation and
+Active worker groups   37 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -29,7 +29,7 @@ Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recording
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,471 figures | 1,926 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,603 figures | 1,959 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -37,7 +37,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 22
+Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     Catalog processing and publication are active within the shared
                        resource limits.
@@ -47,11 +47,9 @@ Questions for operator  Weak arrays remain visible and are flagged for investiga
                        Current_sticking_points.md
 Validating the revised station coverage and publishing the approved figures and movies
                        across the catalog.
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-    401/401
-                       event overviews checked; 80/401 complete event updates verified
-    on
-                       GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+                       401/401 event overviews checked; 109/401 complete event updates
+                       verified on GitHub.
 Next milestone         Finish the three-day archive experiment, inspect Australian P
     records
                        and publish the remaining event media.
@@ -71,16 +69,16 @@ xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 05:00:01 UTC
+RUPTURE IMAGING   2026-12-06 05:10:01 UTC
 AI dollars, estimated  $749.23 cumulative | cap $1000
 AI time, estimated     max/standard 22.86 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              416.7290 core-h | now 35.2 busy | peak 50.9 | cap 50
-CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              422.4480 core-h | now 36.4 busy | peak 50.9 | cap 50
+CPU allocation         37 reserved (37 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           362.20 GB | cap 500 GB
+Project disk           362.78 GB | cap 500 GB
 AI estimate through    2026-12-06 04:45:51 UTC | unpriced or missing 0
-Active worker groups   36 | within limits | reasoning floor xhigh; validation and
+Active worker groups   37 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -95,7 +93,7 @@ Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recording
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,471 figures | 1,926 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,603 figures | 1,959 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -103,7 +101,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 22
+Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     Catalog processing and publication are active within the shared
                        resource limits.
@@ -113,11 +111,9 @@ Questions for operator  Weak arrays remain visible and are flagged for investiga
                        Current_sticking_points.md
 Validating the revised station coverage and publishing the approved figures and movies
                        across the catalog.
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-    401/401
-                       event overviews checked; 80/401 complete event updates verified
-    on
-                       GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+                       401/401 event overviews checked; 109/401 complete event updates
+                       verified on GitHub.
 Next milestone         Finish the three-day archive experiment, inspect Australian P
     records
                        and publish the remaining event media.
@@ -141,13 +137,13 @@ across the catalog.
 Finish the three-day archive experiment, inspect Australian P records and publish the
 remaining event media.
 
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-401/401 event overviews checked; 80/401 complete event updates verified on GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+401/401 event overviews checked; 109/401 complete event updates verified on GitHub.
 
 W-phase station pages generated for 401/401 earthquakes. From +20 to +30 minutes, 174
 more earthquakes qualified; median |ΔMw| 0.01, 90th percentile 0.07.
 
-Completed 15/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
+Completed 17/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
 at 00 and 12 UTC against the EarthScope preflight.
 
 Gorkha AU: 49 original read-timeout entries. Repeat P-minute probes recovered 43, 71
@@ -155,16 +151,16 @@ and 59 AU stations with standard, doubled and tripled timeouts.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 05:00:01 UTC
+RUPTURE IMAGING   2026-12-06 05:10:01 UTC
 AI dollars, estimated  $749.23 cumulative | cap $1000
 AI time, estimated     max/standard 22.86 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              416.7290 core-h | now 35.2 busy | peak 50.9 | cap 50
-CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              422.4480 core-h | now 36.4 busy | peak 50.9 | cap 50
+CPU allocation         37 reserved (37 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           362.20 GB | cap 500 GB
+Project disk           362.78 GB | cap 500 GB
 AI estimate through    2026-12-06 04:45:51 UTC | unpriced or missing 0
-Active worker groups   36 | within limits | reasoning floor xhigh; validation and
+Active worker groups   37 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -179,7 +175,7 @@ Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recording
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,471 figures | 1,926 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,603 figures | 1,959 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -187,7 +183,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 22
+Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     Catalog processing and publication are active within the shared
                        resource limits.
@@ -197,11 +193,9 @@ Questions for operator  Weak arrays remain visible and are flagged for investiga
                        Current_sticking_points.md
 Validating the revised station coverage and publishing the approved figures and movies
                        across the catalog.
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-    401/401
-                       event overviews checked; 80/401 complete event updates verified
-    on
-                       GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+                       401/401 event overviews checked; 109/401 complete event updates
+                       verified on GitHub.
 Next milestone         Finish the three-day archive experiment, inspect Australian P
     records
                        and publish the remaining event media.
@@ -225,13 +219,13 @@ across the catalog.
 Finish the three-day archive experiment, inspect Australian P records and publish the
 remaining event media.
 
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-401/401 event overviews checked; 80/401 complete event updates verified on GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+401/401 event overviews checked; 109/401 complete event updates verified on GitHub.
 
 W-phase station pages generated for 401/401 earthquakes. From +20 to +30 minutes, 174
 more earthquakes qualified; median |ΔMw| 0.01, 90th percentile 0.07.
 
-Completed 15/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
+Completed 17/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
 at 00 and 12 UTC against the EarthScope preflight.
 
 Gorkha AU: 49 original read-timeout entries. Repeat P-minute probes recovered 43, 71
@@ -244,21 +238,21 @@ European slowness holdouts: Sumatra 31.1 to 10.2 km, Tohoku 39.9 to 8.9 km; Wenc
 Europe and Alaska had only three usable calibration locations. 4 of four mainshock
 array comparisons have completed their paired movie.
 
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-401/401 event overviews checked; 80/401 complete event updates verified on GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+401/401 event overviews checked; 109/401 complete event updates verified on GitHub.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 05:00:01 UTC
+RUPTURE IMAGING   2026-12-06 05:10:01 UTC
 AI dollars, estimated  $749.23 cumulative | cap $1000
 AI time, estimated     max/standard 22.86 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              416.7290 core-h | now 35.2 busy | peak 50.9 | cap 50
-CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl.
+Local CPU              422.4480 core-h | now 36.4 busy | peak 50.9 | cap 50
+CPU allocation         37 reserved (37 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           362.20 GB | cap 500 GB
+Project disk           362.78 GB | cap 500 GB
 AI estimate through    2026-12-06 04:45:51 UTC | unpriced or missing 0
-Active worker groups   36 | within limits | reasoning floor xhigh; validation and
+Active worker groups   37 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -273,7 +267,7 @@ Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recording
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,471 figures | 1,926 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,603 figures | 1,959 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -281,7 +275,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 22
+Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
 Current constraint     Catalog processing and publication are active within the shared
                        resource limits.
@@ -291,11 +285,9 @@ Questions for operator  Weak arrays remain visible and are flagged for investiga
                        Current_sticking_points.md
 Validating the revised station coverage and publishing the approved figures and movies
                        across the catalog.
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-    401/401
-                       event overviews checked; 80/401 complete event updates verified
-    on
-                       GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+                       401/401 event overviews checked; 109/401 complete event updates
+                       verified on GitHub.
 Next milestone         Finish the three-day archive experiment, inspect Australian P
     records
                        and publish the remaining event media.
@@ -319,13 +311,13 @@ across the catalog.
 Finish the three-day archive experiment, inspect Australian P records and publish the
 remaining event media.
 
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-401/401 event overviews checked; 80/401 complete event updates verified on GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+401/401 event overviews checked; 109/401 complete event updates verified on GitHub.
 
 W-phase station pages generated for 401/401 earthquakes. From +20 to +30 minutes, 174
 more earthquakes qualified; median |ΔMw| 0.01, 90th percentile 0.07.
 
-Completed 15/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
+Completed 17/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
 at 00 and 12 UTC against the EarthScope preflight.
 
 Gorkha AU: 49 original read-timeout entries. Repeat P-minute probes recovered 43, 71
@@ -338,8 +330,8 @@ European slowness holdouts: Sumatra 31.1 to 10.2 km, Tohoku 39.9 to 8.9 km; Wenc
 Europe and Alaska had only three usable calibration locations. 4 of four mainshock
 array comparisons have completed their paired movie.
 
-Redrawn on fixed data: 321/1838 BP–MUSIC–CS arrays and 939/1838 BP root comparisons.
-401/401 event overviews checked; 80/401 complete event updates verified on GitHub.
+Redrawn on fixed data: 451/1838 BP–MUSIC–CS arrays and 1189/1838 BP root comparisons.
+401/401 event overviews checked; 109/401 complete event updates verified on GitHub.
 
 Three-day station survey uses actual BHZ/HHZ records, fresh live EarthScope checks,
 balanced station assignments and the same shared per-center queue.
