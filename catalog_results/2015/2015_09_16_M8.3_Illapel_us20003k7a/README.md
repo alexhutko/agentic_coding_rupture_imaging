@@ -1,10 +1,22 @@
-# 2015-09-16 · M8.3 Illapel, Chile
+# M8.3 Illapel, Chile · 2015-09-16
 
 Origin 2015-09-16T22:54:32.860000Z at -31.573°, -71.674°, depth 22.4 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us20003k7a) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2015/2015_09_16_M8.3_Illapel_us20003k7a/README.pdf)
 
 ![Stations retained by each array](Illapel_station_arrays.png)
 
 Station coverage for the M8.3 Illapel, Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Illapel_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 8 | 125.3° | 8.225 | 76.0% |
+| +30 min | 25 | 77.3° | 8.168 | 67.4% |
+| +45 min | 56 | 49.0° | 8.199 | 72.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2015_09_16_M8.3_Illapel_us20003k7a/2015_09_16_M8.3_Illapel_us20003k7a_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_09_16_M8.3_Illapel_us20003k7a/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_09_16_M8.3_Illapel_us20003k7a/full/README.md)
 

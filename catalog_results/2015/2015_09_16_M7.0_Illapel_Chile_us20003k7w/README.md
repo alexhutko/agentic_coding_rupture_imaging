@@ -6,6 +6,18 @@ Origin 2015-09-16T23:18:41.850000Z at -31.562°, -71.426°, depth 28.4 km. [USGS
 
 Station coverage for the M7.0 Illapel Chile earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Illapel_Chile_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — |
+| +30 min | 0 | — | insufficient records | — |
+| +45 min | 5 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2015_09_16_M7.0_Illapel_Chile_us20003k7w/2015_09_16_M7.0_Illapel_Chile_us20003k7w_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_09_16_M7.0_Illapel_Chile_us20003k7w/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

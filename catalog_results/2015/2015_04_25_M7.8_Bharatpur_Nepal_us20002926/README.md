@@ -6,6 +6,18 @@ Origin 2015-04-25T06:11:25.950000Z at 28.230°, 84.731°, depth 8.2 km. [USGS ev
 
 Station coverage for the M7.8 Gorkha, Nepal earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Gorkha_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | — |
+| +30 min | 32 | 45.4° | 7.958 | 76.5% |
+| +45 min | 47 | 45.4° | 7.958 | 76.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md)
 
 [Independent two-array MUSIC results for Gorkha and Tohoku](../../../validation/music-arrays/README.md)
