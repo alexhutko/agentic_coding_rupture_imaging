@@ -346,11 +346,23 @@ def run(args):
     snr_for_ties = snr if getattr(args, "frequency_band", None) else np.ones(len(ids))
     keep_p = spaced_stations(slat, slon, ids, keep_p, cc, snr_for_ties, args.station_spacing_km)
     frozen = None
+    selection_window = cc_window
+    section_cc = None
     if (getattr(args, "bp_root_comparison", False) or getattr(args, "published_shifts", False)) and args.station_list:
-        from compare_bp_roots import frozen_p_selection
+        from compare_bp_roots import frozen_p_selection, published_correlation_window
         frozen = frozen_p_selection(args.station_list, ids, shift, pol, cc)
         if frozen is not None:
             keep_p, shift, cc = frozen
+            selection_window = published_correlation_window(args.station_list)
+            if not args.no_media and not getattr(args, "bp_root_comparison", False) and (selection_window is None or
+                    not np.allclose(selection_window, cc_window, rtol=0, atol=1e-5)):
+                # Keep the published CCCs for the station-selection trials.
+                # Measure the values printed on the record section in its shaded
+                # interval, using the fixed shifts and only the accepted stations.
+                section_cc = correlation_with_p_stack(
+                    tr, t0, dt, shift, np.ones(len(ids)), keep_p,
+                    array["first_P_s"], not regional
+                )
         elif getattr(args, "published_shifts", False):
             raise ValueError("The published alignment needs the station, P shift, sign and CCC for the common trial")
     if keep_p.sum() < 4:
@@ -471,6 +483,7 @@ def run(args):
                 wt,
                 weight[j],
                 fractions[j],
+                *((section_cc[k],) if section_cc is not None else ()),
             )
             for j, k in enumerate(np.flatnonzero(keep))
         )
@@ -602,7 +615,7 @@ def run(args):
                     t0,
                     dt,
                     sh,
-                    cc[keep],
+                    (section_cc if section_cc is not None else cc)[keep],
                     band,
                     correction,
                     cc_window=cc_window, names=names, make_movie=not args.no_movie, footprint=arf, region=array.get("region"), zoom_padding=getattr(args, "movie_zoom_padding", .5),
@@ -652,6 +665,7 @@ def run(args):
             "weighting",
             "weight",
             "fraction_of_array_weight",
+            *(("record_section_CCC",) if section_cc is not None else ()),
         ),
         stations,
     )
@@ -714,7 +728,10 @@ def run(args):
             ("depth_km", ev["depth"]),
             ("spacing_km", args.spacing_km),
             ("minimum_station_spacing_km", args.station_spacing_km),
-            ("first_P_CCC_window_s", " ".join(f"{value:g}" for value in cc_window)),
+            ("first_P_CCC_window_s", " ".join(f"{value:g}" for value in selection_window)
+             if selection_window is not None else "not recorded"),
+            *([("record_section_CCC_window_s", " ".join(f"{value:g}" for value in cc_window))]
+              if section_cc is not None else []),
             ("travel_time_model", par.get("ttmodel", "iasp91")),
             ("bounds_lon_lat", f"{lon[0]} {lon[-1]} {lat[0]} {lat[-1]}"),
             ("point_source_response", "time-integrated signed third-root BP (N = 3), observed station weights"),

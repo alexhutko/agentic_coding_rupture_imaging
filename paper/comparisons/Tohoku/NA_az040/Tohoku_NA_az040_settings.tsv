@@ -10,7 +10,8 @@ clock	catalog origin and full-array mean differential P time
 depth_km	29.0
 spacing_km	2.0
 minimum_station_spacing_km	10.0
-first_P_CCC_window_s	0 10.48
+first_P_CCC_window_s	2.68 10.48
+record_section_CCC_window_s	0 10.48
 travel_time_model	iasp91
 bounds_lon_lat	139.62269007700317 145.1233099229968 35.23917105854843 40.99508436010432
 point_source_response	time-integrated signed third-root BP (N = 3), observed station weights

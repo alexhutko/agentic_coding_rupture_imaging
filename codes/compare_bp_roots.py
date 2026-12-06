@@ -39,6 +39,25 @@ def frozen_p_selection(path, ids, shifts, signs, ccc):
     return keep, shifts, ccc
 
 
+def published_correlation_window(station_path):
+    """Read the interval used for first_P_CCC in a saved station table, if recorded."""
+    path = Path(station_path)
+    if not path.name.endswith("_stations.tsv"):
+        return None
+    settings = path.with_name(path.name.removesuffix("_stations.tsv") + "_settings.tsv")
+    if not settings.is_file():
+        return None
+    with settings.open() as stream:
+        values = dict(csv.reader(stream, delimiter="\t"))
+    parts = values.get("first_P_CCC_window_s", "").split()
+    if len(parts) != 2 or parts == ["not", "recorded"]:
+        return None
+    start, end = map(float, parts)
+    if not np.isfinite((start, end)).all() or end <= start:
+        raise ValueError(f"Invalid first-P correlation window in {settings}")
+    return start, end
+
+
 def root_experiment(
     out,
     ev,

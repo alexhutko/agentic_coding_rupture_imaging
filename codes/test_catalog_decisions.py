@@ -89,3 +89,13 @@ def test_fixed_roster_restores_p_shifts_for_a_root_comparison(tmp_path):
     )
     assert keep.tolist() == [False, True]
     assert shifts[1] == -0.1234 and ccc[1] == 0.73
+
+def test_frozen_selection_reads_its_original_correlation_window(tmp_path):
+    from compare_bp_roots import published_correlation_window
+
+    station_table = tmp_path / "Wharton_EU_stations.tsv"
+    assert published_correlation_window(station_table) is None
+    settings = tmp_path / "Wharton_EU_settings.tsv"
+    settings.write_text("quantity\tvalue\nfirst_P_CCC_window_s\t0.9 8.7\n"
+                        "record_section_CCC_window_s\t0 8.7\n")
+    assert published_correlation_window(station_table) == (0.9, 8.7)
