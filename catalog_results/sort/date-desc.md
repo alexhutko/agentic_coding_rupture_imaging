@@ -79,12 +79,12 @@ Sorted by date (utc), descending.
 | 2021-12-29 | [Lospalos Timor Leste](../2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/README.md) | 7.3 | 34 | 8 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) | 7.3 | 30 | 7 |
 | 2021-11-28 | [Barranca Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md) | 7.5 | 14 | 3 |
-| 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) | 7.3 | 10 | 2 |
+| 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) | 7.3 | 14 | 3 |
 | 2021-09-08 | [Acapulco Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) | 7.0 | 14 | 3 |
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/README.md) | 7.1 | 18 | 4 |
 | 2021-08-14 | [Nippes Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 7.2 | 22 | 5 |
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | 22 | 5 |
-| 2021-08-12 | [South Sandwich Islands · Too few usable stations for an array](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) | 8.1 | 0 | 0 |
+| 2021-08-12 | [South Sandwich Islands · Imaging](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) | 8.1 | 0 | 0 |
 | 2021-08-11 | [Pondaguitan Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/README.md) | 7.1 | 22 | 5 |
 | 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | 18 | 4 |
 | 2021-05-21 | [Southern Qinghai China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/README.md) | 7.3 | 18 | 4 |
@@ -312,7 +312,7 @@ Sorted by date (utc), descending.
 | 2007-01-21 | [Ternate Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) | 7.5 | 26 | 6 |
 | 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.md) | 8.1 | 42 | 10 |
 | 2006-12-26 | [Hengchun Taiwan](../2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) | 7.1 | 34 | 8 |
-| 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 42 | 10 |
+| 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 50 | 12 |
 | 2006-08-20 | [Scotia Sea](../2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/README.md) | 7.0 | 14 | 3 |
 | 2006-07-17 | [Singaparna Indonesia](../2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md) | 7.7 | 30 | 7 |
 | 2006-05-16 | [Kermadec Islands region](../2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/README.md) | 7.4 | 42 | 10 |
@@ -369,7 +369,7 @@ Sorted by date (utc), descending.
 | 2002-11-02 | [Sinabang Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 7.4 | 22 | 5 |
 | 2002-10-10 | [Manokwari Indonesia](../2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) | 7.6 | 22 | 5 |
 | 2002-09-08 | [Aitape Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | 22 | 5 |
-| 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 18 | 4 |
+| 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 22 | 5 |
 | 2002-08-19 | [South of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) | 7.7 | 14 | 3 |
 | 2002-06-28 | [Dongning China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/README.md) | 7.3 | 22 | 5 |
 | 2002-04-26 | [Merizo Village Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/README.md) | 7.1 | 22 | 5 |

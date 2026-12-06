@@ -16,6 +16,7 @@ Sorted by figures, descending.
 | 2009-02-18 | [Kermadec Islands region](../2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) | 7.0 | 50 | 12 |
 | 2008-09-29 | [Kermadec Islands New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/README.md) | 7.0 | 50 | 12 |
 | 2008-02-20 | [Sinabang Indonesia](../2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | 7.4 | 50 | 12 |
+| 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 50 | 12 |
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | 46 | 11 |
 | 2021-03-04 | [Kermadec Islands New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 46 | 11 |
 | 2019-06-24 | [Banda Sea](../2019/2019_06_24_M7.3_Banda_Sea_us600044zz/README.md) | 7.3 | 46 | 11 |
@@ -42,7 +43,6 @@ Sorted by figures, descending.
 | 2007-09-13 | [Padang Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/README.md) | 7.0 | 42 | 10 |
 | 2007-09-12 | [Sungai Penuh Indonesia](../2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/README.md) | 7.9 | 42 | 10 |
 | 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.md) | 8.1 | 42 | 10 |
-| 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 42 | 10 |
 | 2006-05-16 | [Kermadec Islands region](../2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/README.md) | 7.4 | 42 | 10 |
 | 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 42 | 10 |
 | 2004-09-05 | [Shing Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) | 7.2 | 42 | 10 |
@@ -231,6 +231,7 @@ Sorted by figures, descending.
 | 2002-11-02 | [Sinabang Indonesia](../2002/2002_11_02_M7.4_Sinabang_Indonesia_usp000bfuz/README.md) | 7.4 | 22 | 5 |
 | 2002-10-10 | [Manokwari Indonesia](../2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) | 7.6 | 22 | 5 |
 | 2002-09-08 | [Aitape Papua New Guinea](../2002/2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf/README.md) | 7.6 | 22 | 5 |
+| 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 22 | 5 |
 | 2002-06-28 | [Dongning China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/README.md) | 7.3 | 22 | 5 |
 | 2002-04-26 | [Merizo Village Guam](../2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/README.md) | 7.1 | 22 | 5 |
 | 2002-03-31 | [Hualien City Taiwan](../2002/2002_03_31_M7.1_Hualien_City_Taiwan_usp000b1e2/README.md) | 7.1 | 22 | 5 |
@@ -287,7 +288,6 @@ Sorted by figures, descending.
 | 2004-11-11 | [Maubara Timor Leste](../2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/README.md) | 7.5 | 18 | 4 |
 | 2004-02-07 | [Near the south coast of Papua Indonesia](../2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/README.md) | 7.3 | 18 | 4 |
 | 2003-09-25 | [Shizunai furukawach Japan](../2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/README.md) | 7.4 | 18 | 4 |
-| 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 18 | 4 |
 | 2001-12-12 | [South of Australia](../2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/README.md) | 7.1 | 18 | 4 |
 | 2001-10-19 | [Kendari Indonesia](../2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md) | 7.5 | 18 | 4 |
 | 2001-06-03 | [Kermadec Islands New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/README.md) | 7.2 | 18 | 4 |
@@ -311,6 +311,7 @@ Sorted by figures, descending.
 | 2022-09-19 | [Aguililla Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/README.md) | 7.6 | 14 | 3 |
 | 2022-07-27 | [Bantay Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/README.md) | 7.0 | 14 | 3 |
 | 2021-11-28 | [Barranca Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md) | 7.5 | 14 | 3 |
+| 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) | 7.3 | 14 | 3 |
 | 2021-09-08 | [Acapulco Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) | 7.0 | 14 | 3 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.md) | 8.1 | 14 | 3 |
 | 2020-10-30 | [Neon Karlovasion Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/README.md) | 7.0 | 14 | 3 |
@@ -355,7 +356,6 @@ Sorted by figures, descending.
 | 2022-11-12 | [Fiji region](../2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/README.md) | 7.0 | 10 | 2 |
 | 2022-11-11 | [Neiafu Tonga](../2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/README.md) | 7.3 | 10 | 2 |
 | 2022-05-26 | [Azangaro Peru](../2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) | 7.2 | 10 | 2 |
-| 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) | 7.3 | 10 | 2 |
 | 2017-01-10 | [Tabiauan Philippines](../2017/2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c/README.md) | 7.3 | 10 | 2 |
 | 2016-12-17 | [Kokopo Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 7.9 | 10 | 2 |
 | 2016-08-12 | [Southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
@@ -401,7 +401,7 @@ Sorted by figures, descending.
 | 2010-12-25 | [Isangel Vanuatu](../2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/README.md) | 7.3 | 5 | 1 |
 | 2010-07-23 | [Bantogon Philippines](../2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md) | 7.6 | 5 | 1 |
 | 2000-05-12 | [San Antonio de los Cobres Argentina](../2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/README.md) | 7.2 | 5 | 1 |
-| 2021-08-12 | [South Sandwich Islands · Too few usable stations for an array](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) | 8.1 | 0 | 0 |
+| 2021-08-12 | [South Sandwich Islands · Imaging](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) | 8.1 | 0 | 0 |
 | 2016-09-01 | [Gisborne New Zealand · Too few usable stations for an array](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/README.md) | 7.0 | 0 | 0 |
 | 2011-08-20 | [Port Vila Vanuatu · Too few usable stations for an array](../2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/README.md) | 7.2 | 0 | 0 |
 | 2011-08-20 | [Port Vila Vanuatu · Too few usable stations for an array](../2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/README.md) | 7.1 | 0 | 0 |

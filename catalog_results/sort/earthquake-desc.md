@@ -14,7 +14,7 @@ Sorted by earthquake, descending.
 | 2011-12-14 | [Wau Papua New Guinea](../2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) | 7.1 | 22 | 5 |
 | 2007-09-28 | [Volcano Islands Japan region](../2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) | 7.5 | 30 | 7 |
 | 2000-03-28 | [Volcano Islands Japan region](../2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md) | 7.6 | 26 | 6 |
-| 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) | 7.3 | 10 | 2 |
+| 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) | 7.3 | 14 | 3 |
 | 2000-02-25 | [Vanuatu region](../2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/README.md) | 7.1 | 18 | 4 |
 | 2011-10-23 | [Van Turkey](../2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/README.md) | 7.1 | 30 | 7 |
 | 2013-05-23 | [Vaini Tonga](../2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | 7.4 | 14 | 3 |
@@ -59,7 +59,7 @@ Sorted by earthquake, descending.
 | 2021-02-10 | [Southeast of the Loyalty Islands](../2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | 7.7 | 5 | 1 |
 | 2016-08-12 | [Southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
 | 2015-12-04 | [Southeast Indian Ridge](../2015/2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2/README.md) | 7.1 | 22 | 5 |
-| 2021-08-12 | [South Sandwich Islands · Too few usable stations for an array](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) | 8.1 | 0 | 0 |
+| 2021-08-12 | [South Sandwich Islands · Imaging](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) | 8.1 | 0 | 0 |
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/README.md) | 7.1 | 18 | 4 |
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | 22 | 5 |
 | 2018-12-11 | [South Sandwich Islands region](../2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/README.md) | 7.1 | 38 | 9 |
@@ -232,7 +232,7 @@ Sorted by earthquake, descending.
 | 2020-02-13 | [Kurilsk Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/README.md) | 7.0 | 18 | 4 |
 | 2013-04-19 | [Kurilsk Russia](../2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 7.2 | 26 | 6 |
 | 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.md) | 8.1 | 42 | 10 |
-| 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 42 | 10 |
+| 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 50 | 12 |
 | 2016-04-15 | [Kumamoto Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 7.0 | 14 | 3 |
 | 2026-02-22 | [Kota Belud Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/README.md) | 7.1 | 22 | 5 |
 | 2017-07-17 | [Komandorskiye Ostrova Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 7.7 | 34 | 8 |
@@ -329,7 +329,7 @@ Sorted by earthquake, descending.
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/README.md) | 7.1 | 26 | 6 |
 | 2011-09-15 | [Fiji region](../2011/2011_09_15_M7.3_Fiji_region_usp000j83e/README.md) | 7.3 | 10 | 2 |
 | 2006-01-02 | [Fiji region](../2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/README.md) | 7.2 | 46 | 11 |
-| 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 18 | 4 |
+| 2002-08-19 | [Fiji region](../2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) | 7.7 | 22 | 5 |
 | 2018-08-19 | [Fiji](../2018/2018_08_19_M8.2_Fiji_us1000gcii/README.md) | 8.2 | 34 | 8 |
 | 2013-11-25 | [Falkland Islands region](../2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) | 7.0 | 10 | 2 |
 | 2026-08-14 | [Ende Indonesia](../2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) | 7.8 | 38 | 9 |
