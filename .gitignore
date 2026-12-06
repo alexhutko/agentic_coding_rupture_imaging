@@ -30,3 +30,6 @@ __pycache__/
 
 /build/
 /.venv/
+
+# FFmpeg replaces this temporary file after it finishes encoding.
+*_BP_roots.part.mp4
