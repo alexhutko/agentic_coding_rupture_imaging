@@ -7,20 +7,20 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 07:50:01 UTC
-AI dollars, estimated  $804.42 cumulative | cap $1000
-AI time, estimated     max/standard 24.16 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              520.6270 core-h | now 33.0 busy | peak 51.9 | cap 50
-CPU allocation         42 reserved (42 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 08:00:01 UTC
+AI dollars, estimated  $807.29 cumulative | cap $1000
+AI time, estimated     max/standard 24.20 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              527.3582 core-h | now 45.6 busy | peak 51.9 | cap 50
+CPU allocation         50 reserved (50 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           379.36 GB | cap 500 GB
+Project disk           380.13 GB | cap 500 GB
 Phase                  Recalculating the 401-event third-root BP catalog and the matched BP,
                        MUSIC and CS comparisons. Verifying the published reference figures
                        and movies.
-Native BP rebuild      218/401 completed | 215 imaged | 3 insufficient recordings | 0
+Native BP rebuild      238/401 completed | 235 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 266/401 outcomes | 262 verified on GitHub
-BP archive on GitHub   395/401 earthquakes imaged | 9,266 figures | 2,124 movies | includes
+BP, MUSIC and CS        Full-resolution catalog 283/401 outcomes | 275 verified on GitHub
+BP archive on GitHub   395/401 earthquakes imaged | 9,294 figures | 2,131 movies | includes
                        earlier pages
 Current constraint     The native and matched catalog jobs are running on cached
                        seismograms. Independent checks use the same stations, weights and P
