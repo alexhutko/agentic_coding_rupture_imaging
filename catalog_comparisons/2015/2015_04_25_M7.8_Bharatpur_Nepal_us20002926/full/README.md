@@ -9,6 +9,8 @@
 
 ![Station arrays for Gorkha, Nepal](2015_04_25_M7.8_Bharatpur_Nepal_us20002926_station_arrays.png)
 
+![Radial migration for each array and method](2015_04_25_M7.8_Bharatpur_Nepal_us20002926_rupture_velocity.png)
+
 Rupture migration by array · [BP](2015_04_25_M7.8_Bharatpur_Nepal_us20002926_BP_fig5_arrays.pdf) · [MUSIC](2015_04_25_M7.8_Bharatpur_Nepal_us20002926_MUSIC_fig5_arrays.pdf) · [CS](2015_04_25_M7.8_Bharatpur_Nepal_us20002926_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Maumere Indonesia](2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd_station_arrays.png)
 
+![Radial migration for each array and method](2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd_rupture_velocity.png)
+
 Rupture migration by array · [BP](2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd_BP_fig5_arrays.pdf) · [MUSIC](2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd_MUSIC_fig5_arrays.pdf) · [CS](2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

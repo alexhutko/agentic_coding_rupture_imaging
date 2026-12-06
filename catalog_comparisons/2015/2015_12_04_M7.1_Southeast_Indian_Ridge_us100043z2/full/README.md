@@ -6,6 +6,8 @@
 
 ![Station arrays for Southeast Indian Ridge](2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2_station_arrays.png)
 
+![Radial migration for each array and method](2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2_rupture_velocity.png)
+
 Rupture migration by array · [BP](2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2_BP_fig5_arrays.pdf) · [MUSIC](2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2_MUSIC_fig5_arrays.pdf) · [CS](2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
