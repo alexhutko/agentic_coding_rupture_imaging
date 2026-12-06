@@ -4,7 +4,7 @@ Origin 2018-01-14T09:18:45.540000Z at -15.768°, -74.709°, depth 39.0 km. [USGS
 
 ![Stations retained by each array](Atiquipa_Peru_station_arrays.png)
 
-Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Atiquipa_Peru_station_arrays.pdf)
+Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Atiquipa_Peru_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_NA_az345.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 345°). N stations = 282. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 345°). N stations = 282. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_NA_az345.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_EU_az030.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 121. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 121. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_EU_az030.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_ANT_az170.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica and southern South America. N stations = 26. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_ANT_az170.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_PAC_az270.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 270°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 270°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_PAC_az270.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_AF_az100.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 100°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 100°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_AF_az100.pdf)**
 
@@ -142,7 +142,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_CAR_az014.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 14°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 14°). N stations = 17. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_CAR_az014.pdf)**
 
@@ -166,7 +166,7 @@ Figure 1. Vertical P seismograms for Atiquipa Peru. The map colors accepted stat
 
 **[Beam power and source locations](Atiquipa_Peru_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Atiquipa Peru. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Atiquipa_Peru_fig3_velocity_GLOBAL_LF.pdf)**
 
