@@ -1,20 +1,14 @@
 # How long should a waveform request wait?
 
-**10× baseline.** Four one-minute requests returned **5,480 distinct stations**. The control allowed 100 s to connect, 200 s waiting for data, 400 s per request, 600 s without data and 2,800 s for the search. [Four minutes and counts](control_minutes.tsv) · [Expected stations](expected_stations.tsv)
+When the time allowed for each request and the whole search was doubled, the number of stations returning waveforms increased by 0.07%. When both were tripled, it increased by 0.07%. Each station counts once, even if it returned all six minutes.
 
-The repeat will give the three searches 280, 560 and 840 seconds, respectively. The earlier measurements below gave all three searches 280 seconds.
+| Request timeouts | Time to connect | Wait for data | Maximum time per request | Time for the whole search | Stations that returned data | Share of expected stations |
+|---|---:|---:|---:|---:|---:|---:|
+| Standard | 10 s | 20 s | 40 s | 280 s | 5,387 of 5,480 | 98.3% |
+| Double | 20 s | 40 s | 80 s | 560 s | 5,391 of 5,480 | 98.4% |
+| Triple | 30 s | 60 s | 120 s | 840 s | 5,391 of 5,480 | 98.4% |
 
-## Earlier test with a 280-second limit for every search
-
-When the timeouts were doubled, the number of stations returning waveforms increased by 1.19%. When the timeouts were tripled, it decreased by 3.36%. Each station counts once, even if it returned all six minutes.
-
-| Request timeouts | Time to connect | Wait for data | Maximum time per request | Stations that returned data | Share of expected stations |
-|---|---:|---:|---:|---:|---:|
-| Standard | 10 s | 20 s | 40 s | 5,117 of 5,480 | 93.4% |
-| Double | 20 s | 40 s | 80 s | 5,178 of 5,480 | 94.5% |
-| Triple | 30 s | 60 s | 120 s | 4,945 of 5,480 | 90.2% |
-
-Standard timeouts returned more stations than double in 4 of 6 individual minutes. The totals above count distinct stations across all six minutes. [Counts for each minute](test_minutes.tsv)
+Standard timeouts returned more stations than double in 0 of 6 individual minutes. The totals above count distinct stations across all six minutes. [Counts for each minute](test_minutes.tsv)
 
 ## Which stations did we expect?
 
@@ -24,9 +18,13 @@ The four UTC minutes were 2026-11-15 03:29, 2026-11-15 05:52, 2026-11-22 09:37, 
 
 All three settings started with the same list of 5,480 stations. We asked for waveforms at 00:00 and 12:00 UTC on 2026-11-27, 2026-11-28 and 2026-11-29. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.
 
-The six searches started 1,142 waveform requests at standard timeouts, 953 at double and 910 at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. 18 of 18 searches ran out of time with requests still waiting.
+The six searches started 1,357 waveform requests at standard timeouts, 1,460 at double and 1,460 at triple. Time limits for a search with no incoming data were 60, 120 and 180 s. Across all settings, 3 of 18 searches reached their respective time limits with requests still waiting.
 
 [Station counts at the four 10× baseline minutes](control_minutes.tsv) · [Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)
+
+## What happened when every search stopped at 280 seconds?
+
+In the earlier comparison the same six UTC minutes returned 5,117 stations at standard timeouts, 5,178 at double (+1.19%) and 4,945 at triple (−3.36%). All 18 searches hit the same 280 s limit. [Counts for each minute](fixed_budget_minutes.tsv) · [Station-by-station returns](fixed_budget_station_returns.tsv)
 
 ## Why did the earlier test give different counts?
 
