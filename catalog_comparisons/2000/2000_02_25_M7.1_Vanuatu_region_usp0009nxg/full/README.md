@@ -1,12 +1,14 @@
 # 2000-02-25 · M7.1 Vanuatu region
 
+![Time-integrated rupture images and isolated peaks](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_time_integrated.png)
+
+![Rupture migration by array](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_time_integrated.pdf) · [Rupture migration (PDF)](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_rupture_velocity.pdf)
+
 2000-02-25. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/README.md)
-
-![Time-integrated rupture images and isolated peaks for Vanuatu region](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_rupture_velocity.png)
 
 ![Station arrays for Vanuatu region](2000_02_25_M7.1_Vanuatu_region_usp0009nxg_station_arrays.png)
 
