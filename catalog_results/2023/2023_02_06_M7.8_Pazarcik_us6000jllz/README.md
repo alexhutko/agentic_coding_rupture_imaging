@@ -8,15 +8,17 @@ Station coverage for the M7.8 Pazarcik, Kahramanmaras earthquake sequence earthq
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 129.6° | 7.842 | 82.4% |
-| +30 min | 21 | 82.5° | 7.869 | 78.4% |
-| +45 min | 25 | 82.5° | 7.863 | 76.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 129.6° | 7.842 | 7.8 | 82.4% |
+| +30 min | 21 | 82.5° | 7.869 | 7.8 | 78.4% |
+| +45 min | 25 | 82.5° | 7.863 | 7.8 | 76.7% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000jllz&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_02_06_M7.8_Pazarcik_us6000jllz/2023_02_06_M7.8_Pazarcik_us6000jllz_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md)
 

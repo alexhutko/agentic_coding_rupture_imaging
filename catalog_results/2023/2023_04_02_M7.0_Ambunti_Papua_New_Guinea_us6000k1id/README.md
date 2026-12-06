@@ -8,15 +8,17 @@ Station coverage for the M7.0 Ambunti Papua New Guinea earthquake. Color gives t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 146.1° | 7.102 | 78.1% |
-| +30 min | 17 | 105.9° | 7.094 | 80.0% |
-| +45 min | 21 | 91.4° | 7.092 | 79.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 146.1° | 7.102 | 7 | 78.1% |
+| +30 min | 17 | 105.9° | 7.094 | 7 | 80.0% |
+| +45 min | 21 | 91.4° | 7.092 | 7 | 79.6% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000k1id&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md)
 

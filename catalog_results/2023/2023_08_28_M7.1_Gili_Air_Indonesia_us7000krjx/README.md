@@ -8,15 +8,17 @@ Station coverage for the M7.1 Gili Air Indonesia earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 74.5° | 7.093 | 76.9% |
-| +30 min | 16 | 67.7° | 7.089 | 75.0% |
-| +45 min | 19 | 67.7° | 7.090 | 73.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 74.5° | 7.093 | 7.1 | 76.9% |
+| +30 min | 16 | 67.7° | 7.089 | 7.1 | 75.0% |
+| +45 min | 19 | 67.7° | 7.090 | 7.1 | 73.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000krjx&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md)
 

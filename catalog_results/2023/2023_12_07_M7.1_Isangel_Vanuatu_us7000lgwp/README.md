@@ -8,15 +8,17 @@ Station coverage for the M7.1 Isangel Vanuatu earthquake. Colors identify the re
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 115.5° | 7.031 | 37.3% |
-| +30 min | 10 | 121.9° | 7.054 | 89.0% |
-| +45 min | 13 | 80.8° | 7.042 | 82.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 115.5° | 7.031 | 7.1 | 37.3% |
+| +30 min | 10 | 121.9° | 7.054 | 7.1 | 89.0% |
+| +45 min | 13 | 80.8° | 7.042 | 7.1 | 82.6% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000lgwp&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_12_07_M7.1_Isangel_Vanuatu_us7000lgwp/full/README.md)
 

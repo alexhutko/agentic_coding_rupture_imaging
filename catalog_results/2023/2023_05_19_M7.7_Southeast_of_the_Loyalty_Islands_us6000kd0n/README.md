@@ -8,15 +8,17 @@ Station coverage for the M7.7 Southeast of the Loyalty Islands earthquake. Color
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 148.1° | 7.746 | 89.0% |
-| +30 min | 18 | 118.6° | 7.687 | 83.8% |
-| +45 min | 23 | 80.6° | 7.684 | 86.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 148.1° | 7.746 | 7.7 | 89.0% |
+| +30 min | 18 | 118.6° | 7.687 | 7.7 | 83.8% |
+| +45 min | 23 | 80.6° | 7.684 | 7.7 | 86.3% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000kd0n&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_05_19_M7.7_Southeast_of_the_Loyalty_Islands_us6000kd0n/full/README.md)
 

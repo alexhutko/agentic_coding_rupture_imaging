@@ -8,11 +8,13 @@ Station coverage for the M7.1 Kermadec Islands New Zealand earthquake. Colors id
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | — |
-| +30 min | 6 | — | insufficient records | — |
-| +45 min | 7 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | 7.1 | — |
+| +30 min | 6 | — | insufficient records | 7.1 | — |
+| +45 min | 7 | — | insufficient records | 7.1 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000k6mg&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg_W_phase_station_fits.png)
 

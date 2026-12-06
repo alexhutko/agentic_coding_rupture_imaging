@@ -8,15 +8,17 @@ Station coverage for the M7.6 Gamut Philippines earthquake. Colors identify the 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 14 | 80.3° | 7.589 | 64.5% |
-| +30 min | 28 | 80.3° | 7.594 | 62.8% |
-| +45 min | 32 | 76.7° | 7.593 | 63.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 14 | 80.3° | 7.589 | 7.6 | 64.5% |
+| +30 min | 28 | 80.3° | 7.594 | 7.6 | 62.8% |
+| +45 min | 32 | 76.7° | 7.593 | 7.6 | 63.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000lff4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/2023_12_02_M7.6_Gamut_Philippines_us7000lff4_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_12_02_M7.6_Gamut_Philippines_us7000lff4/full/README.md)
 

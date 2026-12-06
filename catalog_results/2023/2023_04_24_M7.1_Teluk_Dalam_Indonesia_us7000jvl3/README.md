@@ -8,15 +8,17 @@ Station coverage for the M7.1 Teluk Dalam Indonesia earthquake. Colors identify 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 17 | 88.1° | 7.003 | 69.4% |
-| +45 min | 17 | 88.1° | 7.010 | 70.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 7.1 | — |
+| +30 min | 17 | 88.1° | 7.003 | 7.1 | 69.4% |
+| +45 min | 17 | 88.1° | 7.010 | 7.1 | 70.9% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000jvl3&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3/full/README.md)
 
