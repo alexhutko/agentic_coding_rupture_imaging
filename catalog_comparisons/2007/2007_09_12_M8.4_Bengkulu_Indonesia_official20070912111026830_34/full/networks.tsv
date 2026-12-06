@@ -4,7 +4,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 6E	7	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
 7E	31	PASSEQ	10.14470/2R383989	https://www.fdsn.org/networks/detail/7E_2006/
 AF	1	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
-AU	9	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	7	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 CR	2	Croatian Seismograph Network	10.7914/SN/CR	https://www.fdsn.org/networks/detail/CR/
 CZ	2	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
 EE	3	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
