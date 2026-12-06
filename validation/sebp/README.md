@@ -19,6 +19,22 @@ At Sumatra and Tohoku the median error decreases, although individual earthquake
 
 [Full-size figure](Gorkha_Sumatra_Tohoku_Wenchuan_withheld_locations.pdf) · [Summary table](four_event_withheld_summary.tsv)
 
+## Effect on the mainshock image
+
+Each pair uses the same stations, first-P shifts, weights, source grid and times. Only the P travel times change. The table gives the median distance between ordinary and corrected peak locations after 10 s. Parentheses give the number of seconds when both solutions have a single interior peak above 5% of their own maximum that fits within the point-source response. This distance measures how far the mainshock image moves. The withheld earthquakes above test whether locations improve.
+
+| Mainshock and array | BP median shift (seconds used) | MUSIC median shift (seconds used) | Ordinary and corrected |
+|---|---:|---:|---|
+| 2015-04-25 Gorkha · Europe (N=361) | 17.9 km (19) | 16.8 km (28) | [BP figure](mainshock/Bharatpur_EU_az315/BP_slowness.pdf) · [BP movie](mainshock/Bharatpur_EU_az315/BP_slowness.mp4) · [MUSIC figure](mainshock/Bharatpur_EU_az315/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Bharatpur_EU_az315/MUSIC_slowness.mp4) |
+| 2004-12-26 Sumatra–Andaman · Europe (N=239) | 25.9 km (78) | 26.3 km (19) | [BP figure](mainshock/Sumatra_Andaman_EU_az325/BP_slowness.pdf) · [BP movie](mainshock/Sumatra_Andaman_EU_az325/BP_slowness.mp4) · [MUSIC figure](mainshock/Sumatra_Andaman_EU_az325/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Sumatra_Andaman_EU_az325/MUSIC_slowness.mp4) |
+| 2011-03-11 Tohoku · Europe (N=618) | 21.3 km (57) | 21.6 km (15) | [BP figure](mainshock/Tohoku_EU_az330/BP_slowness.pdf) · [BP movie](mainshock/Tohoku_EU_az330/BP_slowness.mp4) · [MUSIC figure](mainshock/Tohoku_EU_az330/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Tohoku_EU_az330/MUSIC_slowness.mp4) |
+| 2011-03-11 Tohoku · North America (N=395) | 33.2 km (85) | 34.1 km (45) | [BP figure](mainshock/Tohoku_NA_az040/BP_slowness.pdf) · [BP movie](mainshock/Tohoku_NA_az040/BP_slowness.mp4) · [MUSIC figure](mainshock/Tohoku_NA_az040/MUSIC_slowness.pdf) · [MUSIC movie](mainshock/Tohoku_NA_az040/MUSIC_slowness.mp4) |
+| 2008-05-12 Wenchuan · Europe (N=634) and Alaska (N=101) | Ordinary only | Ordinary only | Three usable calibration earthquakes per array. Median ordinary location errors are 8.8 km in Europe and 5.6 km in Alaska. |
+
+![Ordinary and corrected BP for the 2004 Sumatra–Andaman earthquake, European array](mainshock/Sumatra_Andaman_EU_az325/BP_slowness.png)
+
+[Distances by method and source time](mainshock/paired_peak_distances.tsv)
+
 ## Withholding published locations
 
 ![European-array earthquake locations before and after calibration](Gorkha_Noto_calibration.png)

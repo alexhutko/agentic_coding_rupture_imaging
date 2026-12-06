@@ -45,6 +45,8 @@ The published MUSIC implementation gives each station equal weight. EarthScope B
 
 ## Aftershock slowness correction
 
+[Gorkha, Sumatra, Tohoku and Wenchuan comparisons](../sebp/README.md#effect-on-the-mainshock-image)
+
 ![Gorkha, Europe, Aftershock slowness correction](Gorkha_EU_az315_BP_slowness.png)
 
 **2015-04-25 Gorkha, Europe, N=361.** The same BP records use ordinary or calibrated P times. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with and without slowness calibration](Gorkha_EU_az315_BP_slowness.mp4) · [Figure PDF](Gorkha_EU_az315_BP_slowness.pdf)
