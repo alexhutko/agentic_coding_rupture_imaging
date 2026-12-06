@@ -1,6 +1,7 @@
 quantity	value
 event	2007_11_14_M7.7_Tocopilla_Chile_usp000fshy
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.05, 0.25)
 fourier_bins_Hz	0.05,0.1,0.15,0.2,0.25
@@ -12,12 +13,14 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-1.56 9.44
 travel_time_model	iasp91
 bounds_lon_lat	-72.28036733379405 -67.49963266620595 -24.459429175285546 -20.034570824714454
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	4.46683592150963
 waveform_dt_s	0.02
 absolute_beam_dt_s	1.04
 window_s	40.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	29
 minimum_first_P_CCC	0.45

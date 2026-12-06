@@ -1,6 +1,7 @@
 quantity	value
 event	2007_12_19_M7.2_Adak_Alaska_usp000fuse
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.05, 0.25)
 fourier_bins_Hz	0.05,0.1,0.15,0.2,0.25
@@ -12,12 +13,14 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-3.52 7.48
 travel_time_model	iasp91
 bounds_lon_lat	-181.4390064110824 -177.57899358891757 50.15485565248673 52.56514434751327
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.5118864315095797
 waveform_dt_s	0.02
 absolute_beam_dt_s	1.04
 window_s	40.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	61
 minimum_first_P_CCC	0.45
