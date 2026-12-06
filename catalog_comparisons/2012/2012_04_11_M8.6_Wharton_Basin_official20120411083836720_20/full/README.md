@@ -1,12 +1,14 @@
 # 2012-04-11 · M8.6 Wharton Basin
 
+![Time-integrated rupture images and isolated peaks](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_time_integrated.png)
+
+![Rupture migration by array](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_rupture_velocity.png)
+
 2012-04-11. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
 
 ![Station arrays for Wharton Basin](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_station_arrays.png)
-
-![Radial migration for each array and method](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_rupture_velocity.png)
 
 Rupture migration by array · [BP](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_BP_fig5_arrays.pdf) · [MUSIC](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_MUSIC_fig5_arrays.pdf) · [CS](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_CS_fig5_arrays.pdf)
 
@@ -27,3 +29,11 @@ Rupture migration by array · [BP](2012_04_11_M8.6_Wharton_Basin_official2012041
 [BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/Wharton/README.md)
 
 [Print this event page](../../../../pdfs/catalog_comparisons/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/full/README.pdf)
+
+## Combined arrays
+
+![Rupture locations from equal and quality-weighted arrays](Wharton_Basin_equal_and_quality_weighted_arrays.png)
+
+[Combined tracks](Wharton_Basin_combined_tracks.tsv) · [Array weights](Wharton_Basin_array_support.tsv) · [Movie](Wharton_Basin_combined_arrays.mp4) · [Movie with rupture velocity](Wharton_Basin_combined_arrays_velocity.mp4)
+
+[W-phase magnitude, station coverage and waveform fits](../../../../guides/wphase/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md)
