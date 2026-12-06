@@ -1,0 +1,7 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+G.CAN.00	-35.3187	148.9963	26.74	232.54	11.63	unavailable
+G.PPTF.00	-17.5896	-149.5652	33.67	90.24	6.55	unavailable
+II.TAU.00	-42.9082	147.321	31.67	220.38	3.38	unavailable
+IU.MBWA.00	-21.159	119.7313	51.22	259.36	17.29	unavailable
+IU.NWAO.00	-32.9277	117.239	52.13	244.18	11.67	unavailable
+NZ.ODZ.10	-45.044	170.6446	24.11	187.39	8.32	unavailable

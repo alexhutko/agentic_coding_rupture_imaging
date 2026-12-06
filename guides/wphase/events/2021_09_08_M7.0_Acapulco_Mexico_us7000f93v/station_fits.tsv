@@ -1,0 +1,7 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+CU.BBGH.00	13.1434	-59.5588	38.95	89.94	2.02	unavailable
+G.PPTF.00	-17.5896	-149.5652	59.86	237.41	5.77	unavailable
+II.EFI.00	-51.6753	-58.0637	77.39	154.89	2.05	unavailable
+II.NNA.00	-11.9875	-76.8422	36.6	140.29	4.2	unavailable
+IU.POHA.00	19.7573	-155.5326	52.82	282.19	2.1	unavailable
+IU.RAR.00	-21.2125	-159.7733	70.0	239.33	2.08	unavailable
