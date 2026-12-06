@@ -5,20 +5,20 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 15:30:00 UTC
-AI dollars, estimated  $829.76 cumulative | cap $1000
-AI time, estimated     max/standard 24.74 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              555.7506 core-h | now 17.7 busy | peak 51.9 | cap 50
-CPU allocation         28 reserved (28 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 15:40:00 UTC
+AI dollars, estimated  $834.78 cumulative | cap $1000
+AI time, estimated     max/standard 24.90 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              558.4968 core-h | now 14.8 busy | peak 51.9 | cap 50
+CPU allocation         18 reserved (18 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           374.55 GB | cap 500 GB
-AI estimate through    2026-12-06 15:29:58 UTC | unpriced or missing 0
+Project disk           374.92 GB | cap 500 GB
+AI estimate through    2026-12-06 15:39:59 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Third-root catalog and reference validation complete.
+Phase                  Live waveform controls and publication checks.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -37,22 +37,16 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     All requested calculations and publication checks for this
-    revision
-                       are complete.
+Current constraint     The live archive measurements and figure redraws are in progress.
 Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
-Third-root catalog and reference validation complete.
-All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP
-    imaged
-                       395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395
-    on
-                       1,840 arrays.
-Next milestone         The verified figures, tracks and movies are published. The
-    proposed
-                       cutoff for excluding weak arrays is documented in Current
-    sticking
-                       points for investigator review.
+Checking archive timeouts, W-phase catalog magnitudes and full-preset paper tracks.
+The full third-root catalog is published. The new comparison uses a station list
+    measured
+                       two and three weeks before the control run.
+Next milestone         Finish the six matched waveform minutes, check the printed
+    figures
+                       and publish the measured station counts.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -63,26 +57,26 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    24.74              715.53                 6,668
+max/standard                    24.90              720.55                 6,719
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 15:30:00 UTC
-AI dollars, estimated  $829.76 cumulative | cap $1000
-AI time, estimated     max/standard 24.74 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              555.7506 core-h | now 17.7 busy | peak 51.9 | cap 50
-CPU allocation         28 reserved (28 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 15:40:00 UTC
+AI dollars, estimated  $834.78 cumulative | cap $1000
+AI time, estimated     max/standard 24.90 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              558.4968 core-h | now 14.8 busy | peak 51.9 | cap 50
+CPU allocation         18 reserved (18 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           374.55 GB | cap 500 GB
-AI estimate through    2026-12-06 15:29:58 UTC | unpriced or missing 0
+Project disk           374.92 GB | cap 500 GB
+AI estimate through    2026-12-06 15:39:59 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Third-root catalog and reference validation complete.
+Phase                  Live waveform controls and publication checks.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -101,22 +95,16 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     All requested calculations and publication checks for this
-    revision
-                       are complete.
+Current constraint     The live archive measurements and figure redraws are in progress.
 Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
-Third-root catalog and reference validation complete.
-All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP
-    imaged
-                       395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395
-    on
-                       1,840 arrays.
-Next milestone         The verified figures, tracks and movies are published. The
-    proposed
-                       cutoff for excluding weak arrays is documented in Current
-    sticking
-                       points for investigator review.
+Checking archive timeouts, W-phase catalog magnitudes and full-preset paper tracks.
+The full third-root catalog is published. The new comparison uses a station list
+    measured
+                       two and three weeks before the control run.
+Next milestone         Finish the six matched waveform minutes, check the printed
+    figures
+                       and publish the measured station counts.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -127,42 +115,39 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    24.74              715.53                 6,668
+max/standard                    24.90              720.55                 6,719
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Third-root catalog and reference validation complete.
+Checking archive timeouts, W-phase catalog magnitudes and full-preset paper tracks.
 
-The verified figures, tracks and movies are published. The proposed cutoff for
-excluding weak arrays is documented in Current sticking points for investigator
-review.
+Finish the six matched waveform minutes, check the printed figures and publish the
+measured station counts.
 
-All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP
-imaged 395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395 on 1,840
-arrays.
+Repeat four long-timeout waveform requests daily to identify stations expected to
+return data.
 
-Every native event page shows W-phase station coverage at +20, +30 and +45 minutes,
-with representative waveform fits wherever the data permit.
+Check three timeout lengths on identical station lists at six times in the study week.
 
-Every imaged full comparison opens with the integrated BP, MUSIC and CS source maps,
-followed by rupture velocity. Each of the 1,840 arrays has four comparison movies.
+Update the station colors, W-phase fits, BP guide, catalog navigation and paper
+figure.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 15:30:00 UTC
-AI dollars, estimated  $829.76 cumulative | cap $1000
-AI time, estimated     max/standard 24.74 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              555.7506 core-h | now 17.7 busy | peak 51.9 | cap 50
-CPU allocation         28 reserved (28 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 15:40:00 UTC
+AI dollars, estimated  $834.78 cumulative | cap $1000
+AI time, estimated     max/standard 24.90 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              558.4968 core-h | now 14.8 busy | peak 51.9 | cap 50
+CPU allocation         18 reserved (18 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           374.55 GB | cap 500 GB
-AI estimate through    2026-12-06 15:29:58 UTC | unpriced or missing 0
+Project disk           374.92 GB | cap 500 GB
+AI estimate through    2026-12-06 15:39:59 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Third-root catalog and reference validation complete.
+Phase                  Live waveform controls and publication checks.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -181,22 +166,16 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     All requested calculations and publication checks for this
-    revision
-                       are complete.
+Current constraint     The live archive measurements and figure redraws are in progress.
 Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
-Third-root catalog and reference validation complete.
-All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP
-    imaged
-                       395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395
-    on
-                       1,840 arrays.
-Next milestone         The verified figures, tracks and movies are published. The
-    proposed
-                       cutoff for excluding weak arrays is documented in Current
-    sticking
-                       points for investigator review.
+Checking archive timeouts, W-phase catalog magnitudes and full-preset paper tracks.
+The full third-root catalog is published. The new comparison uses a station list
+    measured
+                       two and three weeks before the control run.
+Next milestone         Finish the six matched waveform minutes, check the printed
+    figures
+                       and publish the measured station counts.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -207,25 +186,22 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    24.74              715.53                 6,668
+max/standard                    24.90              720.55                 6,719
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Third-root catalog and reference validation complete.
+Checking archive timeouts, W-phase catalog magnitudes and full-preset paper tracks.
 
-The verified figures, tracks and movies are published. The proposed cutoff for
-excluding weak arrays is documented in Current sticking points for investigator
-review.
+Finish the six matched waveform minutes, check the printed figures and publish the
+measured station counts.
 
-All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP
-imaged 395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395 on 1,840
-arrays.
+Repeat four long-timeout waveform requests daily to identify stations expected to
+return data.
 
-Every native event page shows W-phase station coverage at +20, +30 and +45 minutes,
-with representative waveform fits wherever the data permit.
+Check three timeout lengths on identical station lists at six times in the study week.
 
-Every imaged full comparison opens with the integrated BP, MUSIC and CS source maps,
-followed by rupture velocity. Each of the 1,840 arrays has four comparison movies.
+Update the station colors, W-phase fits, BP guide, catalog navigation and paper
+figure.
 
 Compared 34,987 local files with their object hashes at the remote Git revision,
 including Figure 1 PDFs, settings and movies. The nine reference origins supplied 53
@@ -238,20 +214,20 @@ stacks.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 15:30:00 UTC
-AI dollars, estimated  $829.76 cumulative | cap $1000
-AI time, estimated     max/standard 24.74 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              555.7506 core-h | now 17.7 busy | peak 51.9 | cap 50
-CPU allocation         28 reserved (28 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 15:40:00 UTC
+AI dollars, estimated  $834.78 cumulative | cap $1000
+AI time, estimated     max/standard 24.90 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              558.4968 core-h | now 14.8 busy | peak 51.9 | cap 50
+CPU allocation         18 reserved (18 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           374.55 GB | cap 500 GB
-AI estimate through    2026-12-06 15:29:58 UTC | unpriced or missing 0
+Project disk           374.92 GB | cap 500 GB
+AI estimate through    2026-12-06 15:39:59 UTC | unpriced or missing 0
 Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Third-root catalog and reference validation complete.
+Phase                  Live waveform controls and publication checks.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -270,22 +246,16 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     All requested calculations and publication checks for this
-    revision
-                       are complete.
+Current constraint     The live archive measurements and figure redraws are in progress.
 Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
-Third-root catalog and reference validation complete.
-All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP
-    imaged
-                       395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395
-    on
-                       1,840 arrays.
-Next milestone         The verified figures, tracks and movies are published. The
-    proposed
-                       cutoff for excluding weak arrays is documented in Current
-    sticking
-                       points for investigator review.
+Checking archive timeouts, W-phase catalog magnitudes and full-preset paper tracks.
+The full third-root catalog is published. The new comparison uses a station list
+    measured
+                       two and three weeks before the control run.
+Next milestone         Finish the six matched waveform minutes, check the printed
+    figures
+                       and publish the measured station counts.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -296,25 +266,22 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    24.74              715.53                 6,668
+max/standard                    24.90              720.55                 6,719
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Third-root catalog and reference validation complete.
+Checking archive timeouts, W-phase catalog magnitudes and full-preset paper tracks.
 
-The verified figures, tracks and movies are published. The proposed cutoff for
-excluding weak arrays is documented in Current sticking points for investigator
-review.
+Finish the six matched waveform minutes, check the printed figures and publish the
+measured station counts.
 
-All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP
-imaged 395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395 on 1,840
-arrays.
+Repeat four long-timeout waveform requests daily to identify stations expected to
+return data.
 
-Every native event page shows W-phase station coverage at +20, +30 and +45 minutes,
-with representative waveform fits wherever the data permit.
+Check three timeout lengths on identical station lists at six times in the study week.
 
-Every imaged full comparison opens with the integrated BP, MUSIC and CS source maps,
-followed by rupture velocity. Each of the 1,840 arrays has four comparison movies.
+Update the station colors, W-phase fits, BP guide, catalog navigation and paper
+figure.
 
 Compared 34,987 local files with their object hashes at the remote Git revision,
 including Figure 1 PDFs, settings and movies. The nine reference origins supplied 53
@@ -325,19 +292,11 @@ summaries. The Venezuela doublet is treated as two origins 32 s apart. The expli
 labeled root-sensitivity runs keep the same N=2 resolving footprint for all three
 stacks.
 
-Compared 34,987 local files with their object hashes at the remote Git revision,
-including Figure 1 PDFs, settings and movies. The nine reference origins supplied 53
-same-station array checks against the independent N=3 calculation.
+Verify catalog W-phase magnitudes from ComCat, keeping the contributing agency and the
+magnitude type.
 
-The six literature comparison earthquakes have new BP, MUSIC, CS and multi-CMT
-summaries. The Venezuela doublet is treated as two origins 32 s apart. The explicitly
-labeled root-sensitivity runs keep the same N=2 resolving footprint for all three
-stacks.
-
-Full production uses a third-root stack for observed P waves and for the synthetic
-point source. The data figure shows the arithmetic mean of individually peak-
-normalized traces. The resolved time slices and scores come from full-resolution
-calculations on the archived seismograms.
+The paper uses the station roster, one-second tracks and passband from each full
+catalog array. Independent controls retain their labeled settings.
 
 Time is estimated from response timestamps, excluding tool waits. Dollar estimates use
 recorded tokens, cached inputs, model and service tier. Unpriced records are omitted
