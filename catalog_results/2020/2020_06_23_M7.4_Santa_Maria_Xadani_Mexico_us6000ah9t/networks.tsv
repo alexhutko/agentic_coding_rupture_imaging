@@ -1,6 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1E	7	GSC-BCOGC Induced Seismicity Study	10.7914/fz33-f679	https://www.fdsn.org/networks/detail/1E_2018/
-1P	24	Solid Earth response of the Patagonia Andes to post-Little Ice Age glacial retreat	10.7914/SN/1P_2018	https://www.fdsn.org/networks/detail/1P_2018/
+1P	23	Solid Earth response of the Patagonia Andes to post-Little Ice Age glacial retreat	10.7914/SN/1P_2018	https://www.fdsn.org/networks/detail/1P_2018/
 2C	1	COntrol SEISmicity and Manage Induced earthQuakes	10.12686/sed/networks/2c	https://www.fdsn.org/networks/detail/2C_2018/
 2Z	1	Seismological experiment at Strokkur from 2020	10.14470/7M341834	https://www.fdsn.org/networks/detail/2Z_2020/
 3Y	10	Along-Dip Influence of the Challenger Fault Zone on Slip Behavior and Rheology, Chile	10.7914/t185-ha39	https://www.fdsn.org/networks/detail/3Y_2020/
