@@ -1,6 +1,6 @@
 # Current sticking points
 
-**Investigator decisions.** None are pending. Both full-preset archives are published. The table records the cases where station selection or the resolving power of the data affects interpretation. [Live status](STATUS_detailed.md) · [Catalog](catalog_comparisons/README.md)
+**Investigator review.** The dated [Working Decisions](Working_Decisions.md) page has side-by-side evidence for time colors, movie layouts, first-P polarity, station coverage, and flagging weak arrays. The Denali Pacific result remains visible pending that decision. [Live status](STATUS_detailed.md)
 
 ## Where interpretation remains uncertain
 

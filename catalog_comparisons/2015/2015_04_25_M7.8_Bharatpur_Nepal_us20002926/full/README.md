@@ -1,5 +1,8 @@
 # 2015-04-25 · M7.8 Gorkha, Nepal
 
+**Australia.** The original search downloaded no Australian station despite 273 listed by the federation. The targeted search recovered 16 stations, of which 13 passed. [Australian stations and rupture images](../../../../validation/gorkha-australia/README.md).
+
+
 2015-04-25. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md)

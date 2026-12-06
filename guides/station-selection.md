@@ -16,12 +16,14 @@ We test the first P against pre-P noise, then align the pulse by multichannel cr
 
 ## Where are the missing North American stations?
 
-For Hubbard Glacier (2025-12-06, M7.0), the archive inventory offered 218 stations in the central U.S. box. The download returned 14, including zero of the 20 N4 and seven US stations offered. The original download reached its event time limit. Changing the correlation window had little effect on the available stations. Limiting distance to 55° retained 25 stations, compared with 39 at 90°. The closer array retained one more central station and lost fourteen stations overall.
+For Hubbard Glacier (2025-12-06, M7.0), the archive offered 218 stations in the central U.S. box. Before the original download reached its time limit, it returned 14, including none of 20 N4 and seven US stations. The published North America array had 122 candidate records and retained 64. Moving the start of the correlation window from +2.58 s to zero or −5 s retained 64 in each case, seven in the central box. Limiting distance to 55° retained 50 stations, eight in the box. A targeted download recovered US.KSU1 and US.ECSD. Repeating the 90° test with 124 records retained 65, eight in the box. In this example, download coverage explains more of the gap than the correlation window.
 
 ![Hubbard Glacier station coverage and distance and window tests](../decisions/figures/Hubbard_Glacier_station_coverage_and_windows.png)
 
 ## First-P polarity across the focal sphere
 
-Try IU and II throughout the direct-P annulus. Compare both signs at bounded lags, then require the signed trace to agree with the stack of the other stations. The figure holds the 0.05–0.25 Hz band, SNR threshold, 10 km spacing and the observed station pool fixed. Allowing reversals helped Tohoku, reduced the number retained for Maule, and depended on the window for Wharton. Check the first motions before adopting a global sign policy.
+Try IU and II throughout the direct-P annulus. Compare both signs at bounded lags, then require the signed trace to agree with the stack of the other stations. The figure holds the 0.05–0.25 Hz band, SNR threshold, 10 km spacing and the observed station pool fixed. Allowing reversals helped Tohoku, reduced the number retained for Maule, and depended on the window for Wharton. Use `--gsn-polarity allow` or `recorded` and `--gsn-max-lag 2` or `5` on the master command to make the comparison. The default allows reversal at up to 5 s.
 
 ![GSN polarity and lag controls on three large earthquakes](../decisions/figures/GSN_Maule_Tohoku_Wharton_polarity_and_windows.png)
+
+For Gorkha, a targeted download recovered Australian seismograms after the original download omitted the region. Thirteen of the 16 records passed selection. [Australian P arrivals and rupture images](../validation/gorkha-australia/README.md)
