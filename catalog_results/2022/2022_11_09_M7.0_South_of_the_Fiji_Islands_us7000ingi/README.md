@@ -6,6 +6,18 @@ Origin 2022-11-09T09:51:04.068000Z at -26.090°, 178.343°, depth 660.0 km. [USG
 
 Station coverage for the M7.0 South of the Fiji Islands earthquake. Color gives the signed low- frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](South_of_the_Fiji_Islands_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — |
+| +30 min | 3 | — | insufficient records | — |
+| +45 min | 6 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

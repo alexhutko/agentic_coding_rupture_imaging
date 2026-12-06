@@ -6,6 +6,18 @@ Origin 2022-05-26T12:02:21.110000Z at -14.908°, -70.292°, depth 236.0 km. [USG
 
 Station coverage for the M7.2 Azangaro Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Azangaro_Peru_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | — |
+| +30 min | 11 | 161.5° | 7.207 | 60.2% |
+| +45 min | 14 | 86.2° | 7.206 | 68.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md)
 
 Azangaro Peru. Figure 5. All arrays for the event of 2022-05-26T12:02:21 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Azangaro_Peru_fig5_arrays.pdf)

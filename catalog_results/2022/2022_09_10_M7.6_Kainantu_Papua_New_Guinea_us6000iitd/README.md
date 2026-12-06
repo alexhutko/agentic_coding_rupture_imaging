@@ -6,6 +6,18 @@ Origin 2022-09-10T23:47:00.233000Z at -6.294°, 146.504°, depth 116.0 km. [USGS
 
 Station coverage for the M7.6 Kainantu Papua New Guinea earthquake. Color gives the signed low- frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kainantu_Papua_New_Guinea_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 13 | 134.4° | 7.543 | 78.6% |
+| +30 min | 32 | 30.4° | 7.577 | 64.8% |
+| +45 min | 36 | 30.4° | 7.576 | 65.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)
