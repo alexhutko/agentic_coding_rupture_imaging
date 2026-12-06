@@ -8,15 +8,17 @@ Station coverage for the M7.2 Luganville Vanuatu earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 122.2° | 7.175 | 87.7% |
-| +30 min | 14 | 104.8° | 7.172 | 87.0% |
-| +45 min | 21 | 54.1° | 7.172 | 82.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 122.2° | 7.175 | 7.2 | 87.7% |
+| +30 min | 14 | 104.8° | 7.172 | 7.2 | 87.0% |
+| +45 min | 21 | 54.1° | 7.172 | 7.2 | 82.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fhm9&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_08_01_M7.2_Luganville_Vanuatu_usp000fhm9/full/README.md)
 

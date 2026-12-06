@@ -8,11 +8,13 @@ Station coverage for the M7.0 Padang Indonesia earthquake. Colors identify the r
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 1 | — | insufficient records | — |
-| +45 min | 0 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — | — |
+| +30 min | 1 | — | insufficient records | — | — |
+| +45 min | 0 | — | insufficient records | — | — |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fn3d&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d_W_phase_station_fits.png)
 

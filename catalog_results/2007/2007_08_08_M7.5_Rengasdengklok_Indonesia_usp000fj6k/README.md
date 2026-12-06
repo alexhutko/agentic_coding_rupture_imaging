@@ -8,15 +8,17 @@ Station coverage for the M7.5 Rengasdengklok Indonesia earthquake. Colors identi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 11 | 93.3° | 7.496 | 80.0% |
-| +30 min | 24 | 40.9° | 7.485 | 79.5% |
-| +45 min | 28 | 40.9° | 7.484 | 77.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 11 | 93.3° | 7.496 | — | 80.0% |
+| +30 min | 24 | 40.9° | 7.485 | — | 79.5% |
+| +45 min | 28 | 40.9° | 7.484 | — | 77.9% |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fj6k&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/full/README.md)
 

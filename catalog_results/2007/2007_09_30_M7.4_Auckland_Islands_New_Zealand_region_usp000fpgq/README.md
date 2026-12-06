@@ -8,15 +8,17 @@ Station coverage for the M7.4 Auckland Islands New Zealand region earthquake. Co
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 120.1° | 7.465 | 74.0% |
-| +30 min | 16 | 72.7° | 7.493 | 75.0% |
-| +45 min | 21 | 39.7° | 7.374 | 74.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 120.1° | 7.465 | 7.4 | 74.0% |
+| +30 min | 16 | 72.7° | 7.493 | 7.4 | 75.0% |
+| +45 min | 21 | 39.7° | 7.374 | 7.4 | 74.5% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fpgq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/full/README.md)
 

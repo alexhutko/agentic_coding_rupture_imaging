@@ -8,15 +8,17 @@ Station coverage for the M7.8 South of the Fiji Islands earthquake. Colors ident
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 125.9° | 7.801 | 87.6% |
-| +30 min | 18 | 93.4° | 7.794 | 85.4% |
-| +45 min | 32 | 39.4° | 7.796 | 85.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 125.9° | 7.801 | 7.8 | 87.6% |
+| +30 min | 18 | 93.4° | 7.794 | 7.8 | 85.4% |
+| +45 min | 32 | 39.4° | 7.796 | 7.8 | 85.5% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fu3q&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/full/README.md)
 
