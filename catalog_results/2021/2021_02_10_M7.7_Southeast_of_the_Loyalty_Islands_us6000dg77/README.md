@@ -6,6 +6,18 @@ Origin 2021-02-10T13:19:55.530000Z at -23.051°, 171.657°, depth 10.0 km. [USGS
 
 Station coverage for the M7.7 Southeast of the Loyalty Islands earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Southeast_of_the_Loyalty_Islands_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 90.3° | 7.647 | 68.0% |
+| +30 min | 22 | 78.0° | 7.639 | 63.7% |
+| +45 min | 32 | 34.3° | 7.641 | 82.7% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

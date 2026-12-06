@@ -6,6 +6,18 @@ Origin 2020-10-19T20:54:38.950000Z at 54.602°, -159.626°, depth 28.4 km. [USGS
 
 Station coverage for the M7.6 Sand Point Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Sand_Point_Alaska_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 9 | 177.0° | 7.545 | 76.1% |
+| +30 min | 24 | 71.5° | 7.569 | 60.8% |
+| +45 min | 30 | 78.8° | 7.571 | 72.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md)
 
 Sand Point Alaska. Figure 5. All arrays for the event of 2020-10-19T20:54:38 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Sand_Point_Alaska_fig5_arrays.pdf)

@@ -6,6 +6,18 @@ Origin 2020-07-22T06:12:44.810000Z at 55.072°, -158.596°, depth 28.0 km. [USGS
 
 Station coverage for the M7.8 Perryville Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Perryville_Alaska_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 12 | 87.4° | 7.682 | 62.9% |
+| +30 min | 26 | 69.2° | 7.692 | 66.2% |
+| +45 min | 31 | 61.6° | 7.696 | 68.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/2020_07_22_M7.8_Perryville_Alaska_us7000asvb_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md)
 
 Perryville Alaska. Figure 5. All arrays for the event of 2020-07-22T06:12:44 (M 7.8). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Perryville_Alaska_fig5_arrays.pdf)

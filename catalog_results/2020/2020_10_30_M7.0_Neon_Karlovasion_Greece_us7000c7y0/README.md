@@ -6,6 +6,18 @@ Origin 2020-10-30T11:51:27.348000Z at 37.897°, 26.784°, depth 21.0 km. [USGS e
 
 Station coverage for the M7.0 Neon Karlovasion Greece earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Neon_Karlovasion_Greece_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 9 | 89.4° | 7.189 | 49.6% |
+| +30 min | 16 | 89.4° | 7.041 | 48.6% |
+| +45 min | 18 | 89.4° | 7.017 | 50.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md)
 
 Neon Karlovasion Greece. Figure 5. All arrays for the event of 2020-10-30T11:51:27 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Neon_Karlovasion_Greece_fig5_arrays.pdf)
