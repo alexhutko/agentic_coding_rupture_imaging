@@ -8,15 +8,17 @@ Station coverage for the M7.3 Guanaja Honduras earthquake. Colors identify the r
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 11 | 152.8° | 7.457 | 84.1% |
-| +30 min | 21 | 123.0° | 7.431 | 82.3% |
-| +45 min | 26 | 82.3° | 7.419 | 74.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 11 | 152.8° | 7.457 | 7.3 | 84.1% |
+| +30 min | 21 | 123.0° | 7.431 | 7.3 | 82.3% |
+| +45 min | 26 | 82.3° | 7.419 | 7.3 | 74.7% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gxkj&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/full/README.md)
 

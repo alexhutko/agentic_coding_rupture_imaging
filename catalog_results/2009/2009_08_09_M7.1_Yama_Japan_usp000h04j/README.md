@@ -8,15 +8,17 @@ Station coverage for the M7.1 Yama Japan earthquake. Colors identify the regiona
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 132.6° | 7.000 | 72.5% |
-| +30 min | 14 | 132.6° | 7.003 | 73.0% |
-| +45 min | 14 | 95.2° | 7.004 | 72.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 132.6° | 7.000 | 7.1 | 72.5% |
+| +30 min | 14 | 132.6° | 7.003 | 7.1 | 73.0% |
+| +45 min | 14 | 95.2° | 7.004 | 7.1 | 72.0% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h04j&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_08_09_M7.1_Yama_Japan_usp000h04j/2009_08_09_M7.1_Yama_Japan_usp000h04j_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_08_09_M7.1_Yama_Japan_usp000h04j/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_08_09_M7.1_Yama_Japan_usp000h04j/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/full/README.md)
 

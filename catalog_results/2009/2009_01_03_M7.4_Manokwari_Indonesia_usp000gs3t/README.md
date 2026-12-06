@@ -8,11 +8,13 @@ Station coverage for the M7.4 Manokwari Indonesia earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 5 | — | insufficient records | — |
-| +45 min | 7 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | — | — |
+| +30 min | 5 | — | insufficient records | — | — |
+| +45 min | 7 | — | insufficient records | — | — |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gs3t&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t_W_phase_station_fits.png)
 

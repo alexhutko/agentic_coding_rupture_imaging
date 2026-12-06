@@ -8,15 +8,17 @@ Station coverage for the M7.7 Manokwari Indonesia earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 51.6° | 7.571 | 72.1% |
-| +30 min | 20 | 52.1° | 7.513 | 80.8% |
-| +45 min | 26 | 52.1° | 7.514 | 79.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 51.6° | 7.571 | 7.6 | 72.1% |
+| +30 min | 20 | 52.1° | 7.513 | 7.6 | 80.8% |
+| +45 min | 26 | 52.1° | 7.514 | 7.6 | 79.6% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gs2d&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/full/README.md)
 

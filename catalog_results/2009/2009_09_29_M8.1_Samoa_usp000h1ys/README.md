@@ -8,15 +8,17 @@ Station coverage for the M8.1 Samoa earthquake. Colors identify the regional arr
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 103.2° | 7.945 | 51.9% |
-| +30 min | 18 | 101.8° | 7.977 | 76.7% |
-| +45 min | 31 | 57.1° | 7.972 | 76.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 103.2° | 7.945 | 8.1 | 51.9% |
+| +30 min | 18 | 101.8° | 7.977 | 8.1 | 76.7% |
+| +45 min | 31 | 57.1° | 7.972 | 8.1 | 76.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h1ys&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_09_29_M8.1_Samoa_usp000h1ys/2009_09_29_M8.1_Samoa_usp000h1ys_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_09_29_M8.1_Samoa_usp000h1ys/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_09_29_M8.1_Samoa_usp000h1ys/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md)
 
