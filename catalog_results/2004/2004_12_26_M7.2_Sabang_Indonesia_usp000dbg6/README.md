@@ -8,11 +8,13 @@ Station coverage for the M7.2 Sabang Indonesia earthquake. Colors identify the r
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 0 | — | insufficient records | — |
-| +45 min | 0 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — | — |
+| +30 min | 0 | — | insufficient records | — | — |
+| +45 min | 0 | — | insufficient records | — | — |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000dbg6&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6/2004_12_26_M7.2_Sabang_Indonesia_usp000dbg6_W_phase_station_fits.png)
 

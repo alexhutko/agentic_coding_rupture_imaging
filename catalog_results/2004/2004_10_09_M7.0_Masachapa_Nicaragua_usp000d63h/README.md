@@ -8,15 +8,17 @@ Station coverage for the M7.0 Masachapa Nicaragua earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | — |
-| +30 min | 9 | 190.5° | 6.944 | 86.4% |
-| +45 min | 12 | 190.5° | 6.945 | 84.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | 6.9 | — |
+| +30 min | 9 | 190.5° | 6.944 | 6.9 | 86.4% |
+| +45 min | 12 | 190.5° | 6.945 | 6.9 | 84.9% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d63h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h/full/README.md)
 

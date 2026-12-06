@@ -8,15 +8,17 @@ Station coverage for the M7.3 Near the south coast of Papua Indonesia earthquake
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 161.7° | 7.522 | 73.8% |
-| +30 min | 15 | 99.1° | 7.508 | 80.1% |
-| +45 min | 21 | 47.4° | 7.500 | 79.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 161.7° | 7.522 | 7.2 | 73.8% |
+| +30 min | 15 | 99.1° | 7.508 | 7.2 | 80.1% |
+| +45 min | 21 | 47.4° | 7.500 | 7.2 | 79.6% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ckks&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M8.1 Tasman Sea earthquake. Colors identify the regiona
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 115.8° | 8.161 | 66.0% |
-| +30 min | 22 | 67.9° | 8.189 | 64.7% |
-| +45 min | 35 | 35.4° | 8.140 | 57.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 115.8° | 8.161 | 8.1 | 66.0% |
+| +30 min | 22 | 67.9° | 8.189 | 8.1 | 64.7% |
+| +45 min | 35 | 35.4° | 8.140 | 8.1 | 57.1% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000db93&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_12_23_M8.1_Tasman_Sea_usp000db93/2004_12_23_M8.1_Tasman_Sea_usp000db93_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M7.2 Shing Japan earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 14 | 66.9° | 7.447 | 57.8% |
-| +45 min | 17 | 66.0° | 7.435 | 56.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7.2 | — |
+| +30 min | 14 | 66.9° | 7.447 | 7.2 | 57.8% |
+| +45 min | 17 | 66.0° | 7.435 | 7.2 | 56.4% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d3ka&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_09_05_M7.2_Shing_Japan_usp000d3ka/2004_09_05_M7.2_Shing_Japan_usp000d3ka_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md)
 
