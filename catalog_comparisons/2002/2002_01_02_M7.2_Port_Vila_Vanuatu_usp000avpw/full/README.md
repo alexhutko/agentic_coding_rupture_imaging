@@ -1,12 +1,14 @@
 # 2002-01-02 · M7.2 Port Vila Vanuatu
 
+![Time-integrated rupture images and isolated peaks](2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_time_integrated.png)
+
+![Rupture migration by array](2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_time_integrated.pdf) · [Rupture migration (PDF)](2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_rupture_velocity.pdf)
+
 2002-01-02. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/README.md)
-
-![Time-integrated rupture images and isolated peaks for Port Vila Vanuatu](2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_rupture_velocity.png)
 
 ![Station arrays for Port Vila Vanuatu](2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_station_arrays.png)
 
