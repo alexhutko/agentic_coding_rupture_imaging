@@ -1,10 +1,22 @@
-# 2025-07-20 · M7.4 Eastern Kamchatka, Russia
+# M7.4 Eastern Kamchatka, Russia · 2025-07-20
 
 Origin 2025-07-20T06:49:04.327000Z at 52.830°, 160.682°, depth 34.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000qdyl) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/README.pdf)
 
 ![Stations retained by each array](Eastern_Kamchatka_Russia_station_arrays.png)
 
 Station coverage for the M7.4 Eastern Kamchatka Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Eastern_Kamchatka_Russia_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 1 | — | insufficient records | — |
+| +30 min | 10 | 102.7° | 7.600 | 56.7% |
+| +45 min | 19 | 68.6° | 7.516 | 64.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md)
 

@@ -1,10 +1,22 @@
-# 2025-08-22 · M7.5 Southern Drake Passage
+# M7.5 Southern Drake Passage · 2025-08-22
 
 Origin 2025-08-22T02:16:18.246000Z at -60.319°, -61.922°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000r2xq) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.pdf)
 
 ![Stations retained by each array](Southern_Drake_Passage_station_arrays.png)
 
 Station coverage for the M7.5 Southern Drake Passage earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Southern_Drake_Passage_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | — |
+| +30 min | 13 | 76.4° | 7.685 | 85.3% |
+| +45 min | 21 | 47.8° | 7.672 | 83.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md)
 

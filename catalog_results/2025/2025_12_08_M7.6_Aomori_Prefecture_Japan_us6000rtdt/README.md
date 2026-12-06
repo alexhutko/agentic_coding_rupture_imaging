@@ -1,10 +1,22 @@
-# 2025-12-08 · M7.6 Aomori Prefecture, Japan
+# M7.6 Aomori Prefecture, Japan · 2025-12-08
 
 Origin 2025-12-08T14:15:09.896000Z at 40.998°, 142.184°, depth 40.7 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000rtdt) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.pdf)
 
 ![Stations retained by each array](Aomori_Prefecture_Japan_station_arrays.png)
 
 Station coverage for the M7.6 Aomori Prefecture Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Aomori_Prefecture_Japan_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — |
+| +30 min | 9 | 99.6° | 7.650 | 75.0% |
+| +45 min | 14 | 80.2° | 7.643 | 78.7% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md)
 

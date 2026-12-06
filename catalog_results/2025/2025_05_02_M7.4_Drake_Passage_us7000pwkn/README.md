@@ -1,10 +1,22 @@
-# 2025-05-02 · M7.4 Drake Passage
+# M7.4 Drake Passage · 2025-05-02
 
 Origin 2025-05-02T12:58:26.014000Z at -56.809°, -68.102°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000pwkn) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.pdf)
 
 ![Stations retained by each array](Drake_Passage_station_arrays.png)
 
 Station coverage for the M7.4 Drake Passage earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Drake_Passage_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | — |
+| +30 min | 9 | 118.2° | 7.469 | 80.7% |
+| +45 min | 20 | 44.1° | 7.457 | 83.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_05_02_M7.4_Drake_Passage_us7000pwkn/2025_05_02_M7.4_Drake_Passage_us7000pwkn_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md)
 

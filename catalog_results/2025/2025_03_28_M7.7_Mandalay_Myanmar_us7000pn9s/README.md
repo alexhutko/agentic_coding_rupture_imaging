@@ -1,10 +1,22 @@
-# 2025-03-28 · M7.7 Mandalay, Burma (Myanmar)
+# M7.7 Mandalay, Burma (Myanmar) · 2025-03-28
 
 Origin 2025-03-28T06:20:52.715000Z at 22.011°, 95.936°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.pdf)
 
 ![Stations retained by each array](Mandalay_station_arrays.png)
 
 Station coverage for the M7.7 Mandalay, Myanmar earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Mandalay_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | — |
+| +30 min | 13 | 46.7° | 7.988 | 70.1% |
+| +45 min | 18 | 46.3° | 7.972 | 67.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md)
 

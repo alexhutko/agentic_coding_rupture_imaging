@@ -1,10 +1,22 @@
-# 2025-01-07 · M7.1 Southern Tibetan Plateau
+# M7.1 Southern Tibetan Plateau · 2025-01-07
 
 Origin 2025-01-07T01:05:16.734000Z at 28.604°, 87.378°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000pi9w) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.pdf)
 
 ![Stations retained by each array](Southern_Tibetan_Plateau_station_arrays.png)
 
 Station coverage for the M7.1 Southern Tibetan Plateau earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Southern_Tibetan_Plateau_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — |
+| +30 min | 4 | — | insufficient records | — |
+| +45 min | 7 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md)
 

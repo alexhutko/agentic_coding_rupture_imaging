@@ -1,10 +1,22 @@
-# 2025-12-06 · M7.0 Hubbard Glacier
+# M7.0 Hubbard Glacier · 2025-12-06
 
 Origin 2025-12-06T20:41:49.288000Z at 60.313°, -139.541°, depth 10.3 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000rsy1) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.pdf)
 
 ![Stations retained by each array](Hubbard_Glacier_station_arrays.png)
 
 Station coverage for the M7.0 Hubbard Glacier earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Hubbard_Glacier_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | — |
+| +30 min | 6 | — | insufficient records | — |
+| +45 min | 13 | 89.8° | 7.133 | 35.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md)
 

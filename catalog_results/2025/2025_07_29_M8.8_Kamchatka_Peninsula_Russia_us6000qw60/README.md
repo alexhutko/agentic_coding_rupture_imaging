@@ -1,10 +1,22 @@
-# 2025-07-29 · M8.8 Kamchatka Peninsula, Russia
+# M8.8 Kamchatka Peninsula, Russia · 2025-07-29
 
 Origin 2025-07-29T23:24:52.483000Z at 52.495°, 160.239°, depth 35.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000qw60) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.pdf)
 
 ![Stations retained by each array](Kamchatka_Peninsula_Russia_station_arrays.png)
 
 Station coverage for the M8.8 Kamchatka Peninsula Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kamchatka_Peninsula_Russia_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 3 | — | insufficient records | — |
+| +30 min | 15 | 57.4° | 8.770 | 44.5% |
+| +45 min | 31 | 56.3° | 8.703 | 48.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.md)
 

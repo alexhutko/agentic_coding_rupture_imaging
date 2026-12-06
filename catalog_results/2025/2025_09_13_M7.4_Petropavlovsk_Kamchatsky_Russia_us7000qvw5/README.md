@@ -6,6 +6,18 @@ Origin 2025-09-13T02:37:56.761000Z at 53.197°, 160.190°, depth 58.0 km. [USGS 
 
 Station coverage for the M7.4 Petropavlovsk Kamchatsky Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Petropavlovsk_Kamchatsky_Russia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | — |
+| +30 min | 12 | 55.2° | 7.380 | 43.5% |
+| +45 min | 19 | 67.4° | 7.370 | 45.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/full/README.md)
 
 Petropavlovsk Kamchatsky Russia. Figure 5. All arrays for the event of 2025-09-13T02:37:56 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Petropavlovsk_Kamchatsky_Russia_fig5_arrays.pdf)
