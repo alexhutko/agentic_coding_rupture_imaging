@@ -127,7 +127,7 @@ Sorted by mag, descending.
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) | 7.5 | 14 | 3 |
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | 42 | 10 |
 | 2021-11-28 | [Barranca Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md) | 7.5 | 14 | 3 |
-| 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | 18 | 4 |
+| 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | 22 | 5 |
 | 2020-03-25 | [Severo Kurilsk Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md) | 7.5 | 22 | 5 |
 | 2019-02-22 | [Palora Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 30 | 7 |
 | 2018-12-05 | [Tadine New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 50 | 12 |
@@ -160,8 +160,8 @@ Sorted by mag, descending.
 | 2025-05-02 | [Drake Passage](../2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) | 7.4 | 26 | 6 |
 | 2024-07-19 | [San Pedro de Atacama Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/README.md) | 7.4 | 18 | 4 |
 | 2024-04-02 | [Hualien City Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/README.md) | 7.4 | 18 | 4 |
-| 2021-03-04 | [Kermadec Islands New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 34 | 8 |
-| 2020-06-23 | [Santa Maria Xadani Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/README.md) | 7.4 | 14 | 3 |
+| 2021-03-04 | [Kermadec Islands New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 46 | 11 |
+| 2020-06-23 | [Santa Maria Xadani Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/README.md) | 7.4 | 18 | 4 |
 | 2020-06-18 | [South of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 26 | 6 |
 | 2016-08-19 | [South Georgia Island region](../2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | 22 | 5 |
 | 2014-04-13 | [Kirakira Solomon Islands](../2014/2014_04_13_M7.4_Kirakira_Solomon_Islands_usc000piqj/README.md) | 7.4 | 22 | 5 |
@@ -192,8 +192,8 @@ Sorted by mag, descending.
 | 2024-12-17 | [Port Vila Vanuatu](../2024/2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3/README.md) | 7.3 | 10 | 2 |
 | 2022-11-11 | [Neiafu Tonga](../2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/README.md) | 7.3 | 10 | 2 |
 | 2022-03-16 | [Namie Japan](../2022/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) | 7.3 | 18 | 4 |
-| 2021-12-29 | [Lospalos Timor Leste](../2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/README.md) | 7.3 | 30 | 7 |
-| 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) | 7.3 | 26 | 6 |
+| 2021-12-29 | [Lospalos Timor Leste](../2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/README.md) | 7.3 | 34 | 8 |
+| 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) | 7.3 | 30 | 7 |
 | 2021-10-02 | [Vanuatu region](../2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) | 7.3 | 10 | 2 |
 | 2021-05-21 | [Southern Qinghai China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/README.md) | 7.3 | 18 | 4 |
 | 2021-03-04 | [Gisborne New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md) | 7.3 | 38 | 9 |
@@ -233,7 +233,7 @@ Sorted by mag, descending.
 | 2023-07-16 | [Sand Point, Alaska](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/README.md) | 7.2 | 14 | 3 |
 | 2023-06-15 | [Houma Tonga](../2023/2023_06_15_M7.2_Houma_Tonga_us7000k8qh/README.md) | 7.2 | 22 | 5 |
 | 2022-05-26 | [Azangaro Peru](../2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) | 7.2 | 10 | 2 |
-| 2021-08-14 | [Nippes Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 7.2 | 18 | 4 |
+| 2021-08-14 | [Nippes Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 7.2 | 22 | 5 |
 | 2019-07-14 | [Sofifi Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | 7.2 | 34 | 8 |
 | 2018-02-16 | [Pinotepa de Don Luis Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/README.md) | 7.2 | 22 | 5 |
 | 2016-08-12 | [Southeast of the Loyalty Islands](../2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) | 7.2 | 10 | 2 |
@@ -349,9 +349,9 @@ Sorted by mag, descending.
 | 2022-11-09 | [South of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) | 7.0 | 5 | 1 |
 | 2022-09-14 | [Isangel Vanuatu](../2022/2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya/README.md) | 7.0 | 5 | 1 |
 | 2022-07-27 | [Bantay Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/README.md) | 7.0 | 14 | 3 |
-| 2022-03-31 | [Southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 14 | 3 |
+| 2022-03-31 | [Southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 18 | 4 |
 | 2021-09-08 | [Acapulco Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) | 7.0 | 14 | 3 |
-| 2021-03-20 | [Ishinomaki Japan](../2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) | 7.0 | 22 | 5 |
+| 2021-03-20 | [Ishinomaki Japan](../2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) | 7.0 | 26 | 6 |
 | 2021-01-21 | [Pondaguitan Philippines](../2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/README.md) | 7.0 | 22 | 5 |
 | 2020-10-30 | [Neon Karlovasion Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/README.md) | 7.0 | 14 | 3 |
 | 2020-07-17 | [Popondetta Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/README.md) | 7.0 | 14 | 3 |

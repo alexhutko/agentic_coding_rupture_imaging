@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 9,226 figures and 2,114 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 9,266 figures and 2,124 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -315,7 +315,7 @@ Select any column heading to sort the table.
 | 2020-02-13 | [Kurilsk Russia](2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/README.md) | 7.0 | 18 | 4 |
 | 2020-03-25 | [Severo Kurilsk Russia](2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md) | 7.5 | 22 | 5 |
 | 2020-06-18 | [South of the Kermadec Islands](2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 26 | 6 |
-| 2020-06-23 | [Santa Maria Xadani Mexico](2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/README.md) | 7.4 | 14 | 3 |
+| 2020-06-23 | [Santa Maria Xadani Mexico](2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/README.md) | 7.4 | 18 | 4 |
 | 2020-07-17 | [Popondetta Papua New Guinea](2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/README.md) | 7.0 | 14 | 3 |
 | 2020-07-22 | [Perryville, Alaska](2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md) | 7.8 | 18 | 4 |
 | 2020-10-19 | [Sand Point, Alaska](2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md) | 7.6 | 22 | 5 |
@@ -324,23 +324,23 @@ Select any column heading to sort the table.
 | 2021-02-10 | [Southeast of the Loyalty Islands](2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/README.md) | 7.7 | 5 | 1 |
 | 2021-02-13 | [Namie Japan](2021/2021_02_13_M7.1_Namie_Japan_us6000dher/README.md) | 7.1 | 18 | 4 |
 | 2021-03-04 | [Gisborne New Zealand](2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md) | 7.3 | 38 | 9 |
-| 2021-03-04 | [Kermadec Islands New Zealand](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 34 | 8 |
+| 2021-03-04 | [Kermadec Islands New Zealand](2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 46 | 11 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.md) | 8.1 | 14 | 3 |
-| 2021-03-20 | [Ishinomaki Japan](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) | 7.0 | 22 | 5 |
+| 2021-03-20 | [Ishinomaki Japan](2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) | 7.0 | 26 | 6 |
 | 2021-05-21 | [Southern Qinghai China](2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/README.md) | 7.3 | 18 | 4 |
 | 2021-07-29 | [Chignik, Alaska](2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) | 8.2 | 18 | 4 |
 | 2021-08-11 | [Pondaguitan Philippines](2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/README.md) | 7.1 | 22 | 5 |
-| 2021-08-12 | [South Sandwich Islands region](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | 18 | 4 |
+| 2021-08-12 | [South Sandwich Islands region](2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) | 7.5 | 22 | 5 |
 | 2021-08-12 | [South Sandwich Islands · Too few usable stations for an array](2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) | 8.1 | 0 | 0 |
-| 2021-08-14 | [Nippes Haiti](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 7.2 | 18 | 4 |
+| 2021-08-14 | [Nippes Haiti](2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/README.md) | 7.2 | 22 | 5 |
 | 2021-08-22 | [South Sandwich Islands region](2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/README.md) | 7.1 | 18 | 4 |
 | 2021-09-08 | [Acapulco Mexico](2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) | 7.0 | 14 | 3 |
 | 2021-10-02 | [Vanuatu region](2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) | 7.3 | 10 | 2 |
 | 2021-11-28 | [Barranca Peru](2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/README.md) | 7.5 | 14 | 3 |
-| 2021-12-14 | [Flores Sea](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) | 7.3 | 26 | 6 |
-| 2021-12-29 | [Lospalos Timor Leste](2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/README.md) | 7.3 | 30 | 7 |
+| 2021-12-14 | [Flores Sea](2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) | 7.3 | 30 | 7 |
+| 2021-12-29 | [Lospalos Timor Leste](2021/2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx/README.md) | 7.3 | 34 | 8 |
 | 2022-03-16 | [Namie Japan](2022/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) | 7.3 | 18 | 4 |
-| 2022-03-31 | [Southeast of the Loyalty Islands](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 14 | 3 |
+| 2022-03-31 | [Southeast of the Loyalty Islands](2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/README.md) | 7.0 | 18 | 4 |
 | 2022-05-26 | [Azangaro Peru](2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) | 7.2 | 10 | 2 |
 | 2022-07-27 | [Bantay Philippines](2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/README.md) | 7.0 | 14 | 3 |
 | 2022-09-10 | [Kainantu Papua New Guinea](2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) | 7.6 | 5 | 1 |
