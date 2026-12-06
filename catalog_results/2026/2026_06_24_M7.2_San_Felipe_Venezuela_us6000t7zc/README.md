@@ -8,15 +8,17 @@ Station coverage for the M7.2 San Felipe Venezuela earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 113.5° | 7.747 | 54.0% |
-| +30 min | 21 | 46.0° | 7.787 | 43.9% |
-| +45 min | 23 | 46.0° | 7.784 | 43.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 113.5° | 7.747 | 7.2 | 54.0% |
+| +30 min | 21 | 46.0° | 7.787 | 7.2 | 43.9% |
+| +45 min | 23 | 46.0° | 7.784 | 7.2 | 43.5% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000t7zc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/full/README.md)
 

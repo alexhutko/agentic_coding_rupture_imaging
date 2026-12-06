@@ -8,15 +8,17 @@ Station coverage for the M7.7 Pitaloza Arriba Panama earthquake. Colors identify
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 169.7° | 7.623 | 91.2% |
-| +30 min | 17 | 96.7° | 7.621 | 88.2% |
-| +45 min | 29 | 45.0° | 7.620 | 87.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 169.7° | 7.623 | 7.7 | 91.2% |
+| +30 min | 17 | 96.7° | 7.621 | 7.7 | 88.2% |
+| +45 min | 29 | 45.0° | 7.620 | 7.7 | 87.4% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u18k&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M7.4 Attu Station Alaska earthquake. Colors identify th
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | — |
-| +30 min | 13 | 105.2° | 7.593 | 76.7% |
-| +45 min | 20 | 70.2° | 7.572 | 75.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | 7.4 | — |
+| +30 min | 13 | 105.2° | 7.593 | 7.4 | 76.7% |
+| +45 min | 20 | 70.2° | 7.572 | 7.4 | 75.1% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uee5&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md)
 

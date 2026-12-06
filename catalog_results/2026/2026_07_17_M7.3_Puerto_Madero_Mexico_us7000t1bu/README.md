@@ -8,15 +8,17 @@ Station coverage for the M7.3 Puerto Madero Mexico earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 203.4° | poor coverage or fit | 38.8% |
-| +30 min | 15 | 94.1° | 7.217 | 39.4% |
-| +45 min | 19 | 84.0° | 7.296 | 50.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 203.4° | poor coverage or fit | 7.3 | 38.8% |
+| +30 min | 15 | 94.1° | 7.217 | 7.3 | 39.4% |
+| +45 min | 19 | 84.0° | 7.296 | 7.3 | 50.8% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000t1bu&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md)
 
