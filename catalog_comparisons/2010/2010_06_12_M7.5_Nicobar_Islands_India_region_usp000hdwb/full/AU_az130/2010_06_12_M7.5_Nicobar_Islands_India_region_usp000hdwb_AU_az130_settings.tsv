@@ -1,6 +1,7 @@
 quantity	value
 event	2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
@@ -12,12 +13,14 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-1.98 5.82
 travel_time_model	iasp91
 bounds_lon_lat	90.3380310043154 93.53396899568462 6.298123842072129 9.46387615792787
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	3.5481338923357537
 waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	23
 minimum_first_P_CCC	0.55
