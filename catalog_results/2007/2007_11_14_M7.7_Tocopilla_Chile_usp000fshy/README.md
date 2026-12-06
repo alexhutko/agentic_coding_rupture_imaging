@@ -4,7 +4,7 @@ Origin 2007-11-14T15:40:50.530000Z at -22.247°, -69.890°, depth 40.0 km. [USGS
 
 ![Stations retained by each array](Tocopilla_Chile_station_arrays.png)
 
-Station coverage for the M7.7 Tocopilla Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tocopilla_Chile_station_arrays.pdf)
+Station coverage for the M7.7 Tocopilla Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tocopilla_Chile_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Tocopilla Chile. The map colors accepted st
 
 **[Beam power and source locations](Tocopilla_Chile_fig2_summary_NA_az340.pdf)**
 
-Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 830. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 340°). N stations = 830. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Tocopilla_Chile_fig3_velocity_NA_az340.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Tocopilla Chile. The map colors accepted st
 
 **[Beam power and source locations](Tocopilla_Chile_fig2_summary_EU_az030.pdf)**
 
-Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 99. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 99. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Tocopilla_Chile_fig3_velocity_EU_az030.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Tocopilla Chile. The map colors accepted st
 
 **[Beam power and source locations](Tocopilla_Chile_fig2_summary_ANT_az170.pdf)**
 
-Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 170°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 170°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Tocopilla_Chile_fig3_velocity_ANT_az170.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Tocopilla Chile. The map colors accepted st
 
 **[Beam power and source locations](Tocopilla_Chile_fig2_summary_CAR_az354.pdf)**
 
-Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 354°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Caribbean (azimuth 354°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Tocopilla_Chile_fig3_velocity_CAR_az354.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Tocopilla Chile. The map colors accepted st
 
 **[Beam power and source locations](Tocopilla_Chile_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 6 isolated maxima from 11 to 67 s, weighted by beam power. Its slope is 3.53 km/s and its free intercept is -31.5 km. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Tocopilla Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 6 isolated maxima from 11 to 67 s, weighted by beam power. Its slope is 3.53 km/s and its free intercept is -31.5 km. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 29. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Tocopilla_Chile_fig3_velocity_GLOBAL_LF.pdf)**
 
