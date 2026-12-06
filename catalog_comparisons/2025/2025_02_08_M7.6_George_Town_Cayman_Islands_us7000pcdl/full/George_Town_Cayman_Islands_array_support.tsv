@@ -1,0 +1,10 @@
+array	method	stations	isolated	above_5pct	pre_origin_fraction	ARF_radius_km	normalized_weight
+EU_az035	third_root_BP	456	37	56	0.0012	29.9	0.5481
+EU_az035	MUSIC	456	30	78	0.039	29.9	0.5861
+EU_az035	CS	456	24	28	0.0	29.9	0.4546
+AK_az320	third_root_BP	222	46	64	0.0061	39.9	0.4447
+AK_az320	MUSIC	222	36	98	0.052	39.9	0.4139
+AK_az320	CS	222	28	44	0.0227	39.9	0.2473
+SA_az155	third_root_BP	40	1	106	0.0225	31.8	0.0072
+SA_az155	MUSIC	40	0	151	0.206	31.8	0.0
+SA_az155	CS	40	55	92	0.0022	31.8	0.2981
