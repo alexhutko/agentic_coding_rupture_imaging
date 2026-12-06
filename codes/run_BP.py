@@ -368,8 +368,8 @@ def prepare_array(job):
     if fraction is None and antarctic:
         fraction = 0.25
     lag = par.get("first_lag_override") or (7.5 if antarctic else par["xc_maxlag"])
-    if is_global and par.get("gsn_max_lag") is not None:
-        lag = par["gsn_max_lag"]
+    if is_global:
+        lag = par.get("gsn_max_lag") or 5.0
     allow_flip = is_global and par.get("gsn_polarity","allow")=="allow"
     if not 0.018 <= lower < 0.25:
         raise ValueError(

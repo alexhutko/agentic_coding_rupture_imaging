@@ -180,7 +180,7 @@ class Records:
     ends: np.ndarray
 
 
-def read_records(file, event, periods, mode, minimum_distance=0):
+def read_records(file, event, periods, mode, minimum_distance=0, minimum_stations=8):
     """Require band-limited signal above pre-P noise; keep station gains and component ratios."""
     with np.load(file) as f:
         names, sites, p, t, raw = [
@@ -243,7 +243,7 @@ def read_records(file, event, periods, mode, minimum_distance=0):
         distinct.append(j)
     take = np.array(sorted(distinct), dtype=int)
     idx = np.array(keep, dtype=int)[take]
-    if len(idx) < 8:
+    if len(idx) < minimum_stations:
         raise ValueError(f"Only {len(idx)} stations passed coverage and noise checks")
     order = np.argsort(az[idx])
     fold = np.empty(len(idx), int)

@@ -7,6 +7,7 @@ therefore ranks both models against exactly the same samples and station gains.
 import argparse
 from pathlib import Path
 
+from source_time_colors import SOURCE_TIME
 import numpy as np
 from cmt_inversion import Fit, Greens, KM, UNIT_MOMENT, geometry, read_records
 from compare_cmt_arrays import settings, rows
@@ -62,7 +63,7 @@ def figure(root):
     fig, axes = plt.subplots(1,3,figsize=(10.9,5.0))
     fig.subplots_adjust(left=.075,right=.975,top=.82,bottom=.34,wspace=.38)
     fig.suptitle("2004-12-26 M9.1 Sumatra–Andaman  ·  Subevent mechanisms and centroid times", fontsize=14, y=.96)
-    norm=Normalize(0,500);cmap=plt.get_cmap("viridis")
+    norm=Normalize(0,500);cmap=SOURCE_TIME
     for i,(ax, model, centers, title) in enumerate(zip(axes, sets, xy, titles, strict=True)):
         region(ax,3.295,95.982,ext)
         if i: ax.set_ylabel("")

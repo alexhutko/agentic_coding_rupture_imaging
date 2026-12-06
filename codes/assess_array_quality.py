@@ -6,13 +6,15 @@ both half solutions and the original result solely from their peak tables.
 """
 
 import csv
+from source_time_colors import SOURCE_TIME
 import numpy as np
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import Normalize
-from matplotlib.animation import FFMpegWriter
+from movie_frames import BeamMovieWriter
+from bp_params import event_place, event_filename
 from matplotlib import cm
 from scipy.spatial import ConvexHull, cKDTree
 from importlib.resources import files
@@ -175,12 +177,27 @@ def denali_fault(event):
 
 
 def combination(out, event, arrays, movie=True):
+    if len(arrays) < 2:
+        return False
     tracks = load_tracks(event, arrays)
-    fault = denali_fault(event)
+    place = event_place(event["time"], event.get("place", event["id"]))
+    prefix = event_filename({"place": place}, "").rstrip("_")
+    is_denali = str(event["time"]).startswith("2002-11-03") and "Denali" in place
+    if is_denali:
+        prefix = "Denali"
+    fault = denali_fault(event) if is_denali else np.empty((0, 2))
+    fault_note = (
+        " Brown marks the mapped Denali surface rupture (Haeussler, USGS, 2009)."
+        if is_denali
+        else ""
+    )
     groups = {c: combined(tracks, c) for c, _ in METHODS}
     detail = []
     for i, tr in enumerate(tracks):
         for code, _ in METHODS:
+            if code not in tr["methods"]:
+                continue
+            mi = sum(code in other["methods"] for other in tracks[:i])
             a = tr["methods"][code]
             keep = a["keep"]
             sig = a["signal"]
@@ -193,14 +210,14 @@ def combination(out, event, arrays, movie=True):
                     above_5pct=int(sig.sum()),
                     pre_origin_fraction=round(a["background"], 4),
                     ARF_radius_km=round(np.sqrt(tr["area"] / np.pi), 1),
-                    normalized_weight=round(groups[code][1][i], 4),
+                    normalized_weight=round(groups[code][1][mi], 4),
                 )
             )
-    with (out / "Denali_array_support.tsv").open("w") as f:
+    with (out / (prefix + "_array_support.tsv")).open("w") as f:
         w = csv.DictWriter(f, fieldnames=detail[0], delimiter="\t", lineterminator="\n")
         w.writeheader()
         w.writerows(detail)
-    with (out / "Denali_combined_tracks.tsv").open("w") as f:
+    with (out / (prefix + "_combined_tracks.tsv")).open("w") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(
             (
@@ -218,31 +235,36 @@ def combination(out, event, arrays, movie=True):
         for code, _ in METHODS:
             for q in groups[code][0]:
                 w.writerow((code, *q))
-    nearby = cKDTree(fault)
-    with (out / "Denali_distance_to_mapped_rupture.tsv").open("w") as stream:
-        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
-        writer.writerow(
-            (
-                "method",
-                "array_weights",
-                "simultaneous_slices",
-                "median_offset_km",
-                "p90_offset_km",
-            )
-        )
-        for code, _ in METHODS:
-            data = groups[code][0]
-            for label, cols in (("equal", (1, 2)), ("quality", (3, 4))):
-                offset = nearby.query(data[:, cols])[0]
-                writer.writerow(
-                    (
-                        code,
-                        label,
-                        len(offset),
-                        f"{np.median(offset):.1f}",
-                        f"{np.percentile(offset, 90):.1f}",
-                    )
+    if not any(len(v[0]) for v in groups.values()):
+        return False
+    if is_denali:
+        nearby = cKDTree(fault)
+        with (out / "Denali_distance_to_mapped_rupture.tsv").open("w") as stream:
+            writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+            writer.writerow(
+                (
+                    "method",
+                    "array_weights",
+                    "simultaneous_slices",
+                    "median_offset_km",
+                    "p90_offset_km",
                 )
+            )
+            for code, _ in METHODS:
+                data = groups[code][0]
+                for label, cols in (("equal", (1, 2)), ("quality", (3, 4))):
+                    if not len(data):
+                        continue
+                    offset = nearby.query(data[:, cols])[0]
+                    writer.writerow(
+                        (
+                            code,
+                            label,
+                            len(offset),
+                            f"{np.median(offset):.1f}",
+                            f"{np.percentile(offset, 90):.1f}",
+                        )
+                    )
     fig, axes = plt.subplots(2, 3, figsize=(10.2, 6.55), sharex=True, sharey=True)
     fig.subplots_adjust(
         left=0.085, right=0.98, top=0.84, bottom=0.21, hspace=0.27, wspace=0.18
@@ -262,11 +284,20 @@ def combination(out, event, arrays, movie=True):
                 s=15,
                 edgecolors="white",
                 lw=0.25,
-                cmap="viridis",
+                cmap=SOURCE_TIME,
                 norm=clock,
                 zorder=3,
             )
             ax.plot(0, 0, "k*", ms=8)
+            if not len(data):
+                ax.text(
+                    0.5,
+                    0.12,
+                    "No simultaneous peaks",
+                    ha="center",
+                    transform=ax.transAxes,
+                    fontsize=7,
+                )
             ax.set_aspect("equal", adjustable="box")
             ax.grid(lw=0.3, alpha=0.4)
             if j == 0:
@@ -284,21 +315,28 @@ def combination(out, event, arrays, movie=True):
     )
     bar.set_label("Time after origin (s)", fontsize=8)
     fig.suptitle(
-        f"{str(event['time'])[:10]}   M{event['mag']:.1f} Denali   ·   Combining six arrays",
+        f"{str(event['time'])[:10]}   M{event['mag']:.1f} {place}   ·   Combining {len(tracks)} arrays",
         fontsize=13,
         y=0.953,
     )
     footer(
         fig,
-        "Each dot is the geometric median of at least two simultaneous array locations. Weights favor isolated peaks, a low pre-P background and a narrow point-source response. Shared stations receive less weight. Brown marks the independently mapped surface rupture (Haeussler, USGS, 2009). The star is the epicenter.",
+        "Each dot is the geometric median of at least two simultaneous array locations. Weights favor isolated peaks, a low pre-P background and a narrow point-source response. Shared stations receive less weight."
+        + fault_note,
     )
-    save(fig, out, "Denali_equal_and_quality_weighted_arrays")
+    save(fig, out, prefix + "_equal_and_quality_weighted_arrays")
     if movie:
         for velocity in (False, True):
-            combined_movie(out, event, groups, clock, velocity, fault)
+            combined_movie(
+                out, event, groups, clock, velocity, fault, place, prefix, fault_note
+            )
+
+    return True
 
 
-def combined_movie(out, event, groups, clock, velocity, fault):
+def combined_movie(
+    out, event, groups, clock, velocity, fault, place, prefix, fault_note
+):
     fig, axes = plt.subplots(
         2 if velocity else 1,
         3,
@@ -314,9 +352,9 @@ def combined_movie(out, event, groups, clock, velocity, fault):
         wspace=0.28,
     )
     fig.suptitle(
-        f"2002-11-03  M{event['mag']:.1f} Denali   ·   Quality-weighted array locations",
+        f"{str(event['time'])[:10]}  M{event['mag']:.1f} {place}   ·   Quality-weighted array locations",
         fontsize=13,
-        y=0.95,
+        y=0.929,
     )
     label = fig.text(0.5, 0.865, "", ha="center", fontsize=9)
     merged = np.concatenate([group[0] for group in groups.values()])
@@ -345,7 +383,7 @@ def combined_movie(out, event, groups, clock, velocity, fault):
             [],
             [],
             c=[],
-            cmap="viridis",
+            cmap=SOURCE_TIME,
             norm=clock,
             s=18,
             linewidth=0.3,
@@ -361,21 +399,31 @@ def combined_movie(out, event, groups, clock, velocity, fault):
                 np.hypot(d[:, 3], d[:, 4]),
                 clock,
                 clock.vmax * 1.06,
-                np.hypot(merged[:, 3], merged[:, 4]).max() * 1.1,
+                max(10, np.hypot(merged[:, 3], merged[:, 4]).max() * 1.1),
                 label=i == 0,
             )
     cb = fig.colorbar(
-        cm.ScalarMappable(norm=clock, cmap="viridis"),
+        cm.ScalarMappable(norm=clock, cmap=SOURCE_TIME),
         cax=fig.add_axes([0.37, 0.105, 0.26, 0.013]),
         orientation="horizontal",
     )
     cb.set_label("Time after origin (s)", fontsize=8)
     footer(
         fig,
-        "Time-colored dots show the combined positions of simultaneous isolated peaks. Open circles mark the current location. Brown marks the mapped 2002 surface rupture (Haeussler, USGS, 2009). At least two arrays must contribute to each position.",
+        "Time-colored dots show the combined positions of simultaneous isolated peaks. Open circles mark the current location. At least two arrays must contribute to each position."
+        + fault_note,
+        left_axis=axes[0, 0],
     )
-    path = out / ("Denali_combined_arrays" + ("_velocity" if velocity else "") + ".mp4")
-    writer = FFMpegWriter(
+    path = out / (
+        prefix + "_combined_arrays" + ("_velocity" if velocity else "") + ".mp4"
+    )
+    blank = fig.text(0, 0, "")
+    writer = BeamMovieWriter(
+        maps=[],
+        markers=[a for _, dots, cur in tracks for a in (dots, cur)],
+        time_label=label,
+        cursor=blank,
+        legend=blank,
         fps=4,
         codec="libx264",
         extra_args=[
@@ -394,7 +442,7 @@ def combined_movie(out, event, groups, clock, velocity, fault):
     with writer.saving(fig, str(path), 100):
         for t in [
             None,
-            *range(int(max(a[0][:, 0].max() for a in groups.values())) + 1),
+            *range(int(max(a[0][:, 0].max(initial=0) for a in groups.values())) + 1),
             None,
         ]:
             label.set_text("All source times" if t is None else f"{t} s after origin")

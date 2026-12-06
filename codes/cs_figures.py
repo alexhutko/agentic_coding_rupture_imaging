@@ -11,6 +11,7 @@ import bp_params
 import bp_plots
 import bp_stack
 import matplotlib.pyplot as plt
+from source_time_colors import SOURCE_TIME
 import numpy as np
 from compare_imaging import write_table
 from comparison_figures import panel
@@ -328,7 +329,7 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
                 lon,
                 lat,
                 c=t,
-                cmap="viridis",
+                cmap=SOURCE_TIME,
                 norm=norm,
                 s=12,
                 edgecolors="white",
@@ -376,7 +377,7 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
     bar.set_label("Relative time-integrated strength", fontsize=8)
     bar.ax.tick_params(labelsize=7)
     cb = fig.colorbar(
-        plt.cm.ScalarMappable(norm=norm, cmap="viridis"),
+        plt.cm.ScalarMappable(norm=norm, cmap=SOURCE_TIME),
         cax=fig.add_axes((0.63, 0.521, 0.25, 0.011)),
         orientation="horizontal",
     )
@@ -427,7 +428,7 @@ def movie(p, out, name, array, fields, series, mask, tag):
         keep = [r for r in series[k] if r[7]]
         x, y = np.array([r[3] for r in keep]), np.array([r[4] for r in keep])
         lat,lon = bp_stack.point_at(p["ev"]["lat"],p["ev"]["lon"],np.hypot(x,y)/bp_stack.KM_PER_DEG,np.degrees(np.arctan2(x,y)))
-        trails.append(ax.scatter(lon,lat,c=[r[1] for r in keep],norm=Normalize(0,max(last,1)),cmap="viridis",
+        trails.append(ax.scatter(lon,lat,c=[r[1] for r in keep],norm=Normalize(0,max(last,1)),cmap=SOURCE_TIME,
                                  s=14,edgecolors="white",linewidths=.35,zorder=7))
         (dot,) = ax.plot([], [], "o", ms=6, mec="black", mfc="none", mew=1)
         dots.append(dot)

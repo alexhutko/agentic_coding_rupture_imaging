@@ -287,6 +287,10 @@ def run_event(event, work, cutoffs, offline=False):
         )
     out = work / "results/wphase" / name
     rows_for_event(event, candidates, green, out, cutoffs)
+    from wphase_station_fits import gallery
+    with (out / "magnitudes.tsv").open() as stream:
+        rows = list(csv.DictReader(stream, delimiter="\t"))
+    gallery(event, candidates, green, rows, out)
     return out
 
 

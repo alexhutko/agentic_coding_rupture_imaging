@@ -248,7 +248,7 @@ def response_differences(channels, frequencies):
     return gain, direction
 
 
-def prepare(event, folders, filename, long_orbit=False, record_end_s=None, response_periods=None):
+def prepare(event, folders, filename, long_orbit=False, record_end_s=None, response_periods=None, minimum_stations=8):
     """Merge only contiguous samples. Rotate to geographic ZNE using the reported dips and azimuths."""
     from obspy import Stream
     from obspy.taup import TauPyModel
@@ -393,7 +393,7 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None, respo
             excluded.append((sid, str(exc).splitlines()[0]))
     filename = Path(filename)
     filename.parent.mkdir(parents=True, exist_ok=True)
-    if len(ids) < 8:
+    if len(ids) < minimum_stations:
         raise ValueError(
             f"Only {len(ids)} usable three-component records: {excluded[:5]}"
         )

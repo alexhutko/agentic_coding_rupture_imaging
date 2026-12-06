@@ -10,6 +10,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator
+from source_time_colors import SOURCE_TIME
 import numpy as np
 
 import bp_plots
@@ -127,7 +128,7 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
                         c=t,
                         vmin=0,
                         vmax=float(settings["source_end_s"]),
-                        cmap="viridis",
+                        cmap=SOURCE_TIME,
                         s=14,
                         edgecolors="white",
                         linewidth=0.38,

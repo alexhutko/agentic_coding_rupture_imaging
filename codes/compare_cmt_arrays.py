@@ -16,6 +16,7 @@ import matplotlib.pyplot as plt
 from matplotlib.animation import FFMpegWriter
 from matplotlib.colors import Normalize
 from matplotlib.cm import ScalarMappable
+from source_time_colors import SOURCE_TIME
 import numpy as np
 
 from cmt_figures import COLORS, bounds, centroid_labels, event_title, region, sensitive_positions, mechanism_symbols, size_mechanisms
@@ -184,7 +185,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
             ),
         ),
     )
-    cmap = plt.get_cmap("viridis")
+    cmap = SOURCE_TIME
     fig, axes = plt.subplots(2, 4, figsize=(12, 6.8))
     fig.subplots_adjust(
         left=0.055, right=0.975, top=0.835, bottom=0.185, hspace=0.48, wspace=0.32

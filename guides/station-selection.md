@@ -14,6 +14,8 @@ We test the first P against pre-P noise, then align the pulse by multichannel cr
 
 **Weights.** BP gives each accepted station weight 1/(1 + N), where N is the number of other retained stations within 250 km. This reduces the influence of dense clusters. The original MUSIC treatment gives all stations equal weight. A matched comparison changes either the trace normalization or the station weights while holding the stations fixed. [Effects on imaged rupture paths](../validation/station-treatments/README.md)
 
+The GSN search tests both signs of the first P within ±5 s. Regional arrays retain the observed polarity. IU and II stations are considered across the focal sphere.
+
 ## Where are the missing North American stations?
 
 For Hubbard Glacier (2025-12-06, M7.0), the archive offered 218 stations in the central U.S. box. Before the original download reached its time limit, it returned 14, including none of 20 N4 and seven US stations. The published North America array had 122 candidate records and retained 64. Moving the start of the correlation window from +2.58 s to zero or −5 s retained 64 in each case, seven in the central box. Limiting distance to 55° retained 50 stations, eight in the box. A targeted download recovered US.KSU1 and US.ECSD. Repeating the 90° test with 124 records added US.KSU1 and retained 65, eight in the box. In this example, download coverage explains more of the gap than the correlation window.

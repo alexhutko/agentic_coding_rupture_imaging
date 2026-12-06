@@ -405,6 +405,12 @@ def render_event(row, preset, rebuild=False):
             if page.exists():
                 lines.append(f"[BP, MUSIC, CS and multi-CMT together](../../../../paper/comparisons/{tag}/README.md)")
             break
+    if len(choices)>=2:
+        from resource_monitoring.refresh_event_overview import combination_links
+        lines += ["", "## Combined arrays", "", combination_links(scratch)]
+    wphase_page=REPO / "guides/wphase/events" / name / "README.md"
+    if wphase_page.is_file():
+        lines += ["",f"[W-phase magnitude and station fits]({os.path.relpath(wphase_page,dest)})"]
     (scratch / "outcome.tsv").write_text(
         "quantity\tvalue\n"
         + f"edition\t{EDITION}\npreset\t{preset}\narrays\t{len(choices)}\ncalibrated_arrays\t{len(calibrated_arrays)}\nassessment\t"

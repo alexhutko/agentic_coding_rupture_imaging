@@ -1,5 +1,15 @@
 # Working decisions
 
+## 2026-12-05 20:10 PST · Investigator decisions
+
+| Decision | Evidence |
+|---|---|
+| Red marks late source time. A dashed line gives the fitted velocity, without a plus sign. Keep the 50% margin in zoomed maps. | [Approved Sumatra colors](decisions/figures/2004-12-26_Sumatra_Andaman_Europe_late_red.png) |
+| Keep geographic map proportions and wrapped station keys. Remove redundant captions. The GSN alone may reverse first-P polarity within ±5 s. | [Kamchatka station section](decisions/figures/Kamchatka_Europe_stations_and_P.png) · [GSN test](guides/station-selection.md) |
+| Include equal and quality-weighted array locations and both combined movies wherever two arrays resolve a common source time. Flag weak results for review. | [Denali](decisions/figures/Denali_equal_and_quality_weighted_arrays.png) · [Independent CS station halves](validation/cs-array-quality/README.md) |
+| Test calibrated P times on Wenchuan, Tohoku and Sumatra–Andaman as well as Gorkha. | [Withheld locations](validation/sebp/README.md#four-mainshocks) |
+| Show station fits for each W-phase magnitude, use ±0.8 for the residual plots and order earthquakes by magnitude. | [W-phase guide](guides/wphase.md) |
+
 ## 2026-12-05 19:10 PST · For review
 
 | Choice | What the test shows | Figures |

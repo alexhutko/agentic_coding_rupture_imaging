@@ -344,11 +344,13 @@ def run(args):
     snr_for_ties = snr if getattr(args, "frequency_band", None) else np.ones(len(ids))
     keep_p = spaced_stations(slat, slon, ids, keep_p, cc, snr_for_ties, args.station_spacing_km)
     frozen = None
-    if getattr(args, "bp_root_comparison", False) and args.station_list:
+    if (getattr(args, "bp_root_comparison", False) or getattr(args, "published_shifts", False)) and args.station_list:
         from compare_bp_roots import frozen_p_selection
         frozen = frozen_p_selection(args.station_list, ids, shift, pol, cc)
         if frozen is not None:
             keep_p, shift, cc = frozen
+        elif getattr(args, "published_shifts", False):
+            raise ValueError("The published alignment needs the station, P shift, sign and CCC for the common trial")
     if keep_p.sum() < 4:
         raise ValueError("Fewer than four stations pass the signed first-P correlation in the imaging band")
     table = bp_stack.tt_table(
@@ -357,7 +359,7 @@ def run(args):
         cache_dir=cache_dir,
     )
     opt = imaging_options.settings(args)
-    if getattr(args, "option_media", False) and (not args.matrix or args.spectral_only
+    if getattr(args, "option_media", False) and (not (args.matrix or getattr(args,"slowness_only",False)) or args.spectral_only
             or opt["normalization"] != "peak" or opt["station_weights"] != "density"):
         raise ValueError("Use --option-media with --matrix --trace-policy bp and both methods")
     calibration_note = "Explicit station calibration" if opt["sebp_table"] else "Ordinary 1-D P times"
@@ -387,7 +389,11 @@ def run(args):
         opt["sebp_table"],
     )
     trials = [standard]
-    if args.matrix:
+    if getattr(args,"slowness_only",False):
+        if not opt["sebp_table"]:
+            raise ValueError("This station set has no validated slowness correction")
+        trials.append(("ordinary", standard[1], standard[2], prekeep, None))
+    elif args.matrix:
         for label, norm, wt, mask in [
             ("std_equal", "std", "equal", prekeep),
             ("std_density", "std", "density", prekeep),
@@ -749,6 +755,7 @@ if __name__ == "__main__":
                    help="Refilter original records and refine the first-P shifts in this passband")
     p.add_argument("--cs-penalty", type=float, default=.6, help="CS penalty as a fraction of summed station weights")
     p.add_argument("--wphase-table",type=Path,help="Locally calculated W-phase moment magnitudes for the movie titles")
+    p.add_argument("--published-shifts", action="store_true", help="Use the selected stations and their signed P shifts from a published common-trial roster")
     p.add_argument("--bp-root-comparison", action="store_true", help="Compare signed BP roots 1, 2 and 3 on the same records and grid")
     p.add_argument("--movie-zoom-padding", type=float, default=.5, help="Fraction of the radius around all three rupture tracks added on each side of the zoomed maps")
     p.add_argument("--include-cs", action="store_true", help="also solve for sparse P sources on the common station set and source grid")
@@ -793,6 +800,7 @@ if __name__ == "__main__":
     p.add_argument("--start", type=float, default=-10., help="First source time relative to origin (s)")
     p.add_argument("--end", type=float, help="Last source time in seconds")
     p.add_argument("--no-media", action="store_true", help="Write numerical results only")
+    p.add_argument("--slowness-only", action="store_true", help="Compare ordinary and tested calibrated P times with fixed station weights")
     p.add_argument("--option-media", action="store_true",
                    help="draw paired figures and movies for each station treatment and the supplied correction")
     imaging_options.add_options(p, "bp")

@@ -2,6 +2,7 @@
 
 import csv
 from pathlib import Path
+from source_time_colors import SOURCE_TIME
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.colors import Normalize
@@ -70,9 +71,11 @@ def root_experiment(
     )
     times = np.asarray(times)
     az = float(array.rsplit("_az", 1)[1]) if "_az" in array else np.nan
-    fig, (maps, curves) = plt.subplots(2, 3, figsize=(10, 6.4), height_ratios=(1.45, 1))
+    fig, (maps, curves, amplitudes) = plt.subplots(
+        3, 3, figsize=(10, 8.1), height_ratios=(1.55, 1, 0.65)
+    )
     fig.subplots_adjust(
-        left=0.08, right=0.965, top=0.83, bottom=0.18, wspace=0.30, hspace=0.31
+        left=0.08, right=0.965, top=0.88, bottom=0.19, wspace=0.32, hspace=0.55
     )
     tracks = []
     pixels = []
@@ -100,6 +103,15 @@ def root_experiment(
         label = f"N={root}"
         _, _, pos = measure([field], geometry, times, arf, valid, [0.0], [label])
         idx, rel, clean, edge = pos[label]
+        ax = amplitudes[root - 1]
+        # rel is peak beam power at each time slice divided by its event maximum.
+        ax.plot(times, np.sqrt(np.maximum(rel, 0)), color="#293f55", lw=0.9)
+        ax.set(
+            xlim=(times[0], times[-1]),
+            ylim=(0, 1.04),
+            xlabel="Time after origin (s)",
+            ylabel="Relative peak amplitude" if root == 1 else "",
+        )
         if make_movie:
             fields.append(field)
             positions.append(pos[label])
@@ -120,7 +132,7 @@ def root_experiment(
             lo,
             la,
             c=t,
-            cmap="viridis",
+            cmap=SOURCE_TIME,
             norm=norm,
             s=15,
             edgecolors="white",
@@ -143,7 +155,7 @@ def root_experiment(
     )
     footer(
         fig,
-        "Same stations, shifts, weights, travel times and source grid. Each panel uses its own maximum. Dots mark isolated interior peaks above 5% against the same second-root point-source footprint. Dashed lines fit radial migration after 10 s.",
+        "Same stations, shifts, weights, travel times and source grid. Each panel uses its own maximum. Dots mark isolated interior peaks above 5% against the same second-root point-source footprint. The lower panels give the square root of relative peak beam power at each time.",
     )
     name = ev["id"] + "_" + array + "_BP_roots"
     save(fig, out, name)
@@ -168,6 +180,9 @@ def root_experiment(
             ["Linear (N=1)", "Second root (N=2)", "Third root (N=3)"],
             "Only the stacking root changes. Dashed lines show radial migration after 10 s.",
             velocity=True,
+            zoom_padding=0.5
+            if sum(len(t) >= 10 and np.ptp(t) >= 10 for t, _, _ in tracks) >= 2
+            else None,
         )
         staging.replace(movie)
     with (out / (name + ".tsv")).open("w") as f:

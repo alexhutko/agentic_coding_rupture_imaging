@@ -26,11 +26,8 @@ METHODS = (("second_root_BP", "BP", "Second-root BP (N = 2)"),
 
 
 def time_colors(red):
-    base = plt.get_cmap("viridis")
-    if not red:
-        return base
-    stops = [(v, base(v)) for v in np.linspace(0, .75, 48)]
-    return LinearSegmentedColormap.from_list("late_red", stops + [(.87, "#f3a743"), (1., "#cf2029")])
+    from source_time_colors import SOURCE_TIME
+    return SOURCE_TIME if red else plt.get_cmap("viridis")
 
 
 def read_table(path):
@@ -92,7 +89,7 @@ def draw(array_dir, dest, title, red=True):
                         orientation="horizontal")
         cb.set_label(label,size=9);cb.ax.tick_params(labelsize=8)
     fig.text(.5,.042,"Dots mark isolated interior maxima above 5% of each method’s event maximum.\n"
-             "The star marks the epicenter. Arrows point toward the array.",ha="center",fontsize=9,linespacing=1.4)
+             "Arrows point toward the array.",ha="center",fontsize=9,linespacing=1.4)
     fig.savefig(dest,dpi=200,facecolor="white");plt.close(fig)
 
 

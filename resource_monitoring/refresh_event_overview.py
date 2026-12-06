@@ -19,6 +19,18 @@ from comparison_figures import event_station_figure
 from review_array_tracks import event_velocity
 
 
+def combination_links(folder):
+    image = next(folder.glob("*_equal_and_quality_weighted_arrays.png"), None)
+    if image is None:
+        return "A combined location requires simultaneous isolated peaks on at least two usable arrays."
+    prefix = image.name.removesuffix("_equal_and_quality_weighted_arrays.png")
+    return (
+        f"![Rupture locations from equal and quality-weighted arrays]({image.name})\n\n"
+        f"[Combined tracks]({prefix}_combined_tracks.tsv) · [Array weights]({prefix}_array_support.tsv) · "
+        f"[Movie]({prefix}_combined_arrays.mp4) · [Movie with rupture velocity]({prefix}_combined_arrays_velocity.mp4)"
+    )
+
+
 def overview(row):
     name = row["event_name"]
     out = REPO / "catalog_comparisons" / name[:4] / name / "full"
@@ -39,6 +51,9 @@ def overview(row):
     if arrays:
         event_station_figure(out, event, arrays)
         event_velocity(out, event, arrays)
+        from assess_array_quality import combination
+
+        combination(out, event, arrays)
     if page.is_file():
         _, remainder = page.read_text().split("\n", 1)
         text = f"# {row['utc'][:10]} · M{event['mag']:.1f} {place}\n" + remainder
@@ -49,6 +64,13 @@ def overview(row):
                 text[:location]
                 + f"\n\n![Radial migration for each array and method]({image})"
                 + text[location:]
+            )
+        if "## Combined arrays" not in text and len(arrays) >= 2:
+            text += "\n## Combined arrays\n\n" + combination_links(out) + "\n"
+        wphase = "../../../../guides/wphase/events/" + name + "/README.md"
+        if wphase not in text:
+            text += (
+                f"\n[W-phase magnitude, station coverage and waveform fits]({wphase})\n"
             )
         write(page, text, 0o644)
     return len(arrays)

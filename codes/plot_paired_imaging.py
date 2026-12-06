@@ -1,7 +1,5 @@
 """Maps, P seismograms and source-time movie for a common-station comparison."""
 
-from textwrap import fill
-
 import matplotlib
 
 matplotlib.use("Agg")
@@ -15,8 +13,41 @@ import bp_stack
 from p_wave_sections import correlation_comb
 
 
-def footer(fig, caption):
-    fig.text(.5, .025, fill(caption, int(fig.get_figwidth() * 14.7)), fontsize=7.6, va="bottom", ha="center", multialignment="center")
+def footer(fig, caption, left_axis=None):
+    """Reserve space below axes, tick labels and color bars at their printed sizes."""
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    inv = fig.transFigure.inverted()
+    left = left_axis.get_position().x0 if left_axis is not None else .045
+    right = .97 if left_axis is not None else .955
+    # Wrap using the actual font width. This also leaves the caption readable on narrow panels.
+    text = fig.text(left if left_axis is not None else .5, .105/fig.get_figheight(), "",
+                    fontsize=7.6, va="bottom", ha="left" if left_axis is not None else "center")
+    lines, line = [], ""
+    for word in caption.split():
+        trial = (line+" "+word).strip()
+        text.set_text(trial)
+        if line and text.get_window_extent(renderer).width > (right-left)*fig.bbox.width:
+            lines.append(line)
+            line = word
+        else:
+            line = trial
+    text.set_text("\n".join([*lines, line]))
+    floor = text.get_window_extent(renderer).transformed(inv).y1 + .085/fig.get_figheight()
+    for _ in range(3):
+        boxes = [ax.get_tightbbox(renderer) for ax in fig.axes if ax.get_visible()]
+        bottom = min((box.transformed(inv).y0 for box in boxes if box is not None), default=1.)
+        if bottom >= floor: break
+        lift = floor-bottom+.01/fig.get_figheight()
+        top = max(ax.get_position(original=True).y1 for ax in fig.axes)
+        for ax in fig.axes:
+            rect = ax.get_position(original=True)
+            scale = max(.4, 1-lift/max(top-bottom, .1))
+            ax.set_position([rect.x0, top-(top-rect.y0)*scale, rect.width, rect.height*scale])
+        fig.canvas.draw()
+    if left_axis is not None:
+        text.set_x(left_axis.get_position().x0)
+    return text
 
 
 def save(fig, out, name):
@@ -181,5 +212,5 @@ def station_section(out, prefix, title, ev, band, ids, slat, slon, tr, t0, dt, s
     bx.tick_params(axis="x",labelsize=8)
     for col,label in ((1.02,"CCC"),(1.18,"Dist (°)")):
         bx.text(col,1.015,label,transform=bx.transAxes,size=7)
-    footer(fig,f"{band[0]:g}–{band[1]:g} Hz. Shading marks the first-P correlation window. Dist is epicentral distance in degrees. Each trace is normalized by peak amplitude. Stack is the mean of all {len(tr)} accepted, normalized traces.")
+    footer(fig,f"{band[0]:g}–{band[1]:g} Hz. Shading marks the first-P correlation window. Each trace is normalized by peak amplitude. Stack is the mean of all {len(tr)} accepted, normalized traces.")
     save(fig,out,prefix+"_stations_and_P")

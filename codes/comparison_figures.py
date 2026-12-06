@@ -9,6 +9,7 @@ matplotlib.use("Agg")
 import bp_params
 import bp_plots
 import matplotlib.pyplot as plt
+from source_time_colors import SOURCE_TIME
 import numpy as np
 from matplotlib.colors import Normalize
 from matplotlib.ticker import MaxNLocator
@@ -90,7 +91,7 @@ def report(
             glon[pk[0][mask]],
             glat[pk[0][mask]],
             c=times[mask],
-            cmap="viridis",
+            cmap=SOURCE_TIME,
             norm=norm_time,
             s=10 + 22 * pk[1][mask],
             edgecolor="white",
@@ -100,7 +101,7 @@ def report(
         ax.set_title("Time-integrated radiation", fontsize=10)
         curve.plot(times, relative(peaks[i]), color="#262c35", lw=1.3)
         curve.scatter(
-            times[mask], pk[1][mask], c=times[mask], cmap="viridis", norm=norm_time, s=14, zorder=3
+            times[mask], pk[1][mask], c=times[mask], cmap=SOURCE_TIME, norm=norm_time, s=14, zorder=3
         )
         curve.set(
             xlim=(times[0], max(1, times[-1])),
@@ -120,7 +121,7 @@ def report(
             cb.set_label(text, fontsize=8)
         footer(
             fig,
-            f"{title}. {band[0]:g}–{band[1]:g} Hz. Each map is scaled by its own largest time integral. Colored circles mark isolated interior maxima above 5% of the event peak. The star marks the hypocenter. MUSIC height is measured above its noise-subspace background.",
+            f"{title}. {band[0]:g}–{band[1]:g} Hz. Each map is scaled by its own largest time integral. Colored circles mark isolated interior maxima above 5% of the event peak. MUSIC height is measured above its noise-subspace background.",
         )
         save(fig, out, prefix + "_" + filenames[i] + "_fig2_summary")
         if snapshots:
@@ -238,15 +239,15 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
     if velocity:
         fig,(axs,curves)=plt.subplots(2,n,figsize=(max(5.6,4*n),7.0),dpi=100,squeeze=False,
                                       gridspec_kw={"height_ratios":(1.5,1.)})
-        fig.subplots_adjust(left=.075,right=.96,top=.79,bottom=.19,wspace=.29,hspace=.34)
+        fig.subplots_adjust(left=.075,right=.96,top=.765,bottom=.215,wspace=.29,hspace=.34)
     else:
         fig,axes=plt.subplots(1,n,figsize=(max(5.6,4*n),5.2),dpi=100,squeeze=False)
         axs=axes[0]
-        fig.subplots_adjust(left=.075,right=.96,top=.75,bottom=.25,wspace=.25)
+        fig.subplots_adjust(left=.075,right=.96,top=.72,bottom=.25,wspace=.25)
     first,dot,rest=title.partition("·")
     heading=first.strip()+"\n"+rest.strip() if dot else title
     heading+="  ·  Calculated W-phase Mw = "+calculated_magnitude(ev)
-    artist=fig.suptitle(heading,fontsize=12,y=.956,linespacing=1.1)
+    artist=fig.suptitle(heading,fontsize=12,y=.933,linespacing=1.1)
     width=artist.get_window_extent(fig.canvas.get_renderer()).width
     artist.set_fontsize(min(12,12*.95*fig.bbox.width/max(width,1)))
     bottom=artist.get_window_extent(fig.canvas.get_renderer()).transformed(fig.transFigure.inverted()).y0
@@ -280,7 +281,7 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
         ok = (times >= 0) & (amp >= .05) & clean & ~edge
         iy, ix = np.unravel_index(loc[ok], (len(grid["lat_vec"]), len(grid["lon_vec"])))
         trails.append(ax.scatter(grid["lon_vec"][ix], grid["lat_vec"][iy], c=times[ok],
-                                 cmap="viridis", norm=clock_norm, s=14, edgecolors="white",
+                                 cmap=SOURCE_TIME, norm=clock_norm, s=14, edgecolors="white",
                                  linewidths=.35, zorder=9))
     cb = fig.colorbar(
         images[0], cax=fig.add_axes([0.11, .125 if velocity else .183, 0.31, 0.014]), orientation="horizontal"
@@ -297,7 +298,7 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
         cs_note=f" CS has an isolated interior maximum in {np.count_nonzero(active & isolated & ~edge)}/{active.sum()} active slices."
     footer(
         fig,
-        f"{band[0]:g}–{band[1]:g} Hz. Integrated maps show the path of isolated peaks above 5%, colored by time. Circles mark these peaks in each time slice; dots mark other maxima.{cs_note} {option_caption}",
+        f"{band[0]:g}–{band[1]:g} Hz. Integrated maps show the path of isolated peaks above 5%, colored by time. Circles mark these peaks in each time slice; dots mark other maxima.{cs_note} {option_caption}", left_axis=axs.flat[0],
     )
     # The writer draws static geography separately from the moving power maps.
     placeholder = fig.text(0, 0, "")
@@ -419,7 +420,7 @@ def option_pair(
             glon[idx[ok]],
             glat[idx[ok]],
             c=times[ok],
-            cmap="viridis",
+            cmap=SOURCE_TIME,
             norm=clock,
             s=13,
             edgecolor="white",
@@ -498,10 +499,6 @@ def event_station_figure(out, event, arrays):
             heading.set_text(f"{str(event['time'])[:10]}  M{event['mag']:.1f} {name}\n{map_title}")
             fig.subplots_adjust(top=.84)
     compact_key(fig, handles, y=.245)
-    footer(
-        fig,
-        "Triangles mark accepted stations. The star is the epicenter. Dashed rings mark epicentral distances of 30°, 60° and 90°.",
-    )
     save(fig, out, event["id"] + "_station_arrays")
     return rosters
 
@@ -514,6 +511,8 @@ def event_figures(out, event, arrays, methods):
     name=bp_params.event_place(event["time"],event.get("place",event["id"]))
     rosters=event_station_figure(out,event,arrays)
     event_velocity(out,event,arrays)
+    from assess_array_quality import combination
+    combination(out,event,arrays)
     for method in methods:
         fig, (ax, bx) = plt.subplots(
             1, 2, figsize=(8.8, 5.2), gridspec_kw={"width_ratios": (1, 1.12)}
@@ -566,6 +565,6 @@ def event_figures(out, event, arrays, methods):
         )
         footer(
             fig,
-            "Figure 5. Each color identifies one array. Positions are the centroids of connected half-height lobes. A track breaks at map edges, below 5% height or when another lobe reaches 80% of the largest. Curves use each array’s own event maximum. The star marks the hypocenter.",
+            "Figure 5. Each color identifies one array. Positions are the centroids of connected half-height lobes. A track breaks at map edges, below 5% height or when another lobe reaches 80% of the largest. Curves use each array’s own event maximum.",
         )
         save(fig, out, event["id"] + "_" + SHORT[method] + "_fig5_arrays")

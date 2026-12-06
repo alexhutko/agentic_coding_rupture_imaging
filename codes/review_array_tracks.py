@@ -107,7 +107,7 @@ def event_velocity(out, event, arrays):
         left=0.115,
         right=0.98,
         top=1 - 0.71 / fig.get_figheight(),
-        bottom=0.60 / fig.get_figheight(),
+        bottom=1.15 / fig.get_figheight(),
         hspace=0.62,
         wspace=0.27,
     )
@@ -162,7 +162,7 @@ def event_velocity(out, event, arrays):
     )
     footer(
         fig,
-        "Distance from the epicenter to isolated peaks above 5% of the event maximum. Colors progress from early to late time. Dashed lines fit radial migration after 10 s with a free intercept. A bilateral or turning rupture can have a small radial slope even when its front travels rapidly.",
+        "Dots show isolated peaks above 5% of the maximum. Dashed lines fit distance from the epicenter after 10 s. A turning or bilateral rupture can propagate faster than this fitted speed.",
     )
     save(fig, Path(out), event["id"] + "_rupture_velocity")
     return tracks

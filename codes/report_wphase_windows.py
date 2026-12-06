@@ -187,15 +187,9 @@ def summarize(catalog, checks, out):
     results = []
     fig, axes = plt.subplots(3, 1, figsize=(8.7, 6.7), sharex=True)
     fig.subplots_adjust(left=0.105, right=0.97, top=0.86, bottom=0.15, hspace=0.27)
-    offsets = {e["event_name"]: i + 1 for i, e in enumerate(events)}
-    comparable = [
-        abs(float(r["Mw_minus_USGS"]))
-        for r in rows
-        if r.get("Mw_minus_USGS") and r["USGS_type"].lower().startswith("mw")
-    ]
-    limit = max([0.62] + [1.11 * a for a in comparable])
-    # These aftershocks closely followed larger earthquakes. Label their large
-    # residuals to help readers find the corresponding long-period fits.
+    ordered = sorted(events, key=lambda e: (float(e["mag"]),e["utc"]))
+    offsets = {e["event_name"]: i+1 for i,e in enumerate(ordered)}
+    limit = .8
     aftershocks = {"usp000h7sq": "Lebu", "usc000f1se": "Lata"}
     large_aftershocks = {}
     for m, ax in zip(MINUTES, axes, strict=True):
@@ -220,7 +214,7 @@ def summarize(catalog, checks, out):
         if fits:
             ax.scatter(
                 [offsets[r["event"]] for r in fits],
-                delta,
+                np.clip(delta,-limit,limit),
                 s=10,
                 color="#326079",
                 edgecolors="none",
@@ -228,7 +222,7 @@ def summarize(catalog, checks, out):
         if poor:
             ax.scatter(
                 [offsets[r["event"]] for r in poor],
-                [float(r["Mw_minus_USGS"]) for r in poor],
+                np.clip([float(r["Mw_minus_USGS"]) for r in poor],-limit,limit),
                 s=19,
                 marker="x",
                 lw=0.8,
@@ -242,21 +236,19 @@ def summarize(catalog, checks, out):
         )
         ax.set_ylabel("ΔMw", fontsize=9)
         ax.set_ylim(-limit, limit)
-        if m == 45:
-            for row in fits:
-                label = aftershocks.get(row["event"].rsplit("_", 1)[-1])
-                residual = float(row["Mw_minus_USGS"])
-                if label and abs(residual) > 0.6:
-                    large_aftershocks[label] = row
-                    ax.annotate(
-                        f"{label} {residual:+.2f}",
-                        (offsets[row["event"]], residual),
-                        xytext=(5, -1),
-                        textcoords="offset points",
-                        va="center",
-                        color="#294453",
-                        fontsize=7,
-                    )
+        ax.set_yticks([-.8,-.4,0,.4,.8])
+        for row in [*fits,*poor]:
+            label = aftershocks.get(row["event"].rsplit("_",1)[-1])
+            residual = float(row["Mw_minus_USGS"])
+            if label and m==45:
+                large_aftershocks[label] = row
+            if abs(residual)>limit:
+                x = offsets[row["event"]]
+                y = np.copysign(limit,residual)
+                ax.plot(x,y,"^" if y>0 else "v",color="#294453",ms=5,clip_on=False)
+                ax.annotate(f"{label or row['event'].split('_',4)[-1].split('_')[0]} {residual:+.2f}",
+                            (x,y),xytext=(4,-9 if y>0 else 8),textcoords="offset points",fontsize=7,
+                            bbox=dict(fc="white",alpha=.86,ec="none",pad=.5))
         unavailable = [
             offsets[r["event"]]
             for r in window
@@ -290,9 +282,16 @@ def summarize(catalog, checks, out):
                 f"{np.median([int(r['stations']) for r in fits]):.0f}" if fits else "—",
             )
         )
-    axes[-1].set(
-        xlim=(-4, len(events) + 5), xlabel="Earthquakes in chronological catalog order"
-    )
+    mags=np.array([float(e["mag"]) for e in ordered])
+    ticks=[m for m in (7.0,7.1,7.2,7.3,7.4,7.5,7.7,8.0,9.1) if np.any(mags==m)]
+    # Equal horizontal spacing per event. Tick labels show the magnitude at that rank.
+    idx=[int(np.median(np.flatnonzero(mags==m)))+1 for m in ticks]
+    shown=[]
+    for i in reversed(range(len(idx))):
+        if not shown or idx[shown[-1]]-idx[i]>=18:shown.append(i)
+    shown=shown[::-1]
+    axes[-1].set(xlim=(-4,len(events)+5), xticks=[idx[i] for i in shown],
+                 xticklabels=[str(ticks[i]) for i in shown], xlabel="USGS magnitude (earthquakes ordered from smallest to largest)")
     fig.suptitle(
         "Calculated W-phase Mw minus the USGS moment magnitude", fontsize=14, y=0.97
     )
@@ -306,7 +305,7 @@ def summarize(catalog, checks, out):
     fig.text(
         0.5,
         0.038,
-        "Ticks at the lower border mark checked earthquakes with too few usable observations. Each position on the horizontal axis is one catalog earthquake.",
+        "Each horizontal position is one earthquake. Gray ticks mark insufficient records. Triangles at the limits give the measured residual.",
         ha="center",
         fontsize=7.6,
     )
@@ -355,11 +354,11 @@ def summarize(catalog, checks, out):
         "",
         "Use the 45-minute qualifying fit for the calculated Mw in comparison movie titles. The USGS catalog magnitude remains in the earthquake heading. The file below gives every event, station count, azimuthal gap, distance range, centroid delay, variance reduction and magnitude type.",
         "",
-        "[All catalog events and data windows](wphase/catalog.tsv) · [Full-size residual figure](wphase/W_phase_elapsed_time_residuals.pdf)",
+        "[Station maps and waveform fits by earthquake](wphase/events/README.md) · [All catalog events and data windows](wphase/catalog.tsv) · [Full-size residual figure](wphase/W_phase_elapsed_time_residuals.pdf)",
         "",
         "## Choosing a deadline",
         "",
-        "Use +20 min for an early estimate when at least eight stations span the source, +30 min for a routine update, and +45 min when more distant stations add coverage. Distance follows from the P travel time, the length of the W-phase window and the 100 s filter margin.",
+        "The time contours depend on epicentral distance and source depth in PREM, independent of azimuth. They mark the end of P + 15 s per degree plus a 100 s filter margin, up to 90°. The inversion separately requires eight distinct stations, a largest azimuthal gap of 200° or less and positive overall variance reduction. Any public network with suitable three-component LH records can contribute.",
         "",
         "![Record length and farthest accepted station at three deadlines](wphase/W_phase_data_by_distance.png)",
         "",
@@ -399,17 +398,18 @@ def summarize(catalog, checks, out):
         }
         for m in MINUTES
     }
-    shared = sorted(fits[30].keys() & fits[45].keys())
-    if shared:
-        difference = [abs(fits[45][event] - fits[30][event]) for event in shared]
-        where = lines.index(
-            "![Record length and farthest accepted station at three deadlines](wphase/W_phase_data_by_distance.png)"
-        )
-        lines[where:where] = [
-            f"Waiting from +30 to +45 min yielded a qualifying solution for {len(fits[45].keys() - fits[30].keys())} additional earthquakes. "
-            f"For the {len(shared)} with both estimates, the median absolute change was {np.median(difference):.02f} magnitude units and the 90th percentile was {np.percentile(difference, 90):.02f}.",
-            "",
-        ]
+    where = lines.index("![Record length and farthest accepted station at three deadlines](wphase/W_phase_data_by_distance.png)")
+    for earlier, later in ((20,30),(30,45)):
+        shared = fits[earlier].keys() & fits[later].keys()
+        if not shared:continue
+        change = [abs(fits[later][e]-fits[earlier][e]) for e in shared]
+        added = len(fits[later].keys()-fits[earlier].keys())
+        lost = len(fits[earlier].keys()-fits[later].keys())
+        text = (f"From +{earlier} to +{later} min, {added} additional earthquakes qualified"
+                + (f" and {lost} earlier estimates no longer qualified" if lost else "") + ". "
+                + f"For the {len(shared)} earthquakes with both estimates, the median absolute change in Mw was {np.median(change):.2f} and the 90th percentile was {np.percentile(change,90):.2f}.")
+        lines[where:where] = [text,""]
+        where += 2
     time_rows = []
     for m in MINUTES:
         measure = [
@@ -426,9 +426,9 @@ def summarize(catalog, checks, out):
         lines[pos:pos] = [
             "### Processing time on one CPU",
             "",
-            "These timings start with downloaded records and include response removal, filtering and the tensor search. A missing Green-function depth has to be calculated once. The data window adds real-time latency.",
+            "Wall time starts with the records on disk and ends after response removal, filtering and fitting the tensor. Each row counts qualifying earthquakes with a saved timing. Half finished within the third column and nine out of ten within the fourth. The first earthquake at a new Green-function depth also pays the cost of calculating those synthetics.",
             "",
-            "| Elapsed waveform data | Timed fits | Median | 90th percentile |",
+            "| Records through | Earthquakes timed | Wall time for 50% | Wall time for 90% |",
             "|---|---:|---:|---:|",
             *time_rows,
             "",

@@ -1,0 +1,7 @@
+earthquake	array	mainshock_stations	locations	improved	median_ordinary_km	median_corrected_km
+Bharatpur	EU_az315	361	4	3	21.74775609903963	11.775873031212521
+Sumatra_Andaman	EU_az325	239	6	5	31.120733946466757	10.190198279090312
+Tohoku	EU_az330	618	6	5	39.90912488909854	8.868765574902563
+Tohoku	NA_az040	395	5	3	27.2511548652107	19.537305887173492
+Wenchuan	EU_az320	634	3	unavailable	unavailable	unavailable
+Wenchuan	AK_az020	101	3	unavailable	unavailable	unavailable

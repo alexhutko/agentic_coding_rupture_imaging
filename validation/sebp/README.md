@@ -2,6 +2,23 @@
 
 First-P alignment fixes the mainshock hypocenter as a reference. A second earthquake at a known location shows how much the array mislocates a source away from that reference. Several earthquakes spread around the rupture let us estimate how the P time at each station changes as the source moves north and east. The fit can change the length, direction and speed of the imaged rupture. One spatial translation could only move the whole image. [Meng, Zhang and Yagi (2016)](https://doi.org/10.1002/2015GL067034) · [Authors’ SEBP implementation](https://github.com/lsmeng/MUSICBP/tree/SEBP)
 
+## Four mainshocks
+
+![Location errors for Gorkha, Sumatra–Andaman, Tohoku and Wenchuan](Gorkha_Sumatra_Tohoku_Wenchuan_withheld_locations.png)
+
+| Mainshock and array | Withheld location errors | Measurements |
+|---|---|---|
+| 2015-04-25 Gorkha · Europe (N=361) | 3/4 improved. Median error 21.7 → 11.8 km. | [Earthquake locations](../../validation/sebp/Gorkha_Europe_withheld.tsv) |
+| 2004-12-26 Sumatra–Andaman · Europe (N=239) | 5/6 improved. Median error 31.1 → 10.2 km. | [Earthquake locations](../../catalog_comparisons/2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/aftershock_checks/EU_az325/withheld.tsv) |
+| 2011-03-11 Tohoku · Europe (N=618) | 5/6 improved. Median error 39.9 → 8.9 km. | [Earthquake locations](../../catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/aftershock_checks/EU_az330/withheld.tsv) |
+| 2011-03-11 Tohoku · North America (N=395) | 3/5 improved. Median error 27.3 → 19.5 km. | [Earthquake locations](../../catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/aftershock_checks/NA_az040/withheld.tsv) |
+| 2008-05-12 Wenchuan · Europe (N=634) | 3 measured locations. Insufficient geometry for a withheld test. | [Earthquake locations](../../catalog_comparisons/2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/aftershock_checks/EU_az320/locations.tsv) |
+| 2008-05-12 Wenchuan · Alaska (N=101) | 3 measured locations. Insufficient geometry for a withheld test. | [Earthquake locations](../../catalog_comparisons/2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/aftershock_checks/AK_az020/locations.tsv) |
+
+At Sumatra and Tohoku the median error decreases, although individual earthquakes can move farther from their catalog epicenters. Wenchuan Europe and Alaska retain ordinary P times. Three usable locations cannot constrain and independently test a two-dimensional correction. The distance of the first mainshock peak from its hypocenter is a separate measurement.
+
+[Full-size figure](Gorkha_Sumatra_Tohoku_Wenchuan_withheld_locations.pdf) · [Summary table](four_event_withheld_summary.tsv)
+
 ## Withholding published locations
 
 ![European-array earthquake locations before and after calibration](Gorkha_Noto_calibration.png)

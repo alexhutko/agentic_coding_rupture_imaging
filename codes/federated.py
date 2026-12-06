@@ -101,11 +101,13 @@ async def transfer(url, params, payload, kind, run, count):
 
     center = center_name(url)
     routing = kind == "routes"
-    read_limit = ROUTE_READ_TIMEOUT if routing else READ_TIMEOUT
-    duration = CONNECT_TIMEOUT + read_limit if routing else REQUEST_DEADLINE
+    factor = getattr(run, "timeout_factor", 1)
+    read_limit = factor * (ROUTE_READ_TIMEOUT if routing else READ_TIMEOUT)
+    connect = factor * CONNECT_TIMEOUT
+    duration = connect + read_limit if routing else factor * REQUEST_DEADLINE
     timeout = aiohttp.ClientTimeout(
-        connect=CONNECT_TIMEOUT,
-        sock_connect=CONNECT_TIMEOUT,
+        connect=connect,
+        sock_connect=connect,
         sock_read=read_limit,
         total=duration,
         ceil_threshold=float("inf"),
@@ -148,6 +150,10 @@ async def transfer(url, params, payload, kind, run, count):
                 headers=headers,
                 allow_redirects=False,
             ) as incoming:
+                arrived = time.monotonic()
+                record["response_headers_s"] = round(arrived-began, 3)
+                last_chunk = arrived
+                longest_idle = 0.0
                 reply = requests.Response()
                 record["status"] = reply.status_code = incoming.status
                 reply.url = str(incoming.url)
@@ -166,6 +172,10 @@ async def transfer(url, params, payload, kind, run, count):
                     return reply
                 buf = BytesIO()
                 async for chunk in incoming.content.iter_any():
+                    now = time.monotonic()
+                    longest_idle = max(longest_idle, now-last_chunk)
+                    last_chunk = now
+                    record["max_payload_idle_s"] = round(longest_idle,3)
                     record["bytes"] += len(chunk)
                     if 200 <= incoming.status < 300 and kind not in (
                         "control",
@@ -417,7 +427,7 @@ class Cache:
             ),
             (
                 "download_requests.tsv",
-                "started_utc headers_utc finished_utc center service channels status bytes wait_s elapsed_s outcome",
+                "started_utc headers_utc finished_utc center service channels status bytes wait_s elapsed_s response_headers_s max_payload_idle_s outcome",
                 sorted(self.run.history, key=lambda row: row["started_utc"]),
             ),
         ]
@@ -658,12 +668,16 @@ class Federation:
         )
         try:
             catalog = self.cache.fetch(FED, params=params, kind="routes").decode()
+        except requests.RequestException as exc:
+            self.failures.append(f"EarthScope channel epochs: {exc}")
+            catalog = ""
+        try:
             routes = self.cache.fetch(
                 FED, params={**params, "format": "request"}, kind="routes"
             ).decode()
         except requests.RequestException as exc:
-            self.failures.append(f"EarthScope routing: {exc}")
-            catalog, routes = "", ""
+            self.failures.append(f"EarthScope waveform routes: {exc}")
+            routes = ""
         self.european_routes(start, end, net, channels)
         # EarthScope's text response supplies coordinates. Its request response
         # supplies the provider service URLs for the same selection.

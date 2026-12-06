@@ -2,6 +2,10 @@
 
 The dated notes document successive implementations, including the withdrawn Palu experiment. Historical links identify the revision tested. The active program follows the investigator-supplied Backprojection code and is checked against EarthScope and published source histories. [Current reference guide](guides/backprojection.md)
 
+## 5 December 2026 · Station coverage, rupture tracks and W-phase fits
+
+The investigator adopted the red late-time scale, proportioned station maps, the combined-array comparisons and a five-second polarity search limited to the GSN. The station-availability map requires waveform returns at two UTC hours on three days, with measured timeout losses. Weak CS arrays require comparison on independent stations. The W-phase residual plot and individual observed and calculated seismograms now provide independent checks on the reported magnitude. [Investigator decisions](Working_Decisions.md)
+
 ## 6 December 2026 UTC · Map geometry, P-window selection and array repeatability
 
 The investigator identified stretched maps, a clipped Alaska symbol, missing Australian stations for Gorkha, and a weak Denali Pacific image. The [dated working decisions](Working_Decisions.md) compare the original and revised figures. The Hubbard Glacier test separates missing seismograms from rejection by CCC. The Denali test compares disjoint station halves and checks combined tracks against field-mapped surface rupture. Full event pages now include radial migration for every retained array. A second-root control reproduced the catalog peak at all 247,121 source times across 1,838 arrays. The W-phase guide now reports coverage and errors for each of the 401 earthquakes.

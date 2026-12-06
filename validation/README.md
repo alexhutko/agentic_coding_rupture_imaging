@@ -4,6 +4,12 @@
 
 [Four methods on six reference earthquakes](../paper/comparisons/README.md#four-methods-on-six-earthquakes) · [Multiple centroids, literature sources and independent predictions](multi-cmt/README.md)
 
+## Downloading data
+
+Start at EarthScope with a known one-minute seismogram. Search all networks through EarthScope FedCatalog and EIDA. Request HHZ and BHZ in bulk, at most 200 channel windows at a time. The host spaces requests by 0.1 s and allows three simultaneous transfers per center. A channel gets at most two attempts at one center, with smaller batches on retry. Three request errors stop that center for the event. HTTP 429 retires it for the run.
+
+An event request has 10 s to connect, 20 s without incoming bytes and 40 s total. Routing gets 60 s to read. A 60 s stall across all centers stops the event. No new request starts after 280 s. An empty search prompts a known waveform check when data were expected. Only an empty known minute triggers a 330 s cooldown. [Request rules and receipts](../guides/data-acquisition.md) · [Gorkha, Australia](gorkha-australia/README.md) · [Weekly waveform coverage](../guides/station-availability.md)
+
 ## Data selection
 
 | Question | Evidence |
@@ -23,6 +29,8 @@
 | How often should the beam be formed? | [Wenchuan pulse positions, times and migration](beam-interval/README.md) |
 | Can the tails of the Hann windows be dropped? | [Hann thresholds on 25 and 100 stations](hann-trimming/README.md) |
 | What are the memory, storage and CPU requirements? | [Complete-event measurements](timing/README.md) · [Catalog estimates](timing/catalog-efficiency.md) |
+
+[Which CS locations repeat on independent station halves?](cs-array-quality/README.md)
 
 ## Comparisons between methods
 

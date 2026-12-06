@@ -1,5 +1,6 @@
 """Epicentral distance through time for isolated rupture peaks on a common source grid."""
 
+from source_time_colors import SOURCE_TIME
 import numpy as np
 from scipy.stats import theilslopes
 
@@ -41,7 +42,7 @@ def draw(ax, time, distance, norm, xmax, ymax, *, label=True):
         time,
         distance,
         c=time,
-        cmap="viridis",
+        cmap=SOURCE_TIME,
         norm=norm,
         s=12,
         edgecolor="white",
@@ -51,17 +52,31 @@ def draw(ax, time, distance, norm, xmax, ymax, *, label=True):
     fit = slope(time, distance)
     if fit is not None:
         speed, intercept, span = fit
-        ax.plot(span, intercept + speed * np.array(span), "--", lw=1, color="#34373b")
-        note = f"Radial slope {speed:+.1f} km/s"
+        ax.plot(
+            span,
+            intercept + speed * np.array(span),
+            "--",
+            lw=1,
+            color="#34373b",
+            label=f"{speed:.1f} km/s" if abs(speed) >= 0.05 else "0.0 km/s",
+        )
+        ax.legend(
+            loc="upper left",
+            fontsize=7,
+            handlelength=2,
+            borderaxespad=0.2,
+            facecolor="white",
+            edgecolor="none",
+            frameon=True,
+        )
     else:
-        note = "Too few isolated peaks for a slope"
-    ax.text(
-        0.025,
-        0.96,
-        note,
-        va="top",
-        transform=ax.transAxes,
-        fontsize=7,
-        bbox=dict(fc="white", ec="none", alpha=0.87, pad=1),
-    )
+        ax.text(
+            0.025,
+            0.96,
+            "Too few peaks for a best fit line",
+            va="top",
+            transform=ax.transAxes,
+            fontsize=7,
+            bbox=dict(fc="white", ec="none", alpha=0.87, pad=1),
+        )
     ax.tick_params(labelsize=7)

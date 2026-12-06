@@ -249,6 +249,7 @@ def image(job):
             "bp_metrics.py",
             "bp_params.py",
             "bp_plots.py",
+            "source_time_colors.py",
             "p_wave_sections.py",
             "movie_frames.py",
             "bp_stack.py",

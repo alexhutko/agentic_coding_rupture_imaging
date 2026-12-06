@@ -35,5 +35,5 @@ if __name__ == "__main__":
     bp_plots.save_figure(fig, ev, args.output, "EarthScope_" + args.array + "_stations",
                          f"EarthScope {args.array} station coverage for the M{ev['mag']:.1f} {args.place} earthquake. "
                          f"Red triangles mark {located} stations with coordinates at the event epoch. "
-                         "The star marks the epicenter. The dotted circles give epicentral distances of 30°, 60° and 90°. "
+                         ""
                          "Stations are counted once per network and station code.", True)

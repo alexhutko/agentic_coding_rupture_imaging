@@ -61,10 +61,8 @@ MAP_DATA = Path(__file__).resolve().parents[1] / "map_data"
 if not MAP_DATA.is_dir():
     MAP_DATA = Path(__file__).resolve().parent / "map_data"
 if bp_params.TIME_CMAP not in matplotlib.colormaps:
-    time_colors = ["#005a52", "#33a291", "#b8e2c8", "#f5ac84", "#db514a", "#8d1635"]
-    matplotlib.colormaps.register(
-        LinearSegmentedColormap.from_list(bp_params.TIME_CMAP, time_colors)
-    )
+    from source_time_colors import SOURCE_TIME
+    matplotlib.colormaps.register(SOURCE_TIME)
 POWER_CMAP = LinearSegmentedColormap.from_list("bp_power", bp_params.POWER_CMAP_COLORS)
 LINE_FILES = {}  # coastline files already read
 
@@ -734,7 +732,7 @@ def station_map(arrays, ev, out_dir, make_pdf):
         "station_arrays",
         f"Station coverage for the M{ev['mag']:.1f} {ev['place']} earthquake"
         + (". Color gives the signed low-frequency first-P CCC." if len(arrays) == 1 else ". Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack.")
-        + " The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°."
+        + ""
         + (" Open triangles identify the independent Alaska-centered stack at 0.25–1 Hz. It overlaps the North American array and is excluded from the regional sum."
            if any(r.get("overlapping_aperture") for r in arrays) else ""),
         make_pdf,
@@ -945,7 +943,7 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
     if fit:
         tt = np.array([fit["start"], fit["end"]])
         ax.plot(tt, fit["intercept"] + fit["speed"] * tt, "--", color="black",
-                lw=1.1, label=f"Radial fit  {fit['speed']:.2f} km/s")
+                lw=1.1, label=f"{fit['speed']:.2f} km/s")
         ax.legend(loc="upper left", frameon=True, facecolor="white", edgecolor="none")
     for col, artist, title in [
         (0, im, "Time-integrated relative beam power"),
@@ -978,12 +976,12 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
         + ". Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above "
         + format(par["peak_fraction"], ".0%")
         + " of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. "
-        "The star is the epicenter. Gray lines mark constant radial speeds. "
+        "Gray lines mark constant radial speeds. "
         + (f"The dashed line fits epicentral distance at {fit['n']} isolated maxima from "
            f"{fit['start']:g} to {fit['end']:g} s, weighted by beam power. Its slope is "
            f"{fit['speed']:.2f} km/s and its free intercept is {fit['intercept']:.1f} km. "
            if fit else ("The array does not resolve the spatial extent of the source. "
-                        if not m["resolved"] else "Too few isolated locations follow 10 s for a radial fit. "))
+                        if not m["resolved"] else "Too few peaks for a best fit line. "))
         + "Each curve in panel c is normalized to its own maximum."
         + caption_tail(res, par)
     )
