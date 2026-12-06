@@ -8,7 +8,7 @@ One station per entry. An indented line continues the preceding entry. The plain
 #NET STA   LOC CHA      LAT       LON    DIST     AZ  CLIENT      SHIFT POL  CC_LO
     CC_HI     SNR WEIGHT USED REASON
 C    GO05  --  BHZ -35.0099  -71.9303  82.504 131.39  https://service.earthscope.org
-    -0.29   1   0.90   0.45    23.9  0.048    1
+    -0.29   1   0.90   0.45    23.9  0.045    1
 C    GO06  --  BHZ -39.5839  -71.4720  79.382 134.78  https://service.earthscope.org
     0.19   1   0.85   0.66    34.3  0.167    1
 C    GO07  --  BHZ -43.1142  -73.6644  75.686 136.04  https://service.earthscope.org
@@ -24,15 +24,15 @@ C1   AY02  --  HHZ -46.4839  -73.1947  73.516 138.73  https://service.earthscope
 C1   BI04  --  HHZ -38.4116  -73.8862  78.949 132.57  https://service.earthscope.org
     0.12   1   0.89   0.33     4.7  0.000    0 ambiguous first P arrival
 C1   BI05  --  HHZ -36.7478  -73.1905  80.536 131.82  https://service.earthscope.org
-    -0.07   1   0.91   0.47    21.1  0.167    1
+    -0.07   1   0.91   0.47    21.1  0.143    1
 C1   BO01  --  HHZ -34.3917  -71.0848  83.429 131.49  https://service.earthscope.org
-    -0.55   1   0.91   0.45    28.5  0.045    1
+    -0.55   1   0.91   0.45    28.5  0.043    1
 C1   BO02  --  HHZ -34.7924  -70.7814  83.298 131.95  https://service.earthscope.org
-    -0.03   1   0.92   0.62    50.9  0.048    1
+    -0.03   1   0.92   0.62    50.9  0.045    1
 C1   BO03  --  HHZ -34.4960  -71.9612  82.866 131.02  https://service.earthscope.org
-    -0.31   1   0.91   0.63    22.7  0.045    1
+    -0.31   1   0.91   0.63    22.7  0.043    1
 C1   BO04  --  HHZ -33.9888  -70.6090  83.991 131.52  https://service.earthscope.org
-    -0.18   1   0.90   0.66    68.2  0.045    1
+    -0.18   1   0.90   0.66    68.2  0.043    1
 C1   LC02  --  HHZ -38.7919  -73.3947  78.940 133.12  https://service.earthscope.org
     0.40   1   0.90   0.19     4.3  0.200    1
 C1   LL01  --  HHZ -42.3787  -72.4125  76.855 136.20  https://service.earthscope.org
@@ -62,9 +62,9 @@ C1   MG04  --  HHZ -52.8572  -71.5700  69.744 144.27  https://service.earthscope
 C1   MG05  --  HHZ -51.6784  -72.5032  70.166 142.95  https://service.earthscope.org
     -0.17   1   0.82   0.57     6.0  0.500    1
 C1   ML02  --  HHZ -35.7626  -71.4181  82.229 132.21  https://service.earthscope.org
-    -0.40   1   0.90   0.65    36.2  0.067    1
+    -0.40   1   0.90   0.65    36.2  0.062    1
 C1   MT01  --  HHZ -33.8641  -71.2509  83.729 131.03  https://service.earthscope.org
-    -0.40   1   0.90   0.69    34.1  0.050    1
+    -0.40   1   0.90   0.69    34.1  0.048    1
 C1   MT02  --  HHZ -33.2591  -71.1377  84.241 130.70  https://service.earthscope.org
     -0.01   1   0.90   0.64    31.1  0.062    1
 C1   MT03  --  HHZ -33.4936  -70.5102  84.415 131.25  https://service.earthscope.org
@@ -74,7 +74,7 @@ C1   MT05  --  HHZ -33.3919  -70.7381  84.365 131.04  https://service.earthscope
 C1   MT07  --  HHZ -32.9760  -71.0156  84.520 130.59  https://service.earthscope.org
     0.23   1   0.88   0.57    38.4  0.062    1
 C1   MT09  --  HHZ -33.7762  -70.9887  83.940 131.14  https://service.earthscope.org
-    -0.18   1   0.92   0.53    27.8  0.053    1
+    -0.18   1   0.92   0.53    27.8  0.050    1
 C1   VA01  --  HHZ -33.0228  -71.6475  84.131 130.22  https://service.earthscope.org
     -0.21   1   0.91   0.46    17.1  0.062    1
 C1   VA03  --  HHZ -32.7637  -70.5508  84.938 130.74  https://service.earthscope.org
@@ -110,7 +110,7 @@ ZR   W1F   --  HHZ -36.1025  -70.5059  82.472 132.99  https://service.earthscope
 ZR   W1H   --  HHZ -36.1176  -70.4881  82.470 133.01  https://service.earthscope.org
     0.75   1   0.89   0.65    38.8  0.000    0 within 10 km of a better-ranked station
 ZR   W1I   --  HHZ -36.1521  -70.4557  82.462 133.06  https://service.earthscope.org
-    0.91   1   0.86   0.54    53.2  0.091    1
+    0.91   1   0.86   0.54    53.2  0.083    1
 ZR   W1J   --  HHZ -36.0032  -70.4580  82.572 132.96  https://service.earthscope.org
     0.00   1  -0.58    nan    43.8  0.000    0 polarity reversed
 ZR   W1K   --  HHZ -36.0695  -70.5862  82.453 132.92  https://service.earthscope.org
@@ -118,29 +118,29 @@ ZR   W1K   --  HHZ -36.0695  -70.5862  82.453 132.92  https://service.earthscope
 ZR   W1L   --  HHZ -36.1224  -70.5301  82.444 132.99  https://service.earthscope.org
     0.87   1   0.84   0.55    49.8  0.000    0 within 10 km of a better-ranked station
 ZR   W2A   --  HHZ -35.9290  -70.5205  82.593 132.87  https://service.earthscope.org
-    0.51   1   0.92   0.60    54.8  0.077    1
+    0.51   1   0.92   0.60    54.8  0.071    1
 ZR   W2B   --  HHZ -35.9440  -70.4789  82.604 132.90  https://service.earthscope.org
     0.00   1    nan    nan     0.2  0.000    0 SNR below 2.0
 ZR   W2C   --  HHZ -35.9644  -70.6515  82.496 132.81  https://service.earthscope.org
-    0.64   1   0.83   0.56    38.5  0.000    0 within 10 km of a better-ranked station
+    0.64   1   0.83   0.56    38.5  0.067    1
 ZR   W2E   --  HHZ -35.9743  -70.5049  82.568 132.91  https://service.earthscope.org
     0.63   1   0.92   0.62    56.4  0.000    0 within 10 km of a better-ranked station
 ZR   W2F   --  HHZ -35.9806  -70.4262  82.606 132.96  https://service.earthscope.org
-    0.76   1   0.90   0.69    58.2  0.077    1
+    0.76   1   0.90   0.69    58.2  0.071    1
 ZR   W2G   --  HHZ -36.0132  -70.6427  82.464 132.85  https://service.earthscope.org
-    0.55   1   0.91   0.55    61.0  0.077    1
+    0.55   1   0.91   0.55    61.0  0.000    0 within 10 km of a better-ranked station
 ZR   W2H   --  HHZ -36.0155  -70.5015  82.539 132.94  https://service.earthscope.org
     0.82   1   0.90   0.63    71.7  0.000    0 within 10 km of a better-ranked station
 ZR   W2L   --  HHZ -36.0477  -70.3864  82.577 133.03  https://service.earthscope.org
     0.00   1    nan    nan     1.2  0.000    0 SNR below 2.0
 ZR   W2M   --  HHZ -36.0622  -70.6506  82.424 132.88  https://service.earthscope.org
-    0.57   1   0.92   0.40    42.4  0.000    0 within 10 km of a better-ranked station
+    0.57   1   0.92   0.40    42.4  0.071    1
 ZR   W2P   --  HHZ -36.0977  -70.6342  82.406 132.91  https://service.earthscope.org
     0.67   1   0.91   0.66    65.9  0.000    0 within 10 km of a better-ranked station
 ZR   W2S   --  HHZ -36.1235  -70.4236  82.500 133.06  https://service.earthscope.org
     1.10   1   0.66   0.54    45.1  0.000    0 within 10 km of a better-ranked station
 ZR   W2U   --  HHZ -36.1490  -70.5855  82.394 132.98  https://service.earthscope.org
-    0.65   1   0.90   0.67    65.1  0.083    1
+    0.65   1   0.90   0.67    65.1  0.077    1
 ZR   W2W   --  HHZ -36.1530  -70.5095  82.432 133.02  https://service.earthscope.org
     0.73   1   0.90   0.60    62.9  0.000    0 within 10 km of a better-ranked station
 ZR   W2X   --  HHZ -36.1692  -70.6376  82.351 132.96  https://service.earthscope.org

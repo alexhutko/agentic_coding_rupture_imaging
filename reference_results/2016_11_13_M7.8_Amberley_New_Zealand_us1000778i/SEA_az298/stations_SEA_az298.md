@@ -92,7 +92,7 @@ GE   LUWI  --  BHZ  -1.0418  122.7717  61.124 298.56  https://geofon.gfz-potsdam
 GE   MMRI  --  BHZ  -8.6357  122.2376  55.866 292.18  https://geofon.gfz-potsdam.de
     0.37   1   0.96   0.78   124.5  0.500    1
 GE   MNAI  --  BHZ  -4.3605  102.9557  72.474 280.51  https://geofon.gfz-potsdam.de
-    -0.25   1   0.93   0.25     4.0  1.000    1
+    -0.25   1   0.93   0.25     4.0  0.000    0 low correlation with aligned P stack
 GE   PLAI  --  BHZ  -8.8275  117.7765  58.813 288.28  https://geofon.gfz-potsdam.de
     0.19   1   0.96   0.62    40.0  1.000    1
 GE   PMBI  --  BHZ  -2.9024  104.6993  72.217 282.87  https://geofon.gfz-potsdam.de
@@ -160,19 +160,19 @@ TW   TWGB  --  BHZ  22.8177  121.0799  80.908 312.60  https://service.earthscope
 TW   YULB  --  BHZ  23.3925  121.2971  81.254 313.11  https://service.earthscope.org
     -1.28   1   0.86   0.51    16.3  0.000    0 ambiguous first P arrival
 YS   TL02  --  BHZ  -8.9884  125.2080  53.601 294.51  https://service.earthscope.org
-    1.68   1   0.95   0.80   111.2  0.200    1
+    1.68   1   0.95   0.80   111.2  0.167    1
 YS   TL03  --  BHZ  -8.6043  125.5572  53.649 295.15  https://service.earthscope.org
     1.24   1   0.95   0.79   335.0  0.000    0 ambiguous first P arrival
 YS   TL04  --  BHZ  -8.2213  125.6065  53.897 295.51  https://service.earthscope.org
-    0.94   1   0.96   0.76   265.3  0.200    1
+    0.94   1   0.96   0.76   265.3  0.167    1
 YS   TL05  --  BHZ  -8.9853  125.6598  53.301 294.92  https://service.earthscope.org
-    1.47   1   0.95   0.80   175.9  0.000    0 low correlation with aligned P stack
+    1.47   1   0.95   0.80   175.9  0.167    1
 YS   TL06  --  BHZ  -8.4718  126.4576  53.148 296.08  https://service.earthscope.org
-    1.91   1   0.95   0.77   178.1  0.200    1
+    1.91   1   0.95   0.77   178.1  0.167    1
 YS   TL07  --  BHZ  -8.8558  126.3628  52.928 295.67  https://service.earthscope.org
     1.26   1   0.96   0.68    81.5  0.000    0 ambiguous first P arrival
 YS   TL08  --  BHZ  -8.4947  126.9908  52.779 296.55  https://service.earthscope.org
-    2.72   1   0.96   0.74   114.1  0.250    1
+    2.72   1   0.96   0.74   114.1  0.200    1
 YS   TL1B  --  BHZ  -9.2422  124.3567  53.989 293.54  https://service.earthscope.org
-    1.26   1   0.94   0.67   148.2  0.200    1
+    1.26   1   0.94   0.67   148.2  0.167    1
 ```

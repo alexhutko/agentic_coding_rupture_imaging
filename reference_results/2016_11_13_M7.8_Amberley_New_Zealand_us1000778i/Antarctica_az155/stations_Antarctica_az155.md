@@ -36,11 +36,11 @@ AI   ORCD  02  HHZ -60.7381  -44.7361  72.368 161.59  https://service.earthscope
 AI   SMAI  02  HHZ -68.1302  -67.1059  60.687 158.12  https://service.earthscope.org
     -0.95   1   0.98   0.84    45.4  0.500    1
 AW   VNA1  --  BHZ -70.6720   -8.2900  66.899 179.51  https://geofon.gfz-potsdam.de
-    -2.31   1   0.93   0.82    84.2  0.000    0 low correlation with aligned P stack
+    -2.31   1   0.93   0.82    84.2  0.333    1
 AW   VNA2  --  BHZ -70.9250   -7.3930  66.648 179.84  https://geofon.gfz-potsdam.de
-    -2.43   1   0.99   0.91   105.2  0.500    1
+    -2.43   1   0.99   0.91   105.2  0.333    1
 AW   VNA3  --  BHZ -71.2420   -9.6640  66.313 179.04  https://geofon.gfz-potsdam.de
-    -2.67   1   0.98   0.88    71.5  0.500    1
+    -2.67   1   0.98   0.88    71.5  0.333    1
 IU   PMSA  00  BHZ -64.7744  -64.0489  63.930 156.39  https://service.earthscope.org
     -1.67   1   0.90   0.74    15.7  1.000    1
 XH   DR02  --  HHZ -77.8243 -178.4249  35.370 176.89  https://service.earthscope.org
