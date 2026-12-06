@@ -7,22 +7,22 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 06:00:00 UTC
-AI dollars, estimated  $752.66 cumulative | cap $1000
-AI time, estimated     max/standard 22.90 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              450.6850 core-h | now 33.8 busy | peak 50.9 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 06:10:00 UTC
+AI dollars, estimated  $758.09 cumulative | cap $1000
+AI time, estimated     max/standard 23.08 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              453.7283 core-h | now 6.0 busy | peak 50.9 | cap 50
+CPU allocation         7 reserved (7 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           367.61 GB | cap 500 GB
-Phase                  Validating the revised station coverage and publishing the approved
-                       figures and movies across the catalog.
-Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recordings | 0
+Project disk           368.13 GB | cap 500 GB
+Phase                  Changing production backprojection to N=3 and validating the
+                       eight-event stacking comparison.
+Native BP rebuild      392/401 completed | 386 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
-BP archive on GitHub   395/401 earthquakes imaged | 8,950 figures | 2,045 movies | rebuilt
+BP archive on GitHub   395/401 earthquakes imaged | 9,074 figures | 2,076 movies | rebuilt
                        edition
-Current constraint     Catalog processing and publication are active within the shared
-                       resource limits.
+Current constraint     The N=2 jobs were stopped at the change of production default.
+                       Third-root validation is in progress.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
