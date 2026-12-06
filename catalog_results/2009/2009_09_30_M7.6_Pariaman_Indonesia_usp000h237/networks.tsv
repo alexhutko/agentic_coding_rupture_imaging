@@ -4,7 +4,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 7B	30	TIPAGE	10.14470/2O097102	https://www.fdsn.org/networks/detail/7B_2008/
 AF	5	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 AT	1	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-CB	11	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+CB	12	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CZ	5	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
 EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
 G	2	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/

@@ -4,7 +4,7 @@ Origin 2009-08-10T19:55:38.730000Z at 14.099°, 92.902°, depth 24.0 km. [USGS e
 
 ![Stations retained by each array](Bamboo_Flat_India_station_arrays.png)
 
-Station coverage for the M7.5 Bamboo Flat India earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Bamboo_Flat_India_station_arrays.pdf)
+Station coverage for the M7.5 Bamboo Flat India earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bamboo_Flat_India_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Bamboo Flat India. The map colors accepted 
 
 **[Beam power and source locations](Bamboo_Flat_India_fig2_summary_EU_az325.pdf)**
 
-Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 342. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 342. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bamboo_Flat_India_fig3_velocity_EU_az325.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Bamboo Flat India. The map colors accepted 
 
 **[Beam power and source locations](Bamboo_Flat_India_fig2_summary_AK_az035.pdf)**
 
-Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 35°). N stations = 41. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 35°). N stations = 41. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bamboo_Flat_India_fig3_velocity_AK_az035.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Bamboo Flat India. The map colors accepted 
 
 **[Beam power and source locations](Bamboo_Flat_India_fig2_summary_AU_az130.pdf)**
 
-Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 130°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 130°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bamboo_Flat_India_fig3_velocity_AU_az130.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Bamboo Flat India. The map colors accepted 
 
 **[Beam power and source locations](Bamboo_Flat_India_fig2_summary_AF_az250.pdf)**
 
-Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 250°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 250°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bamboo_Flat_India_fig3_velocity_AF_az250.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Bamboo Flat India. The map colors accepted 
 
 **[Beam power and source locations](Bamboo_Flat_India_fig2_summary_WA_az307.pdf)**
 
-Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 307°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 307°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bamboo_Flat_India_fig3_velocity_WA_az307.pdf)**
 
@@ -132,6 +132,54 @@ Bamboo Flat India. Figure 4. Observed beam power (left) and the response to a po
 
 Movie. Bamboo Flat India. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. West Asia (azimuth 307°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
+## East Asia (azimuth 44°) (N=10)
+
+N stations = 10. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+
+**[Stations and P seismograms](Bamboo_Flat_India_fig1_data_EA_az044.pdf)**
+
+Figure 1. Vertical P seismograms for Bamboo Flat India. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 10 traces sampled across the accepted CCC range and the mean of all 10 peak- normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 44°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Bamboo_Flat_India_fig2_summary_EA_az044.pdf)**
+
+Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 44°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Bamboo_Flat_India_fig3_velocity_EA_az044.pdf)**
+
+Bamboo Flat India. Figure 3. Rupture speed estimate for the event of 2009-08-10T19:55:38, array EA_az044. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. On a measurable backward branch, dotted black and dashed purple lines show the origin-constrained and free-intercept fits to the same points. A positive backward speed denotes motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. East Asia (azimuth 44°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Bamboo_Flat_India_fig4_arf_EA_az044.pdf)**
+
+Bamboo Flat India. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.54813 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. East Asia (azimuth 44°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Bamboo_Flat_India_anim_EA_az044.mp4)**
+
+Movie. Bamboo Flat India. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. East Asia (azimuth 44°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## Australia (azimuth 132°) (N=11)
+
+N stations = 11. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+
+**[Stations and P seismograms](Bamboo_Flat_India_fig1_data_AU_az132.pdf)**
+
+Figure 1. Vertical P seismograms for Bamboo Flat India. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 8 stations sampled by distance at the imaging band. Panels d and e show 11 traces sampled across the accepted CCC range and the mean of all 11 peak- normalized traces (black). All four panels span −5 to +30 s. Australia (azimuth 132°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Bamboo_Flat_India_fig2_summary_AU_az132.pdf)**
+
+Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 132°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Bamboo_Flat_India_fig3_velocity_AU_az132.pdf)**
+
+Bamboo Flat India. Figure 3. Rupture speed estimate for the event of 2009-08-10T19:55:38, array AU_az132. Position of the largest beam power (Nth-root stack) at each second, projected on the rupture axis through the epicenter (positive toward the side with more power), against time. Gray lines: 2, 3 and 4 km/s in both directions. Thick black line: power-weighted least-squares line through the origin (the hypocenter at the origin time) for the points on the positive side up to the time the far end is reached; this is the speed quoted. Thin dashed black line: the same points with a free intercept. On a measurable backward branch, dotted black and dashed purple lines show the origin-constrained and free-intercept fits to the same points. A positive backward speed denotes motion away from the epicenter. Dash-dotted lines: the two ends used for the rupture length, between which 90% of the summed power of the points lies. None of these is drawn if the source is not resolved. Red dashes: the same projection for the array response, i.e. the apparent motion that a stationary point source would show. The slope measures apparent migration along this axis. Australia (azimuth 132°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Bamboo_Flat_India_fig4_arf_AU_az132.pdf)**
+
+Bamboo Flat India. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 3.54813 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. Australia (azimuth 132°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Bamboo_Flat_India_anim_AU_az132.mp4)**
+
+Movie. Bamboo Flat India. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. Australia (azimuth 132°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
 ## Global (GSN) (N=25)
 
 N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. 3 eligible nearby earthquakes in the available archived records.
@@ -142,7 +190,7 @@ Figure 1. Vertical P seismograms for Bamboo Flat India. The map colors accepted 
 
 **[Beam power and source locations](Bamboo_Flat_India_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bamboo Flat India. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bamboo_Flat_India_fig3_velocity_GLOBAL_LF.pdf)**
 
