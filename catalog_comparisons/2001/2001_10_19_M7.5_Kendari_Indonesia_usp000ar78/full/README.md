@@ -1,12 +1,14 @@
 # 2001-10-19 · M7.5 Kendari Indonesia
 
+![Time-integrated rupture images and isolated peaks](2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_time_integrated.png)
+
+![Rupture migration by array](2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_time_integrated.pdf) · [Rupture migration (PDF)](2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_rupture_velocity.pdf)
+
 2001-10-19. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md)
-
-![Time-integrated rupture images and isolated peaks for Kendari Indonesia](2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_rupture_velocity.png)
 
 ![Station arrays for Kendari Indonesia](2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_station_arrays.png)
 
