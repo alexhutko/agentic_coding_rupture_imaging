@@ -1,26 +1,30 @@
 mainshock	array	method	stations	source_time_s	separation_km
-2015-04-25 Gorkha	Europe	BP	361	20.0	17.92
-2015-04-25 Gorkha	Europe	BP	361	21.0	17.92
-2015-04-25 Gorkha	Europe	BP	361	22.0	17.91
+2015-04-25 Gorkha	Europe	BP	361	18.0	20.46
+2015-04-25 Gorkha	Europe	BP	361	19.0	18.49
+2015-04-25 Gorkha	Europe	BP	361	20.0	18.49
+2015-04-25 Gorkha	Europe	BP	361	21.0	20.93
+2015-04-25 Gorkha	Europe	BP	361	22.0	18.48
 2015-04-25 Gorkha	Europe	BP	361	23.0	17.91
 2015-04-25 Gorkha	Europe	BP	361	24.0	20.91
-2015-04-25 Gorkha	Europe	BP	361	26.0	18.18
-2015-04-25 Gorkha	Europe	BP	361	27.0	18.5
+2015-04-25 Gorkha	Europe	BP	361	25.0	45.78
+2015-04-25 Gorkha	Europe	BP	361	26.0	20.46
+2015-04-25 Gorkha	Europe	BP	361	27.0	18.17
 2015-04-25 Gorkha	Europe	BP	361	28.0	17.13
-2015-04-25 Gorkha	Europe	BP	361	29.0	18.48
+2015-04-25 Gorkha	Europe	BP	361	29.0	17.12
 2015-04-25 Gorkha	Europe	BP	361	30.0	17.12
 2015-04-25 Gorkha	Europe	BP	361	31.0	18.47
 2015-04-25 Gorkha	Europe	BP	361	32.0	17.9
-2015-04-25 Gorkha	Europe	BP	361	33.0	17.1
-2015-04-25 Gorkha	Europe	BP	361	34.0	17.19
-2015-04-25 Gorkha	Europe	BP	361	38.0	12.21
+2015-04-25 Gorkha	Europe	BP	361	33.0	16.13
+2015-04-25 Gorkha	Europe	BP	361	34.0	18.98
+2015-04-25 Gorkha	Europe	BP	361	35.0	18.86
+2015-04-25 Gorkha	Europe	BP	361	38.0	14.2
 2015-04-25 Gorkha	Europe	BP	361	39.0	14.19
-2015-04-25 Gorkha	Europe	BP	361	40.0	12.2
-2015-04-25 Gorkha	Europe	BP	361	41.0	10.22
+2015-04-25 Gorkha	Europe	BP	361	40.0	12.68
+2015-04-25 Gorkha	Europe	BP	361	41.0	14.04
 2015-04-25 Gorkha	Europe	BP	361	42.0	10.22
+2015-04-25 Gorkha	Europe	BP	361	46.0	20.19
 2015-04-25 Gorkha	Europe	MUSIC	361	11.0	27.19
 2015-04-25 Gorkha	Europe	MUSIC	361	16.0	16.96
-2015-04-25 Gorkha	Europe	MUSIC	361	17.0	36.84
 2015-04-25 Gorkha	Europe	MUSIC	361	18.0	16.15
 2015-04-25 Gorkha	Europe	MUSIC	361	19.0	17.12
 2015-04-25 Gorkha	Europe	MUSIC	361	20.0	18.88
@@ -37,93 +41,76 @@ mainshock	array	method	stations	source_time_s	separation_km
 2015-04-25 Gorkha	Europe	MUSIC	361	33.0	17.11
 2015-04-25 Gorkha	Europe	MUSIC	361	34.0	17.11
 2015-04-25 Gorkha	Europe	MUSIC	361	35.0	16.12
-2015-04-25 Gorkha	Europe	MUSIC	361	38.0	17.15
-2015-04-25 Gorkha	Europe	MUSIC	361	39.0	14.62
 2015-04-25 Gorkha	Europe	MUSIC	361	40.0	16.57
 2015-04-25 Gorkha	Europe	MUSIC	361	41.0	14.07
 2015-04-25 Gorkha	Europe	MUSIC	361	42.0	14.2
-2015-04-25 Gorkha	Europe	MUSIC	361	46.0	14.16
-2015-04-25 Gorkha	Europe	MUSIC	361	47.0	14.21
-2015-04-25 Gorkha	Europe	MUSIC	361	48.0	12.7
-2015-04-25 Gorkha	Europe	MUSIC	361	49.0	16.07
-2004-12-26 Sumatra–Andaman	Europe	BP	239	20.0	16.5
-2004-12-26 Sumatra–Andaman	Europe	BP	239	21.0	18.97
+2004-12-26 Sumatra–Andaman	Europe	BP	239	11.0	24.17
+2004-12-26 Sumatra–Andaman	Europe	BP	239	20.0	14.56
+2004-12-26 Sumatra–Andaman	Europe	BP	239	21.0	24.16
 2004-12-26 Sumatra–Andaman	Europe	BP	239	22.0	27.76
 2004-12-26 Sumatra–Andaman	Europe	BP	239	23.0	19.69
-2004-12-26 Sumatra–Andaman	Europe	BP	239	24.0	21.53
-2004-12-26 Sumatra–Andaman	Europe	BP	239	25.0	24.15
-2004-12-26 Sumatra–Andaman	Europe	BP	239	26.0	22.8
-2004-12-26 Sumatra–Andaman	Europe	BP	239	27.0	23.4
+2004-12-26 Sumatra–Andaman	Europe	BP	239	24.0	26.04
+2004-12-26 Sumatra–Andaman	Europe	BP	239	25.0	21.6
+2004-12-26 Sumatra–Andaman	Europe	BP	239	26.0	19.69
+2004-12-26 Sumatra–Andaman	Europe	BP	239	27.0	24.74
+2004-12-26 Sumatra–Andaman	Europe	BP	239	28.0	20.57
 2004-12-26 Sumatra–Andaman	Europe	BP	239	31.0	18.98
 2004-12-26 Sumatra–Andaman	Europe	BP	239	32.0	22.35
-2004-12-26 Sumatra–Andaman	Europe	BP	239	33.0	20.89
+2004-12-26 Sumatra–Andaman	Europe	BP	239	33.0	17.09
 2004-12-26 Sumatra–Andaman	Europe	BP	239	34.0	24.16
-2004-12-26 Sumatra–Andaman	Europe	BP	239	35.0	19.69
-2004-12-26 Sumatra–Andaman	Europe	BP	239	36.0	22.35
-2004-12-26 Sumatra–Andaman	Europe	BP	239	37.0	22.35
-2004-12-26 Sumatra–Andaman	Europe	BP	239	38.0	21.54
-2004-12-26 Sumatra–Andaman	Europe	BP	239	49.0	22.37
-2004-12-26 Sumatra–Andaman	Europe	BP	239	50.0	17.88
-2004-12-26 Sumatra–Andaman	Europe	BP	239	75.0	21.53
-2004-12-26 Sumatra–Andaman	Europe	BP	239	76.0	25.04
-2004-12-26 Sumatra–Andaman	Europe	BP	239	77.0	22.34
-2004-12-26 Sumatra–Andaman	Europe	BP	239	78.0	23.4
-2004-12-26 Sumatra–Andaman	Europe	BP	239	91.0	29.72
+2004-12-26 Sumatra–Andaman	Europe	BP	239	35.0	24.16
+2004-12-26 Sumatra–Andaman	Europe	BP	239	36.0	21.54
+2004-12-26 Sumatra–Andaman	Europe	BP	239	37.0	23.41
+2004-12-26 Sumatra–Andaman	Europe	BP	239	38.0	20.58
+2004-12-26 Sumatra–Andaman	Europe	BP	239	39.0	20.58
+2004-12-26 Sumatra–Andaman	Europe	BP	239	44.0	27.76
+2004-12-26 Sumatra–Andaman	Europe	BP	239	49.0	27.76
+2004-12-26 Sumatra–Andaman	Europe	BP	239	50.0	22.37
+2004-12-26 Sumatra–Andaman	Europe	BP	239	51.0	20.88
+2004-12-26 Sumatra–Andaman	Europe	BP	239	77.0	20.57
+2004-12-26 Sumatra–Andaman	Europe	BP	239	78.0	28.61
+2004-12-26 Sumatra–Andaman	Europe	BP	239	82.0	28.62
+2004-12-26 Sumatra–Andaman	Europe	BP	239	91.0	28.61
 2004-12-26 Sumatra–Andaman	Europe	BP	239	92.0	28.61
 2004-12-26 Sumatra–Andaman	Europe	BP	239	93.0	28.61
-2004-12-26 Sumatra–Andaman	Europe	BP	239	94.0	31.61
-2004-12-26 Sumatra–Andaman	Europe	BP	239	95.0	27.84
-2004-12-26 Sumatra–Andaman	Europe	BP	239	96.0	32.55
-2004-12-26 Sumatra–Andaman	Europe	BP	239	97.0	22.79
-2004-12-26 Sumatra–Andaman	Europe	BP	239	98.0	21.52
-2004-12-26 Sumatra–Andaman	Europe	BP	239	99.0	18.84
-2004-12-26 Sumatra–Andaman	Europe	BP	239	100.0	19.68
-2004-12-26 Sumatra–Andaman	Europe	BP	239	101.0	22.33
+2004-12-26 Sumatra–Andaman	Europe	BP	239	94.0	25.29
+2004-12-26 Sumatra–Andaman	Europe	BP	239	95.0	26.3
+2004-12-26 Sumatra–Andaman	Europe	BP	239	97.0	32.97
+2004-12-26 Sumatra–Andaman	Europe	BP	239	98.0	25.28
+2004-12-26 Sumatra–Andaman	Europe	BP	239	99.0	15.58
+2004-12-26 Sumatra–Andaman	Europe	BP	239	100.0	17.87
+2004-12-26 Sumatra–Andaman	Europe	BP	239	101.0	29.94
 2004-12-26 Sumatra–Andaman	Europe	BP	239	102.0	28.6
-2004-12-26 Sumatra–Andaman	Europe	BP	239	108.0	27.18
-2004-12-26 Sumatra–Andaman	Europe	BP	239	109.0	22.35
-2004-12-26 Sumatra–Andaman	Europe	BP	239	110.0	24.72
+2004-12-26 Sumatra–Andaman	Europe	BP	239	107.0	24.14
+2004-12-26 Sumatra–Andaman	Europe	BP	239	108.0	28.62
+2004-12-26 Sumatra–Andaman	Europe	BP	239	109.0	25.28
+2004-12-26 Sumatra–Andaman	Europe	BP	239	110.0	27.18
 2004-12-26 Sumatra–Andaman	Europe	BP	239	111.0	22.35
 2004-12-26 Sumatra–Andaman	Europe	BP	239	112.0	22.78
 2004-12-26 Sumatra–Andaman	Europe	BP	239	113.0	23.38
-2004-12-26 Sumatra–Andaman	Europe	BP	239	114.0	29.09
-2004-12-26 Sumatra–Andaman	Europe	BP	239	120.0	21.51
-2004-12-26 Sumatra–Andaman	Europe	BP	239	121.0	23.38
-2004-12-26 Sumatra–Andaman	Europe	BP	239	122.0	29.69
-2004-12-26 Sumatra–Andaman	Europe	BP	239	123.0	24.71
-2004-12-26 Sumatra–Andaman	Europe	BP	239	124.0	29.69
-2004-12-26 Sumatra–Andaman	Europe	BP	239	131.0	25.27
-2004-12-26 Sumatra–Andaman	Europe	BP	239	132.0	24.13
+2004-12-26 Sumatra–Andaman	Europe	BP	239	114.0	31.02
+2004-12-26 Sumatra–Andaman	Europe	BP	239	115.0	31.25
+2004-12-26 Sumatra–Andaman	Europe	BP	239	121.0	31.01
+2004-12-26 Sumatra–Andaman	Europe	BP	239	123.0	30.41
+2004-12-26 Sumatra–Andaman	Europe	BP	239	124.0	33.93
+2004-12-26 Sumatra–Andaman	Europe	BP	239	131.0	19.67
 2004-12-26 Sumatra–Andaman	Europe	BP	239	133.0	22.78
-2004-12-26 Sumatra–Andaman	Europe	BP	239	155.0	26.03
-2004-12-26 Sumatra–Andaman	Europe	BP	239	156.0	28.57
-2004-12-26 Sumatra–Andaman	Europe	BP	239	157.0	39.29
-2004-12-26 Sumatra–Andaman	Europe	BP	239	174.0	34.15
-2004-12-26 Sumatra–Andaman	Europe	BP	239	189.0	32.92
-2004-12-26 Sumatra–Andaman	Europe	BP	239	190.0	27.79
-2004-12-26 Sumatra–Andaman	Europe	BP	239	191.0	32.49
+2004-12-26 Sumatra–Andaman	Europe	BP	239	134.0	22.78
+2004-12-26 Sumatra–Andaman	Europe	BP	239	189.0	27.79
+2004-12-26 Sumatra–Andaman	Europe	BP	239	190.0	39.3
+2004-12-26 Sumatra–Andaman	Europe	BP	239	191.0	39.3
 2004-12-26 Sumatra–Andaman	Europe	BP	239	192.0	32.49
-2004-12-26 Sumatra–Andaman	Europe	BP	239	237.0	26.19
-2004-12-26 Sumatra–Andaman	Europe	BP	239	238.0	36.34
-2004-12-26 Sumatra–Andaman	Europe	BP	239	239.0	34.77
-2004-12-26 Sumatra–Andaman	Europe	BP	239	245.0	32.79
-2004-12-26 Sumatra–Andaman	Europe	BP	239	246.0	30.41
-2004-12-26 Sumatra–Andaman	Europe	BP	239	247.0	35.22
-2004-12-26 Sumatra–Andaman	Europe	BP	239	248.0	39.05
-2004-12-26 Sumatra–Andaman	Europe	BP	239	249.0	36.26
-2004-12-26 Sumatra–Andaman	Europe	BP	239	302.0	45.76
-2004-12-26 Sumatra–Andaman	Europe	BP	239	303.0	37.02
-2004-12-26 Sumatra–Andaman	Europe	BP	239	304.0	40.14
-2004-12-26 Sumatra–Andaman	Europe	BP	239	331.0	36.43
-2004-12-26 Sumatra–Andaman	Europe	BP	239	332.0	24.5
-2004-12-26 Sumatra–Andaman	Europe	BP	239	333.0	25.76
-2004-12-26 Sumatra–Andaman	Europe	BP	239	428.0	39.5
-2004-12-26 Sumatra–Andaman	Europe	BP	239	468.0	47.13
-2004-12-26 Sumatra–Andaman	Europe	BP	239	469.0	39.18
-2004-12-26 Sumatra–Andaman	Europe	BP	239	470.0	39.17
-2004-12-26 Sumatra–Andaman	Europe	BP	239	471.0	41.07
-2004-12-26 Sumatra–Andaman	Europe	BP	239	472.0	43.02
-2004-12-26 Sumatra–Andaman	Europe	BP	239	473.0	35.42
+2004-12-26 Sumatra–Andaman	Europe	BP	239	244.0	28.47
+2004-12-26 Sumatra–Andaman	Europe	BP	239	245.0	30.28
+2004-12-26 Sumatra–Andaman	Europe	BP	239	246.0	41.51
+2004-12-26 Sumatra–Andaman	Europe	BP	239	247.0	43.41
+2004-12-26 Sumatra–Andaman	Europe	BP	239	277.0	28.07
+2004-12-26 Sumatra–Andaman	Europe	BP	239	469.0	37.38
+2004-12-26 Sumatra–Andaman	Europe	BP	239	470.0	44.66
+2004-12-26 Sumatra–Andaman	Europe	BP	239	471.0	45.15
+2004-12-26 Sumatra–Andaman	Europe	BP	239	472.0	35.42
+2004-12-26 Sumatra–Andaman	Europe	BP	239	473.0	37.36
+2004-12-26 Sumatra–Andaman	Europe	BP	239	474.0	39.54
 2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	11.0	20.58
 2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	34.0	20.58
 2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	35.0	28.81
@@ -131,175 +118,167 @@ mainshock	array	method	stations	source_time_s	separation_km
 2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	37.0	20.58
 2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	38.0	21.54
 2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	39.0	17.09
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	40.0	27.76
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	41.0	24.38
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	70.0	17.88
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	98.0	25.28
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	102.0	29.71
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	103.0	27.19
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	109.0	29.1
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	110.0	26.29
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	111.0	26.29
-2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	112.0	24.31
 2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	123.0	28.05
 2004-12-26 Sumatra–Andaman	Europe	MUSIC	239	124.0	30.56
-2011-03-11 Tohoku	Europe	BP	618	17.0	18.41
-2011-03-11 Tohoku	Europe	BP	618	18.0	22.33
+2011-03-11 Tohoku	Europe	BP	618	15.0	17.89
+2011-03-11 Tohoku	Europe	BP	618	16.0	20.6
+2011-03-11 Tohoku	Europe	BP	618	17.0	23.39
+2011-03-11 Tohoku	Europe	BP	618	18.0	20.37
 2011-03-11 Tohoku	Europe	BP	618	19.0	18.41
-2011-03-11 Tohoku	Europe	BP	618	20.0	19.69
-2011-03-11 Tohoku	Europe	BP	618	21.0	23.32
-2011-03-11 Tohoku	Europe	BP	618	22.0	19.68
-2011-03-11 Tohoku	Europe	BP	618	23.0	18.86
-2011-03-11 Tohoku	Europe	BP	618	28.0	17.07
+2011-03-11 Tohoku	Europe	BP	618	20.0	23.32
+2011-03-11 Tohoku	Europe	BP	618	21.0	21.64
+2011-03-11 Tohoku	Europe	BP	618	22.0	20.58
+2011-03-11 Tohoku	Europe	BP	618	23.0	20.58
+2011-03-11 Tohoku	Europe	BP	618	24.0	22.8
+2011-03-11 Tohoku	Europe	BP	618	28.0	19.68
 2011-03-11 Tohoku	Europe	BP	618	29.0	19.68
-2011-03-11 Tohoku	Europe	BP	618	30.0	21.52
-2011-03-11 Tohoku	Europe	BP	618	31.0	17.87
-2011-03-11 Tohoku	Europe	BP	618	32.0	23.38
+2011-03-11 Tohoku	Europe	BP	618	30.0	22.77
+2011-03-11 Tohoku	Europe	BP	618	31.0	24.4
+2011-03-11 Tohoku	Europe	BP	618	32.0	20.85
 2011-03-11 Tohoku	Europe	BP	618	33.0	19.67
-2011-03-11 Tohoku	Europe	BP	618	34.0	23.29
+2011-03-11 Tohoku	Europe	BP	618	34.0	25.03
 2011-03-11 Tohoku	Europe	BP	618	35.0	24.38
-2011-03-11 Tohoku	Europe	BP	618	49.0	20.57
-2011-03-11 Tohoku	Europe	BP	618	63.0	17.85
-2011-03-11 Tohoku	Europe	BP	618	64.0	9.98
-2011-03-11 Tohoku	Europe	BP	618	65.0	12.63
-2011-03-11 Tohoku	Europe	BP	618	66.0	18.38
+2011-03-11 Tohoku	Europe	BP	618	36.0	21.5
+2011-03-11 Tohoku	Europe	BP	618	43.0	28.79
+2011-03-11 Tohoku	Europe	BP	618	44.0	28.79
+2011-03-11 Tohoku	Europe	BP	618	49.0	21.51
+2011-03-11 Tohoku	Europe	BP	618	62.0	23.28
+2011-03-11 Tohoku	Europe	BP	618	63.0	17.17
+2011-03-11 Tohoku	Europe	BP	618	66.0	24.0
 2011-03-11 Tohoku	Europe	BP	618	67.0	20.53
-2011-03-11 Tohoku	Europe	BP	618	68.0	22.52
+2011-03-11 Tohoku	Europe	BP	618	68.0	28.31
+2011-03-11 Tohoku	Europe	BP	618	69.0	23.97
 2011-03-11 Tohoku	Europe	BP	618	74.0	23.38
 2011-03-11 Tohoku	Europe	BP	618	75.0	24.4
 2011-03-11 Tohoku	Europe	BP	618	76.0	23.3
-2011-03-11 Tohoku	Europe	BP	618	81.0	21.54
-2011-03-11 Tohoku	Europe	BP	618	82.0	14.47
 2011-03-11 Tohoku	Europe	BP	618	83.0	23.25
-2011-03-11 Tohoku	Europe	BP	618	84.0	22.52
-2011-03-11 Tohoku	Europe	BP	618	85.0	25.5
-2011-03-11 Tohoku	Europe	BP	618	86.0	24.31
-2011-03-11 Tohoku	Europe	BP	618	90.0	23.92
-2011-03-11 Tohoku	Europe	BP	618	91.0	21.12
+2011-03-11 Tohoku	Europe	BP	618	84.0	23.24
+2011-03-11 Tohoku	Europe	BP	618	85.0	24.27
+2011-03-11 Tohoku	Europe	BP	618	86.0	29.43
 2011-03-11 Tohoku	Europe	BP	618	92.0	19.44
-2011-03-11 Tohoku	Europe	BP	618	93.0	23.05
-2011-03-11 Tohoku	Europe	BP	618	94.0	27.02
-2011-03-11 Tohoku	Europe	BP	618	98.0	22.8
-2011-03-11 Tohoku	Europe	BP	618	99.0	21.26
-2011-03-11 Tohoku	Europe	BP	618	100.0	25.6
-2011-03-11 Tohoku	Europe	BP	618	101.0	25.59
-2011-03-11 Tohoku	Europe	BP	618	102.0	24.39
-2011-03-11 Tohoku	Europe	BP	618	105.0	17.9
-2011-03-11 Tohoku	Europe	BP	618	106.0	19.7
-2011-03-11 Tohoku	Europe	BP	618	107.0	15.23
-2011-03-11 Tohoku	Europe	BP	618	108.0	18.89
-2011-03-11 Tohoku	Europe	BP	618	109.0	22.37
-2011-03-11 Tohoku	Europe	BP	618	110.0	23.34
+2011-03-11 Tohoku	Europe	BP	618	93.0	28.22
+2011-03-11 Tohoku	Europe	BP	618	98.0	24.4
+2011-03-11 Tohoku	Europe	BP	618	99.0	28.82
+2011-03-11 Tohoku	Europe	BP	618	100.0	28.82
+2011-03-11 Tohoku	Europe	BP	618	101.0	28.82
+2011-03-11 Tohoku	Europe	BP	618	102.0	28.4
+2011-03-11 Tohoku	Europe	BP	618	105.0	19.7
+2011-03-11 Tohoku	Europe	BP	618	106.0	15.23
+2011-03-11 Tohoku	Europe	BP	618	107.0	24.46
+2011-03-11 Tohoku	Europe	BP	618	108.0	23.35
+2011-03-11 Tohoku	Europe	BP	618	109.0	23.34
+2011-03-11 Tohoku	Europe	BP	618	110.0	22.36
 2011-03-11 Tohoku	Europe	BP	618	111.0	23.34
-2011-03-11 Tohoku	Europe	BP	618	117.0	20.1
-2011-03-11 Tohoku	Europe	BP	618	118.0	19.94
-2011-03-11 Tohoku	Europe	BP	618	119.0	17.08
-2011-03-11 Tohoku	Europe	BP	618	120.0	13.56
-2011-03-11 Tohoku	Europe	BP	618	121.0	18.52
-2011-03-11 Tohoku	Europe	BP	618	122.0	22.38
-2011-03-11 Tohoku	Europe	BP	618	145.0	19.74
-2011-03-11 Tohoku	Europe	BP	618	146.0	21.57
-2011-03-11 Tohoku	Europe	BP	618	147.0	27.9
-2011-03-11 Tohoku	Europe	MUSIC	618	19.0	28.02
+2011-03-11 Tohoku	Europe	BP	618	112.0	23.34
+2011-03-11 Tohoku	Europe	BP	618	117.0	14.26
+2011-03-11 Tohoku	Europe	BP	618	118.0	18.93
+2011-03-11 Tohoku	Europe	BP	618	119.0	15.71
+2011-03-11 Tohoku	Europe	BP	618	120.0	23.38
+2011-03-11 Tohoku	Europe	BP	618	121.0	12.8
+2011-03-11 Tohoku	Europe	BP	618	122.0	27.86
+2011-03-11 Tohoku	Europe	BP	618	123.0	28.91
 2011-03-11 Tohoku	Europe	MUSIC	618	21.0	22.35
 2011-03-11 Tohoku	Europe	MUSIC	618	22.0	18.87
 2011-03-11 Tohoku	Europe	MUSIC	618	23.0	21.63
 2011-03-11 Tohoku	Europe	MUSIC	618	24.0	16.12
 2011-03-11 Tohoku	Europe	MUSIC	618	45.0	17.19
 2011-03-11 Tohoku	Europe	MUSIC	618	46.0	19.97
-2011-03-11 Tohoku	Europe	MUSIC	618	47.0	28.38
-2011-03-11 Tohoku	Europe	MUSIC	618	48.0	37.68
-2011-03-11 Tohoku	Europe	MUSIC	618	49.0	46.58
-2011-03-11 Tohoku	Europe	MUSIC	618	50.0	19.97
-2011-03-11 Tohoku	Europe	MUSIC	618	62.0	21.59
 2011-03-11 Tohoku	Europe	MUSIC	618	98.0	25.61
-2011-03-11 Tohoku	Europe	MUSIC	618	118.0	18.55
-2011-03-11 Tohoku	Europe	MUSIC	618	119.0	21.71
-2011-03-11 Tohoku	North America	BP	395	13.0	33.29
-2011-03-11 Tohoku	North America	BP	395	14.0	34.42
-2011-03-11 Tohoku	North America	BP	395	15.0	33.08
-2011-03-11 Tohoku	North America	BP	395	16.0	33.29
-2011-03-11 Tohoku	North America	BP	395	17.0	33.08
+2011-03-11 Tohoku	North America	BP	395	13.0	34.42
+2011-03-11 Tohoku	North America	BP	395	14.0	33.08
+2011-03-11 Tohoku	North America	BP	395	15.0	37.21
+2011-03-11 Tohoku	North America	BP	395	16.0	33.99
+2011-03-11 Tohoku	North America	BP	395	17.0	33.99
 2011-03-11 Tohoku	North America	BP	395	18.0	33.08
-2011-03-11 Tohoku	North America	BP	395	19.0	32.24
-2011-03-11 Tohoku	North America	BP	395	20.0	36.06
-2011-03-11 Tohoku	North America	BP	395	21.0	36.06
-2011-03-11 Tohoku	North America	BP	395	22.0	36.06
-2011-03-11 Tohoku	North America	BP	395	23.0	36.06
+2011-03-11 Tohoku	North America	BP	395	19.0	29.7
+2011-03-11 Tohoku	North America	BP	395	20.0	33.98
+2011-03-11 Tohoku	North America	BP	395	21.0	30.52
+2011-03-11 Tohoku	North America	BP	395	22.0	33.28
+2011-03-11 Tohoku	North America	BP	395	23.0	33.29
 2011-03-11 Tohoku	North America	BP	395	24.0	36.07
 2011-03-11 Tohoku	North America	BP	395	25.0	36.07
-2011-03-11 Tohoku	North America	BP	395	26.0	36.08
+2011-03-11 Tohoku	North America	BP	395	26.0	35.77
 2011-03-11 Tohoku	North America	BP	395	27.0	35.77
-2011-03-11 Tohoku	North America	BP	395	28.0	33.1
+2011-03-11 Tohoku	North America	BP	395	28.0	36.08
 2011-03-11 Tohoku	North America	BP	395	29.0	36.08
-2011-03-11 Tohoku	North America	BP	395	32.0	30.45
+2011-03-11 Tohoku	North America	BP	395	32.0	34.03
 2011-03-11 Tohoku	North America	BP	395	33.0	30.45
-2011-03-11 Tohoku	North America	BP	395	34.0	34.45
-2011-03-11 Tohoku	North America	BP	395	35.0	31.3
-2011-03-11 Tohoku	North America	BP	395	36.0	33.31
-2011-03-11 Tohoku	North America	BP	395	48.0	34.42
-2011-03-11 Tohoku	North America	BP	395	49.0	27.21
-2011-03-11 Tohoku	North America	BP	395	50.0	28.84
-2011-03-11 Tohoku	North America	BP	395	51.0	30.52
-2011-03-11 Tohoku	North America	BP	395	52.0	30.51
-2011-03-11 Tohoku	North America	BP	395	53.0	36.88
-2011-03-11 Tohoku	North America	BP	395	57.0	33.32
-2011-03-11 Tohoku	North America	BP	395	68.0	37.08
-2011-03-11 Tohoku	North America	BP	395	84.0	34.05
+2011-03-11 Tohoku	North America	BP	395	34.0	30.45
+2011-03-11 Tohoku	North America	BP	395	35.0	33.1
+2011-03-11 Tohoku	North America	BP	395	36.0	28.87
+2011-03-11 Tohoku	North America	BP	395	45.0	36.08
+2011-03-11 Tohoku	North America	BP	395	46.0	40.03
+2011-03-11 Tohoku	North America	BP	395	48.0	34.43
+2011-03-11 Tohoku	North America	BP	395	49.0	31.63
+2011-03-11 Tohoku	North America	BP	395	50.0	26.07
+2011-03-11 Tohoku	North America	BP	395	51.0	27.77
+2011-03-11 Tohoku	North America	BP	395	52.0	35.39
+2011-03-11 Tohoku	North America	BP	395	53.0	33.07
+2011-03-11 Tohoku	North America	BP	395	57.0	35.68
+2011-03-11 Tohoku	North America	BP	395	58.0	24.16
+2011-03-11 Tohoku	North America	BP	395	66.0	38.08
+2011-03-11 Tohoku	North America	BP	395	67.0	36.75
+2011-03-11 Tohoku	North America	BP	395	68.0	34.3
+2011-03-11 Tohoku	North America	BP	395	69.0	31.52
+2011-03-11 Tohoku	North America	BP	395	76.0	30.42
+2011-03-11 Tohoku	North America	BP	395	77.0	34.95
+2011-03-11 Tohoku	North America	BP	395	78.0	35.35
+2011-03-11 Tohoku	North America	BP	395	79.0	27.82
+2011-03-11 Tohoku	North America	BP	395	80.0	27.75
+2011-03-11 Tohoku	North America	BP	395	83.0	31.6
+2011-03-11 Tohoku	North America	BP	395	84.0	27.76
 2011-03-11 Tohoku	North America	BP	395	85.0	31.6
-2011-03-11 Tohoku	North America	BP	395	86.0	33.26
-2011-03-11 Tohoku	North America	BP	395	87.0	34.39
-2011-03-11 Tohoku	North America	BP	395	88.0	32.78
+2011-03-11 Tohoku	North America	BP	395	86.0	31.6
+2011-03-11 Tohoku	North America	BP	395	87.0	33.26
+2011-03-11 Tohoku	North America	BP	395	88.0	34.95
 2011-03-11 Tohoku	North America	BP	395	89.0	28.82
-2011-03-11 Tohoku	North America	BP	395	90.0	36.02
-2011-03-11 Tohoku	North America	BP	395	91.0	27.17
-2011-03-11 Tohoku	North America	BP	395	92.0	31.57
-2011-03-11 Tohoku	North America	BP	395	93.0	28.8
-2011-03-11 Tohoku	North America	BP	395	94.0	28.79
-2011-03-11 Tohoku	North America	BP	395	112.0	36.21
-2011-03-11 Tohoku	North America	BP	395	113.0	31.77
-2011-03-11 Tohoku	North America	BP	395	114.0	33.42
-2011-03-11 Tohoku	North America	BP	395	115.0	27.87
-2011-03-11 Tohoku	North America	BP	395	116.0	33.16
-2011-03-11 Tohoku	North America	BP	395	117.0	37.88
-2011-03-11 Tohoku	North America	BP	395	118.0	37.88
-2011-03-11 Tohoku	North America	BP	395	119.0	36.83
-2011-03-11 Tohoku	North America	BP	395	120.0	34.09
-2011-03-11 Tohoku	North America	BP	395	121.0	33.17
-2011-03-11 Tohoku	North America	BP	395	122.0	34.58
-2011-03-11 Tohoku	North America	BP	395	123.0	27.2
-2011-03-11 Tohoku	North America	BP	395	129.0	37.66
-2011-03-11 Tohoku	North America	BP	395	130.0	33.18
-2011-03-11 Tohoku	North America	BP	395	131.0	27.89
-2011-03-11 Tohoku	North America	BP	395	132.0	33.18
+2011-03-11 Tohoku	North America	BP	395	90.0	28.82
+2011-03-11 Tohoku	North America	BP	395	91.0	30.49
+2011-03-11 Tohoku	North America	BP	395	92.0	31.08
+2011-03-11 Tohoku	North America	BP	395	93.0	31.19
+2011-03-11 Tohoku	North America	BP	395	94.0	38.14
+2011-03-11 Tohoku	North America	BP	395	97.0	23.38
+2011-03-11 Tohoku	North America	BP	395	98.0	39.68
+2011-03-11 Tohoku	North America	BP	395	99.0	34.38
+2011-03-11 Tohoku	North America	BP	395	112.0	31.77
+2011-03-11 Tohoku	North America	BP	395	113.0	33.42
+2011-03-11 Tohoku	North America	BP	395	114.0	30.5
+2011-03-11 Tohoku	North America	BP	395	115.0	30.5
+2011-03-11 Tohoku	North America	BP	395	116.0	30.5
+2011-03-11 Tohoku	North America	BP	395	117.0	35.85
+2011-03-11 Tohoku	North America	BP	395	118.0	40.21
+2011-03-11 Tohoku	North America	BP	395	119.0	35.86
+2011-03-11 Tohoku	North America	BP	395	120.0	38.58
+2011-03-11 Tohoku	North America	BP	395	121.0	35.86
+2011-03-11 Tohoku	North America	BP	395	122.0	33.17
+2011-03-11 Tohoku	North America	BP	395	123.0	33.17
+2011-03-11 Tohoku	North America	BP	395	124.0	22.33
+2011-03-11 Tohoku	North America	BP	395	131.0	31.8
+2011-03-11 Tohoku	North America	BP	395	132.0	33.45
 2011-03-11 Tohoku	North America	BP	395	133.0	33.18
 2011-03-11 Tohoku	North America	BP	395	134.0	30.51
-2011-03-11 Tohoku	North America	BP	395	135.0	27.88
-2011-03-11 Tohoku	North America	BP	395	136.0	28.69
-2011-03-11 Tohoku	North America	BP	395	137.0	28.69
-2011-03-11 Tohoku	North America	BP	395	138.0	30.51
-2011-03-11 Tohoku	North America	BP	395	139.0	31.38
-2011-03-11 Tohoku	North America	BP	395	140.0	33.18
-2011-03-11 Tohoku	North America	BP	395	141.0	39.6
-2011-03-11 Tohoku	North America	BP	395	144.0	30.73
-2011-03-11 Tohoku	North America	BP	395	145.0	37.99
-2011-03-11 Tohoku	North America	BP	395	146.0	29.78
-2011-03-11 Tohoku	North America	BP	395	147.0	32.38
-2011-03-11 Tohoku	North America	BP	395	148.0	36.32
-2011-03-11 Tohoku	North America	BP	395	149.0	33.51
-2011-03-11 Tohoku	North America	BP	395	150.0	30.54
-2011-03-11 Tohoku	North America	BP	395	151.0	31.85
-2011-03-11 Tohoku	North America	BP	395	152.0	29.77
-2011-03-11 Tohoku	North America	BP	395	153.0	27.9
-2011-03-11 Tohoku	North America	BP	395	154.0	33.2
-2011-03-11 Tohoku	North America	BP	395	155.0	30.53
-2011-03-11 Tohoku	North America	BP	395	156.0	35.9
+2011-03-11 Tohoku	North America	BP	395	135.0	28.69
+2011-03-11 Tohoku	North America	BP	395	136.0	27.88
+2011-03-11 Tohoku	North America	BP	395	137.0	30.51
+2011-03-11 Tohoku	North America	BP	395	138.0	32.36
+2011-03-11 Tohoku	North America	BP	395	139.0	33.17
+2011-03-11 Tohoku	North America	BP	395	140.0	42.37
+2011-03-11 Tohoku	North America	BP	395	141.0	33.18
+2011-03-11 Tohoku	North America	BP	395	144.0	35.96
+2011-03-11 Tohoku	North America	BP	395	145.0	32.38
+2011-03-11 Tohoku	North America	BP	395	146.0	33.22
+2011-03-11 Tohoku	North America	BP	395	147.0	32.43
+2011-03-11 Tohoku	North America	BP	395	148.0	33.51
+2011-03-11 Tohoku	North America	BP	395	149.0	33.22
+2011-03-11 Tohoku	North America	BP	395	150.0	35.92
+2011-03-11 Tohoku	North America	BP	395	151.0	38.77
+2011-03-11 Tohoku	North America	BP	395	152.0	33.21
+2011-03-11 Tohoku	North America	BP	395	153.0	29.66
+2011-03-11 Tohoku	North America	BP	395	154.0	28.72
+2011-03-11 Tohoku	North America	BP	395	155.0	30.57
+2011-03-11 Tohoku	North America	BP	395	156.0	31.04
 2011-03-11 Tohoku	North America	BP	395	157.0	35.9
 2011-03-11 Tohoku	North America	BP	395	158.0	35.9
-2011-03-11 Tohoku	North America	BP	395	159.0	31.04
-2011-03-11 Tohoku	North America	BP	395	160.0	33.2
-2011-03-11 Tohoku	North America	BP	395	161.0	33.2
-2011-03-11 Tohoku	North America	BP	395	162.0	38.62
 2011-03-11 Tohoku	North America	MUSIC	395	11.0	34.97
 2011-03-11 Tohoku	North America	MUSIC	395	12.0	30.44
 2011-03-11 Tohoku	North America	MUSIC	395	13.0	29.51
@@ -320,28 +299,17 @@ mainshock	array	method	stations	source_time_s	separation_km
 2011-03-11 Tohoku	North America	MUSIC	395	29.0	34.15
 2011-03-11 Tohoku	North America	MUSIC	395	30.0	39.78
 2011-03-11 Tohoku	North America	MUSIC	395	31.0	32.26
-2011-03-11 Tohoku	North America	MUSIC	395	40.0	31.57
-2011-03-11 Tohoku	North America	MUSIC	395	46.0	36.87
-2011-03-11 Tohoku	North America	MUSIC	395	49.0	34.98
 2011-03-11 Tohoku	North America	MUSIC	395	50.0	36.9
 2011-03-11 Tohoku	North America	MUSIC	395	51.0	32.24
 2011-03-11 Tohoku	North America	MUSIC	395	52.0	33.28
-2011-03-11 Tohoku	North America	MUSIC	395	77.0	31.25
 2011-03-11 Tohoku	North America	MUSIC	395	78.0	38.14
 2011-03-11 Tohoku	North America	MUSIC	395	79.0	33.94
 2011-03-11 Tohoku	North America	MUSIC	395	83.0	38.22
 2011-03-11 Tohoku	North America	MUSIC	395	84.0	30.51
 2011-03-11 Tohoku	North America	MUSIC	395	85.0	35.39
-2011-03-11 Tohoku	North America	MUSIC	395	113.0	35.86
-2011-03-11 Tohoku	North America	MUSIC	395	114.0	35.12
-2011-03-11 Tohoku	North America	MUSIC	395	115.0	37.41
-2011-03-11 Tohoku	North America	MUSIC	395	116.0	30.51
-2011-03-11 Tohoku	North America	MUSIC	395	137.0	31.37
 2011-03-11 Tohoku	North America	MUSIC	395	138.0	35.65
 2011-03-11 Tohoku	North America	MUSIC	395	139.0	32.35
 2011-03-11 Tohoku	North America	MUSIC	395	140.0	31.37
 2011-03-11 Tohoku	North America	MUSIC	395	141.0	34.09
-2011-03-11 Tohoku	North America	MUSIC	395	151.0	34.15
 2011-03-11 Tohoku	North America	MUSIC	395	152.0	35.18
 2011-03-11 Tohoku	North America	MUSIC	395	153.0	36.3
-2011-03-11 Tohoku	North America	MUSIC	395	154.0	31.65
