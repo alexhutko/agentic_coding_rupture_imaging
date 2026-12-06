@@ -301,7 +301,7 @@ Sorted by earthquake, ascending.
 | 2022-11-12 | [Fiji region](../2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md) | 7.0 | 2 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 6 |
 | 2011-06-24 | [Fox Islands, Aleutian Islands, Alaska](../2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md) | 7.3 | 3 |
-| 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 3 |
+| 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 5 |
 | 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/README.md) | 9.1 | 5 |
 | 2011-03-11 | [Great Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/README.md) | 9.1 | 10 |
 | 2015-10-26 | [Hindu Kush region, Afghanistan](../2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.md) | 7.5 | 2 |

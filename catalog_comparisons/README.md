@@ -2,9 +2,9 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Eight earthquakes also have observed long-period records and a new multi-CMT inversion. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The N=3 edition covers 93 of 401 earthquakes. Earlier event pages identify their original stacking root. 395 produced images on 1,838 arrays. 6 earthquakes had too few accepted stations.
+The N=3 edition covers 102 of 401 earthquakes. Earlier event pages identify their original stacking root. 395 produced images on 1,840 arrays. 6 earthquakes had too few accepted stations.
 
-Nearby-earthquake tests supported slowness corrections on 17 of 1,838 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
+Nearby-earthquake tests supported slowness corrections on 17 of 1,840 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
 [Methods and settings](../guides/README.md)
 
@@ -249,7 +249,7 @@ Select a column to sort the catalog. Each heading switches between ascending and
 | 2015-02-13 | [northern Mid-Atlantic Ridge](2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md) | 7.1 | 6 |
 | 2015-02-27 | [150 km NNE of Maumere, Indonesia](2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md) | 7.0 | 7 |
 | 2015-03-29 | [53 km SE of Kokopo, Papua New Guinea](2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/full/README.md) | 7.5 | 5 |
-| 2015-04-25 | [Gorkha, Nepal](2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 3 |
+| 2015-04-25 | [Gorkha, Nepal](2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/README.md) | 7.8 | 5 |
 | 2015-05-05 | [131 km SSW of Kokopo, Papua New Guinea](2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/full/README.md) | 7.5 | 3 |
 | 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 2 |
 | 2015-05-12 | [Nepal](2015/2015_05_12_M7.3_Nepal_us20002ejl/full/README.md) | 7.3 | 7 |
