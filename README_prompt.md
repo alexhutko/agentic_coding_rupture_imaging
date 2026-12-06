@@ -6,7 +6,7 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-06 11:50:00 UTC
+RUPTURE IMAGING   2026-12-06 12:00:00 UTC
 AI dollars, estimated  $826.55 cumulative | cap $1000
 AI time, estimated     max/standard 24.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              555.6111 core-h | now 0.0 busy | peak 51.9 | cap 50
