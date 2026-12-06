@@ -28,6 +28,16 @@ Rupture migration by array · [BP](2011_03_11_M9.1_Tohoku_official20110311054624
 | Global (GSN) (N=45) | 45 | 0.05–0.25 | Ordinary iasp91. Usable relative P times for 3 of 8 nearby earthquakes. At least four locations are needed to test a correction. | [P records](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_stations_and_P.pdf) · [roster](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_stations.tsv) | [BP](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_BP_fig2_summary.pdf) · [MUSIC](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_MUSIC_fig2_summary.pdf) · [CS](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_CS_fig2_summary.pdf) | [BP](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_BP_fig4_resolution.pdf) · [MUSIC](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_MUSIC_fig4_resolution.pdf) · [CS](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_CS_fig4_resolution.pdf) | [BP](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_BP.mp4) · [MUSIC](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_MUSIC.mp4) · [CS](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_CS.mp4) · [full maps](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_comparison.mp4) · [maps & velocity](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_comparison_velocity.mp4) · [zoom](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_comparison_zoom.mp4) · [zoom & velocity](GLOBAL_LF/2011_03_11_M9.1_Tohoku_official20110311054624120_30_GLOBAL_LF_comparison_zoom_velocity.mp4) |
 
 [Aftershock calibration assessment for each array](aftershock_checks/assessment.tsv)
+
+![Mainshock and independent calibration earthquakes · Europe (azimuth 330°)](EU_az330/2011_03_11_M9.1_Tohoku_official20110311054624120_30_EU_az330_mainshock_and_calibration.png)
+
+![Mainshock and independent calibration earthquakes · North America (azimuth 40°)](NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_mainshock_and_calibration.png)
+
+![Mainshock and independent calibration earthquakes · Asia (azimuth 280°)](AS_az280/2011_03_11_M9.1_Tohoku_official20110311054624120_30_AS_az280_mainshock_and_calibration.png)
+
+![Mainshock and independent calibration earthquakes · Australia (azimuth 180°)](AU_az180/2011_03_11_M9.1_Tohoku_official20110311054624120_30_AU_az180_mainshock_and_calibration.png)
+
+![Mainshock and independent calibration earthquakes · Alaska](Alaska/2011_03_11_M9.1_Tohoku_official20110311054624120_30_Alaska_mainshock_and_calibration.png)
 [Earlier earthquakes and aftershocks available on disk](aftershock_checks/origin_search_coverage.tsv)
 
 [Multi-CMT moment release and long-period stations](../../../../validation/multi-cmt/events/Tohoku/README.md)
