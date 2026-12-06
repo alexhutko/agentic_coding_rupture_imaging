@@ -42,8 +42,8 @@ Sorted by mag, descending.
 | 2011-03-11 | [Arai Japan](../2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/README.md) | 7.9 | 5 | 1 |
 | 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 34 | 8 |
 | 2007-09-12 | [Sungai Penuh Indonesia](../2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/README.md) | 7.9 | 42 | 10 |
-| 2002-11-03 | [Denali Fault, Alaska](../2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | 7.9 | 26 | 6 |
-| 2000-06-18 | [South Indian Ocean](../2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/README.md) | 7.9 | 18 | 4 |
+| 2002-11-03 | [Denali Fault, Alaska](../2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | 7.9 | 30 | 7 |
+| 2000-06-18 | [South Indian Ocean](../2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/README.md) | 7.9 | 22 | 5 |
 | 2000-06-04 | [Bengkulu Indonesia](../2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/README.md) | 7.9 | 22 | 5 |
 | 2026-08-14 | [Ende Indonesia](../2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) | 7.8 | 34 | 8 |
 | 2026-06-07 | [Kablalan Philippines](../2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/README.md) | 7.8 | 22 | 5 |
@@ -65,7 +65,7 @@ Sorted by mag, descending.
 | 2005-06-13 | [Iquique Chile](../2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/README.md) | 7.8 | 22 | 5 |
 | 2003-11-17 | [Rat Islands Aleutian Islands Alaska](../2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/README.md) | 7.8 | 30 | 7 |
 | 2001-11-14 | [Southern Qinghai China](../2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md) | 7.8 | 14 | 3 |
-| 2000-11-17 | [Kokopo Papua New Guinea](../2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/README.md) | 7.8 | 14 | 3 |
+| 2000-11-17 | [Kokopo Papua New Guinea](../2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/README.md) | 7.8 | 18 | 4 |
 | 2000-11-16 | [Kokopo Papua New Guinea](../2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/README.md) | 7.8 | 18 | 4 |
 | 2026-10-09 | [Pitaloza Arriba Panama](../2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) | 7.7 | 14 | 3 |
 | 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) | 7.7 | 34 | 8 |
@@ -145,7 +145,7 @@ Sorted by mag, descending.
 | 2007-09-28 | [Volcano Islands Japan region](../2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) | 7.5 | 30 | 7 |
 | 2007-08-08 | [Rengasdengklok Indonesia](../2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) | 7.5 | 34 | 8 |
 | 2007-01-21 | [Ternate Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) | 7.5 | 26 | 6 |
-| 2005-09-26 | [Yurimaguas Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) | 7.5 | 22 | 5 |
+| 2005-09-26 | [Yurimaguas Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) | 7.5 | 26 | 6 |
 | 2004-11-11 | [Maubara Timor Leste](../2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/README.md) | 7.5 | 18 | 4 |
 | 2002-03-05 | [Mindanao Philippines](../2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/README.md) | 7.5 | 30 | 7 |
 | 2001-10-19 | [Kendari Indonesia](../2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md) | 7.5 | 18 | 4 |
@@ -224,7 +224,7 @@ Sorted by mag, descending.
 | 2004-07-25 | [Jambi City Indonesia](../2004/2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4/README.md) | 7.3 | 22 | 5 |
 | 2004-02-07 | [Near the south coast of Papua Indonesia](../2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/README.md) | 7.3 | 18 | 4 |
 | 2003-12-27 | [Tadine New Caledonia](../2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/README.md) | 7.3 | 10 | 2 |
-| 2003-09-27 | [Aktash Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/README.md) | 7.3 | 26 | 6 |
+| 2003-09-27 | [Aktash Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/README.md) | 7.3 | 30 | 7 |
 | 2003-01-20 | [Kirakira Solomon Islands](../2003/2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq/README.md) | 7.3 | 22 | 5 |
 | 2002-11-17 | [Dolinsk Russia](../2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md) | 7.3 | 26 | 6 |
 | 2002-06-28 | [Dongning China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/README.md) | 7.3 | 22 | 5 |
@@ -264,10 +264,10 @@ Sorted by mag, descending.
 | 2004-11-15 | [Pizarro Colombia](../2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/README.md) | 7.2 | 26 | 6 |
 | 2004-09-05 | [Shing Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) | 7.2 | 42 | 10 |
 | 2003-08-21 | [Te Anau New Zealand](../2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/README.md) | 7.2 | 10 | 2 |
-| 2002-01-02 | [Port Vila Vanuatu](../2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/README.md) | 7.2 | 18 | 4 |
+| 2002-01-02 | [Port Vila Vanuatu](../2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/README.md) | 7.2 | 22 | 5 |
 | 2001-06-03 | [Kermadec Islands New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/README.md) | 7.2 | 18 | 4 |
 | 2000-05-12 | [San Antonio de los Cobres Argentina](../2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/README.md) | 7.2 | 5 | 1 |
-| 2000-01-08 | [Hihifo Tonga](../2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/README.md) | 7.2 | 18 | 4 |
+| 2000-01-08 | [Hihifo Tonga](../2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/README.md) | 7.2 | 30 | 7 |
 | 2026-02-22 | [Kota Belud Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/README.md) | 7.1 | 22 | 5 |
 | 2025-01-07 | [Southern Tibetan Plateau](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) | 7.1 | 18 | 4 |
 | 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) | 7.1 | 18 | 4 |
@@ -320,7 +320,7 @@ Sorted by mag, descending.
 | 2005-03-02 | [Banda Sea](../2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/README.md) | 7.1 | 18 | 4 |
 | 2005-02-05 | [Palimbang Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/README.md) | 7.1 | 30 | 7 |
 | 2004-11-26 | [Nabire Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/README.md) | 7.1 | 22 | 5 |
-| 2004-11-22 | [Riverton New Zealand](../2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/README.md) | 7.1 | 18 | 4 |
+| 2004-11-22 | [Riverton New Zealand](../2004/2004_11_22_M7.1_Riverton_New_Zealand_usp000d8ze/README.md) | 7.1 | 22 | 5 |
 | 2004-07-15 | [Levuka Fiji](../2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/README.md) | 7.1 | 26 | 6 |
 | 2004-01-03 | [Tadine New Caledonia](../2004/2004_01_03_M7.1_Tadine_New_Caledonia_usp000cgz9/README.md) | 7.1 | 22 | 5 |
 | 2003-06-20 | [Cruzeiro do Sul Brazil](../2003/2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag/README.md) | 7.1 | 14 | 3 |
@@ -401,7 +401,7 @@ Sorted by mag, descending.
 | 2003-10-31 | [Ishinomaki Japan](../2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/README.md) | 7.0 | 22 | 5 |
 | 2003-05-26 | [Funato Japan](../2003/2003_05_26_M7.0_Funato_Japan_usp000by66/README.md) | 7.0 | 22 | 5 |
 | 2003-05-26 | [Tobelo Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/README.md) | 7.0 | 22 | 5 |
-| 2001-10-31 | [Kimbe Papua New Guinea](../2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/README.md) | 7.0 | 10 | 2 |
+| 2001-10-31 | [Kimbe Papua New Guinea](../2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/README.md) | 7.0 | 14 | 3 |
 | 2001-10-12 | [Inarajan Village Guam](../2001/2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu/README.md) | 7.0 | 26 | 6 |
 | 2000-12-06 | [Balkanabat Turkmenistan](../2000/2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7/README.md) | 7.0 | 22 | 5 |
 | 2000-10-29 | [Kokopo Papua New Guinea](../2000/2000_10_29_M7.0_Kokopo_Papua_New_Guinea_usp000a2mw/README.md) | 7.0 | 18 | 4 |
