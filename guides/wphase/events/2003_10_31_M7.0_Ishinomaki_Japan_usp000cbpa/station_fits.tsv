@@ -1,0 +1,7 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+GE.KBS.00	78.9256	11.9417	60.05	350.26	3.07	unavailable
+IC.ENH.00	30.2762	109.4947	28.35	264.56	7.66	unavailable
+II.LVZ.00	67.8979	34.6514	61.79	335.89	2.77	unavailable
+II.WRAB.00	-19.9335	134.3594	57.96	189.17	2.09	unavailable
+IU.POHA.00	19.7573	-155.5326	56.14	90.36	4.88	unavailable
+IU.YAK.00	62.031	129.6805	25.54	345.83	2.21	unavailable
