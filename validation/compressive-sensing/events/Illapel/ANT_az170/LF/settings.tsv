@@ -5,10 +5,12 @@ latitude	-31.5729
 longitude	-71.6744
 depth_km	22.44
 n_stations	86
+bp_stacking_root	3
 station_weights	density weighted, 250 km
 minimum_station_spacing_km	10
 normalization_window_s	-5 34.34
 travel_time_correction	Nearby earthquakes were evaluated at 0.25–1 Hz. No tested correction at 0.08–0.5 Hz
+sebp_input	none
 sample_Hz	20
 band_Hz	0.08 0.5
 frequencies_Hz	0.117188 0.156250 0.195312 0.234375 0.273438 0.312500 0.351562 0.390625 0.429688 0.468750
@@ -20,4 +22,3 @@ reported_source_step_s	1.0
 grid_km_east_north	2.0 2.0
 lambda_per_station	0.6
 n_aligned_windows	200
-sebp_input	none
