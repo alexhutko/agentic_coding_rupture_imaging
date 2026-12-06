@@ -1,10 +1,22 @@
-# 2021-03-04 · M8.1 Kermadec Islands, New Zealand
+# M8.1 Kermadec Islands, New Zealand · 2021-03-04
 
 Origin 2021-03-04T19:28:33.178000Z at -29.723°, -177.279°, depth 28.9 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000dflf) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.pdf)
 
 ![Stations retained by each array](Kermadec_Islands_New_Zealand_station_arrays.png)
 
 Station coverage for the M8.1 Kermadec Islands New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kermadec_Islands_New_Zealand_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 9 | 139.9° | 8.180 | 75.8% |
+| +30 min | 26 | 57.2° | 8.133 | 72.1% |
+| +45 min | 35 | 33.1° | 8.118 | 70.9% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md)
 

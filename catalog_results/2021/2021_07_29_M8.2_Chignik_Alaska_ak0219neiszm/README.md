@@ -1,10 +1,22 @@
-# 2021-07-29 · M8.2 Chignik, Alaska
+# M8.2 Chignik, Alaska · 2021-07-29
 
 Origin 2021-07-29T06:15:49.188000Z at 55.364°, -157.888°, depth 35.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/ak0219neiszm) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.pdf)
 
 ![Stations retained by each array](Chignik_Alaska_station_arrays.png)
 
 Station coverage for the M8.2 Chignik Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Chignik_Alaska_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 11 | 103.0° | 8.045 | 67.2% |
+| +30 min | 30 | 84.8° | 8.019 | 58.6% |
+| +45 min | 36 | 45.8° | 8.026 | 61.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md)
 
