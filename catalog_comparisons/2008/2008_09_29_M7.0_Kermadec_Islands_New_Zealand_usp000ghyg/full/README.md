@@ -6,6 +6,8 @@
 
 ![Station arrays for Kermadec Islands New Zealand](2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg_station_arrays.png)
 
+![Radial migration for each array and method](2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg_rupture_velocity.png)
+
 Rupture migration by array · [BP](2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg_BP_fig5_arrays.pdf) · [MUSIC](2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg_MUSIC_fig5_arrays.pdf) · [CS](2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
