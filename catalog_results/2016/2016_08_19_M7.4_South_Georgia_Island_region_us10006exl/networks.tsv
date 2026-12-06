@@ -2,7 +2,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 2S	10	Seismic neTwoRk/Array in norThwEstern arGentina	10.14470/7F826824	https://www.fdsn.org/networks/detail/2S_2016/
 5M	3	FOSA	10.14470/0Z7560909466	https://www.fdsn.org/networks/detail/5M_2015/
 BL	20	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
-BR	20	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
+BR	21	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
 CX	15	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
 ES	11	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 G	4	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/

@@ -4,7 +4,7 @@ Origin 2016-08-12T01:26:36.280000Z at -22.477°, 173.117°, depth 16.4 km. [USGS
 
 ![Stations retained by each array](Southeast_of_the_Loyalty_Islands_station_arrays.png)
 
-Station coverage for the M7.2 Southeast of the Loyalty Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Southeast_of_the_Loyalty_Islands_station_arrays.pdf)
+Station coverage for the M7.2 Southeast of the Loyalty Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southeast_of_the_Loyalty_Islands_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Southeast of the Loyalty Islands. The map c
 
 **[Beam power and source locations](Southeast_of_the_Loyalty_Islands_fig2_summary_AU_az275.pdf)**
 
-Figure 2. Southeast of the Loyalty Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 275°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Southeast of the Loyalty Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 275°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Southeast_of_the_Loyalty_Islands_fig3_velocity_AU_az275.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Southeast of the Loyalty Islands. The map c
 
 **[Beam power and source locations](Southeast_of_the_Loyalty_Islands_fig2_summary_SEA_az291.pdf)**
 
-Figure 2. Southeast of the Loyalty Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 291°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Southeast of the Loyalty Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 291°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Southeast_of_the_Loyalty_Islands_fig3_velocity_SEA_az291.pdf)**
 

@@ -4,7 +4,7 @@ Origin 2016-04-15T16:25:06.220000Z at 32.791°, 130.754°, depth 10.0 km. [USGS 
 
 ![Stations retained by each array](Kumamoto_Japan_station_arrays.png)
 
-Station coverage for the M7.0 Kumamoto Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kumamoto_Japan_station_arrays.pdf)
+Station coverage for the M7.0 Kumamoto Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kumamoto_Japan_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Kumamoto Japan. The map colors accepted sta
 
 **[Beam power and source locations](Kumamoto_Japan_fig2_summary_EU_az315.pdf)**
 
-Figure 2. Kumamoto Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 315°). N stations = 518. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kumamoto Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 315°). N stations = 518. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kumamoto_Japan_fig3_velocity_EU_az315.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Kumamoto Japan. The map colors accepted sta
 
 **[Beam power and source locations](Kumamoto_Japan_fig2_summary_AK_az010.pdf)**
 
-Figure 2. Kumamoto Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 10°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kumamoto Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 10°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kumamoto_Japan_fig3_velocity_AK_az010.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Kumamoto Japan. The map colors accepted sta
 
 **[Beam power and source locations](Kumamoto_Japan_fig2_summary_WA_az306.pdf)**
 
-Figure 2. Kumamoto Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 306°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kumamoto Japan. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 306°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kumamoto_Japan_fig3_velocity_WA_az306.pdf)**
 

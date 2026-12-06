@@ -4,7 +4,7 @@ Origin 2016-04-28T19:33:24.070000Z at -16.043°, 167.379°, depth 24.0 km. [USGS
 
 ![Stations retained by each array](Norsup_Vanuatu_station_arrays.png)
 
-Station coverage for the M7.0 Norsup Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Norsup_Vanuatu_station_arrays.pdf)
+Station coverage for the M7.0 Norsup Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Norsup_Vanuatu_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Norsup Vanuatu. The map colors accepted sta
 
 **[Beam power and source locations](Norsup_Vanuatu_fig2_summary_JP_az335.pdf)**
 
-Figure 2. Norsup Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 335°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Norsup Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 335°). N stations = 25. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Norsup_Vanuatu_fig3_velocity_JP_az335.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Norsup Vanuatu. The map colors accepted sta
 
 **[Beam power and source locations](Norsup_Vanuatu_fig2_summary_AU_az265.pdf)**
 
-Figure 2. Norsup Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 265°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Norsup Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 265°). N stations = 13. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Norsup_Vanuatu_fig3_velocity_AU_az265.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Norsup Vanuatu. The map colors accepted sta
 
 **[Beam power and source locations](Norsup_Vanuatu_fig2_summary_SEA_az286.pdf)**
 
-Figure 2. Norsup Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 286°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Norsup Vanuatu. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Southeast Asia (azimuth 286°). N stations = 12. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Norsup_Vanuatu_fig3_velocity_SEA_az286.pdf)**
 

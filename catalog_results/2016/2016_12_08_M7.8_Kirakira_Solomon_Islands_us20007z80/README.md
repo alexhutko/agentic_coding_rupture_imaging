@@ -4,7 +4,7 @@ Origin 2016-12-08T17:38:46.280000Z at -10.681°, 161.327°, depth 40.0 km. [USGS
 
 ![Stations retained by each array](Kirakira_Solomon_Islands_station_arrays.png)
 
-Station coverage for the M7.8 Kirakira Solomon Islands earthquake. Color gives the signed low- frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kirakira_Solomon_Islands_station_arrays.pdf)
+Station coverage for the M7.8 Kirakira Solomon Islands earthquake. Color gives the signed low- frequency first-P CCC. [Full-resolution station map](Kirakira_Solomon_Islands_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md)
 
@@ -20,7 +20,7 @@ Figure 1. Vertical P seismograms for Kirakira Solomon Islands. The map colors ac
 
 **[Beam power and source locations](Kirakira_Solomon_Islands_fig2_summary_AS_az265.pdf)**
 
-Figure 2. Kirakira Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 265°). N stations = 32. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kirakira Solomon Islands. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 265°). N stations = 32. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
 
 **[Rupture migration](Kirakira_Solomon_Islands_fig3_velocity_AS_az265.pdf)**
 
