@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7 | insufficient records |
-| +30 min | 10 | 120.8 | 7.004 | 7 | fit |
-| +45 min | 10 | 120.8 | 7.004 | 7 | fit |
+| +30 min | 10 | 120.8 | 7.00 | 7 | fit |
+| +45 min | 10 | 120.8 | 7.00 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2022_09_14_M7.0_Isangel_Vanuatu_us7000i7ya_W_phase_station_fits.png)
 

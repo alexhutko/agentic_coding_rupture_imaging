@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 61.5 | 7.415 | 7.2 | fit |
-| +30 min | 19 | 55.4 | 7.409 | 7.2 | fit |
-| +45 min | 24 | 55.4 | 7.405 | 7.2 | fit |
+| +20 min | 13 | 61.5 | 7.42 | 7.2 | fit |
+| +30 min | 19 | 55.4 | 7.41 | 7.2 | fit |
+| +45 min | 24 | 55.4 | 7.41 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_09_27_M7.3_Aktash_Russia_usp000c8sz_W_phase_station_fits.png)
 

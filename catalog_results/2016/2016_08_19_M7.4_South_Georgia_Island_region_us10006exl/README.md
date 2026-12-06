@@ -11,8 +11,8 @@ Station coverage for the M7.4 South Georgia Island region earthquake. Colors ide
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 13 | 136.0° | 7.454 | 7.4 | 67.6% |
-| +45 min | 18 | 136.0° | 7.475 | 7.4 | 67.2% |
+| +30 min | 13 | 136.0° | 7.45 | 7.4 | 67.6% |
+| +45 min | 18 | 136.0° | 7.47 | 7.4 | 67.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10006exl&format=xml&includeallmagnitudes=true).
 

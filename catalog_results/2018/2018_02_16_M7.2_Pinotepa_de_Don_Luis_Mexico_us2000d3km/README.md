@@ -11,8 +11,8 @@ Station coverage for the M7.2 Pinotepa de Don Luis Mexico earthquake. Colors ide
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.2 | — |
-| +30 min | 11 | 132.5° | 7.106 | 7.2 | 45.2% |
-| +45 min | 11 | 127.1° | 7.110 | 7.2 | 45.0% |
+| +30 min | 11 | 132.5° | 7.11 | 7.2 | 45.2% |
+| +45 min | 11 | 127.1° | 7.11 | 7.2 | 45.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000d3km&format=xml&includeallmagnitudes=true).
 

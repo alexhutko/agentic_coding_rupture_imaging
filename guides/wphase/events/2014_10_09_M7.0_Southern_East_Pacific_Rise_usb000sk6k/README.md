@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7 | insufficient records |
-| +30 min | 12 | 109.9 | 6.987 | 7 | fit |
-| +45 min | 12 | 109.9 | 6.996 | 7 | fit |
+| +30 min | 12 | 109.9 | 6.99 | 7 | fit |
+| +45 min | 12 | 109.9 | 7.00 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k_W_phase_station_fits.png)
 

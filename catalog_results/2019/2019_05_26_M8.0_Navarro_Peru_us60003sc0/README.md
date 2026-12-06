@@ -10,9 +10,9 @@ Station coverage for the M8.0 Northern Peru earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 84.3° | 8.032 | 8 | 81.2% |
-| +30 min | 20 | 73.6° | 8.000 | 8 | 78.8% |
-| +45 min | 34 | 49.3° | 8.006 | 8 | 74.6% |
+| +20 min | 9 | 84.3° | 8.03 | 8 | 81.2% |
+| +30 min | 20 | 73.6° | 8.00 | 8 | 78.8% |
+| +45 min | 34 | 49.3° | 8.01 | 8 | 74.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us60003sc0&format=xml&includeallmagnitudes=true).
 

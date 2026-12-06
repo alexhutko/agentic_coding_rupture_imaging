@@ -11,8 +11,8 @@ Station coverage for the M7.2 Ishinomaki Japan earthquake. Colors identify the r
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 15 | 78.3° | 7.152 | 7.1 | 61.2% |
-| +45 min | 18 | 56.2° | 7.159 | 7.1 | 62.4% |
+| +30 min | 15 | 78.3° | 7.15 | 7.1 | 61.2% |
+| +45 min | 18 | 56.2° | 7.16 | 7.1 | 62.4% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000dxe2&format=xml&includeallmagnitudes=true).
 

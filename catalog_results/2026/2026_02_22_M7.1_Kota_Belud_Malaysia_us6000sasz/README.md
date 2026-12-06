@@ -11,8 +11,8 @@ Station coverage for the M7.1 Kota Belud Malaysia earthquake. Colors identify th
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.1 | — |
-| +30 min | 12 | 88.8° | 7.097 | 7.1 | 64.0% |
-| +45 min | 12 | 88.8° | 7.096 | 7.1 | 62.6% |
+| +30 min | 12 | 88.8° | 7.10 | 7.1 | 64.0% |
+| +45 min | 12 | 88.8° | 7.10 | 7.1 | 62.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000sasz&format=xml&includeallmagnitudes=true).
 

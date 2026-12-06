@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 97.3 | 7.648 | 7.7 | fit |
-| +30 min | 22 | 97.3 | 7.641 | 7.7 | fit |
-| +45 min | 28 | 66.0 | 7.641 | 7.7 | fit |
+| +20 min | 10 | 97.3 | 7.65 | 7.7 | fit |
+| +30 min | 22 | 97.3 | 7.64 | 7.7 | fit |
+| +45 min | 28 | 66.0 | 7.64 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0_W_phase_station_fits.png)
 

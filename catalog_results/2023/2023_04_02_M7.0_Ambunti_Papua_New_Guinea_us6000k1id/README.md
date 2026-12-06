@@ -10,9 +10,9 @@ Station coverage for the M7.0 Ambunti Papua New Guinea earthquake. Color gives t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 146.1° | 7.102 | 7 | 78.1% |
-| +30 min | 17 | 105.9° | 7.094 | 7 | 80.0% |
-| +45 min | 21 | 91.4° | 7.092 | 7 | 79.6% |
+| +20 min | 9 | 146.1° | 7.10 | 7 | 78.1% |
+| +30 min | 17 | 105.9° | 7.09 | 7 | 80.0% |
+| +45 min | 21 | 91.4° | 7.09 | 7 | 79.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000k1id&format=xml&includeallmagnitudes=true).
 

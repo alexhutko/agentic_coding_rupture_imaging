@@ -11,8 +11,8 @@ Station coverage for the M7.2 Adak Alaska earthquake. Colors identify the region
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.1 | — |
-| +30 min | 15 | 88.9° | 7.168 | 7.1 | 68.8% |
-| +45 min | 15 | 119.8° | 7.173 | 7.1 | 75.7% |
+| +30 min | 15 | 88.9° | 7.17 | 7.1 | 68.8% |
+| +45 min | 15 | 119.8° | 7.17 | 7.1 | 75.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fuse&format=xml&includeallmagnitudes=true).
 

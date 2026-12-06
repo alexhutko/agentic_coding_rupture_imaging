@@ -11,8 +11,8 @@ Station coverage for the M7.8 Sola Vanuatu earthquake. Colors identify the regio
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | — | — |
-| +30 min | 12 | 191.7° | 7.787 | — | 40.6% |
-| +45 min | 16 | 140.5° | 7.800 | — | 39.5% |
+| +30 min | 12 | 191.7° | 7.79 | — | 40.6% |
+| +45 min | 16 | 140.5° | 7.80 | — | 39.5% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h2gd&format=geojson) lists no W-phase magnitude for this earthquake.
 

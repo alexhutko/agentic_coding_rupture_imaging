@@ -10,9 +10,9 @@ Station coverage for the M8.6 Wharton Basin earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 126.4° | 8.549 | 8.6 | 64.5% |
-| +30 min | 46 | 49.1° | 8.432 | 8.6 | 66.1% |
-| +45 min | 69 | 20.2° | 8.423 | 8.6 | 66.5% |
+| +20 min | 10 | 126.4° | 8.55 | 8.6 | 64.5% |
+| +30 min | 46 | 49.1° | 8.43 | 8.6 | 66.1% |
+| +45 min | 69 | 20.2° | 8.42 | 8.6 | 66.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20120411083836720_20&format=xml&includeallmagnitudes=true).
 

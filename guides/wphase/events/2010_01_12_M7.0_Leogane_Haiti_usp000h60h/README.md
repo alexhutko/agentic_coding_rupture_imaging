@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 144.5 | 7.136 | 7 | fit |
-| +30 min | 15 | 62.1 | 7.144 | 7 | fit |
-| +45 min | 17 | 51.9 | 7.204 | 7 | fit |
+| +20 min | 10 | 144.5 | 7.14 | 7 | fit |
+| +30 min | 15 | 62.1 | 7.14 | 7 | fit |
+| +45 min | 17 | 51.9 | 7.20 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_01_12_M7.0_Leogane_Haiti_usp000h60h_W_phase_station_fits.png)
 

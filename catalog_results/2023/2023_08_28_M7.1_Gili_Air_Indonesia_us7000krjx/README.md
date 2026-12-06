@@ -10,9 +10,9 @@ Station coverage for the M7.1 Gili Air Indonesia earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 74.5° | 7.093 | 7.1 | 76.9% |
-| +30 min | 16 | 67.7° | 7.089 | 7.1 | 75.0% |
-| +45 min | 19 | 67.7° | 7.090 | 7.1 | 73.2% |
+| +20 min | 8 | 74.5° | 7.09 | 7.1 | 76.9% |
+| +30 min | 16 | 67.7° | 7.09 | 7.1 | 75.0% |
+| +45 min | 19 | 67.7° | 7.09 | 7.1 | 73.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000krjx&format=xml&includeallmagnitudes=true).
 

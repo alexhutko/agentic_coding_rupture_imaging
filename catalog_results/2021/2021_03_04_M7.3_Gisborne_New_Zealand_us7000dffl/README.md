@@ -10,9 +10,9 @@ Station coverage for the M7.3 Gisborne New Zealand earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 121.7° | 7.448 | 7.3 | 77.5% |
-| +30 min | 21 | 95.4° | 7.420 | 7.3 | 78.0% |
-| +45 min | 23 | 50.8° | 7.439 | 7.3 | 78.0% |
+| +20 min | 11 | 121.7° | 7.45 | 7.3 | 77.5% |
+| +30 min | 21 | 95.4° | 7.42 | 7.3 | 78.0% |
+| +45 min | 23 | 50.8° | 7.44 | 7.3 | 78.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000dffl&format=xml&includeallmagnitudes=true).
 

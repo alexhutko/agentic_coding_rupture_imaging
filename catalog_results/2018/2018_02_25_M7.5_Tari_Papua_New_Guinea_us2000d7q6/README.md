@@ -11,8 +11,8 @@ Station coverage for the M7.5 Tari Papua New Guinea earthquake. Colors identify 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.5 | — |
-| +30 min | 20 | 84.4° | 7.542 | 7.5 | 74.9% |
-| +45 min | 25 | 82.4° | 7.531 | 7.5 | 69.9% |
+| +30 min | 20 | 84.4° | 7.54 | 7.5 | 74.9% |
+| +45 min | 25 | 82.4° | 7.53 | 7.5 | 69.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000d7q6&format=xml&includeallmagnitudes=true).
 

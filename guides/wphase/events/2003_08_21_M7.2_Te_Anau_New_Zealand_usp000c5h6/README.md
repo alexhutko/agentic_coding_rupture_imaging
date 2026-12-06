@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.3 | insufficient records |
-| +30 min | 15 | 52.3 | 7.198 | 7.3 | fit |
-| +45 min | 21 | 42.3 | 7.218 | 7.3 | fit |
+| +30 min | 15 | 52.3 | 7.20 | 7.3 | fit |
+| +45 min | 21 | 42.3 | 7.22 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6_W_phase_station_fits.png)
 

@@ -11,8 +11,8 @@ Station coverage for the M7.3 Dongning China earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7.3 | — |
-| +30 min | 16 | 73.7° | 7.297 | 7.3 | 90.5% |
-| +45 min | 17 | 73.7° | 7.303 | 7.3 | 93.5% |
+| +30 min | 16 | 73.7° | 7.30 | 7.3 | 90.5% |
+| +45 min | 17 | 73.7° | 7.30 | 7.3 | 93.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000b73z&format=xml&includeallmagnitudes=true).
 

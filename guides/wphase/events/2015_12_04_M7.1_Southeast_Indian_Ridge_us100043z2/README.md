@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 98.6 | 7.180 | 7.1 | fit |
-| +30 min | 21 | 77.9 | 7.168 | 7.1 | fit |
-| +45 min | 23 | 77.9 | 7.165 | 7.1 | fit |
+| +20 min | 8 | 98.6 | 7.18 | 7.1 | fit |
+| +30 min | 21 | 77.9 | 7.17 | 7.1 | fit |
+| +45 min | 23 | 77.9 | 7.17 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_12_04_M7.1_Southeast_Indian_Ridge_us100043z2_W_phase_station_fits.png)
 

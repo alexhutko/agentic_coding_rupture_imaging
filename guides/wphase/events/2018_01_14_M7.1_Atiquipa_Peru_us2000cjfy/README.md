@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.1 | insufficient records |
-| +30 min | 11 | 68.1 | 7.263 | 7.1 | fit |
-| +45 min | 15 | 57.5 | 7.260 | 7.1 | fit |
+| +30 min | 11 | 68.1 | 7.26 | 7.1 | fit |
+| +45 min | 15 | 57.5 | 7.26 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_01_14_M7.1_Atiquipa_Peru_us2000cjfy_W_phase_station_fits.png)
 

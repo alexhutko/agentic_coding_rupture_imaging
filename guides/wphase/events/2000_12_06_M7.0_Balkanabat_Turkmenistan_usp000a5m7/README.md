@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7 | insufficient records |
-| +30 min | 14 | 72.0 | 6.980 | 7 | fit |
-| +45 min | 16 | 72.0 | 6.966 | 7 | fit |
+| +30 min | 14 | 72.0 | 6.98 | 7 | fit |
+| +45 min | 16 | 72.0 | 6.97 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_12_06_M7.0_Balkanabat_Turkmenistan_usp000a5m7_W_phase_station_fits.png)
 

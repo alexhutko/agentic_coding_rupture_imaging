@@ -10,9 +10,9 @@ Station coverage for the M7.5 Volcano Islands Japan region earthquake. Colors id
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 77.8° | 7.424 | 7.4 | 86.7% |
-| +30 min | 22 | 77.8° | 7.429 | 7.4 | 84.2% |
-| +45 min | 27 | 65.3° | 7.430 | 7.4 | 84.8% |
+| +20 min | 12 | 77.8° | 7.42 | 7.4 | 86.7% |
+| +30 min | 22 | 77.8° | 7.43 | 7.4 | 84.2% |
+| +45 min | 27 | 65.3° | 7.43 | 7.4 | 84.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fpca&format=xml&includeallmagnitudes=true).
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 67.0 | 7.756 | 7.8 | fit |
-| +30 min | 24 | 55.1 | 7.730 | 7.8 | fit |
-| +45 min | 31 | 33.8 | 7.733 | 7.8 | fit |
+| +20 min | 12 | 67.0 | 7.76 | 7.8 | fit |
+| +30 min | 24 | 55.1 | 7.73 | 7.8 | fit |
+| +45 min | 31 | 33.8 | 7.73 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_W_phase_station_fits.png)
 

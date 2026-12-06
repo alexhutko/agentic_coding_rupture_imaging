@@ -11,8 +11,8 @@ Station coverage for the M7.1 Tadine New Caledonia earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 10 | 101.6° | 7.137 | 7.1 | 85.1% |
-| +45 min | 17 | 101.6° | 7.170 | 7.1 | 64.5% |
+| +30 min | 10 | 101.6° | 7.14 | 7.1 | 85.1% |
+| +45 min | 17 | 101.6° | 7.17 | 7.1 | 64.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000cgz9&format=xml&includeallmagnitudes=true).
 

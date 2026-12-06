@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 110.6 | 8.375 | 8.1 | fit |
-| +30 min | 19 | 61.2 | 8.296 | 8.1 | fit |
-| +45 min | 26 | 45.5 | 8.262 | 8.1 | fit |
+| +20 min | 9 | 110.6 | 8.38 | 8.1 | fit |
+| +30 min | 19 | 61.2 | 8.30 | 8.1 | fit |
+| +45 min | 26 | 45.5 | 8.26 | 8.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e_W_phase_station_fits.png)
 

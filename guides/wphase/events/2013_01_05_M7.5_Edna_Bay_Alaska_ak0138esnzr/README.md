@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 106.6 | 7.703 | 7.5 | fit |
-| +30 min | 21 | 89.0 | 7.708 | 7.5 | fit |
-| +45 min | 26 | 37.3 | 7.793 | 7.5 | fit |
+| +20 min | 11 | 106.6 | 7.70 | 7.5 | fit |
+| +30 min | 21 | 89.0 | 7.71 | 7.5 | fit |
+| +45 min | 26 | 37.3 | 7.79 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_W_phase_station_fits.png)
 

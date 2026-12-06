@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.1 | insufficient records |
-| +30 min | 12 | 119.4 | 7.037 | 7.1 | fit |
-| +45 min | 14 | 76.3 | 7.030 | 7.1 | fit |
+| +30 min | 12 | 119.4 | 7.04 | 7.1 | fit |
+| +45 min | 14 | 76.3 | 7.03 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8_W_phase_station_fits.png)
 

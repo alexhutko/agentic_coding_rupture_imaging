@@ -11,8 +11,8 @@ Station coverage for the M8.4 Arequipa, Peru earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 8.4 | — |
-| +30 min | 13 | 76.1° | 8.322 | 8.4 | 60.1% |
-| +45 min | 27 | 70.6° | 8.223 | 8.4 | 39.2% |
+| +30 min | 13 | 76.1° | 8.32 | 8.4 | 60.1% |
+| +45 min | 27 | 70.6° | 8.22 | 8.4 | 39.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20010623203314130_33&format=xml&includeallmagnitudes=true).
 

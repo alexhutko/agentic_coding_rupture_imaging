@@ -10,9 +10,9 @@ Station coverage for the M7.0 Biak Indonesia earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 116.5° | 7.251 | 6.9 | 66.8% |
-| +30 min | 11 | 111.2° | 7.250 | 6.9 | 35.5% |
-| +45 min | 13 | 96.0° | 7.240 | 6.9 | 30.3% |
+| +20 min | 8 | 116.5° | 7.25 | 6.9 | 66.8% |
+| +30 min | 11 | 111.2° | 7.25 | 6.9 | 35.5% |
+| +45 min | 13 | 96.0° | 7.24 | 6.9 | 30.3% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000he3f&format=xml&includeallmagnitudes=true).
 

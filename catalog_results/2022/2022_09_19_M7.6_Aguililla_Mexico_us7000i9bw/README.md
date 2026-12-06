@@ -11,8 +11,8 @@ Station coverage for the M7.6 Aguililla Mexico earthquake. Colors identify the r
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.6 | — |
-| +30 min | 14 | 92.2° | 7.499 | 7.6 | 49.7% |
-| +45 min | 19 | 79.7° | 7.508 | 7.6 | 71.8% |
+| +30 min | 14 | 92.2° | 7.50 | 7.6 | 49.7% |
+| +45 min | 19 | 79.7° | 7.51 | 7.6 | 71.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000i9bw&format=xml&includeallmagnitudes=true).
 

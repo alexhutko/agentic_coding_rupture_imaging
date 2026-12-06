@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.1 | insufficient records |
 | +30 min | 6 | — | — | 7.1 | insufficient records |
-| +45 min | 8 | 75.6 | 7.096 | 7.1 | fit |
+| +45 min | 8 | 75.6 | 7.10 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_08_24_M7.1_Inapari_Peru_us1000ggj4_W_phase_station_fits.png)
 

@@ -10,9 +10,9 @@ Station coverage for the M7.0 Nagqu China earthquake. Colors identify the region
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 92.4° | 7.006 | 7 | 86.0% |
-| +30 min | 15 | 65.2° | 7.012 | 7 | 82.9% |
-| +45 min | 15 | 65.2° | 7.023 | 7 | 79.8% |
+| +20 min | 11 | 92.4° | 7.01 | 7 | 86.0% |
+| +30 min | 15 | 65.2° | 7.01 | 7 | 82.9% |
+| +45 min | 15 | 65.2° | 7.02 | 7 | 79.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u43g&format=xml&includeallmagnitudes=true).
 

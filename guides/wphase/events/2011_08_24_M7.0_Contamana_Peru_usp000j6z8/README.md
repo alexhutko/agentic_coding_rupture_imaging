@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7 | insufficient records |
 | +30 min | 5 | — | — | 7 | insufficient records |
-| +45 min | 11 | 71.6 | 7.029 | 7 | fit |
+| +45 min | 11 | 71.6 | 7.03 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2011_08_24_M7.0_Contamana_Peru_usp000j6z8_W_phase_station_fits.png)
 

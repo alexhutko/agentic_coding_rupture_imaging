@@ -10,9 +10,9 @@ Station coverage for the M7.7 Bhach u India earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 181.0° | 7.541 | 7.6 | 74.7% |
-| +30 min | 30 | 57.9° | 7.518 | 7.6 | 72.3% |
-| +45 min | 36 | 39.1° | 7.525 | 7.6 | 73.2% |
+| +20 min | 13 | 181.0° | 7.54 | 7.6 | 74.7% |
+| +30 min | 30 | 57.9° | 7.52 | 7.6 | 72.3% |
+| +45 min | 36 | 39.1° | 7.53 | 7.6 | 73.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a8ds&format=xml&includeallmagnitudes=true).
 

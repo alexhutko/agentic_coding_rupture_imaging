@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7 | insufficient records |
-| +30 min | 11 | 88.1 | 6.903 | 7 | fit |
-| +45 min | 11 | 88.1 | 6.878 | 7 | fit |
+| +30 min | 11 | 88.1 | 6.90 | 7 | fit |
+| +45 min | 11 | 88.1 | 6.88 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_09_02_M7.0_Banjar_Indonesia_usp000h152_W_phase_station_fits.png)
 

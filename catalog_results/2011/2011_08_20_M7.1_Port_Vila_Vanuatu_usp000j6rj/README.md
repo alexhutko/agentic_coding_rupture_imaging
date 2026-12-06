@@ -7,8 +7,8 @@ Too few usable stations for an array. No array supplied enough accepted direct P
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 10 | 125.7° | 7.136 | 7.1 | 83.5% |
-| +45 min | 11 | 125.7° | 7.136 | 7.1 | 83.8% |
+| +30 min | 10 | 125.7° | 7.14 | 7.1 | 83.5% |
+| +45 min | 11 | 125.7° | 7.14 | 7.1 | 83.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j6rj&format=xml&includeallmagnitudes=true).
 

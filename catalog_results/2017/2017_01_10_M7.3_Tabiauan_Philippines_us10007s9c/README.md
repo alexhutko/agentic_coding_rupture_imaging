@@ -11,8 +11,8 @@ Station coverage for the M7.3 Tabiauan Philippines earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.3 | — |
-| +30 min | 12 | 105.7° | 7.271 | 7.3 | 92.9% |
-| +45 min | 16 | 81.7° | 7.270 | 7.3 | 92.3% |
+| +30 min | 12 | 105.7° | 7.27 | 7.3 | 92.9% |
+| +45 min | 16 | 81.7° | 7.27 | 7.3 | 92.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10007s9c&format=xml&includeallmagnitudes=true).
 

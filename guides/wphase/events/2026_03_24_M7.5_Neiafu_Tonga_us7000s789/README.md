@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.5 | insufficient records |
-| +30 min | 9 | 89.4 | 7.524 | 7.5 | fit |
-| +45 min | 17 | 68.8 | 7.528 | 7.5 | fit |
+| +30 min | 9 | 89.4 | 7.52 | 7.5 | fit |
+| +45 min | 17 | 68.8 | 7.53 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_03_24_M7.5_Neiafu_Tonga_us7000s789_W_phase_station_fits.png)
 

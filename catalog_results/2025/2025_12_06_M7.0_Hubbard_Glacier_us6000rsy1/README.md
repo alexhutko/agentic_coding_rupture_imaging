@@ -12,7 +12,7 @@ Station coverage for the M7.0 Hubbard Glacier earthquake. Colors identify the re
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7 | — |
 | +30 min | 6 | — | insufficient records | 7 | — |
-| +45 min | 13 | 89.8° | 7.133 | 7 | 35.3% |
+| +45 min | 13 | 89.8° | 7.13 | 7 | 35.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rsy1&format=xml&includeallmagnitudes=true).
 

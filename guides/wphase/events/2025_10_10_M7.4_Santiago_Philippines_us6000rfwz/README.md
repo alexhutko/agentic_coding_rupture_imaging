@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.4 | insufficient records |
-| +30 min | 12 | 124.5 | 7.465 | 7.4 | fit |
-| +45 min | 18 | 110.1 | 7.460 | 7.4 | fit |
+| +30 min | 12 | 124.5 | 7.46 | 7.4 | fit |
+| +45 min | 18 | 110.1 | 7.46 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_10_10_M7.4_Santiago_Philippines_us6000rfwz_W_phase_station_fits.png)
 

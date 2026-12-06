@@ -11,8 +11,8 @@ Station coverage for the M7.0 Chipinge Zimbabwe earthquake. Colors identify the 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 16 | 78.0° | 7.040 | 7 | 30.5% |
-| +45 min | 21 | 40.3° | 7.086 | 7 | 54.3% |
+| +30 min | 16 | 78.0° | 7.04 | 7 | 30.5% |
+| +45 min | 21 | 40.3° | 7.09 | 7 | 54.3% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000eamh&format=xml&includeallmagnitudes=true).
 

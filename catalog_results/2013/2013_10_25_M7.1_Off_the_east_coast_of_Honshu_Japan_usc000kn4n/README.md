@@ -10,9 +10,9 @@ Station coverage for the M7.1 Off the east coast of Honshu Japan earthquake. Col
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 130.4° | 7.110 | 7.1 | 73.9% |
-| +30 min | 14 | 110.6° | 7.088 | 7.1 | 67.3% |
-| +45 min | 18 | 66.8° | 7.087 | 7.1 | 67.6% |
+| +20 min | 8 | 130.4° | 7.11 | 7.1 | 73.9% |
+| +30 min | 14 | 110.6° | 7.09 | 7.1 | 67.3% |
+| +45 min | 18 | 66.8° | 7.09 | 7.1 | 67.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000kn4n&format=xml&includeallmagnitudes=true).
 

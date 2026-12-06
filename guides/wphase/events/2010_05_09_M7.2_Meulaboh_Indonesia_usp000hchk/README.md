@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.2 | insufficient records |
-| +30 min | 14 | 95.2 | 7.149 | 7.2 | fit |
-| +45 min | 17 | 57.0 | 7.137 | 7.2 | fit |
+| +30 min | 14 | 95.2 | 7.15 | 7.2 | fit |
+| +45 min | 17 | 57.0 | 7.14 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk_W_phase_station_fits.png)
 

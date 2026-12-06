@@ -10,9 +10,9 @@ Station coverage for the M8.1 Kermadec Islands, New Zealand earthquake. Colors i
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 139.9° | 8.180 | 8.1 | 75.8% |
-| +30 min | 26 | 57.2° | 8.133 | 8.1 | 72.1% |
-| +45 min | 35 | 33.1° | 8.118 | 8.1 | 70.9% |
+| +20 min | 9 | 139.9° | 8.18 | 8.1 | 75.8% |
+| +30 min | 26 | 57.2° | 8.13 | 8.1 | 72.1% |
+| +45 min | 35 | 33.1° | 8.12 | 8.1 | 70.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000dflf&format=xml&includeallmagnitudes=true).
 

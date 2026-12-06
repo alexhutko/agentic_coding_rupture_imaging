@@ -10,9 +10,9 @@ Station coverage for the M7.4 Bitung Indonesia earthquake. Colors identify the r
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 116.3° | 7.441 | 7.4 | 82.7% |
-| +30 min | 19 | 85.3° | 7.414 | 7.4 | 73.6% |
-| +45 min | 20 | 53.0° | 7.403 | 7.4 | 74.3% |
+| +20 min | 9 | 116.3° | 7.44 | 7.4 | 82.7% |
+| +30 min | 19 | 85.3° | 7.41 | 7.4 | 73.6% |
+| +45 min | 20 | 53.0° | 7.40 | 7.4 | 74.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000slss&format=xml&includeallmagnitudes=true).
 

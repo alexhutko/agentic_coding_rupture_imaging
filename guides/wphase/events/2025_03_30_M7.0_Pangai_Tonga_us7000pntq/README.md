@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 2 | — | — | 7 | insufficient records |
 | +30 min | 5 | — | — | 7 | insufficient records |
-| +45 min | 8 | 107.0 | 7.178 | 7 | fit |
+| +45 min | 8 | 107.0 | 7.18 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_03_30_M7.0_Pangai_Tonga_us7000pntq_W_phase_station_fits.png)
 

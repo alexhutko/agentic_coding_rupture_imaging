@@ -11,8 +11,8 @@ Station coverage for the M7.1 Riverton New Zealand earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 10 | 118.4° | 7.221 | 7.1 | 86.2% |
-| +45 min | 12 | 89.2° | 7.237 | 7.1 | 87.0% |
+| +30 min | 10 | 118.4° | 7.22 | 7.1 | 86.2% |
+| +45 min | 12 | 89.2° | 7.24 | 7.1 | 87.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d8ze&format=xml&includeallmagnitudes=true).
 

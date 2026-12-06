@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 0 | — | — | 7.6 | insufficient records |
-| +30 min | 9 | 99.6 | 7.650 | 7.6 | fit |
-| +45 min | 14 | 80.2 | 7.643 | 7.6 | fit |
+| +30 min | 9 | 99.6 | 7.65 | 7.6 | fit |
+| +45 min | 14 | 80.2 | 7.64 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_W_phase_station_fits.png)
 

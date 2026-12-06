@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 86.1 | 7.931 | 8.2 | fit |
-| +30 min | 19 | 76.6 | 7.934 | 8.2 | fit |
-| +45 min | 34 | 51.0 | 7.946 | 8.2 | fit |
+| +20 min | 10 | 86.1 | 7.93 | 8.2 | fit |
+| +30 min | 19 | 76.6 | 7.93 | 8.2 | fit |
+| +45 min | 34 | 51.0 | 7.95 | 8.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta_W_phase_station_fits.png)
 

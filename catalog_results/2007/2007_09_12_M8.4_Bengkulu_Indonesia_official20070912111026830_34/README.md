@@ -11,8 +11,8 @@ Station coverage for the M8.4 Bengkulu earthquake. Colors identify the regional 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 8.4 | — |
-| +30 min | 18 | 62.2° | 8.242 | 8.4 | 61.3% |
-| +45 min | 32 | 29.2° | 8.233 | 8.4 | 67.0% |
+| +30 min | 18 | 62.2° | 8.24 | 8.4 | 61.3% |
+| +45 min | 32 | 29.2° | 8.23 | 8.4 | 67.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20070912111026830_34&format=xml&includeallmagnitudes=true).
 

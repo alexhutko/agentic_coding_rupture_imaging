@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 89.4 | 7.189 | 7 | fit |
-| +30 min | 16 | 89.4 | 7.041 | 7 | fit |
-| +45 min | 18 | 89.4 | 7.017 | 7 | fit |
+| +20 min | 9 | 89.4 | 7.19 | 7 | fit |
+| +30 min | 16 | 89.4 | 7.04 | 7 | fit |
+| +45 min | 18 | 89.4 | 7.02 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0_W_phase_station_fits.png)
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7 | insufficient records |
-| +30 min | 13 | 92.8 | 6.870 | 7 | fit |
-| +45 min | 16 | 92.8 | 6.867 | 7 | fit |
+| +30 min | 13 | 92.8 | 6.87 | 7 | fit |
+| +45 min | 16 | 92.8 | 6.87 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta_W_phase_station_fits.png)
 

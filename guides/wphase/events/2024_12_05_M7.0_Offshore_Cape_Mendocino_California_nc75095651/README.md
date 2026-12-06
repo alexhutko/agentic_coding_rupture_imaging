@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7 | insufficient records |
-| +30 min | 13 | 103.3 | 7.148 | 7 | fit |
-| +45 min | 20 | 73.2 | 7.131 | 7 | fit |
+| +30 min | 13 | 103.3 | 7.15 | 7 | fit |
+| +45 min | 20 | 73.2 | 7.13 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651_W_phase_station_fits.png)
 

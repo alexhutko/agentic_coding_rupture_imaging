@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 123.1 | 7.568 | 7.6 | fit |
-| +30 min | 18 | 70.9 | 7.587 | 7.6 | fit |
-| +45 min | 22 | 70.9 | 7.597 | 7.6 | fit |
+| +20 min | 11 | 123.1 | 7.57 | 7.6 | fit |
+| +30 min | 18 | 70.9 | 7.59 | 7.6 | fit |
+| +45 min | 22 | 70.9 | 7.60 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e_W_phase_station_fits.png)
 

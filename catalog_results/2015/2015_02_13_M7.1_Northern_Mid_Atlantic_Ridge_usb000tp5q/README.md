@@ -11,8 +11,8 @@ Station coverage for the M7.1 Northern Mid Atlantic Ridge earthquake. Colors ide
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 9 | 84.0° | 7.156 | 7.1 | 35.9% |
-| +45 min | 14 | 84.0° | 7.093 | 7.1 | 37.0% |
+| +30 min | 9 | 84.0° | 7.16 | 7.1 | 35.9% |
+| +45 min | 14 | 84.0° | 7.09 | 7.1 | 37.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000tp5q&format=xml&includeallmagnitudes=true).
 

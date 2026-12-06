@@ -10,9 +10,9 @@ Station coverage for the M7.7 Komandorskiye Ostrova Russia region earthquake. Co
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 81.3° | 7.685 | 7.7 | 78.3% |
-| +30 min | 24 | 63.1° | 7.682 | 7.7 | 71.3% |
-| +45 min | 34 | 62.8° | 7.681 | 7.7 | 69.3% |
+| +20 min | 12 | 81.3° | 7.68 | 7.7 | 78.3% |
+| +30 min | 24 | 63.1° | 7.68 | 7.7 | 71.3% |
+| +45 min | 34 | 62.8° | 7.68 | 7.7 | 69.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20009x42&format=xml&includeallmagnitudes=true).
 

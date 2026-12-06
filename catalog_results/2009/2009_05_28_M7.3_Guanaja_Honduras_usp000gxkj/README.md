@@ -10,9 +10,9 @@ Station coverage for the M7.3 Guanaja Honduras earthquake. Colors identify the r
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 152.8° | 7.457 | 7.3 | 84.1% |
-| +30 min | 21 | 123.0° | 7.431 | 7.3 | 82.3% |
-| +45 min | 26 | 82.3° | 7.419 | 7.3 | 74.7% |
+| +20 min | 11 | 152.8° | 7.46 | 7.3 | 84.1% |
+| +30 min | 21 | 123.0° | 7.43 | 7.3 | 82.3% |
+| +45 min | 26 | 82.3° | 7.42 | 7.3 | 74.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gxkj&format=xml&includeallmagnitudes=true).
 

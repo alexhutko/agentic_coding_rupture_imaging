@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7 | insufficient records |
-| +30 min | 10 | 72.4 | 7.127 | 7 | fit |
-| +45 min | 13 | 56.4 | 7.140 | 7 | fit |
+| +30 min | 10 | 72.4 | 7.13 | 7 | fit |
+| +45 min | 13 | 56.4 | 7.14 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7_W_phase_station_fits.png)
 

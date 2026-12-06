@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.8 | insufficient records |
-| +30 min | 32 | 45.4 | 7.958 | 7.8 | fit |
-| +45 min | 47 | 45.4 | 7.958 | 7.8 | fit |
+| +30 min | 32 | 45.4 | 7.96 | 7.8 | fit |
+| +45 min | 47 | 45.4 | 7.96 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_04_25_M7.8_Bharatpur_Nepal_us20002926_W_phase_station_fits.png)
 

@@ -10,9 +10,9 @@ Station coverage for the M7.7 Kh sh Iran earthquake. Colors identify the regiona
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 16 | 59.5° | 7.668 | 7.7 | 86.0% |
-| +30 min | 26 | 44.0° | 7.677 | 7.7 | 83.7% |
-| +45 min | 29 | 35.5° | 7.679 | 7.7 | 83.5% |
+| +20 min | 16 | 59.5° | 7.67 | 7.7 | 86.0% |
+| +30 min | 26 | 44.0° | 7.68 | 7.7 | 83.7% |
+| +45 min | 29 | 35.5° | 7.68 | 7.7 | 83.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000g7x7&format=xml&includeallmagnitudes=true).
 

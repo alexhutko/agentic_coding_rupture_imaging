@@ -10,9 +10,9 @@ Station coverage for the M7.0 Aykol China earthquake. Colors identify the region
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 59.3° | 6.955 | 7 | 78.7% |
-| +30 min | 16 | 65.0° | 6.954 | 7 | 81.6% |
-| +45 min | 17 | 65.0° | 6.958 | 7 | 80.9% |
+| +20 min | 12 | 59.3° | 6.96 | 7 | 78.7% |
+| +30 min | 16 | 65.0° | 6.95 | 7 | 81.6% |
+| +45 min | 17 | 65.0° | 6.96 | 7 | 80.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000lsze&format=xml&includeallmagnitudes=true).
 

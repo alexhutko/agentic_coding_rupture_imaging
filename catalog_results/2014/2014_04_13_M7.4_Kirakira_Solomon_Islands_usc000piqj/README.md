@@ -10,9 +10,9 @@ Station coverage for the M7.4 Kirakira Solomon Islands earthquake. Colors identi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 133.1° | 7.474 | 7.4 | 87.9% |
-| +30 min | 18 | 100.5° | 7.480 | 7.4 | 81.6% |
-| +45 min | 25 | 75.3° | 7.467 | 7.4 | 79.6% |
+| +20 min | 10 | 133.1° | 7.47 | 7.4 | 87.9% |
+| +30 min | 18 | 100.5° | 7.48 | 7.4 | 81.6% |
+| +45 min | 25 | 75.3° | 7.47 | 7.4 | 79.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000piqj&format=xml&includeallmagnitudes=true).
 

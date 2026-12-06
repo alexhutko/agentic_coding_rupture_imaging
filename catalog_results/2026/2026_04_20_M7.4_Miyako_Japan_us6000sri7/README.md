@@ -11,8 +11,8 @@ Station coverage for the M7.4 Miyako Japan earthquake. Colors identify the regio
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 12 | 87.7° | 7.400 | 7.4 | 85.3% |
-| +45 min | 15 | 73.5° | 7.402 | 7.4 | 85.6% |
+| +30 min | 12 | 87.7° | 7.40 | 7.4 | 85.3% |
+| +45 min | 15 | 73.5° | 7.40 | 7.4 | 85.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000sri7&format=xml&includeallmagnitudes=true).
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7 | insufficient records |
-| +30 min | 11 | 160.3 | 7.002 | 7 | fit |
-| +45 min | 11 | 160.3 | 7.001 | 7 | fit |
+| +30 min | 11 | 160.3 | 7.00 | 7 | fit |
+| +45 min | 11 | 160.3 | 7.00 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_04_06_M7.0_Abepura_Indonesia_usb000g13s_W_phase_station_fits.png)
 

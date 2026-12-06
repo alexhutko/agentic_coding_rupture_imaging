@@ -10,9 +10,9 @@ Station coverage for the M7.8 Bonin Islands Japan region earthquake. Colors iden
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 56.0° | 7.805 | 7.8 | 61.3% |
-| +30 min | 28 | 56.0° | 7.793 | 7.8 | 77.8% |
-| +45 min | 32 | 26.1° | 7.793 | 7.8 | 78.4% |
+| +20 min | 14 | 56.0° | 7.80 | 7.8 | 61.3% |
+| +30 min | 28 | 56.0° | 7.79 | 7.8 | 77.8% |
+| +45 min | 32 | 26.1° | 7.79 | 7.8 | 78.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002ki3&format=xml&includeallmagnitudes=true).
 

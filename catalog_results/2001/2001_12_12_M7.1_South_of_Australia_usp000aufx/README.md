@@ -10,9 +10,9 @@ Station coverage for the M7.1 South of Australia earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 74.4° | 7.250 | 7.1 | 61.2% |
-| +30 min | 17 | 68.6° | 7.254 | 7.1 | 53.8% |
-| +45 min | 22 | 60.6° | 7.283 | 7.1 | 66.6% |
+| +20 min | 11 | 74.4° | 7.25 | 7.1 | 61.2% |
+| +30 min | 17 | 68.6° | 7.25 | 7.1 | 53.8% |
+| +45 min | 22 | 60.6° | 7.28 | 7.1 | 66.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000aufx&format=xml&includeallmagnitudes=true).
 

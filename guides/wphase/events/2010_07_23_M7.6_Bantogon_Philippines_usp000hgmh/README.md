@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 55.2 | 7.578 | 7.6 | fit |
-| +30 min | 22 | 55.2 | 7.578 | 7.6 | fit |
-| +45 min | 22 | 55.6 | 7.582 | 7.6 | fit |
+| +20 min | 14 | 55.2 | 7.58 | 7.6 | fit |
+| +30 min | 22 | 55.2 | 7.58 | 7.6 | fit |
+| +45 min | 22 | 55.6 | 7.58 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh_W_phase_station_fits.png)
 

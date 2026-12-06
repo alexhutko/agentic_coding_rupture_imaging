@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 88.6 | 7.658 | 7.8 | fit |
-| +30 min | 19 | 74.1 | 7.720 | 7.8 | fit |
-| +45 min | 29 | 59.8 | 7.724 | 7.8 | fit |
+| +20 min | 8 | 88.6 | 7.66 | 7.8 | fit |
+| +30 min | 19 | 74.1 | 7.72 | 7.8 | fit |
+| +45 min | 29 | 59.8 | 7.72 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_11_14_M7.7_Tocopilla_Chile_usp000fshy_W_phase_station_fits.png)
 

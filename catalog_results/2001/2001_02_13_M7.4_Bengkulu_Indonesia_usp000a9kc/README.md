@@ -10,9 +10,9 @@ Station coverage for the M7.4 Bengkulu Indonesia earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 118.5° | 7.444 | 7.4 | 65.9% |
-| +30 min | 15 | 69.4° | 7.400 | 7.4 | 57.1% |
-| +45 min | 21 | 61.8° | 7.399 | 7.4 | 54.0% |
+| +20 min | 8 | 118.5° | 7.44 | 7.4 | 65.9% |
+| +30 min | 15 | 69.4° | 7.40 | 7.4 | 57.1% |
+| +45 min | 21 | 61.8° | 7.40 | 7.4 | 54.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a9kc&format=xml&includeallmagnitudes=true).
 

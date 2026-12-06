@@ -11,8 +11,8 @@ Station coverage for the M8.3 Sea of Okhotsk earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 8.3 | — |
-| +30 min | 14 | 80.5° | 8.325 | 8.3 | 91.7% |
-| +45 min | 30 | 75.4° | 8.322 | 8.3 | 90.2% |
+| +30 min | 14 | 80.5° | 8.32 | 8.3 | 91.7% |
+| +45 min | 30 | 75.4° | 8.32 | 8.3 | 90.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000h4jh&format=xml&includeallmagnitudes=true).
 

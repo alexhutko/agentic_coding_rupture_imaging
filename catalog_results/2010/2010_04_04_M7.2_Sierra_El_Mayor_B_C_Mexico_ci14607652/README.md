@@ -10,9 +10,9 @@ Station coverage for the M7.2 Sierra El Mayor, B.C., Mexico earthquake. Colors i
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 187.1° | 7.330 | 7.3 | 68.1% |
-| +30 min | 14 | 107.8° | 7.271 | 7.3 | 68.8% |
-| +45 min | 19 | 80.6° | 7.267 | 7.3 | 86.9% |
+| +20 min | 9 | 187.1° | 7.33 | 7.3 | 68.1% |
+| +30 min | 14 | 107.8° | 7.27 | 7.3 | 68.8% |
+| +45 min | 19 | 80.6° | 7.27 | 7.3 | 86.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci14607652&format=xml&includeallmagnitudes=true).
 

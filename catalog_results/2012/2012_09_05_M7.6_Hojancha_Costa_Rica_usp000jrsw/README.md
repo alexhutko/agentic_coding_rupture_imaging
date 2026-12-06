@@ -10,9 +10,9 @@ Station coverage for the M7.6 Hojancha Costa Rica earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 171.2° | 7.488 | 7.6 | 35.8% |
-| +30 min | 14 | 108.8° | 7.574 | 7.6 | 73.2% |
-| +45 min | 22 | 53.8° | 7.574 | 7.6 | 74.4% |
+| +20 min | 9 | 171.2° | 7.49 | 7.6 | 35.8% |
+| +30 min | 14 | 108.8° | 7.57 | 7.6 | 73.2% |
+| +45 min | 22 | 53.8° | 7.57 | 7.6 | 74.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jrsw&format=xml&includeallmagnitudes=true).
 

@@ -11,8 +11,8 @@ Station coverage for the M7.2 Meulaboh Indonesia earthquake. Colors identify the
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.2 | — |
-| +30 min | 14 | 95.2° | 7.149 | 7.2 | 57.2% |
-| +45 min | 17 | 57.0° | 7.137 | 7.2 | 56.5% |
+| +30 min | 14 | 95.2° | 7.15 | 7.2 | 57.2% |
+| +45 min | 17 | 57.0° | 7.14 | 7.2 | 56.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hchk&format=xml&includeallmagnitudes=true).
 

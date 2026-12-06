@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 138.0 | 7.169 | 7.2 | fit |
-| +30 min | 21 | 90.9 | 7.192 | 7.2 | fit |
-| +45 min | 22 | 82.5 | 7.196 | 7.2 | fit |
+| +20 min | 10 | 138.0 | 7.17 | 7.2 | fit |
+| +30 min | 21 | 90.9 | 7.19 | 7.2 | fit |
+| +45 min | 22 | 82.5 | 7.20 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_10_31_M7.2_Pagan_region_Northern_Mariana_Islands_usp000frnh_W_phase_station_fits.png)
 

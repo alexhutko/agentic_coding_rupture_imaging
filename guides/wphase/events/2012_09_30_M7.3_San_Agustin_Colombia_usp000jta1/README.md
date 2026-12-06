@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.3 | insufficient records |
 | +30 min | 7 | — | — | 7.3 | insufficient records |
-| +45 min | 14 | 83.8 | 7.242 | 7.3 | fit |
+| +45 min | 14 | 83.8 | 7.24 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_W_phase_station_fits.png)
 

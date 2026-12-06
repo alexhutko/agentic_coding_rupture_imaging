@@ -11,8 +11,8 @@ Station coverage for the M8.3 Kuril Islands earthquake. Colors identify the regi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 8.3 | — |
-| +30 min | 22 | 88.3° | 8.228 | 8.3 | 65.5% |
-| +45 min | 30 | 57.7° | 8.209 | 8.3 | 69.0% |
+| +30 min | 22 | 88.3° | 8.23 | 8.3 | 65.5% |
+| +45 min | 30 | 57.7° | 8.21 | 8.3 | 69.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000exfn&format=xml&includeallmagnitudes=true).
 

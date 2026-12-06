@@ -10,9 +10,9 @@ Station coverage for the M7.0 Pondaguitan Philippines earthquake. Colors identif
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 128.1° | 7.010 | 7 | 71.2% |
-| +30 min | 16 | 93.1° | 7.006 | 7 | 66.6% |
-| +45 min | 17 | 85.6° | 7.005 | 7 | 66.4% |
+| +20 min | 10 | 128.1° | 7.01 | 7 | 71.2% |
+| +30 min | 16 | 93.1° | 7.01 | 7 | 66.6% |
+| +45 min | 17 | 85.6° | 7.00 | 7 | 66.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000d20e&format=xml&includeallmagnitudes=true).
 

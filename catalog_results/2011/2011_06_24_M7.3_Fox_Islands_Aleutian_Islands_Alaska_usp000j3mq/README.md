@@ -11,8 +11,8 @@ Station coverage for the M7.3 Fox Islands Aleutian Islands Alaska earthquake. Co
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.3 | — |
-| +30 min | 9 | 164.2° | 7.299 | 7.3 | 74.8% |
-| +45 min | 12 | 94.2° | 7.307 | 7.3 | 70.2% |
+| +30 min | 9 | 164.2° | 7.30 | 7.3 | 74.8% |
+| +45 min | 12 | 94.2° | 7.31 | 7.3 | 70.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j3mq&format=xml&includeallmagnitudes=true).
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.6 | insufficient records |
-| +30 min | 12 | 101.9 | 7.906 | 7.6 | fit |
-| +45 min | 17 | 66.9 | 7.875 | 7.6 | fit |
+| +30 min | 12 | 101.9 | 7.91 | 7.6 | fit |
+| +45 min | 17 | 66.9 | 7.88 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl_W_phase_station_fits.png)
 

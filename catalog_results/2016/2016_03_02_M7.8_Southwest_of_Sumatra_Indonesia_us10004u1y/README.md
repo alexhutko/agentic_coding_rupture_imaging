@@ -10,9 +10,9 @@ Station coverage for the M7.8 Southwest of Sumatra Indonesia earthquake. Colors 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 76.2° | 7.808 | 7.8 | 72.6% |
-| +30 min | 25 | 69.0° | 7.762 | 7.8 | 81.7% |
-| +45 min | 35 | 69.0° | 7.763 | 7.8 | 79.5% |
+| +20 min | 12 | 76.2° | 7.81 | 7.8 | 72.6% |
+| +30 min | 25 | 69.0° | 7.76 | 7.8 | 81.7% |
+| +45 min | 35 | 69.0° | 7.76 | 7.8 | 79.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10004u1y&format=xml&includeallmagnitudes=true).
 

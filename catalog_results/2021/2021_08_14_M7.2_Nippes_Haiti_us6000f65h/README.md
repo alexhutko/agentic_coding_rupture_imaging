@@ -10,9 +10,9 @@ Station coverage for the M7.2 Nippes Haiti earthquake. Colors identify the regio
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 114.2° | 7.120 | 7.2 | 81.4% |
-| +30 min | 14 | 65.5° | 7.123 | 7.2 | 78.1% |
-| +45 min | 11 | 92.7° | 7.114 | 7.2 | 81.9% |
+| +20 min | 10 | 114.2° | 7.12 | 7.2 | 81.4% |
+| +30 min | 14 | 65.5° | 7.12 | 7.2 | 78.1% |
+| +45 min | 11 | 92.7° | 7.11 | 7.2 | 81.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000f65h&format=xml&includeallmagnitudes=true).
 

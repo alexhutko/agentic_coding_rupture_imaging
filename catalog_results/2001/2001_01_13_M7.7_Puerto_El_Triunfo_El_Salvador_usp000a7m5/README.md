@@ -10,9 +10,9 @@ Station coverage for the M7.7 Puerto El Triunfo El Salvador earthquake. Colors i
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 159.9° | 7.658 | 7.7 | 65.1% |
-| +30 min | 18 | 70.1° | 7.646 | 7.7 | 87.2% |
-| +45 min | 28 | 70.0° | 7.646 | 7.7 | 84.6% |
+| +20 min | 12 | 159.9° | 7.66 | 7.7 | 65.1% |
+| +30 min | 18 | 70.1° | 7.65 | 7.7 | 87.2% |
+| +45 min | 28 | 70.0° | 7.65 | 7.7 | 84.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a7m5&format=xml&includeallmagnitudes=true).
 

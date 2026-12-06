@@ -10,9 +10,9 @@ Station coverage for the M7.7 Iquique Chile earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 94.3° | 7.675 | 7.7 | 93.8% |
-| +30 min | 17 | 62.2° | 7.656 | 7.7 | 74.4% |
-| +45 min | 21 | 62.2° | 7.656 | 7.7 | 91.2% |
+| +20 min | 8 | 94.3° | 7.67 | 7.7 | 93.8% |
+| +30 min | 17 | 62.2° | 7.66 | 7.7 | 74.4% |
+| +45 min | 21 | 62.2° | 7.66 | 7.7 | 91.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000p27i&format=xml&includeallmagnitudes=true).
 

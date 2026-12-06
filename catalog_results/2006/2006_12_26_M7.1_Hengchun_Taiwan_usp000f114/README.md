@@ -10,9 +10,9 @@ Station coverage for the M7.1 Hengchun Taiwan earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 160.2° | 6.984 | 7 | 90.4% |
-| +30 min | 14 | 82.1° | 6.989 | 7 | 84.2% |
-| +45 min | 15 | 82.1° | 6.984 | 7 | 83.6% |
+| +20 min | 10 | 160.2° | 6.98 | 7 | 90.4% |
+| +30 min | 14 | 82.1° | 6.99 | 7 | 84.2% |
+| +45 min | 15 | 82.1° | 6.98 | 7 | 83.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000f114&format=xml&includeallmagnitudes=true).
 

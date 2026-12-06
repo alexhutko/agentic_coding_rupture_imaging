@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.7 | insufficient records |
-| +30 min | 13 | 46.7 | 7.988 | 7.7 | fit |
-| +45 min | 18 | 46.3 | 7.972 | 7.7 | fit |
+| +30 min | 13 | 46.7 | 7.99 | 7.7 | fit |
+| +45 min | 18 | 46.3 | 7.97 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_W_phase_station_fits.png)
 

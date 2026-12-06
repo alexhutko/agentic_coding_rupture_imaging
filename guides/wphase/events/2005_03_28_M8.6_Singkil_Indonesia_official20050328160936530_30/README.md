@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | 8.6 | insufficient records |
-| +30 min | 21 | 38.0 | 8.512 | 8.6 | fit |
-| +45 min | 30 | 30.3 | 8.485 | 8.6 | fit |
+| +30 min | 21 | 38.0 | 8.51 | 8.6 | fit |
+| +45 min | 30 | 30.3 | 8.48 | 8.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_W_phase_station_fits.png)
 

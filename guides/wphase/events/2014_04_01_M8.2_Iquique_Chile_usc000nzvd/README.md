@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | 8.2 | insufficient records |
-| +30 min | 9 | 122.7 | 8.138 | 8.2 | fit |
-| +45 min | 19 | 60.8 | 8.130 | 8.2 | fit |
+| +30 min | 9 | 122.7 | 8.14 | 8.2 | fit |
+| +45 min | 19 | 60.8 | 8.13 | 8.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2014_04_01_M8.2_Iquique_Chile_usc000nzvd_W_phase_station_fits.png)
 

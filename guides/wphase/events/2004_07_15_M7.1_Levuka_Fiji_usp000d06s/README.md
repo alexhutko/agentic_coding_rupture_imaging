@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7 | insufficient records |
 | +30 min | 4 | — | — | 7 | insufficient records |
-| +45 min | 10 | 137.7 | 7.037 | 7 | fit |
+| +45 min | 10 | 137.7 | 7.04 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_07_15_M7.1_Levuka_Fiji_usp000d06s_W_phase_station_fits.png)
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 79.6 | 7.392 | 7.4 | fit |
-| +30 min | 20 | 79.6 | 7.389 | 7.4 | fit |
-| +45 min | 24 | 77.3 | 7.391 | 7.4 | fit |
+| +20 min | 12 | 79.6 | 7.39 | 7.4 | fit |
+| +30 min | 20 | 79.6 | 7.39 | 7.4 | fit |
+| +45 min | 24 | 77.3 | 7.39 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4_W_phase_station_fits.png)
 

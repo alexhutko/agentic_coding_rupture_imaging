@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | — | insufficient records |
-| +30 min | 8 | 67.3 | 8.250 | — | fit |
-| +45 min | 8 | 67.3 | 8.249 | — | fit |
+| +30 min | 8 | 67.3 | 8.25 | — | fit |
+| +45 min | 8 | 67.3 | 8.25 | — | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb_W_phase_station_fits.png)
 

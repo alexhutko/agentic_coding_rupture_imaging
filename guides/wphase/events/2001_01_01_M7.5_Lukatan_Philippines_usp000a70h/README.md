@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 68.4 | 7.607 | 7.5 | fit |
-| +30 min | 24 | 52.8 | 7.623 | 7.5 | fit |
-| +45 min | 32 | 45.0 | 7.613 | 7.5 | fit |
+| +20 min | 12 | 68.4 | 7.61 | 7.5 | fit |
+| +30 min | 24 | 52.8 | 7.62 | 7.5 | fit |
+| +45 min | 32 | 45.0 | 7.61 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_01_01_M7.5_Lukatan_Philippines_usp000a70h_W_phase_station_fits.png)
 

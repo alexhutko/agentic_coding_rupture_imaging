@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 2 | — | — | 7 | insufficient records |
 | +30 min | 6 | — | — | 7 | insufficient records |
-| +45 min | 13 | 89.8 | 7.133 | 7 | fit |
+| +45 min | 13 | 89.8 | 7.13 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_W_phase_station_fits.png)
 

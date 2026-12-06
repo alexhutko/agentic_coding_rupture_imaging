@@ -10,9 +10,9 @@ Station coverage for the M8.0 Pisco, Peru earthquake. Colors identify the region
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 86.1° | 7.931 | 8.2 | 83.2% |
-| +30 min | 19 | 76.6° | 7.934 | 8.2 | 81.4% |
-| +45 min | 34 | 51.0° | 7.946 | 8.2 | 74.8% |
+| +20 min | 10 | 86.1° | 7.93 | 8.2 | 83.2% |
+| +30 min | 19 | 76.6° | 7.93 | 8.2 | 81.4% |
+| +45 min | 34 | 51.0° | 7.95 | 8.2 | 74.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fjta&format=xml&includeallmagnitudes=true).
 

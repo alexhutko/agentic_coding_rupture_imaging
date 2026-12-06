@@ -11,8 +11,8 @@ Station coverage for the M7.4 Kermadec Islands New Zealand earthquake. Colors id
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 11 | 116.6° | 7.551 | 7.4 | 64.6% |
-| +45 min | 17 | 58.8° | 7.509 | 7.4 | 59.9% |
+| +30 min | 11 | 116.6° | 7.55 | 7.4 | 64.6% |
+| +45 min | 17 | 58.8° | 7.51 | 7.4 | 59.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000dfk3&format=xml&includeallmagnitudes=true).
 

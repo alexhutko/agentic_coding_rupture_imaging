@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 99.5 | 7.881 | 7.9 | fit |
-| +30 min | 29 | 70.9 | 7.863 | 7.9 | fit |
-| +45 min | 35 | 69.7 | 7.862 | 7.9 | fit |
+| +20 min | 11 | 99.5 | 7.88 | 7.9 | fit |
+| +30 min | 29 | 70.9 | 7.86 | 7.9 | fit |
+| +45 min | 35 | 69.7 | 7.86 | 7.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5_W_phase_station_fits.png)
 

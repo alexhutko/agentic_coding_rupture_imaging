@@ -10,9 +10,9 @@ Station coverage for the M7.1 Matzaco Mexico earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 158.7° | 7.126 | 7.1 | 80.8% |
-| +30 min | 17 | 81.2° | 7.127 | 7.1 | 66.3% |
-| +45 min | 17 | 95.1° | 7.133 | 7.1 | 82.8% |
+| +20 min | 9 | 158.7° | 7.13 | 7.1 | 80.8% |
+| +30 min | 17 | 81.2° | 7.13 | 7.1 | 66.3% |
+| +45 min | 17 | 95.1° | 7.13 | 7.1 | 82.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000ar20&format=xml&includeallmagnitudes=true).
 

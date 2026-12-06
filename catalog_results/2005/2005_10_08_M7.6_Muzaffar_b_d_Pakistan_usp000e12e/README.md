@@ -10,9 +10,9 @@ Station coverage for the M7.6 Muzaffar b d Pakistan earthquake. Colors identify 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 123.1° | 7.568 | 7.6 | 41.8% |
-| +30 min | 18 | 70.9° | 7.587 | 7.6 | 71.3% |
-| +45 min | 22 | 70.9° | 7.597 | 7.6 | 66.7% |
+| +20 min | 11 | 123.1° | 7.57 | 7.6 | 41.8% |
+| +30 min | 18 | 70.9° | 7.59 | 7.6 | 71.3% |
+| +45 min | 22 | 70.9° | 7.60 | 7.6 | 66.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e12e&format=xml&includeallmagnitudes=true).
 

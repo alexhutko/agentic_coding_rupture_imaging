@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.1 | insufficient records |
-| +30 min | 15 | 88.9 | 7.168 | 7.1 | fit |
-| +45 min | 15 | 119.8 | 7.173 | 7.1 | fit |
+| +30 min | 15 | 88.9 | 7.17 | 7.1 | fit |
+| +45 min | 15 | 119.8 | 7.17 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_12_19_M7.2_Adak_Alaska_usp000fuse_W_phase_station_fits.png)
 

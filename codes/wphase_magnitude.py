@@ -127,7 +127,7 @@ def fit_windows(event, raw_dirs, green_dir, out, cutoffs):
                 center_s=source[2],
                 half_duration_s=source[4],
                 variance_reduction=f"{variance:.3f}",
-                Mw=f"{mw:.3f}",
+                Mw=f"{mw:.2f}",
                 Mw_minus_USGS=f"{mw - float(event['mag']):.3f}",
             )
         except ValueError as exc:
@@ -315,7 +315,7 @@ if __name__ == "__main__":
             q["minutes"],
             q["status"],
             q.get("stations", ""),
-            q.get("Mw", ""),
+            f"{float(q['Mw']):.2f}" if q.get("Mw") else "",
             q.get("reason", ""),
             flush=True,
         )

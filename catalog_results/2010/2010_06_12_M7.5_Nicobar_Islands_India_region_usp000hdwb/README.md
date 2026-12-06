@@ -10,9 +10,9 @@ Station coverage for the M7.5 Nicobar Islands India region earthquake. Colors id
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 66.2° | 7.362 | 7.4 | 75.6% |
-| +30 min | 28 | 36.2° | 7.417 | 7.4 | 75.0% |
-| +45 min | 33 | 36.2° | 7.423 | 7.4 | 74.7% |
+| +20 min | 13 | 66.2° | 7.36 | 7.4 | 75.6% |
+| +30 min | 28 | 36.2° | 7.42 | 7.4 | 75.0% |
+| +45 min | 33 | 36.2° | 7.42 | 7.4 | 74.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hdwb&format=xml&includeallmagnitudes=true).
 

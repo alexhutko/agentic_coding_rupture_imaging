@@ -11,8 +11,8 @@ Station coverage for the M7.2 Pizarro Colombia earthquake. Colors identify the r
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 7.1 | — |
-| +30 min | 8 | 92.3° | 7.140 | 7.1 | 88.0% |
-| +45 min | 13 | 83.9° | 7.142 | 7.1 | 81.1% |
+| +30 min | 8 | 92.3° | 7.14 | 7.1 | 88.0% |
+| +45 min | 13 | 83.9° | 7.14 | 7.1 | 81.1% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d8gx&format=xml&includeallmagnitudes=true).
 

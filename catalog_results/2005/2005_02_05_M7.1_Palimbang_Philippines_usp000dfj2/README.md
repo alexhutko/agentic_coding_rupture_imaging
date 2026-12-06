@@ -10,9 +10,9 @@ Station coverage for the M7.1 Palimbang Philippines earthquake. Colors identify 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 86.7° | 7.069 | 7.1 | 83.2% |
-| +30 min | 13 | 74.1° | 7.072 | 7.1 | 85.5% |
-| +45 min | 16 | 74.1° | 7.074 | 7.1 | 83.8% |
+| +20 min | 8 | 86.7° | 7.07 | 7.1 | 83.2% |
+| +30 min | 13 | 74.1° | 7.07 | 7.1 | 85.5% |
+| +45 min | 16 | 74.1° | 7.07 | 7.1 | 83.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000dfj2&format=xml&includeallmagnitudes=true).
 

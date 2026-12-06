@@ -10,9 +10,9 @@ Station coverage for the M7.6 Pulau Pulau Tanimbar Indonesia earthquake. Color g
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 55.5° | 7.583 | 7.6 | 70.3% |
-| +30 min | 30 | 32.1° | 7.592 | 7.6 | 71.2% |
-| +45 min | 38 | 32.0° | 7.593 | 7.6 | 71.7% |
+| +20 min | 12 | 55.5° | 7.58 | 7.6 | 70.3% |
+| +30 min | 30 | 32.1° | 7.59 | 7.6 | 71.2% |
+| +45 min | 38 | 32.0° | 7.59 | 7.6 | 71.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000j36j&format=xml&includeallmagnitudes=true).
 

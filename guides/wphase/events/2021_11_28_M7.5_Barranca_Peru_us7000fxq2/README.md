@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 87.2 | 7.441 | 7.5 | fit |
-| +30 min | 12 | 87.2 | 7.444 | 7.5 | fit |
-| +45 min | 21 | 54.7 | 7.447 | 7.5 | fit |
+| +20 min | 9 | 87.2 | 7.44 | 7.5 | fit |
+| +30 min | 12 | 87.2 | 7.44 | 7.5 | fit |
+| +45 min | 21 | 54.7 | 7.45 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_11_28_M7.5_Barranca_Peru_us7000fxq2_W_phase_station_fits.png)
 

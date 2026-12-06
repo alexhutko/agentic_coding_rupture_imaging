@@ -11,8 +11,8 @@ Station coverage for the M7.2 Milkovo Russia earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.2 | — |
-| +30 min | 15 | 124.1° | 7.171 | 7.2 | 81.7% |
-| +45 min | 19 | 84.5° | 7.179 | 7.2 | 82.2% |
+| +30 min | 15 | 124.1° | 7.17 | 7.2 | 81.7% |
+| +45 min | 19 | 84.5° | 7.18 | 7.2 | 82.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20004vvx&format=xml&includeallmagnitudes=true).
 

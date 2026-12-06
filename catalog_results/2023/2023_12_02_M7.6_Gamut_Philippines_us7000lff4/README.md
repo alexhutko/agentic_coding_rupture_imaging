@@ -10,9 +10,9 @@ Station coverage for the M7.6 Gamut Philippines earthquake. Colors identify the 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 80.3° | 7.589 | 7.6 | 64.5% |
-| +30 min | 28 | 80.3° | 7.594 | 7.6 | 62.8% |
-| +45 min | 32 | 76.7° | 7.593 | 7.6 | 63.2% |
+| +20 min | 14 | 80.3° | 7.59 | 7.6 | 64.5% |
+| +30 min | 28 | 80.3° | 7.59 | 7.6 | 62.8% |
+| +45 min | 32 | 76.7° | 7.59 | 7.6 | 63.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000lff4&format=xml&includeallmagnitudes=true).
 

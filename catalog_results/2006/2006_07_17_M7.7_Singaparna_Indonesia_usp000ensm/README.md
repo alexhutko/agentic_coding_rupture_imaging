@@ -10,9 +10,9 @@ Station coverage for the M7.7 Singaparna Indonesia earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 140.5° | 7.724 | 7.7 | 57.3% |
-| +30 min | 19 | 71.8° | 7.738 | 7.7 | 51.0% |
-| +45 min | 21 | 70.4° | 7.730 | 7.7 | 52.0% |
+| +20 min | 8 | 140.5° | 7.72 | 7.7 | 57.3% |
+| +30 min | 19 | 71.8° | 7.74 | 7.7 | 51.0% |
+| +45 min | 21 | 70.4° | 7.73 | 7.7 | 52.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ensm&format=xml&includeallmagnitudes=true).
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 104.2 | 7.950 | 7.9 | fit |
-| +30 min | 33 | 66.7 | 8.011 | 7.9 | fit |
-| +45 min | 40 | 44.9 | 7.990 | 7.9 | fit |
+| +20 min | 11 | 104.2 | 7.95 | 7.9 | fit |
+| +30 min | 33 | 66.7 | 8.01 | 7.9 | fit |
+| +45 min | 40 | 44.9 | 7.99 | 7.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3_W_phase_station_fits.png)
 

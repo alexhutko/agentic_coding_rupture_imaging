@@ -10,9 +10,9 @@ Station coverage for the M7.4 San Jose del Palmar Colombia earthquake. Colors id
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 142.8° | 7.467 | 7.4 | 83.9% |
-| +30 min | 19 | 81.3° | 7.458 | 7.4 | 83.1% |
-| +45 min | 29 | 48.9° | 7.461 | 7.4 | 80.9% |
+| +20 min | 9 | 142.8° | 7.47 | 7.4 | 83.9% |
+| +30 min | 19 | 81.3° | 7.46 | 7.4 | 83.1% |
+| +45 min | 29 | 48.9° | 7.46 | 7.4 | 80.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tjl2&format=xml&includeallmagnitudes=true).
 

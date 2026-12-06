@@ -10,9 +10,9 @@ Station coverage for the M7.3 Puerto Madero Mexico earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 203.4° | poor coverage or fit | 7.3 | 38.8% |
-| +30 min | 15 | 94.1° | 7.217 | 7.3 | 39.4% |
-| +45 min | 19 | 84.0° | 7.296 | 7.3 | 50.8% |
+| +20 min | 9 | 203.4° | 7.23 (poor coverage or fit) | 7.3 | 38.8% |
+| +30 min | 15 | 94.1° | 7.22 | 7.3 | 39.4% |
+| +45 min | 19 | 84.0° | 7.30 | 7.3 | 50.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000t1bu&format=xml&includeallmagnitudes=true).
 

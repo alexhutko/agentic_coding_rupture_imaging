@@ -11,8 +11,8 @@ Station coverage for the M7.0 Offshore Cape Mendocino, California earthquake. Co
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 13 | 103.3° | 7.148 | 7 | 82.3% |
-| +45 min | 20 | 73.2° | 7.131 | 7 | 62.2% |
+| +30 min | 13 | 103.3° | 7.15 | 7 | 82.3% |
+| +45 min | 20 | 73.2° | 7.13 | 7 | 62.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75095651&format=xml&includeallmagnitudes=true).
 

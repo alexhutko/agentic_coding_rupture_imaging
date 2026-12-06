@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 158.7 | 7.126 | 7.1 | fit |
-| +30 min | 17 | 81.2 | 7.127 | 7.1 | fit |
-| +45 min | 17 | 95.1 | 7.133 | 7.1 | fit |
+| +20 min | 9 | 158.7 | 7.13 | 7.1 | fit |
+| +30 min | 17 | 81.2 | 7.13 | 7.1 | fit |
+| +45 min | 17 | 95.1 | 7.13 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2017_09_19_M7.1_Matzaco_Mexico_us2000ar20_W_phase_station_fits.png)
 

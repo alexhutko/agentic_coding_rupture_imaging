@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7 | insufficient records |
-| +30 min | 12 | 100.5 | 6.930 | 7 | fit |
-| +45 min | 14 | 84.7 | 6.942 | 7 | fit |
+| +30 min | 12 | 100.5 | 6.93 | 7 | fit |
+| +45 min | 14 | 84.7 | 6.94 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi_W_phase_station_fits.png)
 

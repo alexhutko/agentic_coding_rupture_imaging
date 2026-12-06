@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 2 | — | — | 7 | insufficient records |
 | +30 min | 7 | — | — | 7 | insufficient records |
-| +45 min | 8 | 90.6 | 6.933 | 7 | fit |
+| +45 min | 8 | 90.6 | 6.93 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7_W_phase_station_fits.png)
 

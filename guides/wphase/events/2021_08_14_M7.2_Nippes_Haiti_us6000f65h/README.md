@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 114.2 | 7.120 | 7.2 | fit |
-| +30 min | 14 | 65.5 | 7.123 | 7.2 | fit |
-| +45 min | 11 | 92.7 | 7.114 | 7.2 | fit |
+| +20 min | 10 | 114.2 | 7.12 | 7.2 | fit |
+| +30 min | 14 | 65.5 | 7.12 | 7.2 | fit |
+| +45 min | 11 | 92.7 | 7.11 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_08_14_M7.2_Nippes_Haiti_us6000f65h_W_phase_station_fits.png)
 

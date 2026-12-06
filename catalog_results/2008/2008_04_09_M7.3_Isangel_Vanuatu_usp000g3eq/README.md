@@ -11,8 +11,8 @@ Station coverage for the M7.3 Isangel Vanuatu earthquake. Colors identify the re
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.3 | — |
-| +30 min | 14 | 96.7° | 7.221 | 7.3 | 79.5% |
-| +45 min | 21 | 81.1° | 7.236 | 7.3 | 77.5% |
+| +30 min | 14 | 96.7° | 7.22 | 7.3 | 79.5% |
+| +45 min | 21 | 81.1° | 7.24 | 7.3 | 77.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000g3eq&format=xml&includeallmagnitudes=true).
 

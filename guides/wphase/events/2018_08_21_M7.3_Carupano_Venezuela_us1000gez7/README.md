@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 80.3 | 7.230 | 7.3 | fit |
-| +30 min | 16 | 80.3 | 7.219 | 7.3 | fit |
-| +45 min | 16 | 80.3 | 7.231 | 7.3 | fit |
+| +20 min | 8 | 80.3 | 7.23 | 7.3 | fit |
+| +30 min | 16 | 80.3 | 7.22 | 7.3 | fit |
+| +45 min | 16 | 80.3 | 7.23 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_08_21_M7.3_Carupano_Venezuela_us1000gez7_W_phase_station_fits.png)
 

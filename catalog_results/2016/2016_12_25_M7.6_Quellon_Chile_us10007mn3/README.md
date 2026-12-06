@@ -11,8 +11,8 @@ Station coverage for the M7.6 Quellon Chile earthquake. Colors identify the regi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.6 | — |
-| +30 min | 15 | 75.0° | 7.526 | 7.6 | 53.0% |
-| +45 min | 23 | 48.8° | 7.516 | 7.6 | 51.1% |
+| +30 min | 15 | 75.0° | 7.53 | 7.6 | 53.0% |
+| +45 min | 23 | 48.8° | 7.52 | 7.6 | 51.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10007mn3&format=xml&includeallmagnitudes=true).
 

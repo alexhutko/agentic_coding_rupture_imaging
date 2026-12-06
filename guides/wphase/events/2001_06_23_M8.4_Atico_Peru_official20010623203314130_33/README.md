@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 8.4 | insufficient records |
-| +30 min | 13 | 76.1 | 8.322 | 8.4 | fit |
-| +45 min | 27 | 70.6 | 8.223 | 8.4 | fit |
+| +30 min | 13 | 76.1 | 8.32 | 8.4 | fit |
+| +45 min | 27 | 70.6 | 8.22 | 8.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_06_23_M8.4_Atico_Peru_official20010623203314130_33_W_phase_station_fits.png)
 

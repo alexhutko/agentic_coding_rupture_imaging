@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 93.1 | 8.955 | 9.2 | fit |
-| +30 min | 37 | 47.4 | 8.967 | 9.2 | fit |
-| +45 min | 56 | 23.9 | 8.934 | 9.2 | fit |
+| +20 min | 8 | 93.1 | 8.96 | 9.2 | fit |
+| +30 min | 37 | 47.4 | 8.97 | 9.2 | fit |
+| +45 min | 56 | 23.9 | 8.93 | 9.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_W_phase_station_fits.png)
 

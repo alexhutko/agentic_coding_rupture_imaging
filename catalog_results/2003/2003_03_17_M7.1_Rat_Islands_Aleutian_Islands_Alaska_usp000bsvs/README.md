@@ -11,8 +11,8 @@ Station coverage for the M7.1 Rat Islands Aleutian Islands Alaska earthquake. Co
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 15 | 99.6° | 7.046 | 7 | 72.8% |
-| +45 min | 18 | 99.6° | 7.037 | 7 | 71.4% |
+| +30 min | 15 | 99.6° | 7.05 | 7 | 72.8% |
+| +45 min | 18 | 99.6° | 7.04 | 7 | 71.4% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bsvs&format=xml&includeallmagnitudes=true).
 

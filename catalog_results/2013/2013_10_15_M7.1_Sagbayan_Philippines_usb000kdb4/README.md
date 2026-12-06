@@ -10,9 +10,9 @@ Station coverage for the M7.1 Sagbayan Philippines earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 66.1° | 7.089 | 7.1 | 87.9% |
-| +30 min | 17 | 66.1° | 7.109 | 7.1 | 85.1% |
-| +45 min | 17 | 66.1° | 7.110 | 7.1 | 85.2% |
+| +20 min | 12 | 66.1° | 7.09 | 7.1 | 87.9% |
+| +30 min | 17 | 66.1° | 7.11 | 7.1 | 85.1% |
+| +45 min | 17 | 66.1° | 7.11 | 7.1 | 85.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000kdb4&format=xml&includeallmagnitudes=true).
 

@@ -11,8 +11,8 @@ Station coverage for the M7.1 Macquarie Island region earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 11 | 78.7° | 7.322 | 7 | 48.6% |
-| +45 min | 15 | 78.7° | 7.361 | 7 | 44.0% |
+| +30 min | 11 | 78.7° | 7.32 | 7 | 48.6% |
+| +45 min | 15 | 78.7° | 7.36 | 7 | 44.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000g3q9&format=xml&includeallmagnitudes=true).
 

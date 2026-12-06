@@ -10,9 +10,9 @@ Station coverage for the M7.5 Edna Bay Alaska earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 106.6° | 7.703 | 7.5 | 64.6% |
-| +30 min | 21 | 89.0° | 7.708 | 7.5 | 53.5% |
-| +45 min | 26 | 37.3° | 7.793 | 7.5 | 49.4% |
+| +20 min | 11 | 106.6° | 7.70 | 7.5 | 64.6% |
+| +30 min | 21 | 89.0° | 7.71 | 7.5 | 53.5% |
+| +45 min | 26 | 37.3° | 7.79 | 7.5 | 49.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak0138esnzr&format=xml&includeallmagnitudes=true).
 

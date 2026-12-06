@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 18 | 43.6 | 7.926 | 7.7 | fit |
-| +30 min | 28 | 37.5 | 7.764 | 7.7 | fit |
-| +45 min | 31 | 32.5 | 7.834 | 7.7 | fit |
+| +20 min | 18 | 43.6 | 7.93 | 7.7 | fit |
+| +30 min | 28 | 37.5 | 7.76 | 7.7 | fit |
+| +45 min | 31 | 32.5 | 7.83 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_09_24_M7.7_Bela_Pakistan_usb000jyiv_W_phase_station_fits.png)
 

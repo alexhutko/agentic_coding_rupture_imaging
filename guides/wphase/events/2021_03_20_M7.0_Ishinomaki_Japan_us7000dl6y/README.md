@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 107.1 | 7.123 | 7 | fit |
-| +30 min | 18 | 53.6 | 7.124 | 7 | fit |
-| +45 min | 19 | 53.6 | 7.125 | 7 | fit |
+| +20 min | 11 | 107.1 | 7.12 | 7 | fit |
+| +30 min | 18 | 53.6 | 7.12 | 7 | fit |
+| +45 min | 19 | 53.6 | 7.12 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y_W_phase_station_fits.png)
 

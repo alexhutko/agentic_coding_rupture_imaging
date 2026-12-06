@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 99.0 | 7.280 | 7.3 | fit |
-| +30 min | 18 | 85.4 | 7.288 | 7.3 | fit |
-| +45 min | 22 | 66.3 | 7.290 | 7.3 | fit |
+| +20 min | 9 | 99.0 | 7.28 | 7.3 | fit |
+| +30 min | 18 | 85.4 | 7.29 | 7.3 | fit |
+| +45 min | 22 | 66.3 | 7.29 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2022_03_16_M7.3_Namie_Japan_us6000h519_W_phase_station_fits.png)
 

@@ -6,9 +6,9 @@ Too few usable stations for an array. No array supplied enough accepted direct P
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 138.5° | 7.736 | 7.8 | 78.4% |
-| +30 min | 22 | 58.8° | 7.781 | 7.8 | 78.4% |
-| +45 min | 29 | 38.9° | 7.776 | 7.8 | 78.1% |
+| +20 min | 10 | 138.5° | 7.74 | 7.8 | 78.4% |
+| +30 min | 22 | 58.8° | 7.78 | 7.8 | 78.4% |
+| +45 min | 29 | 38.9° | 7.78 | 7.8 | 78.1% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gz8j&format=xml&includeallmagnitudes=true).
 

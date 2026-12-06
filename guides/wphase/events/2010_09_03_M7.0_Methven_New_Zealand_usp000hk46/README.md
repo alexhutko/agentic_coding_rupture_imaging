@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 142.0 | 7.055 | 7 | fit |
-| +30 min | 11 | 100.1 | 7.073 | 7 | fit |
-| +45 min | 14 | 76.5 | 7.074 | 7 | fit |
+| +20 min | 8 | 142.0 | 7.05 | 7 | fit |
+| +30 min | 11 | 100.1 | 7.07 | 7 | fit |
+| +45 min | 14 | 76.5 | 7.07 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_09_03_M7.0_Methven_New_Zealand_usp000hk46_W_phase_station_fits.png)
 

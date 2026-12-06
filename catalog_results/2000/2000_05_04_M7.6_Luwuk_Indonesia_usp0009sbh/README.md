@@ -10,9 +10,9 @@ Station coverage for the M7.6 Luwuk Indonesia earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 120.5° | 7.920 | 7.5 | 87.4% |
-| +30 min | 18 | 86.9° | 7.913 | 7.5 | 84.9% |
-| +45 min | 26 | 63.7° | 7.901 | 7.5 | 85.0% |
+| +20 min | 9 | 120.5° | 7.92 | 7.5 | 87.4% |
+| +30 min | 18 | 86.9° | 7.91 | 7.5 | 84.9% |
+| +45 min | 26 | 63.7° | 7.90 | 7.5 | 85.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009sbh&format=xml&includeallmagnitudes=true).
 

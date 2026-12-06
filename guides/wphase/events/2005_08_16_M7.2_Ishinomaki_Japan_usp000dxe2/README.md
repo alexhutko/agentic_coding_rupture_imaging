@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.1 | insufficient records |
-| +30 min | 15 | 78.3 | 7.152 | 7.1 | fit |
-| +45 min | 18 | 56.2 | 7.159 | 7.1 | fit |
+| +30 min | 15 | 78.3 | 7.15 | 7.1 | fit |
+| +45 min | 18 | 56.2 | 7.16 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2_W_phase_station_fits.png)
 

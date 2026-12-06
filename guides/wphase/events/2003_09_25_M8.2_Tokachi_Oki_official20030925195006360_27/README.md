@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 63.9 | 8.247 | 8.16 | fit |
-| +30 min | 25 | 40.0 | 8.226 | 8.16 | fit |
-| +45 min | 30 | 38.2 | 8.222 | 8.16 | fit |
+| +20 min | 12 | 63.9 | 8.25 | 8.16 | fit |
+| +30 min | 25 | 40.0 | 8.23 | 8.16 | fit |
+| +45 min | 30 | 38.2 | 8.22 | 8.16 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27_W_phase_station_fits.png)
 

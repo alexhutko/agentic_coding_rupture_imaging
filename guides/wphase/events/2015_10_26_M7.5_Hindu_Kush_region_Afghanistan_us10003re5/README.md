@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 95.9 | 7.504 | 7.5 | fit |
-| +30 min | 19 | 66.0 | 7.494 | 7.5 | fit |
-| +45 min | 24 | 66.0 | 7.496 | 7.5 | fit |
+| +20 min | 10 | 95.9 | 7.50 | 7.5 | fit |
+| +30 min | 19 | 66.0 | 7.49 | 7.5 | fit |
+| +45 min | 24 | 66.0 | 7.50 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_W_phase_station_fits.png)
 

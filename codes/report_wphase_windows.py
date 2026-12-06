@@ -1,5 +1,7 @@
 """Summarize real, elapsed-time W-phase fits and missing solutions for the whole catalog."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from collections import Counter
@@ -80,7 +82,7 @@ def distance_coverage(rows, checks, out):
 
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.6, 3.8), width_ratios=(1.18, 1))
     fig.subplots_adjust(left=0.095, right=0.97, top=0.80, bottom=0.26, wspace=0.35)
-    fig.suptitle(
+    figure_heading(fig,
         "When can a station contribute to a W-phase magnitude?", y=0.96, fontsize=13
     )
     ax.scatter(
@@ -182,7 +184,8 @@ def summarize(catalog, checks, out):
     with tmp.open("w") as f:
         writer = csv.DictWriter(f, COLUMNS, delimiter="\t", lineterminator="\n")
         writer.writeheader()
-        writer.writerows(dict(row, reason=row.get("reason") or "—") for row in rows)
+        writer.writerows(dict(row, Mw=f"{float(row['Mw']):.2f}" if row.get("Mw") else "",
+                              reason=row.get("reason") or "—") for row in rows)
     tmp.replace(out / "catalog.tsv")
     results = []
     fig, axes = plt.subplots(3, 1, figsize=(8.7, 6.7), sharex=True)
@@ -292,7 +295,7 @@ def summarize(catalog, checks, out):
     shown=shown[::-1]
     axes[-1].set(xlim=(-4,len(events)+5), xticks=[idx[i] for i in shown],
                  xticklabels=[str(ticks[i]) for i in shown], xlabel="USGS magnitude (earthquakes ordered from smallest to largest)")
-    fig.suptitle(
+    figure_heading(fig,
         "Calculated W-phase Mw minus the USGS moment magnitude", fontsize=14, y=0.97
     )
     fig.text(
@@ -360,7 +363,7 @@ def summarize(catalog, checks, out):
         "",
         "## Choosing a deadline",
         "",
-        "The time contours depend on epicentral distance and source depth in PREM, independent of azimuth. They mark the end of P + 15 s per degree plus a 100 s filter margin, up to 90°. The inversion separately requires eight distinct stations, a largest azimuthal gap of 200° or less and positive overall variance reduction. Any public network with suitable three-component LH records can contribute.",
+        "The time contours depend on epicentral distance and source depth in PREM, independent of azimuth. They mark the end of P + 15 s per degree plus a 100 s filter margin, up to 90°. The inversion separately requires eight distinct stations, a largest azimuthal gap of 200° or less and positive overall variance reduction. Any public network with suitable three-component LH records can contribute. Variance reduction is 100 × (1 − residual energy / observed energy), using the weighted displacements across all stations and components. A perfect fit gives 100%. A positive value means the fitted tensor explains some energy. The positive cutoff is permissive. Lata qualified at 0.8% and its +45 min Mw was 0.72 above the catalog value. Inspect the station fits before using a low-variance-reduction magnitude.",
         "",
         "![Record length and farthest accepted station at three deadlines](wphase/W_phase_data_by_distance.png)",
         "",

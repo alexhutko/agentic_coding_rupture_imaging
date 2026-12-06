@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 111.7 | 7.653 | 7.7 | fit |
-| +30 min | 22 | 66.9 | 7.643 | 7.7 | fit |
-| +45 min | 28 | 44.8 | 7.644 | 7.7 | fit |
+| +20 min | 10 | 111.7 | 7.65 | 7.7 | fit |
+| +30 min | 22 | 66.9 | 7.64 | 7.7 | fit |
+| +45 min | 28 | 44.8 | 7.64 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys_W_phase_station_fits.png)
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7 | insufficient records |
-| +30 min | 13 | 169.7 | 6.947 | 7 | fit |
-| +45 min | 15 | 116.7 | 6.942 | 7 | fit |
+| +30 min | 13 | 169.7 | 6.95 | 7 | fit |
+| +45 min | 15 | 116.7 | 6.94 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_11_14_M7.0_Kamaishi_Japan_usp000e462_W_phase_station_fits.png)
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | — | insufficient records |
-| +30 min | 11 | 194.0 | 7.140 | — | fit |
-| +45 min | 13 | 186.3 | 7.142 | — | fit |
+| +30 min | 11 | 194.0 | 7.14 | — | fit |
+| +45 min | 13 | 186.3 | 7.14 | — | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np_W_phase_station_fits.png)
 

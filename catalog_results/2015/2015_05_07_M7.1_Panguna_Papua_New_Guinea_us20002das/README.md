@@ -10,9 +10,9 @@ Station coverage for the M7.1 Panguna Papua New Guinea earthquake. Colors identi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 201.2° | poor coverage or fit | 7.1 | 53.8% |
-| +30 min | 13 | 84.8° | 7.087 | 7.1 | 70.3% |
-| +45 min | 15 | 84.8° | 7.086 | 7.1 | 69.7% |
+| +20 min | 8 | 201.2° | 7.11 (poor coverage or fit) | 7.1 | 53.8% |
+| +30 min | 13 | 84.8° | 7.09 | 7.1 | 70.3% |
+| +45 min | 15 | 84.8° | 7.09 | 7.1 | 69.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002das&format=xml&includeallmagnitudes=true).
 

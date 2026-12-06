@@ -11,8 +11,8 @@ Station coverage for the M7.5 Elbistan, Kahramanmaras earthquake sequence earthq
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.5 | — |
-| +30 min | 11 | 81.2° | 7.699 | 7.5 | 86.9% |
-| +45 min | 14 | 55.3° | 7.709 | 7.5 | 83.6% |
+| +30 min | 11 | 81.2° | 7.70 | 7.5 | 86.9% |
+| +45 min | 14 | 55.3° | 7.71 | 7.5 | 83.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000jlqa&format=xml&includeallmagnitudes=true).
 

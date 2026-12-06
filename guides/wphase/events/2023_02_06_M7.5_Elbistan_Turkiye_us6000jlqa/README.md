@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.5 | insufficient records |
-| +30 min | 11 | 81.2 | 7.699 | 7.5 | fit |
-| +45 min | 14 | 55.3 | 7.709 | 7.5 | fit |
+| +30 min | 11 | 81.2 | 7.70 | 7.5 | fit |
+| +45 min | 14 | 55.3 | 7.71 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa_W_phase_station_fits.png)
 

@@ -11,8 +11,8 @@ Station coverage for the M8.8 Kamchatka Peninsula, Russia earthquake. Colors ide
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 8.8 | — |
-| +30 min | 15 | 57.4° | 8.770 | 8.8 | 44.5% |
-| +45 min | 31 | 56.3° | 8.703 | 8.8 | 48.1% |
+| +30 min | 15 | 57.4° | 8.77 | 8.8 | 44.5% |
+| +45 min | 31 | 56.3° | 8.70 | 8.8 | 48.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qw60&format=xml&includeallmagnitudes=true).
 

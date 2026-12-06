@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 8 | insufficient records |
-| +30 min | 14 | 79.4 | 7.924 | 8 | fit |
-| +45 min | 24 | 50.6 | 7.938 | 8 | fit |
+| +30 min | 14 | 79.4 | 7.92 | 8 | fit |
+| +45 min | 24 | 50.6 | 7.94 | 8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2006_05_03_M8.0_Tonga_usp000eg5g_W_phase_station_fits.png)
 

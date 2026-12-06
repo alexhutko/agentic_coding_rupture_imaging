@@ -11,8 +11,8 @@ Station coverage for the M7.0 Masachapa Nicaragua earthquake. Colors identify th
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 6.9 | — |
-| +30 min | 9 | 190.5° | 6.944 | 6.9 | 86.4% |
-| +45 min | 12 | 190.5° | 6.945 | 6.9 | 84.9% |
+| +30 min | 9 | 190.5° | 6.94 | 6.9 | 86.4% |
+| +45 min | 12 | 190.5° | 6.95 | 6.9 | 84.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d63h&format=xml&includeallmagnitudes=true).
 

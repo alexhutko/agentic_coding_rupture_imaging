@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.4 | insufficient records |
-| +30 min | 16 | 64.1 | 7.369 | 7.4 | fit |
-| +45 min | 23 | 58.8 | 7.370 | 7.4 | fit |
+| +30 min | 16 | 64.1 | 7.37 | 7.4 | fit |
+| +45 min | 23 | 58.8 | 7.37 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d_W_phase_station_fits.png)
 

@@ -10,9 +10,9 @@ Station coverage for the M7.7 Pitaloza Arriba Panama earthquake. Colors identify
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 169.7° | 7.623 | 7.7 | 91.2% |
-| +30 min | 17 | 96.7° | 7.621 | 7.7 | 88.2% |
-| +45 min | 29 | 45.0° | 7.620 | 7.7 | 87.4% |
+| +20 min | 9 | 169.7° | 7.62 | 7.7 | 91.2% |
+| +30 min | 17 | 96.7° | 7.62 | 7.7 | 88.2% |
+| +45 min | 29 | 45.0° | 7.62 | 7.7 | 87.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u18k&format=xml&includeallmagnitudes=true).
 

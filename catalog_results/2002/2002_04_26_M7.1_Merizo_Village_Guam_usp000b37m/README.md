@@ -12,7 +12,7 @@ Station coverage for the M7.1 Merizo Village Guam earthquake. Colors identify th
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7 | — |
 | +30 min | 6 | — | insufficient records | 7 | — |
-| +45 min | 8 | 127.7° | 6.890 | 7 | 54.7% |
+| +45 min | 8 | 127.7° | 6.89 | 7 | 54.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000b37m&format=xml&includeallmagnitudes=true).
 

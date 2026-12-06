@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 168.2 | 6.989 | 7 | fit |
-| +30 min | 19 | 58.5 | 7.037 | 7 | fit |
-| +45 min | 17 | 79.5 | 7.055 | 7 | fit |
+| +20 min | 9 | 168.2 | 6.99 | 7 | fit |
+| +30 min | 19 | 58.5 | 7.04 | 7 | fit |
+| +45 min | 17 | 79.5 | 7.05 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e_W_phase_station_fits.png)
 

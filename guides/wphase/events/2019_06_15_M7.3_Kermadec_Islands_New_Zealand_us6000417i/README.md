@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.3 | insufficient records |
-| +30 min | 11 | 134.6 | 7.275 | 7.3 | fit |
-| +45 min | 15 | 106.0 | 7.269 | 7.3 | fit |
+| +30 min | 11 | 134.6 | 7.28 | 7.3 | fit |
+| +45 min | 15 | 106.0 | 7.27 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i_W_phase_station_fits.png)
 

@@ -10,9 +10,9 @@ Station coverage for the M7.2 San Felipe Venezuela earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 113.5° | 7.747 | 7.2 | 54.0% |
-| +30 min | 21 | 46.0° | 7.787 | 7.2 | 43.9% |
-| +45 min | 23 | 46.0° | 7.784 | 7.2 | 43.5% |
+| +20 min | 13 | 113.5° | 7.75 | 7.2 | 54.0% |
+| +30 min | 21 | 46.0° | 7.79 | 7.2 | 43.9% |
+| +45 min | 23 | 46.0° | 7.78 | 7.2 | 43.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000t7zc&format=xml&includeallmagnitudes=true).
 

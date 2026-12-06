@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 160.2 | 6.984 | 7 | fit |
-| +30 min | 14 | 82.1 | 6.989 | 7 | fit |
-| +45 min | 15 | 82.1 | 6.984 | 7 | fit |
+| +20 min | 10 | 160.2 | 6.98 | 7 | fit |
+| +30 min | 14 | 82.1 | 6.99 | 7 | fit |
+| +45 min | 15 | 82.1 | 6.98 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2006_12_26_M7.1_Hengchun_Taiwan_usp000f114_W_phase_station_fits.png)
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 65.4 | 7.470 | 7.1 | fit |
-| +30 min | 23 | 41.0 | 7.418 | 7.1 | fit |
-| +45 min | 25 | 40.8 | 7.428 | 7.1 | fit |
+| +20 min | 10 | 65.4 | 7.47 | 7.1 | fit |
+| +30 min | 23 | 41.0 | 7.42 | 7.1 | fit |
+| +45 min | 25 | 40.8 | 7.43 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_11_08_M7.1_Banda_Sea_us7000l9h4_W_phase_station_fits.png)
 

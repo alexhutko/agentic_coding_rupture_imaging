@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 125.9 | 7.801 | 7.8 | fit |
-| +30 min | 18 | 93.4 | 7.794 | 7.8 | fit |
-| +45 min | 32 | 39.4 | 7.796 | 7.8 | fit |
+| +20 min | 9 | 125.9 | 7.80 | 7.8 | fit |
+| +30 min | 18 | 93.4 | 7.79 | 7.8 | fit |
+| +45 min | 32 | 39.4 | 7.80 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q_W_phase_station_fits.png)
 

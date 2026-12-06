@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 125.3 | 8.225 | 8.3 | fit |
-| +30 min | 25 | 77.3 | 8.168 | 8.3 | fit |
-| +45 min | 56 | 49.0 | 8.199 | 8.3 | fit |
+| +20 min | 8 | 125.3 | 8.22 | 8.3 | fit |
+| +30 min | 25 | 77.3 | 8.17 | 8.3 | fit |
+| +45 min | 56 | 49.0 | 8.20 | 8.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_09_16_M8.3_Illapel_us20003k7a_W_phase_station_fits.png)
 

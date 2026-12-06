@@ -11,8 +11,8 @@ Station coverage for the M7.0 Atka Alaska earthquake. Colors identify the region
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 12 | 111.3° | 6.904 | 7 | 39.0% |
-| +45 min | 17 | 100.9° | 6.913 | 7 | 36.6% |
+| +30 min | 12 | 111.3° | 6.90 | 7 | 39.0% |
+| +45 min | 17 | 100.9° | 6.91 | 7 | 36.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000jdt7&format=xml&includeallmagnitudes=true).
 

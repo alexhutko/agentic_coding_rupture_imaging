@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | 7.1 | insufficient records |
-| +30 min | 8 | 92.3 | 7.140 | 7.1 | fit |
-| +45 min | 13 | 83.9 | 7.142 | 7.1 | fit |
+| +30 min | 8 | 92.3 | 7.14 | 7.1 | fit |
+| +45 min | 13 | 83.9 | 7.14 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx_W_phase_station_fits.png)
 

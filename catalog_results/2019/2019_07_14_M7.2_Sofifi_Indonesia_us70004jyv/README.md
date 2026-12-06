@@ -10,9 +10,9 @@ Station coverage for the M7.2 Sofifi Indonesia earthquake. Colors identify the r
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 113.1° | 7.326 | 7.2 | 89.8% |
-| +30 min | 19 | 113.1° | 7.341 | 7.2 | 88.7% |
-| +45 min | 23 | 77.3° | 7.335 | 7.2 | 88.2% |
+| +20 min | 8 | 113.1° | 7.33 | 7.2 | 89.8% |
+| +30 min | 19 | 113.1° | 7.34 | 7.2 | 88.7% |
+| +45 min | 23 | 77.3° | 7.33 | 7.2 | 88.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70004jyv&format=xml&includeallmagnitudes=true).
 

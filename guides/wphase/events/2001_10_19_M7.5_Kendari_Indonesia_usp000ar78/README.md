@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 60.2 | 7.511 | 7.5 | fit |
-| +30 min | 20 | 49.7 | 7.512 | 7.5 | fit |
-| +45 min | 23 | 49.7 | 7.534 | 7.5 | fit |
+| +20 min | 10 | 60.2 | 7.51 | 7.5 | fit |
+| +30 min | 20 | 49.7 | 7.51 | 7.5 | fit |
+| +45 min | 23 | 49.7 | 7.53 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_W_phase_station_fits.png)
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 132.6 | 7.000 | 7.1 | fit |
-| +30 min | 14 | 132.6 | 7.003 | 7.1 | fit |
-| +45 min | 14 | 95.2 | 7.004 | 7.1 | fit |
+| +20 min | 8 | 132.6 | 7.00 | 7.1 | fit |
+| +30 min | 14 | 132.6 | 7.00 | 7.1 | fit |
+| +45 min | 14 | 95.2 | 7.00 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_08_09_M7.1_Yama_Japan_usp000h04j_W_phase_station_fits.png)
 

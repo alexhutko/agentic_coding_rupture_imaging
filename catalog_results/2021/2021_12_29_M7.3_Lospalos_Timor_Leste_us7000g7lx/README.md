@@ -10,9 +10,9 @@ Station coverage for the M7.3 Lospalos Timor Leste earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 113.8° | 7.342 | 7.3 | 52.5% |
-| +30 min | 20 | 61.5° | 7.332 | 7.3 | 83.0% |
-| +45 min | 25 | 61.5° | 7.331 | 7.3 | 75.5% |
+| +20 min | 10 | 113.8° | 7.34 | 7.3 | 52.5% |
+| +30 min | 20 | 61.5° | 7.33 | 7.3 | 83.0% |
+| +45 min | 25 | 61.5° | 7.33 | 7.3 | 75.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000g7lx&format=xml&includeallmagnitudes=true).
 

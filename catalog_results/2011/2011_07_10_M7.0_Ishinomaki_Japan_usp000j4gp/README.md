@@ -10,9 +10,9 @@ Station coverage for the M7.0 Ishinomaki Japan earthquake. Colors identify the r
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 125.7° | 7.222 | 7 | 48.4% |
-| +30 min | 12 | 166.0° | 7.129 | 7 | 40.8% |
-| +45 min | 11 | 166.0° | 7.069 | 7 | 38.4% |
+| +20 min | 8 | 125.7° | 7.22 | 7 | 48.4% |
+| +30 min | 12 | 166.0° | 7.13 | 7 | 40.8% |
+| +45 min | 11 | 166.0° | 7.07 | 7 | 38.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j4gp&format=xml&includeallmagnitudes=true).
 

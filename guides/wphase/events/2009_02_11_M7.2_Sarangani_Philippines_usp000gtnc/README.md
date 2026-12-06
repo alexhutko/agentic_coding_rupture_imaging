@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 80.4 | 7.188 | 7.1 | fit |
-| +30 min | 21 | 73.3 | 7.192 | 7.1 | fit |
-| +45 min | 25 | 51.8 | 7.189 | 7.1 | fit |
+| +20 min | 11 | 80.4 | 7.19 | 7.1 | fit |
+| +30 min | 21 | 73.3 | 7.19 | 7.1 | fit |
+| +45 min | 25 | 51.8 | 7.19 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc_W_phase_station_fits.png)
 

@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.2 | insufficient records |
 | +30 min | 5 | — | — | 7.2 | insufficient records |
-| +45 min | 9 | 122.1 | 7.176 | 7.2 | fit |
+| +45 min | 9 | 122.1 | 7.18 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4_W_phase_station_fits.png)
 

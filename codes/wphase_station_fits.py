@@ -1,5 +1,7 @@
 """Compare observed and calculated W-phase displacement station by station."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 import tempfile
 from pathlib import Path
@@ -84,7 +86,7 @@ def gallery(event, raw_dirs, green, rows, out):
         mw = (2 / 3) * (np.log10(float(moment(mt[0]))) - 9.1)
         err = model.y - pred
         if (
-            abs(mw - float(row["Mw"])) > 0.00051
+            abs(mw - float(row["Mw"])) > 0.5 * 10 ** -len(row["Mw"].partition(".")[2]) + 1e-8
             or abs(1 - err @ err / model.norm - float(row["variance_reduction"]))
             > 0.00051
         ):
@@ -98,7 +100,7 @@ def gallery(event, raw_dirs, green, rows, out):
     counts = 0 if obs is None else len(obs.ids)
     title = f"{event['utc'][:10]}   M{float(event['mag']):.1f} {event_place(event['utc'], name.split('_', 4)[4].removesuffix('_' + event['id']).replace('_', ' '))}"
     fig = plt.figure(figsize=(9.3, 6.5 if vr is not None else 4.6))
-    fig.suptitle(title + "   ·   W-phase station fits", fontsize=13, y=0.966)
+    figure_heading(fig, title + "   ·   W-phase station fits", fontsize=13, y=0.966)
     info = f"+{m} min   ·   N={counts} stations"
     if vr is not None:
         info += f"   ·   Calculated Mw {float(row['Mw']):.2f}   ·   Azimuthal gap {float(row['azimuth_gap_deg']):.0f}°"
@@ -230,7 +232,8 @@ def gallery(event, raw_dirs, green, rows, out):
     plt.close(fig)
     table = "| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |\n|---|---:|---:|---:|---:|---|\n"
     for r in rows:
-        table += f"| +{r['minutes']} min | {r.get('stations') or 0} | {r.get('azimuth_gap_deg') or '—'} | {r.get('Mw') or '—'} | {catalog_mw} | {r['status']} |\n"
+        displayed_mw = f"{float(r['Mw']):.2f}" if r.get("Mw") else "—"
+        table += f"| +{r['minutes']} min | {r.get('stations') or 0} | {r.get('azimuth_gap_deg') or '—'} | {displayed_mw} | {catalog_mw} | {r['status']} |\n"
     page = f"# {title} · W phase\n\n{table}\n![Observed and synthetic displacement and station coverage]({figure}.png)\n\n"
     page += f"The map shows the +{m} min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion."
     if vr is not None:

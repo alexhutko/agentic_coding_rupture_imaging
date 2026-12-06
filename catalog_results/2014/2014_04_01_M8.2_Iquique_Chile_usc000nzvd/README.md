@@ -11,8 +11,8 @@ Station coverage for the M8.2 Iquique, Chile earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 8.2 | — |
-| +30 min | 9 | 122.7° | 8.138 | 8.2 | 91.9% |
-| +45 min | 19 | 60.8° | 8.130 | 8.2 | 92.0% |
+| +30 min | 9 | 122.7° | 8.14 | 8.2 | 91.9% |
+| +45 min | 19 | 60.8° | 8.13 | 8.2 | 92.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000nzvd&format=xml&includeallmagnitudes=true).
 

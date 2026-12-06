@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 106.4 | 7.127 | 7.2 | fit |
-| +30 min | 17 | 106.4 | 7.104 | 7.2 | fit |
-| +45 min | 18 | 102.7 | 7.089 | 7.2 | fit |
+| +20 min | 8 | 106.4 | 7.13 | 7.2 | fit |
+| +30 min | 17 | 106.4 | 7.10 | 7.2 | fit |
+| +45 min | 18 | 102.7 | 7.09 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30_W_phase_station_fits.png)
 

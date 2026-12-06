@@ -10,9 +10,9 @@ Station coverage for the M7.5 Yurimaguas Peru earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 86.4° | 7.513 | 7.5 | 83.3% |
-| +30 min | 17 | 80.5° | 7.505 | 7.5 | 80.2% |
-| +45 min | 25 | 80.5° | 7.506 | 7.5 | 77.8% |
+| +20 min | 9 | 86.4° | 7.51 | 7.5 | 83.3% |
+| +30 min | 17 | 80.5° | 7.50 | 7.5 | 80.2% |
+| +45 min | 25 | 80.5° | 7.51 | 7.5 | 77.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e09h&format=xml&includeallmagnitudes=true).
 

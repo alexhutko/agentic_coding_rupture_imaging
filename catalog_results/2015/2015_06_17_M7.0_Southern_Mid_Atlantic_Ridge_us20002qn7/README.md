@@ -12,7 +12,7 @@ Station coverage for the M7.0 Southern Mid Atlantic Ridge earthquake. Colors ide
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7 | — |
 | +30 min | 7 | — | insufficient records | 7 | — |
-| +45 min | 8 | 90.6° | 6.933 | 7 | 60.8% |
+| +45 min | 8 | 90.6° | 6.93 | 7 | 60.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002qn7&format=xml&includeallmagnitudes=true).
 

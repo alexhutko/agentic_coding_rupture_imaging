@@ -11,8 +11,8 @@ Station coverage for the M7.1 Point MacKenzie Alaska earthquake. Colors identify
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 7 | — |
-| +30 min | 9 | 145.4° | 7.043 | 7 | 59.8% |
-| +45 min | 11 | 84.3° | 7.054 | 7 | 65.2% |
+| +30 min | 9 | 145.4° | 7.04 | 7 | 59.8% |
+| +45 min | 11 | 84.3° | 7.05 | 7 | 65.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak018fcnsk91&format=xml&includeallmagnitudes=true).
 

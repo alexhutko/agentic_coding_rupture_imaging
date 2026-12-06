@@ -11,8 +11,8 @@ Station coverage for the M7.0 Balkanabat Turkmenistan earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 14 | 72.0° | 6.980 | 7 | 45.6% |
-| +45 min | 16 | 72.0° | 6.966 | 7 | 47.5% |
+| +30 min | 14 | 72.0° | 6.98 | 7 | 45.6% |
+| +45 min | 16 | 72.0° | 6.97 | 7 | 47.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a5m7&format=xml&includeallmagnitudes=true).
 

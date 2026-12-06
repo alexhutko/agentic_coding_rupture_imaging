@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.1 | insufficient records |
-| +30 min | 17 | 67.8 | 7.112 | 7.1 | fit |
-| +45 min | 19 | 88.2 | 7.118 | 7.1 | fit |
+| +30 min | 17 | 67.8 | 7.11 | 7.1 | fit |
+| +45 min | 19 | 88.2 | 7.12 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb_W_phase_station_fits.png)
 

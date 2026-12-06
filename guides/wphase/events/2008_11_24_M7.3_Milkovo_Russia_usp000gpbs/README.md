@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.3 | insufficient records |
-| +30 min | 11 | 132.9 | 7.293 | 7.3 | fit |
-| +45 min | 15 | 95.4 | 7.289 | 7.3 | fit |
+| +30 min | 11 | 132.9 | 7.29 | 7.3 | fit |
+| +45 min | 15 | 95.4 | 7.29 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2008_11_24_M7.3_Milkovo_Russia_usp000gpbs_W_phase_station_fits.png)
 

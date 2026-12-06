@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.2 | insufficient records |
-| +30 min | 15 | 89.5 | 7.222 | 7.2 | fit |
-| +45 min | 15 | 75.3 | 7.217 | 7.2 | fit |
+| +30 min | 15 | 89.5 | 7.22 | 7.2 | fit |
+| +45 min | 15 | 75.3 | 7.22 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41_W_phase_station_fits.png)
 

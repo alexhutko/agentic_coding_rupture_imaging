@@ -11,8 +11,8 @@ Station coverage for the M7.4 Sinabang Indonesia earthquake. Colors identify the
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.4 | — |
-| +30 min | 16 | 84.7° | 7.315 | 7.4 | 63.2% |
-| +45 min | 18 | 55.7° | 7.310 | 7.4 | 64.1% |
+| +30 min | 16 | 84.7° | 7.32 | 7.4 | 63.2% |
+| +45 min | 18 | 55.7° | 7.31 | 7.4 | 64.1% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fzau&format=xml&includeallmagnitudes=true).
 

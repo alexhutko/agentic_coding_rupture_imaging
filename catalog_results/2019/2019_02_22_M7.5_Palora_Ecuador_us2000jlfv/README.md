@@ -10,9 +10,9 @@ Station coverage for the M7.5 Palora Ecuador earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 132.0° | 7.488 | 7.5 | 80.3% |
-| +30 min | 17 | 87.2° | 7.489 | 7.5 | 81.9% |
-| +45 min | 27 | 59.1° | 7.486 | 7.5 | 81.6% |
+| +20 min | 10 | 132.0° | 7.49 | 7.5 | 80.3% |
+| +30 min | 17 | 87.2° | 7.49 | 7.5 | 81.9% |
+| +45 min | 27 | 59.1° | 7.49 | 7.5 | 81.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000jlfv&format=xml&includeallmagnitudes=true).
 

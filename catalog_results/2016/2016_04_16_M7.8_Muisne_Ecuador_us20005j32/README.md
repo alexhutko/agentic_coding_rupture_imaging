@@ -10,9 +10,9 @@ Station coverage for the M7.8 Muisne Ecuador earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 105.2° | 7.812 | 7.8 | 84.9% |
-| +30 min | 17 | 105.2° | 7.765 | 7.8 | 81.7% |
-| +45 min | 27 | 49.7° | 7.766 | 7.8 | 81.1% |
+| +20 min | 10 | 105.2° | 7.81 | 7.8 | 84.9% |
+| +30 min | 17 | 105.2° | 7.76 | 7.8 | 81.7% |
+| +45 min | 27 | 49.7° | 7.77 | 7.8 | 81.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20005j32&format=xml&includeallmagnitudes=true).
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 2 | — | — | — | insufficient records |
-| +30 min | 12 | 191.7 | 7.787 | — | fit |
-| +45 min | 16 | 140.5 | 7.800 | — | fit |
+| +30 min | 12 | 191.7 | 7.79 | — | fit |
+| +45 min | 16 | 140.5 | 7.80 | — | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd_W_phase_station_fits.png)
 

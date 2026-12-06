@@ -10,9 +10,9 @@ Station coverage for the M7.7 Sea of Okhotsk earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 97.3° | 7.648 | 7.7 | 88.0% |
-| +30 min | 22 | 97.3° | 7.641 | 7.7 | 67.4% |
-| +45 min | 28 | 66.0° | 7.641 | 7.7 | 69.8% |
+| +20 min | 10 | 97.3° | 7.65 | 7.7 | 88.0% |
+| +30 min | 22 | 97.3° | 7.64 | 7.7 | 67.4% |
+| +45 min | 28 | 66.0° | 7.64 | 7.7 | 69.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gbc0&format=xml&includeallmagnitudes=true).
 

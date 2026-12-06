@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | — | insufficient records |
-| +30 min | 10 | 93.4 | 7.276 | — | fit |
-| +45 min | 19 | 60.0 | 7.300 | — | fit |
+| +30 min | 10 | 93.4 | 7.28 | — | fit |
+| +45 min | 19 | 60.0 | 7.30 | — | fit |
 
 ![Observed and synthetic displacement and station coverage](2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc_W_phase_station_fits.png)
 

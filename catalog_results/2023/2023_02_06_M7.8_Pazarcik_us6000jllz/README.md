@@ -10,9 +10,9 @@ Station coverage for the M7.8 Pazarcik, Kahramanmaras earthquake sequence earthq
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 129.6° | 7.842 | 7.8 | 82.4% |
-| +30 min | 21 | 82.5° | 7.869 | 7.8 | 78.4% |
-| +45 min | 25 | 82.5° | 7.863 | 7.8 | 76.7% |
+| +20 min | 8 | 129.6° | 7.84 | 7.8 | 82.4% |
+| +30 min | 21 | 82.5° | 7.87 | 7.8 | 78.4% |
+| +45 min | 25 | 82.5° | 7.86 | 7.8 | 76.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000jllz&format=xml&includeallmagnitudes=true).
 

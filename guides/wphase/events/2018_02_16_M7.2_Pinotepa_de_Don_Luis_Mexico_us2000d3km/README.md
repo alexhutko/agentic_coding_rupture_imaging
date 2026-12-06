@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.2 | insufficient records |
-| +30 min | 11 | 132.5 | 7.106 | 7.2 | fit |
-| +45 min | 11 | 127.1 | 7.110 | 7.2 | fit |
+| +30 min | 11 | 132.5 | 7.11 | 7.2 | fit |
+| +45 min | 11 | 127.1 | 7.11 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km_W_phase_station_fits.png)
 

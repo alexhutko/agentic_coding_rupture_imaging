@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 123.6 | 7.666 | 7.6 | fit |
-| +30 min | 15 | 93.6 | 7.633 | 7.6 | fit |
-| +45 min | 23 | 58.1 | 7.636 | 7.6 | fit |
+| +20 min | 8 | 123.6 | 7.67 | 7.6 | fit |
+| +30 min | 15 | 93.6 | 7.63 | 7.6 | fit |
+| +45 min | 23 | 58.1 | 7.64 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p_W_phase_station_fits.png)
 

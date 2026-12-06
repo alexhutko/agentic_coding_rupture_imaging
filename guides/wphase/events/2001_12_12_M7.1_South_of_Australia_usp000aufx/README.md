@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 74.4 | 7.250 | 7.1 | fit |
-| +30 min | 17 | 68.6 | 7.254 | 7.1 | fit |
-| +45 min | 22 | 60.6 | 7.283 | 7.1 | fit |
+| +20 min | 11 | 74.4 | 7.25 | 7.1 | fit |
+| +30 min | 17 | 68.6 | 7.25 | 7.1 | fit |
+| +45 min | 22 | 60.6 | 7.28 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_12_12_M7.1_South_of_Australia_usp000aufx_W_phase_station_fits.png)
 

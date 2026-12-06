@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.4 | insufficient records |
-| +30 min | 12 | 87.7 | 7.400 | 7.4 | fit |
-| +45 min | 15 | 73.5 | 7.402 | 7.4 | fit |
+| +30 min | 12 | 87.7 | 7.40 | 7.4 | fit |
+| +45 min | 15 | 73.5 | 7.40 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_04_20_M7.4_Miyako_Japan_us6000sri7_W_phase_station_fits.png)
 

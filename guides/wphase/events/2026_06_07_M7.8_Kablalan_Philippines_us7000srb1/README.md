@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 0 | — | — | 7.8 | insufficient records |
 | +30 min | 4 | — | — | 7.8 | insufficient records |
-| +45 min | 8 | 191.6 | 7.786 | 7.8 | fit |
+| +45 min | 8 | 191.6 | 7.79 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_06_07_M7.8_Kablalan_Philippines_us7000srb1_W_phase_station_fits.png)
 

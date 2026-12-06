@@ -10,9 +10,9 @@ Station coverage for the M7.5 Rengasdengklok Indonesia earthquake. Colors identi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 93.3° | 7.496 | — | 80.0% |
-| +30 min | 24 | 40.9° | 7.485 | — | 79.5% |
-| +45 min | 28 | 40.9° | 7.484 | — | 77.9% |
+| +20 min | 11 | 93.3° | 7.50 | — | 80.0% |
+| +30 min | 24 | 40.9° | 7.49 | — | 79.5% |
+| +45 min | 28 | 40.9° | 7.48 | — | 77.9% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fj6k&format=geojson) lists no W-phase magnitude for this earthquake.
 

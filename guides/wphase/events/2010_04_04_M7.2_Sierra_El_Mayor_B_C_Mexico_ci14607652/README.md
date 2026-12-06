@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 187.1 | 7.330 | 7.3 | fit |
-| +30 min | 14 | 107.8 | 7.271 | 7.3 | fit |
-| +45 min | 19 | 80.6 | 7.267 | 7.3 | fit |
+| +20 min | 9 | 187.1 | 7.33 | 7.3 | fit |
+| +30 min | 14 | 107.8 | 7.27 | 7.3 | fit |
+| +45 min | 19 | 80.6 | 7.27 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652_W_phase_station_fits.png)
 

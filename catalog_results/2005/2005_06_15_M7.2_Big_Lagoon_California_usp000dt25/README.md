@@ -11,8 +11,8 @@ Station coverage for the M7.2 Big Lagoon California earthquake. Colors identify 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.2 | — |
-| +30 min | 15 | 105.0° | 7.382 | 7.2 | 86.3% |
-| +45 min | 18 | 96.9° | 7.380 | 7.2 | 85.8% |
+| +30 min | 15 | 105.0° | 7.38 | 7.2 | 86.3% |
+| +45 min | 18 | 96.9° | 7.38 | 7.2 | 85.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000dt25&format=xml&includeallmagnitudes=true).
 

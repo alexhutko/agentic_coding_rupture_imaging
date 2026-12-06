@@ -11,8 +11,8 @@ Station coverage for the M7.9 Denali Fault, Alaska earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.9 | — |
-| +30 min | 17 | 55.8° | 8.238 | 7.9 | 57.0% |
-| +45 min | 31 | 46.9° | 8.161 | 7.9 | 55.1% |
+| +30 min | 17 | 55.8° | 8.24 | 7.9 | 57.0% |
+| +45 min | 31 | 46.9° | 8.16 | 7.9 | 55.1% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak002e435qpj&format=xml&includeallmagnitudes=true).
 

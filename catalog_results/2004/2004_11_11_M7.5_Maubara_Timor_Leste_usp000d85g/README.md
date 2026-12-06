@@ -10,9 +10,9 @@ Station coverage for the M7.5 Maubara Timor Leste earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 96.6° | 7.434 | 7.5 | 84.5% |
-| +30 min | 12 | 69.7° | 7.426 | 7.5 | 86.2% |
-| +45 min | 17 | 69.7° | 7.418 | 7.5 | 85.6% |
+| +20 min | 8 | 96.6° | 7.43 | 7.5 | 84.5% |
+| +30 min | 12 | 69.7° | 7.43 | 7.5 | 86.2% |
+| +45 min | 17 | 69.7° | 7.42 | 7.5 | 85.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d85g&format=xml&includeallmagnitudes=true).
 

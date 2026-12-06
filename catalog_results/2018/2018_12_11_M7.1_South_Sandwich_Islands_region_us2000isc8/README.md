@@ -11,8 +11,8 @@ Station coverage for the M7.1 South Sandwich Islands region earthquake. Colors i
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 12 | 83.2° | 7.105 | 7.1 | 74.9% |
-| +45 min | 15 | 54.8° | 7.104 | 7.1 | 78.7% |
+| +30 min | 12 | 83.2° | 7.11 | 7.1 | 74.9% |
+| +45 min | 15 | 54.8° | 7.10 | 7.1 | 78.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000isc8&format=xml&includeallmagnitudes=true).
 

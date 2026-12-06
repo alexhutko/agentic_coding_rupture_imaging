@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 93.3 | 7.496 | — | fit |
-| +30 min | 24 | 40.9 | 7.485 | — | fit |
-| +45 min | 28 | 40.9 | 7.484 | — | fit |
+| +20 min | 11 | 93.3 | 7.50 | — | fit |
+| +30 min | 24 | 40.9 | 7.49 | — | fit |
+| +45 min | 28 | 40.9 | 7.48 | — | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k_W_phase_station_fits.png)
 

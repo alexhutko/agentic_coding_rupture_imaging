@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 95.3 | 7.412 | 7.4 | fit |
-| +30 min | 19 | 67.2 | 7.416 | 7.4 | fit |
-| +45 min | 22 | 67.2 | 7.417 | 7.4 | fit |
+| +20 min | 9 | 95.3 | 7.41 | 7.4 | fit |
+| +30 min | 19 | 67.2 | 7.42 | 7.4 | fit |
+| +45 min | 22 | 67.2 | 7.42 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1_W_phase_station_fits.png)
 

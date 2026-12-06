@@ -10,9 +10,9 @@ Station coverage for the M7.8 Perryville, Alaska earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 87.4° | 7.682 | 7.8 | 62.9% |
-| +30 min | 26 | 69.2° | 7.692 | 7.8 | 66.2% |
-| +45 min | 31 | 61.6° | 7.696 | 7.8 | 68.3% |
+| +20 min | 12 | 87.4° | 7.68 | 7.8 | 62.9% |
+| +30 min | 26 | 69.2° | 7.69 | 7.8 | 66.2% |
+| +45 min | 31 | 61.6° | 7.70 | 7.8 | 68.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000asvb&format=xml&includeallmagnitudes=true).
 

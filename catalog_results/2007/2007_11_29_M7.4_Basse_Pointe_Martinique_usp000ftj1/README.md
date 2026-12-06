@@ -10,9 +10,9 @@ Station coverage for the M7.4 Basse Pointe Martinique earthquake. Colors identif
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 95.3° | 7.412 | 7.4 | 65.2% |
-| +30 min | 19 | 67.2° | 7.416 | 7.4 | 62.9% |
-| +45 min | 22 | 67.2° | 7.417 | 7.4 | 67.8% |
+| +20 min | 9 | 95.3° | 7.41 | 7.4 | 65.2% |
+| +30 min | 19 | 67.2° | 7.42 | 7.4 | 62.9% |
+| +45 min | 22 | 67.2° | 7.42 | 7.4 | 67.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ftj1&format=xml&includeallmagnitudes=true).
 

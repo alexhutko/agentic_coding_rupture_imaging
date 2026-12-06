@@ -12,7 +12,7 @@ Station coverage for the M7.0 Contamana Peru earthquake. Colors identify the reg
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7 | — |
 | +30 min | 5 | — | insufficient records | 7 | — |
-| +45 min | 11 | 71.6° | 7.029 | 7 | 39.6% |
+| +45 min | 11 | 71.6° | 7.03 | 7 | 39.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j6z8&format=xml&includeallmagnitudes=true).
 

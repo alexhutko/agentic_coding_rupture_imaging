@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 74.9 | 7.807 | 7.8 | fit |
-| +30 min | 23 | 35.1 | 7.865 | 7.8 | fit |
-| +45 min | 31 | 31.2 | 7.864 | 7.8 | fit |
+| +20 min | 8 | 74.9 | 7.81 | 7.8 | fit |
+| +30 min | 23 | 35.1 | 7.87 | 7.8 | fit |
+| +45 min | 31 | 31.2 | 7.86 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0_W_phase_station_fits.png)
 

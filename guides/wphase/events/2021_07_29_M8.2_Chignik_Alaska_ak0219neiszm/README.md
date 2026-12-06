@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 103.0 | 8.045 | 8.2 | fit |
-| +30 min | 30 | 84.8 | 8.019 | 8.2 | fit |
-| +45 min | 36 | 45.8 | 8.026 | 8.2 | fit |
+| +20 min | 11 | 103.0 | 8.04 | 8.2 | fit |
+| +30 min | 30 | 84.8 | 8.02 | 8.2 | fit |
+| +45 min | 36 | 45.8 | 8.03 | 8.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_W_phase_station_fits.png)
 

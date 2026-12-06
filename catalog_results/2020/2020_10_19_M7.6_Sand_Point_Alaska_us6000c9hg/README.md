@@ -10,9 +10,9 @@ Station coverage for the M7.6 Sand Point, Alaska earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 177.0° | 7.545 | 7.6 | 76.1% |
-| +30 min | 24 | 71.5° | 7.569 | 7.6 | 60.8% |
-| +45 min | 30 | 78.8° | 7.571 | 7.6 | 72.8% |
+| +20 min | 9 | 177.0° | 7.54 | 7.6 | 76.1% |
+| +30 min | 24 | 71.5° | 7.57 | 7.6 | 60.8% |
+| +45 min | 30 | 78.8° | 7.57 | 7.6 | 72.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000c9hg&format=xml&includeallmagnitudes=true).
 

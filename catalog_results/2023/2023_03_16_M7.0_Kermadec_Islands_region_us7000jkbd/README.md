@@ -12,7 +12,7 @@ Station coverage for the M7.0 Kermadec Islands region earthquake. Colors identif
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7 | — |
 | +30 min | 7 | — | insufficient records | 7 | — |
-| +45 min | 8 | 115.2° | 6.956 | 7 | 42.2% |
+| +45 min | 8 | 115.2° | 6.96 | 7 | 42.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000jkbd&format=xml&includeallmagnitudes=true).
 

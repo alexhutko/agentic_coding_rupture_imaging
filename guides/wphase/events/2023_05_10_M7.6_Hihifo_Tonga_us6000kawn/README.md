@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.6 | insufficient records |
-| +30 min | 13 | 124.1 | 7.514 | 7.6 | fit |
-| +45 min | 20 | 63.7 | 7.514 | 7.6 | fit |
+| +30 min | 13 | 124.1 | 7.51 | 7.6 | fit |
+| +45 min | 20 | 63.7 | 7.51 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_W_phase_station_fits.png)
 

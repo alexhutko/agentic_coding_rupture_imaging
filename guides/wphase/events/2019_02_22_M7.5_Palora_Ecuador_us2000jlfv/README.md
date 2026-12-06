@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 132.0 | 7.488 | 7.5 | fit |
-| +30 min | 17 | 87.2 | 7.489 | 7.5 | fit |
-| +45 min | 27 | 59.1 | 7.486 | 7.5 | fit |
+| +20 min | 10 | 132.0 | 7.49 | 7.5 | fit |
+| +30 min | 17 | 87.2 | 7.49 | 7.5 | fit |
+| +45 min | 27 | 59.1 | 7.49 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_W_phase_station_fits.png)
 

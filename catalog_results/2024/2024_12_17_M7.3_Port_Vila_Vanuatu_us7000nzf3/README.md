@@ -11,8 +11,8 @@ Station coverage for the M7.3 Port Vila Vanuatu earthquake. Colors identify the 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.3 | — |
-| +30 min | 9 | 108.8° | 7.128 | 7.3 | 52.0% |
-| +45 min | 13 | 75.9° | 7.142 | 7.3 | 55.9% |
+| +30 min | 9 | 108.8° | 7.13 | 7.3 | 52.0% |
+| +45 min | 13 | 75.9° | 7.14 | 7.3 | 55.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000nzf3&format=xml&includeallmagnitudes=true).
 

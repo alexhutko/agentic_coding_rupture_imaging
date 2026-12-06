@@ -10,9 +10,9 @@ Station coverage for the M7.2 Murghob Tajikistan earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 122.7° | 7.195 | 7.2 | 86.5% |
-| +30 min | 18 | 81.5° | 7.259 | 7.2 | 71.4% |
-| +45 min | 21 | 81.5° | 7.253 | 7.2 | 72.2% |
+| +20 min | 11 | 122.7° | 7.20 | 7.2 | 86.5% |
+| +30 min | 18 | 81.5° | 7.26 | 7.2 | 71.4% |
+| +45 min | 21 | 81.5° | 7.25 | 7.2 | 72.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us100044k6&format=xml&includeallmagnitudes=true).
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 110.4 | 7.451 | 7.5 | fit |
-| +30 min | 23 | 44.6 | 7.452 | 7.5 | fit |
-| +45 min | 25 | 44.6 | 7.452 | 7.5 | fit |
+| +20 min | 11 | 110.4 | 7.45 | 7.5 | fit |
+| +30 min | 23 | 44.6 | 7.45 | 7.5 | fit |
+| +45 min | 25 | 44.6 | 7.45 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp_W_phase_station_fits.png)
 

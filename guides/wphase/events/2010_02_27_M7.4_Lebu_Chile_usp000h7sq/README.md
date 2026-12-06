@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | — | insufficient records |
 | +30 min | 4 | — | — | — | insufficient records |
-| +45 min | 13 | 99.9 | 9.219 | — | fit |
+| +45 min | 13 | 99.9 | 9.22 | — | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_02_27_M7.4_Lebu_Chile_usp000h7sq_W_phase_station_fits.png)
 

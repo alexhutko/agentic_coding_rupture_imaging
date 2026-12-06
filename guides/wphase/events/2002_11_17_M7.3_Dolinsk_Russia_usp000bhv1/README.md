@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 115.9 | 7.264 | 7.3 | fit |
-| +30 min | 16 | 78.4 | 7.255 | 7.3 | fit |
-| +45 min | 21 | 48.3 | 7.253 | 7.3 | fit |
+| +20 min | 9 | 115.9 | 7.26 | 7.3 | fit |
+| +30 min | 16 | 78.4 | 7.25 | 7.3 | fit |
+| +45 min | 21 | 48.3 | 7.25 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_W_phase_station_fits.png)
 

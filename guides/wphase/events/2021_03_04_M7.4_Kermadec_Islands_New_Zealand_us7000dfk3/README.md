@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.4 | insufficient records |
-| +30 min | 11 | 116.6 | 7.551 | 7.4 | fit |
-| +45 min | 17 | 58.8 | 7.509 | 7.4 | fit |
+| +30 min | 11 | 116.6 | 7.55 | 7.4 | fit |
+| +45 min | 17 | 58.8 | 7.51 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3_W_phase_station_fits.png)
 

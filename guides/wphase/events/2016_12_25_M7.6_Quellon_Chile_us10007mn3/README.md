@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.6 | insufficient records |
-| +30 min | 15 | 75.0 | 7.526 | 7.6 | fit |
-| +45 min | 23 | 48.8 | 7.516 | 7.6 | fit |
+| +30 min | 15 | 75.0 | 7.53 | 7.6 | fit |
+| +45 min | 23 | 48.8 | 7.52 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2016_12_25_M7.6_Quellon_Chile_us10007mn3_W_phase_station_fits.png)
 

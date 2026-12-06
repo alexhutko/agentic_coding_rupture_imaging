@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 246.4 | 7.271 | 7.1 | poor coverage or fit |
-| +30 min | 16 | 129.2 | 7.237 | 7.1 | fit |
-| +45 min | 22 | 67.4 | 7.227 | 7.1 | fit |
+| +20 min | 8 | 246.4 | 7.27 | 7.1 | poor coverage or fit |
+| +30 min | 16 | 129.2 | 7.24 | 7.1 | fit |
+| +45 min | 22 | 67.4 | 7.23 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2011_10_23_M7.1_Van_Turkey_usp000j9rr_W_phase_station_fits.png)
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 123.7 | 7.942 | 8 | fit |
-| +30 min | 25 | 89.2 | 7.967 | 8 | fit |
-| +45 min | 27 | 64.9 | 7.974 | 8 | fit |
+| +20 min | 9 | 123.7 | 7.94 | 8 | fit |
+| +30 min | 25 | 89.2 | 7.97 | 8 | fit |
+| +45 min | 27 | 64.9 | 7.97 | 8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_01_13_M8.1_Kuril_Islands_usp000f2ab_W_phase_station_fits.png)
 

@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 0 | — | — | — | insufficient records |
 | +30 min | 1 | — | — | — | insufficient records |
-| +45 min | 9 | 136.0 | 7.498 | — | fit |
+| +45 min | 9 | 136.0 | 7.50 | — | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp_W_phase_station_fits.png)
 

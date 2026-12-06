@@ -10,9 +10,9 @@ Station coverage for the M7.3 New Britain region Papua New Guinea earthquake. Co
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 115.1° | 7.456 | — | 82.6% |
-| +30 min | 12 | 106.4° | 7.447 | — | 82.9% |
-| +45 min | 13 | 106.4° | 7.418 | — | 68.8% |
+| +20 min | 10 | 115.1° | 7.46 | — | 82.6% |
+| +30 min | 12 | 106.4° | 7.45 | — | 82.9% |
+| +45 min | 13 | 106.4° | 7.42 | — | 68.8% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hfku&format=geojson) lists no W-phase magnitude for this earthquake.
 

@@ -11,8 +11,8 @@ Station coverage for the M7.6 Drake Passage earthquake. Colors identify the regi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7.6 | — |
-| +30 min | 12 | 81.2° | 7.986 | 7.6 | 86.5% |
-| +45 min | 20 | 47.6° | 7.993 | 7.6 | 87.3% |
+| +30 min | 12 | 81.2° | 7.99 | 7.6 | 86.5% |
+| +45 min | 20 | 47.6° | 7.99 | 7.6 | 87.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rgf4&format=xml&includeallmagnitudes=true).
 

@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7 | insufficient records |
 | +30 min | 7 | — | — | 7 | insufficient records |
-| +45 min | 9 | 91.8 | 7.034 | 7 | fit |
+| +45 min | 9 | 91.8 | 7.03 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_06_20_M7.1_Cruzeiro_do_Sul_Brazil_usp000c0ag_W_phase_station_fits.png)
 

@@ -11,8 +11,8 @@ Station coverage for the M7.0 Java Indonesia earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 10 | 78.3° | 7.062 | 7 | 91.6% |
-| +45 min | 12 | 78.3° | 7.062 | 7 | 86.8% |
+| +30 min | 10 | 78.3° | 7.06 | 7 | 91.6% |
+| +45 min | 12 | 78.3° | 7.06 | 7 | 86.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000k49j&format=xml&includeallmagnitudes=true).
 

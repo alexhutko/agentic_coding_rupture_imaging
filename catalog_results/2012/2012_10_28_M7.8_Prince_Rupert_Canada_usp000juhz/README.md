@@ -10,9 +10,9 @@ Station coverage for the M7.8 Prince Rupert Canada earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 101.5° | 7.711 | 7.8 | 51.9% |
-| +30 min | 18 | 61.4° | 7.671 | 7.8 | 77.1% |
-| +45 min | 30 | 37.9° | 7.745 | 7.8 | 75.5% |
+| +20 min | 12 | 101.5° | 7.71 | 7.8 | 51.9% |
+| +30 min | 18 | 61.4° | 7.67 | 7.8 | 77.1% |
+| +45 min | 30 | 37.9° | 7.75 | 7.8 | 75.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000juhz&format=xml&includeallmagnitudes=true).
 

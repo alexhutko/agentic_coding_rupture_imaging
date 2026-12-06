@@ -11,8 +11,8 @@ Station coverage for the M7.6 Aitape Papua New Guinea earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 7.5 | — |
-| +30 min | 14 | 94.5° | 7.460 | 7.5 | 75.2% |
-| +45 min | 19 | 94.5° | 7.462 | 7.5 | 76.5% |
+| +30 min | 14 | 94.5° | 7.46 | 7.5 | 75.2% |
+| +45 min | 19 | 94.5° | 7.46 | 7.5 | 76.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bbpf&format=xml&includeallmagnitudes=true).
 

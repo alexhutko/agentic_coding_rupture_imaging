@@ -10,9 +10,9 @@ Station coverage for the M9.1 Great Tohoku, Japan earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 108.6° | 9.087 | 9.1 | 85.0% |
-| +30 min | 40 | 47.8° | 9.047 | 9.1 | 65.3% |
-| +45 min | 63 | 29.6° | 9.036 | 9.1 | 69.9% |
+| +20 min | 8 | 108.6° | 9.09 | 9.1 | 85.0% |
+| +30 min | 40 | 47.8° | 9.05 | 9.1 | 65.3% |
+| +45 min | 63 | 29.6° | 9.04 | 9.1 | 69.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20110311054624120_30&format=xml&includeallmagnitudes=true).
 

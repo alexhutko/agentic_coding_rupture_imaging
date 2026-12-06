@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 92.4 | 7.006 | 7 | fit |
-| +30 min | 15 | 65.2 | 7.012 | 7 | fit |
-| +45 min | 15 | 65.2 | 7.023 | 7 | fit |
+| +20 min | 11 | 92.4 | 7.01 | 7 | fit |
+| +30 min | 15 | 65.2 | 7.01 | 7 | fit |
+| +45 min | 15 | 65.2 | 7.02 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_10_22_M7.0_Nagqu_China_us6000u43g_W_phase_station_fits.png)
 

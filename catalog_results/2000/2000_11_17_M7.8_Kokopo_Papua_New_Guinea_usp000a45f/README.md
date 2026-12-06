@@ -10,9 +10,9 @@ Station coverage for the M7.8 Kokopo Papua New Guinea earthquake. Colors identif
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 102.4° | 7.628 | 7.5 | 56.5% |
-| +30 min | 18 | 108.3° | 7.598 | 7.5 | 82.0% |
-| +45 min | 25 | 107.5° | 7.587 | 7.5 | 82.7% |
+| +20 min | 9 | 102.4° | 7.63 | 7.5 | 56.5% |
+| +30 min | 18 | 108.3° | 7.60 | 7.5 | 82.0% |
+| +45 min | 25 | 107.5° | 7.59 | 7.5 | 82.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a45f&format=xml&includeallmagnitudes=true).
 

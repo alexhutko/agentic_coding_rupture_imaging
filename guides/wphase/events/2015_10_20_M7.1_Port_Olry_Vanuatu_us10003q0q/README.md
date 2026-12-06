@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.1 | insufficient records |
-| +30 min | 14 | 108.5 | 7.096 | 7.1 | fit |
-| +45 min | 15 | 84.8 | 7.100 | 7.1 | fit |
+| +30 min | 14 | 108.5 | 7.10 | 7.1 | fit |
+| +45 min | 15 | 84.8 | 7.10 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q_W_phase_station_fits.png)
 

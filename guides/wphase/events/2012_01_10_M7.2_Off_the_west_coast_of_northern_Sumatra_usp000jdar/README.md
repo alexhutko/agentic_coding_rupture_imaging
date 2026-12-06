@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 222.7 | 7.223 | 7.2 | poor coverage or fit |
-| +30 min | 22 | 84.4 | 7.270 | 7.2 | fit |
-| +45 min | 24 | 84.4 | 7.135 | 7.2 | fit |
+| +20 min | 8 | 222.7 | 7.22 | 7.2 | poor coverage or fit |
+| +30 min | 22 | 84.4 | 7.27 | 7.2 | fit |
+| +45 min | 24 | 84.4 | 7.13 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar_W_phase_station_fits.png)
 

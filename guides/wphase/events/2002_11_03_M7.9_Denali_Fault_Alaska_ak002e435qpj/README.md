@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.9 | insufficient records |
-| +30 min | 17 | 55.8 | 8.238 | 7.9 | fit |
-| +45 min | 31 | 46.9 | 8.161 | 7.9 | fit |
+| +30 min | 17 | 55.8 | 8.24 | 7.9 | fit |
+| +45 min | 31 | 46.9 | 8.16 | 7.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_W_phase_station_fits.png)
 

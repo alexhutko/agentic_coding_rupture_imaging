@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 6.9 | insufficient records |
-| +30 min | 9 | 190.5 | 6.944 | 6.9 | fit |
-| +45 min | 12 | 190.5 | 6.945 | 6.9 | fit |
+| +30 min | 9 | 190.5 | 6.94 | 6.9 | fit |
+| +45 min | 12 | 190.5 | 6.95 | 6.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_10_09_M7.0_Masachapa_Nicaragua_usp000d63h_W_phase_station_fits.png)
 

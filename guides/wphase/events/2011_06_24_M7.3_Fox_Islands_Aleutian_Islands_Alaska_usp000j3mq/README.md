@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.3 | insufficient records |
-| +30 min | 9 | 164.2 | 7.299 | 7.3 | fit |
-| +45 min | 12 | 94.2 | 7.307 | 7.3 | fit |
+| +30 min | 9 | 164.2 | 7.30 | 7.3 | fit |
+| +45 min | 12 | 94.2 | 7.31 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq_W_phase_station_fits.png)
 

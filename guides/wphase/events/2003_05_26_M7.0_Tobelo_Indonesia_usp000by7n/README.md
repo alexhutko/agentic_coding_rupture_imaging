@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 136.4 | 6.979 | 6.9 | fit |
-| +30 min | 17 | 77.1 | 6.984 | 6.9 | fit |
-| +45 min | 20 | 64.0 | 6.968 | 6.9 | fit |
+| +20 min | 8 | 136.4 | 6.98 | 6.9 | fit |
+| +30 min | 17 | 77.1 | 6.98 | 6.9 | fit |
+| +45 min | 20 | 64.0 | 6.97 | 6.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n_W_phase_station_fits.png)
 

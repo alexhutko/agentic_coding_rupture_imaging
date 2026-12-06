@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 76.2 | 7.808 | 7.8 | fit |
-| +30 min | 25 | 69.0 | 7.762 | 7.8 | fit |
-| +45 min | 35 | 69.0 | 7.763 | 7.8 | fit |
+| +20 min | 12 | 76.2 | 7.81 | 7.8 | fit |
+| +30 min | 25 | 69.0 | 7.76 | 7.8 | fit |
+| +45 min | 35 | 69.0 | 7.76 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_W_phase_station_fits.png)
 

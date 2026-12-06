@@ -12,7 +12,7 @@ Station coverage for the M7.0 Pangai Tonga earthquake. Colors identify the regio
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7 | — |
 | +30 min | 5 | — | insufficient records | 7 | — |
-| +45 min | 8 | 107.0° | 7.178 | 7 | 88.4% |
+| +45 min | 8 | 107.0° | 7.18 | 7 | 88.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pntq&format=xml&includeallmagnitudes=true).
 

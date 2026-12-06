@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 1 | — | — | 7.4 | insufficient records |
-| +30 min | 10 | 102.7 | 7.600 | 7.4 | fit |
-| +45 min | 19 | 68.6 | 7.516 | 7.4 | fit |
+| +30 min | 10 | 102.7 | 7.60 | 7.4 | fit |
+| +45 min | 19 | 68.6 | 7.52 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl_W_phase_station_fits.png)
 

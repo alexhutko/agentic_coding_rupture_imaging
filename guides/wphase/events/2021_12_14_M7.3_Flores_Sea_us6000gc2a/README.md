@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 73.6 | 7.543 | 7.3 | fit |
-| +30 min | 24 | 42.5 | 7.521 | 7.3 | fit |
-| +45 min | 28 | 35.2 | 7.502 | 7.3 | fit |
+| +20 min | 9 | 73.6 | 7.54 | 7.3 | fit |
+| +30 min | 24 | 42.5 | 7.52 | 7.3 | fit |
+| +45 min | 28 | 35.2 | 7.50 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_12_14_M7.3_Flores_Sea_us6000gc2a_W_phase_station_fits.png)
 

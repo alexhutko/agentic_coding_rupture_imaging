@@ -10,9 +10,9 @@ Station coverage for the M7.1 Van Turkey earthquake. Colors identify the regiona
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 246.4° | poor coverage or fit | 7.1 | 80.5% |
-| +30 min | 16 | 129.2° | 7.237 | 7.1 | 77.0% |
-| +45 min | 22 | 67.4° | 7.227 | 7.1 | 76.2% |
+| +20 min | 8 | 246.4° | 7.27 (poor coverage or fit) | 7.1 | 80.5% |
+| +30 min | 16 | 129.2° | 7.24 | 7.1 | 77.0% |
+| +45 min | 22 | 67.4° | 7.23 | 7.1 | 76.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j9rr&format=xml&includeallmagnitudes=true).
 

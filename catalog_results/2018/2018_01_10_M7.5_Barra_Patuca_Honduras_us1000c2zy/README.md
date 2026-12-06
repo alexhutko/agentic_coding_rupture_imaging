@@ -10,9 +10,9 @@ Station coverage for the M7.5 Barra Patuca Honduras earthquake. Colors identify 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 137.2° | 7.544 | 7.5 | 88.8% |
-| +30 min | 27 | 74.6° | 7.522 | 7.5 | 85.4% |
-| +45 min | 31 | 43.1° | 7.575 | 7.5 | 81.7% |
+| +20 min | 14 | 137.2° | 7.54 | 7.5 | 88.8% |
+| +30 min | 27 | 74.6° | 7.52 | 7.5 | 85.4% |
+| +45 min | 31 | 43.1° | 7.58 | 7.5 | 81.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000c2zy&format=xml&includeallmagnitudes=true).
 

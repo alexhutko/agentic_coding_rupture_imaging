@@ -11,8 +11,8 @@ Station coverage for the M7.9 Bengkulu Indonesia earthquake. Colors identify the
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 8.1 | — |
-| +30 min | 21 | 43.9° | 7.894 | 8.1 | 57.9% |
-| +45 min | 31 | 29.5° | 7.859 | 8.1 | 57.5% |
+| +30 min | 21 | 43.9° | 7.89 | 8.1 | 57.9% |
+| +45 min | 31 | 29.5° | 7.86 | 8.1 | 57.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009txv&format=xml&includeallmagnitudes=true).
 

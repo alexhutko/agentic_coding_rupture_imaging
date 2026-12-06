@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 103.2 | 7.945 | 8.1 | fit |
-| +30 min | 18 | 101.8 | 7.977 | 8.1 | fit |
-| +45 min | 31 | 57.1 | 7.972 | 8.1 | fit |
+| +20 min | 10 | 103.2 | 7.95 | 8.1 | fit |
+| +30 min | 18 | 101.8 | 7.98 | 8.1 | fit |
+| +45 min | 31 | 57.1 | 7.97 | 8.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_09_29_M8.1_Samoa_usp000h1ys_W_phase_station_fits.png)
 

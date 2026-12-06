@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 18 | 66.8 | 7.882 | 8 | fit |
-| +30 min | 37 | 37.3 | 7.859 | 8 | fit |
-| +45 min | 54 | 25.6 | 7.823 | 8 | fit |
+| +20 min | 18 | 66.8 | 7.88 | 8 | fit |
+| +30 min | 37 | 37.3 | 7.86 | 8 | fit |
+| +45 min | 54 | 25.6 | 7.82 | 8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2008_05_12_M7.9_Wenchuan_usp000g650_W_phase_station_fits.png)
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 110.0 | 7.571 | 7.6 | fit |
-| +30 min | 26 | 50.1 | 7.584 | 7.6 | fit |
-| +45 min | 30 | 50.1 | 7.583 | 7.6 | fit |
+| +20 min | 10 | 110.0 | 7.57 | 7.6 | fit |
+| +30 min | 26 | 50.1 | 7.58 | 7.6 | fit |
+| +45 min | 30 | 50.1 | 7.58 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h_W_phase_station_fits.png)
 

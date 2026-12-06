@@ -10,9 +10,9 @@ Station coverage for the M7.2 Luganville Vanuatu earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 122.2° | 7.175 | 7.2 | 87.7% |
-| +30 min | 14 | 104.8° | 7.172 | 7.2 | 87.0% |
-| +45 min | 21 | 54.1° | 7.172 | 7.2 | 82.2% |
+| +20 min | 9 | 122.2° | 7.17 | 7.2 | 87.7% |
+| +30 min | 14 | 104.8° | 7.17 | 7.2 | 87.0% |
+| +45 min | 21 | 54.1° | 7.17 | 7.2 | 82.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fhm9&format=xml&includeallmagnitudes=true).
 

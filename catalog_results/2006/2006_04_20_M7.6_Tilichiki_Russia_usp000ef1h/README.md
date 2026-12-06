@@ -10,9 +10,9 @@ Station coverage for the M7.6 Tilichiki Russia earthquake. Colors identify the r
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 110.0° | 7.571 | 7.6 | 87.3% |
-| +30 min | 26 | 50.1° | 7.584 | 7.6 | 82.8% |
-| +45 min | 30 | 50.1° | 7.583 | 7.6 | 83.7% |
+| +20 min | 10 | 110.0° | 7.57 | 7.6 | 87.3% |
+| +30 min | 26 | 50.1° | 7.58 | 7.6 | 82.8% |
+| +45 min | 30 | 50.1° | 7.58 | 7.6 | 83.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ef1h&format=xml&includeallmagnitudes=true).
 

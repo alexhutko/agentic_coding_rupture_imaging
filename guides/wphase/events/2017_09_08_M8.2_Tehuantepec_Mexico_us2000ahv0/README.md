@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 188.6 | 8.069 | 8.2 | fit |
-| +30 min | 20 | 49.8 | 8.171 | 8.2 | fit |
-| +45 min | 32 | 22.5 | 8.176 | 8.2 | fit |
+| +20 min | 10 | 188.6 | 8.07 | 8.2 | fit |
+| +30 min | 20 | 49.8 | 8.17 | 8.2 | fit |
+| +45 min | 32 | 22.5 | 8.18 | 8.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_W_phase_station_fits.png)
 

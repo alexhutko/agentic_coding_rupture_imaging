@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 81.3 | 7.685 | 7.7 | fit |
-| +30 min | 24 | 63.1 | 7.682 | 7.7 | fit |
-| +45 min | 34 | 62.8 | 7.681 | 7.7 | fit |
+| +20 min | 12 | 81.3 | 7.68 | 7.7 | fit |
+| +30 min | 24 | 63.1 | 7.68 | 7.7 | fit |
+| +45 min | 34 | 62.8 | 7.68 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42_W_phase_station_fits.png)
 

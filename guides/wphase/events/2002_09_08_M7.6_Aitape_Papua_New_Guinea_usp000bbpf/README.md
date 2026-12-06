@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | 7.5 | insufficient records |
-| +30 min | 14 | 94.5 | 7.460 | 7.5 | fit |
-| +45 min | 19 | 94.5 | 7.462 | 7.5 | fit |
+| +30 min | 14 | 94.5 | 7.46 | 7.5 | fit |
+| +45 min | 19 | 94.5 | 7.46 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2002_09_08_M7.6_Aitape_Papua_New_Guinea_usp000bbpf_W_phase_station_fits.png)
 

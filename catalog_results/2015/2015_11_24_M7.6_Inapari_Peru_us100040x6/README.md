@@ -10,9 +10,9 @@ Station coverage for the M7.6 Inapari Peru earthquake. Colors identify the regio
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 113.9° | 7.699 | 7.6 | 60.0% |
-| +30 min | 15 | 59.7° | 7.700 | 7.6 | 56.6% |
-| +45 min | 20 | 59.5° | 7.693 | 7.6 | 56.7% |
+| +20 min | 8 | 113.9° | 7.70 | 7.6 | 60.0% |
+| +30 min | 15 | 59.7° | 7.70 | 7.6 | 56.6% |
+| +45 min | 20 | 59.5° | 7.69 | 7.6 | 56.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us100040x6&format=xml&includeallmagnitudes=true).
 

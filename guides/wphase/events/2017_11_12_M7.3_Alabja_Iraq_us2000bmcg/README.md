@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 99.8 | 7.373 | 7.3 | fit |
-| +30 min | 19 | 78.7 | 7.382 | 7.3 | fit |
-| +45 min | 25 | 78.7 | 7.378 | 7.3 | fit |
+| +20 min | 8 | 99.8 | 7.37 | 7.3 | fit |
+| +30 min | 19 | 78.7 | 7.38 | 7.3 | fit |
+| +45 min | 25 | 78.7 | 7.38 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2017_11_12_M7.3_Alabja_Iraq_us2000bmcg_W_phase_station_fits.png)
 

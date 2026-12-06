@@ -12,7 +12,7 @@ Station coverage for the M7.1 Inapari Peru earthquake. Colors identify the regio
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.1 | — |
 | +30 min | 6 | — | insufficient records | 7.1 | — |
-| +45 min | 8 | 75.6° | 7.096 | 7.1 | 37.7% |
+| +45 min | 8 | 75.6° | 7.10 | 7.1 | 37.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000ggj4&format=xml&includeallmagnitudes=true).
 

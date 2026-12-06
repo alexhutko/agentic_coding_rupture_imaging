@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7 | insufficient records |
-| +30 min | 11 | 78.7 | 7.322 | 7 | fit |
-| +45 min | 15 | 78.7 | 7.361 | 7 | fit |
+| +30 min | 11 | 78.7 | 7.32 | 7 | fit |
+| +45 min | 15 | 78.7 | 7.36 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9_W_phase_station_fits.png)
 

@@ -11,8 +11,8 @@ Station coverage for the M8.2 Fiji earthquake. Colors identify the regional arra
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 8.2 | — |
-| +30 min | 15 | 71.9° | 8.187 | 8.2 | 86.1% |
-| +45 min | 27 | 41.2° | 8.192 | 8.2 | 84.6% |
+| +30 min | 15 | 71.9° | 8.19 | 8.2 | 86.1% |
+| +45 min | 27 | 41.2° | 8.19 | 8.2 | 84.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000gcii&format=xml&includeallmagnitudes=true).
 

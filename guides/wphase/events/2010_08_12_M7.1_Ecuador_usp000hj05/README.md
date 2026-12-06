@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 129.9 | 7.060 | 7.1 | fit |
-| +30 min | 13 | 87.4 | 7.062 | 7.1 | fit |
-| +45 min | 15 | 87.4 | 7.066 | 7.1 | fit |
+| +20 min | 10 | 129.9 | 7.06 | 7.1 | fit |
+| +30 min | 13 | 87.4 | 7.06 | 7.1 | fit |
+| +45 min | 15 | 87.4 | 7.07 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_08_12_M7.1_Ecuador_usp000hj05_W_phase_station_fits.png)
 

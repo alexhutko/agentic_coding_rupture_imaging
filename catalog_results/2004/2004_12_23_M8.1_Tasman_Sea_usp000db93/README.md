@@ -10,9 +10,9 @@ Station coverage for the M8.1 Tasman Sea earthquake. Colors identify the regiona
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 115.8° | 8.161 | 8.1 | 66.0% |
-| +30 min | 22 | 67.9° | 8.189 | 8.1 | 64.7% |
-| +45 min | 35 | 35.4° | 8.140 | 8.1 | 57.1% |
+| +20 min | 10 | 115.8° | 8.16 | 8.1 | 66.0% |
+| +30 min | 22 | 67.9° | 8.19 | 8.1 | 64.7% |
+| +45 min | 35 | 35.4° | 8.14 | 8.1 | 57.1% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000db93&format=xml&includeallmagnitudes=true).
 

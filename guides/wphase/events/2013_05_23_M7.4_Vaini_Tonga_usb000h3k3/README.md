@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.4 | insufficient records |
-| +30 min | 9 | 132.7 | 7.377 | 7.4 | fit |
-| +45 min | 13 | 49.7 | 7.381 | 7.4 | fit |
+| +30 min | 9 | 132.7 | 7.38 | 7.4 | fit |
+| +45 min | 13 | 49.7 | 7.38 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_W_phase_station_fits.png)
 

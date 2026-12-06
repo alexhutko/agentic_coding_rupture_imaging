@@ -10,9 +10,9 @@ Station coverage for the M7.7 Tocopilla Chile earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 88.6° | 7.658 | 7.8 | 77.3% |
-| +30 min | 19 | 74.1° | 7.720 | 7.8 | 73.9% |
-| +45 min | 29 | 59.8° | 7.724 | 7.8 | 71.7% |
+| +20 min | 8 | 88.6° | 7.66 | 7.8 | 77.3% |
+| +30 min | 19 | 74.1° | 7.72 | 7.8 | 73.9% |
+| +45 min | 29 | 59.8° | 7.72 | 7.8 | 71.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fshy&format=xml&includeallmagnitudes=true).
 

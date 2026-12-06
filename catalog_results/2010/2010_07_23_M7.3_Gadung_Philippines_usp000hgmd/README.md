@@ -10,9 +10,9 @@ Station coverage for the M7.3 Gadung Philippines earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 86.1° | 7.257 | 7.3 | 87.0% |
-| +30 min | 16 | 86.1° | 7.254 | 7.3 | 65.6% |
-| +45 min | 18 | 57.9° | 7.242 | 7.3 | 48.9% |
+| +20 min | 10 | 86.1° | 7.26 | 7.3 | 87.0% |
+| +30 min | 16 | 86.1° | 7.25 | 7.3 | 65.6% |
+| +45 min | 18 | 57.9° | 7.24 | 7.3 | 48.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hgmd&format=xml&includeallmagnitudes=true).
 

@@ -11,8 +11,8 @@ Station coverage for the M7.3 Milkovo Russia earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.3 | — |
-| +30 min | 11 | 132.9° | 7.293 | 7.3 | 74.6% |
-| +45 min | 15 | 95.4° | 7.289 | 7.3 | 76.9% |
+| +30 min | 11 | 132.9° | 7.29 | 7.3 | 74.6% |
+| +45 min | 15 | 95.4° | 7.29 | 7.3 | 76.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gpbs&format=xml&includeallmagnitudes=true).
 

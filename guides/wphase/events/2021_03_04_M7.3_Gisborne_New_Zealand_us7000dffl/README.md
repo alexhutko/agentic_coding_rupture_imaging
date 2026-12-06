@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 121.7 | 7.448 | 7.3 | fit |
-| +30 min | 21 | 95.4 | 7.420 | 7.3 | fit |
-| +45 min | 23 | 50.8 | 7.439 | 7.3 | fit |
+| +20 min | 11 | 121.7 | 7.45 | 7.3 | fit |
+| +30 min | 21 | 95.4 | 7.42 | 7.3 | fit |
+| +45 min | 23 | 50.8 | 7.44 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl_W_phase_station_fits.png)
 

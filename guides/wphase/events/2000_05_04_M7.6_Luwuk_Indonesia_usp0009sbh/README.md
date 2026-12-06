@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 120.5 | 7.920 | 7.5 | fit |
-| +30 min | 18 | 86.9 | 7.913 | 7.5 | fit |
-| +45 min | 26 | 63.7 | 7.901 | 7.5 | fit |
+| +20 min | 9 | 120.5 | 7.92 | 7.5 | fit |
+| +30 min | 18 | 86.9 | 7.91 | 7.5 | fit |
+| +45 min | 26 | 63.7 | 7.90 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_W_phase_station_fits.png)
 

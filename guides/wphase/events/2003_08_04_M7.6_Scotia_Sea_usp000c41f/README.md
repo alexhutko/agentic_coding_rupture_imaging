@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.5 | insufficient records |
-| +30 min | 15 | 94.7 | 7.456 | 7.5 | fit |
-| +45 min | 31 | 41.3 | 7.446 | 7.5 | fit |
+| +30 min | 15 | 94.7 | 7.46 | 7.5 | fit |
+| +45 min | 31 | 41.3 | 7.45 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_08_04_M7.6_Scotia_Sea_usp000c41f_W_phase_station_fits.png)
 

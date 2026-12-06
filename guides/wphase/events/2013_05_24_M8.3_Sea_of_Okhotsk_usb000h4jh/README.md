@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | 8.3 | insufficient records |
-| +30 min | 14 | 80.5 | 8.325 | 8.3 | fit |
-| +45 min | 30 | 75.4 | 8.322 | 8.3 | fit |
+| +30 min | 14 | 80.5 | 8.32 | 8.3 | fit |
+| +45 min | 30 | 75.4 | 8.32 | 8.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_W_phase_station_fits.png)
 

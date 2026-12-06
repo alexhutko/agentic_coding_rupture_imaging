@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.1 | insufficient records |
-| +30 min | 9 | 84.0 | 7.156 | 7.1 | fit |
-| +45 min | 14 | 84.0 | 7.093 | 7.1 | fit |
+| +30 min | 9 | 84.0 | 7.16 | 7.1 | fit |
+| +45 min | 14 | 84.0 | 7.09 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q_W_phase_station_fits.png)
 

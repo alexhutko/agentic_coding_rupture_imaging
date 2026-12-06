@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.1 | insufficient records |
 | +30 min | 4 | — | — | 7.1 | insufficient records |
-| +45 min | 8 | 92.8 | 7.443 | 7.1 | fit |
+| +45 min | 8 | 92.8 | 7.44 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq_W_phase_station_fits.png)
 

@@ -10,9 +10,9 @@ Station coverage for the M8.1 Solomon Islands earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 177.1° | 8.125 | 8.1 | 65.3% |
-| +30 min | 20 | 85.2° | 8.070 | 8.1 | 52.5% |
-| +45 min | 29 | 54.0° | 8.035 | 8.1 | 51.3% |
+| +20 min | 8 | 177.1° | 8.12 | 8.1 | 65.3% |
+| +30 min | 20 | 85.2° | 8.07 | 8.1 | 52.5% |
+| +45 min | 29 | 54.0° | 8.04 | 8.1 | 51.3% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000f83m&format=xml&includeallmagnitudes=true).
 

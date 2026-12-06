@@ -10,9 +10,9 @@ Station coverage for the M7.3 Carupano Venezuela earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 80.3° | 7.230 | 7.3 | 74.5% |
-| +30 min | 16 | 80.3° | 7.219 | 7.3 | 71.3% |
-| +45 min | 16 | 80.3° | 7.231 | 7.3 | 73.5% |
+| +20 min | 8 | 80.3° | 7.23 | 7.3 | 74.5% |
+| +30 min | 16 | 80.3° | 7.22 | 7.3 | 71.3% |
+| +45 min | 16 | 80.3° | 7.23 | 7.3 | 73.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000gez7&format=xml&includeallmagnitudes=true).
 

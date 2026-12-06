@@ -12,7 +12,7 @@ Station coverage for the M7.1 Levuka Fiji earthquake. Colors identify the region
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7 | — |
 | +30 min | 4 | — | insufficient records | 7 | — |
-| +45 min | 10 | 137.7° | 7.037 | 7 | 90.6% |
+| +45 min | 10 | 137.7° | 7.04 | 7 | 90.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d06s&format=xml&includeallmagnitudes=true).
 

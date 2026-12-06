@@ -11,8 +11,8 @@ Station coverage for the M7.2 Coyuquilla Norte Mexico earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.2 | — |
-| +30 min | 15 | 89.5° | 7.222 | 7.2 | 57.6% |
-| +45 min | 15 | 75.3° | 7.217 | 7.2 | 72.4% |
+| +30 min | 15 | 89.5° | 7.22 | 7.2 | 57.6% |
+| +45 min | 15 | 75.3° | 7.22 | 7.2 | 72.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000pq41&format=xml&includeallmagnitudes=true).
 

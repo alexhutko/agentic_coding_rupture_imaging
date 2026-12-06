@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 15 | 53.2 | 7.623 | 7.6 | fit |
-| +30 min | 30 | 42.8 | 7.609 | 7.6 | fit |
-| +45 min | 33 | 42.8 | 7.612 | 7.6 | fit |
+| +20 min | 15 | 53.2 | 7.62 | 7.6 | fit |
+| +30 min | 30 | 42.8 | 7.61 | 7.6 | fit |
+| +45 min | 33 | 42.8 | 7.61 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_08_31_M7.6_Sulangan_Philippines_usp000jr83_W_phase_station_fits.png)
 

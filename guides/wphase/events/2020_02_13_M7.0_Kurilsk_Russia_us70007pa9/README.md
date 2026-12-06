@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7 | insufficient records |
-| +30 min | 9 | 157.7 | 6.916 | 7 | fit |
-| +45 min | 9 | 157.7 | 6.918 | 7 | fit |
+| +30 min | 9 | 157.7 | 6.92 | 7 | fit |
+| +45 min | 9 | 157.7 | 6.92 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2020_02_13_M7.0_Kurilsk_Russia_us70007pa9_W_phase_station_fits.png)
 

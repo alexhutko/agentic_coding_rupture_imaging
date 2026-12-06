@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 72.7 | 7.309 | 7.4 | fit |
-| +30 min | 21 | 62.2 | 7.304 | 7.4 | fit |
-| +45 min | 23 | 62.2 | 7.304 | 7.4 | fit |
+| +20 min | 10 | 72.7 | 7.31 | 7.4 | fit |
+| +30 min | 21 | 62.2 | 7.30 | 7.4 | fit |
+| +45 min | 23 | 62.2 | 7.30 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur_W_phase_station_fits.png)
 

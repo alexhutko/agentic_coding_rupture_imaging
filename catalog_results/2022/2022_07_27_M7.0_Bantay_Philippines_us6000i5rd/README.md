@@ -11,8 +11,8 @@ Station coverage for the M7.0 Bantay Philippines earthquake. Colors identify the
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7 | — |
-| +30 min | 17 | 75.9° | 6.961 | 7 | 87.5% |
-| +45 min | 17 | 75.9° | 6.960 | 7 | 87.3% |
+| +30 min | 17 | 75.9° | 6.96 | 7 | 87.5% |
+| +45 min | 17 | 75.9° | 6.96 | 7 | 87.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000i5rd&format=xml&includeallmagnitudes=true).
 

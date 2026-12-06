@@ -10,9 +10,9 @@ Station coverage for the M7.1 Ecuador earthquake. Colors identify the regional a
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 129.9° | 7.060 | 7.1 | 74.4% |
-| +30 min | 13 | 87.4° | 7.062 | 7.1 | 64.5% |
-| +45 min | 15 | 87.4° | 7.066 | 7.1 | 63.6% |
+| +20 min | 10 | 129.9° | 7.06 | 7.1 | 74.4% |
+| +30 min | 13 | 87.4° | 7.06 | 7.1 | 64.5% |
+| +45 min | 15 | 87.4° | 7.07 | 7.1 | 63.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hj05&format=xml&includeallmagnitudes=true).
 

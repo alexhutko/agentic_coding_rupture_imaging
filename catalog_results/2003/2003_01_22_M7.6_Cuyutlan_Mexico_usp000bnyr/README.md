@@ -10,9 +10,9 @@ Station coverage for the M7.6 Cuyutlan Mexico earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 185.8° | 7.362 | 7.4 | 50.9% |
-| +30 min | 23 | 47.3° | 7.335 | 7.4 | 70.7% |
-| +45 min | 27 | 47.3° | 7.323 | 7.4 | 74.3% |
+| +20 min | 12 | 185.8° | 7.36 | 7.4 | 50.9% |
+| +30 min | 23 | 47.3° | 7.33 | 7.4 | 70.7% |
+| +45 min | 27 | 47.3° | 7.32 | 7.4 | 74.3% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bnyr&format=xml&includeallmagnitudes=true).
 

@@ -10,9 +10,9 @@ Station coverage for the M7.4 Auckland Islands New Zealand region earthquake. Co
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 120.1° | 7.465 | 7.4 | 74.0% |
-| +30 min | 16 | 72.7° | 7.493 | 7.4 | 75.0% |
-| +45 min | 21 | 39.7° | 7.374 | 7.4 | 74.5% |
+| +20 min | 10 | 120.1° | 7.46 | 7.4 | 74.0% |
+| +30 min | 16 | 72.7° | 7.49 | 7.4 | 75.0% |
+| +45 min | 21 | 39.7° | 7.37 | 7.4 | 74.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fpgq&format=xml&includeallmagnitudes=true).
 

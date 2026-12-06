@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 145.3 | 6.970 | 7 | fit |
-| +30 min | 18 | 125.8 | 7.045 | 7 | fit |
-| +45 min | 18 | 125.8 | 7.040 | 7 | fit |
+| +20 min | 13 | 145.3 | 6.97 | 7 | fit |
+| +30 min | 18 | 125.8 | 7.04 | 7 | fit |
+| +45 min | 18 | 125.8 | 7.04 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu_W_phase_station_fits.png)
 

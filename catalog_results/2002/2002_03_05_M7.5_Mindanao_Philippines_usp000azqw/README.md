@@ -11,8 +11,8 @@ Station coverage for the M7.5 Mindanao Philippines earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 19 | 84.9° | 7.591 | 7.4 | 67.3% |
-| +45 min | 24 | 54.2° | 7.580 | 7.4 | 84.4% |
+| +30 min | 19 | 84.9° | 7.59 | 7.4 | 67.3% |
+| +45 min | 24 | 54.2° | 7.58 | 7.4 | 84.4% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000azqw&format=xml&includeallmagnitudes=true).
 

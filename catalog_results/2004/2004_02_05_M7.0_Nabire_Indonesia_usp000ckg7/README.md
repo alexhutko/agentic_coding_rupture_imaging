@@ -11,8 +11,8 @@ Station coverage for the M7.0 Nabire Indonesia earthquake. Colors identify the r
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 10 | 72.4° | 7.127 | 7 | 64.7% |
-| +45 min | 13 | 56.4° | 7.140 | 7 | 72.6% |
+| +30 min | 10 | 72.4° | 7.13 | 7 | 64.7% |
+| +45 min | 13 | 56.4° | 7.14 | 7 | 72.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ckg7&format=xml&includeallmagnitudes=true).
 

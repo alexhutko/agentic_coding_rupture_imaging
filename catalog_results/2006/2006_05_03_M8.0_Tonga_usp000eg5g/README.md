@@ -11,8 +11,8 @@ Station coverage for the M8.0 Tonga earthquake. Colors identify the regional arr
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 8 | — |
-| +30 min | 14 | 79.4° | 7.924 | 8 | 77.5% |
-| +45 min | 24 | 50.6° | 7.938 | 8 | 79.1% |
+| +30 min | 14 | 79.4° | 7.92 | 8 | 77.5% |
+| +45 min | 24 | 50.6° | 7.94 | 8 | 79.1% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000eg5g&format=xml&includeallmagnitudes=true).
 

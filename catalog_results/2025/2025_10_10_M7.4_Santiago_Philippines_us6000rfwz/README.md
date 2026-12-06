@@ -11,8 +11,8 @@ Station coverage for the M7.4 Santiago Philippines earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 12 | 124.5° | 7.465 | 7.4 | 65.1% |
-| +45 min | 18 | 110.1° | 7.460 | 7.4 | 66.6% |
+| +30 min | 12 | 124.5° | 7.46 | 7.4 | 65.1% |
+| +45 min | 18 | 110.1° | 7.46 | 7.4 | 66.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rfwz&format=xml&includeallmagnitudes=true).
 

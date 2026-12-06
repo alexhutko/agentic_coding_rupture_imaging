@@ -10,9 +10,9 @@ Station coverage for the M7.2 Hotan China earthquake. Colors identify the region
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 98.5° | 7.167 | 7 | 84.3% |
-| +30 min | 22 | 81.1° | 7.158 | 7 | 77.9% |
-| +45 min | 23 | 81.1° | 7.159 | 7 | 75.5% |
+| +20 min | 14 | 98.5° | 7.17 | 7 | 84.3% |
+| +30 min | 22 | 81.1° | 7.16 | 7 | 77.9% |
+| +45 min | 23 | 81.1° | 7.16 | 7 | 75.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000g1w2&format=xml&includeallmagnitudes=true).
 

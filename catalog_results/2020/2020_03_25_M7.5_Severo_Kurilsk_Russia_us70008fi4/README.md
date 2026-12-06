@@ -10,9 +10,9 @@ Station coverage for the M7.5 Severo Kurilsk Russia earthquake. Colors identify 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 164.5° | 7.496 | 7.5 | 90.5% |
-| +30 min | 24 | 83.0° | 7.469 | 7.5 | 83.3% |
-| +45 min | 31 | 64.5° | 7.465 | 7.5 | 82.1% |
+| +20 min | 10 | 164.5° | 7.50 | 7.5 | 90.5% |
+| +30 min | 24 | 83.0° | 7.47 | 7.5 | 83.3% |
+| +45 min | 31 | 64.5° | 7.46 | 7.5 | 82.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70008fi4&format=xml&includeallmagnitudes=true).
 

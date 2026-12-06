@@ -10,9 +10,9 @@ Station coverage for the M7.7 Lucea Jamaica earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 102.9° | 7.692 | 7.7 | 90.1% |
-| +30 min | 22 | 83.3° | 7.704 | 7.7 | 85.2% |
-| +45 min | 27 | 66.6° | 7.710 | 7.7 | 83.9% |
+| +20 min | 8 | 102.9° | 7.69 | 7.7 | 90.1% |
+| +30 min | 22 | 83.3° | 7.70 | 7.7 | 85.2% |
+| +45 min | 27 | 66.6° | 7.71 | 7.7 | 83.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us60007idc&format=xml&includeallmagnitudes=true).
 

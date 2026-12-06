@@ -11,8 +11,8 @@ Station coverage for the M7.4 Santiago Llano Grande Mexico earthquake. Colors id
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.4 | — |
-| +30 min | 8 | 89.9° | 7.253 | 7.4 | 62.3% |
-| +45 min | 12 | 89.9° | 7.292 | 7.4 | 73.2% |
+| +30 min | 8 | 89.9° | 7.25 | 7.4 | 62.3% |
+| +45 min | 12 | 89.9° | 7.29 | 7.4 | 73.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jghj&format=xml&includeallmagnitudes=true).
 

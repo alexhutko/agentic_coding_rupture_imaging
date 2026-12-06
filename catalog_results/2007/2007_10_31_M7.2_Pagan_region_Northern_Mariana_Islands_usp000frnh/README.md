@@ -10,9 +10,9 @@ Station coverage for the M7.2 Pagan region Northern Mariana Islands earthquake. 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 138.0° | 7.169 | 7.2 | 71.7% |
-| +30 min | 21 | 90.9° | 7.192 | 7.2 | 71.8% |
-| +45 min | 22 | 82.5° | 7.196 | 7.2 | 72.6% |
+| +20 min | 10 | 138.0° | 7.17 | 7.2 | 71.7% |
+| +30 min | 21 | 90.9° | 7.19 | 7.2 | 71.8% |
+| +45 min | 22 | 82.5° | 7.20 | 7.2 | 72.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000frnh&format=xml&includeallmagnitudes=true).
 

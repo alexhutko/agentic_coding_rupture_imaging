@@ -11,8 +11,8 @@ Station coverage for the M7.0 Malango Solomon Islands earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 9 | 105.3° | 7.081 | 7 | 74.9% |
-| +45 min | 10 | 88.1° | 7.095 | 7 | 72.9% |
+| +30 min | 9 | 105.3° | 7.08 | 7 | 74.9% |
+| +45 min | 10 | 88.1° | 7.09 | 7 | 72.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000irfb&format=xml&includeallmagnitudes=true).
 

@@ -11,8 +11,8 @@ Station coverage for the M7.7 Fiji region earthquake. Colors identify the region
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.6 | — |
-| +30 min | 14 | 93.0° | 7.627 | 7.6 | 84.3% |
-| +45 min | 21 | 93.0° | 7.621 | 7.6 | 81.4% |
+| +30 min | 14 | 93.0° | 7.63 | 7.6 | 84.3% |
+| +45 min | 21 | 93.0° | 7.62 | 7.6 | 81.4% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ba6g&format=xml&includeallmagnitudes=true).
 

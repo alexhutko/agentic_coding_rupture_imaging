@@ -10,9 +10,9 @@ Station coverage for the M8.2 Tokachi-Oki earthquake. Colors identify the region
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 63.9° | 8.247 | 8.16 | 82.3% |
-| +30 min | 25 | 40.0° | 8.226 | 8.16 | 71.9% |
-| +45 min | 30 | 38.2° | 8.222 | 8.16 | 71.2% |
+| +20 min | 12 | 63.9° | 8.25 | 8.16 | 82.3% |
+| +30 min | 25 | 40.0° | 8.23 | 8.16 | 71.9% |
+| +45 min | 30 | 38.2° | 8.22 | 8.16 | 71.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20030925195006360_27&format=xml&includeallmagnitudes=true).
 

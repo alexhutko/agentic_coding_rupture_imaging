@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 152.8 | 7.457 | 7.3 | fit |
-| +30 min | 21 | 123.0 | 7.431 | 7.3 | fit |
-| +45 min | 26 | 82.3 | 7.419 | 7.3 | fit |
+| +20 min | 11 | 152.8 | 7.46 | 7.3 | fit |
+| +30 min | 21 | 123.0 | 7.43 | 7.3 | fit |
+| +45 min | 26 | 82.3 | 7.42 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj_W_phase_station_fits.png)
 

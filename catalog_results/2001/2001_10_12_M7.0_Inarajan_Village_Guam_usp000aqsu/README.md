@@ -11,8 +11,8 @@ Station coverage for the M7.0 Inarajan Village Guam earthquake. Colors identify 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 6.9 | — |
-| +30 min | 8 | 110.5° | 7.111 | 6.9 | 58.6% |
-| +45 min | 11 | 92.3° | 7.131 | 6.9 | 45.0% |
+| +30 min | 8 | 110.5° | 7.11 | 6.9 | 58.6% |
+| +45 min | 11 | 92.3° | 7.13 | 6.9 | 45.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000aqsu&format=xml&includeallmagnitudes=true).
 

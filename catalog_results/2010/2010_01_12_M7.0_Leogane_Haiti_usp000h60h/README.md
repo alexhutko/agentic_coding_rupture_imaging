@@ -10,9 +10,9 @@ Station coverage for the M7.0 Leogane Haiti earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 144.5° | 7.136 | 7 | 76.6% |
-| +30 min | 15 | 62.1° | 7.144 | 7 | 77.6% |
-| +45 min | 17 | 51.9° | 7.204 | 7 | 81.4% |
+| +20 min | 10 | 144.5° | 7.14 | 7 | 76.6% |
+| +30 min | 15 | 62.1° | 7.14 | 7 | 77.6% |
+| +45 min | 17 | 51.9° | 7.20 | 7 | 81.4% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h60h&format=xml&includeallmagnitudes=true).
 

@@ -11,8 +11,8 @@ Station coverage for the M7.0 Southern East Pacific Rise earthquake. Colors iden
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7 | — |
-| +30 min | 12 | 109.9° | 6.987 | 7 | 77.3% |
-| +45 min | 12 | 109.9° | 6.996 | 7 | 79.2% |
+| +30 min | 12 | 109.9° | 6.99 | 7 | 77.3% |
+| +45 min | 12 | 109.9° | 7.00 | 7 | 79.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000sk6k&format=xml&includeallmagnitudes=true).
 

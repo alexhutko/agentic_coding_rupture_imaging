@@ -10,9 +10,9 @@ Station coverage for the M7.3 Dolinsk Russia earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 115.9° | 7.264 | 7.3 | 94.5% |
-| +30 min | 16 | 78.4° | 7.255 | 7.3 | 88.9% |
-| +45 min | 21 | 48.3° | 7.253 | 7.3 | 80.2% |
+| +20 min | 9 | 115.9° | 7.26 | 7.3 | 94.5% |
+| +30 min | 16 | 78.4° | 7.25 | 7.3 | 88.9% |
+| +45 min | 21 | 48.3° | 7.25 | 7.3 | 80.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bhv1&format=xml&includeallmagnitudes=true).
 

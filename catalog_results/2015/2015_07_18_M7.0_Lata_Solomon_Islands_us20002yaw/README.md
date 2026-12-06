@@ -11,8 +11,8 @@ Station coverage for the M7.0 Lata Solomon Islands earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7 | — |
-| +30 min | 8 | 165.2° | 7.052 | 7 | 77.1% |
-| +45 min | 10 | 165.2° | 7.097 | 7 | 65.5% |
+| +30 min | 8 | 165.2° | 7.05 | 7 | 77.1% |
+| +45 min | 10 | 165.2° | 7.10 | 7 | 65.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002yaw&format=xml&includeallmagnitudes=true).
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 2 | — | — | 7.4 | insufficient records |
-| +30 min | 12 | 55.2 | 7.380 | 7.4 | fit |
-| +45 min | 19 | 67.4 | 7.370 | 7.4 | fit |
+| +30 min | 12 | 55.2 | 7.38 | 7.4 | fit |
+| +45 min | 19 | 67.4 | 7.37 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5_W_phase_station_fits.png)
 

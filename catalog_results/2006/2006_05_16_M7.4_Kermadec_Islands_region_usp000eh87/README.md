@@ -11,8 +11,8 @@ Station coverage for the M7.4 Kermadec Islands region earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 10 | 182.0° | 7.367 | 7.4 | 80.6% |
-| +45 min | 16 | 94.0° | 7.368 | 7.4 | 76.7% |
+| +30 min | 10 | 182.0° | 7.37 | 7.4 | 80.6% |
+| +45 min | 16 | 94.0° | 7.37 | 7.4 | 76.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000eh87&format=xml&includeallmagnitudes=true).
 

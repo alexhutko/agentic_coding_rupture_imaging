@@ -10,9 +10,9 @@ Station coverage for the M7.0 Kimbe Papua New Guinea earthquake. Colors identify
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 138.1° | 6.868 | 7 | 52.8% |
-| +30 min | 15 | 57.0° | 6.919 | 7 | 53.8% |
-| +45 min | 15 | 57.0° | 6.921 | 7 | 57.0% |
+| +20 min | 8 | 138.1° | 6.87 | 7 | 52.8% |
+| +30 min | 15 | 57.0° | 6.92 | 7 | 53.8% |
+| +45 min | 15 | 57.0° | 6.92 | 7 | 57.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000arz5&format=xml&includeallmagnitudes=true).
 

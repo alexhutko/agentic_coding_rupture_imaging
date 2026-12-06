@@ -10,9 +10,9 @@ Station coverage for the M8.1 Samoa earthquake. Colors identify the regional arr
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 103.2° | 7.945 | 8.1 | 51.9% |
-| +30 min | 18 | 101.8° | 7.977 | 8.1 | 76.7% |
-| +45 min | 31 | 57.1° | 7.972 | 8.1 | 76.2% |
+| +20 min | 10 | 103.2° | 7.95 | 8.1 | 51.9% |
+| +30 min | 18 | 101.8° | 7.98 | 8.1 | 76.7% |
+| +45 min | 31 | 57.1° | 7.97 | 8.1 | 76.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h1ys&format=xml&includeallmagnitudes=true).
 

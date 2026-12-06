@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.3 | insufficient records |
-| +30 min | 13 | 125.1 | 7.260 | 7.3 | fit |
-| +45 min | 14 | 95.8 | 7.260 | 7.3 | fit |
+| +30 min | 13 | 125.1 | 7.26 | 7.3 | fit |
+| +45 min | 14 | 95.8 | 7.26 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_07_25_M7.3_Jambi_City_Indonesia_usp000d0v4_W_phase_station_fits.png)
 

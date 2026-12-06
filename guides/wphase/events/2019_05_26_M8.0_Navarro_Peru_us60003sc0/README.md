@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 84.3 | 8.032 | 8 | fit |
-| +30 min | 20 | 73.6 | 8.000 | 8 | fit |
-| +45 min | 34 | 49.3 | 8.006 | 8 | fit |
+| +20 min | 9 | 84.3 | 8.03 | 8 | fit |
+| +30 min | 20 | 73.6 | 8.00 | 8 | fit |
+| +45 min | 34 | 49.3 | 8.01 | 8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2019_05_26_M8.0_Navarro_Peru_us60003sc0_W_phase_station_fits.png)
 

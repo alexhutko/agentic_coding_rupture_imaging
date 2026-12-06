@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | 7.2 | insufficient records |
-| +30 min | 8 | 223.1 | 7.144 | 7.2 | poor coverage or fit |
-| +45 min | 12 | 170.9 | 7.141 | 7.2 | fit |
+| +30 min | 8 | 223.1 | 7.14 | 7.2 | poor coverage or fit |
+| +45 min | 12 | 170.9 | 7.14 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_06_15_M7.2_Houma_Tonga_us7000k8qh_W_phase_station_fits.png)
 

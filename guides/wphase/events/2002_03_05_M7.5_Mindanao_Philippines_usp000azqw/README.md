@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.4 | insufficient records |
-| +30 min | 19 | 84.9 | 7.591 | 7.4 | fit |
-| +45 min | 24 | 54.2 | 7.580 | 7.4 | fit |
+| +30 min | 19 | 84.9 | 7.59 | 7.4 | fit |
+| +45 min | 24 | 54.2 | 7.58 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2002_03_05_M7.5_Mindanao_Philippines_usp000azqw_W_phase_station_fits.png)
 

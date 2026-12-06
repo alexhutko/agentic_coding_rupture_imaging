@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 138.1 | 6.868 | 7 | fit |
-| +30 min | 15 | 57.0 | 6.919 | 7 | fit |
-| +45 min | 15 | 57.0 | 6.921 | 7 | fit |
+| +20 min | 8 | 138.1 | 6.87 | 7 | fit |
+| +30 min | 15 | 57.0 | 6.92 | 7 | fit |
+| +45 min | 15 | 57.0 | 6.92 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5_W_phase_station_fits.png)
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7 | insufficient records |
-| +30 min | 9 | 107.7 | 6.935 | 7 | fit |
-| +45 min | 9 | 134.5 | 6.945 | 7 | fit |
+| +30 min | 9 | 107.7 | 6.93 | 7 | fit |
+| +45 min | 9 | 134.5 | 6.95 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_11_28_M7.0_Nemuro_Japan_usp000d9h1_W_phase_station_fits.png)
 

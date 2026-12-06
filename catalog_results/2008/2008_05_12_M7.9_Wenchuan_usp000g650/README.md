@@ -10,9 +10,9 @@ Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 18 | 66.8° | 7.882 | 8 | 73.9% |
-| +30 min | 37 | 37.3° | 7.859 | 8 | 63.3% |
-| +45 min | 54 | 25.6° | 7.823 | 8 | 73.1% |
+| +20 min | 18 | 66.8° | 7.88 | 8 | 73.9% |
+| +30 min | 37 | 37.3° | 7.86 | 8 | 63.3% |
+| +45 min | 54 | 25.6° | 7.82 | 8 | 73.1% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000g650&format=xml&includeallmagnitudes=true).
 

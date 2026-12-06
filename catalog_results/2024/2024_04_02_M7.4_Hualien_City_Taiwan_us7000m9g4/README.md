@@ -10,9 +10,9 @@ Station coverage for the M7.4 Hualien City Taiwan earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 79.6° | 7.392 | 7.4 | 86.3% |
-| +30 min | 20 | 79.6° | 7.389 | 7.4 | 84.4% |
-| +45 min | 24 | 77.3° | 7.391 | 7.4 | 85.3% |
+| +20 min | 12 | 79.6° | 7.39 | 7.4 | 86.3% |
+| +30 min | 20 | 79.6° | 7.39 | 7.4 | 84.4% |
+| +45 min | 24 | 77.3° | 7.39 | 7.4 | 85.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000m9g4&format=xml&includeallmagnitudes=true).
 

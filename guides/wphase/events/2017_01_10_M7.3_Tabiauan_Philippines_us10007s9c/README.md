@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.3 | insufficient records |
-| +30 min | 12 | 105.7 | 7.271 | 7.3 | fit |
-| +45 min | 16 | 81.7 | 7.270 | 7.3 | fit |
+| +30 min | 12 | 105.7 | 7.27 | 7.3 | fit |
+| +45 min | 16 | 81.7 | 7.27 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2017_01_10_M7.3_Tabiauan_Philippines_us10007s9c_W_phase_station_fits.png)
 

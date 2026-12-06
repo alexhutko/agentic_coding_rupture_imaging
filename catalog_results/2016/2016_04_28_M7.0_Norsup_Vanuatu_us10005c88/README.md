@@ -12,7 +12,7 @@ Station coverage for the M7.0 Norsup Vanuatu earthquake. Colors identify the reg
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7 | — |
 | +30 min | 6 | — | insufficient records | 7 | — |
-| +45 min | 10 | 104.1° | 7.092 | 7 | 87.5% |
+| +45 min | 10 | 104.1° | 7.09 | 7 | 87.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10005c88&format=xml&includeallmagnitudes=true).
 

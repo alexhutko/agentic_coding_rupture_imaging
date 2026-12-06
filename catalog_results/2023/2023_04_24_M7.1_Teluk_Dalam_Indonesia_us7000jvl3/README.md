@@ -11,8 +11,8 @@ Station coverage for the M7.1 Teluk Dalam Indonesia earthquake. Colors identify 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 17 | 88.1° | 7.003 | 7.1 | 69.4% |
-| +45 min | 17 | 88.1° | 7.010 | 7.1 | 70.9% |
+| +30 min | 17 | 88.1° | 7.00 | 7.1 | 69.4% |
+| +45 min | 17 | 88.1° | 7.01 | 7.1 | 70.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000jvl3&format=xml&includeallmagnitudes=true).
 

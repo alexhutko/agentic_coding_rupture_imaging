@@ -10,9 +10,9 @@ Station coverage for the M7.8 South of the Fiji Islands earthquake. Colors ident
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 125.9° | 7.801 | 7.8 | 87.6% |
-| +30 min | 18 | 93.4° | 7.794 | 7.8 | 85.4% |
-| +45 min | 32 | 39.4° | 7.796 | 7.8 | 85.5% |
+| +20 min | 9 | 125.9° | 7.80 | 7.8 | 87.6% |
+| +30 min | 18 | 93.4° | 7.79 | 7.8 | 85.4% |
+| +45 min | 32 | 39.4° | 7.80 | 7.8 | 85.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fu3q&format=xml&includeallmagnitudes=true).
 

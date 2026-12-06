@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | 7 | insufficient records |
-| +30 min | 9 | 145.4 | 7.043 | 7 | fit |
-| +45 min | 11 | 84.3 | 7.054 | 7 | fit |
+| +30 min | 9 | 145.4 | 7.04 | 7 | fit |
+| +45 min | 11 | 84.3 | 7.05 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91_W_phase_station_fits.png)
 

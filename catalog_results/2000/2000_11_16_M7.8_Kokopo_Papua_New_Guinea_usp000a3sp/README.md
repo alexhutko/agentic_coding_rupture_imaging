@@ -12,7 +12,7 @@ Station coverage for the M7.8 Kokopo Papua New Guinea earthquake. Colors identif
 |---|---:|---:|---:|---:|---:|
 | +20 min | 0 | — | insufficient records | — | — |
 | +30 min | 1 | — | insufficient records | — | — |
-| +45 min | 9 | 136.0° | 7.498 | — | 5.5% |
+| +45 min | 9 | 136.0° | 7.50 | — | 5.5% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a3sp&format=geojson) lists no W-phase magnitude for this earthquake.
 

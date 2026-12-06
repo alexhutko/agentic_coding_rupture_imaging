@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 113.1 | 7.326 | 7.2 | fit |
-| +30 min | 19 | 113.1 | 7.341 | 7.2 | fit |
-| +45 min | 23 | 77.3 | 7.335 | 7.2 | fit |
+| +20 min | 8 | 113.1 | 7.33 | 7.2 | fit |
+| +30 min | 19 | 113.1 | 7.34 | 7.2 | fit |
+| +45 min | 23 | 77.3 | 7.33 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv_W_phase_station_fits.png)
 

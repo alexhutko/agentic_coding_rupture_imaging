@@ -10,9 +10,9 @@ Station coverage for the M7.5 Lukatan Philippines earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 68.4° | 7.607 | 7.5 | 75.1% |
-| +30 min | 24 | 52.8° | 7.623 | 7.5 | 70.7% |
-| +45 min | 32 | 45.0° | 7.613 | 7.5 | 70.5% |
+| +20 min | 12 | 68.4° | 7.61 | 7.5 | 75.1% |
+| +30 min | 24 | 52.8° | 7.62 | 7.5 | 70.7% |
+| +45 min | 32 | 45.0° | 7.61 | 7.5 | 70.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a70h&format=xml&includeallmagnitudes=true).
 

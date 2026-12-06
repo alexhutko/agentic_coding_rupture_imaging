@@ -10,9 +10,9 @@ Station coverage for the M7.6 Punta de Bombon Peru earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 82.7° | 7.579 | 7.6 | 88.0% |
-| +30 min | 18 | 63.4° | 7.580 | 7.6 | 85.9% |
-| +45 min | 27 | 58.2° | 7.581 | 7.6 | 85.6% |
+| +20 min | 10 | 82.7° | 7.58 | 7.6 | 88.0% |
+| +30 min | 18 | 63.4° | 7.58 | 7.6 | 85.9% |
+| +45 min | 27 | 58.2° | 7.58 | 7.6 | 85.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000aj40&format=xml&includeallmagnitudes=true).
 

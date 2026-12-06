@@ -10,9 +10,9 @@ Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Colors identify
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 142.5° | 7.836 | 7.8 | 50.3% |
-| +30 min | 28 | 53.1° | 7.853 | 7.8 | 43.1% |
-| +45 min | 32 | 33.7° | 7.855 | 7.8 | 43.2% |
+| +20 min | 10 | 142.5° | 7.84 | 7.8 | 50.3% |
+| +30 min | 28 | 53.1° | 7.85 | 7.8 | 43.1% |
+| +45 min | 32 | 33.7° | 7.86 | 7.8 | 43.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000778i&format=xml&includeallmagnitudes=true).
 

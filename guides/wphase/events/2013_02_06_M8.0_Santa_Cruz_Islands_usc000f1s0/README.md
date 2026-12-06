@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 83.0 | 7.929 | 8 | fit |
-| +30 min | 24 | 33.4 | 7.797 | 8 | fit |
-| +45 min | 31 | 33.4 | 7.789 | 8 | fit |
+| +20 min | 13 | 83.0 | 7.93 | 8 | fit |
+| +30 min | 24 | 33.4 | 7.80 | 8 | fit |
+| +45 min | 31 | 33.4 | 7.79 | 8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0_W_phase_station_fits.png)
 

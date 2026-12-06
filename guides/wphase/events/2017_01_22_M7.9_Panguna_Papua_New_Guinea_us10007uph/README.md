@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 90.1 | 7.859 | 7.9 | fit |
-| +30 min | 25 | 77.8 | 7.857 | 7.9 | fit |
-| +45 min | 36 | 55.3 | 7.855 | 7.9 | fit |
+| +20 min | 10 | 90.1 | 7.86 | 7.9 | fit |
+| +30 min | 25 | 77.8 | 7.86 | 7.9 | fit |
+| +45 min | 36 | 55.3 | 7.86 | 7.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph_W_phase_station_fits.png)
 

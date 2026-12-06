@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 115.8 | 8.161 | 8.1 | fit |
-| +30 min | 22 | 67.9 | 8.189 | 8.1 | fit |
-| +45 min | 35 | 35.4 | 8.140 | 8.1 | fit |
+| +20 min | 10 | 115.8 | 8.16 | 8.1 | fit |
+| +30 min | 22 | 67.9 | 8.19 | 8.1 | fit |
+| +45 min | 35 | 35.4 | 8.14 | 8.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_12_23_M8.1_Tasman_Sea_usp000db93_W_phase_station_fits.png)
 

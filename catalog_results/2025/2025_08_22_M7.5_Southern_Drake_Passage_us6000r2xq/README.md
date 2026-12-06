@@ -11,8 +11,8 @@ Station coverage for the M7.5 Southern Drake Passage earthquake. Colors identify
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7.5 | — |
-| +30 min | 13 | 76.4° | 7.685 | 7.5 | 85.3% |
-| +45 min | 21 | 47.8° | 7.672 | 7.5 | 83.8% |
+| +30 min | 13 | 76.4° | 7.68 | 7.5 | 85.3% |
+| +45 min | 21 | 47.8° | 7.67 | 7.5 | 83.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000r2xq&format=xml&includeallmagnitudes=true).
 

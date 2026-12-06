@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 96.6 | 7.434 | 7.5 | fit |
-| +30 min | 12 | 69.7 | 7.426 | 7.5 | fit |
-| +45 min | 17 | 69.7 | 7.418 | 7.5 | fit |
+| +20 min | 8 | 96.6 | 7.43 | 7.5 | fit |
+| +30 min | 12 | 69.7 | 7.43 | 7.5 | fit |
+| +45 min | 17 | 69.7 | 7.42 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g_W_phase_station_fits.png)
 

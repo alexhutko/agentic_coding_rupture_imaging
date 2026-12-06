@@ -11,8 +11,8 @@ Station coverage for the M7.5 Palu, Indonesia earthquake. Colors identify the re
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.5 | — |
-| +30 min | 11 | 99.3° | 7.741 | 7.5 | 64.6% |
-| +45 min | 17 | 60.2° | 7.731 | 7.5 | 63.2% |
+| +30 min | 11 | 99.3° | 7.74 | 7.5 | 64.6% |
+| +45 min | 17 | 60.2° | 7.73 | 7.5 | 63.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000h3p4&format=xml&includeallmagnitudes=true).
 

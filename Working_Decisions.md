@@ -7,7 +7,8 @@
 | Double and triple **all** download time limits, including the whole search. Compare 280, 560 and 840 s on the same six minutes and station list. | The four older 10× minutes returned 5,480 stations. The first test kept all searches at 280 s. [Baseline counts](validation/download-timeouts/control_minutes.tsv) · [Timeout experiment](validation/download-timeouts/README.md) |
 | Try 12 nearby earthquakes and up to 100 stations per calibration earthquake. Use independent earthquakes to compare station travel times, one spatial shift and a map of shifts. | Measuring two arrays each for Gorkha, Wenchuan, Haiti, Tohoku, Denali and Mandalay. [Earlier location tests](validation/sebp/README.md) |
 | Use third-root BP in the station-weight and correction comparisons. MUSIC has its own spectral estimator. Show the effect of each option on the same mainshock stations. | [Weights and corrections](validation/station-treatments/README.md) · [Stacking roots](validation/bp-roots/README.md) |
-| Report calculated W-phase Mw to two decimal places. Show the arithmetic stack in the frequency comparison and use several colors for station CCC. | [Maule W-phase fits](catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) · [First-P seismograms](validation/passbands/Wharton_Wenchuan_P_passbands.png) |
+| Report calculated W-phase Mw to two decimal places. At Maule the +20, +30 and +45 min estimates are 8.71, 8.68 and 8.76. Positive variance reduction means the inversion explains some of the waveform variance. | [Maule W-phase fits](catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) · [Variance reduction](guides/wphase.md) |
+| Show the arithmetic stack below the first-P traces. Use a multicolor station correlation scale. | [First-P seismograms](validation/passbands/Wharton_Wenchuan_P_passbands.png) · [Data selection](guides/station-selection.md) |
 
 ## 2026-12-06 06:14 UTC
 

@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.4 | insufficient records |
 | +30 min | 5 | — | — | 7.4 | insufficient records |
-| +45 min | 8 | 106.2 | 7.464 | 7.4 | fit |
+| +45 min | 8 | 106.2 | 7.46 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_W_phase_station_fits.png)
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 137.2 | 7.544 | 7.5 | fit |
-| +30 min | 27 | 74.6 | 7.522 | 7.5 | fit |
-| +45 min | 31 | 43.1 | 7.575 | 7.5 | fit |
+| +20 min | 14 | 137.2 | 7.54 | 7.5 | fit |
+| +30 min | 27 | 74.6 | 7.52 | 7.5 | fit |
+| +45 min | 31 | 43.1 | 7.58 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy_W_phase_station_fits.png)
 

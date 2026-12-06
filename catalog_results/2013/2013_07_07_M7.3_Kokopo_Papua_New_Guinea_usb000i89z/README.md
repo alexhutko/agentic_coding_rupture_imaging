@@ -11,8 +11,8 @@ Station coverage for the M7.3 Kokopo Papua New Guinea earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.3 | — |
-| +30 min | 11 | 148.7° | 7.283 | 7.3 | 93.1% |
-| +45 min | 13 | 147.2° | 7.285 | 7.3 | 82.7% |
+| +30 min | 11 | 148.7° | 7.28 | 7.3 | 93.1% |
+| +45 min | 13 | 147.2° | 7.29 | 7.3 | 82.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000i89z&format=xml&includeallmagnitudes=true).
 

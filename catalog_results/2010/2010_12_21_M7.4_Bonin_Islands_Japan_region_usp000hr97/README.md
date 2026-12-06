@@ -10,9 +10,9 @@ Station coverage for the M7.4 Bonin Islands Japan region earthquake. Colors iden
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 94.5° | 7.356 | 7.3 | 72.5% |
-| +30 min | 19 | 50.0° | 7.341 | 7.3 | 58.2% |
-| +45 min | 24 | 40.5° | 7.341 | 7.3 | 58.0% |
+| +20 min | 10 | 94.5° | 7.36 | 7.3 | 72.5% |
+| +30 min | 19 | 50.0° | 7.34 | 7.3 | 58.2% |
+| +45 min | 24 | 40.5° | 7.34 | 7.3 | 58.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hr97&format=xml&includeallmagnitudes=true).
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 59.3 | 6.955 | 7 | fit |
-| +30 min | 16 | 65.0 | 6.954 | 7 | fit |
-| +45 min | 17 | 65.0 | 6.958 | 7 | fit |
+| +20 min | 12 | 59.3 | 6.96 | 7 | fit |
+| +30 min | 16 | 65.0 | 6.95 | 7 | fit |
+| +45 min | 17 | 65.0 | 6.96 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2024_01_22_M7.0_Aykol_China_us7000lsze_W_phase_station_fits.png)
 

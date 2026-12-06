@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.1 | insufficient records |
 | +30 min | 7 | — | — | 7.1 | insufficient records |
-| +45 min | 9 | 157.7 | 7.093 | 7.1 | fit |
+| +45 min | 9 | 157.7 | 7.09 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2014_11_01_M7.1_Fiji_region_usc000stdc_W_phase_station_fits.png)
 

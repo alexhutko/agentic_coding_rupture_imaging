@@ -10,9 +10,9 @@ Station coverage for the M7.9 Chiniak Alaska earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 104.2° | 7.950 | 7.9 | 84.8% |
-| +30 min | 33 | 66.7° | 8.011 | 7.9 | 70.8% |
-| +45 min | 40 | 44.9° | 7.990 | 7.9 | 70.4% |
+| +20 min | 11 | 104.2° | 7.95 | 7.9 | 84.8% |
+| +30 min | 33 | 66.7° | 8.01 | 7.9 | 70.8% |
+| +45 min | 40 | 44.9° | 7.99 | 7.9 | 70.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000cmy3&format=xml&includeallmagnitudes=true).
 

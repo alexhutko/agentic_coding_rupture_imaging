@@ -11,8 +11,8 @@ Station coverage for the M7.3 Jambi City Indonesia earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.3 | — |
-| +30 min | 13 | 125.1° | 7.260 | 7.3 | 83.2% |
-| +45 min | 14 | 95.8° | 7.260 | 7.3 | 81.7% |
+| +30 min | 13 | 125.1° | 7.26 | 7.3 | 83.2% |
+| +45 min | 14 | 95.8° | 7.26 | 7.3 | 81.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d0v4&format=xml&includeallmagnitudes=true).
 

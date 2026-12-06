@@ -11,8 +11,8 @@ Station coverage for the M7.0 Maumere Indonesia earthquake. Colors identify the 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7 | — |
-| +30 min | 13 | 109.2° | 6.986 | 7 | 58.4% |
-| +45 min | 15 | 73.0° | 6.987 | 7 | 55.8% |
+| +30 min | 13 | 109.2° | 6.99 | 7 | 58.4% |
+| +45 min | 15 | 73.0° | 6.99 | 7 | 55.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000ttkd&format=xml&includeallmagnitudes=true).
 

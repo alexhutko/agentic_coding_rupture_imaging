@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 66.1 | 7.089 | 7.1 | fit |
-| +30 min | 17 | 66.1 | 7.109 | 7.1 | fit |
-| +45 min | 17 | 66.1 | 7.110 | 7.1 | fit |
+| +20 min | 12 | 66.1 | 7.09 | 7.1 | fit |
+| +30 min | 17 | 66.1 | 7.11 | 7.1 | fit |
+| +45 min | 17 | 66.1 | 7.11 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4_W_phase_station_fits.png)
 

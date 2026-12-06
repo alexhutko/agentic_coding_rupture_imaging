@@ -11,8 +11,8 @@ Station coverage for the M7.1 Gizo Solomon Islands earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | — | — |
-| +30 min | 11 | 194.0° | 7.140 | — | 50.1% |
-| +45 min | 13 | 186.3° | 7.142 | — | 42.4% |
+| +30 min | 11 | 194.0° | 7.14 | — | 50.1% |
+| +45 min | 13 | 186.3° | 7.14 | — | 42.4% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h5np&format=geojson) lists no W-phase magnitude for this earthquake.
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 101.5 | 7.711 | 7.8 | fit |
-| +30 min | 18 | 61.4 | 7.671 | 7.8 | fit |
-| +45 min | 30 | 37.9 | 7.745 | 7.8 | fit |
+| +20 min | 12 | 101.5 | 7.71 | 7.8 | fit |
+| +30 min | 18 | 61.4 | 7.67 | 7.8 | fit |
+| +45 min | 30 | 37.9 | 7.75 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz_W_phase_station_fits.png)
 

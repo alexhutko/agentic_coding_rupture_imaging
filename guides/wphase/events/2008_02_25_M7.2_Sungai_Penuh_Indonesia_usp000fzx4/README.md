@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 3 | — | — | 7.1 | insufficient records |
-| +30 min | 10 | 102.6 | 7.083 | 7.1 | fit |
-| +45 min | 11 | 77.2 | 7.080 | 7.1 | fit |
+| +30 min | 10 | 102.6 | 7.08 | 7.1 | fit |
+| +45 min | 11 | 77.2 | 7.08 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4_W_phase_station_fits.png)
 

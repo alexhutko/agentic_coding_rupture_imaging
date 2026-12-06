@@ -11,8 +11,8 @@ Station coverage for the M7.2 Te Anau New Zealand earthquake. Colors identify th
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.3 | — |
-| +30 min | 15 | 52.3° | 7.198 | 7.3 | 64.5% |
-| +45 min | 21 | 42.3° | 7.218 | 7.3 | 64.7% |
+| +30 min | 15 | 52.3° | 7.20 | 7.3 | 64.5% |
+| +45 min | 21 | 42.3° | 7.22 | 7.3 | 64.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c5h6&format=xml&includeallmagnitudes=true).
 

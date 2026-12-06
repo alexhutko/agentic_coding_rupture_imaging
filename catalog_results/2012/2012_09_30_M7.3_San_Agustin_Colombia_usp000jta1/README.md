@@ -12,7 +12,7 @@ Station coverage for the M7.3 San Agustin Colombia earthquake. Colors identify t
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.3 | — |
 | +30 min | 7 | — | insufficient records | 7.3 | — |
-| +45 min | 14 | 83.8° | 7.242 | 7.3 | 61.5% |
+| +45 min | 14 | 83.8° | 7.24 | 7.3 | 61.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jta1&format=xml&includeallmagnitudes=true).
 

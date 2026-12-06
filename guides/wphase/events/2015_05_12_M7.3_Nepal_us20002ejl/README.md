@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 145.1 | 7.229 | 7.3 | fit |
-| +30 min | 16 | 94.4 | 7.230 | 7.3 | fit |
-| +45 min | 17 | 94.4 | 7.230 | 7.3 | fit |
+| +20 min | 8 | 145.1 | 7.23 | 7.3 | fit |
+| +30 min | 16 | 94.4 | 7.23 | 7.3 | fit |
+| +45 min | 17 | 94.4 | 7.23 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_05_12_M7.3_Nepal_us20002ejl_W_phase_station_fits.png)
 

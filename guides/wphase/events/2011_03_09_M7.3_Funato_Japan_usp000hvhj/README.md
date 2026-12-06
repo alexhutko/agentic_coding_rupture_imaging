@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.3 | insufficient records |
-| +30 min | 13 | 171.5 | 7.283 | 7.3 | fit |
-| +45 min | 15 | 123.3 | 7.291 | 7.3 | fit |
+| +30 min | 13 | 171.5 | 7.28 | 7.3 | fit |
+| +45 min | 15 | 123.3 | 7.29 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2011_03_09_M7.3_Funato_Japan_usp000hvhj_W_phase_station_fits.png)
 

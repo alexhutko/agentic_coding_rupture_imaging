@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7 | insufficient records |
-| +30 min | 16 | 78.0 | 7.040 | 7 | fit |
-| +45 min | 21 | 40.3 | 7.086 | 7 | fit |
+| +30 min | 16 | 78.0 | 7.04 | 7 | fit |
+| +45 min | 21 | 40.3 | 7.09 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh_W_phase_station_fits.png)
 

@@ -11,8 +11,8 @@ Station coverage for the M7.0 Funato Japan earthquake. Colors identify the regio
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 11 | 82.2° | 6.917 | 7 | 91.1% |
-| +45 min | 14 | 82.2° | 6.923 | 7 | 89.9% |
+| +30 min | 11 | 82.2° | 6.92 | 7 | 91.1% |
+| +45 min | 14 | 82.2° | 6.92 | 7 | 89.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000by66&format=xml&includeallmagnitudes=true).
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.1 | insufficient records |
-| +30 min | 12 | 88.8 | 7.097 | 7.1 | fit |
-| +45 min | 12 | 88.8 | 7.096 | 7.1 | fit |
+| +30 min | 12 | 88.8 | 7.10 | 7.1 | fit |
+| +45 min | 12 | 88.8 | 7.10 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz_W_phase_station_fits.png)
 

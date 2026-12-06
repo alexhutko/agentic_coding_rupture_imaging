@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 129.6 | 7.842 | 7.8 | fit |
-| +30 min | 21 | 82.5 | 7.869 | 7.8 | fit |
-| +45 min | 25 | 82.5 | 7.863 | 7.8 | fit |
+| +20 min | 8 | 129.6 | 7.84 | 7.8 | fit |
+| +30 min | 21 | 82.5 | 7.87 | 7.8 | fit |
+| +45 min | 25 | 82.5 | 7.86 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_02_06_M7.8_Pazarcik_us6000jllz_W_phase_station_fits.png)
 

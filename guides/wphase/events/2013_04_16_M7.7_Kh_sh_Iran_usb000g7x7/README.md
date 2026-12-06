@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 16 | 59.5 | 7.668 | 7.7 | fit |
-| +30 min | 26 | 44.0 | 7.677 | 7.7 | fit |
-| +45 min | 29 | 35.5 | 7.679 | 7.7 | fit |
+| +20 min | 16 | 59.5 | 7.67 | 7.7 | fit |
+| +30 min | 26 | 44.0 | 7.68 | 7.7 | fit |
+| +45 min | 29 | 35.5 | 7.68 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_W_phase_station_fits.png)
 

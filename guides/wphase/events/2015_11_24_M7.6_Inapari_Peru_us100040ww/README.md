@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.6 | insufficient records |
-| +30 min | 11 | 63.6 | 7.564 | 7.6 | fit |
-| +45 min | 16 | 59.9 | 7.561 | 7.6 | fit |
+| +30 min | 11 | 63.6 | 7.56 | 7.6 | fit |
+| +45 min | 16 | 59.9 | 7.56 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_11_24_M7.6_Inapari_Peru_us100040ww_W_phase_station_fits.png)
 

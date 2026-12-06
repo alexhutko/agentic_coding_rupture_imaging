@@ -10,9 +10,9 @@ Station coverage for the M7.6 Sulangan Philippines earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 15 | 53.2° | 7.623 | 7.6 | 84.7% |
-| +30 min | 30 | 42.8° | 7.609 | 7.6 | 80.1% |
-| +45 min | 33 | 42.8° | 7.612 | 7.6 | 79.6% |
+| +20 min | 15 | 53.2° | 7.62 | 7.6 | 84.7% |
+| +30 min | 30 | 42.8° | 7.61 | 7.6 | 80.1% |
+| +45 min | 33 | 42.8° | 7.61 | 7.6 | 79.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jr83&format=xml&includeallmagnitudes=true).
 

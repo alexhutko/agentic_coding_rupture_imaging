@@ -10,9 +10,9 @@ Station coverage for the M7.5 Kendari Indonesia earthquake. Colors identify the 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 60.2° | 7.511 | 7.5 | 67.7% |
-| +30 min | 20 | 49.7° | 7.512 | 7.5 | 63.7% |
-| +45 min | 23 | 49.7° | 7.534 | 7.5 | 68.2% |
+| +20 min | 10 | 60.2° | 7.51 | 7.5 | 67.7% |
+| +30 min | 20 | 49.7° | 7.51 | 7.5 | 63.7% |
+| +45 min | 23 | 49.7° | 7.53 | 7.5 | 68.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ar78&format=xml&includeallmagnitudes=true).
 

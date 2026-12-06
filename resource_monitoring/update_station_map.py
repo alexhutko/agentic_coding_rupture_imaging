@@ -20,7 +20,7 @@ def update():
     # weekly timeout comparison first, so the map cannot warm one setting's cache.
     control = STATE / "timeout-control"
     if ((STATE / "daily-timeout-control").is_file()
-            and not (control / ("published-week-" + last)).exists()
+            and not (control / ("published-scaled-week-" + last)).exists()
             and not (control / today.isoformat() / "download-failed").exists()):
         return
     figures = REPO / "guides/figures"

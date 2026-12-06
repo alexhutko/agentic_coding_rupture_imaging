@@ -10,9 +10,9 @@ Station coverage for the M7.0 Neon Karlovasion Greece earthquake. Colors identif
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 89.4° | 7.189 | 7 | 49.6% |
-| +30 min | 16 | 89.4° | 7.041 | 7 | 48.6% |
-| +45 min | 18 | 89.4° | 7.017 | 7 | 50.3% |
+| +20 min | 9 | 89.4° | 7.19 | 7 | 49.6% |
+| +30 min | 16 | 89.4° | 7.04 | 7 | 48.6% |
+| +45 min | 18 | 89.4° | 7.02 | 7 | 50.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000c7y0&format=xml&includeallmagnitudes=true).
 

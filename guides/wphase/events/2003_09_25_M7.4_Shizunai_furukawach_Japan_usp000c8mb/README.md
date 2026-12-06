@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | — | insufficient records |
-| +30 min | 16 | 77.2 | 7.308 | — | fit |
-| +45 min | 16 | 77.2 | 7.307 | — | fit |
+| +30 min | 16 | 77.2 | 7.31 | — | fit |
+| +45 min | 16 | 77.2 | 7.31 | — | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb_W_phase_station_fits.png)
 

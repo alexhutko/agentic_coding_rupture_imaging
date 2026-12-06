@@ -10,9 +10,9 @@ Station coverage for the M7.6 Ohonua Tonga earthquake. Colors identify the regio
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 123.6° | 7.666 | 7.6 | 77.5% |
-| +30 min | 15 | 93.6° | 7.633 | 7.6 | 84.3% |
-| +45 min | 23 | 58.1° | 7.636 | 7.6 | 81.1% |
+| +20 min | 8 | 123.6° | 7.67 | 7.6 | 77.5% |
+| +30 min | 15 | 93.6° | 7.63 | 7.6 | 84.3% |
+| +45 min | 23 | 58.1° | 7.64 | 7.6 | 81.1% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gv5p&format=xml&includeallmagnitudes=true).
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 126.4 | 8.549 | 8.6 | fit |
-| +30 min | 46 | 49.1 | 8.432 | 8.6 | fit |
-| +45 min | 69 | 20.2 | 8.423 | 8.6 | fit |
+| +20 min | 10 | 126.4 | 8.55 | 8.6 | fit |
+| +30 min | 46 | 49.1 | 8.43 | 8.6 | fit |
+| +45 min | 69 | 20.2 | 8.42 | 8.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_W_phase_station_fits.png)
 

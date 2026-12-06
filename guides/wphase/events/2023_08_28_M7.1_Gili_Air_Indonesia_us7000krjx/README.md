@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 74.5 | 7.093 | 7.1 | fit |
-| +30 min | 16 | 67.7 | 7.089 | 7.1 | fit |
-| +45 min | 19 | 67.7 | 7.090 | 7.1 | fit |
+| +20 min | 8 | 74.5 | 7.09 | 7.1 | fit |
+| +30 min | 16 | 67.7 | 7.09 | 7.1 | fit |
+| +45 min | 19 | 67.7 | 7.09 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx_W_phase_station_fits.png)
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.2 | insufficient records |
-| +30 min | 11 | 161.5 | 7.207 | 7.2 | fit |
-| +45 min | 14 | 86.2 | 7.206 | 7.2 | fit |
+| +30 min | 11 | 161.5 | 7.21 | 7.2 | fit |
+| +45 min | 14 | 86.2 | 7.21 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_W_phase_station_fits.png)
 

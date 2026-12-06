@@ -10,9 +10,9 @@ Station coverage for the M7.1 Wau Papua New Guinea earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 109.7° | 7.093 | 7.1 | 71.7% |
-| +30 min | 14 | 94.3° | 7.074 | 7.1 | 65.3% |
-| +45 min | 16 | 94.3° | 7.073 | 7.1 | 64.7% |
+| +20 min | 9 | 109.7° | 7.09 | 7.1 | 71.7% |
+| +30 min | 14 | 94.3° | 7.07 | 7.1 | 65.3% |
+| +45 min | 16 | 94.3° | 7.07 | 7.1 | 64.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jc5z&format=xml&includeallmagnitudes=true).
 

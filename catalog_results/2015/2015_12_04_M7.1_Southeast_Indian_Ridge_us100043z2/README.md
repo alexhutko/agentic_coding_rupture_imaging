@@ -10,9 +10,9 @@ Station coverage for the M7.1 Southeast Indian Ridge earthquake. Colors identify
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 98.6° | 7.180 | 7.1 | 81.4% |
-| +30 min | 21 | 77.9° | 7.168 | 7.1 | 66.4% |
-| +45 min | 23 | 77.9° | 7.165 | 7.1 | 68.5% |
+| +20 min | 8 | 98.6° | 7.18 | 7.1 | 81.4% |
+| +30 min | 21 | 77.9° | 7.17 | 7.1 | 66.4% |
+| +45 min | 23 | 77.9° | 7.17 | 7.1 | 68.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us100043z2&format=xml&includeallmagnitudes=true).
 

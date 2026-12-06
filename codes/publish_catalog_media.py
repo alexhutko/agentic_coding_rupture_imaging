@@ -154,7 +154,9 @@ def wphase_section(name):
     for r in sorted(rows, key=lambda row: int(row["minutes"])):
         gap = r["azimuth_gap_deg"] + "°" if r["azimuth_gap_deg"] else "—"
         vr = f'{100 * float(r["variance_reduction"]):.1f}%' if r["variance_reduction"] else "—"
-        solution = r["Mw"] if r["status"] == "fit" else r["status"]
+        solution = f'{float(r["Mw"]):.2f}' if r.get("Mw") else r["status"]
+        if r.get("Mw") and r["status"] != "fit":
+            solution += " (poor coverage or fit)"
         lines.append(f'| +{r["minutes"]} min | {r["stations"]} | {gap} | {solution} | {catalog_mw} | {vr} |')
     if catalog_url:
         link = f"[USGS catalog]({catalog_url})"

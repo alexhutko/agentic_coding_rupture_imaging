@@ -58,8 +58,8 @@ def distributed(lat, lon, count, start=0):
     return chosen
 
 
-def candidates(ev, root, cache, period="both"):
-    """Choose at most eight well-distributed, similar-depth earthquakes from ComCat.
+def candidates(ev, root, cache, period="both", maximum_events=12, radius_km=None):
+    """Choose similar-depth earthquakes distributed around the mainshock from ComCat.
 
     Before-only uses records available at the mainshock origin. Keep a separate
     search on either side so that a productive aftershock sequence cannot bury
@@ -67,18 +67,18 @@ def candidates(ev, root, cache, period="both"):
     """
     path = root / "candidate_origins.tsv"
     t = UTCDateTime(ev["time"]).datetime
-    radius = float(np.clip(100 * 10 ** (0.5 * (ev["mag"] - 7.3)), 90, 550))
+    radius = float(np.clip(100 * 10 ** (0.5 * (ev["mag"] - 7.3)), 90, 550)) if radius_km is None else radius_km
     span = max(20, .15 * ev["depth"])
     query = dict(format="csv", eventtype="earthquake", latitude=ev["lat"],
                  longitude=ev["lon"], maxradiuskm=round(radius), minmagnitude=5.,
                  maxmagnitude=6.2, mindepth=max(0, ev["depth"]-span),
-                 maxdepth=ev["depth"]+span, orderby="magnitude", limit=32)
+                 maxdepth=ev["depth"]+span, orderby="magnitude", limit=max(100, 4 * maximum_events))
     limits = {"prior": (t-timedelta(days=5*365),t-timedelta(seconds=1)),
               "after": (t+timedelta(hours=2),t+timedelta(days=90))}
     intervals = list(limits) if period == "both" else [period]
     selection = root / "origin_query.tsv"
     parameters = {**query, "period":period, "origin":t.isoformat(),
-                  "lookback_days":5*365, "after_days":90, "maximum_events":8}
+                  "lookback_days":5*365, "after_days":90, "maximum_events":maximum_events}
     query_rows = [dict(parameter=k,value=str(v)) for k,v in sorted(parameters.items())]
     fields = ("id","time","latitude","longitude","depth","mag","horizontalError","status","period")
     used = root / "origins_used_offline.tsv"
@@ -123,9 +123,9 @@ def candidates(ev, root, cache, period="both"):
             count += 1
         coverage.append(dict(period=side, source=source, eligible=count))
     rows=sorted(unique.values(),key=lambda r:(-float(r["mag"]),r["id"]))
-    if len(rows)>8:
+    if len(rows)>maximum_events:
         lat,lon=np.array([[float(r["latitude"]),float(r["longitude"])] for r in rows]).T
-        rows=[rows[i] for i in distributed(lat,lon,8)]
+        rows=[rows[i] for i in distributed(lat,lon,maximum_events)]
     if partial:
         # Keep the original selection and its query together. A later online
         # run can still complete the missing side of the catalog search.
@@ -390,7 +390,10 @@ def validate(event, array, roster, band, records, directory, model_cache):
     return reason
 
 
-def run(sources, output, data_cache, offline=False, remeasure=False, period="both"):
+def run(sources, output, data_cache, offline=False, remeasure=False, period="both", *,
+        maximum_events=12, maximum_stations=100, selected_arrays=(), radius_km=None):
+    if maximum_events < 4 or maximum_stations < 8:
+        raise ValueError("At least four candidate earthquakes and eight stations are needed")
     states = []
     for directory in sources:
         path = directory / "alignment.json"
@@ -417,6 +420,8 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                 if a.get("dropped") or a["kind"] == "combined":
                     continue
                 array = a["name"]
+                if selected_arrays and array not in selected_arrays:
+                    continue
                 dest = root / array
                 dest.mkdir(exist_ok=True)
                 roster = station_roster(directory, array)
@@ -435,14 +440,14 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
                     if not selected_period.is_file() or selected_period.read_text().strip() != period:
                         existing = None
                         (dest / "sebp.tsv").unlink(missing_ok=True)
-                if existing and not (remeasure and Path(existing).name == "sebp.tsv"):
+                if existing and not remeasure:
                     receipts.append((array, note))
                     continue
                 lat, lon = np.array([[r["latitude"], r["longitude"]] for r in roster]).T
                 anchor = [
                     roster[i]
                     for i in distributed(
-                        lat, lon, 72, int(np.argmax([r["first_P_CCC"] for r in roster]))
+                        lat, lon, maximum_stations, int(np.argmax([r["first_P_CCC"] for r in roster]))
                     )
                 ]
                 table(dest / "mainshock_stations.tsv", tuple(anchor[0]), anchor)
@@ -450,7 +455,9 @@ def run(sources, output, data_cache, offline=False, remeasure=False, period="bot
         if arrays:
             cache = Cache(data_cache, offline=offline, event=event + "-aftershock-origins")
             try:
-                origins = candidates(main, root, cache, period)
+                if not offline:
+                    cache.verify_earthscope()
+                origins = candidates(main, root, cache, period, maximum_events, radius_km)
             except (FileNotFoundError, RequestException) as exc:
                 reason = ("No archived list of nearby earthquakes for this event." if offline
                           else "The earthquake catalog did not return the nearby events.")
@@ -558,6 +565,12 @@ if __name__ == "__main__":
         help="repeat the first-P measurements on cached aftershocks",
     )
     parser.add_argument("--calibrators", choices=("prior","after","both"), default="both")
+    parser.add_argument("--maximum-events", type=int, default=12)
+    parser.add_argument("--maximum-stations", type=int, default=100)
+    parser.add_argument("--array", action="append", default=[], help="Repeat to measure selected arrays")
+    parser.add_argument("--radius-km", type=float, help="Search radius around the mainshock epicenter")
     args = parser.parse_args()
-    for name, result in run(args.source, args.out, args.data_cache, args.offline, args.remeasure, args.calibrators):
+    for name, result in run(args.source, args.out, args.data_cache, args.offline, args.remeasure, args.calibrators,
+                            maximum_events=args.maximum_events, maximum_stations=args.maximum_stations,
+                            selected_arrays=args.array, radius_km=args.radius_km):
         print(name, result)

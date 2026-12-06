@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 102.4 | 7.628 | 7.5 | fit |
-| +30 min | 18 | 108.3 | 7.598 | 7.5 | fit |
-| +45 min | 25 | 107.5 | 7.587 | 7.5 | fit |
+| +20 min | 9 | 102.4 | 7.63 | 7.5 | fit |
+| +30 min | 18 | 108.3 | 7.60 | 7.5 | fit |
+| +45 min | 25 | 107.5 | 7.59 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f_W_phase_station_fits.png)
 

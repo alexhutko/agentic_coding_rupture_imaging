@@ -10,9 +10,9 @@ Station coverage for the M7.6 Kainantu Papua New Guinea earthquake. Color gives 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 134.4° | 7.543 | 7.6 | 78.6% |
-| +30 min | 32 | 30.4° | 7.577 | 7.6 | 64.8% |
-| +45 min | 36 | 30.4° | 7.576 | 7.6 | 65.3% |
+| +20 min | 13 | 134.4° | 7.54 | 7.6 | 78.6% |
+| +30 min | 32 | 30.4° | 7.58 | 7.6 | 64.8% |
+| +45 min | 36 | 30.4° | 7.58 | 7.6 | 65.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000iitd&format=xml&includeallmagnitudes=true).
 

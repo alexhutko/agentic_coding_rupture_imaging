@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 116.3 | 7.441 | 7.4 | fit |
-| +30 min | 19 | 85.3 | 7.414 | 7.4 | fit |
-| +45 min | 20 | 53.0 | 7.403 | 7.4 | fit |
+| +20 min | 9 | 116.3 | 7.44 | 7.4 | fit |
+| +30 min | 19 | 85.3 | 7.41 | 7.4 | fit |
+| +45 min | 20 | 53.0 | 7.40 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_04_01_M7.4_Bitung_Indonesia_us6000slss_W_phase_station_fits.png)
 

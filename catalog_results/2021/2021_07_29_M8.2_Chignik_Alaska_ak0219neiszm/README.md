@@ -10,9 +10,9 @@ Station coverage for the M8.2 Chignik, Alaska earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 103.0° | 8.045 | 8.2 | 67.2% |
-| +30 min | 30 | 84.8° | 8.019 | 8.2 | 58.6% |
-| +45 min | 36 | 45.8° | 8.026 | 8.2 | 61.3% |
+| +20 min | 11 | 103.0° | 8.04 | 8.2 | 67.2% |
+| +30 min | 30 | 84.8° | 8.02 | 8.2 | 58.6% |
+| +45 min | 36 | 45.8° | 8.03 | 8.2 | 61.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak0219neiszm&format=xml&includeallmagnitudes=true).
 

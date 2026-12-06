@@ -10,9 +10,9 @@ Station coverage for the M7.0 Popondetta Papua New Guinea earthquake. Colors ide
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 168.2° | 6.989 | 7 | 36.9% |
-| +30 min | 19 | 58.5° | 7.037 | 7 | 39.8% |
-| +45 min | 17 | 79.5° | 7.055 | 7 | 52.0% |
+| +20 min | 9 | 168.2° | 6.99 | 7 | 36.9% |
+| +30 min | 19 | 58.5° | 7.04 | 7 | 39.8% |
+| +45 min | 17 | 79.5° | 7.05 | 7 | 52.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000aq3e&format=xml&includeallmagnitudes=true).
 

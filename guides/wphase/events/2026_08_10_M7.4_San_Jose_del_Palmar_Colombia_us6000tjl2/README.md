@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 142.8 | 7.467 | 7.4 | fit |
-| +30 min | 19 | 81.3 | 7.458 | 7.4 | fit |
-| +45 min | 29 | 48.9 | 7.461 | 7.4 | fit |
+| +20 min | 9 | 142.8 | 7.47 | 7.4 | fit |
+| +30 min | 19 | 81.3 | 7.46 | 7.4 | fit |
+| +45 min | 29 | 48.9 | 7.46 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2_W_phase_station_fits.png)
 

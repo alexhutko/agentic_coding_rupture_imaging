@@ -10,9 +10,9 @@ Station coverage for the M7.5 Hindu Kush region Afghanistan earthquake. Colors i
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 95.9° | 7.504 | 7.5 | 64.6% |
-| +30 min | 19 | 66.0° | 7.494 | 7.5 | 70.3% |
-| +45 min | 24 | 66.0° | 7.496 | 7.5 | 70.7% |
+| +20 min | 10 | 95.9° | 7.50 | 7.5 | 64.6% |
+| +30 min | 19 | 66.0° | 7.49 | 7.5 | 70.3% |
+| +45 min | 24 | 66.0° | 7.50 | 7.5 | 70.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10003re5&format=xml&includeallmagnitudes=true).
 

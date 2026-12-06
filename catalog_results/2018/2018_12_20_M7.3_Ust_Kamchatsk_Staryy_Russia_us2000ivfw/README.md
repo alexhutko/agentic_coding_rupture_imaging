@@ -11,8 +11,8 @@ Station coverage for the M7.3 Ust Kamchatsk Staryy Russia earthquake. Colors ide
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.3 | — |
-| +30 min | 20 | 125.0° | 7.238 | 7.3 | 87.1% |
-| +45 min | 24 | 72.9° | 7.239 | 7.3 | 85.9% |
+| +30 min | 20 | 125.0° | 7.24 | 7.3 | 87.1% |
+| +45 min | 24 | 72.9° | 7.24 | 7.3 | 85.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000ivfw&format=xml&includeallmagnitudes=true).
 

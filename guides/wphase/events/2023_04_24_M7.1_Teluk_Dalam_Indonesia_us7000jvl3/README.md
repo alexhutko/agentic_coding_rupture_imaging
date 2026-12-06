@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.1 | insufficient records |
-| +30 min | 17 | 88.1 | 7.003 | 7.1 | fit |
-| +45 min | 17 | 88.1 | 7.010 | 7.1 | fit |
+| +30 min | 17 | 88.1 | 7.00 | 7.1 | fit |
+| +45 min | 17 | 88.1 | 7.01 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3_W_phase_station_fits.png)
 

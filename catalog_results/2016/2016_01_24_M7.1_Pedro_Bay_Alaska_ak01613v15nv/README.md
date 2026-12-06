@@ -11,8 +11,8 @@ Station coverage for the M7.1 Pedro Bay Alaska earthquake. Colors identify the r
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 12 | 156.2° | 7.080 | 7.1 | 82.3% |
-| +45 min | 17 | 87.2° | 7.081 | 7.1 | 82.2% |
+| +30 min | 12 | 156.2° | 7.08 | 7.1 | 82.3% |
+| +45 min | 17 | 87.2° | 7.08 | 7.1 | 82.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak01613v15nv&format=xml&includeallmagnitudes=true).
 

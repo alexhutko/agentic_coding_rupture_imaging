@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 203.4 | 7.228 | 7.3 | poor coverage or fit |
-| +30 min | 15 | 94.1 | 7.217 | 7.3 | fit |
-| +45 min | 19 | 84.0 | 7.296 | 7.3 | fit |
+| +20 min | 9 | 203.4 | 7.23 | 7.3 | poor coverage or fit |
+| +30 min | 15 | 94.1 | 7.22 | 7.3 | fit |
+| +45 min | 19 | 84.0 | 7.30 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu_W_phase_station_fits.png)
 

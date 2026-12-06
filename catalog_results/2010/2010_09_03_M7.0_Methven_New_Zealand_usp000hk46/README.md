@@ -10,9 +10,9 @@ Station coverage for the M7.0 Methven New Zealand earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 142.0° | 7.055 | 7 | 62.6% |
-| +30 min | 11 | 100.1° | 7.073 | 7 | 57.0% |
-| +45 min | 14 | 76.5° | 7.074 | 7 | 53.7% |
+| +20 min | 8 | 142.0° | 7.05 | 7 | 62.6% |
+| +30 min | 11 | 100.1° | 7.07 | 7 | 57.0% |
+| +45 min | 14 | 76.5° | 7.07 | 7 | 53.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hk46&format=xml&includeallmagnitudes=true).
 

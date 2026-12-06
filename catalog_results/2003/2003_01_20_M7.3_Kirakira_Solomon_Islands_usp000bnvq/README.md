@@ -11,8 +11,8 @@ Station coverage for the M7.3 Kirakira Solomon Islands earthquake. Colors identi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.3 | — |
-| +30 min | 17 | 68.0° | 7.215 | 7.3 | 61.4% |
-| +45 min | 21 | 68.0° | 7.218 | 7.3 | 57.5% |
+| +30 min | 17 | 68.0° | 7.21 | 7.3 | 61.4% |
+| +45 min | 21 | 68.0° | 7.22 | 7.3 | 57.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bnvq&format=xml&includeallmagnitudes=true).
 

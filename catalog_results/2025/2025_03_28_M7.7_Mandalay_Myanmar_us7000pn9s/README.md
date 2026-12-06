@@ -11,8 +11,8 @@ Station coverage for the M7.7 Mandalay, Burma (Myanmar) earthquake. Colors ident
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.7 | — |
-| +30 min | 13 | 46.7° | 7.988 | 7.7 | 70.1% |
-| +45 min | 18 | 46.3° | 7.972 | 7.7 | 67.8% |
+| +30 min | 13 | 46.7° | 7.99 | 7.7 | 70.1% |
+| +45 min | 18 | 46.3° | 7.97 | 7.7 | 67.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pn9s&format=xml&includeallmagnitudes=true).
 

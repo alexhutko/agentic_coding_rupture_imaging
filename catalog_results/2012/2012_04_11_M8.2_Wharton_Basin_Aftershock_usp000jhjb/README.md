@@ -11,8 +11,8 @@ Station coverage for the M8.2 Wharton Basin Aftershock earthquake. Colors identi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | — | — |
-| +30 min | 8 | 67.3° | 8.250 | — | 31.5% |
-| +45 min | 8 | 67.3° | 8.249 | — | 31.3% |
+| +30 min | 8 | 67.3° | 8.25 | — | 31.5% |
+| +45 min | 8 | 67.3° | 8.25 | — | 31.3% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jhjb&format=geojson) lists no W-phase magnitude for this earthquake.
 

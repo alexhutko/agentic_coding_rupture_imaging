@@ -11,8 +11,8 @@ Station coverage for the M7.4 Petropavlovsk Kamchatsky Russia earthquake. Colors
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7.4 | — |
-| +30 min | 12 | 55.2° | 7.380 | 7.4 | 43.5% |
-| +45 min | 19 | 67.4° | 7.370 | 7.4 | 45.3% |
+| +30 min | 12 | 55.2° | 7.38 | 7.4 | 43.5% |
+| +45 min | 19 | 67.4° | 7.37 | 7.4 | 45.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000qvw5&format=xml&includeallmagnitudes=true).
 

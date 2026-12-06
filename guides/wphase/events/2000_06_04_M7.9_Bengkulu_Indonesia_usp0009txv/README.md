@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 8.1 | insufficient records |
-| +30 min | 21 | 43.9 | 7.894 | 8.1 | fit |
-| +45 min | 31 | 29.5 | 7.859 | 8.1 | fit |
+| +30 min | 21 | 43.9 | 7.89 | 8.1 | fit |
+| +45 min | 31 | 29.5 | 7.86 | 8.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv_W_phase_station_fits.png)
 

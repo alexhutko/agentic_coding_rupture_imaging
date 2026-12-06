@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.4 | insufficient records |
-| +30 min | 8 | 89.9 | 7.253 | 7.4 | fit |
-| +45 min | 12 | 89.9 | 7.292 | 7.4 | fit |
+| +30 min | 8 | 89.9 | 7.25 | 7.4 | fit |
+| +45 min | 12 | 89.9 | 7.29 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj_W_phase_station_fits.png)
 

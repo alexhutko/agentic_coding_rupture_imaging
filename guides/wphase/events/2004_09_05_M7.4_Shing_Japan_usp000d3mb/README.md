@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.4 | insufficient records |
-| +30 min | 17 | 85.3 | 7.662 | 7.4 | fit |
-| +45 min | 20 | 85.3 | 7.653 | 7.4 | fit |
+| +30 min | 17 | 85.3 | 7.66 | 7.4 | fit |
+| +45 min | 20 | 85.3 | 7.65 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_09_05_M7.4_Shing_Japan_usp000d3mb_W_phase_station_fits.png)
 

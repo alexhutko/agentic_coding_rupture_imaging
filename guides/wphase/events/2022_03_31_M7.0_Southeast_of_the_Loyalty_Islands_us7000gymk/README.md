@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7 | insufficient records |
-| +30 min | 12 | 113.3 | 6.970 | 7 | fit |
-| +45 min | 15 | 86.6 | 6.974 | 7 | fit |
+| +30 min | 12 | 113.3 | 6.97 | 7 | fit |
+| +45 min | 15 | 86.6 | 6.97 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk_W_phase_station_fits.png)
 

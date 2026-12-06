@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.1 | insufficient records |
-| +30 min | 12 | 156.2 | 7.080 | 7.1 | fit |
-| +45 min | 17 | 87.2 | 7.081 | 7.1 | fit |
+| +30 min | 12 | 156.2 | 7.08 | 7.1 | fit |
+| +45 min | 17 | 87.2 | 7.08 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv_W_phase_station_fits.png)
 

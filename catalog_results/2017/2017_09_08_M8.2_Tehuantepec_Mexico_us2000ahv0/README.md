@@ -10,9 +10,9 @@ Station coverage for the M8.2 Tehuantepec, Mexico earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 188.6° | 8.069 | 8.2 | 61.3% |
-| +30 min | 20 | 49.8° | 8.171 | 8.2 | 71.3% |
-| +45 min | 32 | 22.5° | 8.176 | 8.2 | 71.2% |
+| +20 min | 10 | 188.6° | 8.07 | 8.2 | 61.3% |
+| +30 min | 20 | 49.8° | 8.17 | 8.2 | 71.3% |
+| +45 min | 32 | 22.5° | 8.18 | 8.2 | 71.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000ahv0&format=xml&includeallmagnitudes=true).
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7 | insufficient records |
-| +30 min | 8 | 135.6 | 7.082 | 7 | fit |
-| +45 min | 9 | 135.6 | 7.081 | 7 | fit |
+| +30 min | 8 | 135.6 | 7.08 | 7 | fit |
+| +45 min | 9 | 135.6 | 7.08 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15_W_phase_station_fits.png)
 

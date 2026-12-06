@@ -11,8 +11,8 @@ Station coverage for the M7.1 Port Olry Vanuatu earthquake. Colors identify the 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.1 | — |
-| +30 min | 14 | 108.5° | 7.096 | 7.1 | 80.4% |
-| +45 min | 15 | 84.8° | 7.100 | 7.1 | 61.5% |
+| +30 min | 14 | 108.5° | 7.10 | 7.1 | 80.4% |
+| +45 min | 15 | 84.8° | 7.10 | 7.1 | 61.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10003q0q&format=xml&includeallmagnitudes=true).
 

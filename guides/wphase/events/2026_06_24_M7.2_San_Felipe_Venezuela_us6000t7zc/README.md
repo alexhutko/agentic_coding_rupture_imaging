@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 113.5 | 7.747 | 7.2 | fit |
-| +30 min | 21 | 46.0 | 7.787 | 7.2 | fit |
-| +45 min | 23 | 46.0 | 7.784 | 7.2 | fit |
+| +20 min | 13 | 113.5 | 7.75 | 7.2 | fit |
+| +30 min | 21 | 46.0 | 7.79 | 7.2 | fit |
+| +45 min | 23 | 46.0 | 7.78 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_W_phase_station_fits.png)
 

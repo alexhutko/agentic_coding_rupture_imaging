@@ -11,8 +11,8 @@ Station coverage for the M7.2 Hihifo Tonga earthquake. Colors identify the regio
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.2 | — |
-| +30 min | 10 | 87.2° | 7.161 | 7.2 | 73.7% |
-| +45 min | 16 | 66.8° | 7.163 | 7.2 | 75.7% |
+| +30 min | 10 | 87.2° | 7.16 | 7.2 | 73.7% |
+| +45 min | 16 | 66.8° | 7.16 | 7.2 | 75.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009kx3&format=xml&includeallmagnitudes=true).
 

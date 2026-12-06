@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.1 | insufficient records |
-| +30 min | 11 | 112.3 | 7.085 | 7.1 | fit |
-| +45 min | 11 | 112.3 | 7.086 | 7.1 | fit |
+| +30 min | 11 | 112.3 | 7.08 | 7.1 | fit |
+| +45 min | 11 | 112.3 | 7.09 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2024_07_11_M7.1_Sangay_Philippines_us7000myfa_W_phase_station_fits.png)
 

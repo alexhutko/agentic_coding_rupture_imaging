@@ -11,8 +11,8 @@ Station coverage for the M7.5 Tadine New Caledonia earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.5 | — |
-| +30 min | 16 | 83.5° | 7.467 | 7.5 | 78.8% |
-| +45 min | 23 | 65.0° | 7.492 | 7.5 | 76.8% |
+| +30 min | 16 | 83.5° | 7.47 | 7.5 | 78.8% |
+| +45 min | 23 | 65.0° | 7.49 | 7.5 | 76.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000i2gt&format=xml&includeallmagnitudes=true).
 

@@ -11,8 +11,8 @@ Station coverage for the M7.1 Banda Sea earthquake. Colors identify the regional
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.1 | — |
-| +30 min | 12 | 107.5° | 7.140 | 7.1 | 65.1% |
-| +45 min | 16 | 66.0° | 7.131 | 7.1 | 65.6% |
+| +30 min | 12 | 107.5° | 7.14 | 7.1 | 65.1% |
+| +45 min | 16 | 66.0° | 7.13 | 7.1 | 65.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000dhc1&format=xml&includeallmagnitudes=true).
 

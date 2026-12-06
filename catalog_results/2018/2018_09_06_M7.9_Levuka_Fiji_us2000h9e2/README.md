@@ -10,9 +10,9 @@ Station coverage for the M7.9 Levuka Fiji earthquake. Colors identify the region
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 100.2° | 7.886 | 7.9 | 89.5% |
-| +30 min | 18 | 81.5° | 7.886 | 7.9 | 89.0% |
-| +45 min | 26 | 48.1° | 7.886 | 7.9 | 88.4% |
+| +20 min | 9 | 100.2° | 7.89 | 7.9 | 89.5% |
+| +30 min | 18 | 81.5° | 7.89 | 7.9 | 89.0% |
+| +45 min | 26 | 48.1° | 7.89 | 7.9 | 88.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000h9e2&format=xml&includeallmagnitudes=true).
 

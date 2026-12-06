@@ -10,9 +10,9 @@ Station coverage for the M8.0 New Ireland earthquake. Colors identify the region
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 87.4° | 8.151 | 8 | 43.4% |
-| +30 min | 21 | 47.5° | 8.058 | 8 | 71.4% |
-| +45 min | 33 | 47.5° | 7.985 | 8 | 62.8% |
+| +20 min | 9 | 87.4° | 8.15 | 8 | 43.4% |
+| +30 min | 21 | 47.5° | 8.06 | 8 | 71.4% |
+| +45 min | 33 | 47.5° | 7.99 | 8 | 62.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a3qq&format=xml&includeallmagnitudes=true).
 

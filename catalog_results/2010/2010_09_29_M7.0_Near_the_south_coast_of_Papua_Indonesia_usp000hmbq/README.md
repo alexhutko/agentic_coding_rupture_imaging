@@ -10,9 +10,9 @@ Station coverage for the M7.0 Near the south coast of Papua Indonesia earthquake
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 90.7° | 7.327 | 6.9 | 79.6% |
-| +30 min | 13 | 85.0° | 7.308 | 6.9 | 63.7% |
-| +45 min | 15 | 59.1° | 7.303 | 6.9 | 62.5% |
+| +20 min | 9 | 90.7° | 7.33 | 6.9 | 79.6% |
+| +30 min | 13 | 85.0° | 7.31 | 6.9 | 63.7% |
+| +45 min | 15 | 59.1° | 7.30 | 6.9 | 62.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hmbq&format=xml&includeallmagnitudes=true).
 

@@ -10,9 +10,9 @@ Station coverage for the M7.0 Kumamoto Japan earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 109.1° | 7.270 | 7 | 80.9% |
-| +30 min | 16 | 95.7° | 7.188 | 7 | 75.9% |
-| +45 min | 17 | 73.5° | 7.184 | 7 | 76.0% |
+| +20 min | 8 | 109.1° | 7.27 | 7 | 80.9% |
+| +30 min | 16 | 95.7° | 7.19 | 7 | 75.9% |
+| +45 min | 17 | 73.5° | 7.18 | 7 | 76.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20005iis&format=xml&includeallmagnitudes=true).
 

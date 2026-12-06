@@ -11,8 +11,8 @@ Station coverage for the M7.4 Attu Station Alaska earthquake. Colors identify th
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.4 | — |
-| +30 min | 13 | 105.2° | 7.593 | 7.4 | 76.7% |
-| +45 min | 20 | 70.2° | 7.572 | 7.4 | 75.1% |
+| +30 min | 13 | 105.2° | 7.59 | 7.4 | 76.7% |
+| +45 min | 20 | 70.2° | 7.57 | 7.4 | 75.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uee5&format=xml&includeallmagnitudes=true).
 

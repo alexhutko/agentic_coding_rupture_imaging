@@ -11,8 +11,8 @@ Station coverage for the M7.2 Houma Tonga earthquake. Colors identify the region
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 7.2 | — |
-| +30 min | 8 | 223.1° | poor coverage or fit | 7.2 | 48.4% |
-| +45 min | 12 | 170.9° | 7.141 | 7.2 | 33.7% |
+| +30 min | 8 | 223.1° | 7.14 (poor coverage or fit) | 7.2 | 48.4% |
+| +45 min | 12 | 170.9° | 7.14 | 7.2 | 33.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000k8qh&format=xml&includeallmagnitudes=true).
 

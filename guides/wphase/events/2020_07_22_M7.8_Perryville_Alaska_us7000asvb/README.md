@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 87.4 | 7.682 | 7.8 | fit |
-| +30 min | 26 | 69.2 | 7.692 | 7.8 | fit |
-| +45 min | 31 | 61.6 | 7.696 | 7.8 | fit |
+| +20 min | 12 | 87.4 | 7.68 | 7.8 | fit |
+| +30 min | 26 | 69.2 | 7.69 | 7.8 | fit |
+| +45 min | 31 | 61.6 | 7.70 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2020_07_22_M7.8_Perryville_Alaska_us7000asvb_W_phase_station_fits.png)
 

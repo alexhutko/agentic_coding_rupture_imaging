@@ -12,7 +12,7 @@ Station coverage for the M7.1 Cruzeiro do Sul Brazil earthquake. Colors identify
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7 | — |
 | +30 min | 7 | — | insufficient records | 7 | — |
-| +45 min | 9 | 91.8° | 7.034 | 7 | 72.8% |
+| +45 min | 9 | 91.8° | 7.03 | 7 | 72.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c0ag&format=xml&includeallmagnitudes=true).
 

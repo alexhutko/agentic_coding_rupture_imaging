@@ -10,9 +10,9 @@ Station coverage for the M7.7 Sola Vanuatu earthquake. Colors identify the regio
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 96.6° | 7.593 | 7.7 | 83.5% |
-| +30 min | 17 | 95.5° | 7.576 | 7.7 | 82.9% |
-| +45 min | 21 | 83.4° | 7.583 | 7.7 | 81.3% |
+| +20 min | 9 | 96.6° | 7.59 | 7.7 | 83.5% |
+| +30 min | 17 | 95.5° | 7.58 | 7.7 | 82.9% |
+| +45 min | 21 | 83.4° | 7.58 | 7.7 | 81.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h2g9&format=xml&includeallmagnitudes=true).
 

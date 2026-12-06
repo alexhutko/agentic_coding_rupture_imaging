@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 120.1 | 7.465 | 7.4 | fit |
-| +30 min | 16 | 72.7 | 7.493 | 7.4 | fit |
-| +45 min | 21 | 39.7 | 7.374 | 7.4 | fit |
+| +20 min | 10 | 120.1 | 7.46 | 7.4 | fit |
+| +30 min | 16 | 72.7 | 7.49 | 7.4 | fit |
+| +45 min | 21 | 39.7 | 7.37 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq_W_phase_station_fits.png)
 

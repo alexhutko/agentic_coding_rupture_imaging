@@ -11,8 +11,8 @@ Station coverage for the M7.6 Hihifo Tonga earthquake. Color gives the signed lo
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.6 | — |
-| +30 min | 13 | 124.1° | 7.514 | 7.6 | 84.5% |
-| +45 min | 20 | 63.7° | 7.514 | 7.6 | 79.8% |
+| +30 min | 13 | 124.1° | 7.51 | 7.6 | 84.5% |
+| +45 min | 20 | 63.7° | 7.51 | 7.6 | 79.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000kawn&format=xml&includeallmagnitudes=true).
 

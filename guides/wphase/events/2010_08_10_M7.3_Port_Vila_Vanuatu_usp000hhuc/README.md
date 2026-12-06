@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.2 | insufficient records |
-| +30 min | 12 | 79.3 | 7.447 | 7.2 | fit |
-| +45 min | 19 | 79.3 | 7.419 | 7.2 | fit |
+| +30 min | 12 | 79.3 | 7.45 | 7.2 | fit |
+| +45 min | 19 | 79.3 | 7.42 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc_W_phase_station_fits.png)
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 6.8 | insufficient records |
-| +30 min | 11 | 119.1 | 6.877 | 6.8 | fit |
-| +45 min | 17 | 119.1 | 6.873 | 6.8 | fit |
+| +30 min | 11 | 119.1 | 6.88 | 6.8 | fit |
+| +45 min | 17 | 119.1 | 6.87 | 6.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v_W_phase_station_fits.png)
 

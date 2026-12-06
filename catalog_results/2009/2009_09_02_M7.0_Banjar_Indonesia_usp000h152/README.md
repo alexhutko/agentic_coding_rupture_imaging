@@ -11,8 +11,8 @@ Station coverage for the M7.0 Banjar Indonesia earthquake. Colors identify the r
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7 | — |
-| +30 min | 11 | 88.1° | 6.903 | 7 | 36.1% |
-| +45 min | 11 | 88.1° | 6.878 | 7 | 33.5% |
+| +30 min | 11 | 88.1° | 6.90 | 7 | 36.1% |
+| +45 min | 11 | 88.1° | 6.88 | 7 | 33.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h152&format=xml&includeallmagnitudes=true).
 

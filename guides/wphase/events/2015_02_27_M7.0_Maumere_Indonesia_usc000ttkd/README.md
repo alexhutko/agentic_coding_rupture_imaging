@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7 | insufficient records |
-| +30 min | 13 | 109.2 | 6.986 | 7 | fit |
-| +45 min | 15 | 73.0 | 6.987 | 7 | fit |
+| +30 min | 13 | 109.2 | 6.99 | 7 | fit |
+| +45 min | 15 | 73.0 | 6.99 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd_W_phase_station_fits.png)
 

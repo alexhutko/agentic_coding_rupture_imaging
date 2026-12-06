@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 113.8 | 7.342 | 7.3 | fit |
-| +30 min | 20 | 61.5 | 7.332 | 7.3 | fit |
-| +45 min | 25 | 61.5 | 7.331 | 7.3 | fit |
+| +20 min | 10 | 113.8 | 7.34 | 7.3 | fit |
+| +30 min | 20 | 61.5 | 7.33 | 7.3 | fit |
+| +45 min | 25 | 61.5 | 7.33 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_12_29_M7.3_Lospalos_Timor_Leste_us7000g7lx_W_phase_station_fits.png)
 

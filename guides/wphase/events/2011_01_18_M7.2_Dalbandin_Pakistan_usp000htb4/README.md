@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 161.5 | 7.177 | 7.2 | fit |
-| +30 min | 24 | 53.6 | 7.180 | 7.2 | fit |
-| +45 min | 24 | 68.0 | 7.181 | 7.2 | fit |
+| +20 min | 13 | 161.5 | 7.18 | 7.2 | fit |
+| +30 min | 24 | 53.6 | 7.18 | 7.2 | fit |
+| +45 min | 24 | 68.0 | 7.18 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4_W_phase_station_fits.png)
 

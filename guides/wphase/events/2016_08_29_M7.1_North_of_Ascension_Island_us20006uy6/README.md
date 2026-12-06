@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.1 | insufficient records |
-| +30 min | 16 | 95.7 | 7.196 | 7.1 | fit |
-| +45 min | 19 | 72.3 | 7.195 | 7.1 | fit |
+| +30 min | 16 | 95.7 | 7.20 | 7.1 | fit |
+| +45 min | 19 | 72.3 | 7.20 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6_W_phase_station_fits.png)
 

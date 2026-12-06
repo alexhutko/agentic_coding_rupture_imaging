@@ -10,9 +10,9 @@ Station coverage for the M7.3 Aktash Russia earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 61.5° | 7.415 | 7.2 | 84.6% |
-| +30 min | 19 | 55.4° | 7.409 | 7.2 | 82.2% |
-| +45 min | 24 | 55.4° | 7.405 | 7.2 | 81.8% |
+| +20 min | 13 | 61.5° | 7.42 | 7.2 | 84.6% |
+| +30 min | 19 | 55.4° | 7.41 | 7.2 | 82.2% |
+| +45 min | 24 | 55.4° | 7.41 | 7.2 | 81.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c8sz&format=xml&includeallmagnitudes=true).
 

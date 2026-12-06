@@ -10,9 +10,9 @@ Station coverage for the M7.2 Off the west coast of northern Sumatra earthquake.
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 222.7° | poor coverage or fit | 7.2 | 87.9% |
-| +30 min | 22 | 84.4° | 7.270 | 7.2 | 80.9% |
-| +45 min | 24 | 84.4° | 7.135 | 7.2 | 80.5% |
+| +20 min | 8 | 222.7° | 7.22 (poor coverage or fit) | 7.2 | 87.9% |
+| +30 min | 22 | 84.4° | 7.27 | 7.2 | 80.9% |
+| +45 min | 24 | 84.4° | 7.13 | 7.2 | 80.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jdar&format=xml&includeallmagnitudes=true).
 

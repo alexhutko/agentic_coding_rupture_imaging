@@ -11,8 +11,8 @@ Station coverage for the M7.4 Sola Vanuatu earthquake. Colors identify the regio
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | — | — |
-| +30 min | 12 | 83.6° | 7.377 | — | 79.2% |
-| +45 min | 13 | 83.6° | 7.384 | — | 77.7% |
+| +30 min | 12 | 83.6° | 7.38 | — | 79.2% |
+| +45 min | 13 | 83.6° | 7.38 | — | 77.7% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h2gr&format=geojson) lists no W-phase magnitude for this earthquake.
 

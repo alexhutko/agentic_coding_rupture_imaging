@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.6 | insufficient records |
-| +30 min | 14 | 92.2 | 7.499 | 7.6 | fit |
-| +45 min | 19 | 79.7 | 7.508 | 7.6 | fit |
+| +30 min | 14 | 92.2 | 7.50 | 7.6 | fit |
+| +45 min | 19 | 79.7 | 7.51 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw_W_phase_station_fits.png)
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 185.8 | 7.362 | 7.4 | fit |
-| +30 min | 23 | 47.3 | 7.335 | 7.4 | fit |
-| +45 min | 27 | 47.3 | 7.323 | 7.4 | fit |
+| +20 min | 12 | 185.8 | 7.36 | 7.4 | fit |
+| +30 min | 23 | 47.3 | 7.33 | 7.4 | fit |
+| +45 min | 27 | 47.3 | 7.32 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_W_phase_station_fits.png)
 

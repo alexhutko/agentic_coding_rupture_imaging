@@ -10,9 +10,9 @@ Station coverage for the M8.0 Santa Cruz Islands earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 83.0° | 7.929 | 8 | 74.6% |
-| +30 min | 24 | 33.4° | 7.797 | 8 | 77.9% |
-| +45 min | 31 | 33.4° | 7.789 | 8 | 77.9% |
+| +20 min | 13 | 83.0° | 7.93 | 8 | 74.6% |
+| +30 min | 24 | 33.4° | 7.80 | 8 | 77.9% |
+| +45 min | 31 | 33.4° | 7.79 | 8 | 77.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000f1s0&format=xml&includeallmagnitudes=true).
 

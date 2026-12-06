@@ -10,9 +10,9 @@ Station coverage for the M7.6 Bantogon Philippines earthquake. Color gives the s
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 55.2° | 7.578 | 7.6 | 63.4% |
-| +30 min | 22 | 55.2° | 7.578 | 7.6 | 80.3% |
-| +45 min | 22 | 55.6° | 7.582 | 7.6 | 57.8% |
+| +20 min | 14 | 55.2° | 7.58 | 7.6 | 63.4% |
+| +30 min | 22 | 55.2° | 7.58 | 7.6 | 80.3% |
+| +45 min | 22 | 55.6° | 7.58 | 7.6 | 57.8% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hgmh&format=xml&includeallmagnitudes=true).
 

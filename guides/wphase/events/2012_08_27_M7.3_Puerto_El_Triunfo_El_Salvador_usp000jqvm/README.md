@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.3 | insufficient records |
-| +30 min | 10 | 78.6 | 7.222 | 7.3 | fit |
-| +45 min | 13 | 78.6 | 7.212 | 7.3 | fit |
+| +30 min | 10 | 78.6 | 7.22 | 7.3 | fit |
+| +45 min | 13 | 78.6 | 7.21 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_W_phase_station_fits.png)
 

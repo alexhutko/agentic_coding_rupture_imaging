@@ -10,9 +10,9 @@ Station coverage for the M7.8 Ende Indonesia earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 67.0° | 7.756 | 7.8 | 81.5% |
-| +30 min | 24 | 55.1° | 7.730 | 7.8 | 79.9% |
-| +45 min | 31 | 33.8° | 7.733 | 7.8 | 80.6% |
+| +20 min | 12 | 67.0° | 7.76 | 7.8 | 81.5% |
+| +30 min | 24 | 55.1° | 7.73 | 7.8 | 79.9% |
+| +45 min | 31 | 33.8° | 7.73 | 7.8 | 80.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tkt2&format=xml&includeallmagnitudes=true).
 

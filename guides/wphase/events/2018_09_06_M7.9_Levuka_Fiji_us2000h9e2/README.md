@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 100.2 | 7.886 | 7.9 | fit |
-| +30 min | 18 | 81.5 | 7.886 | 7.9 | fit |
-| +45 min | 26 | 48.1 | 7.886 | 7.9 | fit |
+| +20 min | 9 | 100.2 | 7.89 | 7.9 | fit |
+| +30 min | 18 | 81.5 | 7.89 | 7.9 | fit |
+| +45 min | 26 | 48.1 | 7.89 | 7.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_09_06_M7.9_Levuka_Fiji_us2000h9e2_W_phase_station_fits.png)
 

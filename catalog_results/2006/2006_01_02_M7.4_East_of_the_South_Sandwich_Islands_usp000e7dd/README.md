@@ -11,8 +11,8 @@ Station coverage for the M7.4 East of the South Sandwich Islands earthquake. Col
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 17 | 78.0° | 7.561 | 7.4 | 66.6% |
-| +45 min | 26 | 78.0° | 7.543 | 7.4 | 64.6% |
+| +30 min | 17 | 78.0° | 7.56 | 7.4 | 66.6% |
+| +45 min | 26 | 78.0° | 7.54 | 7.4 | 64.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e7dd&format=xml&includeallmagnitudes=true).
 

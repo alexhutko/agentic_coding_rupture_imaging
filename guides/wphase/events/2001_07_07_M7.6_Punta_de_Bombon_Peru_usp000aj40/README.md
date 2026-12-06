@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 82.7 | 7.579 | 7.6 | fit |
-| +30 min | 18 | 63.4 | 7.580 | 7.6 | fit |
-| +45 min | 27 | 58.2 | 7.581 | 7.6 | fit |
+| +20 min | 10 | 82.7 | 7.58 | 7.6 | fit |
+| +30 min | 18 | 63.4 | 7.58 | 7.6 | fit |
+| +45 min | 27 | 58.2 | 7.58 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40_W_phase_station_fits.png)
 

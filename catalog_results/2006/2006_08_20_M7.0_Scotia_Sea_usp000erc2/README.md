@@ -11,8 +11,8 @@ Station coverage for the M7.0 Scotia Sea earthquake. Colors identify the regiona
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 7 | — |
-| +30 min | 11 | 123.8° | 7.216 | 7 | 53.7% |
-| +45 min | 16 | 111.5° | 7.184 | 7 | 40.2% |
+| +30 min | 11 | 123.8° | 7.22 | 7 | 53.7% |
+| +45 min | 16 | 111.5° | 7.18 | 7 | 40.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000erc2&format=xml&includeallmagnitudes=true).
 

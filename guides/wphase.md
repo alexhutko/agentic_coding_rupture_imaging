@@ -30,7 +30,7 @@ Two aftershocks give large errors. At +45 min Lebu gave Mw 9.22 (USGS 7.4), 87 m
 
 ## Choosing a deadline
 
-The time contours depend on epicentral distance and source depth in PREM, independent of azimuth. They mark the end of P + 15 s per degree plus a 100 s filter margin, up to 90°. The inversion separately requires eight distinct stations, a largest azimuthal gap of 200° or less and positive overall variance reduction. Any public network with suitable three-component LH records can contribute.
+The time contours depend on epicentral distance and source depth in PREM, independent of azimuth. They mark the end of P + 15 s per degree plus a 100 s filter margin, up to 90°. The inversion separately requires eight distinct stations, a largest azimuthal gap of 200° or less and positive overall variance reduction. Any public network with suitable three-component LH records can contribute. Variance reduction is 100 × (1 − residual energy / observed energy), using the weighted displacements across all stations and components. A perfect fit gives 100%. A positive value means the fitted tensor explains some energy. The positive cutoff is permissive. Lata qualified at 0.8% and its +45 min Mw was 0.72 above the catalog value. Inspect the station fits before using a low-variance-reduction magnitude.
 
 From +20 to +30 min, 174 additional earthquakes qualified. For the 176 earthquakes with both estimates, the median absolute change in Mw was 0.01 and the 90th percentile was 0.07.
 

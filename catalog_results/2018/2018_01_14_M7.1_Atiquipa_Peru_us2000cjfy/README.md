@@ -11,8 +11,8 @@ Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 11 | 68.1° | 7.263 | 7.1 | 83.3% |
-| +45 min | 15 | 57.5° | 7.260 | 7.1 | 82.0% |
+| +30 min | 11 | 68.1° | 7.26 | 7.1 | 83.3% |
+| +45 min | 15 | 57.5° | 7.26 | 7.1 | 82.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000cjfy&format=xml&includeallmagnitudes=true).
 

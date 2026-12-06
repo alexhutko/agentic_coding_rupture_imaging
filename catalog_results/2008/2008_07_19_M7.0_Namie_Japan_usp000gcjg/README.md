@@ -11,8 +11,8 @@ Station coverage for the M7.0 Namie Japan earthquake. Colors identify the region
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 6.9 | — |
-| +30 min | 14 | 81.5° | 7.356 | 6.9 | 16.3% |
-| +45 min | 13 | 81.5° | 7.372 | 6.9 | 21.5% |
+| +30 min | 14 | 81.5° | 7.36 | 6.9 | 16.3% |
+| +45 min | 13 | 81.5° | 7.37 | 6.9 | 21.5% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gcjg&format=xml&includeallmagnitudes=true).
 

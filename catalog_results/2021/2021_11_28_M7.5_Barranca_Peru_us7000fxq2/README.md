@@ -10,9 +10,9 @@ Station coverage for the M7.5 Barranca Peru earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 87.2° | 7.441 | 7.5 | 83.4% |
-| +30 min | 12 | 87.2° | 7.444 | 7.5 | 80.3% |
-| +45 min | 21 | 54.7° | 7.447 | 7.5 | 65.7% |
+| +20 min | 9 | 87.2° | 7.44 | 7.5 | 83.4% |
+| +30 min | 12 | 87.2° | 7.44 | 7.5 | 80.3% |
+| +45 min | 21 | 54.7° | 7.45 | 7.5 | 65.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000fxq2&format=xml&includeallmagnitudes=true).
 

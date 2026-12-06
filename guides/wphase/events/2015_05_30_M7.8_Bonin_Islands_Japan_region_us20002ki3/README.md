@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 56.0 | 7.805 | 7.8 | fit |
-| +30 min | 28 | 56.0 | 7.793 | 7.8 | fit |
-| +45 min | 32 | 26.1 | 7.793 | 7.8 | fit |
+| +20 min | 14 | 56.0 | 7.80 | 7.8 | fit |
+| +30 min | 28 | 56.0 | 7.79 | 7.8 | fit |
+| +45 min | 32 | 26.1 | 7.79 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3_W_phase_station_fits.png)
 

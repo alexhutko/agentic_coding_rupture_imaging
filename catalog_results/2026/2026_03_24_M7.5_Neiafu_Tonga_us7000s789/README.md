@@ -11,8 +11,8 @@ Station coverage for the M7.5 Neiafu Tonga earthquake. Colors identify the regio
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.5 | — |
-| +30 min | 9 | 89.4° | 7.524 | 7.5 | 81.1% |
-| +45 min | 17 | 68.8° | 7.528 | 7.5 | 76.7% |
+| +30 min | 9 | 89.4° | 7.52 | 7.5 | 81.1% |
+| +45 min | 17 | 68.8° | 7.53 | 7.5 | 76.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000s789&format=xml&includeallmagnitudes=true).
 

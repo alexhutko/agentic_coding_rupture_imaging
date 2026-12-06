@@ -10,9 +10,9 @@ Station coverage for the M7.3 Southern Qinghai China earthquake. Colors identify
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 86.0° | 7.632 | 7.3 | 88.2% |
-| +30 min | 21 | 50.2° | 7.620 | 7.3 | 86.8% |
-| +45 min | 25 | 40.2° | 7.607 | 7.3 | 86.5% |
+| +20 min | 11 | 86.0° | 7.63 | 7.3 | 88.2% |
+| +30 min | 21 | 50.2° | 7.62 | 7.3 | 86.8% |
+| +45 min | 25 | 40.2° | 7.61 | 7.3 | 86.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000e54r&format=xml&includeallmagnitudes=true).
 

@@ -11,8 +11,8 @@ Station coverage for the M7.1 North of Ascension Island earthquake. Colors ident
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 16 | 95.7° | 7.196 | 7.1 | 77.6% |
-| +45 min | 19 | 72.3° | 7.195 | 7.1 | 77.3% |
+| +30 min | 16 | 95.7° | 7.20 | 7.1 | 77.6% |
+| +45 min | 19 | 72.3° | 7.20 | 7.1 | 77.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20006uy6&format=xml&includeallmagnitudes=true).
 

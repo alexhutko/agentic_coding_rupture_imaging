@@ -10,9 +10,9 @@ Station coverage for the M7.0 Katsuren haebaru Japan earthquake. Colors identify
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 145.3° | 6.970 | 7 | 79.1% |
-| +30 min | 18 | 125.8° | 7.045 | 7 | 64.0% |
-| +45 min | 18 | 125.8° | 7.040 | 7 | 65.6% |
+| +20 min | 13 | 145.3° | 6.97 | 7 | 79.1% |
+| +30 min | 18 | 125.8° | 7.04 | 7 | 64.0% |
+| +45 min | 18 | 125.8° | 7.04 | 7 | 65.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h7qu&format=xml&includeallmagnitudes=true).
 

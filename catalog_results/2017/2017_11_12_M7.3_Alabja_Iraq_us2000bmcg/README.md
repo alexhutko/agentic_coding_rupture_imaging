@@ -10,9 +10,9 @@ Station coverage for the M7.3 Alabja Iraq earthquake. Colors identify the region
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 99.8° | 7.373 | 7.3 | 89.4% |
-| +30 min | 19 | 78.7° | 7.382 | 7.3 | 87.9% |
-| +45 min | 25 | 78.7° | 7.378 | 7.3 | 87.1% |
+| +20 min | 8 | 99.8° | 7.37 | 7.3 | 89.4% |
+| +30 min | 19 | 78.7° | 7.38 | 7.3 | 87.9% |
+| +45 min | 25 | 78.7° | 7.38 | 7.3 | 87.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000bmcg&format=xml&includeallmagnitudes=true).
 

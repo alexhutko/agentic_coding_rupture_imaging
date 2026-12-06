@@ -12,7 +12,7 @@ Station coverage for the M7.4 Lebu Chile earthquake. Colors identify the regiona
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | — | — |
 | +30 min | 4 | — | insufficient records | — | — |
-| +45 min | 13 | 99.9° | 9.219 | — | 9.3% |
+| +45 min | 13 | 99.9° | 9.22 | — | 9.3% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h7sq&format=geojson) lists no W-phase magnitude for this earthquake.
 

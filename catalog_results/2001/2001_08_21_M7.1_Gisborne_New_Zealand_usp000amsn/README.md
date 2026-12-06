@@ -11,8 +11,8 @@ Station coverage for the M7.1 Gisborne New Zealand earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.2 | — |
-| +30 min | 9 | 101.8° | 7.436 | 7.2 | 70.8% |
-| +45 min | 12 | 89.5° | 7.421 | 7.2 | 63.7% |
+| +30 min | 9 | 101.8° | 7.44 | 7.2 | 70.8% |
+| +45 min | 12 | 89.5° | 7.42 | 7.2 | 63.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000amsn&format=xml&includeallmagnitudes=true).
 

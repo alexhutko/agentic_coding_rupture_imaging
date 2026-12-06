@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.3 | insufficient records |
-| +30 min | 18 | 57.2 | 7.507 | 7.3 | fit |
-| +45 min | 22 | 61.4 | 7.463 | 7.3 | fit |
+| +30 min | 18 | 57.2 | 7.51 | 7.3 | fit |
+| +45 min | 22 | 61.4 | 7.46 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9_W_phase_station_fits.png)
 

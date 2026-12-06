@@ -10,9 +10,9 @@ Station coverage for the M7.0 Tobelo Indonesia earthquake. Colors identify the r
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 136.4° | 6.979 | 6.9 | 89.8% |
-| +30 min | 17 | 77.1° | 6.984 | 6.9 | 63.3% |
-| +45 min | 20 | 64.0° | 6.968 | 6.9 | 85.3% |
+| +20 min | 8 | 136.4° | 6.98 | 6.9 | 89.8% |
+| +30 min | 17 | 77.1° | 6.98 | 6.9 | 63.3% |
+| +45 min | 20 | 64.0° | 6.97 | 6.9 | 85.3% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000by7n&format=xml&includeallmagnitudes=true).
 

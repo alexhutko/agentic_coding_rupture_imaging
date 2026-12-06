@@ -12,7 +12,7 @@ Station coverage for the M7.8 Kablalan Philippines earthquake. Colors identify t
 |---|---:|---:|---:|---:|---:|
 | +20 min | 0 | — | insufficient records | 7.8 | — |
 | +30 min | 4 | — | insufficient records | 7.8 | — |
-| +45 min | 8 | 191.6° | 7.786 | 7.8 | 93.7% |
+| +45 min | 8 | 191.6° | 7.79 | 7.8 | 93.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000srb1&format=xml&includeallmagnitudes=true).
 

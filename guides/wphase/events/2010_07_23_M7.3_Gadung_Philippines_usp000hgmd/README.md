@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 86.1 | 7.257 | 7.3 | fit |
-| +30 min | 16 | 86.1 | 7.254 | 7.3 | fit |
-| +45 min | 18 | 57.9 | 7.242 | 7.3 | fit |
+| +20 min | 10 | 86.1 | 7.26 | 7.3 | fit |
+| +30 min | 16 | 86.1 | 7.25 | 7.3 | fit |
+| +45 min | 18 | 57.9 | 7.24 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_07_23_M7.3_Gadung_Philippines_usp000hgmd_W_phase_station_fits.png)
 

@@ -10,9 +10,9 @@ Station coverage for the M7.9 Sungai Penuh Indonesia earthquake. Colors identify
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 104.5° | 7.790 | 7.8 | 66.4% |
-| +30 min | 24 | 46.9° | 7.825 | 7.8 | 61.0% |
-| +45 min | 27 | 46.2° | 7.829 | 7.8 | 59.9% |
+| +20 min | 11 | 104.5° | 7.79 | 7.8 | 66.4% |
+| +30 min | 24 | 46.9° | 7.83 | 7.8 | 61.0% |
+| +45 min | 27 | 46.2° | 7.83 | 7.8 | 59.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fn2b&format=xml&includeallmagnitudes=true).
 

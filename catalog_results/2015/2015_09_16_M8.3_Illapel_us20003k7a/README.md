@@ -10,9 +10,9 @@ Station coverage for the M8.3 Illapel, Chile earthquake. Colors identify the reg
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 125.3° | 8.225 | 8.3 | 76.0% |
-| +30 min | 25 | 77.3° | 8.168 | 8.3 | 67.4% |
-| +45 min | 56 | 49.0° | 8.199 | 8.3 | 72.1% |
+| +20 min | 8 | 125.3° | 8.22 | 8.3 | 76.0% |
+| +30 min | 25 | 77.3° | 8.17 | 8.3 | 67.4% |
+| +45 min | 56 | 49.0° | 8.20 | 8.3 | 72.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20003k7a&format=xml&includeallmagnitudes=true).
 

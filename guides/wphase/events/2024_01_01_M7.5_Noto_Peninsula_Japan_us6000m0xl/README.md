@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 53.2 | 7.499 | 7.5 | fit |
-| +30 min | 26 | 53.2 | 7.507 | 7.5 | fit |
-| +45 min | 29 | 53.2 | 7.509 | 7.5 | fit |
+| +20 min | 14 | 53.2 | 7.50 | 7.5 | fit |
+| +30 min | 26 | 53.2 | 7.51 | 7.5 | fit |
+| +45 min | 29 | 53.2 | 7.51 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_W_phase_station_fits.png)
 

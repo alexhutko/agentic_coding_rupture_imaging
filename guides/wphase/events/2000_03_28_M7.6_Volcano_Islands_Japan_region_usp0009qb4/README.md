@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 59.9 | 7.541 | 7.6 | fit |
-| +30 min | 31 | 52.4 | 7.551 | 7.6 | fit |
-| +45 min | 39 | 52.4 | 7.561 | 7.6 | fit |
+| +20 min | 14 | 59.9 | 7.54 | 7.6 | fit |
+| +30 min | 31 | 52.4 | 7.55 | 7.6 | fit |
+| +45 min | 39 | 52.4 | 7.56 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_W_phase_station_fits.png)
 

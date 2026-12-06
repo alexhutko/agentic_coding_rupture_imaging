@@ -10,9 +10,9 @@ Station coverage for the M7.4 Gorontalo Indonesia earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 72.7° | 7.309 | 7.4 | 93.6% |
-| +30 min | 21 | 62.2° | 7.304 | 7.4 | 77.9% |
-| +45 min | 23 | 62.2° | 7.304 | 7.4 | 82.9% |
+| +20 min | 10 | 72.7° | 7.31 | 7.4 | 93.6% |
+| +30 min | 21 | 62.2° | 7.30 | 7.4 | 77.9% |
+| +45 min | 23 | 62.2° | 7.30 | 7.4 | 82.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gnur&format=xml&includeallmagnitudes=true).
 

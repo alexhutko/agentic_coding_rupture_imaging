@@ -11,8 +11,8 @@ Station coverage for the M7.0 Azangaro Peru earthquake. Colors identify the regi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 9 | 113.2° | 7.033 | 7 | 70.5% |
-| +45 min | 9 | 113.2° | 7.036 | 7 | 72.1% |
+| +30 min | 9 | 113.2° | 7.03 | 7 | 70.5% |
+| +45 min | 9 | 113.2° | 7.04 | 7 | 72.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000j96d&format=xml&includeallmagnitudes=true).
 

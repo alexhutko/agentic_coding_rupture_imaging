@@ -11,8 +11,8 @@ Station coverage for the M7.4 Vaini Tonga earthquake. Colors identify the region
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 9 | 132.7° | 7.377 | 7.4 | 76.5% |
-| +45 min | 13 | 49.7° | 7.381 | 7.4 | 71.6% |
+| +30 min | 9 | 132.7° | 7.38 | 7.4 | 76.5% |
+| +45 min | 13 | 49.7° | 7.38 | 7.4 | 71.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000h3k3&format=xml&includeallmagnitudes=true).
 

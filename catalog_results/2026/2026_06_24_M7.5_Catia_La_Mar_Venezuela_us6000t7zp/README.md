@@ -10,9 +10,9 @@ Station coverage for the M7.5 Catia La Mar Venezuela earthquake. Color gives the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 110.4° | 7.451 | 7.5 | 75.2% |
-| +30 min | 23 | 44.6° | 7.452 | 7.5 | 71.7% |
-| +45 min | 25 | 44.6° | 7.452 | 7.5 | 71.9% |
+| +20 min | 11 | 110.4° | 7.45 | 7.5 | 75.2% |
+| +30 min | 23 | 44.6° | 7.45 | 7.5 | 71.7% |
+| +45 min | 25 | 44.6° | 7.45 | 7.5 | 71.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000t7zp&format=xml&includeallmagnitudes=true).
 

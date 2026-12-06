@@ -11,8 +11,8 @@ Station coverage for the M7.2 San Antonio de los Cobres Argentina earthquake. Co
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.2 | — |
-| +30 min | 9 | 142.0° | 7.168 | 7.2 | 79.8% |
-| +45 min | 13 | 142.0° | 7.171 | 7.2 | 84.4% |
+| +30 min | 9 | 142.0° | 7.17 | 7.2 | 79.8% |
+| +45 min | 13 | 142.0° | 7.17 | 7.2 | 84.4% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009suu&format=xml&includeallmagnitudes=true).
 

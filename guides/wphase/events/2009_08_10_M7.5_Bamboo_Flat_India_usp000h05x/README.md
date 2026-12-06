@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 65.9 | 7.467 | 7.5 | fit |
-| +30 min | 25 | 55.5 | 7.457 | 7.5 | fit |
-| +45 min | 29 | 54.0 | 7.458 | 7.5 | fit |
+| +20 min | 14 | 65.9 | 7.47 | 7.5 | fit |
+| +30 min | 25 | 55.5 | 7.46 | 7.5 | fit |
+| +45 min | 29 | 54.0 | 7.46 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x_W_phase_station_fits.png)
 

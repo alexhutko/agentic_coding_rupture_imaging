@@ -11,8 +11,8 @@ Station coverage for the M7.4 Shizunai furukawach Japan earthquake. Colors ident
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | — | — |
-| +30 min | 16 | 77.2° | 7.308 | — | 7.9% |
-| +45 min | 16 | 77.2° | 7.307 | — | 7.9% |
+| +30 min | 16 | 77.2° | 7.31 | — | 7.9% |
+| +45 min | 16 | 77.2° | 7.31 | — | 7.9% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c8mb&format=geojson) lists no W-phase magnitude for this earthquake.
 

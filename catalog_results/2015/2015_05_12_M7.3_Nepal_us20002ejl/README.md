@@ -10,9 +10,9 @@ Station coverage for the M7.3 Nepal earthquake. Colors identify the regional arr
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 145.1° | 7.229 | 7.3 | 85.1% |
-| +30 min | 16 | 94.4° | 7.230 | 7.3 | 78.3% |
-| +45 min | 17 | 94.4° | 7.230 | 7.3 | 77.4% |
+| +20 min | 8 | 145.1° | 7.23 | 7.3 | 85.1% |
+| +30 min | 16 | 94.4° | 7.23 | 7.3 | 78.3% |
+| +45 min | 17 | 94.4° | 7.23 | 7.3 | 77.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002ejl&format=xml&includeallmagnitudes=true).
 

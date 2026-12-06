@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.5 | insufficient records |
-| +30 min | 20 | 84.4 | 7.542 | 7.5 | fit |
-| +45 min | 25 | 82.4 | 7.531 | 7.5 | fit |
+| +30 min | 20 | 84.4 | 7.54 | 7.5 | fit |
+| +45 min | 25 | 82.4 | 7.53 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6_W_phase_station_fits.png)
 

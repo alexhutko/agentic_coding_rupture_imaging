@@ -10,9 +10,9 @@ Station coverage for the M7.7 Bela Pakistan earthquake. Colors identify the regi
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 18 | 43.6° | 7.926 | 7.7 | 69.3% |
-| +30 min | 28 | 37.5° | 7.764 | 7.7 | 65.5% |
-| +45 min | 31 | 32.5° | 7.834 | 7.7 | 79.6% |
+| +20 min | 18 | 43.6° | 7.93 | 7.7 | 69.3% |
+| +30 min | 28 | 37.5° | 7.76 | 7.7 | 65.5% |
+| +45 min | 31 | 32.5° | 7.83 | 7.7 | 79.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000jyiv&format=xml&includeallmagnitudes=true).
 

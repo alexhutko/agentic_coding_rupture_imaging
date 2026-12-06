@@ -10,9 +10,9 @@ Station coverage for the M7.1 Ternate Indonesia earthquake. Colors identify the 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 82.8° | 7.111 | 7 | 89.2% |
-| +30 min | 16 | 67.6° | 7.105 | 7 | 87.1% |
-| +45 min | 19 | 67.6° | 7.099 | 7 | 87.0% |
+| +20 min | 8 | 82.8° | 7.11 | 7 | 89.2% |
+| +30 min | 16 | 67.6° | 7.11 | 7 | 87.1% |
+| +45 min | 19 | 67.6° | 7.10 | 7 | 87.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000aa8b&format=xml&includeallmagnitudes=true).
 

@@ -10,9 +10,9 @@ Station coverage for the M7.8 Southern Qinghai China earthquake. Colors identify
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 148.1° | 8.379 | 7.9 | 46.3% |
-| +30 min | 25 | 52.5° | 7.810 | 7.9 | 40.3% |
-| +45 min | 29 | 44.0° | 7.789 | 7.9 | 42.9% |
+| +20 min | 10 | 148.1° | 8.38 | 7.9 | 46.3% |
+| +30 min | 25 | 52.5° | 7.81 | 7.9 | 40.3% |
+| +45 min | 29 | 44.0° | 7.79 | 7.9 | 42.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000asvm&format=xml&includeallmagnitudes=true).
 

@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 148.1 | 8.379 | 7.9 | fit |
-| +30 min | 25 | 52.5 | 7.810 | 7.9 | fit |
-| +45 min | 29 | 44.0 | 7.789 | 7.9 | fit |
+| +20 min | 10 | 148.1 | 8.38 | 7.9 | fit |
+| +30 min | 25 | 52.5 | 7.81 | 7.9 | fit |
+| +45 min | 29 | 44.0 | 7.79 | 7.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm_W_phase_station_fits.png)
 

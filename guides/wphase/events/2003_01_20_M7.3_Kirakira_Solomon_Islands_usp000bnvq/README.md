@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.3 | insufficient records |
-| +30 min | 17 | 68.0 | 7.215 | 7.3 | fit |
-| +45 min | 21 | 68.0 | 7.218 | 7.3 | fit |
+| +30 min | 17 | 68.0 | 7.21 | 7.3 | fit |
+| +45 min | 21 | 68.0 | 7.22 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_01_20_M7.3_Kirakira_Solomon_Islands_usp000bnvq_W_phase_station_fits.png)
 

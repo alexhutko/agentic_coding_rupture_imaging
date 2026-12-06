@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 6.9 | insufficient records |
-| +30 min | 8 | 110.5 | 7.111 | 6.9 | fit |
-| +45 min | 11 | 92.3 | 7.131 | 6.9 | fit |
+| +30 min | 8 | 110.5 | 7.11 | 6.9 | fit |
+| +45 min | 11 | 92.3 | 7.13 | 6.9 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_10_12_M7.0_Inarajan_Village_Guam_usp000aqsu_W_phase_station_fits.png)
 

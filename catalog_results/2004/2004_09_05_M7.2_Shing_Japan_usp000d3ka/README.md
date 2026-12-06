@@ -11,8 +11,8 @@ Station coverage for the M7.2 Shing Japan earthquake. Colors identify the region
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.2 | — |
-| +30 min | 14 | 66.9° | 7.447 | 7.2 | 57.8% |
-| +45 min | 17 | 66.0° | 7.435 | 7.2 | 56.4% |
+| +30 min | 14 | 66.9° | 7.45 | 7.2 | 57.8% |
+| +45 min | 17 | 66.0° | 7.43 | 7.2 | 56.4% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d3ka&format=xml&includeallmagnitudes=true).
 

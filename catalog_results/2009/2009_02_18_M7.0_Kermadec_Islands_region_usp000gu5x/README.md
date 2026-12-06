@@ -11,8 +11,8 @@ Station coverage for the M7.0 Kermadec Islands region earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 6.9 | — |
-| +30 min | 9 | 280.4° | poor coverage or fit | 6.9 | 33.7% |
-| +45 min | 8 | 280.4° | poor coverage or fit | 6.9 | 38.2% |
+| +30 min | 9 | 280.4° | 7.00 (poor coverage or fit) | 6.9 | 33.7% |
+| +45 min | 8 | 280.4° | 7.03 (poor coverage or fit) | 6.9 | 38.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gu5x&format=xml&includeallmagnitudes=true).
 

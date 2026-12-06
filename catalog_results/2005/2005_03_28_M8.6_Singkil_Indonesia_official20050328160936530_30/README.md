@@ -11,8 +11,8 @@ Station coverage for the M8.6 Nias–Simeulue, Indonesia earthquake. Colors iden
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | 8.6 | — |
-| +30 min | 21 | 38.0° | 8.512 | 8.6 | 67.0% |
-| +45 min | 30 | 30.3° | 8.485 | 8.6 | 67.8% |
+| +30 min | 21 | 38.0° | 8.51 | 8.6 | 67.0% |
+| +45 min | 30 | 30.3° | 8.48 | 8.6 | 67.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20050328160936530_30&format=xml&includeallmagnitudes=true).
 

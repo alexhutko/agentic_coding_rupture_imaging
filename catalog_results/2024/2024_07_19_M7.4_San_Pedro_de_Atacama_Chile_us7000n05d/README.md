@@ -11,8 +11,8 @@ Station coverage for the M7.4 San Pedro de Atacama Chile earthquake. Colors iden
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 7 | — | insufficient records | 7.4 | — |
-| +30 min | 16 | 64.1° | 7.369 | 7.4 | 82.0% |
-| +45 min | 23 | 58.8° | 7.370 | 7.4 | 69.0% |
+| +30 min | 16 | 64.1° | 7.37 | 7.4 | 82.0% |
+| +45 min | 23 | 58.8° | 7.37 | 7.4 | 69.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000n05d&format=xml&includeallmagnitudes=true).
 

@@ -10,9 +10,9 @@ Station coverage for the M7.7 Manokwari Indonesia earthquake. Colors identify th
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 51.6° | 7.571 | 7.6 | 72.1% |
-| +30 min | 20 | 52.1° | 7.513 | 7.6 | 80.8% |
-| +45 min | 26 | 52.1° | 7.514 | 7.6 | 79.6% |
+| +20 min | 13 | 51.6° | 7.57 | 7.6 | 72.1% |
+| +30 min | 20 | 52.1° | 7.51 | 7.6 | 80.8% |
+| +45 min | 26 | 52.1° | 7.51 | 7.6 | 79.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gs2d&format=xml&includeallmagnitudes=true).
 

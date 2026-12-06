@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7 | insufficient records |
-| +30 min | 9 | 105.3 | 7.081 | 7 | fit |
-| +45 min | 10 | 88.1 | 7.095 | 7 | fit |
+| +30 min | 9 | 105.3 | 7.08 | 7 | fit |
+| +45 min | 10 | 88.1 | 7.09 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2022_11_22_M7.0_Malango_Solomon_Islands_us7000irfb_W_phase_station_fits.png)
 

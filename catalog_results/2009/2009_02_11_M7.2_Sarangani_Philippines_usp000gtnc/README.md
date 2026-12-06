@@ -10,9 +10,9 @@ Station coverage for the M7.2 Sarangani Philippines earthquake. Colors identify 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 80.4° | 7.188 | 7.1 | 72.7% |
-| +30 min | 21 | 73.3° | 7.192 | 7.1 | 51.7% |
-| +45 min | 25 | 51.8° | 7.189 | 7.1 | 51.3% |
+| +20 min | 11 | 80.4° | 7.19 | 7.1 | 72.7% |
+| +30 min | 21 | 73.3° | 7.19 | 7.1 | 51.7% |
+| +45 min | 25 | 51.8° | 7.19 | 7.1 | 51.3% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gtnc&format=xml&includeallmagnitudes=true).
 

@@ -11,8 +11,8 @@ Station coverage for the M7.1 Sangay Philippines earthquake. Colors identify the
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 11 | 112.3° | 7.085 | 7.1 | 92.7% |
-| +45 min | 11 | 112.3° | 7.086 | 7.1 | 93.0% |
+| +30 min | 11 | 112.3° | 7.08 | 7.1 | 92.7% |
+| +45 min | 11 | 112.3° | 7.09 | 7.1 | 93.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000myfa&format=xml&includeallmagnitudes=true).
 

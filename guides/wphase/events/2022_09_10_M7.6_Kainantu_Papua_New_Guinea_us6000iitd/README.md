@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 134.4 | 7.543 | 7.6 | fit |
-| +30 min | 32 | 30.4 | 7.577 | 7.6 | fit |
-| +45 min | 36 | 30.4 | 7.576 | 7.6 | fit |
+| +20 min | 13 | 134.4 | 7.54 | 7.6 | fit |
+| +30 min | 32 | 30.4 | 7.58 | 7.6 | fit |
+| +45 min | 36 | 30.4 | 7.58 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd_W_phase_station_fits.png)
 

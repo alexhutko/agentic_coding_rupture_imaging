@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 102.9 | 7.692 | 7.7 | fit |
-| +30 min | 22 | 83.3 | 7.704 | 7.7 | fit |
-| +45 min | 27 | 66.6 | 7.710 | 7.7 | fit |
+| +20 min | 8 | 102.9 | 7.69 | 7.7 | fit |
+| +30 min | 22 | 83.3 | 7.70 | 7.7 | fit |
+| +45 min | 27 | 66.6 | 7.71 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2020_01_28_M7.7_Lucea_Jamaica_us60007idc_W_phase_station_fits.png)
 

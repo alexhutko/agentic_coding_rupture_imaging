@@ -10,9 +10,9 @@ Station coverage for the M7.6 Pariaman Indonesia earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 117.8° | 7.472 | 7.5 | 77.2% |
-| +30 min | 27 | 35.1° | 7.478 | 7.5 | 75.7% |
-| +45 min | 28 | 35.1° | 7.479 | 7.5 | 76.0% |
+| +20 min | 14 | 117.8° | 7.47 | 7.5 | 77.2% |
+| +30 min | 27 | 35.1° | 7.48 | 7.5 | 75.7% |
+| +45 min | 28 | 35.1° | 7.48 | 7.5 | 76.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h237&format=xml&includeallmagnitudes=true).
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.2 | insufficient records |
-| +30 min | 8 | 230.5 | 7.150 | 7.2 | poor coverage or fit |
-| +45 min | 12 | 166.5 | 7.154 | 7.2 | fit |
+| +30 min | 8 | 230.5 | 7.15 | 7.2 | poor coverage or fit |
+| +45 min | 12 | 166.5 | 7.15 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2006_01_02_M7.2_Fiji_region_usp000e7f0_W_phase_station_fits.png)
 

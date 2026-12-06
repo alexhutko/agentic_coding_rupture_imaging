@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 117.0 | 8.714 | 8.8 | fit |
-| +30 min | 36 | 69.7 | 8.683 | 8.8 | fit |
-| +45 min | 68 | 51.9 | 8.762 | 8.8 | fit |
+| +20 min | 8 | 117.0 | 8.71 | 8.8 | fit |
+| +30 min | 36 | 69.7 | 8.68 | 8.8 | fit |
+| +45 min | 68 | 51.9 | 8.76 | 8.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_02_27_M8.8_Maule_official20100227063411530_30_W_phase_station_fits.png)
 

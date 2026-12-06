@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 12 | 55.5 | 7.583 | 7.6 | fit |
-| +30 min | 30 | 32.1 | 7.592 | 7.6 | fit |
-| +45 min | 38 | 32.0 | 7.593 | 7.6 | fit |
+| +20 min | 12 | 55.5 | 7.58 | 7.6 | fit |
+| +30 min | 30 | 32.1 | 7.59 | 7.6 | fit |
+| +45 min | 38 | 32.0 | 7.59 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_W_phase_station_fits.png)
 

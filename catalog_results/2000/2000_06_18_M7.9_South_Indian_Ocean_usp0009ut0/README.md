@@ -10,9 +10,9 @@ Station coverage for the M7.9 South Indian Ocean earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 74.9° | 7.807 | 7.8 | 89.1% |
-| +30 min | 23 | 35.1° | 7.865 | 7.8 | 86.0% |
-| +45 min | 31 | 31.2° | 7.864 | 7.8 | 84.9% |
+| +20 min | 8 | 74.9° | 7.81 | 7.8 | 89.1% |
+| +30 min | 23 | 35.1° | 7.87 | 7.8 | 86.0% |
+| +45 min | 31 | 31.2° | 7.86 | 7.8 | 84.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009ut0&format=xml&includeallmagnitudes=true).
 

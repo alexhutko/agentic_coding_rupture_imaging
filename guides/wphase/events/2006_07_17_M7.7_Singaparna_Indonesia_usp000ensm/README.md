@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 140.5 | 7.724 | 7.7 | fit |
-| +30 min | 19 | 71.8 | 7.738 | 7.7 | fit |
-| +45 min | 21 | 70.4 | 7.730 | 7.7 | fit |
+| +20 min | 8 | 140.5 | 7.72 | 7.7 | fit |
+| +30 min | 19 | 71.8 | 7.74 | 7.7 | fit |
+| +45 min | 21 | 70.4 | 7.73 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm_W_phase_station_fits.png)
 

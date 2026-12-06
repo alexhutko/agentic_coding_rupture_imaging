@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.3 | insufficient records |
-| +30 min | 20 | 125.0 | 7.238 | 7.3 | fit |
-| +45 min | 24 | 72.9 | 7.239 | 7.3 | fit |
+| +30 min | 20 | 125.0 | 7.24 | 7.3 | fit |
+| +45 min | 24 | 72.9 | 7.24 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw_W_phase_station_fits.png)
 

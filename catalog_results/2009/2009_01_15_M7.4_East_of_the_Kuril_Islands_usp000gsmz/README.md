@@ -10,9 +10,9 @@ Station coverage for the M7.4 East of the Kuril Islands earthquake. Colors ident
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 146.8° | 7.342 | 7.4 | 85.3% |
-| +30 min | 22 | 61.9° | 7.358 | 7.4 | 66.3% |
-| +45 min | 27 | 61.9° | 7.350 | 7.4 | 69.0% |
+| +20 min | 8 | 146.8° | 7.34 | 7.4 | 85.3% |
+| +30 min | 22 | 61.9° | 7.36 | 7.4 | 66.3% |
+| +45 min | 27 | 61.9° | 7.35 | 7.4 | 69.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gsmz&format=xml&includeallmagnitudes=true).
 

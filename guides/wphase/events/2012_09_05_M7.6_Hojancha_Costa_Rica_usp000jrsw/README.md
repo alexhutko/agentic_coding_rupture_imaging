@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 171.2 | 7.488 | 7.6 | fit |
-| +30 min | 14 | 108.8 | 7.574 | 7.6 | fit |
-| +45 min | 22 | 53.8 | 7.574 | 7.6 | fit |
+| +20 min | 9 | 171.2 | 7.49 | 7.6 | fit |
+| +30 min | 14 | 108.8 | 7.57 | 7.6 | fit |
+| +45 min | 22 | 53.8 | 7.57 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw_W_phase_station_fits.png)
 

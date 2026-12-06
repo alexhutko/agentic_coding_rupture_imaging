@@ -10,9 +10,9 @@ Station coverage for the M7.1 Yama Japan earthquake. Colors identify the regiona
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 132.6° | 7.000 | 7.1 | 72.5% |
-| +30 min | 14 | 132.6° | 7.003 | 7.1 | 73.0% |
-| +45 min | 14 | 95.2° | 7.004 | 7.1 | 72.0% |
+| +20 min | 8 | 132.6° | 7.00 | 7.1 | 72.5% |
+| +30 min | 14 | 132.6° | 7.00 | 7.1 | 73.0% |
+| +45 min | 14 | 95.2° | 7.00 | 7.1 | 72.0% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h04j&format=xml&includeallmagnitudes=true).
 

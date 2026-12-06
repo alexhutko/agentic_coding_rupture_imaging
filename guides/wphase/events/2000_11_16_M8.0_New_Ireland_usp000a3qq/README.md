@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 87.4 | 8.151 | 8 | fit |
-| +30 min | 21 | 47.5 | 8.058 | 8 | fit |
-| +45 min | 33 | 47.5 | 7.985 | 8 | fit |
+| +20 min | 9 | 87.4 | 8.15 | 8 | fit |
+| +30 min | 21 | 47.5 | 8.06 | 8 | fit |
+| +45 min | 33 | 47.5 | 7.99 | 8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_11_16_M8.0_New_Ireland_usp000a3qq_W_phase_station_fits.png)
 

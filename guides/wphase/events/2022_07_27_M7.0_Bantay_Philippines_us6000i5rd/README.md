@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7 | insufficient records |
-| +30 min | 17 | 75.9 | 6.961 | 7 | fit |
-| +45 min | 17 | 75.9 | 6.960 | 7 | fit |
+| +30 min | 17 | 75.9 | 6.96 | 7 | fit |
+| +45 min | 17 | 75.9 | 6.96 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2022_07_27_M7.0_Bantay_Philippines_us6000i5rd_W_phase_station_fits.png)
 

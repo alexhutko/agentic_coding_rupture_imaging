@@ -10,9 +10,9 @@ Station coverage for the M7.6 Ambon Indonesia earthquake. Colors identify the re
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 111.7° | 7.653 | 7.7 | 89.4% |
-| +30 min | 22 | 66.9° | 7.643 | 7.7 | 87.0% |
-| +45 min | 28 | 44.8° | 7.644 | 7.7 | 86.9% |
+| +20 min | 10 | 111.7° | 7.65 | 7.7 | 89.4% |
+| +30 min | 22 | 66.9° | 7.64 | 7.7 | 87.0% |
+| +45 min | 28 | 44.8° | 7.64 | 7.7 | 86.9% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e8ys&format=xml&includeallmagnitudes=true).
 

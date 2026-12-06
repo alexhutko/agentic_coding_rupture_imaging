@@ -11,8 +11,8 @@ Station coverage for the M7.8 Gorkha, Nepal earthquake. Colors identify the regi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.8 | — |
-| +30 min | 32 | 45.4° | 7.958 | 7.8 | 76.5% |
-| +45 min | 47 | 45.4° | 7.958 | 7.8 | 76.2% |
+| +30 min | 32 | 45.4° | 7.96 | 7.8 | 76.5% |
+| +45 min | 47 | 45.4° | 7.96 | 7.8 | 76.2% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002926&format=xml&includeallmagnitudes=true).
 

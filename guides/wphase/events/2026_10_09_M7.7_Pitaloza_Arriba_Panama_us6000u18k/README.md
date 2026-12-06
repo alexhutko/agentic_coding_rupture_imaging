@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 169.7 | 7.623 | 7.7 | fit |
-| +30 min | 17 | 96.7 | 7.621 | 7.7 | fit |
-| +45 min | 29 | 45.0 | 7.620 | 7.7 | fit |
+| +20 min | 9 | 169.7 | 7.62 | 7.7 | fit |
+| +30 min | 17 | 96.7 | 7.62 | 7.7 | fit |
+| +45 min | 29 | 45.0 | 7.62 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k_W_phase_station_fits.png)
 

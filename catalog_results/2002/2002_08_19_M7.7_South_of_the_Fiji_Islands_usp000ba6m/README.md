@@ -11,8 +11,8 @@ Station coverage for the M7.7 South of the Fiji Islands earthquake. Colors ident
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 3 | — | insufficient records | — | — |
-| +30 min | 14 | 77.4° | 7.658 | — | 18.5% |
-| +45 min | 22 | 46.1° | 7.664 | — | 23.1% |
+| +30 min | 14 | 77.4° | 7.66 | — | 18.5% |
+| +45 min | 22 | 46.1° | 7.66 | — | 23.1% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ba6m&format=geojson) lists no W-phase magnitude for this earthquake.
 

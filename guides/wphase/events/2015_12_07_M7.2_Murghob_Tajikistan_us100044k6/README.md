@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 122.7 | 7.195 | 7.2 | fit |
-| +30 min | 18 | 81.5 | 7.259 | 7.2 | fit |
-| +45 min | 21 | 81.5 | 7.253 | 7.2 | fit |
+| +20 min | 11 | 122.7 | 7.20 | 7.2 | fit |
+| +30 min | 18 | 81.5 | 7.26 | 7.2 | fit |
+| +45 min | 21 | 81.5 | 7.25 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2015_12_07_M7.2_Murghob_Tajikistan_us100044k6_W_phase_station_fits.png)
 

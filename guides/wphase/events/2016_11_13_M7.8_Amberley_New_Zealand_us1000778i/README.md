@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 142.5 | 7.836 | 7.8 | fit |
-| +30 min | 28 | 53.1 | 7.853 | 7.8 | fit |
-| +45 min | 32 | 33.7 | 7.855 | 7.8 | fit |
+| +20 min | 10 | 142.5 | 7.84 | 7.8 | fit |
+| +30 min | 28 | 53.1 | 7.85 | 7.8 | fit |
+| +45 min | 32 | 33.7 | 7.86 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_W_phase_station_fits.png)
 

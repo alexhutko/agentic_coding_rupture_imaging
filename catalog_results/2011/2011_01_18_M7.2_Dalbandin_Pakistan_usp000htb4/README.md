@@ -10,9 +10,9 @@ Station coverage for the M7.2 Dalbandin Pakistan earthquake. Colors identify the
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 161.5° | 7.177 | 7.2 | 89.6% |
-| +30 min | 24 | 53.6° | 7.180 | 7.2 | 85.8% |
-| +45 min | 24 | 68.0° | 7.181 | 7.2 | 84.4% |
+| +20 min | 13 | 161.5° | 7.18 | 7.2 | 89.6% |
+| +30 min | 24 | 53.6° | 7.18 | 7.2 | 85.8% |
+| +45 min | 24 | 68.0° | 7.18 | 7.2 | 84.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000htb4&format=xml&includeallmagnitudes=true).
 

@@ -10,9 +10,9 @@ Station coverage for the M7.9 Rat Islands Aleutian Islands Alaska earthquake. Co
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 99.5° | 7.881 | 7.9 | 85.0% |
-| +30 min | 29 | 70.9° | 7.863 | 7.9 | 77.3% |
-| +45 min | 35 | 69.7° | 7.862 | 7.9 | 77.4% |
+| +20 min | 11 | 99.5° | 7.88 | 7.9 | 85.0% |
+| +30 min | 29 | 70.9° | 7.86 | 7.9 | 77.3% |
+| +45 min | 35 | 69.7° | 7.86 | 7.9 | 77.4% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000rki5&format=xml&includeallmagnitudes=true).
 

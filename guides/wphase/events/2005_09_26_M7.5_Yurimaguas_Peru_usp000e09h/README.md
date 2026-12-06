@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 86.4 | 7.513 | 7.5 | fit |
-| +30 min | 17 | 80.5 | 7.505 | 7.5 | fit |
-| +45 min | 25 | 80.5 | 7.506 | 7.5 | fit |
+| +20 min | 9 | 86.4 | 7.51 | 7.5 | fit |
+| +30 min | 17 | 80.5 | 7.50 | 7.5 | fit |
+| +45 min | 25 | 80.5 | 7.51 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h_W_phase_station_fits.png)
 

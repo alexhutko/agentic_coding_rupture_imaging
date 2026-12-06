@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 2 | — | — | 7.3 | insufficient records |
-| +30 min | 16 | 73.7 | 7.297 | 7.3 | fit |
-| +45 min | 17 | 73.7 | 7.303 | 7.3 | fit |
+| +30 min | 16 | 73.7 | 7.30 | 7.3 | fit |
+| +45 min | 17 | 73.7 | 7.30 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2002_06_28_M7.3_Dongning_China_usp000b73z_W_phase_station_fits.png)
 

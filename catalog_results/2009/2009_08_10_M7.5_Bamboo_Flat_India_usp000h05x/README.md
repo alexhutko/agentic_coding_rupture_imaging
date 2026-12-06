@@ -10,9 +10,9 @@ Station coverage for the M7.5 Bamboo Flat India earthquake. Colors identify the 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 65.9° | 7.467 | 7.5 | 85.4% |
-| +30 min | 25 | 55.5° | 7.457 | 7.5 | 80.1% |
-| +45 min | 29 | 54.0° | 7.458 | 7.5 | 79.6% |
+| +20 min | 14 | 65.9° | 7.47 | 7.5 | 85.4% |
+| +30 min | 25 | 55.5° | 7.46 | 7.5 | 80.1% |
+| +45 min | 29 | 54.0° | 7.46 | 7.5 | 79.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h05x&format=xml&includeallmagnitudes=true).
 

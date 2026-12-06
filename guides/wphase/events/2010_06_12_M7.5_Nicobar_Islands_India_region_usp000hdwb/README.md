@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 66.2 | 7.362 | 7.4 | fit |
-| +30 min | 28 | 36.2 | 7.417 | 7.4 | fit |
-| +45 min | 33 | 36.2 | 7.423 | 7.4 | fit |
+| +20 min | 13 | 66.2 | 7.36 | 7.4 | fit |
+| +30 min | 28 | 36.2 | 7.42 | 7.4 | fit |
+| +45 min | 33 | 36.2 | 7.42 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb_W_phase_station_fits.png)
 

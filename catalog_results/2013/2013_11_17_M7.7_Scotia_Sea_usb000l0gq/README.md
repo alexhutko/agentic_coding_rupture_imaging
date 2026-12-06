@@ -10,9 +10,9 @@ Station coverage for the M7.7 Scotia Sea earthquake. Colors identify the regiona
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 104.9° | 7.962 | 7.7 | 85.1% |
-| +30 min | 19 | 64.6° | 7.660 | 7.7 | 76.8% |
-| +45 min | 27 | 47.3° | 7.661 | 7.7 | 76.1% |
+| +20 min | 8 | 104.9° | 7.96 | 7.7 | 85.1% |
+| +30 min | 19 | 64.6° | 7.66 | 7.7 | 76.8% |
+| +45 min | 27 | 47.3° | 7.66 | 7.7 | 76.1% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000l0gq&format=xml&includeallmagnitudes=true).
 

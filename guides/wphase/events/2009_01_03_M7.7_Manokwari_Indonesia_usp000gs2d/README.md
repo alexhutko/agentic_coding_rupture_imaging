@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 51.6 | 7.571 | 7.6 | fit |
-| +30 min | 20 | 52.1 | 7.513 | 7.6 | fit |
-| +45 min | 26 | 52.1 | 7.514 | 7.6 | fit |
+| +20 min | 13 | 51.6 | 7.57 | 7.6 | fit |
+| +30 min | 20 | 52.1 | 7.51 | 7.6 | fit |
+| +45 min | 26 | 52.1 | 7.51 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d_W_phase_station_fits.png)
 

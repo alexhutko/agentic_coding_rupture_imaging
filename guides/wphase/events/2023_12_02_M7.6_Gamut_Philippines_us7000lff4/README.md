@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 80.3 | 7.589 | 7.6 | fit |
-| +30 min | 28 | 80.3 | 7.594 | 7.6 | fit |
-| +45 min | 32 | 76.7 | 7.593 | 7.6 | fit |
+| +20 min | 14 | 80.3 | 7.59 | 7.6 | fit |
+| +30 min | 28 | 80.3 | 7.59 | 7.6 | fit |
+| +45 min | 32 | 76.7 | 7.59 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_12_02_M7.6_Gamut_Philippines_us7000lff4_W_phase_station_fits.png)
 

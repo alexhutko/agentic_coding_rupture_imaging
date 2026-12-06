@@ -11,8 +11,8 @@ Station coverage for the M7.0 Falkland Islands region earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 2 | — | insufficient records | 7 | — |
-| +30 min | 10 | 108.6° | 7.083 | 7 | 67.6% |
-| +45 min | 10 | 108.6° | 7.089 | 7 | 67.6% |
+| +30 min | 10 | 108.6° | 7.08 | 7 | 67.6% |
+| +45 min | 10 | 108.6° | 7.09 | 7 | 67.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000l5zn&format=xml&includeallmagnitudes=true).
 

@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7.1 | insufficient records |
-| +30 min | 14 | 70.2 | 8.102 | 7.1 | fit |
-| +45 min | 22 | 60.9 | 7.817 | 7.1 | fit |
+| +30 min | 14 | 70.2 | 8.10 | 7.1 | fit |
+| +45 min | 22 | 60.9 | 7.82 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se_W_phase_station_fits.png)
 

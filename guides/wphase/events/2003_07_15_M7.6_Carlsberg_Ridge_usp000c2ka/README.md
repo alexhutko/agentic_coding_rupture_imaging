@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 139.7 | 7.994 | 7.6 | fit |
-| +30 min | 25 | 49.7 | 7.851 | 7.6 | fit |
-| +45 min | 37 | 35.1 | 7.791 | 7.6 | fit |
+| +20 min | 8 | 139.7 | 7.99 | 7.6 | fit |
+| +30 min | 25 | 49.7 | 7.85 | 7.6 | fit |
+| +45 min | 37 | 35.1 | 7.79 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_W_phase_station_fits.png)
 

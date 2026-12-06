@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 164.5 | 7.496 | 7.5 | fit |
-| +30 min | 24 | 83.0 | 7.469 | 7.5 | fit |
-| +45 min | 31 | 64.5 | 7.465 | 7.5 | fit |
+| +20 min | 10 | 164.5 | 7.50 | 7.5 | fit |
+| +30 min | 24 | 83.0 | 7.47 | 7.5 | fit |
+| +45 min | 31 | 64.5 | 7.46 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4_W_phase_station_fits.png)
 

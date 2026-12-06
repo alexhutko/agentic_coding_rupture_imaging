@@ -11,8 +11,8 @@ Station coverage for the M7.1 Hyuganada Sea, Japan earthquake. Colors identify t
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.1 | — |
-| +30 min | 11 | 140.6° | 7.067 | 7.1 | 69.7% |
-| +45 min | 12 | 83.2° | 7.077 | 7.1 | 71.8% |
+| +30 min | 11 | 140.6° | 7.07 | 7.1 | 69.7% |
+| +45 min | 12 | 83.2° | 7.08 | 7.1 | 71.8% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000nith&format=xml&includeallmagnitudes=true).
 

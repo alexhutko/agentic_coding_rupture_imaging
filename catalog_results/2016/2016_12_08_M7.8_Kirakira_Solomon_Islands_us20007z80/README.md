@@ -10,9 +10,9 @@ Station coverage for the M7.8 Kirakira Solomon Islands earthquake. Color gives t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 15 | 81.6° | 7.801 | 7.8 | 92.2% |
-| +30 min | 28 | 81.6° | 7.805 | 7.8 | 87.0% |
-| +45 min | 35 | 81.6° | 7.799 | 7.8 | 85.9% |
+| +20 min | 15 | 81.6° | 7.80 | 7.8 | 92.2% |
+| +30 min | 28 | 81.6° | 7.80 | 7.8 | 87.0% |
+| +45 min | 35 | 81.6° | 7.80 | 7.8 | 85.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20007z80&format=xml&includeallmagnitudes=true).
 

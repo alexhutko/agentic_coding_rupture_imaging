@@ -10,9 +10,9 @@ Station coverage for the M7.5 Noto Peninsula, Japan earthquake. Colors identify 
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 53.2° | 7.499 | 7.5 | 80.5% |
-| +30 min | 26 | 53.2° | 7.507 | 7.5 | 81.9% |
-| +45 min | 29 | 53.2° | 7.509 | 7.5 | 82.6% |
+| +20 min | 14 | 53.2° | 7.50 | 7.5 | 80.5% |
+| +30 min | 26 | 53.2° | 7.51 | 7.5 | 81.9% |
+| +45 min | 29 | 53.2° | 7.51 | 7.5 | 82.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m0xl&format=xml&includeallmagnitudes=true).
 

@@ -178,6 +178,8 @@ def main(argv=None):
     parser.add_argument(
         "--work", type=Path, default=Path("work"), help="local observations and results"
     )
+    parser.add_argument("--maximum-calibrators", type=int, default=12, help="Nearby earthquakes to try for each calibration")
+    parser.add_argument("--calibration-stations", type=int, default=100, help="Maximum stations used to locate one calibration earthquake")
     parser.add_argument("--calibrators", choices=("prior","after","both"), default="both",
                         help="search before the mainshock, after it, or both (full preset)")
     parser.add_argument("--calibration-dir", type=Path,
@@ -642,7 +644,8 @@ def main(argv=None):
     if automatic:
         calibrate = [sys.executable, str(HERE / "calibrate_aftershocks.py"), str(dest / name),
                      "--out", str(calibration_dir), "--data-cache", str(args.work.resolve() / "data/restart/fdsn")]
-        calibrate += ["--calibrators",args.calibrators]
+        calibrate += ["--calibrators", args.calibrators, "--maximum-events", str(args.maximum_calibrators),
+                      "--maximum-stations", str(args.calibration_stations)]
         if args.offline:
             calibrate.append("--offline")
         subprocess.run(calibrate, env=env, check=True)

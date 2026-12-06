@@ -11,8 +11,8 @@ Station coverage for the M7.7 Poronaysk Russia earthquake. Colors identify the r
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.7 | — |
-| +30 min | 17 | 64.7° | 7.630 | 7.7 | 78.7% |
-| +45 min | 20 | 54.2° | 7.636 | 7.7 | 78.5% |
+| +30 min | 17 | 64.7° | 7.63 | 7.7 | 78.7% |
+| +45 min | 20 | 54.2° | 7.64 | 7.7 | 78.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jq9h&format=xml&includeallmagnitudes=true).
 

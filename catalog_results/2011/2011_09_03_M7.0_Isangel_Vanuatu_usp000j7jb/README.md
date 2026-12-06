@@ -11,8 +11,8 @@ Station coverage for the M7.0 Isangel Vanuatu earthquake. Color gives the signed
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 9 | 148.9° | 6.966 | 7 | 65.1% |
-| +45 min | 11 | 143.0° | 6.959 | 7 | 51.0% |
+| +30 min | 9 | 148.9° | 6.97 | 7 | 65.1% |
+| +45 min | 11 | 143.0° | 6.96 | 7 | 51.0% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j7jb&format=xml&includeallmagnitudes=true).
 

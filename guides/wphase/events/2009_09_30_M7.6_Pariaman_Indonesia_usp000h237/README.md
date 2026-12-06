@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 117.8 | 7.472 | 7.5 | fit |
-| +30 min | 27 | 35.1 | 7.478 | 7.5 | fit |
-| +45 min | 28 | 35.1 | 7.479 | 7.5 | fit |
+| +20 min | 14 | 117.8 | 7.47 | 7.5 | fit |
+| +30 min | 27 | 35.1 | 7.48 | 7.5 | fit |
+| +45 min | 28 | 35.1 | 7.48 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2009_09_30_M7.6_Pariaman_Indonesia_usp000h237_W_phase_station_fits.png)
 

@@ -11,8 +11,8 @@ Station coverage for the M7.2 Kurilsk Russia earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.2 | — |
-| +30 min | 14 | 123.4° | 7.130 | 7.2 | 60.9% |
-| +45 min | 16 | 85.2° | 7.131 | 7.2 | 63.7% |
+| +30 min | 14 | 123.4° | 7.13 | 7.2 | 60.9% |
+| +45 min | 16 | 85.2° | 7.13 | 7.2 | 63.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000gbf8&format=xml&includeallmagnitudes=true).
 

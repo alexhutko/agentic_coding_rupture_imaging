@@ -11,8 +11,8 @@ Station coverage for the M7.0 Kamaishi Japan earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7 | — |
-| +30 min | 13 | 169.7° | 6.947 | 7 | 68.2% |
-| +45 min | 15 | 116.7° | 6.942 | 7 | 63.2% |
+| +30 min | 13 | 169.7° | 6.95 | 7 | 68.2% |
+| +45 min | 15 | 116.7° | 6.94 | 7 | 63.2% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e462&format=xml&includeallmagnitudes=true).
 

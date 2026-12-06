@@ -11,8 +11,8 @@ Station coverage for the M7.4 Eastern Kamchatka, Russia earthquake. Colors ident
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 1 | — | insufficient records | 7.4 | — |
-| +30 min | 10 | 102.7° | 7.600 | 7.4 | 56.7% |
-| +45 min | 19 | 68.6° | 7.516 | 7.4 | 64.3% |
+| +30 min | 10 | 102.7° | 7.60 | 7.4 | 56.7% |
+| +45 min | 19 | 68.6° | 7.52 | 7.4 | 64.3% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000qdyl&format=xml&includeallmagnitudes=true).
 

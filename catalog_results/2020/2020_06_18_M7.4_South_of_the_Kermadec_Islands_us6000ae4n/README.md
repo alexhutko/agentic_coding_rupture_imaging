@@ -12,7 +12,7 @@ Station coverage for the M7.4 South of the Kermadec Islands earthquake. Colors i
 |---|---:|---:|---:|---:|---:|
 | +20 min | 4 | — | insufficient records | 7.4 | — |
 | +30 min | 5 | — | insufficient records | 7.4 | — |
-| +45 min | 8 | 106.2° | 7.464 | 7.4 | 91.9% |
+| +45 min | 8 | 106.2° | 7.46 | 7.4 | 91.9% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ae4n&format=xml&includeallmagnitudes=true).
 

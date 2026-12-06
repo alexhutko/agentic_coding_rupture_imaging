@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7 | insufficient records |
-| +30 min | 10 | 78.3 | 7.062 | 7 | fit |
-| +45 min | 12 | 78.3 | 7.062 | 7 | fit |
+| +30 min | 10 | 78.3 | 7.06 | 7 | fit |
+| +45 min | 12 | 78.3 | 7.06 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_04_14_M7.0_Java_Indonesia_us6000k49j_W_phase_station_fits.png)
 

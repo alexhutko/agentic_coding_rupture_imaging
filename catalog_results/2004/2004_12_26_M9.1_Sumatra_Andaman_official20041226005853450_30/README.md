@@ -10,9 +10,9 @@ Station coverage for the M9.1 Great Sumatra-Andaman Islands earthquake. Colors i
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 93.1° | 8.955 | 9.2 | 33.7% |
-| +30 min | 37 | 47.4° | 8.967 | 9.2 | 37.8% |
-| +45 min | 56 | 23.9° | 8.934 | 9.2 | 40.7% |
+| +20 min | 8 | 93.1° | 8.96 | 9.2 | 33.7% |
+| +30 min | 37 | 47.4° | 8.97 | 9.2 | 37.8% |
+| +45 min | 56 | 23.9° | 8.93 | 9.2 | 40.7% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20041226005853450_30&format=xml&includeallmagnitudes=true).
 

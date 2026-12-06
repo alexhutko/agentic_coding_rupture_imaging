@@ -11,8 +11,8 @@ Station coverage for the M7.1 Bulolo Papua New Guinea earthquake. Colors identif
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 17 | 67.8° | 7.112 | 7.1 | 60.1% |
-| +45 min | 19 | 88.2° | 7.118 | 7.1 | 72.5% |
+| +30 min | 17 | 67.8° | 7.11 | 7.1 | 60.1% |
+| +45 min | 19 | 88.2° | 7.12 | 7.1 | 72.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70003hqb&format=xml&includeallmagnitudes=true).
 

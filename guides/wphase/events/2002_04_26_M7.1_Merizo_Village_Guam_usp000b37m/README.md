@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 4 | — | — | 7 | insufficient records |
 | +30 min | 6 | — | — | 7 | insufficient records |
-| +45 min | 8 | 127.7 | 6.890 | 7 | fit |
+| +45 min | 8 | 127.7 | 6.89 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_W_phase_station_fits.png)
 

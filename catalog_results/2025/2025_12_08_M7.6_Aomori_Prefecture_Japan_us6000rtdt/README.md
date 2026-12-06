@@ -11,8 +11,8 @@ Station coverage for the M7.6 Aomori Prefecture, Japan earthquake. Colors identi
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 0 | — | insufficient records | 7.6 | — |
-| +30 min | 9 | 99.6° | 7.650 | 7.6 | 75.0% |
-| +45 min | 14 | 80.2° | 7.643 | 7.6 | 78.7% |
+| +30 min | 9 | 99.6° | 7.65 | 7.6 | 75.0% |
+| +45 min | 14 | 80.2° | 7.64 | 7.6 | 78.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rtdt&format=xml&includeallmagnitudes=true).
 

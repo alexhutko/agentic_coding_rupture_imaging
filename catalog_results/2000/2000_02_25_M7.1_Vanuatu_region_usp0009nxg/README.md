@@ -11,8 +11,8 @@ Station coverage for the M7.1 Vanuatu region earthquake. Colors identify the reg
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 10 | 79.8° | 7.081 | 7.1 | 79.7% |
-| +45 min | 16 | 79.8° | 7.080 | 7.1 | 77.6% |
+| +30 min | 10 | 79.8° | 7.08 | 7.1 | 79.7% |
+| +45 min | 16 | 79.8° | 7.08 | 7.1 | 77.6% |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009nxg&format=xml&includeallmagnitudes=true).
 

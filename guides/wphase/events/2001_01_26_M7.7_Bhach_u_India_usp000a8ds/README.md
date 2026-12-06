@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 13 | 181.0 | 7.541 | 7.6 | fit |
-| +30 min | 30 | 57.9 | 7.518 | 7.6 | fit |
-| +45 min | 36 | 39.1 | 7.525 | 7.6 | fit |
+| +20 min | 13 | 181.0 | 7.54 | 7.6 | fit |
+| +30 min | 30 | 57.9 | 7.52 | 7.6 | fit |
+| +45 min | 36 | 39.1 | 7.53 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2001_01_26_M7.7_Bhach_u_India_usp000a8ds_W_phase_station_fits.png)
 

@@ -10,9 +10,9 @@ Station coverage for the M7.3 Intipuca El Salvador earthquake. Colors identify t
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 159.5° | 7.230 | 7.3 | 90.3% |
-| +30 min | 20 | 44.7° | 7.227 | 7.3 | 85.6% |
-| +45 min | 22 | 44.7° | 7.227 | 7.3 | 85.5% |
+| +20 min | 13 | 159.5° | 7.23 | 7.3 | 90.3% |
+| +30 min | 20 | 44.7° | 7.23 | 7.3 | 85.6% |
+| +45 min | 22 | 44.7° | 7.23 | 7.3 | 85.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000slwn&format=xml&includeallmagnitudes=true).
 

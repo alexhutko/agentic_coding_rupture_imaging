@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 146.1 | 7.102 | 7 | fit |
-| +30 min | 17 | 105.9 | 7.094 | 7 | fit |
-| +45 min | 21 | 91.4 | 7.092 | 7 | fit |
+| +20 min | 9 | 146.1 | 7.10 | 7 | fit |
+| +30 min | 17 | 105.9 | 7.09 | 7 | fit |
+| +45 min | 21 | 91.4 | 7.09 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id_W_phase_station_fits.png)
 

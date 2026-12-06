@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 86.7 | 7.069 | 7.1 | fit |
-| +30 min | 13 | 74.1 | 7.072 | 7.1 | fit |
-| +45 min | 16 | 74.1 | 7.074 | 7.1 | fit |
+| +20 min | 8 | 86.7 | 7.07 | 7.1 | fit |
+| +30 min | 13 | 74.1 | 7.07 | 7.1 | fit |
+| +45 min | 16 | 74.1 | 7.07 | 7.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2_W_phase_station_fits.png)
 

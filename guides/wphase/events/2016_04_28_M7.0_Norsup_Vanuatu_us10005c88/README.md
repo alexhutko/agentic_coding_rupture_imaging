@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7 | insufficient records |
 | +30 min | 6 | — | — | 7 | insufficient records |
-| +45 min | 10 | 104.1 | 7.092 | 7 | fit |
+| +45 min | 10 | 104.1 | 7.09 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2016_04_28_M7.0_Norsup_Vanuatu_us10005c88_W_phase_station_fits.png)
 

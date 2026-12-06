@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 7 | — | — | 7.2 | insufficient records |
-| +30 min | 15 | 105.0 | 7.382 | 7.2 | fit |
-| +45 min | 18 | 96.9 | 7.380 | 7.2 | fit |
+| +30 min | 15 | 105.0 | 7.38 | 7.2 | fit |
+| +45 min | 18 | 96.9 | 7.38 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_06_15_M7.2_Big_Lagoon_California_usp000dt25_W_phase_station_fits.png)
 

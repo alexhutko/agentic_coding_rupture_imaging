@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 14 | 98.5 | 7.167 | 7 | fit |
-| +30 min | 22 | 81.1 | 7.158 | 7 | fit |
-| +45 min | 23 | 81.1 | 7.159 | 7 | fit |
+| +20 min | 14 | 98.5 | 7.17 | 7 | fit |
+| +30 min | 22 | 81.1 | 7.16 | 7 | fit |
+| +45 min | 23 | 81.1 | 7.16 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2008_03_20_M7.2_Hotan_China_usp000g1w2_W_phase_station_fits.png)
 

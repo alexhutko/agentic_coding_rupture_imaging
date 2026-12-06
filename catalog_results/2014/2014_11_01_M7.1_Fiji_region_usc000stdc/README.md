@@ -12,7 +12,7 @@ Station coverage for the M7.1 Fiji region earthquake. Colors identify the region
 |---|---:|---:|---:|---:|---:|
 | +20 min | 6 | — | insufficient records | 7.1 | — |
 | +30 min | 7 | — | insufficient records | 7.1 | — |
-| +45 min | 9 | 157.7° | 7.093 | 7.1 | 89.5% |
+| +45 min | 9 | 157.7° | 7.09 | 7.1 | 89.5% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000stdc&format=xml&includeallmagnitudes=true).
 

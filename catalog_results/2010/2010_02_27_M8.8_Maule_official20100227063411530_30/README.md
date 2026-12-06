@@ -10,9 +10,9 @@ Station coverage for the M8.8 Maule, Chile earthquake. Colors identify the regio
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 117.0° | 8.714 | 8.8 | 81.3% |
-| +30 min | 36 | 69.7° | 8.683 | 8.8 | 71.9% |
-| +45 min | 68 | 51.9° | 8.762 | 8.8 | 69.6% |
+| +20 min | 8 | 117.0° | 8.71 | 8.8 | 81.3% |
+| +30 min | 36 | 69.7° | 8.68 | 8.8 | 71.9% |
+| +45 min | 68 | 51.9° | 8.76 | 8.8 | 69.6% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20100227063411530_30&format=xml&includeallmagnitudes=true).
 

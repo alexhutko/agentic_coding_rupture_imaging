@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 2 | — | — | 7.4 | insufficient records |
-| +30 min | 9 | 118.2 | 7.469 | 7.4 | fit |
-| +45 min | 20 | 44.1 | 7.457 | 7.4 | fit |
+| +30 min | 9 | 118.2 | 7.47 | 7.4 | fit |
+| +45 min | 20 | 44.1 | 7.46 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_05_02_M7.4_Drake_Passage_us7000pwkn_W_phase_station_fits.png)
 

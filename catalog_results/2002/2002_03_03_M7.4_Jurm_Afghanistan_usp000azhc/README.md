@@ -11,8 +11,8 @@ Station coverage for the M7.4 Jurm Afghanistan earthquake. Colors identify the r
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | — | — |
-| +30 min | 10 | 93.4° | 7.276 | — | 46.8% |
-| +45 min | 19 | 60.0° | 7.300 | — | 51.7% |
+| +30 min | 10 | 93.4° | 7.28 | — | 46.8% |
+| +45 min | 19 | 60.0° | 7.30 | — | 51.7% |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000azhc&format=geojson) lists no W-phase magnitude for this earthquake.
 

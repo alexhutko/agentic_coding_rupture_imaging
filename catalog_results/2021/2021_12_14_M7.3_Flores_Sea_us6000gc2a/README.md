@@ -10,9 +10,9 @@ Station coverage for the M7.3 Flores Sea earthquake. Colors identify the regiona
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 73.6° | 7.543 | 7.3 | 85.1% |
-| +30 min | 24 | 42.5° | 7.521 | 7.3 | 81.8% |
-| +45 min | 28 | 35.2° | 7.502 | 7.3 | 80.7% |
+| +20 min | 9 | 73.6° | 7.54 | 7.3 | 85.1% |
+| +30 min | 24 | 42.5° | 7.52 | 7.3 | 81.8% |
+| +45 min | 28 | 35.2° | 7.50 | 7.3 | 80.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000gc2a&format=xml&includeallmagnitudes=true).
 

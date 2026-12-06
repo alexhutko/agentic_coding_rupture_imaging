@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 5 | — | — | 7.4 | insufficient records |
-| +30 min | 13 | 136.0 | 7.454 | 7.4 | fit |
-| +45 min | 18 | 136.0 | 7.475 | 7.4 | fit |
+| +30 min | 13 | 136.0 | 7.45 | 7.4 | fit |
+| +45 min | 18 | 136.0 | 7.47 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_W_phase_station_fits.png)
 

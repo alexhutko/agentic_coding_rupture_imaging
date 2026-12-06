@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.5 | insufficient records |
-| +30 min | 11 | 99.3 | 7.741 | 7.5 | fit |
-| +45 min | 17 | 60.2 | 7.731 | 7.5 | fit |
+| +30 min | 11 | 99.3 | 7.74 | 7.5 | fit |
+| +45 min | 17 | 60.2 | 7.73 | 7.5 | fit |
 
 ![Observed and synthetic displacement and station coverage](2018_09_28_M7.5_Palu_us1000h3p4_W_phase_station_fits.png)
 

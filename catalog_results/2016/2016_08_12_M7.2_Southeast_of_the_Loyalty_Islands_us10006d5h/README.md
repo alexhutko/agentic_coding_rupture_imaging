@@ -11,8 +11,8 @@ Station coverage for the M7.2 Southeast of the Loyalty Islands earthquake. Color
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
 |---|---:|---:|---:|---:|---:|
 | +20 min | 5 | — | insufficient records | 7.2 | — |
-| +30 min | 12 | 95.6° | 7.376 | 7.2 | 87.6% |
-| +45 min | 13 | 72.9° | 7.370 | 7.2 | 86.7% |
+| +30 min | 12 | 95.6° | 7.38 | 7.2 | 87.6% |
+| +45 min | 13 | 72.9° | 7.37 | 7.2 | 86.7% |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10006d5h&format=xml&includeallmagnitudes=true).
 
