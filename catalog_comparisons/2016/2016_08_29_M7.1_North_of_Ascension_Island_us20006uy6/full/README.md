@@ -6,6 +6,8 @@
 
 ![Station arrays for North of Ascension Island](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6_station_arrays.png)
 
+![Radial migration for each array and method](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6_rupture_velocity.png)
+
 Rupture migration by array · [BP](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6_BP_fig5_arrays.pdf) · [MUSIC](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6_MUSIC_fig5_arrays.pdf) · [CS](2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

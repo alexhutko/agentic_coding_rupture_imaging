@@ -6,6 +6,8 @@
 
 ![Station arrays for Pagan region Northern Mariana Islands](2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg_station_arrays.png)
 
+![Radial migration for each array and method](2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg_rupture_velocity.png)
+
 Rupture migration by array · [BP](2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg_BP_fig5_arrays.pdf) · [MUSIC](2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg_MUSIC_fig5_arrays.pdf) · [CS](2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

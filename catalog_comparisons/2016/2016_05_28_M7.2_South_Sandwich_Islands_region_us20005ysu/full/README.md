@@ -6,6 +6,8 @@
 
 ![Station arrays for South Sandwich Islands region](2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu_station_arrays.png)
 
+![Radial migration for each array and method](2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu_rupture_velocity.png)
+
 Rupture migration by array · [BP](2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu_BP_fig5_arrays.pdf) · [MUSIC](2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu_MUSIC_fig5_arrays.pdf) · [CS](2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

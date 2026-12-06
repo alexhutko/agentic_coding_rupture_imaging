@@ -6,6 +6,8 @@
 
 ![Station arrays for Kirakira Solomon Islands](2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80_station_arrays.png)
 
+![Radial migration for each array and method](2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80_rupture_velocity.png)
+
 Rupture migration by array · [BP](2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80_BP_fig5_arrays.pdf) · [MUSIC](2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80_MUSIC_fig5_arrays.pdf) · [CS](2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -1,4 +1,4 @@
-# 2016-09-01 · M7.0 175 km NE of Gisborne, New Zealand
+# 2016-09-01 · M7.0 Gisborne New Zealand
 
 2016-09-01. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 

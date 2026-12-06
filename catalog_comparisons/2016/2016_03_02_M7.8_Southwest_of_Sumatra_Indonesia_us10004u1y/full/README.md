@@ -6,6 +6,8 @@
 
 ![Station arrays for Southwest of Sumatra Indonesia](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_station_arrays.png)
 
+![Radial migration for each array and method](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_rupture_velocity.png)
+
 Rupture migration by array · [BP](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_BP_fig5_arrays.pdf) · [MUSIC](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_MUSIC_fig5_arrays.pdf) · [CS](2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

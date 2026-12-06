@@ -6,6 +6,8 @@
 
 ![Station arrays for Kaikōura, New Zealand](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_station_arrays.png)
 
+![Radial migration for each array and method](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_rupture_velocity.png)
+
 Rupture migration by array · [BP](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_BP_fig5_arrays.pdf) · [MUSIC](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_MUSIC_fig5_arrays.pdf) · [CS](2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Pedro Bay Alaska](2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv_station_arrays.png)
 
+![Radial migration for each array and method](2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv_rupture_velocity.png)
+
 Rupture migration by array · [BP](2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv_BP_fig5_arrays.pdf) · [MUSIC](2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv_MUSIC_fig5_arrays.pdf) · [CS](2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

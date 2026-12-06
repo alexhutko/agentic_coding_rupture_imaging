@@ -6,6 +6,8 @@
 
 ![Station arrays for South Georgia Island region](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_station_arrays.png)
 
+![Radial migration for each array and method](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_rupture_velocity.png)
+
 Rupture migration by array · [BP](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_BP_fig5_arrays.pdf) · [MUSIC](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_MUSIC_fig5_arrays.pdf) · [CS](2016_08_19_M7.4_South_Georgia_Island_region_us10006exl_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
