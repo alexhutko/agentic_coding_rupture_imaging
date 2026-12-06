@@ -6,6 +6,8 @@
 
 ![Station arrays for Pondaguitan Philippines](2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e_station_arrays.png)
 
+![Radial migration for each array and method](2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e_rupture_velocity.png)
+
 Rupture migration by array · [BP](2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e_BP_fig5_arrays.pdf) · [MUSIC](2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e_MUSIC_fig5_arrays.pdf) · [CS](2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

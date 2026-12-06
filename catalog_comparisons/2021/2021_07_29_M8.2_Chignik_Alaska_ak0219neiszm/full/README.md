@@ -1,10 +1,12 @@
-# 2021-07-29 · M8.2 Chignik Alaska
+# 2021-07-29 · M8.2 Chignik, Alaska
 
 2021-07-29. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md)
 
 ![Station arrays for Chignik Alaska](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_station_arrays.png)
+
+![Radial migration for each array and method](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_rupture_velocity.png)
 
 Rupture migration by array · [BP](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_BP_fig5_arrays.pdf) · [MUSIC](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_MUSIC_fig5_arrays.pdf) · [CS](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_CS_fig5_arrays.pdf)
 

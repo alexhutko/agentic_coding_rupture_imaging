@@ -1,4 +1,4 @@
-# 2021-08-12 · M8.1 2021 South Sandwich Islands Earthquake
+# 2021-08-12 · M8.1 South Sandwich Islands
 
 2021-08-12. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 

@@ -6,6 +6,8 @@
 
 ![Station arrays for Flores Sea](2021_12_14_M7.3_Flores_Sea_us6000gc2a_station_arrays.png)
 
+![Radial migration for each array and method](2021_12_14_M7.3_Flores_Sea_us6000gc2a_rupture_velocity.png)
+
 Rupture migration by array · [BP](2021_12_14_M7.3_Flores_Sea_us6000gc2a_BP_fig5_arrays.pdf) · [MUSIC](2021_12_14_M7.3_Flores_Sea_us6000gc2a_MUSIC_fig5_arrays.pdf) · [CS](2021_12_14_M7.3_Flores_Sea_us6000gc2a_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
