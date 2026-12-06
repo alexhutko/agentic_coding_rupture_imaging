@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 8,471 figures and 1,926 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 8,603 figures and 1,959 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -129,40 +129,40 @@ Select any column heading to sort the table.
 | 2008-04-12 | [Macquarie Island region](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) | 7.1 | 42 | 10 |
 | 2008-05-12 | [Wenchuan, China](2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 34 | 8 |
 | 2008-06-30 | [South Sandwich Islands region](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) | 7.0 | 30 | 7 |
-| 2008-07-05 | [Sea of Okhotsk](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) | 7.7 | 34 | 8 |
-| 2008-07-19 | [Namie Japan](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/README.md) | 7.0 | 34 | 8 |
+| 2008-07-05 | [Sea of Okhotsk](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) | 7.7 | 42 | 10 |
+| 2008-07-19 | [Namie Japan](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/README.md) | 7.0 | 42 | 10 |
 | 2008-09-29 | [Kermadec Islands New Zealand](2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/README.md) | 7.0 | 50 | 12 |
 | 2008-11-16 | [Gorontalo Indonesia](2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) | 7.4 | 38 | 9 |
-| 2008-11-24 | [Milkovo Russia](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) | 7.3 | 38 | 9 |
-| 2009-01-03 | [Manokwari Indonesia](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) | 7.7 | 38 | 9 |
+| 2008-11-24 | [Milkovo Russia](2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) | 7.3 | 46 | 11 |
+| 2009-01-03 | [Manokwari Indonesia](2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) | 7.7 | 42 | 10 |
 | 2009-01-03 | [Manokwari Indonesia](2009/2009_01_03_M7.4_Manokwari_Indonesia_usp000gs3t/README.md) | 7.4 | 42 | 10 |
-| 2009-01-15 | [East of the Kuril Islands](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | 7.4 | 34 | 8 |
-| 2009-02-11 | [Sarangani Philippines](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/README.md) | 7.2 | 34 | 8 |
-| 2009-02-18 | [Kermadec Islands region](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) | 7.0 | 38 | 9 |
-| 2009-03-19 | [Ohonua Tonga](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 18 | 4 |
+| 2009-01-15 | [East of the Kuril Islands](2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | 7.4 | 42 | 10 |
+| 2009-02-11 | [Sarangani Philippines](2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/README.md) | 7.2 | 38 | 9 |
+| 2009-02-18 | [Kermadec Islands region](2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) | 7.0 | 50 | 12 |
+| 2009-03-19 | [Ohonua Tonga](2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 22 | 5 |
 | 2009-05-28 | [Guanaja Honduras](2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/README.md) | 7.3 | 10 | 2 |
 | 2009-07-15 | [Te Anau New Zealand · Too few usable stations for an array](2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md) | 7.8 | 0 | 0 |
 | 2009-08-09 | [Yama Japan](2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/README.md) | 7.1 | 10 | 2 |
-| 2009-08-10 | [Bamboo Flat India](2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md) | 7.5 | 26 | 6 |
-| 2009-09-02 | [Banjar Indonesia](2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/README.md) | 7.0 | 22 | 5 |
-| 2009-09-29 | [Samoa](2009/2009_09_29_M8.1_Samoa_usp000h1ys/README.md) | 8.1 | 18 | 4 |
-| 2009-09-30 | [Pariaman Indonesia](2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/README.md) | 7.6 | 22 | 5 |
-| 2009-10-07 | [Sola Vanuatu](2009/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/README.md) | 7.7 | 22 | 5 |
-| 2009-10-07 | [Sola Vanuatu](2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md) | 7.8 | 18 | 4 |
-| 2009-10-07 | [Sola Vanuatu](2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/README.md) | 7.4 | 10 | 2 |
-| 2009-11-09 | [Ba Fiji](2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/README.md) | 7.3 | 26 | 6 |
+| 2009-08-10 | [Bamboo Flat India](2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md) | 7.5 | 34 | 8 |
+| 2009-09-02 | [Banjar Indonesia](2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/README.md) | 7.0 | 30 | 7 |
+| 2009-09-29 | [Samoa](2009/2009_09_29_M8.1_Samoa_usp000h1ys/README.md) | 8.1 | 26 | 6 |
+| 2009-09-30 | [Pariaman Indonesia](2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/README.md) | 7.6 | 26 | 6 |
+| 2009-10-07 | [Sola Vanuatu](2009/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/README.md) | 7.7 | 26 | 6 |
+| 2009-10-07 | [Sola Vanuatu](2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md) | 7.8 | 22 | 5 |
+| 2009-10-07 | [Sola Vanuatu](2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/README.md) | 7.4 | 14 | 3 |
+| 2009-11-09 | [Ba Fiji](2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/README.md) | 7.3 | 34 | 8 |
 | 2010-01-03 | [Gizo Solomon Islands](2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/README.md) | 7.1 | 10 | 2 |
-| 2010-01-12 | [Leogane Haiti](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/README.md) | 7.0 | 22 | 5 |
-| 2010-02-26 | [Katsuren haebaru Japan](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) | 7.0 | 26 | 6 |
+| 2010-01-12 | [Leogane Haiti](2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/README.md) | 7.0 | 26 | 6 |
+| 2010-02-26 | [Katsuren haebaru Japan](2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) | 7.0 | 30 | 7 |
 | 2010-02-27 | [Maule, Chile](2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) | 8.8 | 30 | 7 |
 | 2010-02-27 | [Lebu Chile](2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/README.md) | 7.4 | 10 | 2 |
 | 2010-03-11 | [Santa Cruz Chile](2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/README.md) | 7.0 | 18 | 4 |
-| 2010-04-04 | [Sierra El Mayor, B.C., Mexico](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) | 7.2 | 26 | 6 |
+| 2010-04-04 | [Sierra El Mayor, B.C., Mexico](2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) | 7.2 | 30 | 7 |
 | 2010-04-06 | [Sinabang Indonesia](2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 7.8 | 30 | 7 |
-| 2010-05-09 | [Meulaboh Indonesia](2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) | 7.2 | 22 | 5 |
-| 2010-05-27 | [Sola Vanuatu](2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/README.md) | 7.2 | 26 | 6 |
+| 2010-05-09 | [Meulaboh Indonesia](2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) | 7.2 | 30 | 7 |
+| 2010-05-27 | [Sola Vanuatu](2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/README.md) | 7.2 | 30 | 7 |
 | 2010-06-12 | [Nicobar Islands India region](2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md) | 7.5 | 30 | 7 |
-| 2010-06-16 | [Biak Indonesia](2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/README.md) | 7.0 | 22 | 5 |
+| 2010-06-16 | [Biak Indonesia](2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/README.md) | 7.0 | 26 | 6 |
 | 2010-07-18 | [New Britain region Papua New Guinea](2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) | 7.3 | 30 | 7 |
 | 2010-07-23 | [Gadung Philippines](2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/README.md) | 7.3 | 22 | 5 |
 | 2010-07-23 | [Bantogon Philippines](2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md) | 7.6 | 5 | 1 |
