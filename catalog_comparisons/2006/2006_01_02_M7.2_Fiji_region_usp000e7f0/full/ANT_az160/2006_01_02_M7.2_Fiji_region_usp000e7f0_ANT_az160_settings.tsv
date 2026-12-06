@@ -1,6 +1,7 @@
 quantity	value
 event	2006_01_02_M7.2_Fiji_region_usp000e7f0
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
@@ -12,12 +13,14 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-0.26 7.54
 travel_time_model	iasp91
 bounds_lon_lat	-179.45988630303603 -176.89611369696397 -21.131144347513263 -18.720855652486733
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	1.5383705919812487
 waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	27
 minimum_first_P_CCC	0.55
