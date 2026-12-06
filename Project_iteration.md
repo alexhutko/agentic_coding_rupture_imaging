@@ -1,5 +1,11 @@
 # Project iteration
 
+## Station colors, catalog W-phase magnitudes and daily waveform controls
+
+The four historical waveform minutes returned 5,480 distinct stations. The same six test minutes returned 5,117 stations at standard timeouts, 5,178 at double and 4,945 at triple. Doubling the timeouts gave an increase of 1.19% in stations returned. Tripling them gave a decrease of 3.36%. The station roster is checked once each UTC day. [Measured station counts](validation/download-timeouts/README.md)
+
+All 401 BP event pages list W-phase coverage and the catalog Mww when available. ComCat reports Mww for 383 events. The paper's opening figure uses twelve full-preset catalog arrays. Station triangles use a teal-to-blue scale. The BP guide explains how changing the root affects a secondary pulse at Wharton. [Wharton station fits](guides/wphase/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) · [BP stacking roots](guides/backprojection.md#stacking-roots-n1-2-and-3) · [Paper](paper/README.md)
+
 ## Third-root catalog verification
 
 All 401 catalog earthquakes have a native BP and a matched-method outcome. Native BP imaged 395 earthquakes. Matched third-root BP, MUSIC and CS imaged 395 on 1,840 arrays. Independent N=3 controls reproduced the peak coordinates and normalized power at 247,443 one-second time slices on the accepted stations. All 2,198 native seismogram PDFs identify the arithmetic mean of the normalized P records. The stacking-order comparison has 1,840 station arrays, with separate peak-amplitude histories for N=1, 2 and 3. The six reference earthquakes, Haiti and both Venezuela origins account for 53 array controls. [Stacking roots](validation/bp-roots/README.md) · [Wharton Basin](catalog_comparisons/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/full/README.md)
