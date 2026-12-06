@@ -8,6 +8,8 @@
 
 **[Multiple centroid moment tensors (multi-CMT)](multi-cmt.md)** estimate when and where seismic moment was released and how the focal mechanism changed. Use long-period, three-component displacement and inspect the fit at withheld stations. Allow about 5–33 s for the shorter reference runs and up to 127 s for nine-hour Sumatra. This independent Python inversion follows the published multiple-centroid and W-phase methods and runs the original Fortran QSSP. [Tsai et al.](https://doi.org/10.1029/2005GL023813) · [Duputel et al.](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera](https://doi.org/10.1016/j.pepi.2017.02.004) · [QSSP](https://doi.org/10.1093/gji/ggx259)
 
+**[W-phase magnitude](wphase.md)** fits a single long-period moment tensor to estimate Mw with 20, 30 or 45 minutes of data. The catalog figure shows how accuracy and station coverage change with elapsed time. [Catalog residuals](wphase/W_phase_elapsed_time_residuals.png)
+
 | Run with figures and movies | Fast | Full | Data needed after origin |
 |---|---:|---:|---|
 | BP, Vanuatu, 46 stations | 15 s | 20 s | about +15 min |

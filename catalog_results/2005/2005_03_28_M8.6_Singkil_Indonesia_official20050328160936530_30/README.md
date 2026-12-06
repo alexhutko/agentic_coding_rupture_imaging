@@ -1,4 +1,6 @@
-# M8.6 Singkil Indonesia · 2005-03-28
+# 2005-03-28 · M8.6 Nias–Simeulue, Indonesia
+
+[USGS event name](https://earthquake.usgs.gov/earthquakes/eventpage/official20050328160936530_30/executive)
 
 Origin 2005-03-28T16:09:36.530000Z at 2.085°, 97.108°, depth 30.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20050328160936530_30) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.pdf)
 

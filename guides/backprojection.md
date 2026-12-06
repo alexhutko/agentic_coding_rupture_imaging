@@ -122,3 +122,5 @@ Figure 3 projects the locations onto the rupture axis. The backward branch is el
 Figure 4 selects up to six local maxima separately from the observed beam-power history and from the synthetic point-source history. Each column includes its own strongest pulse. Additional pulses must follow origin time, reach the plotting threshold and be separated by at least half the averaging window. Open circles below each column mark its snapshot times. A point source with one qualifying peak has one snapshot. The movie shows both maps at the same second for a simultaneous comparison. Figures 2 and 6 label local power peaks in each continuous sequence of isolated positions. [Station-roster comparison](../validation/earthscope-stations/README.md)
 
 The [Wenchuan station-density test](../validation/station-density/README.md) compares matched subsets of 23, 50 and 100 stations with all 215 European stations. The point-source footprint constrains how much station thinning is appropriate for that particular aperture.
+
+[Compare signed stacking roots 1, 2 and 3 on the same stations](../validation/bp-roots/README.md).

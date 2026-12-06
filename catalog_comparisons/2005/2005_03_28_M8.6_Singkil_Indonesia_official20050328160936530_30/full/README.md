@@ -1,4 +1,6 @@
-# 2005-03-28 · M8.6 Singkil Indonesia
+# 2005-03-28 · M8.6 Nias–Simeulue, Indonesia
+
+[USGS event name](https://earthquake.usgs.gov/earthquakes/eventpage/official20050328160936530_30/executive)
 
 2005-03-28. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 

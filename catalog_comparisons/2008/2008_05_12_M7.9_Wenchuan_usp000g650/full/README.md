@@ -6,6 +6,8 @@
 
 ![Station arrays for Wenchuan, China](2008_05_12_M7.9_Wenchuan_usp000g650_station_arrays.png)
 
+![Rupture migration for BP, MUSIC and CS](2008_05_12_M7.9_Wenchuan_usp000g650_rupture_velocity.png)
+
 Rupture migration by array · [BP](2008_05_12_M7.9_Wenchuan_usp000g650_BP_fig5_arrays.pdf) · [MUSIC](2008_05_12_M7.9_Wenchuan_usp000g650_MUSIC_fig5_arrays.pdf) · [CS](2008_05_12_M7.9_Wenchuan_usp000g650_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

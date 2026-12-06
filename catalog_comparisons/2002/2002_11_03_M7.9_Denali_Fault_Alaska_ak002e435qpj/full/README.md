@@ -6,6 +6,8 @@
 
 ![Station arrays for Denali, Alaska](2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_station_arrays.png)
 
+[Equal and quality-weighted array locations](../../../../decisions/figures/Denali_equal_and_quality_weighted_arrays.png) · [Combined tracks](../../../../decisions/figures/Denali_combined_arrays.mp4) · [Combined tracks and velocity](../../../../decisions/figures/Denali_combined_arrays_velocity.mp4) · [Independent station-half test](../../../../decisions/figures/Kablalan_Denali_independent_station_halves.png)
+
 Rupture migration by array · [BP](2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_BP_fig5_arrays.pdf) · [MUSIC](2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_MUSIC_fig5_arrays.pdf) · [CS](2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

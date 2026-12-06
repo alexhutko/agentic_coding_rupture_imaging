@@ -1,5 +1,7 @@
 # M7.8 Gorkha, Nepal · 2015-04-25
 
+**Australia.** The federated inventory offered 273 stations in Australia at 30°–90°. The original download returned no Australian waveform and response pair. Australia therefore has no published BP for this event. [Data selection and alignment](../../../guides/station-selection.md)
+
 Origin 2015-04-25T06:11:25.950000Z at 28.230°, 84.731°, depth 8.2 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us20002926) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.pdf)
 
 ![Stations retained by each array](Gorkha_station_arrays.png)

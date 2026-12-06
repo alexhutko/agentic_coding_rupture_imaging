@@ -1,0 +1,10 @@
+array	method	total	first_half	second_half	full_active_slices	both_isolated	within_one_radius	radius_km	median_separation_km
+Kablalan · West Asia	second_root_BP	53	27	26	112	18	18	48.52030418510693	8.422508405042745
+Kablalan · West Asia	MUSIC	53	27	26	37	21	21	48.52030418510693	7.179020968802008
+Kablalan · West Asia	CS	53	27	26	90	17	6	48.52030418510693	172.8354688667125
+Denali · North America	second_root_BP	111	56	55	89	40	40	23.709391788921693	6.492308111529313
+Denali · North America	MUSIC	111	56	55	34	10	10	23.709391788921693	4.025342408157503
+Denali · North America	CS	111	56	55	55	12	8	23.709391788921693	7.770909290563896
+Denali · Pacific (215°)	second_root_BP	10	5	5	151	0	0	19.786893642157903	nan
+Denali · Pacific (215°)	MUSIC	10	5	5	151	2	0	19.786893642157903	234.64574175122152
+Denali · Pacific (215°)	CS	10	5	5	147	17	0	19.786893642157903	283.1337802760777
