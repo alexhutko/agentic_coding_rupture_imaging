@@ -6,6 +6,8 @@
 
 ![Station arrays for Yama Japan](2009_08_09_M7.1_Yama_Japan_usp000h04j_station_arrays.png)
 
+![Radial migration for each array and method](2009_08_09_M7.1_Yama_Japan_usp000h04j_rupture_velocity.png)
+
 Rupture migration by array · [BP](2009_08_09_M7.1_Yama_Japan_usp000h04j_BP_fig5_arrays.pdf) · [MUSIC](2009_08_09_M7.1_Yama_Japan_usp000h04j_MUSIC_fig5_arrays.pdf) · [CS](2009_08_09_M7.1_Yama_Japan_usp000h04j_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

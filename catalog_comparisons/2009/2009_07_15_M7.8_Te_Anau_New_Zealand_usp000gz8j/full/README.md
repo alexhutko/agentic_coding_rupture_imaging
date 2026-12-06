@@ -1,4 +1,4 @@
-# 2009-07-15 · M7.8 97 km WSW of Te Anau, New Zealand
+# 2009-07-15 · M7.8 Te Anau New Zealand
 
 2009-07-15. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
