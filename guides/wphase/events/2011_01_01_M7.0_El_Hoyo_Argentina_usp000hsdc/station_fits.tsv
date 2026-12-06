@@ -1,0 +1,7 @@
+station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+G.TAM.00	22.7915	5.5284	82.68	60.07	4.83	unavailable
+II.EFI.00	-51.6753	-58.0637	25.14	172.55	4.17	unavailable
+IU.OTAV.00	0.2376	-78.4508	30.66	328.81	2.57	unavailable
+IU.RAR.00	-21.2125	-159.7733	86.28	248.24	2.63	unavailable
+IU.RCBR.00	-5.8274	-35.9014	33.29	56.04	17.52	unavailable
+IU.SDV.00	8.8839	-70.634	36.21	347.39	2.22	unavailable
