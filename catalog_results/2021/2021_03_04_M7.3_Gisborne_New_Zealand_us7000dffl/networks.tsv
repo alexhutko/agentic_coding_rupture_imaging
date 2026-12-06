@@ -6,7 +6,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 8A	7	Gofar_Transfrom_Fault	10.7914/SN/8A_2019	https://www.fdsn.org/networks/detail/8A_2019/
 AI	1	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
 AK	1	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
-AU	4	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	6	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	9	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 AW	4	AWI Network Antarctica	10.14470/NJ617293	https://www.fdsn.org/networks/detail/AW/
 C	7	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
@@ -27,7 +27,7 @@ NO	1	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/det
 PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 PT	7	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
 RM	1	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
-S1	4	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+S1	5	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 TQ	5	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
 WA	1	West Central Argentina Network		https://www.fdsn.org/networks/detail/WA/
 Y4	1	Villarrica_2020	10.7914/SN/Y4_2020	https://www.fdsn.org/networks/detail/Y4_2020/

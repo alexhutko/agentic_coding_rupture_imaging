@@ -17,7 +17,9 @@ AT	7	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https:
 AV	36	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 AW	2	AWI Network Antarctica	10.14470/NJ617293	https://www.fdsn.org/networks/detail/AW/
 BE	3	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
+BL	14	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
 BQ	1	Bensberg Earthquake Network	10.7914/SN/BQ	https://www.fdsn.org/networks/detail/BQ/
+BR	1	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
 C4	1	CERN Seismic Network	10.12686/sed/networks/c4	https://www.fdsn.org/networks/detail/C4/
 CA	2	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
 CH	36	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
@@ -38,6 +40,6 @@ NO	1	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/det
 NS	7	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 PM	1	Portuguese National Seismic Network	10.7914/SN/PM	https://www.fdsn.org/networks/detail/PM/
 TV	1	INGV experiments network		https://www.fdsn.org/networks/detail/TV/
-XC	2	Pantanal, Chaco and Paraná (PCPB) structural studies network	10.7914/8scf-yd39	https://www.fdsn.org/networks/detail/XC_2016/
+XC	3	Pantanal, Chaco and Paraná (PCPB) structural studies network	10.7914/8scf-yd39	https://www.fdsn.org/networks/detail/XC_2016/
 Z3	6	AlpArray	10.12686/alparray/z3_2015	https://www.fdsn.org/networks/detail/Z3_2015/
 ZB	2	WW	10.14470/MO7576467356	https://www.fdsn.org/networks/detail/ZB_2021/
