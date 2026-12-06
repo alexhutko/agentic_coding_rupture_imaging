@@ -1,0 +1,7 @@
+method	array_weights	simultaneous_slices	median_offset_km	p90_offset_km
+second_root_BP	equal	48	12.3	33.0
+second_root_BP	quality	48	17.4	25.2
+MUSIC	equal	26	11.0	18.3
+MUSIC	quality	26	11.3	28.0
+CS	equal	77	12.9	119.8
+CS	quality	77	13.6	91.7
