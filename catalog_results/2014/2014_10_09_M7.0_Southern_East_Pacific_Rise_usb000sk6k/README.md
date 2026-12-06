@@ -8,15 +8,17 @@ Station coverage for the M7.0 Southern East Pacific Rise earthquake. Colors iden
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 12 | 109.9° | 6.987 | 77.3% |
-| +45 min | 12 | 109.9° | 6.996 | 79.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7 | — |
+| +30 min | 12 | 109.9° | 6.987 | 7 | 77.3% |
+| +45 min | 12 | 109.9° | 6.996 | 7 | 79.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000sk6k&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2014/2014_10_09_M7.0_Southern_East_Pacific_Rise_usb000sk6k/full/README.md)
 
