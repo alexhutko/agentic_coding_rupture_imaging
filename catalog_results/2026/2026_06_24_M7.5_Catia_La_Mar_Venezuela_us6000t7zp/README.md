@@ -6,6 +6,18 @@ Origin 2026-06-24T22:05:04.053000Z at 10.595°, -67.221°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.5 Catia La Mar Venezuela earthquake. Color gives the signed low- frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Catia_La_Mar_Venezuela_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 11 | 110.4° | 7.451 | 75.2% |
+| +30 min | 23 | 44.6° | 7.452 | 71.7% |
+| +45 min | 25 | 44.6° | 7.452 | 71.9% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

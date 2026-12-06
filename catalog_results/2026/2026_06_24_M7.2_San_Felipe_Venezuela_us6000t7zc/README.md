@@ -6,6 +6,18 @@ Origin 2026-06-24T22:04:31.806000Z at 10.371°, -68.556°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.2 San Felipe Venezuela earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](San_Felipe_Venezuela_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 13 | 113.5° | 7.747 | 54.0% |
+| +30 min | 21 | 46.0° | 7.787 | 43.9% |
+| +45 min | 23 | 46.0° | 7.784 | 43.5% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/full/README.md)
 
 San Felipe Venezuela. Figure 5. All arrays for the event of 2026-06-24T22:04:31 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](San_Felipe_Venezuela_fig5_arrays.pdf)

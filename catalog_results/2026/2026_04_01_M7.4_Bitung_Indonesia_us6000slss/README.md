@@ -6,6 +6,18 @@ Origin 2026-04-01T22:48:13.063000Z at 1.093°, 126.235°, depth 35.0 km. [USGS e
 
 Station coverage for the M7.4 Bitung Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Bitung_Indonesia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 9 | 116.3° | 7.441 | 82.7% |
+| +30 min | 19 | 85.3° | 7.414 | 73.6% |
+| +45 min | 20 | 53.0° | 7.403 | 74.3% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/2026_04_01_M7.4_Bitung_Indonesia_us6000slss_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md)
 
 Bitung Indonesia. Figure 5. All arrays for the event of 2026-04-01T22:48:13 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Bitung_Indonesia_fig5_arrays.pdf)
