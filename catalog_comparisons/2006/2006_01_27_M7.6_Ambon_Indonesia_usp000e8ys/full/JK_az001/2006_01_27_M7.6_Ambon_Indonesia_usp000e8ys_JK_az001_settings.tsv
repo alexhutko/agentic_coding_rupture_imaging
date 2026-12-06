@@ -1,6 +1,7 @@
 quantity	value
 event	2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
@@ -12,12 +13,14 @@ minimum_station_spacing_km	10.0
 first_P_CCC_window_s	-1 6.8
 travel_time_model	iasp91
 bounds_lon_lat	126.23369160102395 130.02830839897604 -7.361659052073028 -3.5843409479269717
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	2.976393973301781
 waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	17
 minimum_first_P_CCC	0.55
