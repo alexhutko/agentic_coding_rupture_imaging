@@ -5,7 +5,6 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 7C	3	The Mackenzie Mountains Transect: Active Deformation from Margin to Craton	10.7914/SN/7C_2015	https://www.fdsn.org/networks/detail/7C_2015/
 AK	34	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	1	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	10	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 BK	1	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
 C8	5	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
@@ -30,7 +29,7 @@ NY	4	Yukon-Northwest Seismic Network	10.7914/SN/NY	https://www.fdsn.org/networks
 NZ	6	New Zealand National Seismograph Network	10.21420/G19Y-9D40	https://www.fdsn.org/networks/detail/NZ/
 PT	1	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
 RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
-S1	2	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+S1	1	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 TA	45	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TQ	2	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
 XN	2	Gorkha Earthquake 2015	10.14470/KA7560056170	https://www.fdsn.org/networks/detail/XN_2015/

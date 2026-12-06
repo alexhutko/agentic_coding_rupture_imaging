@@ -1,12 +1,12 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1P	9	Solid Earth response of the Patagonia Andes to post-Little Ice Age glacial retreat	10.7914/SN/1P_2018	https://www.fdsn.org/networks/detail/1P_2018/
 2H	1	Interim Broadband Monitoring of the Mount Erebus Volcano	10.7914/SN/2H_2016	https://www.fdsn.org/networks/detail/2H_2016/
-4O	10	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
+4O	15	Longmen P	10.14470/9B7563261622	https://www.fdsn.org/networks/detail/4O_2018/
 5M	3	BRAVOSEIS Onshore Seismic Array	10.14470/0Z7563857972	https://www.fdsn.org/networks/detail/5M_2018/
 AI	2	Antarctic Seismographic Argentinean Italian Network - ASAIN	10.7914/SN/AI	https://www.fdsn.org/networks/detail/AI/
 AK	18	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	4	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	10	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	17	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	29	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 AW	4	AWI Network Antarctica	10.14470/NJ617293	https://www.fdsn.org/networks/detail/AW/
 AZ	8	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
@@ -34,7 +34,7 @@ PS	2	Pacific21		https://www.fdsn.org/networks/detail/PS/
 PT	4	Pacific Tsunami Warning Seismic System	10.7914/SN/PT	https://www.fdsn.org/networks/detail/PT/
 PY	1	Piñon Flats Observatory Array	10.7914/SN/PY	https://www.fdsn.org/networks/detail/PY/
 RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https://www.fdsn.org/networks/detail/RM/
-S1	1	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+S1	5	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 TA	52	USArray Transportable Array	10.7914/SN/TA	https://www.fdsn.org/networks/detail/TA/
 TM	6	Thai Seismic Monitoring Network	10.1186/s40562-023-00278-7	https://www.fdsn.org/networks/detail/TM/
 TQ	1	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
