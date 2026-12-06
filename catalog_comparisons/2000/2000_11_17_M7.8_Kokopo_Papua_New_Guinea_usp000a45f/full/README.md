@@ -1,12 +1,14 @@
 # 2000-11-17 · M7.8 Kokopo Papua New Guinea
 
+![Time-integrated rupture images and isolated peaks](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f_time_integrated.png)
+
+![Rupture migration by array](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f_time_integrated.pdf) · [Rupture migration (PDF)](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f_rupture_velocity.pdf)
+
 2000-11-17. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/README.md)
-
-![Time-integrated rupture images and isolated peaks for Kokopo Papua New Guinea](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f_rupture_velocity.png)
 
 ![Station arrays for Kokopo Papua New Guinea](2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f_station_arrays.png)
 
