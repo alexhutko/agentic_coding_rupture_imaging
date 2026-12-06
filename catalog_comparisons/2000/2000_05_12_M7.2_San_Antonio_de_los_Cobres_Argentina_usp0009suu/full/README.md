@@ -1,12 +1,14 @@
 # 2000-05-12 · M7.2 San Antonio de los Cobres Argentina
 
+![Time-integrated rupture images and isolated peaks](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_time_integrated.png)
+
+![Rupture migration by array](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_time_integrated.pdf) · [Rupture migration (PDF)](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_rupture_velocity.pdf)
+
 2000-05-12. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/README.md)
-
-![Time-integrated rupture images and isolated peaks for San Antonio de los Cobres Argentina](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_rupture_velocity.png)
 
 ![Station arrays for San Antonio de los Cobres Argentina](2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu_station_arrays.png)
 
