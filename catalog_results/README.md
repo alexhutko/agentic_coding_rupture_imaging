@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 8,688 figures and 1,980 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 8,766 figures and 1,999 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -200,29 +200,29 @@ Select any column heading to sort the table.
 | 2012-03-20 | [Santiago Llano Grande Mexico](2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/README.md) | 7.4 | 14 | 3 |
 | 2012-03-25 | [Constitucion Chile](2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/README.md) | 7.1 | 14 | 3 |
 | 2012-04-11 | [Wharton Basin](2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 34 | 8 |
-| 2012-04-11 | [Wharton Basin Aftershock](2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md) | 8.2 | 10 | 2 |
-| 2012-04-12 | [San Luis Mexico](2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/README.md) | 7.0 | 10 | 2 |
-| 2012-08-14 | [Poronaysk Russia](2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/README.md) | 7.7 | 22 | 5 |
+| 2012-04-11 | [Wharton Basin Aftershock](2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md) | 8.2 | 14 | 3 |
+| 2012-04-12 | [San Luis Mexico](2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/README.md) | 7.0 | 14 | 3 |
+| 2012-08-14 | [Poronaysk Russia](2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/README.md) | 7.7 | 26 | 6 |
 | 2012-08-27 | [Puerto El Triunfo El Salvador](2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/README.md) | 7.3 | 5 | 1 |
-| 2012-08-31 | [Sulangan Philippines](2012/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/README.md) | 7.6 | 30 | 7 |
+| 2012-08-31 | [Sulangan Philippines](2012/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/README.md) | 7.6 | 34 | 8 |
 | 2012-09-05 | [Hojancha Costa Rica](2012/2012_09_05_M7.6_Hojancha_Costa_Rica_usp000jrsw/README.md) | 7.6 | 14 | 3 |
-| 2012-09-30 | [San Agustin Colombia](2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/README.md) | 7.3 | 18 | 4 |
-| 2012-10-28 | [Prince Rupert Canada](2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md) | 7.8 | 26 | 6 |
-| 2012-11-07 | [Champerico Guatemala](2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/README.md) | 7.4 | 18 | 4 |
-| 2012-12-07 | [Funato Japan](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/README.md) | 7.3 | 22 | 5 |
-| 2012-12-10 | [Banda Sea](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/README.md) | 7.1 | 26 | 6 |
-| 2013-01-05 | [Edna Bay Alaska](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) | 7.5 | 22 | 5 |
-| 2013-02-06 | [Santa Cruz Islands](2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.md) | 8.0 | 5 | 1 |
-| 2013-02-06 | [Lata Solomon Islands](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/README.md) | 7.1 | 10 | 2 |
-| 2013-02-06 | [Lata Solomon Islands](2013/2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts/README.md) | 7.0 | 5 | 1 |
-| 2013-02-08 | [Lata Solomon Islands](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/README.md) | 7.1 | 10 | 2 |
-| 2013-04-06 | [Abepura Indonesia](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/README.md) | 7.0 | 30 | 7 |
+| 2012-09-30 | [San Agustin Colombia](2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/README.md) | 7.3 | 22 | 5 |
+| 2012-10-28 | [Prince Rupert Canada](2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md) | 7.8 | 30 | 7 |
+| 2012-11-07 | [Champerico Guatemala](2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/README.md) | 7.4 | 22 | 5 |
+| 2012-12-07 | [Funato Japan](2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/README.md) | 7.3 | 26 | 6 |
+| 2012-12-10 | [Banda Sea](2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/README.md) | 7.1 | 30 | 7 |
+| 2013-01-05 | [Edna Bay Alaska](2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) | 7.5 | 26 | 6 |
+| 2013-02-06 | [Santa Cruz Islands](2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.md) | 8.0 | 10 | 2 |
+| 2013-02-06 | [Lata Solomon Islands](2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/README.md) | 7.1 | 14 | 3 |
+| 2013-02-06 | [Lata Solomon Islands](2013/2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts/README.md) | 7.0 | 10 | 2 |
+| 2013-02-08 | [Lata Solomon Islands](2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/README.md) | 7.1 | 14 | 3 |
+| 2013-04-06 | [Abepura Indonesia](2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/README.md) | 7.0 | 34 | 8 |
 | 2013-04-16 | [Kh sh Iran](2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) | 7.7 | 30 | 7 |
-| 2013-04-19 | [Kurilsk Russia](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 7.2 | 22 | 5 |
-| 2013-05-23 | [Vaini Tonga](2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | 7.4 | 10 | 2 |
+| 2013-04-19 | [Kurilsk Russia](2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 7.2 | 26 | 6 |
+| 2013-05-23 | [Vaini Tonga](2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | 7.4 | 14 | 3 |
 | 2013-05-24 | [Sea of Okhotsk](2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.md) | 8.3 | 22 | 5 |
-| 2013-07-07 | [Kokopo Papua New Guinea](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/README.md) | 7.3 | 18 | 4 |
-| 2013-07-15 | [South Sandwich Islands region](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) | 7.3 | 14 | 3 |
+| 2013-07-07 | [Kokopo Papua New Guinea](2013/2013_07_07_M7.3_Kokopo_Papua_New_Guinea_usb000i89z/README.md) | 7.3 | 22 | 5 |
+| 2013-07-15 | [South Sandwich Islands region](2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) | 7.3 | 18 | 4 |
 | 2013-08-30 | [Atka Alaska](2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) | 7.0 | 18 | 4 |
 | 2013-09-24 | [Bela Pakistan](2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/README.md) | 7.7 | 22 | 5 |
 | 2013-09-25 | [Atiquipa Peru](2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/README.md) | 7.1 | 10 | 2 |
