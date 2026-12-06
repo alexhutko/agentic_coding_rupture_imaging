@@ -6,6 +6,8 @@
 
 ![Station arrays for Coyuquilla Norte Mexico](2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41_station_arrays.png)
 
+![Radial migration for each array and method](2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41_rupture_velocity.png)
+
 Rupture migration by array · [BP](2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41_BP_fig5_arrays.pdf) · [MUSIC](2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41_MUSIC_fig5_arrays.pdf) · [CS](2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

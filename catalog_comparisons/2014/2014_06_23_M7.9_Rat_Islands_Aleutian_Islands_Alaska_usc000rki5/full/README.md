@@ -6,6 +6,8 @@
 
 ![Station arrays for Rat Islands Aleutian Islands Alaska](2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5_station_arrays.png)
 
+![Radial migration for each array and method](2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5_rupture_velocity.png)
+
 Rupture migration by array · [BP](2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5_BP_fig5_arrays.pdf) · [MUSIC](2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5_MUSIC_fig5_arrays.pdf) · [CS](2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

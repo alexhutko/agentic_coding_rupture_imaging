@@ -6,6 +6,8 @@
 
 ![Station arrays for Iquique Chile](2014_04_03_M7.7_Iquique_Chile_usc000p27i_station_arrays.png)
 
+![Radial migration for each array and method](2014_04_03_M7.7_Iquique_Chile_usc000p27i_rupture_velocity.png)
+
 Rupture migration by array · [BP](2014_04_03_M7.7_Iquique_Chile_usc000p27i_BP_fig5_arrays.pdf) · [MUSIC](2014_04_03_M7.7_Iquique_Chile_usc000p27i_MUSIC_fig5_arrays.pdf) · [CS](2014_04_03_M7.7_Iquique_Chile_usc000p27i_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Ternate Indonesia](2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8_station_arrays.png)
 
+![Radial migration for each array and method](2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8_rupture_velocity.png)
+
 Rupture migration by array · [BP](2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8_BP_fig5_arrays.pdf) · [MUSIC](2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8_MUSIC_fig5_arrays.pdf) · [CS](2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
