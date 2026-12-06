@@ -5,7 +5,7 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 03:40:00 UTC
+RUPTURE IMAGING   2026-12-06 03:50:00 UTC
 AI dollars, estimated  $721.76 cumulative | cap $1000
 AI time, estimated     max/standard 22.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
@@ -73,7 +73,7 @@ xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 03:40:00 UTC
+RUPTURE IMAGING   2026-12-06 03:50:00 UTC
 AI dollars, estimated  $721.76 cumulative | cap $1000
 AI time, estimated     max/standard 22.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
@@ -154,7 +154,7 @@ median absolute change from +30 to +45 minutes was 0.01 Mw.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 03:40:00 UTC
+RUPTURE IMAGING   2026-12-06 03:50:00 UTC
 AI dollars, estimated  $721.76 cumulative | cap $1000
 AI time, estimated     max/standard 22.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
@@ -246,7 +246,7 @@ added one central U.S. station. Thirteen Australian P records passed for Gorkha.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 03:40:00 UTC
+RUPTURE IMAGING   2026-12-06 03:50:00 UTC
 AI dollars, estimated  $721.76 cumulative | cap $1000
 AI time, estimated     max/standard 22.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              384.0970 core-h | now 0.0 busy | peak 50.9 | cap 50
