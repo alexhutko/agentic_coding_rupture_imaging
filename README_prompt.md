@@ -6,15 +6,15 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-06 00:50:00 UTC
-AI dollars, estimated  $670.58 cumulative | cap $1000
-AI time, estimated     max/standard 20.52 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              353.7607 core-h | now 0.0 busy | peak 50.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 01:00:00 UTC
+AI dollars, estimated  $673.29 cumulative | cap $1000
+AI time, estimated     max/standard 20.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              354.0413 core-h | now 1.1 busy | peak 50.9 | cap 50
+CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           343.82 GB | cap 500 GB
-AI estimate through    2026-12-06 00:49:52 UTC | unpriced or missing 0
-Active worker groups   0 | within limits | reasoning floor xhigh; validation and
+Project disk           344.34 GB | cap 500 GB
+AI estimate through    2026-12-06 00:59:56 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -57,7 +57,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    20.52              556.35                 5,079
+max/standard                    20.69              559.06                 5,097
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
