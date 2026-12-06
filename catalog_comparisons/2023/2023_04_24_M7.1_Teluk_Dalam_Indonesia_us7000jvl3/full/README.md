@@ -6,6 +6,8 @@
 
 ![Station arrays for Teluk Dalam Indonesia](2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3_station_arrays.png)
 
+![Radial migration for each array and method](2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3_rupture_velocity.png)
+
 Rupture migration by array · [BP](2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3_BP_fig5_arrays.pdf) · [MUSIC](2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3_MUSIC_fig5_arrays.pdf) · [CS](2023_04_24_M7.1_Teluk_Dalam_Indonesia_us7000jvl3_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

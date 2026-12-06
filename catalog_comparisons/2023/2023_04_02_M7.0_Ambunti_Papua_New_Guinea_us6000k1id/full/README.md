@@ -6,6 +6,8 @@
 
 ![Station arrays for Ambunti Papua New Guinea](2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id_station_arrays.png)
 
+![Radial migration for each array and method](2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id_rupture_velocity.png)
+
 Rupture migration by array · [BP](2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id_BP_fig5_arrays.pdf) · [MUSIC](2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id_MUSIC_fig5_arrays.pdf) · [CS](2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

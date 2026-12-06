@@ -6,6 +6,8 @@
 
 ![Station arrays for Gamut Philippines](2023_12_02_M7.6_Gamut_Philippines_us7000lff4_station_arrays.png)
 
+![Radial migration for each array and method](2023_12_02_M7.6_Gamut_Philippines_us7000lff4_rupture_velocity.png)
+
 Rupture migration by array · [BP](2023_12_02_M7.6_Gamut_Philippines_us7000lff4_BP_fig5_arrays.pdf) · [MUSIC](2023_12_02_M7.6_Gamut_Philippines_us7000lff4_MUSIC_fig5_arrays.pdf) · [CS](2023_12_02_M7.6_Gamut_Philippines_us7000lff4_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

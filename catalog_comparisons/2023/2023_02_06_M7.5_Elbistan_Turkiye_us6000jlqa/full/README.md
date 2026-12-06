@@ -1,10 +1,12 @@
-# 2023-02-06 · M7.5 Elbistan, Türkiye
+# 2023-02-06 · M7.5 Elbistan, Kahramanmaras earthquake sequence
 
 2023-02-06. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md)
 
 ![Station arrays for Elbistan, Türkiye](2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa_station_arrays.png)
+
+![Radial migration for each array and method](2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa_rupture_velocity.png)
 
 Rupture migration by array · [BP](2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa_BP_fig5_arrays.pdf) · [MUSIC](2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa_MUSIC_fig5_arrays.pdf) · [CS](2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa_CS_fig5_arrays.pdf)
 
