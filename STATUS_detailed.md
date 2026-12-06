@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 23:20:00 UTC
-AI dollars, estimated  $891.31 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.46 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              580.5815 core-h | now 1.1 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 23:30:00 UTC
+AI dollars, estimated  $892.55 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              580.7396 core-h | now 0.1 busy | peak 51.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           389.11 GB | cap 500 GB
-AI estimate through    2026-12-06 23:19:13 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           390.11 GB | cap 500 GB
+AI estimate through    2026-12-06 23:29:59 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -62,21 +62,21 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.46              777.08                 7,333
+max/standard                    26.48              778.33                 7,353
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 23:20:00 UTC
-AI dollars, estimated  $891.31 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.46 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              580.5815 core-h | now 1.1 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 23:30:00 UTC
+AI dollars, estimated  $892.55 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              580.7396 core-h | now 0.1 busy | peak 51.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           389.11 GB | cap 500 GB
-AI estimate through    2026-12-06 23:19:13 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           390.11 GB | cap 500 GB
+AI estimate through    2026-12-06 23:29:59 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -125,7 +125,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.46              777.08                 7,333
+max/standard                    26.48              778.33                 7,353
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -143,15 +143,15 @@ both travel-time models on all six reference earthquakes.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 23:20:00 UTC
-AI dollars, estimated  $891.31 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.46 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              580.5815 core-h | now 1.1 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 23:30:00 UTC
+AI dollars, estimated  $892.55 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              580.7396 core-h | now 0.1 busy | peak 51.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           389.11 GB | cap 500 GB
-AI estimate through    2026-12-06 23:19:13 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           390.11 GB | cap 500 GB
+AI estimate through    2026-12-06 23:29:59 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -200,7 +200,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.46              777.08                 7,333
+max/standard                    26.48              778.33                 7,353
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -226,15 +226,15 @@ search areas will test a denser geometry.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 23:20:00 UTC
-AI dollars, estimated  $891.31 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.46 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              580.5815 core-h | now 1.1 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 23:30:00 UTC
+AI dollars, estimated  $892.55 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.48 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              580.7396 core-h | now 0.1 busy | peak 51.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           389.11 GB | cap 500 GB
-AI estimate through    2026-12-06 23:19:13 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           390.11 GB | cap 500 GB
+AI estimate through    2026-12-06 23:29:59 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -283,7 +283,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.46              777.08                 7,333
+max/standard                    26.48              778.33                 7,353
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
