@@ -6,6 +6,18 @@ Origin 2008-11-16T17:02:32.700000Z at 1.271°, 122.091°, depth 30.0 km. [USGS e
 
 Station coverage for the M7.4 Gorontalo Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Gorontalo_Indonesia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 72.7° | 7.309 | 93.6% |
+| +30 min | 21 | 62.2° | 7.304 | 77.9% |
+| +45 min | 23 | 62.2° | 7.304 | 82.9% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/full/README.md)
 
 Gorontalo Indonesia. Figure 5. All arrays for the event of 2008-11-16T17:02:32 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Gorontalo_Indonesia_fig5_arrays.pdf)
