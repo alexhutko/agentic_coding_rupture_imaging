@@ -8,15 +8,17 @@ Station coverage for the M7.1 Port Vila Vanuatu earthquake. Colors identify the 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 118.7° | 7.053 | 87.4% |
-| +30 min | 14 | 102.5° | 7.057 | 80.7% |
-| +45 min | 19 | 87.6° | 7.053 | 79.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 118.7° | 7.053 | 7.1 | 87.4% |
+| +30 min | 14 | 102.5° | 7.057 | 7.1 | 80.7% |
+| +45 min | 19 | 87.6° | 7.053 | 7.1 | 79.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jeag&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/full/README.md)
 

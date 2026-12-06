@@ -8,11 +8,13 @@ Station coverage for the M7.4 Champerico Guatemala earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | — |
-| +30 min | 5 | — | insufficient records | — |
-| +45 min | 7 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 3 | — | insufficient records | 7.4 | — |
+| +30 min | 5 | — | insufficient records | 7.4 | — |
+| +45 min | 7 | — | insufficient records | 7.4 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jv5f&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f_W_phase_station_fits.png)
 

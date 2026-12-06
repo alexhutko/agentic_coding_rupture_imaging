@@ -8,11 +8,13 @@ Station coverage for the M7.1 Constitucion Chile earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | — |
-| +30 min | 2 | — | insufficient records | — |
-| +45 min | 5 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | 7.1 | — |
+| +30 min | 2 | — | insufficient records | 7.1 | — |
+| +45 min | 5 | — | insufficient records | 7.1 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jgsw&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw_W_phase_station_fits.png)
 

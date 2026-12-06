@@ -8,15 +8,17 @@ Station coverage for the M7.3 San Agustin Colombia earthquake. Colors identify t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 7 | — | insufficient records | — |
-| +45 min | 14 | 83.8° | 7.242 | 61.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 7.3 | — |
+| +30 min | 7 | — | insufficient records | 7.3 | — |
+| +45 min | 14 | 83.8° | 7.242 | 7.3 | 61.5% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jta1&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_09_30_M7.3_San_Agustin_Colombia_usp000jta1/full/README.md)
 

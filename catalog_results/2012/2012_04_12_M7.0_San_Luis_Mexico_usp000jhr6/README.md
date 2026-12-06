@@ -8,11 +8,13 @@ Station coverage for the M7.0 San Luis Mexico earthquake. Colors identify the re
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 1 | — | insufficient records | — |
-| +30 min | 1 | — | insufficient records | — |
-| +45 min | 1 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 1 | — | insufficient records | 7 | — |
+| +30 min | 1 | — | insufficient records | 7 | — |
+| +45 min | 1 | — | insufficient records | 7 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jhr6&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_W_phase_station_fits.png)
 

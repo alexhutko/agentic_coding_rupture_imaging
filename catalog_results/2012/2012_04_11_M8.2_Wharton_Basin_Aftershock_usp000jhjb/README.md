@@ -8,15 +8,17 @@ Station coverage for the M8.2 Wharton Basin Aftershock earthquake. Colors identi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 8 | 67.3° | 8.250 | 31.5% |
-| +45 min | 8 | 67.3° | 8.249 | 31.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | — | — |
+| +30 min | 8 | 67.3° | 8.250 | — | 31.5% |
+| +45 min | 8 | 67.3° | 8.249 | — | 31.3% |
+
+The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jhjb&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M7.3 Puerto El Triunfo El Salvador earthquake. Color gi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | — |
-| +30 min | 10 | 78.6° | 7.222 | 80.8% |
-| +45 min | 13 | 78.6° | 7.212 | 81.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | 7.3 | — |
+| +30 min | 10 | 78.6° | 7.222 | 7.3 | 80.8% |
+| +45 min | 13 | 78.6° | 7.212 | 7.3 | 81.1% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jqvm&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/full/README.md)
 
