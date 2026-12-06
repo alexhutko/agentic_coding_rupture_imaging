@@ -5,7 +5,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 9H	1	MAGma in ICeland	10.14470/4U7575229166	https://www.fdsn.org/networks/detail/9H_2020/
 AK	145	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	8	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AV	31	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
+AV	30	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 BL	6	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
 BR	7	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
 CP	2	CIVISA Seismo-Volcanic Monitoring Network-Azores Islands	10.14470/PC311625	https://www.fdsn.org/networks/detail/CP/
@@ -18,5 +18,5 @@ NO	2	NORSAR Station Network	10.21348/d.no.0001	https://www.fdsn.org/networks/det
 NS	9	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 TQ	2	Taiwan multi-parametric environmental seismic monitoring network	10.14470/GD993669	https://www.fdsn.org/networks/detail/TQ/
 UP	1	Swedish National Seismic Network	10.18159/SNSN	https://www.fdsn.org/networks/detail/UP/
-VI	3	Icelandic National Digital Seismograph Network	10.7914/zkjm-tj71	https://www.fdsn.org/networks/detail/VI/
+VI	2	Icelandic National Digital Seismograph Network	10.7914/zkjm-tj71	https://www.fdsn.org/networks/detail/VI/
 Y9	2	Vestnesa Ridge	10.14470/L4326155	https://www.fdsn.org/networks/detail/Y9_2020/
