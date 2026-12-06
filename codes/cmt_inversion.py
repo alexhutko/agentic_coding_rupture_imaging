@@ -180,7 +180,7 @@ class Records:
     ends: np.ndarray
 
 
-def read_records(file, event, periods, mode):
+def read_records(file, event, periods, mode, minimum_distance=0):
     """Require band-limited signal above pre-P noise; keep station gains and component ratios."""
     with np.load(file) as f:
         names, sites, p, t, raw = [
@@ -194,7 +194,7 @@ def read_records(file, event, periods, mode):
     keep = []
     for i, tr in enumerate(raw):
         good = np.isfinite(tr).all(axis=0)
-        if not np.any(good) or (mode != "orbits" and delta[i] > 90):
+        if not np.any(good) or delta[i] < minimum_distance or (mode != "orbits" and delta[i] > 90):
             continue
         times = t[good]
         stop = (

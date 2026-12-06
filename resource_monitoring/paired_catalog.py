@@ -211,6 +211,8 @@ def verify_array(folder, prefix, preset):
         if info.get("methods") != "second_root_BP, MUSIC, CS":
             return False
         expected += ("CS_fig2_summary.pdf", "CS_fig4_resolution.pdf", "CS.mp4", "CS_solver.tsv")
+    if info.get("comparison_movie_layouts")=="four":
+        expected+=("comparison_velocity.mp4","comparison_zoom.mp4","comparison_zoom_velocity.mp4")
     for suffix in expected:
         path = folder / (prefix + "_" + suffix)
         if not path.is_file() or path.stat().st_size == 0:
@@ -337,12 +339,16 @@ def render_event(row, preset, rebuild=False):
         summary_cs = f" · [CS]({base}_CS_fig2_summary.pdf)" if INCLUDE_CS else ""
         resolution_cs = f" · [CS]({base}_CS_fig4_resolution.pdf)" if INCLUDE_CS else ""
         movie_cs = f" · [CS]({base}_CS.mp4)" if INCLUDE_CS else ""
+        variants = " · ".join(f"[{caption}]({base}_comparison_{code}.mp4)" for code,caption in
+                              (("velocity","maps & velocity"),("zoom","zoom"),("zoom_velocity","zoom & velocity"))
+                              if (scratch/(base+"_comparison_"+code+".mp4")).is_file())
+        if variants:variants=" · "+variants
         labels.append(
             f"| {label} (N={info['accepted_stations']}) | {info['accepted_stations']} | {a['fmin']:g}–{a['fmax']:g} | {note} | "
             f"[P records]({base}_stations_and_P.pdf) · [roster]({base}_stations.tsv) | "
             f"[BP]({base}_BP_fig2_summary.pdf) · [MUSIC]({base}_MUSIC_fig2_summary.pdf){summary_cs} | "
             f"[BP]({base}_BP_fig4_resolution.pdf) · [MUSIC]({base}_MUSIC_fig4_resolution.pdf){resolution_cs} | "
-            f"[BP]({base}_BP.mp4) · [MUSIC]({base}_MUSIC.mp4){movie_cs} · [side by side]({base}_comparison.mp4) |"
+            f"[BP]({base}_BP.mp4) · [MUSIC]({base}_MUSIC.mp4){movie_cs} · [full maps]({base}_comparison.mp4){variants} |"
         )
     if choices and not usable_arrays:
         reason = "Fewer than four stations in any array passed the signed first-P correlation."
@@ -370,6 +376,8 @@ def render_event(row, preset, rebuild=False):
         event_figures(scratch, ev, [(a, scratch / a) for a in choices], METHODS + (("CS",) if INCLUDE_CS else ()))
         lines += [
             f"![Station arrays for {title}]({name}_station_arrays.png)",
+            "",
+            f"![Distance from the epicenter through time for each array and method]({name}_rupture_velocity.png)",
             "",
             f"Rupture migration by array · [BP]({name}_BP_fig5_arrays.pdf) · [MUSIC]({name}_MUSIC_fig5_arrays.pdf)" + (f" · [CS]({name}_CS_fig5_arrays.pdf)" if INCLUDE_CS else ""),
             "",
@@ -491,21 +499,26 @@ def index(catalog):
              f"{imaged} produced images on {sum(arrays.values()):,} arrays. "
              f"{len(finished)-imaged} earthquakes had too few accepted stations.", "",
              "[Methods and settings](../guides/README.md)", "",
-             "| Earthquake | Arrays with accepted data |", "|---|---:|"]
+             "Select a column to sort the catalog. Each heading switches between ascending and descending order.", ""]
     if receipts and all("calibrated_arrays" in row for row in receipts.values()):
         corrected = sum(int(row["calibrated_arrays"]) for row in receipts.values())
         lines.insert(lines.index("[Methods and settings](../guides/README.md)"),
                      f"Nearby-earthquake tests supported slowness corrections on {corrected} of {sum(arrays.values()):,} arrays. "
                      "[Location tests and Gorkha example](../validation/sebp/README.md)\n")
-    paths = []
-    for n in finished:
-        folder=destination(n,"full")
-        count=arrays[n]
-        lines.append(f"| [{catalog[n]['utc'][:10]} · {catalog[n]['title']}]({(folder/'README.md').relative_to(PUBLIC)}) | {count} |")
-        paths.append(str(folder.relative_to(REPO)))
-    PUBLIC.mkdir(exist_ok=True)
-    write(PUBLIC/"README.md", "\n".join(lines)+"\n",0o644)
-    store(RUN/"progress.json", {"edition": EDITION, "full":len(finished), "total":len(catalog)})
+    from bp_params import event_place
+    from catalog_tables import sortable_catalog
+    rows = []
+    for name in finished:
+        event = catalog[name]
+        title = event["title"].partition(" - ")[2] or event["title"]
+        values = (event["utc"][:10], event_place(event["utc"], title), float(event["mag"]), arrays[name])
+        target = (destination(name, "full") / "README.md").relative_to(PUBLIC)
+        rows.append((values, str(target)))
+    columns = (("date", "Date"), ("earthquake", "Earthquake"), ("magnitude", "Mag"), ("arrays", "Arrays"))
+    sortable_catalog(PUBLIC, lines, columns, rows)
+    paths = [str(destination(n, "full").relative_to(REPO)) for n in finished]
+    if INCLUDE_CS:
+        store(RUN/"progress.json", {"edition": EDITION, "full":len(finished), "total":len(catalog)})
     return paths
 
 
@@ -530,7 +543,7 @@ def publish(catalog):
     from resource_monitoring.print_docs import print_docs
     page = (PUBLIC / "README.md").relative_to(REPO)
     print_docs([str(page)])
-    git_release([str(page), str(Path("pdfs") / page.with_suffix(".pdf"))], "Update rupture imaging catalog index")
+    git_release([str(page), "catalog_comparisons/sort", str(Path("pdfs") / page.with_suffix(".pdf"))], "Update sortable rupture imaging catalog")
 
 
 def publish_with_guard():

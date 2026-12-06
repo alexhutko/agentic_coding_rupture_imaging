@@ -31,7 +31,7 @@ def distributed_file(directory, package, filename):
 
 def catalog_event(query):
     """Resolve an event ID, unique place name or reviewed reference name."""
-    key = ALIASES.get(query.casefold(), query).casefold()
+    key = {"nias–simeulue": "official20050328160936530_30", "nias-simeulue":"official20050328160936530_30", "kaikōura":"us1000778i", "kaikoura":"us1000778i"}.get(query.casefold(), ALIASES.get(query.casefold(), query)).casefold()
     with bp_params.catalog_file("events.csv").open() as f:
         events = list(csv.DictReader(f))
     for row in events:
@@ -49,6 +49,7 @@ def catalog_event(query):
         and (
             key in r["event_name"].casefold()
             or key in r["title"].casefold()
+            or key in bp_params.event_place(r["utc"],r["title"]).casefold()
         )
     ]
     if len(matches) == 1:
@@ -97,9 +98,9 @@ def main(argv=None):
     parser.add_argument(
         "--method",
         type=str.lower,
-        choices=("bp", "music", "compare", "cs", "multi-cmt"),
+        choices=("bp", "music", "compare", "cs", "multi-cmt", "wphase"),
         required=True,
-        help="BP (N=2), MUSIC, their comparison, CS on the six reference earthquakes, or multiple long-period CMTs",
+        help="BP (N=2), MUSIC, their comparison, CS on the six reference earthquakes, multiple long-period CMTs, or a W-phase magnitude",
     )
     parser.add_argument("--movie", action=argparse.BooleanOptionalAction, default=True,
                         help="write a movie for each method and array (use --no-movie for static figures)")
@@ -146,7 +147,7 @@ def main(argv=None):
     choice.add_argument(
         "--array",
         type=lambda s: {"alaska": "Alaska"}.get(s.lower(), s.upper()),
-        choices=("NA", "EU", "AU", "Alaska", "JK", "TW", "CAR", "SEA", "WA"),
+        choices=("NA", "EU", "AU", "Alaska", "JK", "TW", "CAR", "SEA", "WA", "EA", "SA"),
         help="named station region",
     )
     choice.add_argument(
@@ -246,7 +247,26 @@ def main(argv=None):
         type=Path,
         help="redraw the four-method comparison from a downloaded reference checkout",
     )
+    parser.add_argument("--gsn-polarity",choices=("allow","recorded"),default="allow",help="Allow reversed first P or retain recorded GSN signs")
+    parser.add_argument("--gsn-max-lag",type=float,help="Maximum first-pass GSN shift in seconds")
+    parser.add_argument("--bp-root-comparison",action="store_true",help="Compare roots 1, 2 and 3 on the selected station sets")
+    parser.add_argument("--minutes", type=int, choices=(20,30,45), nargs="+", help="Elapsed data windows for the W-phase magnitude")
+    parser.add_argument("--movie-zoom-padding", type=float, default=.5, help="Fractional margin around the observed source tracks")
     args = parser.parse_args(argv)
+    if not 0<=args.movie_zoom_padding<100:
+        parser.error("Choose a nonnegative movie margin below 100 times the rupture extent")
+    if args.bp_root_comparison and args.method!="compare":
+        parser.error("Use --method compare with --bp-root-comparison")
+    if args.minutes and args.method!="wphase":
+        parser.error("--minutes specifies a W-phase data window")
+    if args.method=="wphase":
+        from wphase_magnitude import run_event
+        if not (args.event or args.example):
+            parser.error("Supply an event name or ID, or use --example")
+        event=catalog_event(args.event or "Tohoku")
+        dest=run_event(event,args.work.resolve(),args.minutes or (20,30,45),args.offline)
+        print(dest/"magnitudes.tsv")
+        return
     if args.p_band and (not 0 < args.p_band[0] < args.p_band[1] or args.method == "multi-cmt" or args.all_methods):
         parser.error("Choose two increasing positive corners for a regional P-array run")
     if args.band_policy and not args.all_methods:
@@ -483,7 +503,7 @@ def main(argv=None):
         if "_az" in label:
             args.azimuth = float(label.rsplit("_az", 1)[1])
             args.array = None
-        elif label in {"NA", "EU", "AU", "Alaska", "JK", "TW", "CAR", "SEA", "WA"}:
+        elif label in {"NA", "EU", "AU", "Alaska", "JK", "TW", "CAR", "SEA", "WA", "EA", "SA"}:
             args.array = label
         else:
             parser.error(
@@ -583,6 +603,7 @@ def main(argv=None):
         str(args.cpus),
         "-arrays",
         args.array or "auto",
+        "-gsn-polarity",args.gsn_polarity,
         "-narrays",
         "72",  # one possible center per 5 degrees, stopping after the candidates are exhausted
         "-discard-plot-files",
@@ -595,6 +616,8 @@ def main(argv=None):
     if args.p_band:
         bp += ["-fmin", str(args.p_band[0]), "-fmax", str(args.p_band[1])]
     bp += ["-azwidth", str(args.azimuth_width)]
+    if args.gsn_max_lag is not None:
+        bp.extend(["-gsn-max-lag",str(args.gsn_max_lag)])
     if args.azimuth is not None:
         bp += ["-azimuth", str(args.azimuth)]
     if calibrated:
@@ -654,6 +677,10 @@ def main(argv=None):
             scan.append("--matrix")
         if args.option_media:
             scan.append("--option-media")
+        local_magnitude=args.work.resolve()/"results/wphase"/name/"magnitudes.tsv"
+        if local_magnitude.is_file():scan.extend(["--wphase-table",str(local_magnitude)])
+        if args.bp_root_comparison:scan.append("--bp-root-comparison")
+        scan.extend(["--movie-zoom-padding",str(args.movie_zoom_padding)])
         if not args.movie:
             scan.append("--no-movie")
         if args.method == "music":

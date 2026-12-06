@@ -284,6 +284,9 @@ REGIONAL_FOOTPRINTS = {
     "CAR": ((8, 27, -89, -58),),
     "SEA": ((-11, 24, 92, 128),),
     "WA": ((20, 46, 26, 70),),
+    "SA": ((-58, 14, -83, -32),),
+    "EA": ((18, 63, 95, 157),),
+    "AU": ((-48, -9, 111, 158),),
 }
 
 
@@ -573,6 +576,32 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
     return index, log
 
 
+def distribute_station_requests(batch, sta):
+    """Give distant regions a turn before a dense network consumes the event budget.
+
+    Start with the IU and II direct-P channels used by the global array. Then
+    cycle through ten-degree geographic cells. Neither the FDSN route nor the
+    channel retry limit changes when a request moves earlier in its batch.
+    """
+    from collections import defaultdict, deque
+    gsn=[]
+    regions=defaultdict(deque)
+    for entry in batch:
+        _,i,_=entry
+        if sta["net"][i] in ("IU","II"):
+            gsn.append(entry)
+        else:
+            cell=(int((sta["lat"][i]+90)//10),int((sta["lon"][i]+180)//10))
+            regions[cell].append(entry)
+    ordered=list(gsn)
+    queues=deque(regions.values())
+    while queues:
+        region=queues.popleft()
+        ordered.append(region.popleft())
+        if region:queues.append(region)
+    return ordered
+
+
 def download_batches(groups, directory, cache):
     """Dispatch provider batches in round-robin order; at most three workers per center.
 
@@ -737,6 +766,7 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
                 )
             )
         if groups:
+            groups={host:distribute_station_requests(batch,sta) for host,batch in groups.items()}
             rounds += 1
         if hasattr(cache, "run"):
             for host in list(groups):

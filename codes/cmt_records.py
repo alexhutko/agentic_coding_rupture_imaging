@@ -27,7 +27,7 @@ EARTH = "https://service.earthscope.org"
 CHANNELS = "LHZ,LHN,LHE,LH1,LH2"
 
 
-def station_order(sites, count):
+def station_order(sites, count, distance_targets=(45, 72, 95)):
     """Fill azimuth sectors in turn. Within each, sample three distance ranges."""
     sectors = [[] for _ in range(24)]
     for site in sites:
@@ -37,7 +37,7 @@ def station_order(sites, count):
         available = sector.copy()
         sector.clear()
         for k in range(len(available)):
-            target = (45, 72, 95)[k % 3]
+            target = distance_targets[k % len(distance_targets)]
             choice = min(available, key=lambda s: abs(s["delta"] - target))
             available.remove(choice)
             sector.append(choice)
@@ -49,10 +49,10 @@ def station_order(sites, count):
     return out
 
 
-def discover(fed, event, count):
+def discover(fed, event, count, wphase=False):
     origin = UTCDateTime(event["utc"])
     lat, lon = float(event["lat"]), float(event["lon"])
-    raw = fed.catalog(origin, origin + 60, lat, lon, 20, 110, channels=CHANNELS)
+    raw = fed.catalog(origin, origin + 60, lat, lon, 20, 90 if wphase else 110, channels=CHANNELS)
     by_location = {}
     provider = ""
     for line in raw.splitlines():
@@ -96,7 +96,7 @@ def discover(fed, event, count):
         row["az"] = gps2dist_azimuth(lat, lon, row["lat"], row["lon"])[1]
         row["delta"] = locations2degrees(lat, lon, row["lat"], row["lon"])
         sites[net, sta] = row
-    return station_order(sites.values(), count)
+    return station_order(sites.values(), count, (30, 52, 78) if wphase else (45, 72, 95))
 
 
 def download(event, dest, long_orbit=False, count=84, skip_first=0, record_end_s=None):
@@ -107,7 +107,7 @@ def download(event, dest, long_orbit=False, count=84, skip_first=0, record_end_s
     cache = Cache(PROJECT / "data/restart/fdsn", event="long-period " + event["id"])
     cache.verify_earthscope()
     try:
-        sites = discover(Federation(cache), event, count + skip_first)[skip_first:]
+        sites = discover(Federation(cache), event, count + skip_first, wphase=record_end_s is not None and record_end_s <= 2700)[skip_first:]
         if not sites:
             raise ValueError(
                 "No three-component LH stations returned by the federation"
@@ -238,7 +238,7 @@ def response_differences(channels, frequencies):
     return gain, direction
 
 
-def prepare(event, folders, filename, long_orbit=False, record_end_s=None):
+def prepare(event, folders, filename, long_orbit=False, record_end_s=None, response_periods=None):
     """Merge only contiguous samples. Rotate to geographic ZNE using the reported dips and azimuths."""
     from obspy import Stream
     from obspy.taup import TauPyModel
@@ -252,7 +252,7 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None):
     # require an unambiguous gain throughout the band used in the inversion.
     from run_multi_cmt import settings
 
-    periods = settings(event)[1]
+    periods = response_periods if response_periods is not None else settings(event)[1]
     frequencies = 1 / np.array([periods[0], np.sqrt(np.prod(periods)), periods[1]])
     epochs = defaultdict(list)
     for p in sorted(xml):
@@ -272,6 +272,8 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None):
     dt = 4.0
     times = np.arange(-1000, record_end_s or (33301 if long_orbit else 4850), dt)
     early, late = (-800, 32900) if long_orbit else (-180, 3100)
+    if record_end_s is not None:
+        late = min(late, record_end_s - dt)
     taup = TauPyModel("prem")
     used = set()
     excluded = []
@@ -344,7 +346,7 @@ def prepare(event, folders, filename, long_orbit=False, record_end_s=None):
             ]
             zne = np.array(rotate2zne(*args))
             if (
-                not np.isfinite(zne[:, (times >= 0) & (times < 3000)]).all()
+                not np.isfinite(zne[:, (times >= 0) & (times < min(3000, late))]).all()
                 or not np.nanmax(abs(zne)) > 0
             ):
                 raise ValueError("nonfinite or constant seismogram")

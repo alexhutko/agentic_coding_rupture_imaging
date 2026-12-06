@@ -19,13 +19,13 @@ LABELS = {"CS": "Compressive sensing", "second_root_BP": "Second-root BP (N = 2)
 SHORT = {"CS": "CS", "second_root_BP": "BP", "MUSIC": "MUSIC"}
 
 
-def panel(ax, grid, ev, field, valid, az, scale=False):
+def panel(ax, grid, ev, field, valid, az, scale=False, bounds=None):
     """Draw all maps of a comparison on the same geographical axes."""
     shape = (len(grid["lat_vec"]), len(grid["lon_vec"]))
     im = bp_plots.draw_image(
         ax, np.ma.array(field.reshape(shape), mask=~valid.reshape(shape)), grid
     )
-    bp_plots.draw_base(ax, grid, ev, ticks=True, scale=scale)
+    bp_plots.draw_base(ax, grid, ev, ticks=True, scale=scale, bounds=bounds)
     if np.isfinite(az):
         bp_plots.array_arrow(ax, az, "")
     ax.xaxis.set_major_locator(MaxNLocator(3))
@@ -57,6 +57,7 @@ def report(
     movie,
     paired_name,
     snapshots=True,
+    zoom_padding=.5,
 ):
     """One summary and movie per solution, plus a common-axis movie for two solutions.
 
@@ -177,44 +178,96 @@ def report(
                 [label],
             )
         if len(labels) > 1:
-            animate(
-                out / (prefix + "_" + paired_name + ".mp4"),
-                title,
-                ev,
-                grid,
-                valid,
-                az,
-                band,
-                times,
-                fields,
-                positions,
-                sums,
-                labels,
-            )
+            for zoom, velocity, suffix in ((False,False,""),(False,True,"_velocity"),
+                                            (True,False,"_zoom"),(True,True,"_zoom_velocity")):
+                animate(out/(prefix+"_"+paired_name+suffix+".mp4"),title,ev,grid,valid,az,
+                        band,times,fields,positions,sums,labels,velocity=velocity,
+                        zoom_padding=zoom_padding if zoom else None)
 
 
-def animate(path, title, ev, grid, valid, az, band, times, fields, positions, integrals, labels, option_caption=""):
-    """Reuse the catalog's cached coastlines while FFmpeg receives each frame."""
+def track_bounds(ev, grid, xy, padding):
+    """Include the epicenter and every plotted peak, centered on the epicenter where possible."""
+    if not np.isfinite(padding) or padding<0:
+        raise ValueError("Movie zoom padding must be finite and nonnegative")
+    limits=[]
+    for name,center,coords in (("lon_vec",ev["lon"],xy[0]),("lat_vec",ev["lat"],xy[1])):
+        axis=np.asarray(grid[name])
+        # Source grids may straddle the date line on a continuous longitude axis.
+        if name=="lon_vec":center+=360*round((axis.mean()-center)/360)
+        cell=float(np.median(np.diff(axis)))
+        full=(axis[0]-cell/2,axis[-1]+cell/2)
+        if len(coords):
+            radius=max(4*cell,np.max(np.abs(np.asarray(coords)-center))+cell/2)*(1+padding)
+            limits.append((max(full[0],center-radius),min(full[1],center+radius)))
+        else:limits.append(full)
+    return limits
+
+
+def calculated_magnitude(event):
+    """Read the independent 45-minute, single-centroid W-phase fit for this earthquake."""
+    name=event.get("id","")
+    root=Path(__file__).resolve().parents[1]
+    tables=[root/"guides/wphase/catalog.tsv"]
+    if event.get("wphase_table"):tables.insert(0,Path(event["wphase_table"]))
+    if not any(t.is_file() for t in tables):
+        try:
+            from importlib.resources import files
+            tables.append(Path(str(files("rupture_imaging_wphase").joinpath("catalog.tsv"))))
+        except ModuleNotFoundError:pass
+    for table in tables:
+        if not table.is_file():continue
+        with table.open() as f:
+            row=next((r for r in csv.DictReader(f,delimiter="\t")
+                      if r["event"]==name and r["minutes"]=="45"),{})
+        if row.get("status")=="fit":return f"{float(row['Mw']):.2f} (45 min)"
+    return "unavailable"
+
+
+def animate(path, title, ev, grid, valid, az, band, times, fields, positions, integrals, labels,
+            option_caption="", *, velocity=False, zoom_padding=None):
+    """Draw the observed source distribution on the same map and time axis for each method."""
     from movie_frames import BeamMovieWriter
-
-    n = len(labels)
-    fig, axs = plt.subplots(1, n, figsize=(max(5.6, 4 * n), 5.0), dpi=100, squeeze=False)
-    fig.subplots_adjust(left=0.10, right=0.95, top=0.77, bottom=0.26, wspace=0.27)
-    first, dot, rest = title.partition("·")
-    heading = first.strip() + "\n" + rest.strip() if dot else title
-    artist = fig.suptitle(heading, fontsize=12, y=0.987, linespacing=1.05)
-    width = artist.get_window_extent(fig.canvas.get_renderer()).width
-    artist.set_fontsize(min(12, 12 * 0.94 * fig.bbox.width / max(width, 1)))
-    # Put the clock below the measured title, including a third line naming an option.
-    bottom = artist.get_window_extent(fig.canvas.get_renderer()).transformed(fig.transFigure.inverted()).y0
-    clock = fig.text(.5, bottom-.017, "", ha="center", va="top", fontsize=10)
+    from rupture_velocity import distance_km, draw as velocity_panel
+    n=len(labels)
+    if velocity:
+        fig,(axs,curves)=plt.subplots(2,n,figsize=(max(5.6,4*n),7.0),dpi=100,squeeze=False,
+                                      gridspec_kw={"height_ratios":(1.5,1.)})
+        fig.subplots_adjust(left=.075,right=.96,top=.79,bottom=.19,wspace=.29,hspace=.34)
+    else:
+        fig,axes=plt.subplots(1,n,figsize=(max(5.6,4*n),5.2),dpi=100,squeeze=False)
+        axs=axes[0]
+        fig.subplots_adjust(left=.075,right=.96,top=.75,bottom=.25,wspace=.25)
+    first,dot,rest=title.partition("·")
+    heading=first.strip()+"\n"+rest.strip() if dot else title
+    heading+="  ·  Calculated W-phase Mw = "+calculated_magnitude(ev)
+    artist=fig.suptitle(heading,fontsize=12,y=.956,linespacing=1.1)
+    width=artist.get_window_extent(fig.canvas.get_renderer()).width
+    artist.set_fontsize(min(12,12*.95*fig.bbox.width/max(width,1)))
+    bottom=artist.get_window_extent(fig.canvas.get_renderer()).transformed(fig.transFigure.inverted()).y0
+    clock=fig.text(.5,bottom-.015,"",ha="center",va="top",fontsize=10)
+    samples=[]
+    for loc,amp,isolated,edge in positions:
+        keep=(times>=0)&(amp>=.05)&isolated&~edge
+        iy,ix=np.unravel_index(loc[keep],(len(grid["lat_vec"]),len(grid["lon_vec"])))
+        lon,lat=grid["lon_vec"][ix],grid["lat_vec"][iy]
+        samples.append((times[keep],lon,lat,distance_km(ev,lat,lon)))
+    xy=[np.concatenate([sample[i] for sample in samples]) for i in (1,2)]
+    limits=track_bounds(ev,grid,xy,zoom_padding) if zoom_padding is not None else None
+    xmax=max([10]+[float(t.max())*1.05 for t,*_ in samples if len(t)])
+    ymax=max([15]+[float(d.max())*1.15 for *_,d in samples if len(d)])
+    cursors=[]
     images = []
     marks, trails = [], []
     maxt = max((float(times[(pos[1] >= .05) & pos[2] & ~pos[3] & (times >= 0)].max(initial=0)) for pos in positions), default=0)
     clock_norm = Normalize(0, max(maxt, 1))
     maxima = [float(f.max()) for f in fields]
     for i, ax in enumerate(axs.flat):
-        images.append(panel(ax, grid, ev, integrals[i], valid, az, i == n - 1))
+        bounds=(*limits[0],*limits[1]) if limits is not None else None
+        images.append(panel(ax, grid, ev, integrals[i], valid, az, i == n - 1, bounds=bounds))
+        if velocity:
+            t,_,_,d=samples[i]
+            velocity_panel(curves[i],t,d,clock_norm,xmax,ymax,label=i==0)
+            cursors.append(curves[i].axvline(0,color=".35",lw=.7,visible=False))
         ax.set_title(labels[i], fontsize=9)
         marks.append(ax.plot([], [], "o", ms=6, mec="black", zorder=10)[0])
         loc, amp, clean, edge = positions[i]
@@ -224,22 +277,27 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
                                  cmap="viridis", norm=clock_norm, s=14, edgecolors="white",
                                  linewidths=.35, zorder=9))
     cb = fig.colorbar(
-        images[0], cax=fig.add_axes([0.11, 0.197, 0.31, 0.016]), orientation="horizontal"
+        images[0], cax=fig.add_axes([0.11, .125 if velocity else .183, 0.31, 0.014]), orientation="horizontal"
     )
     cb.set_label("Fraction of event maximum", fontsize=8)
     cb.ax.tick_params(labelsize=7)
-    color_time = fig.colorbar(trails[0], cax=fig.add_axes([.56,.197,.31,.016]), orientation="horizontal")
+    color_time = fig.colorbar(trails[0], cax=fig.add_axes([.56,.125 if velocity else .183,.31,.014]), orientation="horizontal")
     color_time.set_label("Time after origin (s)", fontsize=8)
     color_time.ax.tick_params(labelsize=7)
+    cs_note=""
+    if "Compressive sensing" in labels:
+        _,height,isolated,edge=positions[labels.index("Compressive sensing")]
+        active=(times>=0)&(height>=.05)
+        cs_note=f" CS has an isolated interior maximum in {np.count_nonzero(active & isolated & ~edge)}/{active.sum()} active slices."
     footer(
         fig,
-        f"{band[0]:g}–{band[1]:g} Hz. Integrated maps show the path of isolated peaks above 5%, colored by time. Circles mark these peaks in each time slice; dots mark other maxima. {option_caption}",
+        f"{band[0]:g}–{band[1]:g} Hz. Integrated maps show the path of isolated peaks above 5%, colored by time. Circles mark these peaks in each time slice; dots mark other maxima.{cs_note} {option_caption}",
     )
     # The writer draws static geography separately from the moving power maps.
     placeholder = fig.text(0, 0, "")
     writer = BeamMovieWriter(
         maps=images,
-        markers=[*trails, *marks],
+        markers=[*trails, *marks, *cursors],
         time_label=clock,
         cursor=placeholder,
         legend=placeholder,
@@ -265,6 +323,9 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
                 clock.set_text(
                     "Time-integrated image" if j is None else f"{times[j]:g} s after origin"
                 )
+                for cursor in cursors:
+                    cursor.set_visible(j is not None)
+                    if j is not None:cursor.set_xdata([times[j],times[j]])
                 for k, im in enumerate(images):
                     v = integrals[k] if j is None else fields[k][j] / max(maxima[k], 1e-30)
                     im.set_data(np.ma.array(v.reshape(shape), mask=~valid.reshape(shape)))
@@ -405,69 +466,47 @@ def option_pair(
         )
 
 
-def event_figures(out, event, arrays, methods):
-    """Figure 5 compares all arrays using measurements retained after the grid was released."""
-    from matplotlib.lines import Line2D
+def event_station_figure(out, event, arrays):
+    """Plot every accepted array on one undistorted map and wrap the legend to fit."""
 
     out = Path(out)
     name = bp_params.event_place(event["time"], event.get("place", event["id"]))
     fig, ax = plt.subplots(figsize=(8.4, 5.1))
     fig.subplots_adjust(left=0.08, right=0.97, top=0.89, bottom=0.27)
-    mid = event["lon"]
-    coast, y = bp_plots.read_lines("coast_110m.txt")
-    x = (coast - mid + 180) % 360 - 180 + mid
-    x[1:][np.abs(np.diff(x)) > 180] = np.nan
+    from station_maps import compact_key, event_station_map
     rosters = []
     for _, folder in arrays:
         with next(Path(folder).glob("*_stations.tsv")).open() as stream:
-            rosters.append([r for r in csv.DictReader(stream, delimiter="\t") if r["trial"] == "common"])
-    longitudes = np.array([mid + ((float(r["longitude"]) - mid + 180) % 360 - 180) for rows in rosters for r in rows] + [mid])
-    latitudes = np.array([float(r["latitude"]) for rows in rosters for r in rows] + [event["lat"]])
-    xl = (max(mid-180, longitudes.min()-10), min(mid+180, longitudes.max()+10))
-    yl = (max(-90, latitudes.min()-8), min(90, latitudes.max()+8))
-    bp_plots.distance_rings(ax, event, mid, xl, yl)
-    ax.plot(x, y, color=".45", lw=0.4, zorder=.5)
-    for i, (array, folder) in enumerate(arrays):
-        rows = rosters[i]
-        slon = np.array([float(r["longitude"]) for r in rows])
-        slat = [float(r["latitude"]) for r in rows]
-        points = ax.scatter(
-            (slon - mid + 180) % 360 - 180 + mid,
-            slat,
-            s=13,
-            marker="^",
-            lw=0.25,
-            edgecolor="white",
-            **(dict(c=[float(r["first_P_CCC"]) for r in rows], cmap="viridis",
-                    vmin=min(.9999, min(float(r["first_P_CCC"]) for r in rows)), vmax=1)
-               if len(arrays)==1 else dict(color=plt.get_cmap("tab20")(2*i%20))),
-            zorder=3, label=f"{bp_plots.array_name(array)} (N={len(rows)})",
-        )
-    if len(arrays) == 1:
-        fig.colorbar(points, ax=ax, shrink=.68, label="Accepted first-P CCC")
-    ax.scatter(mid, event["lat"], marker="*", color="#24282c", s=100, zorder=5)
-    ax.set(
-        xlim=xl, ylim=yl,
-        xlabel="Longitude",
-        ylabel="Latitude",
-        title=f"{str(event['time'])[:10]}  M{event['mag']:.1f} {name}  ·  Station arrays",
-    )
-    from matplotlib.ticker import FuncFormatter
-
-    ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{(v + 180) % 360 - 180:g}°"))
-    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}°"))
-    ax.legend(
-        loc="upper center",
-        bbox_to_anchor=(0.5, -0.17),
-        ncol=min(5, len(arrays)),
-        fontsize=7,
-        frameon=False,
-    )
+            rosters.append([row for row in csv.DictReader(stream, delimiter="\t") if row["trial"] == "common"])
+    handles = event_station_map(fig, ax, event, arrays, rosters)
+    ratio=np.ptp(ax.get_xlim())/np.ptp(ax.get_ylim())
+    fig.set_size_inches(np.clip(1.2+3.75*ratio,5.85,8.8),5.05)
+    fig.subplots_adjust(left=.045,right=.955,top=.895,bottom=.258)
+    map_title = "Station arrays" if len(rosters)>1 else f"{bp_plots.array_name(arrays[0][0])} (N={len(rosters[0])})"
+    heading = fig.suptitle(f"{str(event['time'])[:10]}  M{event['mag']:.1f} {name}  ·  {map_title}", y=.95, fontsize=13)
+    rendered_width = heading.get_window_extent(fig.canvas.get_renderer()).width
+    if rendered_width > 0.94 * fig.bbox.width:
+        heading.set_fontsize(max(10, 13 * 0.94 * fig.bbox.width / rendered_width))
+        if heading.get_window_extent(fig.canvas.get_renderer()).width > 0.94 * fig.bbox.width:
+            heading.set_text(f"{str(event['time'])[:10]}  M{event['mag']:.1f} {name}\n{map_title}")
+            fig.subplots_adjust(top=.84)
+    compact_key(fig, handles, y=.245)
     footer(
         fig,
-        "Triangles show stations retained after first-P alignment. Dashed rings mark 30°, 60° and 90°. Multiple arrays are colored by array, a single array by CCC. The star marks the epicenter. A station can contribute to a regional and a low-frequency global array.",
+        "Triangles mark accepted stations. The star is the epicenter. Dashed rings mark epicentral distances of 30°, 60° and 90°.",
     )
     save(fig, out, event["id"] + "_station_arrays")
+    return rosters
+
+
+def event_figures(out, event, arrays, methods):
+    """Summarize the station aperture and rupture migration using the published tracks."""
+    from matplotlib.lines import Line2D
+    from review_array_tracks import event_velocity
+    out=Path(out)
+    name=bp_params.event_place(event["time"],event.get("place",event["id"]))
+    rosters=event_station_figure(out,event,arrays)
+    event_velocity(out,event,arrays)
     for method in methods:
         fig, (ax, bx) = plt.subplots(
             1, 2, figsize=(8.8, 5.2), gridspec_kw={"width_ratios": (1, 1.12)}

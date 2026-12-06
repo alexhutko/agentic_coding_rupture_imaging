@@ -87,6 +87,8 @@ def release():
     with (REPO / "catalog/events.csv").open() as f:
         catalog = {r["event_name"] for r in csv.DictReader(f)}
     for year in sorted(p for p in root.iterdir() if p.is_dir()):
+        if year.name == "sort" and not year.is_symlink():
+            continue
         if not re.fullmatch(r"[0-9]{4}", year.name):
             raise ValueError("Unexpected catalog directory")
         folder = "catalog_results/" + year.name
@@ -130,6 +132,7 @@ def release():
     tip = git_release(
         [
             "catalog_results/README.md",
+            "catalog_results/sort",
             "catalog_results/.gitattributes",
             "pdfs/catalog_results/README.pdf",
         ],

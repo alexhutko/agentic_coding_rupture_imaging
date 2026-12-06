@@ -160,6 +160,9 @@ def read_command_line():
                    help="stack sampling interval as a fraction of the shortest period in each array's band (default %(default)g)")
     p.add_argument("-delay", choices=("nearest", "interpolated"), default="nearest",
                    help="read the closest sample or interpolate between adjacent samples")
+    p.add_argument("-gsn-polarity", choices=("allow","recorded"), default="allow",
+                   help="Allow opposite first-P signs in the global array, or retain recorded signs")
+    p.add_argument("-gsn-max-lag",type=float,help="Maximum first-pass GSN correlation shift in seconds")
     p.add_argument(
         "-nolf", action="store_true", help="skip the global low-frequency run"
     )
@@ -365,6 +368,9 @@ def prepare_array(job):
     if fraction is None and antarctic:
         fraction = 0.25
     lag = par.get("first_lag_override") or (7.5 if antarctic else par["xc_maxlag"])
+    if is_global and par.get("gsn_max_lag") is not None:
+        lag = par["gsn_max_lag"]
+    allow_flip = is_global and par.get("gsn_polarity","allow")=="allow"
     if not 0.018 <= lower < 0.25:
         raise ValueError(
             "The first-pass high-pass corner must be between 0.018 and 0.25 Hz"
@@ -442,7 +448,7 @@ def prepare_array(job):
             dt,
             keep,
             apar,
-            allow_flip=is_global,
+            allow_flip=allow_flip,
             refine=not par["norefine"],
         )
         first_window_end = apar["xc_win_lo"] - bp_align.WIN_LEAD_LO
@@ -454,7 +460,7 @@ def prepare_array(job):
             dt,
             keep,
             apar,
-            is_global,
+            allow_flip,
             not par["norefine"],
             fraction,
             par["t_end"],
@@ -1030,6 +1036,10 @@ def main():
         args.xcmaxlag if args.xcmaxlag is not None else bp_params.XC_MAX_LAG
     )
     par["first_lag_override"] = args.xcmaxlag
+    if args.gsn_max_lag is not None and not 0<args.gsn_max_lag<=20:
+        raise SystemExit("GSN maximum lag must be positive and no larger than 20 s")
+    par["gsn_max_lag"] = args.gsn_max_lag
+    par["gsn_polarity"] = args.gsn_polarity
     par["first_highpass"], par["first_fraction"] = (
         args.firsthighpass,
         args.firstfraction,
@@ -1209,7 +1219,7 @@ def main():
             if not group["overlaps"]:
                 occupied.update(idx)
             arrays.append(group)
-    elif args.arrays in bp_data.REGIONAL_FOOTPRINTS:
+    elif args.arrays in bp_data.REGIONAL_FOOTPRINTS and args.arrays not in bp_params.FIXED_ARRAY_CENTERS:
         arrays = bp_data.geographic_arrays(sta, has_data, [args.arrays], par["azwidth"], args.minarr)
     elif args.arrays == "none":
         arrays = []

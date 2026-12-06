@@ -6,10 +6,25 @@ are epicentral distances on the travel-time sphere.
 """
 
 import math
+from functools import lru_cache
+
+
+@lru_cache(maxsize=1)
+def usgs_event_names():
+    """USGS preferred named-earthquake headings, keyed by origin time on the UTC clock."""
+    import csv
+
+    with catalog_file("preferred_event_names.tsv").open() as f:
+        return {
+            row["UTC_minute"]: row["figure_name"]
+            for row in csv.DictReader(f, delimiter="\t")
+        }
 
 
 def event_place(origin, default):
     """Use the established earthquake name when the catalog gives the nearest town."""
+    official = usgs_event_names().get(str(origin)[:16])
+    if official:return official
     return {
         "2016-11-13T11:02": "Kaikōura, New Zealand",
         "2011-03-11T05:46": "Tohoku, Japan",
@@ -18,6 +33,7 @@ def event_place(origin, default):
         "2002-11-03T22:12": "Denali, Alaska",
         "2018-09-28T10:02": "Palu, Indonesia",
         "2015-04-25T06:11": "Gorkha, Nepal",
+        "2005-03-28T16:09": "Nias–Simeulue, Indonesia",
         "2004-12-26T00:58": "Sumatra–Andaman",
         "2015-09-16T22:54": "Illapel, Chile",
         "2012-04-11T08:38": "Wharton Basin",

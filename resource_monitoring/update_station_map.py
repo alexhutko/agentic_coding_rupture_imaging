@@ -23,6 +23,11 @@ def update():
     printed = ["guides/README.md", "guides/station-availability.md"]
     receipt = STATE / "daily-station-map-published"
     env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", NUMBA_NUM_THREADS="1")
+    # atd supplies a minimal environment. Use the existing systemd user bus on this host.
+    runtime = Path("/run/user") / str(os.getuid())
+    if (runtime / "bus").is_socket():
+        env.setdefault("XDG_RUNTIME_DIR", str(runtime))
+        env.setdefault("DBUS_SESSION_BUS_ADDRESS", "unix:path=" + str(runtime / "bus"))
     guard = ["nice", "-n", "10", sys.executable, str(REPO / "resource_monitoring/resources.py"),
              "--wait", "--cpus", "1", "--ram-gb", "2", "--"]
     with lock(STATE / "station-map-update.lock"):
@@ -43,7 +48,7 @@ def update():
                 return
         if not current or published:
             attempt = STATE / "daily-station-map-attempt"
-            if attempt.exists() and attempt.read_text().strip() == survey and time.time() - attempt.stat().st_mtime < 3600:
+            if attempt.exists() and attempt.read_text().strip() == survey and time.time() - attempt.stat().st_mtime < (3600 if current else 600):
                 return
             write(attempt, survey + "\n")
             options = []

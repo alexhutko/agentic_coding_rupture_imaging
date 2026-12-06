@@ -404,6 +404,8 @@ def refresh():
         phase = "Backprojection reference comparisons and validation"
     paired_file = STATE / "paired-catalog/progress.json"
     paired = json.loads(paired_file.read_text()) if paired_file.is_file() else None
+    if paired and "fast" not in paired:
+        paired=None  # Older and full-only catalog receipts use different columns.
     if paired:
         if paired["fast"] < len(catalog):
             phase = "Fast paired BP and MUSIC catalog execution, ordinary P times for every array."
@@ -446,6 +448,9 @@ def refresh():
             phase = "Matched catalog imaging complete. Verifying the BP archive, first-P sections and GitHub release."
         else:
             phase = f"Full catalog with revised station selection and figures, {count}/{len(catalog)} matched event outcomes."
+    if info.get("active_review_stage"):
+        phase=info["active_review_stage"]
+        constraint=info.get("hold_reason", constraint)
     if (STATE / "revision-production-hold").exists():
         phase, constraint = info["phase"], info["hold_reason"]
     lines = [
@@ -514,6 +519,18 @@ def refresh():
         lines.insert(lines.index(next(v for v in lines if v.startswith("Development subsets"))),
                      f"BP archive on GitHub   {published['events']}/{len(catalog)} earthquakes imaged | "
                      f"{published['figures']:,} figures | {published['movies']:,} movies | {which}")
+    if info.get("wphase_work"):
+        folder=STATE/info["wphase_work"]
+        windows=[]
+        for receipt in folder.glob("*/magnitudes.tsv"):
+            with receipt.open() as stream:
+                windows.extend(row for row in csv.DictReader(stream,delimiter="\t")
+                               if row.get("source_model")=="causal_triangle_1")
+        if windows:
+            assessed=len({row["event"] for row in windows})
+            usable=sum(row["minutes"]=="45" and row["status"]=="fit" for row in windows)
+            lines.insert(next(i for i,v in enumerate(lines) if v.startswith("Development subsets")),
+                         f"W-phase windows        {assessed}/{len(catalog)} earthquakes checked | {usable} accepted at +45 min")
     simple = wrap_lines("\n".join(lines), width=92, continuation="                       ")
     usage_rows = ["AI effort / service       Active hours       Estimated USD      Priced responses"]
     for group in sorted(usage["hours"]):
@@ -558,7 +575,7 @@ def refresh():
           "separate development comparisons. guides/README.md gives worked commands and all shared "
           "station controls. paper/README.md, paper/supporting-information.md and "
           "paper/comparisons/README.md give the interpretation, six-event measurements and movies. "
-          "validation/README.md indexes data selection and BP parameter tuning.\n"
+          "validation/README.md indexes data selection and BP parameter tuning. Working_Decisions.md gives the investigator the current before-and-after figures and the agreed settings. guides/wphase.md gives the elapsed-time magnitude checks.\n"
           "\nRunning operations\n"
           "The host stores final BP outcomes under results/backprojection/progress in the project "
           "directory. Check existing workers and receipts before launching a job. Use the shared "

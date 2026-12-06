@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-from bp_params import event_filename
+from bp_params import event_filename, event_place
 from bp_plots import array_name
 from network_credits import DATASET_FIELDS, network_datasets, registry_index
 from PIL import Image
@@ -131,7 +131,7 @@ def prepare(row):
         # that lose a formerly accepted array under the current station tests.
         dst = event_path(name)
         dst.mkdir(parents=True, exist_ok=True)
-        place = name.split("_", 4)[4].removesuffix("_" + row["id"]).replace("_", " ")
+        place = event_place(row["utc"], name.split("_", 4)[4].removesuffix("_" + row["id"]).replace("_", " "))
         text = (f"# M{row['mag']} {place} · {row['utc'][:10]}\n\n{public_outcome(info)}. "
                 "No array supplied enough accepted direct P waves for a full-preset image. "
                 f"[Earthquake origin]({USGS}{row['id']}) · "
@@ -168,7 +168,7 @@ def prepare(row):
         img.thumbnail((900, 650), Image.Resampling.LANCZOS)
         img.convert("RGB").save(dst / preview, optimize=True)
     text = [
-        f"# M{ev['mag']:.1f} {ev['place']} · {row['utc'][:10]}",
+        f"# M{ev['mag']:.1f} {event_place(row['utc'], ev['place'])} · {row['utc'][:10]}",
         (
             f"Origin {ev['time']} at {ev['lat']:.3f}°, {ev['lon']:.3f}°, depth {ev['depth']:.1f} km. "
             f"[USGS event]({USGS}{row['id']}) · [Catalog index](../../README.md) · "
@@ -302,22 +302,16 @@ def public_outcome(info):
 
 def catalog_index(rows):
     lines = ["# Catalog backprojection figures and animations"]
-    table = [
-        "| Earthquake (UTC) | Magnitude | Area | Figures | Movies |",
-        "|---|---:|---|---:|---:|",
-    ]
+    from catalog_tables import sortable_catalog
+    entries = []
     counts = Counter()
     for row in rows:
         name = row["event_name"]
         dst = event_path(name)
         link = f"{name[:4]}/{name}/README.md"
         date, mag = row["utc"][:10], row["mag"]
-        place = name.split("_", 4)[4].removesuffix("_" + row["id"]).replace("_", " ")
+        place = event_place(row["utc"], name.split("_", 4)[4].removesuffix("_" + row["id"]).replace("_", " "))
         if (dst / "README.md").exists() and (dst / "media.tsv").exists():
-            # Use the name on the figures, including Kaikōura rather than the
-            # nearest town embedded in the frozen catalog directory name.
-            with (dst / "README.md").open() as page:
-                place = page.readline().strip().split(" ", 2)[2].rsplit(" · ", 1)[0]
             with (dst / "media.tsv").open() as f:
                 files = [r["filename"] for r in csv.DictReader(f, delimiter="\t")]
             nf = sum(s.endswith(".pdf") for s in files)
@@ -326,14 +320,10 @@ def catalog_index(rows):
             latest = receipt(name)
             if not files:
                 place += " · " + public_outcome(latest)
-            table.append(
-                f"| [{date}]({link}) | {mag} | [{place}]({link}) | {nf} | {nm} |"
-            )
+            entries.append(((date, place, float(mag), nf, nm), link))
         else:
-            reason = public_outcome(receipt(name))
-            table.append(
-                f"| [{date}]({USGS}{row['id']}) | {mag} | {place} · {reason} | — | — |"
-            )
+            place += " · " + public_outcome(receipt(name))
+            entries.append(((date, place, float(mag), None, None), USGS + row["id"]))
     lines.extend(
         [
             (
@@ -348,10 +338,14 @@ def catalog_index(rows):
                 "[ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · "
                 "[Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)"
             ),
-            "\n".join(table),
+            "Select any column heading to sort the table.",
         ]
     )
-    write(SITE / "README.md", "\n\n".join(lines) + "\n", 0o644)
+    columns = (("date", "Date (UTC)"), ("earthquake", "Earthquake"), ("magnitude", "Mag"), ("figures", "Figures"), ("movies", "Movies"))
+    introduction = []
+    for paragraph in lines:
+        introduction.extend((paragraph, ""))
+    sortable_catalog(SITE, introduction, columns, entries)
     print_docs(["catalog_results/README.md"])
     return counts
 

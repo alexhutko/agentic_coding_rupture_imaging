@@ -189,15 +189,15 @@ def draw_image(ax, image, d):
         cmap=POWER_CMAP,
         vmin=0.0,
         vmax=1.0,
-        aspect="auto",
+        aspect=1 / max(.01, math.cos(math.radians(np.mean(d["lat_vec"])))),
         interpolation="bilinear",
         zorder=1,
     )
 
 
-def draw_base(ax, d, ev, ticks=True, scale=True):
+def draw_base(ax, d, ev, ticks=True, scale=True, bounds=None):
     """Coastline, plate boundaries, epicenter star, scale bar and map limits."""
-    x1, x2, y1, y2 = map_extent(d)
+    x1, x2, y1, y2 = map_extent(d) if bounds is None else bounds
     for fname, color, width, style in [
         ("coast_10m.txt", bp_params.COLOR_COAST, 0.6, "-"),
         ("global_trenches_AV.txt", bp_params.COLOR_TRENCH, 0.8, "--"),
@@ -237,7 +237,7 @@ def draw_base(ax, d, ev, ticks=True, scale=True):
     if scale:
         km_per_deg_lon = bp_stack.KM_PER_DEG * math.cos(math.radians(ev["lat"]))
         width_km = (x2 - x1) * km_per_deg_lon
-        bar = [b for b in [10, 20, 50, 100, 200, 500, 1000] if b <= width_km / 4.0][-1]
+        bar = max((b for b in (.1, .2, .5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000) if b <= width_km / 4.), default=width_km / 4.)
         xb, yb = x1 + (0.05 if ticks else 0.11) * (x2 - x1), y1 + 0.05 * (y2 - y1)
         ax.plot(
             [xb, xb + bar / km_per_deg_lon],
@@ -250,7 +250,7 @@ def draw_base(ax, d, ev, ticks=True, scale=True):
         ax.text(
             xb + (0.5 * bar / km_per_deg_lon if ticks else 0),
             yb + 0.015 * (y2 - y1),
-            "%d km" % bar,
+            "%g km" % bar,
             ha="center" if ticks else "left",
             va="bottom",
             fontsize=7 if ticks else 6.5,
@@ -465,6 +465,7 @@ ARRAY_NAMES = {
     "CAR": "Caribbean",
     "SEA": "Southeast Asia",
     "WA": "West Asia",
+    "EA": "East Asia",
     "NEC": "Northeast China",
     "PAC": "Pacific",
     "GLOBAL": "Global (GSN)",
@@ -476,7 +477,7 @@ ARRAY_NAMES = {
 def array_name(code):
     region = ARRAY_NAMES.get(code.split("_")[0], code)
     return region + (
-        " (azimuth " + str(int(code.split("_az")[1])) + "°)" if "_az" in code else ""
+        " (azimuth " + format(float(code.split("_az")[1]), ".1f").rstrip("0").rstrip(".") + "°)" if "_az" in code else ""
     )
 
 

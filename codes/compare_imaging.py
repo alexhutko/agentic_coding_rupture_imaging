@@ -241,6 +241,7 @@ def run(args):
     ev = state["ev"]
     ev["place"] = bp_params.event_place(ev["time"], ev.get("place", directory))
     ev["id"] = directory
+    if getattr(args,"wphase_table",None):ev["wphase_table"]=str(args.wphase_table)
     par = state["par"]
     names = ("MUSIC",) if args.spectral_only else METHODS
     include_cs = getattr(args, "include_cs", False)
@@ -261,7 +262,13 @@ def run(args):
             completed.append((one.array, one.out))
         if not completed:
             raise ValueError("No array passed first-P selection")
-        if not args.no_media:
+        if getattr(args,"bp_root_comparison",False):
+            lines=["# BP stacking roots", "", f"{str(ev['time'])[:10]} · {ev['place']}", ""]
+            for array_name,folder in completed:
+                figure=next(folder.glob("*_BP_roots.png"))
+                lines.append(f"- [{array_name}]({figure.relative_to(args.out)})")
+            (args.out/"README.md").write_text("\n".join(lines)+"\n")
+        elif not args.no_media:
             event_figures(args.out, ev, completed, names)
         return
     if args.array == "auto" and state["arrays"]:
@@ -451,6 +458,11 @@ def run(args):
         )
         delay = np.ascontiguousarray(all_delays[:, keep])
         injection = sebp.apply_table(delay, glat, glon, ev, args.array, sid, correction)
+        if getattr(args,"bp_root_comparison",False):
+            from compare_bp_roots import root_experiment
+            root_experiment(out,ev,args.array,geometry,valid,trace,t0,dt,delay,sh,weight,
+                            times,array["dt_beam"],args.step,args.window,band,par["tri_width"],injection)
+            return
         # Use the same time window at every candidate source. BP averages squared
         # beams with a Hann taper. MUSIC and CS retain their own spectral estimators.
         if not args.spectral_only:
@@ -570,7 +582,7 @@ def run(args):
                     cc[keep],
                     band,
                     correction,
-                    cc_window=cc_window, names=names, make_movie=not args.no_movie, footprint=arf, region=array.get("region"),
+                    cc_window=cc_window, names=names, make_movie=not args.no_movie, footprint=arf, region=array.get("region"), zoom_padding=getattr(args, "movie_zoom_padding", .5),
                 )
         else:
             for i, name in enumerate(names):
@@ -687,6 +699,8 @@ def run(args):
             ("absolute_beam_dt_s", "unused" if args.spectral_only else array["dt_beam"]),
             ("window_s", args.window),
             ("source_step_s", args.step),
+            ("comparison_movie_layouts", "four" if not (args.no_movie or args.no_media or args.spectral_only) else "none"),
+            ("movie_zoom_padding", getattr(args,"movie_zoom_padding",.5)),
             ("source_start_s", times[0]),
             ("accepted_stations", int(prekeep.sum())),
             ("minimum_first_P_CCC", threshold),
@@ -719,6 +733,9 @@ if __name__ == "__main__":
     p.add_argument("--frequency-band", type=float, nargs=2, metavar=("LOW_HZ", "HIGH_HZ"),
                    help="Refilter original records and refine the first-P shifts in this passband")
     p.add_argument("--cs-penalty", type=float, default=.6, help="CS penalty as a fraction of summed station weights")
+    p.add_argument("--wphase-table",type=Path,help="Locally calculated W-phase moment magnitudes for the movie titles")
+    p.add_argument("--bp-root-comparison", action="store_true", help="Compare signed BP roots 1, 2 and 3 on the same records and grid")
+    p.add_argument("--movie-zoom-padding", type=float, default=.5, help="Fraction of the radius around all three rupture tracks added on each side of the zoomed maps")
     p.add_argument("--include-cs", action="store_true", help="also solve for sparse P sources on the common station set and source grid")
     p.add_argument("--spectral-only", action="store_true", help="Compute MUSIC only")
     p.add_argument("--no-movie", action="store_true", help="Write the figures and omit the movie")

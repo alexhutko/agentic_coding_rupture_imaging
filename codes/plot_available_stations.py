@@ -78,6 +78,26 @@ def station_minutes(cache, day, prior=(), skip_centers=()):
                 host = service.split("/fdsnws/")[0]
                 if key[:2] not in prior_sites and center_name(host) not in skip_centers:
                     hosts[host][key] = (*key,str(start),str(start+60))
+    # A catalog spanning several continents has often already found stations at an
+    # archive whose federated metadata is unavailable today. Reuse only a channel
+    # and its last working route. It still must return today's requested minute.
+    recent=Path(__file__).resolve().parents[2]/"data/backprojection"
+    year=int(day[:4])
+    previous=[]
+    for y in range(year-2,year+1):
+        files=sorted(recent.glob(f"{y}*/selected_channels.tsv"))
+        previous.extend(files[i] for i in np.unique(np.linspace(0,len(files)-1,min(8,len(files)),dtype=int)))
+    for table in reversed(previous):
+        with table.open() as history:
+            for row in csv.DictReader(history,delimiter="\t"):
+                n,s,loc,ch=(row[k] for k in ("net","sta","loc","cha"))
+                if not permanent_network(n) or ch not in ("HHZ","BHZ") or (n,s) in prior_sites:continue
+                key=(n,s,loc or "--",ch)
+                host=(row.get("waveform_source") or row["provider"]).split("/fdsnws/")[0].rstrip("/")
+                if not host.startswith("https://") or center_name(host) in skip_centers:continue
+                # Do not replace current coordinates when a channel or vault moved.
+                coords.setdefault(key,(float(row["lat"]),float(row["lon"])))
+                hosts[host].setdefault(key,(*key,str(start),str(start+60)))
     def read_batch(task):
         host, selections = task
         try:
@@ -136,28 +156,31 @@ def draw(out, day, sites, offered, failures=()):
     ids=np.array([".".join(s[:2]) for s in sites])
     keep=(spaced_stations(lat,lon,ids,np.ones(len(sites),bool),np.ones(len(sites)),np.ones(len(sites)),50)
           if sites else np.zeros(0,dtype=bool))
-    fig,ax=plt.subplots(figsize=(12,6))
-    fig.subplots_adjust(left=.045,right=.98,top=.875,bottom=.18)
-    x,y=read_lines("coast_110m.txt")
-    ax.plot(x,y,color=".53",lw=.5)
-    ax.scatter(lon[keep],lat[keep],marker="^",s=9,color="#236793",zorder=3)
-    centers = {**FIXED_ARRAY_CENTERS, "Alaska": (63., -150.)}
-    for name,(a,b) in centers.items():
-        ax.plot(b,a,"+",color="#a73522",mew=1.5,ms=10,zorder=4)
-        ax.annotate(name,(b,a),xytext=(6,8),textcoords="offset points",fontsize=8, zorder=5,
-                    bbox=dict(fc="white", alpha=.90, ec="none", pad=1.3))
-    ax.set(xlim=(-180,180),ylim=(-88,87),xlabel="Longitude (°)",ylabel="Latitude (°)")
-    fig.suptitle(f"Broadband stations with returned waveforms  ·  {day} 00:00 UTC",fontsize=16)
-    search = "Partial archive response" if failures else "Vertical broadband seismograms"
-    if not sites:
-        ax.text(.5,.56,"No permanent-network waveform verified for this minute",
-                transform=ax.transAxes,ha="center",bbox=dict(fc="white",alpha=.95,ec="none"))
-    ax.set_title(f"{search}  ·  N={len(sites):,} waveform-confirmed stations",fontsize=10)
-    coverage = "Some data centers did not finish. Blank areas have uncertain coverage." if failures else "Earthquake arrays use 10 km spacing after P selection."
-    fig.text(.055,.04,f"Triangles show {keep.sum():,} sites at least 50 km apart on this map. Plus signs mark the North America, Europe, Australia and Alaska array centers.\n"
-             f"The archive search returned waveforms for {len(sites):,} of {offered:,} stations offered for this minute. {coverage}",fontsize=9)
+    from station_maps import StationMap, REGIONS, OTHER, region_for
+    fig,ax=plt.subplots(figsize=(9.0,6.0))
+    fig.subplots_adjust(left=.025,right=.975,top=.86,bottom=.19)
+    geo=StationMap(ax,lon,lat,world=True)
+    groups=np.asarray([region_for(a,b) or "Other" for a,b in zip(lat,lon)])
+    for name,color in [("Other",OTHER), *((name,v[1]) for name,v in REGIONS.items())]:
+        chosen=keep & (groups==name)
+        geo.stations(lon[chosen],lat[chosen],marker="^",s=10,color=color,zorder=3)
+    for name,((a,b),color,_) in REGIONS.items():
+        x,y=geo.xy(b,a)
+        ax.plot(x,y,"+",ms=19,mew=5,color="white",zorder=4)
+        ax.plot(x,y,"+",ms=17,mew=3,color=color,zorder=5)
+        ax.annotate(name,(x,y),xytext=(6,8),textcoords="offset points",fontsize=8,zorder=6,
+                    bbox=dict(fc="white",ec="none",alpha=.86,pad=1))
+    fig.suptitle(f"Broadband stations with returned waveforms  ·  {day} 00:00 UTC",fontsize=14,y=.95)
+    fig.text(.5,.865,("Incomplete archive coverage" if failures else "Waveform search complete")+
+             f"  ·  N={len(sites):,} verified stations",ha="center",fontsize=10)
+    fig.text(.5,.105,f"Triangles show {int(keep.sum()):,} verified stations at least 50 km apart. Colors match the regional centers (+).",
+             ha="center",fontsize=8)
+    fig.text(.5,.072,f"One minute of HHZ or BHZ was returned from {len(sites):,} stations. Gray denotes stations outside these regions.",
+             ha="center",fontsize=8)
+    fig.text(.5,.039,"Equal Earth projection. Empty regions can include stations at archives that did not respond.",
+             ha="center",fontsize=8)
     for ext in ("png","pdf"):
-        fig.savefig(out/("available_stations."+ext),dpi=170)
+        fig.savefig(out/("available_stations."+ext),dpi=180,facecolor="white")
     plt.close(fig)
     return int(keep.sum())
 

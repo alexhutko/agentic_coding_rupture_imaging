@@ -384,7 +384,7 @@ def check_first_arrivals(broad, t0, dt, shifts, polarity, keep, global_array=Fal
 def p_correlation_window(onset, global_array=False):
     """Limits in seconds relative to the aligned theoretical P arrival."""
     begin, end = (-1., 10.) if global_array else (-.8, 7.)
-    return onset + begin, onset + end
+    return min(0., onset + begin), onset + end
 
 
 def correlation_with_p_stack(traces, t0, dt, shifts, polarity, keep, onset, global_array=False):

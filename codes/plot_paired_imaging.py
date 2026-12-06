@@ -16,7 +16,7 @@ from p_wave_sections import correlation_comb
 
 
 def footer(fig, caption):
-    fig.text(0.055, 0.023, fill(caption, int(fig.get_figwidth() * 15)), fontsize=7.6, va="bottom", ha="left")
+    fig.text(.5, .025, fill(caption, int(fig.get_figwidth() * 14.7)), fontsize=7.6, va="bottom", ha="center", multialignment="center")
 
 
 def save(fig, out, name):
@@ -51,7 +51,7 @@ def products(
     cc,
     band,
     correction,
-    names=None, make_movie=True, footprint=None, region=None, cc_window=None,
+    names=None, make_movie=True, footprint=None, region=None, cc_window=None, zoom_padding=.5,
 ):
     from compare_imaging import LABELS, METHODS
 
@@ -124,67 +124,62 @@ def products(
     c.ax.tick_params(labelsize=7)
     footer(fig, caption)
     save(fig, out, prefix + "_source_maps")
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.2, 4.45), gridspec_kw={"width_ratios": (1.2, 1)})
-    fig.subplots_adjust(left=0.085, right=0.935, top=0.81, bottom=0.25, wspace=0.31)
-    fig.suptitle(title, y=0.97, fontsize=13)
-    ax.set_title("Accepted stations", fontsize=10)
-    bx.set_title("MCCC-shifted P seismograms", fontsize=10)
-    mid = np.degrees(np.angle(np.exp(1j * np.radians(slon)).mean()))
-    slon = mid + (slon - mid + 180) % 360 - 180
-    xl = [slon.min() - 3, slon.max() + 3]
-    yl = [max(-89, slat.min() - 3), min(89, slat.max() + 3)]
-    coast_x, coast_y = bp_plots.read_lines("coast_10m.txt")
-    cx = mid + (coast_x - mid + 180) % 360 - 180
-    visible = (
-        (cx >= xl[0] - 1) & (cx <= xl[1] + 1) & (coast_y >= yl[0] - 1) & (coast_y <= yl[1] + 1)
-    )
-    bp_plots.distance_rings(ax, ev, mid, xl, yl)
-    ax.plot(np.where(visible, cx, np.nan), np.where(visible, coast_y, np.nan), color=".3", lw=0.45)
-    points = ax.scatter(slon, slat, s=13, marker="^", c=cc, cmap="viridis",
-                        vmin=min(float(min(cc)), .9999), vmax=1, edgecolor="white", linewidth=.22, zorder=3)
-    bar = fig.colorbar(points, ax=ax, orientation="horizontal", fraction=.05, pad=.17, aspect=28)
-    bar.set_label("First-P correlation (CCC)", fontsize=7)
-    bar.ax.tick_params(labelsize=7)
-    if cc_window is not None:
-        bx.axvspan(*cc_window, color="#f0efeb", zorder=0)
-    ax.set(
-        xlim=xl,
-        ylim=yl,
-        aspect=1 / max(0.15, np.cos(np.deg2rad(slat.mean()))),
-        xlabel="Longitude (°)",
-        ylabel="Latitude (°)",
-    )
-    ax.xaxis.set_major_locator(MaxNLocator(4))
-    ax.yaxis.set_major_locator(MaxNLocator(4))
-    ax.xaxis.set_major_formatter(FuncFormatter(lambda x, _: f"{(x + 180) % 360 - 180:g}"))
-    time = np.arange(-5, 30 + dt / 2, dt)
-    native = t0 + np.arange(tr.shape[1]) * dt
-    shown = correlation_comb(cc, 10)
-    for z, idx in enumerate(shown):
-        wave = np.interp(time + sh[idx], native, tr[idx])
-        amp = max(abs(wave))
-        bx.plot(time, z + 0.82 * wave / max(amp, 1e-30), color="#252525", lw=0.49)
-        bx.text(
-            1.012, z, f"{cc[idx]:.2f}", transform=bx.get_yaxis_transform(), va="center", fontsize=7
-        )
-    bx.set(
-        xlim=(-5, 30),
-        ylim=(-1, len(shown)),
-        xlabel="Time from aligned P (s)",
-        yticks=range(len(shown)),
-    )
-    bx.set_yticklabels([ids[i].split(".")[1] for i in shown], fontsize=7)
-    bx.text(1.01, 1.015, "CCC", transform=bx.transAxes, fontsize=7)
-    for a in (ax, bx):
-        a.tick_params(labelsize=8)
-    footer(
-        fig,
-        f"{event}. Station color gives the accepted first-P correlation. Shading marks its measurement window. Seismograms ({band[0]:g}–{band[1]:g} Hz) are scaled to peak amplitude in the displayed window. CCC is the first-P correlation with the stack of the other stations in the displayed band.",
-    )
-    save(fig, out, prefix + "_stations_and_P")
+    station_section(out, prefix, title, ev, band, ids, slat, slon, tr, t0, dt, sh, cc, cc_window)
     from comparison_figures import report, SHORT
 
     report(out, prefix, title, ev, geometry, valid, az if array != "GLOBAL_LF" else np.nan,
            band, times, height, [peaks[name] for name in names], [footprint] * n,
            [labels[name] for name in names], [SHORT[name] for name in names],
-           make_movie, "comparison")
+           make_movie, "comparison", zoom_padding=zoom_padding)
+
+
+def station_section(out, prefix, title, ev, band, ids, slat, slon, tr, t0, dt, sh, cc, cc_window):
+    """Show station geometry and the observed, shifted first P.
+
+    Each trace is scaled by its peak in this display. The black stack is the
+    arithmetic mean of all these unit traces on the aligned time axis. The ten
+    printed station records sample the range of accepted correlations.
+    """
+    from station_maps import StationMap
+    fig,(ax,bx)=plt.subplots(1,2,figsize=(8.4,4.85),gridspec_kw={"width_ratios":(1.15,.92)})
+    fig.subplots_adjust(left=.04,right=.862,top=.80,bottom=.245,wspace=.33)
+    fig.suptitle(title,y=.947,fontsize=12)
+    ax.set_title("Accepted stations",fontsize=10)
+    bx.set_title("MCCC-shifted P seismograms",fontsize=10)
+    geo=StationMap(ax,slon,slat)
+    geo.rings(ev)
+    points=geo.stations(slon,slat,s=17,marker="^",c=cc,cmap="viridis",
+                        vmin=min(float(np.min(cc)),.9999),vmax=1,edgecolor="white",linewidth=.24,zorder=3)
+    bar=fig.colorbar(points,ax=ax,orientation="horizontal",fraction=.045,pad=.07,aspect=28)
+    bar.set_label("First-P correlation (CCC)",fontsize=8)
+    bar.ax.tick_params(labelsize=7)
+    start=min(-5,cc_window[0]) if cc_window is not None else -5
+    end=max(30,cc_window[1]+5) if cc_window is not None else 30
+    sec=np.arange(start,end+dt/2,dt)
+    native=t0+np.arange(tr.shape[1])*dt
+    shown=correlation_comb(cc,10)
+    distance=bp_stack.dist_az(ev["lat"],ev["lon"],slat,slon)[0]
+    stack=np.zeros_like(sec)
+    # Sum every accepted trace. Draw the station comb on identical amplitude scales.
+    rows={idx:len(shown)-j for j,idx in enumerate(shown)}
+    for idx,shift in enumerate(sh):
+        aligned=np.interp(sec+shift,native,tr[idx])
+        aligned/=max(np.max(np.abs(aligned)),1e-30)
+        stack+=aligned
+        if idx in rows:
+            y=rows[idx]
+            bx.plot(sec,y+.65*aligned,color="#262627",lw=.50)
+            for col,val in ((1.02,f"{cc[idx]:.2f}"),(1.18,f"{distance[idx]:.1f}")):
+                bx.text(col,y,val,transform=bx.get_yaxis_transform(),va="center",size=7)
+    bx.plot(sec,.68*stack/len(tr),color="#141719",lw=1.30)
+    if cc_window is not None:
+        bx.axvspan(*cc_window,color="#e9e8e3",alpha=.8,zorder=0)
+    bx.set(xlim=(start,end),ylim=(-.85,len(shown)+.85),xlabel="Time from aligned P (s)",
+           yticks=[0,*[rows[i] for i in shown]])
+    bx.set_yticklabels(["Stack",*[str(ids[i]).split(".")[1] for i in shown]],size=7)
+    bx.get_yticklabels()[0].set_fontweight("bold")
+    bx.tick_params(axis="x",labelsize=8)
+    for col,label in ((1.02,"CCC"),(1.18,"Dist (°)")):
+        bx.text(col,1.015,label,transform=bx.transAxes,size=7)
+    footer(fig,f"{band[0]:g}–{band[1]:g} Hz. Shading marks the first-P correlation window. Dist is epicentral distance in degrees. Each trace is normalized by peak amplitude. Stack is the mean of all {len(tr)} accepted, normalized traces.")
+    save(fig,out,prefix+"_stations_and_P")

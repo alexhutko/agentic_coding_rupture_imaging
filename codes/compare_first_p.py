@@ -22,7 +22,8 @@ def select_first_p(
     end_p = max(8.0, 2.0 / band[0])
     # Low-frequency first P needs a longer record. The early arrival (not a
     # later maximum of the event) anchors the correlation window in both bands.
-    window = onset - 1 + dt * np.arange(round((end_p + 1) / dt) + 1)
+    begin = min(0., onset - 1.)
+    window = begin + dt * np.arange(round((onset + end_p - begin) / dt) + 1)
     noise = np.arange(max(start - shifts.min() + dt, -50), -10 + dt / 2, dt)
     if len(noise) < round(5 / dt):
         raise ValueError(
