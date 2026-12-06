@@ -3,7 +3,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 7E	93	PASSEQ	10.14470/2R383989	https://www.fdsn.org/networks/detail/7E_2006/
 AK	17	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	17	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	19	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	2	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 BE	1	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
 C8	1	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
