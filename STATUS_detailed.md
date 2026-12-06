@@ -5,16 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 07:40:00 UTC
-AI dollars, estimated  $803.19 cumulative | cap $1000
-AI time, estimated     max/standard 24.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              515.0995 core-h | now 37.0 busy | peak 51.9 | cap 50
-CPU allocation         40 reserved (40 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 07:50:01 UTC
+AI dollars, estimated  $804.42 cumulative | cap $1000
+AI time, estimated     max/standard 24.16 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              520.6270 core-h | now 33.0 busy | peak 51.9 | cap 50
+CPU allocation         42 reserved (42 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           378.61 GB | cap 500 GB
-AI estimate through    2026-12-06 07:39:05 UTC | unpriced or missing 0
-Active worker groups   40 | within limits | reasoning floor xhigh; validation and
+Project disk           379.36 GB | cap 500 GB
+AI estimate through    2026-12-06 07:49:09 UTC | unpriced or missing 0
+Active worker groups   42 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -26,12 +26,12 @@ Phase                  Recalculating the 401-event third-root BP catalog and the
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      206/401 completed | 203 imaged | 3 insufficient recordings | 0
+Native BP rebuild      218/401 completed | 215 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 235/401 outcomes | 230 verified on
+BP, MUSIC and CS        Full-resolution catalog 266/401 outcomes | 262 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 9,226 figures | 2,114 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 9,266 figures | 2,124 movies |
     includes
                        earlier pages
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -39,7 +39,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 19
+Native BP in progress  18 imaging | 0 failed requests awaiting selection from disk | 20
                        imaged from those cached records
 Current constraint     The native and matched catalog jobs are running on cached
                        seismograms. Independent checks use the same stations, weights
@@ -49,9 +49,9 @@ Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
 Recalculating the 401-event catalog with third-root BP and validating the reference
                        earthquakes.
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
     arrays);
-                       230 matched events verified on GitHub.
+                       262 matched events verified on GitHub.
 Next milestone         Finish and verify third-root event and reference images, then
     retire
                        superseded products.
@@ -65,22 +65,22 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    24.13              688.97                 6,389
+max/standard                    24.16              690.20                 6,407
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 07:40:00 UTC
-AI dollars, estimated  $803.19 cumulative | cap $1000
-AI time, estimated     max/standard 24.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              515.0995 core-h | now 37.0 busy | peak 51.9 | cap 50
-CPU allocation         40 reserved (40 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 07:50:01 UTC
+AI dollars, estimated  $804.42 cumulative | cap $1000
+AI time, estimated     max/standard 24.16 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              520.6270 core-h | now 33.0 busy | peak 51.9 | cap 50
+CPU allocation         42 reserved (42 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           378.61 GB | cap 500 GB
-AI estimate through    2026-12-06 07:39:05 UTC | unpriced or missing 0
-Active worker groups   40 | within limits | reasoning floor xhigh; validation and
+Project disk           379.36 GB | cap 500 GB
+AI estimate through    2026-12-06 07:49:09 UTC | unpriced or missing 0
+Active worker groups   42 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -92,12 +92,12 @@ Phase                  Recalculating the 401-event third-root BP catalog and the
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      206/401 completed | 203 imaged | 3 insufficient recordings | 0
+Native BP rebuild      218/401 completed | 215 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 235/401 outcomes | 230 verified on
+BP, MUSIC and CS        Full-resolution catalog 266/401 outcomes | 262 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 9,226 figures | 2,114 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 9,266 figures | 2,124 movies |
     includes
                        earlier pages
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -105,7 +105,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 19
+Native BP in progress  18 imaging | 0 failed requests awaiting selection from disk | 20
                        imaged from those cached records
 Current constraint     The native and matched catalog jobs are running on cached
                        seismograms. Independent checks use the same stations, weights
@@ -115,9 +115,9 @@ Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
 Recalculating the 401-event catalog with third-root BP and validating the reference
                        earthquakes.
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
     arrays);
-                       230 matched events verified on GitHub.
+                       262 matched events verified on GitHub.
 Next milestone         Finish and verify third-root event and reference images, then
     retire
                        superseded products.
@@ -131,7 +131,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    24.13              688.97                 6,389
+max/standard                    24.16              690.20                 6,407
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -141,8 +141,8 @@ earthquakes.
 Finish and verify third-root event and reference images, then retire superseded
 products.
 
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
-arrays); 230 matched events verified on GitHub.
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
+arrays); 262 matched events verified on GitHub.
 
 401/401 native event pages show W-phase deadlines, station counts and the station-fit
 figure.
@@ -153,16 +153,16 @@ origins.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 07:40:00 UTC
-AI dollars, estimated  $803.19 cumulative | cap $1000
-AI time, estimated     max/standard 24.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              515.0995 core-h | now 37.0 busy | peak 51.9 | cap 50
-CPU allocation         40 reserved (40 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 07:50:01 UTC
+AI dollars, estimated  $804.42 cumulative | cap $1000
+AI time, estimated     max/standard 24.16 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              520.6270 core-h | now 33.0 busy | peak 51.9 | cap 50
+CPU allocation         42 reserved (42 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           378.61 GB | cap 500 GB
-AI estimate through    2026-12-06 07:39:05 UTC | unpriced or missing 0
-Active worker groups   40 | within limits | reasoning floor xhigh; validation and
+Project disk           379.36 GB | cap 500 GB
+AI estimate through    2026-12-06 07:49:09 UTC | unpriced or missing 0
+Active worker groups   42 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -174,12 +174,12 @@ Phase                  Recalculating the 401-event third-root BP catalog and the
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      206/401 completed | 203 imaged | 3 insufficient recordings | 0
+Native BP rebuild      218/401 completed | 215 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 235/401 outcomes | 230 verified on
+BP, MUSIC and CS        Full-resolution catalog 266/401 outcomes | 262 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 9,226 figures | 2,114 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 9,266 figures | 2,124 movies |
     includes
                        earlier pages
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -187,7 +187,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 19
+Native BP in progress  18 imaging | 0 failed requests awaiting selection from disk | 20
                        imaged from those cached records
 Current constraint     The native and matched catalog jobs are running on cached
                        seismograms. Independent checks use the same stations, weights
@@ -197,9 +197,9 @@ Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
 Recalculating the 401-event catalog with third-root BP and validating the reference
                        earthquakes.
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
     arrays);
-                       230 matched events verified on GitHub.
+                       262 matched events verified on GitHub.
 Next milestone         Finish and verify third-root event and reference images, then
     retire
                        superseded products.
@@ -213,7 +213,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    24.13              688.97                 6,389
+max/standard                    24.16              690.20                 6,407
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -223,8 +223,8 @@ earthquakes.
 Finish and verify third-root event and reference images, then retire superseded
 products.
 
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
-arrays); 230 matched events verified on GitHub.
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
+arrays); 262 matched events verified on GitHub.
 
 401/401 native event pages show W-phase deadlines, station counts and the station-fit
 figure.
@@ -236,21 +236,21 @@ origins.
 All available mainshock calculations use cached waveforms and the saved calibration
 inputs.
 
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
-arrays); 230 matched events verified on GitHub.
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
+arrays); 262 matched events verified on GitHub.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 07:40:00 UTC
-AI dollars, estimated  $803.19 cumulative | cap $1000
-AI time, estimated     max/standard 24.13 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              515.0995 core-h | now 37.0 busy | peak 51.9 | cap 50
-CPU allocation         40 reserved (40 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 07:50:01 UTC
+AI dollars, estimated  $804.42 cumulative | cap $1000
+AI time, estimated     max/standard 24.16 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              520.6270 core-h | now 33.0 busy | peak 51.9 | cap 50
+CPU allocation         42 reserved (42 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           378.61 GB | cap 500 GB
-AI estimate through    2026-12-06 07:39:05 UTC | unpriced or missing 0
-Active worker groups   40 | within limits | reasoning floor xhigh; validation and
+Project disk           379.36 GB | cap 500 GB
+AI estimate through    2026-12-06 07:49:09 UTC | unpriced or missing 0
+Active worker groups   42 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -262,12 +262,12 @@ Phase                  Recalculating the 401-event third-root BP catalog and the
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      206/401 completed | 203 imaged | 3 insufficient recordings | 0
+Native BP rebuild      218/401 completed | 215 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 235/401 outcomes | 230 verified on
+BP, MUSIC and CS        Full-resolution catalog 266/401 outcomes | 262 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 9,226 figures | 2,114 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 9,266 figures | 2,124 movies |
     includes
                        earlier pages
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -275,7 +275,7 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
 Data downloads         401 federated inventories | 401 event requests finished
-Native BP in progress  8 imaging | 0 failed requests awaiting selection from disk | 19
+Native BP in progress  18 imaging | 0 failed requests awaiting selection from disk | 20
                        imaged from those cached records
 Current constraint     The native and matched catalog jobs are running on cached
                        seismograms. Independent checks use the same stations, weights
@@ -285,9 +285,9 @@ Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
 Recalculating the 401-event catalog with third-root BP and validating the reference
                        earthquakes.
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
     arrays);
-                       230 matched events verified on GitHub.
+                       262 matched events verified on GitHub.
 Next milestone         Finish and verify third-root event and reference images, then
     retire
                        superseded products.
@@ -301,7 +301,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    24.13              688.97                 6,389
+max/standard                    24.16              690.20                 6,407
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -311,8 +311,8 @@ earthquakes.
 Finish and verify third-root event and reference images, then retire superseded
 products.
 
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
-arrays); 230 matched events verified on GitHub.
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
+arrays); 262 matched events verified on GitHub.
 
 401/401 native event pages show W-phase deadlines, station counts and the station-fit
 figure.
@@ -324,8 +324,8 @@ origins.
 All available mainshock calculations use cached waveforms and the saved calibration
 inputs.
 
-Third-root BP: 205/401 native event outcomes; 234/401 matched event outcomes (1070
-arrays); 230 matched events verified on GitHub.
+Third-root BP: 218/401 native event outcomes; 265/401 matched event outcomes (1202
+arrays); 262 matched events verified on GitHub.
 
 The updated root comparison is published. At Wharton the 101 s pulse reaches relative
 amplitude 0.82, 0.63 and 0.52 for N=1, 2 and 3.
