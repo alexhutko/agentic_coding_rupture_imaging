@@ -10,7 +10,7 @@ AE	7	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networ
 AG	6	Arkansas Seismic Network	10.7914/2eyr-kd92	https://www.fdsn.org/networks/detail/AG/
 AK	32	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	3	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
-AU	27	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
+AU	29	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AZ	7	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
 BC	8	Red Sísmica del Noroeste de México	10.7914/SN/BC	https://www.fdsn.org/networks/detail/BC/
 BE	3	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
@@ -32,7 +32,7 @@ EP	1	UTEP Seismic Network		https://www.fdsn.org/networks/detail/EP/
 ES	29	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 ET	3	CERI Southern Appalachian Seismic Network	10.7914/878r-3059	https://www.fdsn.org/networks/detail/ET/
 FR	56	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
-G	10	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
+G	11	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GB	25	Great Britain Seismograph Network	10.7914/av8j-nc83	https://www.fdsn.org/networks/detail/GB/
 GI	3	Red Sismologica Nacional	10.7914/SN/GI	https://www.fdsn.org/networks/detail/GI/
 GO	1	National Seismic Network of Georgia	10.7914/1yx9-8844	https://www.fdsn.org/networks/detail/GO/
@@ -98,7 +98,7 @@ RM	2	Regional Integrated Multi-Hazard Early Warning System	10.7914/SN/RM	https:/
 RN	1	RuhrNet - Seismic Network of the Ruhr-University Bochum	10.7914/SN/RN	https://www.fdsn.org/networks/detail/RN/
 RO	30	Romanian Seismic Network	10.7914/SN/RO	https://www.fdsn.org/networks/detail/RO/
 RV	11	Regional Alberta Observatory for Earthquake Studies Network	10.7914/SN/RV	https://www.fdsn.org/networks/detail/RV/
-S1	13	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
+S1	14	Australian Seismometers in Schools	10.7914/SN/S1	https://www.fdsn.org/networks/detail/S1/
 SC	1	New Mexico Tech Seismic Network	10.7914/0abk-1345	https://www.fdsn.org/networks/detail/SC/
 SN	1	Southern Great Basin Network	10.7914/SN/SN	https://www.fdsn.org/networks/detail/SN/
 SS	3	SINGLE STATION	10.7914/SN/SS	https://www.fdsn.org/networks/detail/SS/

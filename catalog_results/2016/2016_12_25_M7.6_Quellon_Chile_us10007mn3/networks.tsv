@@ -1,8 +1,8 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 5M	1	FOSA	10.14470/0Z7560909466	https://www.fdsn.org/networks/detail/5M_2015/
 BK	6	Berkeley Digital Seismograph Network	10.7932/BDSN	https://www.fdsn.org/networks/detail/BK/
-BL	2	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
-BR	20	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
+BL	3	Brazilian Lithospheric Seismic Project		https://www.fdsn.org/networks/detail/BL/
+BR	22	University of Brasilia Seismic Network		https://www.fdsn.org/networks/detail/BR/
 ES	5	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 G	5	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GL	2	Guadeloupe Seismic and Volcano Observatory Network	10.18715/guadeloupe.gl	https://www.fdsn.org/networks/detail/GL/

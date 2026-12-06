@@ -4,7 +4,7 @@ Origin 2016-08-29T04:29:57.860000Z at -0.046°, -17.826°, depth 10.0 km. [USGS 
 
 ![Stations retained by each array](North_of_Ascension_Island_station_arrays.png)
 
-Station coverage for the M7.1 North of Ascension Island earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](North_of_Ascension_Island_station_arrays.pdf)
+Station coverage for the M7.1 North of Ascension Island earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](North_of_Ascension_Island_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for North of Ascension Island. The map colors a
 
 **[Beam power and source locations](North_of_Ascension_Island_fig2_summary_EU_az025.pdf)**
 
-Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 25°). N stations = 452. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 25°). N stations = 452. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](North_of_Ascension_Island_fig3_velocity_EU_az025.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for North of Ascension Island. The map colors a
 
 **[Beam power and source locations](North_of_Ascension_Island_fig2_summary_SA_az245.pdf)**
 
-Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 245°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 245°). N stations = 42. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](North_of_Ascension_Island_fig3_velocity_SA_az245.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for North of Ascension Island. The map colors a
 
 **[Beam power and source locations](North_of_Ascension_Island_fig2_summary_WA_az041.pdf)**
 
-Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 41°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. North of Ascension Island. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 41°). N stations = 23. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](North_of_Ascension_Island_fig3_velocity_WA_az041.pdf)**
 

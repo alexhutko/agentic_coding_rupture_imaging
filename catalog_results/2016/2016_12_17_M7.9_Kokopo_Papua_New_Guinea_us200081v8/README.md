@@ -4,7 +4,7 @@ Origin 2016-12-17T10:51:10.500000Z at -4.505°, 153.522°, depth 94.5 km. [USGS 
 
 ![Stations retained by each array](Kokopo_Papua_New_Guinea_station_arrays.png)
 
-Station coverage for the M7.9 Kokopo Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kokopo_Papua_New_Guinea_station_arrays.pdf)
+Station coverage for the M7.9 Kokopo Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kokopo_Papua_New_Guinea_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Kokopo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Kokopo_Papua_New_Guinea_fig2_summary_AS_az290.pdf)**
 
-Figure 2. Kokopo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 8 isolated maxima from 49 to 107 s, weighted by beam power. Its slope is 4.13 km/s and its free intercept is -105.4 km. Each curve in panel c is normalized to its own maximum. Asia (azimuth 290°). N stations = 61. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kokopo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 8 isolated maxima from 49 to 107 s, weighted by beam power. Its slope is 4.13 km/s and its free intercept is -105.4 km. Each curve in panel c is normalized to its own maximum. Asia (azimuth 290°). N stations = 61. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kokopo_Papua_New_Guinea_fig3_velocity_AS_az290.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Kokopo Papua New Guinea. The map colors acc
 
 **[Beam power and source locations](Kokopo_Papua_New_Guinea_fig2_summary_NA_az035.pdf)**
 
-Figure 2. Kokopo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Kokopo Papua New Guinea. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Kokopo_Papua_New_Guinea_fig3_velocity_NA_az035.pdf)**
 
