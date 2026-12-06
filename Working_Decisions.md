@@ -1,7 +1,7 @@
 # Working decisions
 
 <!-- current matched waveform test -->
-**Download test in progress.** All three limits have been checked for 2 of the six minutes. For 2026-11-27 12:00 UTC, 4,956, 5,305 and 5,328 stations returned waveforms with 280, 560 and 840 seconds for the search. Each count is for that minute alone. [Control station list](validation/download-timeouts/expected_stations.tsv)
+**Download test in progress.** All three limits have been checked for 4 of the six minutes. For 2026-11-28 12:00 UTC, 4,810, 5,184 and 5,184 stations returned waveforms with 280, 560 and 840 seconds for the search. Each count is for that minute alone. [Control station list](validation/download-timeouts/expected_stations.tsv)
 <!-- end current matched waveform test -->
 
 ## 2026-12-06 23:09 UTC · Tohoku calibration earthquake spacing
