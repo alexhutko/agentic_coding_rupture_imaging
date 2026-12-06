@@ -2,7 +2,7 @@
 
 Third-root BP, MUSIC and compressive sensing use the same accepted stations. The full preset uses a 2 km grid, 1 s time slices, early-P peak normalization, 10 km minimum station separation, and weights based on neighbors within 250 km. Slowness corrections are applied where calibration earthquakes support them. Eight earthquakes also have observed long-period records and a new multi-CMT inversion. [Four methods on six common earthquakes](../paper/comparisons/README.md).
 
-The N=3 edition covers 106 of 401 earthquakes. Earlier event pages identify their original stacking root. 395 produced images on 1,840 arrays. 6 earthquakes had too few accepted stations.
+The N=3 edition covers 113 of 401 earthquakes. Earlier event pages identify their original stacking root. 395 produced images on 1,840 arrays. 6 earthquakes had too few accepted stations.
 
 Nearby-earthquake tests supported slowness corrections on 17 of 1,840 arrays. [Location tests and Gorkha example](../validation/sebp/README.md)
 
