@@ -10,7 +10,7 @@
 | Test calibrated P times on Wenchuan, Tohoku and Sumatra–Andaman as well as Gorkha. | [Withheld locations](validation/sebp/README.md#four-mainshocks) |
 | Show station fits for each W-phase magnitude, use ±0.8 for the residual plots and order earthquakes by magnitude. | [W-phase guide](guides/wphase.md) |
 | Compare BP stack orders on Tohoku and Sumatra. Use a closer map for a well-defined track and include relative peak amplitude through time. | [BP roots, amplitude histories and movies](validation/bp-roots/README.md) |
-| Recheck Australian waveform availability for Gorkha. | [13 and 47 stations, P records and three-method movies](validation/gorkha-australia/README.md#expanded-australian-array) |
+| Recheck Australian waveform availability for Gorkha. | [47-station array, P records and three-method movies](validation/gorkha-australia/README.md#expanded-australian-array) |
 | Verify three dates at 00 and 12 UTC, with EarthScope first, and test archived waveform returns at three timeout settings. | [Last-week station map](guides/station-availability.md) · [Measured timeout effects](validation/download-timeouts/README.md) |
 
 ## 2026-12-05 19:10 PST · For review

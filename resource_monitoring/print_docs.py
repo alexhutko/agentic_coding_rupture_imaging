@@ -63,18 +63,24 @@ DOCS = (
     "STATUS_detailed.txt",
     "README_prompt",
 )
-# Only reviewed public subtrees can extend the print set. Private inputs and
-# the verbatim original prompt never become eligible through discovery.
+# Public study trees may acquire a new page after this module was imported.
+PUBLIC_STUDIES = ("reference_results", "validation", "guides", "paper")
+
+
+def public_study_document(path):
+    if not path.is_relative_to(REPO) or path.resolve() != path or not path.is_file():
+        return False
+    return path.relative_to(REPO).parts[0] in PUBLIC_STUDIES and (
+        path.suffix == ".txt"
+        or (path.suffix == ".md" and not path.with_suffix(".txt").is_file())
+    )
+
+
 DOCS += tuple(
     str(p.relative_to(REPO))
-    for root in ("reference_results", "validation", "guides", "paper")
+    for root in PUBLIC_STUDIES
     for p in sorted((REPO / root).rglob("*"))
-    if p.is_file()
-    and not p.is_symlink()
-    and (
-        p.suffix == ".txt"
-        or (p.suffix == ".md" and not p.with_suffix(".txt").is_file())
-    )
+    if p.suffix in (".txt", ".md") and public_study_document(p)
 )
 catalog_site = REPO / "catalog_results"
 DOCS += tuple(str(p.relative_to(REPO)) for p in
@@ -131,7 +137,8 @@ def print_docs(names):
     for name in names:
         catalog_page = re.fullmatch(r"(?:catalog_results/(?:[0-9]{4}/[\w.-]+/)?|(?:paired_results|catalog_comparisons)/(?:[0-9]{4}/[\w.-]+/(?:fast|full)/)?)README\.md", name)
         root_page = re.fullmatch(r"validation/bp-roots/catalog/(?:[0-9]{4}/)?README\.md", name)
-        if name not in DOCS and not ((catalog_page or root_page) and (REPO / name).resolve() == REPO / name):
+        if (name not in DOCS and not public_study_document(REPO / name)
+                and not ((catalog_page or root_page) and (REPO / name).resolve() == REPO / name)):
             raise ValueError("Unknown document")
         if name in TEXT_TITLES or (name.endswith(".txt") and not (REPO / name).is_symlink()):
             wrapped_markdown(REPO / name)
