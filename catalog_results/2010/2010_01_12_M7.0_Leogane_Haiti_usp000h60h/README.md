@@ -4,7 +4,7 @@ Origin 2010-01-12T21:53:10.060000Z at 18.443°, -72.571°, depth 13.0 km. [USGS 
 
 ![Stations retained by each array](Leogane_Haiti_station_arrays.png)
 
-Station coverage for the M7.0 Leogane Haiti earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Leogane_Haiti_station_arrays.pdf)
+Station coverage for the M7.0 Leogane Haiti earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Leogane_Haiti_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Leogane Haiti. The map colors accepted stat
 
 **[Beam power and source locations](Leogane_Haiti_fig2_summary_EU_az045.pdf)**
 
-Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 45°). N stations = 317. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 45°). N stations = 317. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Leogane_Haiti_fig3_velocity_EU_az045.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Leogane Haiti. The map colors accepted stat
 
 **[Beam power and source locations](Leogane_Haiti_fig2_summary_AK_az320.pdf)**
 
-Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 320°). N stations = 88. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 320°). N stations = 88. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Leogane_Haiti_fig3_velocity_AK_az320.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Leogane Haiti. The map colors accepted stat
 
 **[Beam power and source locations](Leogane_Haiti_fig2_summary_SA_az155.pdf)**
 
-Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 155°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 155°). N stations = 27. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Leogane_Haiti_fig3_velocity_SA_az155.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Leogane Haiti. The map colors accepted stat
 
 **[Beam power and source locations](Leogane_Haiti_fig2_summary_WA_az049.pdf)**
 
-Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 49°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 49°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Leogane_Haiti_fig3_velocity_WA_az049.pdf)**
 
@@ -108,6 +108,30 @@ Leogane Haiti. Figure 4. Observed beam power (left) and the response to a point 
 
 Movie. Leogane Haiti. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. West Asia (azimuth 49°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
+## South America (azimuth 173°) (N=26)
+
+N stations = 26. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+
+**[Stations and P seismograms](Leogane_Haiti_fig1_data_SA_az173.pdf)**
+
+Figure 1. Vertical P seismograms for Leogane Haiti. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 7 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 26 peak- normalized traces (black). All four panels span −5 to +30 s. South America (azimuth 173°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Leogane_Haiti_fig2_summary_SA_az173.pdf)**
+
+Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 173°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Leogane_Haiti_fig3_velocity_SA_az173.pdf)**
+
+Figure 3. Leogane Haiti. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. South America (azimuth 173°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Leogane_Haiti_fig4_arf_SA_az173.pdf)**
+
+Leogane Haiti. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 1.99526 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. South America (azimuth 173°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Leogane_Haiti_anim_SA_az173.mp4)**
+
+Movie. Leogane Haiti. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. South America (azimuth 173°). N stations = 26. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
 ## Global (GSN) (N=25)
 
 N stations = 25. P-wave passband 0.05–0.25 Hz. Ordinary iasp91 P times. Usable relative P times for 0 of 8 nearby earthquakes. At least four locations are needed to test a correction.
@@ -118,7 +142,7 @@ Figure 1. Vertical P seismograms for Leogane Haiti. The map colors accepted stat
 
 **[Beam power and source locations](Leogane_Haiti_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Leogane Haiti. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 25. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Leogane_Haiti_fig3_velocity_GLOBAL_LF.pdf)**
 

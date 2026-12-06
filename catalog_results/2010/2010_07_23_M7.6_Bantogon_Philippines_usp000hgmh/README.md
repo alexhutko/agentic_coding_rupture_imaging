@@ -4,7 +4,7 @@ Origin 2010-07-23T22:51:11.840000Z at 6.497°, 123.480°, depth 578.0 km. [USGS 
 
 ![Stations retained by each array](Bantogon_Philippines_station_arrays.png)
 
-Station coverage for the M7.6 Bantogon Philippines earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Bantogon_Philippines_station_arrays.pdf)
+Station coverage for the M7.6 Bantogon Philippines earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Bantogon_Philippines_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/full/README.md)
 
@@ -20,7 +20,7 @@ Figure 1. Vertical P seismograms for Bantogon Philippines. The map colors accept
 
 **[Beam power and source locations](Bantogon_Philippines_fig2_summary_EU_az325.pdf)**
 
-Figure 2. Bantogon Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bantogon Philippines. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 31. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bantogon_Philippines_fig3_velocity_EU_az325.pdf)**
 

@@ -4,7 +4,7 @@ Origin 2010-02-27T08:01:23.010000Z at -37.773°, -75.048°, depth 35.0 km. [USGS
 
 ![Stations retained by each array](Lebu_Chile_station_arrays.png)
 
-Station coverage for the M7.4 Lebu Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Lebu_Chile_station_arrays.pdf)
+Station coverage for the M7.4 Lebu Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Lebu_Chile_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Lebu Chile. The map colors accepted station
 
 **[Beam power and source locations](Lebu_Chile_fig2_summary_NA_az345.pdf)**
 
-Figure 2. Lebu Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 345°). N stations = 64. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Lebu Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 345°). N stations = 64. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Lebu_Chile_fig3_velocity_NA_az345.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Lebu Chile. The map colors accepted station
 
 **[Beam power and source locations](Lebu_Chile_fig2_summary_ANT_az205.pdf)**
 
-Figure 2. Lebu Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 205°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Lebu Chile. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Antarctica (azimuth 205°). N stations = 15. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Lebu_Chile_fig3_velocity_ANT_az205.pdf)**
 

@@ -6,7 +6,6 @@ AK	36	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/det
 AT	5	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
 AV	8	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 BE	3	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
-C	1	Chilean National Seismic Network		https://www.fdsn.org/networks/detail/C/
 CA	5	Catalan Seismic Network	10.7914/SN/CA	https://www.fdsn.org/networks/detail/CA/
 CB	2	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CH	16	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
@@ -14,7 +13,6 @@ CN	22	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/n
 CX	1	Plate Boundary Observatory Network Northern Chile	10.14470/PK615318	https://www.fdsn.org/networks/detail/CX/
 CZ	3	Czech Regional Seismic Network	10.7914/SN/CZ	https://www.fdsn.org/networks/detail/CZ/
 DK	5	Danish Seismological Network	10.7914/nw3x-df02	https://www.fdsn.org/networks/detail/DK/
-DZ	1	REALSAS		https://www.fdsn.org/networks/detail/DZ/
 EE	1	Estonian National Seismic Network (EESN)	10.14470/RR425351	https://www.fdsn.org/networks/detail/EE/
 ES	17	Spanish Digital Seismic Network	10.7914/SN/ES	https://www.fdsn.org/networks/detail/ES/
 FR	2	RESIF and other broad-band and accelerometric permanent networks in metropolitan France	10.15778/RESIF.FR	https://www.fdsn.org/networks/detail/FR/
@@ -40,5 +38,5 @@ NR	6	NARS	10.7914/SN/NR	https://www.fdsn.org/networks/detail/NR/
 NS	6	University of Bergen Seismic Network	10.7914/SN/NS	https://www.fdsn.org/networks/detail/NS/
 SX	5	SXNET Saxon Seismic Network	10.7914/SN/SX	https://www.fdsn.org/networks/detail/SX/
 TH	5	Thüringer Seismologisches Netz	10.7914/SN/TH	https://www.fdsn.org/networks/detail/TH/
-XS	4	Maule Earthquake (Chile) Aftershock Experiment	10.15778/RESIF.XS2010	https://www.fdsn.org/networks/detail/XS_2010/
-ZE	4	Maule Aftershock Survey-GFZ		https://www.fdsn.org/networks/detail/ZE_2010/
+XS	3	Maule Earthquake (Chile) Aftershock Experiment	10.15778/RESIF.XS2010	https://www.fdsn.org/networks/detail/XS_2010/
+ZE	5	Maule Aftershock Survey-GFZ		https://www.fdsn.org/networks/detail/ZE_2010/
