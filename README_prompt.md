@@ -6,15 +6,15 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-06 16:50:00 UTC
-AI dollars, estimated  $849.58 cumulative | cap $1000
-AI time, estimated     max/standard 25.26 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              562.0809 core-h | now 0.5 busy | peak 51.9 | cap 50
-CPU allocation         3 reserved (3 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 17:00:00 UTC
+AI dollars, estimated  $850.23 cumulative | cap $1000
+AI time, estimated     max/standard 25.28 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.1100 core-h | now 0.1 busy | peak 51.9 | cap 50
+CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           376.15 GB | cap 500 GB
-AI estimate through    2026-12-06 16:49:21 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+AI estimate through    2026-12-06 16:59:19 UTC | unpriced or missing 0
+Active worker groups   1 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -43,7 +43,7 @@ Current constraint     The 5,480-station list and all revised catalog figures ar
 Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
 Measuring waveform returns at standard, double and triple timeouts.
-The four older minutes returned 5,480 distinct stations. 6 of the 18 matched searches
+The four older minutes returned 5,480 distinct stations. 8 of the 18 matched searches
     have
                        finished.
 Next milestone         Verify the three six-minute station counts and publish the
@@ -59,7 +59,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.26              735.36                 6,845
+max/standard                    25.28              736.01                 6,865
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
