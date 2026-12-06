@@ -1,6 +1,7 @@
 quantity	value
 event	2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu
-methods	second_root_BP, MUSIC, CS
+methods	third_root_BP, MUSIC, CS
+bp_stacking_root	3
 cs_penalty_per_station	0.6
 band_Hz	(0.25, 1.0)
 fourier_bins_Hz	0.3,0.5,0.7,0.9
@@ -9,15 +10,17 @@ clock	catalog origin and full-array mean differential P time
 depth_km	41.0
 spacing_km	2.0
 minimum_station_spacing_km	10.0
-first_P_CCC_window_s	4.22 12.02
+first_P_CCC_window_s	0 12.02
 travel_time_model	iasp91
 bounds_lon_lat	150.9740160700505 154.15058392994948 -6.3122761579278714 -3.1465238420721287
-point_source_response	time-integrated signed second-root BP (N = 2), observed station weights
+point_source_response	time-integrated signed third-root BP (N = 3), observed station weights
 point_source_triangle_width_s	3.5481338923357537
 waveform_dt_s	0.02
 absolute_beam_dt_s	0.26
 window_s	10.0
 source_step_s	1.0
+comparison_movie_layouts	four
+movie_zoom_padding	0.5
 source_start_s	-10.0
 accepted_stations	25
 minimum_first_P_CCC	0.55
