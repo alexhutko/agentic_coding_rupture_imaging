@@ -194,7 +194,7 @@ S1   AUDCS --  HHZ -32.2334  148.6278  41.829 142.28  https://service.earthscope
 S1   AUHPC --  HHZ -38.1068  142.3183  42.972 153.75  https://service.earthscope.org
     0.00   1  -0.67    nan     6.2  0.000    0 polarity reversed
 S1   AUJCS --  HHZ -33.2047  138.6098  37.226 153.53  https://service.earthscope.org
-    3.17   1   0.81   0.54    58.3  1.000    1
+    3.17   1   0.81   0.54    58.3  0.000    0 low correlation with aligned P stack
 S1   AUKHS --  HHZ -33.4642  151.3827  44.365 141.30  https://service.earthscope.org
     0.05   1   0.84   0.55    17.4  0.000    0 low correlation with aligned P stack
 S1   AUKSC --  HHZ -37.9684  145.1584  44.178 150.99  https://service.earthscope.org
