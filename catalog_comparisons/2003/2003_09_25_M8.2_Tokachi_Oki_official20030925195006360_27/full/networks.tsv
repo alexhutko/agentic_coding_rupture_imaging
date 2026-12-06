@@ -1,6 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1M	1	Irish Seismological Lithospheric Experi­ment /  Irish Seismological Upper Mantle Experiment	10.14470/6Z7558576550	https://www.fdsn.org/networks/detail/1M_2003/
-AK	15	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
+AK	14	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	2	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
 AZ	13	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
 C8	4	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/networks/detail/C8/
