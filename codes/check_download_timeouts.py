@@ -115,7 +115,8 @@ def run(today, work, cache, test_end=None):
     )
     if test_end is None:
         return
-    compare = work / "comparison"
+    # The earlier fixed-budget experiment has different limits and cannot supply these results.
+    compare = work / "comparison_scaled"
     compare.mkdir(exist_ok=True)
     test_times = [
         (test_end - timedelta(days=d), m) for d in (2, 1, 0) for m in (0, 720)
@@ -146,6 +147,8 @@ def run(today, work, cache, test_end=None):
                     turn,
                     len(roster),
                     len(hits),
+                    280 * factor,
+                    60 * factor,
                     attempts,
                     budget_stopped,
                     sum(q["status"] == "429" for q in calls),
@@ -159,6 +162,8 @@ def run(today, work, cache, test_end=None):
             "order_requested",
             "stations_requested",
             "stations_returned",
+            "search_budget_s",
+            "global_stall_s",
             "waveform_requests_started",
             "batches_stopped_by_search_budget",
             "HTTP_429",
@@ -220,15 +225,15 @@ def report(today, controls, work, test_times):
     lines = [
         "# How long should a waveform request wait?",
         "",
-        f"When the timeouts were doubled, the number of stations returning waveforms {change(2)}. When the timeouts were tripled, it {change(3)}. Each station counts once, even if it returned all six minutes.",
+        f"When the time allowed for each request and the whole search was doubled, the number of stations returning waveforms {change(2)}. When both were tripled, it {change(3)}. Each station counts once, even if it returned all six minutes.",
         "",
-        "| Request timeouts | Time to connect | Wait for data | Maximum time per request | Stations that returned data | Share of expected stations |",
-        "|---|---:|---:|---:|---:|---:|",
+        "| Request timeouts | Time to connect | Wait for data | Maximum time per request | Time for the whole search | Stations that returned data | Share of expected stations |",
+        "|---|---:|---:|---:|---:|---:|---:|",
     ]
     for f, label in ((1, "Standard"), (2, "Double"), (3, "Triple")):
         k = len(found[f])
         lines.append(
-            f"| {label} | {10 * f} s | {20 * f} s | {40 * f} s | {k:,} of {n:,} | {100 * k / n:.1f}% |"
+            f"| {label} | {10 * f} s | {20 * f} s | {40 * f} s | {280 * f} s | {k:,} of {n:,} | {100 * k / n:.1f}% |"
         )
     lines += [
         "",
@@ -244,9 +249,13 @@ def report(today, controls, work, test_times):
         "",
         f"All three settings started with the same list of {n:,} stations. We asked for waveforms at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.",
         "",
-        f"The six searches started {started[0]:,} waveform requests at standard timeouts, {started[1]:,} at double and {started[2]:,} at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. {stopped} of {len(attempts)} searches ran out of time with requests still waiting.",
+        f"The six searches started {started[0]:,} waveform requests at standard timeouts, {started[1]:,} at double and {started[2]:,} at triple. Time limits for a search with no incoming data were 60, 120 and 180 s. Across all settings, {stopped} of {len(attempts)} searches reached their respective time limits with requests still waiting.",
         "",
         "[Station counts at the four 10× baseline minutes](control_minutes.tsv) · [Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)",
+        "",
+        "## What happened when every search stopped at 280 seconds?",
+        "",
+        "In the earlier comparison the same six UTC minutes returned 5,117 stations at standard timeouts, 5,178 at double (+1.19%) and 4,945 at triple (−3.36%). All 18 searches hit the same 280 s limit. [Counts for each minute](fixed_budget_minutes.tsv) · [Station-by-station returns](fixed_budget_station_returns.tsv)",
         "",
         "## Why did the earlier test give different counts?",
         "",

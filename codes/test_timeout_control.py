@@ -50,5 +50,5 @@ def test_station_returning_twice_counts_once(tmp_path):
     text = (tmp_path / "README.md").read_text()
     assert "increased by 100.00%" in text
     assert "stayed the same (0.00% change)" in text
-    assert "| Standard | 10 s | 20 s | 40 s | 1 of 2 | 50.0% |" in text
+    assert "| Standard | 10 s | 20 s | 40 s | 280 s | 1 of 2 | 50.0% |" in text
     assert "double in 0 of 6 individual minutes" in text

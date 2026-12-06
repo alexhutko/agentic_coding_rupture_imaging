@@ -29,7 +29,7 @@ def update():
         if (work / "published").exists() or (work / "download-failed").exists():
             return
         week = today - timedelta(days=7 + (today.weekday() + 1) % 7)
-        weekly = root / ("published-week-" + str(week))
+        weekly = root / ("published-scaled-week-" + str(week))
         target = REPO / "validation/download-timeouts"
         args = [
             "--day",

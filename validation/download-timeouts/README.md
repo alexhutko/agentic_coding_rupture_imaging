@@ -1,5 +1,11 @@
 # How long should a waveform request wait?
 
+**10× baseline.** Four one-minute requests returned **5,480 distinct stations**. The control allowed 100 s to connect, 200 s waiting for data, 400 s per request, 600 s without data and 2,800 s for the search. [Four minutes and counts](control_minutes.tsv) · [Expected stations](expected_stations.tsv)
+
+The repeat will give the three searches 280, 560 and 840 seconds, respectively. The earlier measurements below gave all three searches 280 seconds.
+
+## Earlier test with a 280-second limit for every search
+
 When the timeouts were doubled, the number of stations returning waveforms increased by 1.19%. When the timeouts were tripled, it decreased by 3.36%. Each station counts once, even if it returned all six minutes.
 
 | Request timeouts | Time to connect | Wait for data | Maximum time per request | Stations that returned data | Share of expected stations |

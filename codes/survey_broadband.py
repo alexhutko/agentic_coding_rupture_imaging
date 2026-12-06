@@ -158,12 +158,14 @@ def minute(root, out, day, hour, factor, sites, order, batch=48, *,
     name = f"{day}_{clock}UTC_{factor}x"
     path = out / name
     path.mkdir(exist_ok=True)
-    # Isolate request timeouts. Identical global stall/budget and center rules for all three arms.
-    # Only the 10x reference search gets longer overall limits. The three
-    # production tests retain the same stall and total search budget.
-    run = DownloadRun(name, stall=600, budget=2800, grace=200) if factor == 10 else DownloadRun(name)
+    # Scale the time allowed for one transfer and for the complete station search together.
+    from download_queue import STALL, BUDGET, GRACE
+    run = DownloadRun(name, stall=STALL * factor, budget=BUDGET * factor, grace=GRACE * factor)
     c = Cache(root, run=run)
     c.run.timeout_factor = factor
+    write_table(path / "search_limits.tsv",
+                ("factor", "connect_s", "idle_read_s", "request_deadline_s", "global_stall_s", "search_budget_s", "finish_grace_s"),
+                [(factor, 10 * factor, 20 * factor, 40 * factor, run.stall, run.budget, run.grace)])
     c.verify_earthscope()
     start = UTCDateTime(day) + 3600 * hour + 60 * (minute_of_hour or 0)
     end = start + 60
