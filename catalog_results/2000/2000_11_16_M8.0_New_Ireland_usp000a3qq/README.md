@@ -8,15 +8,17 @@ Station coverage for the M8.0 New Ireland earthquake. Colors identify the region
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 87.4° | 8.151 | 43.4% |
-| +30 min | 21 | 47.5° | 8.058 | 71.4% |
-| +45 min | 33 | 47.5° | 7.985 | 62.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 87.4° | 8.151 | 8 | 43.4% |
+| +30 min | 21 | 47.5° | 8.058 | 8 | 71.4% |
+| +45 min | 33 | 47.5° | 7.985 | 8 | 62.8% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a3qq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_11_16_M8.0_New_Ireland_usp000a3qq/2000_11_16_M8.0_New_Ireland_usp000a3qq_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_11_16_M8.0_New_Ireland_usp000a3qq/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_11_16_M8.0_New_Ireland_usp000a3qq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/full/README.md)
 

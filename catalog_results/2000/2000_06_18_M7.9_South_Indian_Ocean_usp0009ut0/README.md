@@ -8,15 +8,17 @@ Station coverage for the M7.9 South Indian Ocean earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 74.9° | 7.807 | 89.1% |
-| +30 min | 23 | 35.1° | 7.865 | 86.0% |
-| +45 min | 31 | 31.2° | 7.864 | 84.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 74.9° | 7.807 | 7.8 | 89.1% |
+| +30 min | 23 | 35.1° | 7.865 | 7.8 | 86.0% |
+| +45 min | 31 | 31.2° | 7.864 | 7.8 | 84.9% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009ut0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/full/README.md)
 

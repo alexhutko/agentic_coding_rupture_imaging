@@ -8,15 +8,17 @@ Station coverage for the M7.6 Luwuk Indonesia earthquake. Colors identify the re
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 120.5° | 7.920 | 87.4% |
-| +30 min | 18 | 86.9° | 7.913 | 84.9% |
-| +45 min | 26 | 63.7° | 7.901 | 85.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 120.5° | 7.920 | 7.5 | 87.4% |
+| +30 min | 18 | 86.9° | 7.913 | 7.5 | 84.9% |
+| +45 min | 26 | 63.7° | 7.901 | 7.5 | 85.0% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009sbh&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md)
 

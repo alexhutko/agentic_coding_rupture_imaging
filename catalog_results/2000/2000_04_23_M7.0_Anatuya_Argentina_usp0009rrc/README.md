@@ -8,11 +8,13 @@ Station coverage for the M7.0 Anatuya Argentina earthquake. Colors identify the 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 7 | — | insufficient records | — |
-| +45 min | 6 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 6.9 | — |
+| +30 min | 7 | — | insufficient records | 6.9 | — |
+| +45 min | 6 | — | insufficient records | 6.9 | — |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009rrc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc_W_phase_station_fits.png)
 
