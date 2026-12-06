@@ -1,23 +1,27 @@
-# How many stations returned waveforms?
+# How long should a waveform request wait?
 
-In the November survey, **doubling the timeouts increased the station count by 2.7%**. Tripling them decreased it by 3.6%. Each station counts once, even if it returned more than one minute of data.
+When the timeouts were doubled, the number of stations returning waveforms increased by 1.19%. When the timeouts were tripled, it decreased by 3.36%. Each station counts once, even if it returned all six minutes.
 
-| Timeout setting | Connect | Wait for data | Finish request | Stations that returned waveforms |
-|---|---:|---:|---:|---:|
-| Standard | 10 s | 20 s | 40 s | 5,243 |
-| Double | 20 s | 40 s | 80 s | 5,385 |
-| Triple | 30 s | 60 s | 120 s | 5,055 |
+| Request timeouts | Connect | Wait for data | Finish request | Stations that returned data | Share of expected stations |
+|---|---:|---:|---:|---:|---:|
+| Standard | 10 s | 20 s | 40 s | 5,117 of 5,480 | 93.4% |
+| Double | 20 s | 40 s | 80 s | 5,178 of 5,480 | 94.5% |
+| Triple | 30 s | 60 s | 120 s | 4,945 of 5,480 | 90.2% |
 
-The survey requested data at 00:00 and 12:00 UTC on November 27–29, 2026. At any one minute, the three settings requested different stations. A station could be online on one date and offline on another. These totals give no clear evidence that a shorter wait improves the chance of receiving a particular station. [Station counts](timeout_yield.tsv) · [Returns by date](available_stations_timeouts.tsv)
+## Which stations did we expect?
 
-## Comparing the same stations
+We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned HHZ or BHZ samples in any of the four minutes. That gave **5,480 expected stations**. The control used 100 s to connect, 200 s waiting for data and 400 s to finish each request. The control is repeated once per UTC day. This comparison uses the list from 2026-12-06.
 
-The daily control requests four randomly selected minutes, two from 14 days ago and two from 21 days ago. It allows ten times the standard timeouts. A permanent station joins the expected list if it returns HHZ or BHZ waveform samples at least once.
+The four UTC minutes were 2026-11-15 03:29, 2026-11-15 05:52, 2026-11-22 09:37, 2026-11-22 17:54.
 
-The four older minutes returned **5,480 distinct stations**. The weekly comparison is now requesting this list. [Expected stations](daily_expected_stations.tsv) · [Four control minutes and station counts](daily_control_minutes.tsv)
+All three settings started with the same list of 5,480 stations. We asked for waveforms at 00:00 and 12:00 UTC on 2026-11-27, 2026-11-28 and 2026-11-29. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.
 
-The weekly test requests that same list at the same six times under standard, double and triple timeouts. Each setting goes first twice. EarthScope is asked first, followed by the other federated archives for missing stations. [Download rules](../../guides/data-acquisition.md)
+The six searches started 1,142 waveform requests at standard timeouts, 953 at double and 910 at triple. A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. The 280 s budget stopped batches in 6, 6 and 6 of the six searches, respectively.
 
-![Broadband stations that returned waveforms in the November survey](available_stations.png)
+[Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)
 
-The map also includes a separate North American search. Across all searches 5,422 stations returned data, including 391 in the central United States. [Stations on the map](available_stations.tsv)
+## Why did the earlier test give different counts?
+
+In the November survey, standard timeouts returned 5,243 stations. Doubling the timeouts increased that count by 2.7% to 5,385. Tripling them decreased it by 3.6% to 5,055. Different stations were requested at a given minute under each setting. Those totals alone could not show whether a shorter timeout helped a particular station.
+
+[November survey counts](timeout_yield.tsv) · [Stations verified in the November survey](available_stations.png) · [Timing individual transfers](timed_transfers.tsv)
