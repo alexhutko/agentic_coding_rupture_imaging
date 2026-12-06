@@ -3,15 +3,15 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-06 02:40:01 UTC
-AI dollars, estimated  $712.17 cumulative | cap $1000
-AI time, estimated     max/standard 21.89 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              377.0986 core-h | now 23.1 busy | peak 50.9 | cap 50
+RUPTURE IMAGING   2026-12-06 02:50:00 UTC
+AI dollars, estimated  $713.56 cumulative | cap $1000
+AI time, estimated     max/standard 21.93 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              381.8912 core-h | now 26.4 busy | peak 50.9 | cap 50
 CPU allocation         28 reserved (28 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           355.13 GB | cap 500 GB
-AI estimate through    2026-12-06 02:39:46 UTC | unpriced or missing 0
+Project disk           356.47 GB | cap 500 GB
+AI estimate through    2026-12-06 02:49:59 UTC | unpriced or missing 0
 Active worker groups   28 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
@@ -29,7 +29,7 @@ Catalog validation     401/401 travel-time checks | 401/401 first-P window check
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
     rebuilt
                        edition
-W-phase windows        365/401 earthquakes checked | 340 accepted at +45 min
+W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -54,10 +54,10 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,507/1,838 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,765/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    21.89              597.95                 5,498
+max/standard                    21.93              599.34                 5,519
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 ```
