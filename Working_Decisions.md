@@ -1,5 +1,10 @@
 # Working decisions
 
+## 2026-12-06 23:08 UTC · Station weights and P travel times
+
+<!-- six-event station-treatment comparisons -->
+Tohoku, Gorkha, Wenchuan, Maule, Wharton Basin and Illapel now have the same six comparisons. Each holds the accepted stations fixed while testing trace normalization and weights, weights alone, or corrected P travel times. BP uses N=3. MUSIC uses the cross spectrum. Each event page identifies the origin of its travel-time correction. [Figures and movies](validation/station-treatments/README.md) · [Tohoku, North America (N=394)](validation/station-treatments/Tohoku/README.md)
+
 <!-- current matched waveform test -->
 **Download test in progress.** All three limits have been checked for 2 of the six minutes. For 2026-11-27 12:00 UTC, 4,956, 5,305 and 5,328 stations returned waveforms with 280, 560 and 840 seconds for the search. Each count is for that minute alone. [Control station list](validation/download-timeouts/expected_stations.tsv)
 <!-- end current matched waveform test -->
