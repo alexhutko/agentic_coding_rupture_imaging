@@ -3,7 +3,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 2H	8	AFAR0911	10.7914/SN/2H_2009	https://www.fdsn.org/networks/detail/2H_2009/
 6A	1	Walvis Ridge Passive Source Seismic Experiment	10.14470/1N134371	https://www.fdsn.org/networks/detail/6A_2010/
 6E	7	Nisyros network		https://www.fdsn.org/networks/detail/6E_2007/
-AF	2	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
+AF	3	AfricaArray	10.7914/SN/AF	https://www.fdsn.org/networks/detail/AF/
 AU	12	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 CB	17	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CK	4	CAREMON Central Asian Cross-border network		https://www.fdsn.org/networks/detail/CK/
