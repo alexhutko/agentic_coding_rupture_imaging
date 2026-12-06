@@ -43,7 +43,6 @@ def update():
         followup = STATE / "daily-station-map-followup"
         if current and published:
             if (coverage["search"] != "partial"
-                    or 4 * int(coverage["waveform_confirmed_stations"]) >= int(coverage["offered_stations"])
                     or (followup.exists() and followup.read_text().strip() == survey)):
                 return
         if not current or published:
