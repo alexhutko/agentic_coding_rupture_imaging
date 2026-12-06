@@ -31,9 +31,9 @@ Sorted by mag, ascending.
 | 2010-02-26 | [Katsuren haebaru Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) | 7.0 | 30 | 7 |
 | 2010-03-11 | [Santa Cruz Chile](../2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/README.md) | 7.0 | 18 | 4 |
 | 2010-06-16 | [Biak Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/README.md) | 7.0 | 26 | 6 |
-| 2010-08-04 | [Kimbe Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/README.md) | 7.0 | 26 | 6 |
-| 2010-09-03 | [Methven New Zealand](../2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/README.md) | 7.0 | 5 | 1 |
-| 2010-09-29 | [Near the south coast of Papua Indonesia](../2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/README.md) | 7.0 | 34 | 8 |
+| 2010-08-04 | [Kimbe Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/README.md) | 7.0 | 30 | 7 |
+| 2010-09-03 | [Methven New Zealand](../2010/2010_09_03_M7.0_Methven_New_Zealand_usp000hk46/README.md) | 7.0 | 10 | 2 |
+| 2010-09-29 | [Near the south coast of Papua Indonesia](../2010/2010_09_29_M7.0_Near_the_south_coast_of_Papua_Indonesia_usp000hmbq/README.md) | 7.0 | 38 | 9 |
 | 2011-01-01 | [El Hoyo Argentina](../2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/README.md) | 7.0 | 10 | 2 |
 | 2011-01-13 | [Tadine New Caledonia](../2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/README.md) | 7.0 | 5 | 1 |
 | 2011-07-10 | [Ishinomaki Japan](../2011/2011_07_10_M7.0_Ishinomaki_Japan_usp000j4gp/README.md) | 7.0 | 14 | 3 |
@@ -101,12 +101,12 @@ Sorted by mag, ascending.
 | 2008-04-12 | [Macquarie Island region](../2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) | 7.1 | 42 | 10 |
 | 2009-08-09 | [Yama Japan](../2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/README.md) | 7.1 | 10 | 2 |
 | 2010-01-03 | [Gizo Solomon Islands](../2010/2010_01_03_M7.1_Gizo_Solomon_Islands_usp000h5np/README.md) | 7.1 | 10 | 2 |
-| 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/README.md) | 7.1 | 14 | 3 |
+| 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/README.md) | 7.1 | 18 | 4 |
 | 2011-04-07 | [Ishinomaki Japan](../2011/2011_04_07_M7.1_Ishinomaki_Japan_usp000hzf6/README.md) | 7.1 | 14 | 3 |
 | 2011-08-20 | [Port Vila Vanuatu · Too few usable stations for an array](../2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/README.md) | 7.1 | 0 | 0 |
-| 2011-10-23 | [Van Turkey](../2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/README.md) | 7.1 | 26 | 6 |
-| 2011-12-14 | [Wau Papua New Guinea](../2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) | 7.1 | 18 | 4 |
-| 2012-02-02 | [Port Vila Vanuatu](../2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/README.md) | 7.1 | 14 | 3 |
+| 2011-10-23 | [Van Turkey](../2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/README.md) | 7.1 | 30 | 7 |
+| 2011-12-14 | [Wau Papua New Guinea](../2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) | 7.1 | 22 | 5 |
+| 2012-02-02 | [Port Vila Vanuatu](../2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/README.md) | 7.1 | 18 | 4 |
 | 2012-03-25 | [Constitucion Chile](../2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/README.md) | 7.1 | 14 | 3 |
 | 2012-12-10 | [Banda Sea](../2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/README.md) | 7.1 | 26 | 6 |
 | 2013-02-06 | [Lata Solomon Islands](../2013/2013_02_06_M7.1_Lata_Solomon_Islands_usc000f1se/README.md) | 7.1 | 10 | 2 |
@@ -168,9 +168,9 @@ Sorted by mag, ascending.
 | 2010-05-09 | [Meulaboh Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/README.md) | 7.2 | 30 | 7 |
 | 2010-05-27 | [Sola Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/README.md) | 7.2 | 30 | 7 |
 | 2011-01-02 | [Carahue Chile](../2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/README.md) | 7.2 | 14 | 3 |
-| 2011-01-18 | [Dalbandin Pakistan](../2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/README.md) | 7.2 | 22 | 5 |
+| 2011-01-18 | [Dalbandin Pakistan](../2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/README.md) | 7.2 | 26 | 6 |
 | 2011-08-20 | [Port Vila Vanuatu · Too few usable stations for an array](../2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/README.md) | 7.2 | 0 | 0 |
-| 2012-01-10 | [Off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | 7.2 | 26 | 6 |
+| 2012-01-10 | [Off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | 7.2 | 34 | 8 |
 | 2013-04-19 | [Kurilsk Russia](../2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 7.2 | 22 | 5 |
 | 2014-04-18 | [Coyuquilla Norte Mexico](../2014/2014_04_18_M7.2_Coyuquilla_Norte_Mexico_usb000pq41/README.md) | 7.2 | 18 | 4 |
 | 2015-12-07 | [Murghob Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | 7.2 | 26 | 6 |
@@ -196,8 +196,8 @@ Sorted by mag, ascending.
 | 2008-11-24 | [Milkovo Russia](../2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) | 7.3 | 46 | 11 |
 | 2009-05-28 | [Guanaja Honduras](../2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/README.md) | 7.3 | 10 | 2 |
 | 2009-11-09 | [Ba Fiji](../2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/README.md) | 7.3 | 34 | 8 |
-| 2010-07-18 | [New Britain region Papua New Guinea](../2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) | 7.3 | 30 | 7 |
-| 2010-07-23 | [Gadung Philippines](../2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/README.md) | 7.3 | 22 | 5 |
+| 2010-07-18 | [New Britain region Papua New Guinea](../2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) | 7.3 | 34 | 8 |
+| 2010-07-23 | [Gadung Philippines](../2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/README.md) | 7.3 | 26 | 6 |
 | 2010-08-10 | [Port Vila Vanuatu](../2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/README.md) | 7.3 | 10 | 2 |
 | 2010-12-25 | [Isangel Vanuatu](../2010/2010_12_25_M7.3_Isangel_Vanuatu_usp000hrw0/README.md) | 7.3 | 5 | 1 |
 | 2011-03-09 | [Funato Japan](../2011/2011_03_09_M7.3_Funato_Japan_usp000hvhj/README.md) | 7.3 | 10 | 2 |
@@ -243,7 +243,7 @@ Sorted by mag, ascending.
 | 2009-01-15 | [East of the Kuril Islands](../2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | 7.4 | 42 | 10 |
 | 2009-10-07 | [Sola Vanuatu](../2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/README.md) | 7.4 | 14 | 3 |
 | 2010-02-27 | [Lebu Chile](../2010/2010_02_27_M7.4_Lebu_Chile_usp000h7sq/README.md) | 7.4 | 10 | 2 |
-| 2010-12-21 | [Bonin Islands Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/README.md) | 7.4 | 34 | 8 |
+| 2010-12-21 | [Bonin Islands Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/README.md) | 7.4 | 42 | 10 |
 | 2011-10-21 | [Kermadec Islands region](../2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/README.md) | 7.4 | 14 | 3 |
 | 2012-03-20 | [Santiago Llano Grande Mexico](../2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/README.md) | 7.4 | 14 | 3 |
 | 2012-11-07 | [Champerico Guatemala](../2012/2012_11_07_M7.4_Champerico_Guatemala_usp000jv5f/README.md) | 7.4 | 18 | 4 |
@@ -272,8 +272,8 @@ Sorted by mag, ascending.
 | 2007-08-08 | [Rengasdengklok Indonesia](../2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) | 7.5 | 34 | 8 |
 | 2007-09-28 | [Volcano Islands Japan region](../2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) | 7.5 | 30 | 7 |
 | 2009-08-10 | [Bamboo Flat India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md) | 7.5 | 34 | 8 |
-| 2010-06-12 | [Nicobar Islands India region](../2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md) | 7.5 | 30 | 7 |
-| 2010-07-23 | [Panubigan Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/README.md) | 7.5 | 22 | 5 |
+| 2010-06-12 | [Nicobar Islands India region](../2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md) | 7.5 | 38 | 9 |
+| 2010-07-23 | [Panubigan Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/README.md) | 7.5 | 26 | 6 |
 | 2013-01-05 | [Edna Bay Alaska](../2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) | 7.5 | 22 | 5 |
 | 2014-04-19 | [Panguna Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | 14 | 3 |
 | 2015-03-29 | [Kokopo Papua New Guinea](../2015/2015_03_29_M7.5_Kokopo_Papua_New_Guinea_us10001rvu/README.md) | 7.5 | 22 | 5 |
@@ -354,8 +354,8 @@ Sorted by mag, ascending.
 | 2007-12-09 | [South of the Fiji Islands](../2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | 7.8 | 46 | 11 |
 | 2009-07-15 | [Te Anau New Zealand · Too few usable stations for an array](../2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md) | 7.8 | 0 | 0 |
 | 2009-10-07 | [Sola Vanuatu](../2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md) | 7.8 | 22 | 5 |
-| 2010-04-06 | [Sinabang Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 7.8 | 30 | 7 |
-| 2010-10-25 | [Sungai Penuh Indonesia](../2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md) | 7.8 | 22 | 5 |
+| 2010-04-06 | [Sinabang Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 7.8 | 38 | 9 |
+| 2010-10-25 | [Sungai Penuh Indonesia](../2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md) | 7.8 | 30 | 7 |
 | 2012-10-28 | [Prince Rupert Canada](../2012/2012_10_28_M7.8_Prince_Rupert_Canada_usp000juhz/README.md) | 7.8 | 26 | 6 |
 | 2015-04-25 | [Gorkha, Nepal](../2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/README.md) | 7.8 | 14 | 3 |
 | 2015-05-30 | [Bonin Islands Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 38 | 9 |
