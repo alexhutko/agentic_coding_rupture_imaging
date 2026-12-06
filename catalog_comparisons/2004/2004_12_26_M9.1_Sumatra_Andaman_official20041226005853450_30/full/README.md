@@ -1,10 +1,12 @@
-# 2004-12-26 · M9.1 Sumatra–Andaman
+# 2004-12-26 · M9.1 Great Sumatra-Andaman Islands
 
 2004-12-26. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md)
 
 ![Station arrays for Sumatra–Andaman](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_station_arrays.png)
+
+![Radial migration for each array and method](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_rupture_velocity.png)
 
 Rupture migration by array · [BP](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_BP_fig5_arrays.pdf) · [MUSIC](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_MUSIC_fig5_arrays.pdf) · [CS](2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_CS_fig5_arrays.pdf)
 

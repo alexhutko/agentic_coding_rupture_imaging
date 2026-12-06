@@ -6,6 +6,8 @@
 
 ![Station arrays for Levuka Fiji](2004_07_15_M7.1_Levuka_Fiji_usp000d06s_station_arrays.png)
 
+![Radial migration for each array and method](2004_07_15_M7.1_Levuka_Fiji_usp000d06s_rupture_velocity.png)
+
 Rupture migration by array · [BP](2004_07_15_M7.1_Levuka_Fiji_usp000d06s_BP_fig5_arrays.pdf) · [MUSIC](2004_07_15_M7.1_Levuka_Fiji_usp000d06s_MUSIC_fig5_arrays.pdf) · [CS](2004_07_15_M7.1_Levuka_Fiji_usp000d06s_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

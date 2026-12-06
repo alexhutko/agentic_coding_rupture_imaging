@@ -6,6 +6,8 @@
 
 ![Station arrays for Nabire Indonesia](2004_11_26_M7.1_Nabire_Indonesia_usp000d975_station_arrays.png)
 
+![Radial migration for each array and method](2004_11_26_M7.1_Nabire_Indonesia_usp000d975_rupture_velocity.png)
+
 Rupture migration by array · [BP](2004_11_26_M7.1_Nabire_Indonesia_usp000d975_BP_fig5_arrays.pdf) · [MUSIC](2004_11_26_M7.1_Nabire_Indonesia_usp000d975_MUSIC_fig5_arrays.pdf) · [CS](2004_11_26_M7.1_Nabire_Indonesia_usp000d975_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
