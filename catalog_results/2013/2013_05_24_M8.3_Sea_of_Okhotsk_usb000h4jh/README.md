@@ -1,10 +1,10 @@
-# 2013-05-24 · M8.3 Sea of Okhotsk
+# M8.3 Sea of Okhotsk · 2013-05-24
 
 Origin 2013-05-24T05:44:48.980000Z at 54.892°, 153.221°, depth 598.1 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usb000h4jh) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.pdf)
 
 ![Stations retained by each array](Sea_of_Okhotsk_station_arrays.png)
 
-Station coverage for the M8.3 Sea of Okhotsk earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Sea_of_Okhotsk_station_arrays.pdf)
+Station coverage for the M8.3 Sea of Okhotsk earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sea_of_Okhotsk_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_EU_az325.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 18 isolated maxima from 11 to 31 s, weighted by beam power. Its slope is 4.06 km/s and its free intercept is 11.5 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 304. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 18 isolated maxima from 11 to 31 s, weighted by beam power. Its slope is 4.06 km/s and its free intercept is 11.5 km. Each curve in panel c is normalized to its own maximum. Europe (azimuth 325°). N stations = 304. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_EU_az325.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_AK_az050.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 10 isolated maxima from 19 to 28 s, weighted by beam power. Its slope is 0.13 km/s and its free intercept is 90.5 km. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 50°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The dashed line fits epicentral distance at 10 isolated maxima from 19 to 28 s, weighted by beam power. Its slope is 0.13 km/s and its free intercept is 90.5 km. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 50°). N stations = 80. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_AK_az050.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_AS_az245.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 245°). N stations = 71. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 245°). N stations = 71. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_AS_az245.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_AU_az190.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 190°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 190°). N stations = 11. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_AU_az190.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted sta
 
 **[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_WA_az321.pdf)**
 
-Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 321°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 321°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Sea_of_Okhotsk_fig3_velocity_WA_az321.pdf)**
 
@@ -131,3 +131,27 @@ Sea of Okhotsk. Figure 4. Observed beam power (left) and the response to a point
 **[Animation](Sea_of_Okhotsk_anim_WA_az321.mp4)**
 
 Movie. Sea of Okhotsk. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. West Asia (azimuth 321°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+## East Asia (azimuth 257°) (N=47)
+
+N stations = 47. P-wave passband 0.25–1 Hz. Ordinary iasp91 P times. No tested correction for this event, array and band.
+
+**[Stations and P seismograms](Sea_of_Okhotsk_fig1_data_EA_az257.pdf)**
+
+Figure 1. Vertical P seismograms for Sea of Okhotsk. The map colors accepted stations by 0.02–1 Hz first-P correlation with the stack of the other stations. Shading marks the correlation window on the aligned traces. Panels b and c show the same 17 stations sampled by distance at the imaging band. Panels d and e show 12 traces sampled across the accepted CCC range and the mean of all 47 peak-normalized traces (black). All four panels span −5 to +30 s. East Asia (azimuth 257°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Beam power and source locations](Sea_of_Okhotsk_fig2_summary_EA_az257.pdf)**
+
+Figure 2. Sea of Okhotsk. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 257°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Rupture migration](Sea_of_Okhotsk_fig3_velocity_EA_az257.pdf)**
+
+Figure 3. Sea of Okhotsk. The curve is the signed Nth-root peak beam power normalized to its maximum. No source maximum passed the isolation and power criteria, so this array gives no estimate of rupture velocity. East Asia (azimuth 257°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Source snapshots and array response](Sea_of_Okhotsk_fig4_arf_EA_az257.pdf)**
+
+Sea of Okhotsk. Figure 4. Observed beam power (left) and the response to a point source at the hypocenter (right). The synthetic P pulse is a triangle 5 s wide, filtered and stacked with the observed array geometry. Top maps show time-integrated power, each scaled to its maximum. Each column shows local maxima of its own power history. Open circles below identify the maps above, including each series’ 100% maximum. Up to six pulses separated by at least 7.5 s are shown. Additional pulses must reach 5% after origin. Snapshot color and printed percentages are relative to the maximum over all times in that column. The final snapshot in each series carries a distance scale. East Asia (azimuth 257°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+
+**[Animation](Sea_of_Okhotsk_anim_EA_az257.mp4)**
+
+Movie. Sea of Okhotsk. The opening and closing frames show time-integrated relative beam power. Between them, the left map shows the observations and the right map the point-source response at one-second intervals. Stars identify the epicenter. The arrow points toward the regional array. An open circle marks an isolated observed peak above the plotting threshold, or a point-source peak above the same fraction of its own maximum. A small solid dot marks the maximum in other frames. A dot in the lower left margin denotes an identically zero field with no unique location. The traces below show peak power relative to the maximum over time for each column. East Asia (azimuth 257°). N stations = 47. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.

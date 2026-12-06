@@ -4,7 +4,7 @@ Origin 2013-11-25T06:27:33.300000Z at -53.945°, -55.003°, depth 11.8 km. [USGS
 
 ![Stations retained by each array](Falkland_Islands_region_station_arrays.png)
 
-Station coverage for the M7.0 Falkland Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Falkland_Islands_region_station_arrays.pdf)
+Station coverage for the M7.0 Falkland Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Falkland_Islands_region_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Falkland Islands region. The map colors acc
 
 **[Beam power and source locations](Falkland_Islands_region_fig2_summary_SA_az350.pdf)**
 
-Figure 2. Falkland Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 350°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Falkland Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 350°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Falkland_Islands_region_fig3_velocity_SA_az350.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Falkland Islands region. The map colors acc
 
 **[Beam power and source locations](Falkland_Islands_region_fig2_summary_AF_az055.pdf)**
 
-Figure 2. Falkland Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 55°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Falkland Islands region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Africa (azimuth 55°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Falkland_Islands_region_fig3_velocity_AF_az055.pdf)**
 
