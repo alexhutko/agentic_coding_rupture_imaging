@@ -8,15 +8,17 @@ Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Colors identify
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 142.5° | 7.836 | 50.3% |
-| +30 min | 28 | 53.1° | 7.853 | 43.1% |
-| +45 min | 32 | 33.7° | 7.855 | 43.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 142.5° | 7.836 | 7.8 | 50.3% |
+| +30 min | 28 | 53.1° | 7.853 | 7.8 | 43.1% |
+| +45 min | 32 | 33.7° | 7.855 | 7.8 | 43.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000778i&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/README.md)
 

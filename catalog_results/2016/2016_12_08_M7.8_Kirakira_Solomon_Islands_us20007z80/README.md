@@ -8,15 +8,17 @@ Station coverage for the M7.8 Kirakira Solomon Islands earthquake. Color gives t
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 15 | 81.6° | 7.801 | 92.2% |
-| +30 min | 28 | 81.6° | 7.805 | 87.0% |
-| +45 min | 35 | 81.6° | 7.799 | 85.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 15 | 81.6° | 7.801 | 7.8 | 92.2% |
+| +30 min | 28 | 81.6° | 7.805 | 7.8 | 87.0% |
+| +45 min | 35 | 81.6° | 7.799 | 7.8 | 85.9% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20007z80&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md)
 

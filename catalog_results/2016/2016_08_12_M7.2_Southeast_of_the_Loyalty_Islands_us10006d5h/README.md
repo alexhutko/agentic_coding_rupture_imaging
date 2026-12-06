@@ -8,15 +8,17 @@ Station coverage for the M7.2 Southeast of the Loyalty Islands earthquake. Color
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 12 | 95.6° | 7.376 | 87.6% |
-| +45 min | 13 | 72.9° | 7.370 | 86.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 7.2 | — |
+| +30 min | 12 | 95.6° | 7.376 | 7.2 | 87.6% |
+| +45 min | 13 | 72.9° | 7.370 | 7.2 | 86.7% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10006d5h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md)
 
