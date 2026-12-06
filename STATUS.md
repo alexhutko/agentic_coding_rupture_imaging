@@ -3,16 +3,16 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-06 01:50:00 UTC
-AI dollars, estimated  $700.65 cumulative | cap $1000
-AI time, estimated     max/standard 21.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              358.9188 core-h | now 19.7 busy | peak 50.9 | cap 50
-CPU allocation         22 reserved (22 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 02:00:00 UTC
+AI dollars, estimated  $704.26 cumulative | cap $1000
+AI time, estimated     max/standard 21.62 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              361.3764 core-h | now 15.9 busy | peak 50.9 | cap 50
+CPU allocation         19 reserved (19 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           349.37 GB | cap 500 GB
-AI estimate through    2026-12-06 01:49:53 UTC | unpriced or missing 0
-Active worker groups   22 | within limits | reasoning floor xhigh; validation and
+Project disk           350.55 GB | cap 500 GB
+AI estimate through    2026-12-06 01:58:58 UTC | unpriced or missing 0
+Active worker groups   19 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -29,7 +29,7 @@ Catalog validation     401/401 travel-time checks | 401/401 first-P window check
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
     rebuilt
                        edition
-W-phase windows        182/401 earthquakes checked | 172 accepted at +45 min
+W-phase windows        224/401 earthquakes checked | 210 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -54,10 +54,10 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      416/1,838 arrays compared at N=1, 2 and 3.
+BP stacking roots      740/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    21.51              586.43                 5,373
+max/standard                    21.62              590.04                 5,402
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 ```
