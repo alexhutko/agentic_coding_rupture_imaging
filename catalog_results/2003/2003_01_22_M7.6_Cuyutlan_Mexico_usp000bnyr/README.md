@@ -4,7 +4,7 @@ Origin 2003-01-22T02:06:34.610000Z at 18.770°, -104.104°, depth 24.0 km. [USGS
 
 ![Stations retained by each array](Cuyutlan_Mexico_station_arrays.png)
 
-Station coverage for the M7.6 Cuyutlan Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Cuyutlan_Mexico_station_arrays.pdf)
+Station coverage for the M7.6 Cuyutlan Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Cuyutlan_Mexico_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted st
 
 **[Beam power and source locations](Cuyutlan_Mexico_fig2_summary_EU_az030.pdf)**
 
-Figure 2. Cuyutlan Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Cuyutlan Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 30°). N stations = 19. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Cuyutlan_Mexico_fig3_velocity_EU_az030.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted st
 
 **[Beam power and source locations](Cuyutlan_Mexico_fig2_summary_SA_az125.pdf)**
 
-Figure 2. Cuyutlan Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 125°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Cuyutlan Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. South America (azimuth 125°). N stations = 60. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Cuyutlan_Mexico_fig3_velocity_SA_az125.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Cuyutlan Mexico. The map colors accepted st
 
 **[Beam power and source locations](Cuyutlan_Mexico_fig2_summary_AK_az330.pdf)**
 
-Figure 2. Cuyutlan Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 330°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Cuyutlan Mexico. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Alaska (azimuth 330°). N stations = 50. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Cuyutlan_Mexico_fig3_velocity_AK_az330.pdf)**
 

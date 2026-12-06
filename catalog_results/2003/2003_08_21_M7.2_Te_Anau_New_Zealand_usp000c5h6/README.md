@@ -4,7 +4,7 @@ Origin 2003-08-21T12:12:49.790000Z at -45.104°, 167.144°, depth 28.0 km. [USGS
 
 ![Stations retained by each array](Te_Anau_New_Zealand_station_arrays.png)
 
-Station coverage for the M7.2 Te Anau New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Te_Anau_New_Zealand_station_arrays.pdf)
+Station coverage for the M7.2 Te Anau New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Te_Anau_New_Zealand_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_08_21_M7.2_Te_Anau_New_Zealand_usp000c5h6/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Te Anau New Zealand. The map colors accepte
 
 **[Beam power and source locations](Te_Anau_New_Zealand_fig2_summary_JP_az340.pdf)**
 
-Figure 2. Te Anau New Zealand. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 340°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Te Anau New Zealand. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. East Asia (azimuth 340°). N stations = 28. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Te_Anau_New_Zealand_fig3_velocity_JP_az340.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Te Anau New Zealand. The map colors accepte
 
 **[Beam power and source locations](Te_Anau_New_Zealand_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Te Anau New Zealand. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 17. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Te Anau New Zealand. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 17. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Te_Anau_New_Zealand_fig3_velocity_GLOBAL_LF.pdf)**
 
