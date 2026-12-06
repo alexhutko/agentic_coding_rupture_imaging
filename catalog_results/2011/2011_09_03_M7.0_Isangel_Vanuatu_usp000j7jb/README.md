@@ -6,6 +6,18 @@ Origin 2011-09-03T22:55:40.920000Z at -20.671°, 169.716°, depth 185.1 km. [USG
 
 Station coverage for the M7.0 Isangel Vanuatu earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Isangel_Vanuatu_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — |
+| +30 min | 9 | 148.9° | 6.966 | 65.1% |
+| +45 min | 11 | 143.0° | 6.959 | 51.0% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

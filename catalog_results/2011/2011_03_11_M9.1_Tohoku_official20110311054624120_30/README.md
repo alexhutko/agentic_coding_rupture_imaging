@@ -1,10 +1,22 @@
-# 2011-03-11 · M9.1 Great Tohoku, Japan
+# M9.1 Great Tohoku, Japan · 2011-03-11
 
 Origin 2011-03-11T05:46:24.120000Z at 38.297°, 142.373°, depth 29.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20110311054624120_30) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.pdf)
 
 ![Stations retained by each array](Tohoku_station_arrays.png)
 
 Station coverage for the M9.1 Tohoku, Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Tohoku_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 8 | 108.6° | 9.087 | 85.0% |
+| +30 min | 40 | 47.8° | 9.047 | 65.3% |
+| +45 min | 63 | 29.6° | 9.036 | 69.9% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2011_03_11_M9.1_Tohoku_official20110311054624120_30/2011_03_11_M9.1_Tohoku_official20110311054624120_30_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/README.md)
 

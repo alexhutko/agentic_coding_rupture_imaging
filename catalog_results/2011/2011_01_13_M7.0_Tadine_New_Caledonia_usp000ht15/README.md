@@ -6,6 +6,18 @@ Origin 2011-01-13T16:16:41.540000Z at -20.628°, 168.471°, depth 9.0 km. [USGS 
 
 Station coverage for the M7.0 Tadine New Caledonia earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Tadine_New_Caledonia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — |
+| +30 min | 8 | 135.6° | 7.082 | 87.4% |
+| +45 min | 9 | 135.6° | 7.081 | 85.5% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

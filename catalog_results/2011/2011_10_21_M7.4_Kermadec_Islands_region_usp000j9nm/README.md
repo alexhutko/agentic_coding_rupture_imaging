@@ -6,6 +6,18 @@ Origin 2011-10-21T17:57:16.100000Z at -28.993°, -176.238°, depth 33.0 km. [USG
 
 Station coverage for the M7.4 Kermadec Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kermadec_Islands_region_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — |
+| +30 min | 14 | 68.8° | 7.429 | 74.5% |
+| +45 min | 13 | 96.9° | 7.420 | 75.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm/full/README.md)
 
 Kermadec Islands region. Figure 5. All arrays for the event of 2011-10-21T17:57:16 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Kermadec_Islands_region_fig5_arrays.pdf)

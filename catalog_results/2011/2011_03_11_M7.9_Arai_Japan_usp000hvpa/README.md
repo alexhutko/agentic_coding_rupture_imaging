@@ -6,6 +6,18 @@ Origin 2011-03-11T06:15:40.280000Z at 36.281°, 141.111°, depth 42.6 km. [USGS 
 
 Station coverage for the M7.9 Arai Japan earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Arai_Japan_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — |
+| +30 min | 0 | — | insufficient records | — |
+| +45 min | 0 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2011_03_11_M7.9_Arai_Japan_usp000hvpa/2011_03_11_M7.9_Arai_Japan_usp000hvpa_W_phase_station_fits.png)
+
+Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2011_03_11_M7.9_Arai_Japan_usp000hvpa/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

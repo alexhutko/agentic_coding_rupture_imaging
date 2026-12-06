@@ -6,6 +6,18 @@ Origin 2011-01-01T09:56:58.120000Z at -26.803°, -63.136°, depth 576.8 km. [USG
 
 Station coverage for the M7.0 El Hoyo Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](El_Hoyo_Argentina_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | — |
+| +30 min | 4 | — | insufficient records | — |
+| +45 min | 6 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md)
 
 El Hoyo Argentina. Figure 5. All arrays for the event of 2011-01-01T09:56:58 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](El_Hoyo_Argentina_fig5_arrays.pdf)
