@@ -6,6 +6,18 @@ Origin 2002-01-02T17:22:48.760000Z at -17.600°, 167.856°, depth 21.0 km. [USGS
 
 Station coverage for the M7.2 Port Vila Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Port_Vila_Vanuatu_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 1 | — | insufficient records | — |
+| +30 min | 1 | — | insufficient records | — |
+| +45 min | 2 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/full/README.md)
 
 Port Vila Vanuatu. Figure 5. All arrays for the event of 2002-01-02T17:22:48 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Port_Vila_Vanuatu_fig5_arrays.pdf)

@@ -1,10 +1,22 @@
-# 2002-11-03 · M7.9 Denali Fault, Alaska
+# M7.9 Denali Fault, Alaska · 2002-11-03
 
 Origin 2002-11-03T22:12:41.518000Z at 63.514°, -147.453°, depth 4.2 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/ak002e435qpj) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.pdf)
 
 ![Stations retained by each array](Denali_station_arrays.png)
 
 Station coverage for the M7.9 Denali, Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Denali_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | — |
+| +30 min | 17 | 55.8° | 8.238 | 57.0% |
+| +45 min | 31 | 46.9° | 8.161 | 55.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.md)
 
