@@ -328,24 +328,20 @@ Sorted by figures, ascending.
 | 2004-11-28 | [Nemuro Japan](../2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/README.md) | 7.0 | 34 | 8 |
 | 2005-08-16 | [Ishinomaki Japan](../2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/README.md) | 7.2 | 34 | 8 |
 | 2005-11-14 | [Kamaishi Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) | 7.0 | 34 | 8 |
-| 2006-05-03 | [Tonga](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 34 | 8 |
 | 2006-05-16 | [Kermadec Islands region](../2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/README.md) | 7.4 | 34 | 8 |
 | 2006-12-26 | [Hengchun Taiwan](../2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) | 7.1 | 34 | 8 |
 | 2007-08-08 | [Rengasdengklok Indonesia](../2007/2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k/README.md) | 7.5 | 34 | 8 |
 | 2007-09-12 | [Bengkulu](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md) | 8.4 | 34 | 8 |
-| 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 34 | 8 |
 | 2009-08-10 | [Bamboo Flat India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md) | 7.5 | 34 | 8 |
 | 2009-11-09 | [Ba Fiji](../2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/README.md) | 7.3 | 34 | 8 |
 | 2010-07-18 | [New Britain region Papua New Guinea](../2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) | 7.3 | 34 | 8 |
 | 2012-01-10 | [Off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | 7.2 | 34 | 8 |
-| 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 34 | 8 |
 | 2012-08-31 | [Sulangan Philippines](../2012/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/README.md) | 7.6 | 34 | 8 |
 | 2013-04-06 | [Abepura Indonesia](../2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/README.md) | 7.0 | 34 | 8 |
 | 2015-07-27 | [Abepura Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 7.0 | 34 | 8 |
 | 2017-07-17 | [Komandorskiye Ostrova Russia region](../2017/2017_07_17_M7.7_Komandorskiye_Ostrova_Russia_region_us20009x42/README.md) | 7.7 | 34 | 8 |
 | 2018-08-19 | [Fiji](../2018/2018_08_19_M8.2_Fiji_us1000gcii/README.md) | 8.2 | 34 | 8 |
 | 2018-08-29 | [Tadine New Caledonia](../2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md) | 7.1 | 34 | 8 |
-| 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 34 | 8 |
 | 2018-12-20 | [Ust Kamchatsk Staryy Russia](../2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/README.md) | 7.3 | 34 | 8 |
 | 2019-07-14 | [Sofifi Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | 7.2 | 34 | 8 |
 | 2021-03-04 | [Kermadec Islands New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 34 | 8 |
@@ -354,9 +350,8 @@ Sorted by figures, ascending.
 | 2026-10-22 | [Nagqu China](../2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/README.md) | 7.0 | 34 | 8 |
 | 2004-09-05 | [Shing Japan](../2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/README.md) | 7.4 | 38 | 9 |
 | 2005-07-24 | [Nicobar Islands India region](../2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/README.md) | 7.2 | 38 | 9 |
-| 2005-10-08 | [Muzaffar b d Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 38 | 9 |
-| 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 38 | 9 |
 | 2007-04-01 | [Solomon Islands](../2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.md) | 8.1 | 38 | 9 |
+| 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 38 | 9 |
 | 2008-11-16 | [Gorontalo Indonesia](../2008/2008_11_16_M7.4_Gorontalo_Indonesia_usp000gnur/README.md) | 7.4 | 38 | 9 |
 | 2009-02-11 | [Sarangani Philippines](../2009/2009_02_11_M7.2_Sarangani_Philippines_usp000gtnc/README.md) | 7.2 | 38 | 9 |
 | 2010-04-06 | [Sinabang Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 7.8 | 38 | 9 |
@@ -366,7 +361,6 @@ Sorted by figures, ascending.
 | 2014-11-15 | [Ternate Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 38 | 9 |
 | 2015-02-27 | [Maumere Indonesia](../2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) | 7.0 | 38 | 9 |
 | 2015-05-12 | [Nepal](../2015/2015_05_12_M7.3_Nepal_us20002ejl/README.md) | 7.3 | 38 | 9 |
-| 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 38 | 9 |
 | 2018-02-25 | [Tari Papua New Guinea](../2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md) | 7.5 | 38 | 9 |
 | 2018-12-11 | [South Sandwich Islands region](../2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/README.md) | 7.1 | 38 | 9 |
 | 2018-12-29 | [Pondaguitan Philippines](../2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/README.md) | 7.0 | 38 | 9 |
@@ -376,6 +370,7 @@ Sorted by figures, ascending.
 | 2021-03-04 | [Gisborne New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/README.md) | 7.3 | 38 | 9 |
 | 2026-11-30 | [Attu Station Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) | 7.4 | 38 | 9 |
 | 2004-09-05 | [Shing Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) | 7.2 | 42 | 10 |
+| 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 42 | 10 |
 | 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 42 | 10 |
 | 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.md) | 8.1 | 42 | 10 |
 | 2007-09-12 | [Sungai Penuh Indonesia](../2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/README.md) | 7.9 | 42 | 10 |
@@ -390,11 +385,15 @@ Sorted by figures, ascending.
 | 2009-01-15 | [East of the Kuril Islands](../2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) | 7.4 | 42 | 10 |
 | 2010-12-21 | [Bonin Islands Japan region](../2010/2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97/README.md) | 7.4 | 42 | 10 |
 | 2011-03-11 | [Great Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.md) | 9.1 | 42 | 10 |
+| 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 42 | 10 |
 | 2015-05-30 | [Bonin Islands Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 42 | 10 |
 | 2018-01-23 | [Chiniak Alaska](../2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) | 7.9 | 42 | 10 |
+| 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 42 | 10 |
 | 2019-11-14 | [Ternate Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/README.md) | 7.1 | 42 | 10 |
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) | 7.5 | 42 | 10 |
+| 2005-10-08 | [Muzaffar b d Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 46 | 11 |
 | 2006-01-02 | [Fiji region](../2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/README.md) | 7.2 | 46 | 11 |
+| 2006-05-03 | [Tonga](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 46 | 11 |
 | 2007-12-09 | [South of the Fiji Islands](../2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | 7.8 | 46 | 11 |
 | 2007-12-19 | [Adak Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/README.md) | 7.2 | 46 | 11 |
 | 2008-11-24 | [Milkovo Russia](../2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) | 7.3 | 46 | 11 |
@@ -404,6 +403,7 @@ Sorted by figures, ascending.
 | 2009-02-18 | [Kermadec Islands region](../2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) | 7.0 | 50 | 12 |
 | 2016-01-30 | [Milkovo Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) | 7.2 | 50 | 12 |
 | 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 50 | 12 |
+| 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 50 | 12 |
 | 2018-11-30 | [Point MacKenzie Alaska](../2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/README.md) | 7.1 | 50 | 12 |
 | 2018-12-05 | [Tadine New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 50 | 12 |
 | 2008-03-20 | [Hotan China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) | 7.2 | 54 | 13 |

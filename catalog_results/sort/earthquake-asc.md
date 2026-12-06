@@ -142,7 +142,7 @@ Sorted by earthquake, ascending.
 | 2023-04-14 | [Java Indonesia](../2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/README.md) | 7.0 | 14 | 3 |
 | 2002-03-03 | [Jurm Afghanistan](../2002/2002_03_03_M7.4_Jurm_Afghanistan_usp000azhc/README.md) | 7.4 | 22 | 5 |
 | 2026-06-07 | [Kablalan Philippines](../2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/README.md) | 7.8 | 22 | 5 |
-| 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 38 | 9 |
+| 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 50 | 12 |
 | 2022-09-10 | [Kainantu Papua New Guinea](../2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) | 7.6 | 5 | 1 |
 | 2005-11-14 | [Kamaishi Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) | 7.0 | 34 | 8 |
 | 2011-03-11 | [Kamaishi Japan](../2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/README.md) | 7.7 | 5 | 1 |
@@ -221,7 +221,7 @@ Sorted by earthquake, ascending.
 | 2026-04-20 | [Miyako Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/README.md) | 7.4 | 18 | 4 |
 | 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 22 | 5 |
 | 2015-12-07 | [Murghob Tajikistan](../2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) | 7.2 | 26 | 6 |
-| 2005-10-08 | [Muzaffar b d Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 38 | 9 |
+| 2005-10-08 | [Muzaffar b d Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 46 | 11 |
 | 2004-02-05 | [Nabire Indonesia](../2004/2004_02_05_M7.0_Nabire_Indonesia_usp000ckg7/README.md) | 7.0 | 22 | 5 |
 | 2004-11-26 | [Nabire Indonesia](../2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/README.md) | 7.1 | 22 | 5 |
 | 2026-10-22 | [Nagqu China](../2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/README.md) | 7.0 | 34 | 8 |
@@ -255,7 +255,7 @@ Sorted by earthquake, ascending.
 | 2016-07-29 | [Pagan region Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/README.md) | 7.7 | 50 | 12 |
 | 2005-02-05 | [Palimbang Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/README.md) | 7.1 | 30 | 7 |
 | 2019-02-22 | [Palora Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 30 | 7 |
-| 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 34 | 8 |
+| 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 42 | 10 |
 | 2025-03-30 | [Pangai Tonga](../2025/2025_03_30_M7.0_Pangai_Tonga_us7000pntq/README.md) | 7.0 | 10 | 2 |
 | 2014-04-11 | [Panguna Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) | 7.1 | 26 | 6 |
 | 2014-04-19 | [Panguna Papua New Guinea](../2014/2014_04_19_M7.5_Panguna_Papua_New_Guinea_usb000pr89/README.md) | 7.5 | 18 | 4 |
@@ -388,12 +388,12 @@ Sorted by earthquake, ascending.
 | 2007-01-21 | [Ternate Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) | 7.5 | 26 | 6 |
 | 2014-11-15 | [Ternate Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 38 | 9 |
 | 2019-11-14 | [Ternate Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/README.md) | 7.1 | 42 | 10 |
-| 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 38 | 9 |
+| 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 42 | 10 |
 | 2003-05-26 | [Tobelo Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/README.md) | 7.0 | 22 | 5 |
 | 2023-01-18 | [Tobelo Indonesia](../2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) | 7.0 | 5 | 1 |
 | 2007-11-14 | [Tocopilla Chile](../2007/2007_11_14_M7.7_Tocopilla_Chile_usp000fshy/README.md) | 7.7 | 22 | 5 |
 | 2003-09-25 | [Tokachi-Oki](../2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.md) | 8.16 | 26 | 6 |
-| 2006-05-03 | [Tonga](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 34 | 8 |
+| 2006-05-03 | [Tonga](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 46 | 11 |
 | 2018-12-20 | [Ust Kamchatsk Staryy Russia](../2018/2018_12_20_M7.3_Ust_Kamchatsk_Staryy_Russia_us2000ivfw/README.md) | 7.3 | 34 | 8 |
 | 2013-05-23 | [Vaini Tonga](../2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) | 7.4 | 14 | 3 |
 | 2011-10-23 | [Van Turkey](../2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/README.md) | 7.1 | 30 | 7 |
@@ -402,8 +402,8 @@ Sorted by earthquake, ascending.
 | 2000-03-28 | [Volcano Islands Japan region](../2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md) | 7.6 | 26 | 6 |
 | 2007-09-28 | [Volcano Islands Japan region](../2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) | 7.5 | 30 | 7 |
 | 2011-12-14 | [Wau Papua New Guinea](../2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) | 7.1 | 22 | 5 |
-| 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 34 | 8 |
-| 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 34 | 8 |
+| 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 38 | 9 |
+| 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 42 | 10 |
 | 2012-04-11 | [Wharton Basin Aftershock](../2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md) | 8.2 | 14 | 3 |
 | 2009-08-09 | [Yama Japan](../2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/README.md) | 7.1 | 10 | 2 |
 | 2005-09-26 | [Yurimaguas Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) | 7.5 | 26 | 6 |

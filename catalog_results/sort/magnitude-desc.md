@@ -10,7 +10,7 @@ Sorted by mag, descending.
 | 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) | 9.1 | 22 | 5 |
 | 2025-07-29 | [Kamchatka Peninsula, Russia](../2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md) | 8.8 | 18 | 4 |
 | 2010-02-27 | [Maule, Chile](../2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) | 8.8 | 30 | 7 |
-| 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 34 | 8 |
+| 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 42 | 10 |
 | 2005-03-28 | [Nias–Simeulue, Indonesia](../2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) | 8.6 | 18 | 4 |
 | 2007-09-12 | [Bengkulu](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md) | 8.4 | 34 | 8 |
 | 2001-06-23 | [Arequipa, Peru](../2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/README.md) | 8.4 | 14 | 3 |
@@ -32,7 +32,7 @@ Sorted by mag, descending.
 | 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) | 8.0 | 26 | 6 |
 | 2013-02-06 | [Santa Cruz Islands](../2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.md) | 8.0 | 10 | 2 |
 | 2007-08-15 | [Pisco, Peru](../2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/README.md) | 8.0 | 18 | 4 |
-| 2006-05-03 | [Tonga](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 34 | 8 |
+| 2006-05-03 | [Tonga](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 46 | 11 |
 | 2000-11-16 | [New Ireland](../2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/README.md) | 8.0 | 14 | 3 |
 | 2018-09-06 | [Levuka Fiji](../2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md) | 7.9 | 30 | 7 |
 | 2018-01-23 | [Chiniak Alaska](../2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) | 7.9 | 42 | 10 |
@@ -40,7 +40,7 @@ Sorted by mag, descending.
 | 2016-12-17 | [Kokopo Papua New Guinea](../2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 7.9 | 10 | 2 |
 | 2014-06-23 | [Rat Islands Aleutian Islands Alaska](../2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) | 7.9 | 26 | 6 |
 | 2011-03-11 | [Arai Japan](../2011/2011_03_11_M7.9_Arai_Japan_usp000hvpa/README.md) | 7.9 | 5 | 1 |
-| 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 34 | 8 |
+| 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 38 | 9 |
 | 2007-09-12 | [Sungai Penuh Indonesia](../2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/README.md) | 7.9 | 42 | 10 |
 | 2002-11-03 | [Denali Fault, Alaska](../2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.md) | 7.9 | 30 | 7 |
 | 2000-06-18 | [South Indian Ocean](../2000/2000_06_18_M7.9_South_Indian_Ocean_usp0009ut0/README.md) | 7.9 | 22 | 5 |
@@ -51,7 +51,7 @@ Sorted by mag, descending.
 | 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md) | 7.8 | 14 | 3 |
 | 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md) | 7.8 | 18 | 4 |
 | 2016-12-08 | [Kirakira Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 7.8 | 5 | 1 |
-| 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 38 | 9 |
+| 2016-11-13 | [Kaikōura, New Zealand](../2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 50 | 12 |
 | 2016-04-16 | [Muisne Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) | 7.8 | 22 | 5 |
 | 2016-03-02 | [Southwest of Sumatra Indonesia](../2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) | 7.8 | 22 | 5 |
 | 2015-05-30 | [Bonin Islands Japan region](../2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) | 7.8 | 42 | 10 |
@@ -109,9 +109,9 @@ Sorted by mag, descending.
 | 2010-07-23 | [Bantogon Philippines](../2010/2010_07_23_M7.6_Bantogon_Philippines_usp000hgmh/README.md) | 7.6 | 5 | 1 |
 | 2009-09-30 | [Pariaman Indonesia](../2009/2009_09_30_M7.6_Pariaman_Indonesia_usp000h237/README.md) | 7.6 | 26 | 6 |
 | 2009-03-19 | [Ohonua Tonga](../2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/README.md) | 7.6 | 22 | 5 |
-| 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 38 | 9 |
+| 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 42 | 10 |
 | 2006-01-27 | [Ambon Indonesia](../2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) | 7.6 | 30 | 7 |
-| 2005-10-08 | [Muzaffar b d Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 38 | 9 |
+| 2005-10-08 | [Muzaffar b d Pakistan](../2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 46 | 11 |
 | 2005-09-09 | [Kokopo Papua New Guinea](../2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/README.md) | 7.6 | 30 | 7 |
 | 2003-08-04 | [Scotia Sea](../2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/README.md) | 7.6 | 10 | 2 |
 | 2003-07-15 | [Carlsberg Ridge](../2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/README.md) | 7.6 | 26 | 6 |
@@ -131,7 +131,7 @@ Sorted by mag, descending.
 | 2020-03-25 | [Severo Kurilsk Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md) | 7.5 | 22 | 5 |
 | 2019-02-22 | [Palora Ecuador](../2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) | 7.5 | 30 | 7 |
 | 2018-12-05 | [Tadine New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 50 | 12 |
-| 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 34 | 8 |
+| 2018-09-28 | [Palu, Indonesia](../2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 42 | 10 |
 | 2018-02-25 | [Tari Papua New Guinea](../2018/2018_02_25_M7.5_Tari_Papua_New_Guinea_us2000d7q6/README.md) | 7.5 | 38 | 9 |
 | 2018-01-10 | [Barra Patuca Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/README.md) | 7.5 | 22 | 5 |
 | 2015-10-26 | [Hindu Kush region Afghanistan](../2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md) | 7.5 | 10 | 2 |

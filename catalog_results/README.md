@@ -1,6 +1,6 @@
 # Catalog backprojection figures and animations
 
-**395 of 401 earthquakes have published images**, with 9,170 figures and 2,100 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
+**395 of 401 earthquakes have published images**, with 9,226 figures and 2,114 animations. Each event page includes the station map, P seismograms, power maps, array response, migration plots and movies for its retained arrays. The estimates are catalog outputs. Their interpretation requires inspection of the seismograms and array response.
 
 The earthquake parameters come from USGS ComCat. Each event credits the recording networks and identifies the selected channels. The original PDFs retain the full resolution of the figures. The MP4s retain the original frames. [ComCat](https://doi.org/10.5066/F7MS3QZH) · [Scientific sources](../REFERENCES.md) · [Reference comparisons](../reference_results/README.md) · [Handoff](../README_prompt.md) · [Print index](../pdfs/catalog_results/README.pdf)
 
@@ -91,14 +91,14 @@ Select any column heading to sort the table.
 | 2005-08-16 | [Ishinomaki Japan](2005/2005_08_16_M7.2_Ishinomaki_Japan_usp000dxe2/README.md) | 7.2 | 34 | 8 |
 | 2005-09-09 | [Kokopo Papua New Guinea](2005/2005_09_09_M7.6_Kokopo_Papua_New_Guinea_usp000dz2j/README.md) | 7.6 | 30 | 7 |
 | 2005-09-26 | [Yurimaguas Peru](2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) | 7.5 | 26 | 6 |
-| 2005-10-08 | [Muzaffar b d Pakistan](2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 38 | 9 |
+| 2005-10-08 | [Muzaffar b d Pakistan](2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) | 7.6 | 46 | 11 |
 | 2005-11-14 | [Kamaishi Japan](2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) | 7.0 | 34 | 8 |
 | 2006-01-02 | [East of the South Sandwich Islands](2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) | 7.4 | 18 | 4 |
 | 2006-01-02 | [Fiji region](2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/README.md) | 7.2 | 46 | 11 |
 | 2006-01-27 | [Ambon Indonesia](2006/2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys/README.md) | 7.6 | 30 | 7 |
 | 2006-02-22 | [Chipinge Zimbabwe](2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) | 7.0 | 30 | 7 |
-| 2006-04-20 | [Tilichiki Russia](2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 38 | 9 |
-| 2006-05-03 | [Tonga](2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 34 | 8 |
+| 2006-04-20 | [Tilichiki Russia](2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 42 | 10 |
+| 2006-05-03 | [Tonga](2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.md) | 8.0 | 46 | 11 |
 | 2006-05-16 | [Kermadec Islands region](2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/README.md) | 7.4 | 34 | 8 |
 | 2006-07-17 | [Singaparna Indonesia](2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md) | 7.7 | 30 | 7 |
 | 2006-08-20 | [Scotia Sea](2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/README.md) | 7.0 | 14 | 3 |
@@ -127,7 +127,7 @@ Select any column heading to sort the table.
 | 2008-03-20 | [Hotan China](2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/README.md) | 7.2 | 54 | 13 |
 | 2008-04-09 | [Isangel Vanuatu](2008/2008_04_09_M7.3_Isangel_Vanuatu_usp000g3eq/README.md) | 7.3 | 42 | 10 |
 | 2008-04-12 | [Macquarie Island region](2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) | 7.1 | 42 | 10 |
-| 2008-05-12 | [Wenchuan, China](2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 34 | 8 |
+| 2008-05-12 | [Wenchuan, China](2008/2008_05_12_M7.9_Wenchuan_usp000g650/README.md) | 7.9 | 38 | 9 |
 | 2008-06-30 | [South Sandwich Islands region](2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) | 7.0 | 30 | 7 |
 | 2008-07-05 | [Sea of Okhotsk](2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) | 7.7 | 42 | 10 |
 | 2008-07-19 | [Namie Japan](2008/2008_07_19_M7.0_Namie_Japan_usp000gcjg/README.md) | 7.0 | 42 | 10 |
@@ -199,7 +199,7 @@ Select any column heading to sort the table.
 | 2012-02-02 | [Port Vila Vanuatu](2012/2012_02_02_M7.1_Port_Vila_Vanuatu_usp000jeag/README.md) | 7.1 | 18 | 4 |
 | 2012-03-20 | [Santiago Llano Grande Mexico](2012/2012_03_20_M7.4_Santiago_Llano_Grande_Mexico_usp000jghj/README.md) | 7.4 | 14 | 3 |
 | 2012-03-25 | [Constitucion Chile](2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/README.md) | 7.1 | 14 | 3 |
-| 2012-04-11 | [Wharton Basin](2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 34 | 8 |
+| 2012-04-11 | [Wharton Basin](2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) | 8.6 | 42 | 10 |
 | 2012-04-11 | [Wharton Basin Aftershock](2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md) | 8.2 | 14 | 3 |
 | 2012-04-12 | [San Luis Mexico](2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/README.md) | 7.0 | 14 | 3 |
 | 2012-08-14 | [Poronaysk Russia](2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/README.md) | 7.7 | 26 | 6 |
@@ -273,7 +273,7 @@ Select any column heading to sort the table.
 | 2016-08-19 | [South Georgia Island region](2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/README.md) | 7.4 | 22 | 5 |
 | 2016-08-29 | [North of Ascension Island](2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
 | 2016-09-01 | [Gisborne New Zealand · Too few usable stations for an array](2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/README.md) | 7.0 | 0 | 0 |
-| 2016-11-13 | [Kaikōura, New Zealand](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 38 | 9 |
+| 2016-11-13 | [Kaikōura, New Zealand](2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) | 7.8 | 50 | 12 |
 | 2016-12-08 | [Kirakira Solomon Islands](2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) | 7.8 | 5 | 1 |
 | 2016-12-17 | [Kokopo Papua New Guinea](2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) | 7.9 | 10 | 2 |
 | 2016-12-25 | [Quellon Chile](2016/2016_12_25_M7.6_Quellon_Chile_us10007mn3/README.md) | 7.6 | 18 | 4 |
@@ -294,7 +294,7 @@ Select any column heading to sort the table.
 | 2018-08-24 | [Inapari Peru](2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/README.md) | 7.1 | 22 | 5 |
 | 2018-08-29 | [Tadine New Caledonia](2018/2018_08_29_M7.1_Tadine_New_Caledonia_us1000gjaz/README.md) | 7.1 | 34 | 8 |
 | 2018-09-06 | [Levuka Fiji](2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/README.md) | 7.9 | 30 | 7 |
-| 2018-09-28 | [Palu, Indonesia](2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 34 | 8 |
+| 2018-09-28 | [Palu, Indonesia](2018/2018_09_28_M7.5_Palu_us1000h3p4/README.md) | 7.5 | 42 | 10 |
 | 2018-10-10 | [Kimbe Papua New Guinea](2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/README.md) | 7.0 | 26 | 6 |
 | 2018-11-30 | [Point MacKenzie Alaska](2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/README.md) | 7.1 | 50 | 12 |
 | 2018-12-05 | [Tadine New Caledonia](2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/README.md) | 7.5 | 50 | 12 |
