@@ -8,16 +8,16 @@ Signed N=1, N=2 and N=3 stacks use the same accepted stations, P shifts, weights
 | [2001](2001/README.md) | 15 | 54 |
 | [2002](2002/README.md) | 13 | 58 |
 | [2003](2003/README.md) | 15 | 61 |
-| 2004 | In progress | — |
+| [2004](2004/README.md) | 16 | 76 |
 | [2005](2005/README.md) | 11 | 68 |
-| 2006 | In progress | — |
+| [2006](2006/README.md) | 11 | 74 |
 | 2007 | In progress | — |
 | 2008 | In progress | — |
 | [2009](2009/README.md) | 16 | 88 |
 | 2010 | In progress | — |
 | 2011 | In progress | — |
 | 2012 | In progress | — |
-| 2013 | In progress | — |
+| [2013](2013/README.md) | 19 | 69 |
 | [2014](2014/README.md) | 12 | 53 |
 | 2015 | In progress | — |
 | 2016 | In progress | — |
