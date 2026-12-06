@@ -8,11 +8,13 @@ Station coverage for the M7.3 Sand Point, Alaska earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 5 | — | insufficient records | — |
-| +45 min | 5 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 7.3 | — |
+| +30 min | 5 | — | insufficient records | 7.3 | — |
+| +45 min | 5 | — | insufficient records | 7.3 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000qd1y&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y_W_phase_station_fits.png)
 

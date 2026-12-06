@@ -8,15 +8,17 @@ Station coverage for the M7.0 Hubbard Glacier earthquake. Colors identify the re
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | — |
-| +30 min | 6 | — | insufficient records | — |
-| +45 min | 13 | 89.8° | 7.133 | 35.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | 7 | — |
+| +30 min | 6 | — | insufficient records | 7 | — |
+| +45 min | 13 | 89.8° | 7.133 | 7 | 35.3% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rsy1&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md)
 

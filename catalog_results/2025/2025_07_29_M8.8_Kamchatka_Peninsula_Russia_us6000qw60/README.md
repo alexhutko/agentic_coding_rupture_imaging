@@ -8,15 +8,17 @@ Station coverage for the M8.8 Kamchatka Peninsula, Russia earthquake. Colors ide
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | — |
-| +30 min | 15 | 57.4° | 8.770 | 44.5% |
-| +45 min | 31 | 56.3° | 8.703 | 48.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 3 | — | insufficient records | 8.8 | — |
+| +30 min | 15 | 57.4° | 8.770 | 8.8 | 44.5% |
+| +45 min | 31 | 56.3° | 8.703 | 8.8 | 48.1% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000qw60&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.md)
 

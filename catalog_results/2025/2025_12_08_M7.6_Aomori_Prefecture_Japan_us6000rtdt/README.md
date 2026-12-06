@@ -8,15 +8,17 @@ Station coverage for the M7.6 Aomori Prefecture, Japan earthquake. Colors identi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 9 | 99.6° | 7.650 | 75.0% |
-| +45 min | 14 | 80.2° | 7.643 | 78.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | 7.6 | — |
+| +30 min | 9 | 99.6° | 7.650 | 7.6 | 75.0% |
+| +45 min | 14 | 80.2° | 7.643 | 7.6 | 78.7% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rtdt&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md)
 

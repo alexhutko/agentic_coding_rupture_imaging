@@ -8,11 +8,13 @@ Station coverage for the M7.1 Southern Tibetan Plateau earthquake. Colors identi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 4 | — | insufficient records | — |
-| +45 min | 7 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | 7.1 | — |
+| +30 min | 4 | — | insufficient records | 7.1 | — |
+| +45 min | 7 | — | insufficient records | 7.1 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000pi9w&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w_W_phase_station_fits.png)
 

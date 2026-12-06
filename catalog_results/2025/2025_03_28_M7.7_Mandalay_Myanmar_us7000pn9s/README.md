@@ -8,15 +8,17 @@ Station coverage for the M7.7 Mandalay, Burma (Myanmar) earthquake. Colors ident
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | — |
-| +30 min | 13 | 46.7° | 7.988 | 70.1% |
-| +45 min | 18 | 46.3° | 7.972 | 67.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | 7.7 | — |
+| +30 min | 13 | 46.7° | 7.988 | 7.7 | 70.1% |
+| +45 min | 18 | 46.3° | 7.972 | 7.7 | 67.8% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pn9s&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md)
 
