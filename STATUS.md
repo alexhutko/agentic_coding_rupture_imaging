@@ -3,20 +3,22 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-06 22:00:00 UTC
-AI dollars, estimated  $855.64 cumulative | cap $1000
-AI time, estimated     max/standard 25.42 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              562.2028 core-h | now 0.2 busy | peak 51.9 | cap 50
+RUPTURE IMAGING   2026-12-06 22:05:55 UTC
+AI dollars, estimated  $859.14 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 25.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              562.3037 core-h | now 1.1 busy | peak 51.9 | cap 50
 CPU allocation         10 reserved (10 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           376.21 GB | cap 500 GB
-AI estimate through    2026-12-06 21:59:47 UTC | unpriced or missing 0
+Project disk           376.54 GB | cap 500 GB
+AI estimate through    2026-12-06 22:05:52 UTC | unpriced or missing 0
 Active worker groups   5 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Catalog figures and waveform timeout validation complete.
+Phase                  Testing station travel times, a common spatial shift and
+    spatially
+                       varying offsets.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -35,19 +37,17 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     All requested measurements, figures and publication checks for
-    this
-                       revision are complete.
+Current constraint     Calibration earthquakes are being downloaded and measured under
+    the
+                       shared archive limits.
 Questions for operator  No outstanding investigator decision. |
     Current_sticking_points.md
-Full catalog and publication checks complete.
-The four historical waveform minutes returned 5,480 distinct stations. The same six test
-                       minutes returned 5,117 stations at standard timeouts, 5,178 at
-    double
-                       and 4,945 at triple.
-Next milestone         Daily historical waveform controls and ten-minute operating
-    reports
-                       continue automatically.
+Method validation and figure revision.
+Conventional, double and triple timeouts returned 5,117, 5,178 and 4,945 of 5,480
+    expected
+                       stations.
+Next milestone         Measure nearby earthquakes on two arrays for six mainshocks and
+                       compare withheld locations.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -58,7 +58,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    25.42              741.42                 6,956
+max/standard                    25.51              744.91                 6,991
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 ```
