@@ -6,6 +6,8 @@
 
 ![Station arrays for Kuril Islands](2007_01_13_M8.1_Kuril_Islands_usp000f2ab_station_arrays.png)
 
+![Radial migration for each array and method](2007_01_13_M8.1_Kuril_Islands_usp000f2ab_rupture_velocity.png)
+
 Rupture migration by array · [BP](2007_01_13_M8.1_Kuril_Islands_usp000f2ab_BP_fig5_arrays.pdf) · [MUSIC](2007_01_13_M8.1_Kuril_Islands_usp000f2ab_MUSIC_fig5_arrays.pdf) · [CS](2007_01_13_M8.1_Kuril_Islands_usp000f2ab_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

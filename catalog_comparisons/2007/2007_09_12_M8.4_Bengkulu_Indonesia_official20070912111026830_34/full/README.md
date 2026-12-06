@@ -1,10 +1,12 @@
-# 2007-09-12 · M8.4 Bengkulu Indonesia
+# 2007-09-12 · M8.4 Bengkulu
 
 2007-09-12. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md)
 
 ![Station arrays for Bengkulu Indonesia](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_station_arrays.png)
+
+![Radial migration for each array and method](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_rupture_velocity.png)
 
 Rupture migration by array · [BP](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_BP_fig5_arrays.pdf) · [MUSIC](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_MUSIC_fig5_arrays.pdf) · [CS](2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_CS_fig5_arrays.pdf)
 

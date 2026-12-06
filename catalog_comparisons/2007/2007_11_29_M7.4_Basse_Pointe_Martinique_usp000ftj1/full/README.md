@@ -6,6 +6,8 @@
 
 ![Station arrays for Basse Pointe Martinique](2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1_station_arrays.png)
 
+![Radial migration for each array and method](2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1_rupture_velocity.png)
+
 Rupture migration by array · [BP](2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1_BP_fig5_arrays.pdf) · [MUSIC](2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1_MUSIC_fig5_arrays.pdf) · [CS](2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

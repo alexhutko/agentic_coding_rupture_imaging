@@ -6,6 +6,8 @@
 
 ![Station arrays for Isangel Vanuatu](2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4_station_arrays.png)
 
+![Radial migration for each array and method](2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4_rupture_velocity.png)
+
 Rupture migration by array · [BP](2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4_BP_fig5_arrays.pdf) · [MUSIC](2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4_MUSIC_fig5_arrays.pdf) · [CS](2007_03_25_M7.1_Isangel_Vanuatu_usp000f7b4_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Rengasdengklok Indonesia](2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k_station_arrays.png)
 
+![Radial migration for each array and method](2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k_rupture_velocity.png)
+
 Rupture migration by array · [BP](2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k_BP_fig5_arrays.pdf) · [MUSIC](2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k_MUSIC_fig5_arrays.pdf) · [CS](2007_08_08_M7.5_Rengasdengklok_Indonesia_usp000fj6k_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

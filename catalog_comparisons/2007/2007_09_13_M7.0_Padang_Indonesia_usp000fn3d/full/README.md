@@ -6,6 +6,8 @@
 
 ![Station arrays for Padang Indonesia](2007_09_13_M7.0_Padang_Indonesia_usp000fn3d_station_arrays.png)
 
+![Radial migration for each array and method](2007_09_13_M7.0_Padang_Indonesia_usp000fn3d_rupture_velocity.png)
+
 Rupture migration by array · [BP](2007_09_13_M7.0_Padang_Indonesia_usp000fn3d_BP_fig5_arrays.pdf) · [MUSIC](2007_09_13_M7.0_Padang_Indonesia_usp000fn3d_MUSIC_fig5_arrays.pdf) · [CS](2007_09_13_M7.0_Padang_Indonesia_usp000fn3d_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

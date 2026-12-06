@@ -6,6 +6,8 @@
 
 ![Station arrays for Adak Alaska](2007_12_19_M7.2_Adak_Alaska_usp000fuse_station_arrays.png)
 
+![Radial migration for each array and method](2007_12_19_M7.2_Adak_Alaska_usp000fuse_rupture_velocity.png)
+
 Rupture migration by array · [BP](2007_12_19_M7.2_Adak_Alaska_usp000fuse_BP_fig5_arrays.pdf) · [MUSIC](2007_12_19_M7.2_Adak_Alaska_usp000fuse_MUSIC_fig5_arrays.pdf) · [CS](2007_12_19_M7.2_Adak_Alaska_usp000fuse_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
