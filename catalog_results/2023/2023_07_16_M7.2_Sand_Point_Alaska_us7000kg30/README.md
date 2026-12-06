@@ -1,10 +1,22 @@
-# 2023-07-16 · M7.2 Sand Point, Alaska
+# M7.2 Sand Point, Alaska · 2023-07-16
 
 Origin 2023-07-16T06:48:21.158000Z at 54.393°, -160.762°, depth 25.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000kg30) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/README.pdf)
 
 ![Stations retained by each array](Sand_Point_Alaska_station_arrays.png)
 
 Station coverage for the M7.2 Sand Point Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Sand_Point_Alaska_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 8 | 106.4° | 7.127 | 81.4% |
+| +30 min | 17 | 106.4° | 7.104 | 81.6% |
+| +45 min | 18 | 102.7° | 7.089 | 87.6% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md)
 

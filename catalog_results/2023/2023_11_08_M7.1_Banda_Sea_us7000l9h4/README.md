@@ -6,6 +6,18 @@ Origin 2023-11-08T04:53:49.631000Z at -6.416°, 129.547°, depth 6.0 km. [USGS e
 
 Station coverage for the M7.1 Banda Sea earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Banda_Sea_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 65.4° | 7.470 | 65.5% |
+| +30 min | 23 | 41.0° | 7.418 | 65.1% |
+| +45 min | 25 | 40.8° | 7.428 | 65.0% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2023_11_08_M7.1_Banda_Sea_us7000l9h4/2023_11_08_M7.1_Banda_Sea_us7000l9h4_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_11_08_M7.1_Banda_Sea_us7000l9h4/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

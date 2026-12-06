@@ -6,6 +6,18 @@ Origin 2023-05-10T16:02:00.334000Z at -15.628°, -174.493°, depth 210.0 km. [US
 
 Station coverage for the M7.6 Hihifo Tonga earthquake. Color gives the signed low-frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Hihifo_Tonga_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | — |
+| +30 min | 13 | 124.1° | 7.514 | 84.5% |
+| +45 min | 20 | 63.7° | 7.514 | 79.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_05_10_M7.6_Hihifo_Tonga_us6000kawn/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

@@ -1,10 +1,22 @@
-# 2023-02-06 · M7.5 Elbistan, Kahramanmaras earthquake sequence
+# M7.5 Elbistan, Kahramanmaras earthquake sequence · 2023-02-06
 
 Origin 2023-02-06T10:24:48.811000Z at 38.011°, 37.196°, depth 7.4 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000jlqa) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.pdf)
 
 ![Stations retained by each array](Elbistan_station_arrays.png)
 
 Station coverage for the M7.5 Elbistan, Türkiye earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Elbistan_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | — |
+| +30 min | 11 | 81.2° | 7.699 | 86.9% |
+| +45 min | 14 | 55.3° | 7.709 | 83.6% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md)
 

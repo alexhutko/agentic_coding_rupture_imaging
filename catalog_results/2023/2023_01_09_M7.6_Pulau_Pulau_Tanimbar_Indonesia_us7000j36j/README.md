@@ -6,6 +6,18 @@ Origin 2023-01-09T17:47:35.037000Z at -7.059°, 130.009°, depth 105.0 km. [USGS
 
 Station coverage for the M7.6 Pulau Pulau Tanimbar Indonesia earthquake. Color gives the signed low- frequency first-P CCC. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Pulau_Pulau_Tanimbar_Indonesia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 12 | 55.5° | 7.583 | 70.3% |
+| +30 min | 30 | 32.1° | 7.592 | 71.2% |
+| +45 min | 38 | 32.0° | 7.593 | 71.7% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

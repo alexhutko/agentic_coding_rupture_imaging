@@ -1,10 +1,22 @@
-# 2023-02-06 · M7.8 Pazarcik, Kahramanmaras earthquake sequence
+# M7.8 Pazarcik, Kahramanmaras earthquake sequence · 2023-02-06
 
 Origin 2023-02-06T01:17:34.342000Z at 37.226°, 37.014°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2023/2023_02_06_M7.8_Pazarcik_us6000jllz/README.pdf)
 
 ![Stations retained by each array](Pazarcik_station_arrays.png)
 
 Station coverage for the M7.8 Pazarcik earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Pazarcik_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 8 | 129.6° | 7.842 | 82.4% |
+| +30 min | 21 | 82.5° | 7.869 | 78.4% |
+| +45 min | 25 | 82.5° | 7.863 | 76.7% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2023_02_06_M7.8_Pazarcik_us6000jllz/2023_02_06_M7.8_Pazarcik_us6000jllz_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_02_06_M7.8_Pazarcik_us6000jllz/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md)
 
