@@ -1,12 +1,14 @@
 # 2001-01-13 · M7.7 Puerto El Triunfo El Salvador
 
+![Time-integrated rupture images and isolated peaks](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5_time_integrated.png)
+
+![Rupture migration by array](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5_time_integrated.pdf) · [Rupture migration (PDF)](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5_rupture_velocity.pdf)
+
 2001-01-13. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/README.md)
-
-![Time-integrated rupture images and isolated peaks for Puerto El Triunfo El Salvador](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5_rupture_velocity.png)
 
 ![Station arrays for Puerto El Triunfo El Salvador](2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5_station_arrays.png)
 
