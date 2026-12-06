@@ -1,37 +1,41 @@
-# Station selection, weights and travel times at Maule
+# 2010-02-27 M8.8 Maule
 
-2010-02-27 M8.8 Maule, Chile, North America. Both runs in each panel use the same 800 MCCC-shifted stations and a 2 km grid. From −10 s before origin the movies show a new source map every second. [Station table](Maule_NA_az345_stations.tsv) · [Lobe measurements](Maule_NA_az345_lobes.tsv) · [Settings](Maule_NA_az345_settings.tsv)
+North America (N=800). Each pair uses the same MCCC-shifted stations, full 2 km grid and one-second output. BP uses N=3. Experimental station correction from 4 nearby first-P images. The catalog uses ordinary times for this array unless the independent earthquake test passes.
 
-## MUSIC trace policy
+## BP trace normalization and weights
 
-![Maule, North America, MUSIC trace policy](Maule_NA_az345_MUSIC_trace_policy.png)
+![BP trace normalization and weights · 2010-02-27 M8.8 Maule](Maule_NA_az345_BP_trace_policy.png)
 
-**2010-02-27 Maule, North America, N=800.** Standard-deviation normalization and equal weights compared with peak-P normalization and density weighting. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with BP and MUSIC trace treatments](Maule_NA_az345_MUSIC_trace_policy.mp4) · [Figure PDF](Maule_NA_az345_MUSIC_trace_policy.pdf)
+Peak-P normalization and density weighting are compared with normalization by the standard deviation of the first 30 s and equal weights. [Movie](Maule_NA_az345_BP_trace_policy.mp4) · [Figure](Maule_NA_az345_BP_trace_policy.pdf)
 
-## BP trace policy
+## MUSIC trace normalization and weights
 
-![Maule, North America, BP trace policy](Maule_NA_az345_BP_trace_policy.png)
+![MUSIC trace normalization and weights · 2010-02-27 M8.8 Maule](Maule_NA_az345_MUSIC_trace_policy.png)
 
-**2010-02-27 Maule, North America, N=800.** Peak-P normalization and density weighting compared with standard-deviation normalization and equal weights. Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with BP and MUSIC trace treatments](Maule_NA_az345_BP_trace_policy.mp4) · [Figure PDF](Maule_NA_az345_BP_trace_policy.pdf)
-
-## Station weights
-
-**Effect of station weighting by N neighbors on MUSIC.**
-
-![Maule, North America, Station weights](Maule_NA_az345_MUSIC_station_weights.png)
-
-**2010-02-27 Maule, North America, N=800.** MUSIC keeps its standard-deviation normalization while station weights change from equal to density weighted. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [MUSIC with equal and density-weighted stations](Maule_NA_az345_MUSIC_station_weights.mp4) · [Figure PDF](Maule_NA_az345_MUSIC_station_weights.pdf)
+The same two trace treatments are applied before MUSIC estimates the cross-spectral signal subspace. [Movie](Maule_NA_az345_MUSIC_trace_policy.mp4) · [Figure](Maule_NA_az345_MUSIC_trace_policy.pdf)
 
 ## BP station weights
 
-**Effect of station weighting by N neighbors on third-root BP.**
+![BP station weights · 2010-02-27 M8.8 Maule](Maule_NA_az345_BP_station_weights.png)
 
-![Maule, North America, BP station weights](Maule_NA_az345_BP_station_weights.png)
+Peak-P amplitudes are held fixed while station weights change. Density weighting gives each station 1/(1 + N neighbors within 250 km), using inter-station distance alone. [Movie](Maule_NA_az345_BP_station_weights.mp4) · [Figure](Maule_NA_az345_BP_station_weights.pdf)
 
-**2010-02-27 Maule, North America, N=800.** BP keeps its peak-P normalization while dense station clusters share weight. The MUSIC authors use equal weights. EarthScope BP downweights dense arrays. Here each station receives weight 1/(1 + N neighbors within 250 km). Upper maps integrate the displayed interval. Lower panels show along-track motion and relative strength. [BP with equal and density-weighted stations](Maule_NA_az345_BP_station_weights.mp4) · [Figure PDF](Maule_NA_az345_BP_station_weights.pdf)
+## MUSIC station weights
 
-## Travel-time calibration
+![MUSIC station weights · 2010-02-27 M8.8 Maule](Maule_NA_az345_MUSIC_station_weights.png)
 
-Withheld locations do not establish an improvement. Ordinary P times were used.
+First-30-s standard deviations are held fixed while station weights change. Equal weights follow the MUSIC authors. The BP treatment reduces the weight of dense station clusters. [Movie](Maule_NA_az345_MUSIC_station_weights.mp4) · [Figure](Maule_NA_az345_MUSIC_station_weights.pdf)
 
-[All six earthquakes](../README.md) · [Three-method comparison](../../compressive-sensing/events/Maule/README.md) · [Print](../../../pdfs/validation/station-treatments/Maule/README.pdf)
+## BP with ordinary and calibrated P times
+
+![BP with ordinary and calibrated P times · 2010-02-27 M8.8 Maule](Maule_NA_az345_BP_slowness.png)
+
+Station corrections change the P delay used to stack each trace at each source grid point. [Movie](Maule_NA_az345_BP_slowness.mp4) · [Figure](Maule_NA_az345_BP_slowness.pdf)
+
+## MUSIC with ordinary and calibrated P times
+
+![MUSIC with ordinary and calibrated P times · 2010-02-27 M8.8 Maule](Maule_NA_az345_MUSIC_slowness.png)
+
+MUSIC uses the same corrected P delays to predict the phase at each station at each Fourier frequency. The first-P shifts, station list, weights and analysis windows are held fixed. [Movie](Maule_NA_az345_MUSIC_slowness.mp4) · [Figure](Maule_NA_az345_MUSIC_slowness.pdf)
+
+[All six earthquakes](../README.md) · [Station selection and alignment](../../../guides/station-selection.md)
