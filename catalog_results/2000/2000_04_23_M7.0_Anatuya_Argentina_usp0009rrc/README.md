@@ -4,7 +4,7 @@ Origin 2000-04-23T09:27:23.320000Z at -28.307°, -62.990°, depth 608.5 km. [USG
 
 ![Stations retained by each array](Anatuya_Argentina_station_arrays.png)
 
-Station coverage for the M7.0 Anatuya Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Anatuya_Argentina_station_arrays.pdf)
+Station coverage for the M7.0 Anatuya Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Anatuya_Argentina_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Anatuya Argentina. The map colors accepted 
 
 **[Beam power and source locations](Anatuya_Argentina_fig2_summary_NA_az335.pdf)**
 
-Figure 2. Anatuya Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 335°). N stations = 160. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Anatuya Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 335°). N stations = 160. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Anatuya_Argentina_fig3_velocity_NA_az335.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Anatuya Argentina. The map colors accepted 
 
 **[Beam power and source locations](Anatuya_Argentina_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Anatuya Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 23. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Anatuya Argentina. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point-source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 23. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Anatuya_Argentina_fig3_velocity_GLOBAL_LF.pdf)**
 

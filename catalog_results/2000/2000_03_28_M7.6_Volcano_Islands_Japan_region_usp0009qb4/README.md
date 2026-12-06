@@ -2,11 +2,11 @@
 
 Origin 2000-03-28T11:00:22.510000Z at 22.338°, 143.730°, depth 126.5 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp0009qb4) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.pdf)
 
-[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md)
-
 ![Stations retained by each array](Volcano_Islands_Japan_region_station_arrays.png)
 
-Station coverage for the M7.6 Volcano Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Volcano_Islands_Japan_region_station_arrays.pdf)
+Station coverage for the M7.6 Volcano Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Volcano_Islands_Japan_region_station_arrays.pdf)
+
+[BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md)
 
 Volcano Islands Japan region. Figure 5. All arrays for the event of 2000-03-28T11:00:22 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Volcano_Islands_Japan_region_fig5_arrays.pdf)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Volcano Islands Japan region. The map color
 
 **[Beam power and source locations](Volcano_Islands_Japan_region_fig2_summary_NA_az035.pdf)**
 
-Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 91. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 91. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Volcano_Islands_Japan_region_fig3_velocity_NA_az035.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Volcano Islands Japan region. The map color
 
 **[Beam power and source locations](Volcano_Islands_Japan_region_fig2_summary_AS_az315.pdf)**
 
-Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 315°). N stations = 64. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Asia (azimuth 315°). N stations = 64. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
 
 **[Rupture migration](Volcano_Islands_Japan_region_fig3_velocity_AS_az315.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Volcano Islands Japan region. The map color
 
 **[Beam power and source locations](Volcano_Islands_Japan_region_fig2_summary_AU_az170.pdf)**
 
-Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 170°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Australia (azimuth 170°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Volcano_Islands_Japan_region_fig3_velocity_AU_az170.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Volcano Islands Japan region. The map color
 
 **[Beam power and source locations](Volcano_Islands_Japan_region_fig2_summary_PAC_az080.pdf)**
 
-Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 80°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Pacific (azimuth 80°). N stations = 10. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Volcano_Islands_Japan_region_fig3_velocity_PAC_az080.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Volcano Islands Japan region. The map color
 
 **[Beam power and source locations](Volcano_Islands_Japan_region_fig2_summary_WA_az310.pdf)**
 
-Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 310°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 310°). N stations = 24. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Volcano_Islands_Japan_region_fig3_velocity_WA_az310.pdf)**
 
@@ -142,7 +142,7 @@ Figure 1. Vertical P seismograms for Volcano Islands Japan region. The map color
 
 **[Beam power and source locations](Volcano_Islands_Japan_region_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 37. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Volcano Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 37. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Volcano_Islands_Japan_region_fig3_velocity_GLOBAL_LF.pdf)**
 

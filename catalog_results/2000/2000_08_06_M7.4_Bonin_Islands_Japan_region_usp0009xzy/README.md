@@ -4,7 +4,7 @@ Origin 2000-08-06T07:27:12.900000Z at 28.856°, 139.556°, depth 394.8 km. [USGS
 
 ![Stations retained by each array](Bonin_Islands_Japan_region_station_arrays.png)
 
-Station coverage for the M7.4 Bonin Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Bonin_Islands_Japan_region_station_arrays.pdf)
+Station coverage for the M7.4 Bonin Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bonin_Islands_Japan_region_station_arrays.pdf)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md)
 
@@ -22,7 +22,7 @@ Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors 
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_NA_az035.pdf)**
 
-Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 108. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. North America (azimuth 35°). N stations = 108. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bonin_Islands_Japan_region_fig3_velocity_NA_az035.pdf)**
 
@@ -46,7 +46,7 @@ Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors 
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_EU_az320.pdf)**
 
-Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 126. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 320°). N stations = 126. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bonin_Islands_Japan_region_fig3_velocity_EU_az320.pdf)**
 
@@ -70,7 +70,7 @@ Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors 
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_EU_az000.pdf)**
 
-Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 0°). N stations = 14. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Europe (azimuth 0°). N stations = 14. Passband 0.25–1 Hz. Signed Nth- root stack, N = 2.
 
 **[Rupture migration](Bonin_Islands_Japan_region_fig3_velocity_EU_az000.pdf)**
 
@@ -94,7 +94,7 @@ Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors 
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_WA_az305.pdf)**
 
-Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 305°). N stations = 55. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. West Asia (azimuth 305°). N stations = 55. Passband 0.25–1 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bonin_Islands_Japan_region_fig3_velocity_WA_az305.pdf)**
 
@@ -118,7 +118,7 @@ Figure 1. Vertical P seismograms for Bonin Islands Japan region. The map colors 
 
 **[Beam power and source locations](Bonin_Islands_Japan_region_fig2_summary_GLOBAL_LF.pdf)**
 
-Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. The star is the epicenter. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 28. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
+Figure 2. Bonin Islands Japan region. Time-integrated beam power is normalized to its maximum. The colored track follows consecutive isolated one-second maxima above 5% of peak beam power. A boxed time marks each local power maximum along a continuous track, including the strongest retained sample in each interval. Circle area scales with power. The red half-power contour is the point- source response at its strongest time, shifted on the map for visibility. Gray lines mark constant radial speeds. The array does not resolve the spatial extent of the source. Each curve in panel c is normalized to its own maximum. Global (GSN). N stations = 28. Passband 0.05–0.25 Hz. Signed Nth-root stack, N = 2.
 
 **[Rupture migration](Bonin_Islands_Japan_region_fig3_velocity_GLOBAL_LF.pdf)**
 
