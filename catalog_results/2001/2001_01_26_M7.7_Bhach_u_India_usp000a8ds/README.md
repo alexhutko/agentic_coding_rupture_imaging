@@ -8,15 +8,17 @@ Station coverage for the M7.7 Bhach u India earthquake. Colors identify the regi
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 13 | 181.0° | 7.541 | 74.7% |
-| +30 min | 30 | 57.9° | 7.518 | 72.3% |
-| +45 min | 36 | 39.1° | 7.525 | 73.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 13 | 181.0° | 7.541 | 7.6 | 74.7% |
+| +30 min | 30 | 57.9° | 7.518 | 7.6 | 72.3% |
+| +45 min | 36 | 39.1° | 7.525 | 7.6 | 73.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a8ds&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/2001_01_26_M7.7_Bhach_u_India_usp000a8ds_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md)
 

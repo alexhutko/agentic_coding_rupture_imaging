@@ -8,15 +8,17 @@ Station coverage for the M7.8 Southern Qinghai China earthquake. Colors identify
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 148.1° | 8.379 | 46.3% |
-| +30 min | 25 | 52.5° | 7.810 | 40.3% |
-| +45 min | 29 | 44.0° | 7.789 | 42.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 148.1° | 8.379 | 7.9 | 46.3% |
+| +30 min | 25 | 52.5° | 7.810 | 7.9 | 40.3% |
+| +45 min | 29 | 44.0° | 7.789 | 7.9 | 42.9% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000asvm&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md)
 

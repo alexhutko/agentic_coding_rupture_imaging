@@ -8,15 +8,17 @@ Station coverage for the M7.2 Kermadec Islands New Zealand earthquake. Colors id
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 9 | 162.6° | 7.106 | 82.4% |
-| +45 min | 13 | 87.4° | 7.102 | 81.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 7.1 | — |
+| +30 min | 9 | 162.6° | 7.106 | 7.1 | 82.4% |
+| +45 min | 13 | 87.4° | 7.102 | 7.1 | 81.4% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000afyg&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md)
 

@@ -8,15 +8,17 @@ Station coverage for the M7.4 Bengkulu Indonesia earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 118.5° | 7.444 | 65.9% |
-| +30 min | 15 | 69.4° | 7.400 | 57.1% |
-| +45 min | 21 | 61.8° | 7.399 | 54.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 118.5° | 7.444 | 7.4 | 65.9% |
+| +30 min | 15 | 69.4° | 7.400 | 7.4 | 57.1% |
+| +45 min | 21 | 61.8° | 7.399 | 7.4 | 54.0% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a9kc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/full/README.md)
 

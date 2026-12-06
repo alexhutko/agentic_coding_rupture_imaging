@@ -8,15 +8,17 @@ Station coverage for the M7.5 Kendari Indonesia earthquake. Colors identify the 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 60.2° | 7.511 | 67.7% |
-| +30 min | 20 | 49.7° | 7.512 | 63.7% |
-| +45 min | 23 | 49.7° | 7.534 | 68.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 60.2° | 7.511 | 7.5 | 67.7% |
+| +30 min | 20 | 49.7° | 7.512 | 7.5 | 63.7% |
+| +45 min | 23 | 49.7° | 7.534 | 7.5 | 68.2% |
+
+ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ar78&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/full/README.md)
 
