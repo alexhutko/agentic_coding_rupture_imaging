@@ -34,7 +34,7 @@ Sorted by earthquake, ascending.
 | 2009-08-10 | [Bamboo Flat India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md) | 7.5 | 34 | 8 |
 | 2005-03-02 | [Banda Sea](../2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/README.md) | 7.1 | 18 | 4 |
 | 2012-12-10 | [Banda Sea](../2012/2012_12_10_M7.1_Banda_Sea_usp000jwt8/README.md) | 7.1 | 30 | 7 |
-| 2019-06-24 | [Banda Sea](../2019/2019_06_24_M7.3_Banda_Sea_us600044zz/README.md) | 7.3 | 34 | 8 |
+| 2019-06-24 | [Banda Sea](../2019/2019_06_24_M7.3_Banda_Sea_us600044zz/README.md) | 7.3 | 46 | 11 |
 | 2023-11-08 | [Banda Sea](../2023/2023_11_08_M7.1_Banda_Sea_us7000l9h4/README.md) | 7.1 | 5 | 1 |
 | 2009-09-02 | [Banjar Indonesia](../2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/README.md) | 7.0 | 30 | 7 |
 | 2022-07-27 | [Bantay Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/README.md) | 7.0 | 14 | 3 |
@@ -151,7 +151,7 @@ Sorted by earthquake, ascending.
 | 2001-10-19 | [Kendari Indonesia](../2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md) | 7.5 | 18 | 4 |
 | 2001-06-03 | [Kermadec Islands New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/README.md) | 7.2 | 18 | 4 |
 | 2008-09-29 | [Kermadec Islands New Zealand](../2008/2008_09_29_M7.0_Kermadec_Islands_New_Zealand_usp000ghyg/README.md) | 7.0 | 50 | 12 |
-| 2019-06-15 | [Kermadec Islands New Zealand](../2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/README.md) | 7.3 | 26 | 6 |
+| 2019-06-15 | [Kermadec Islands New Zealand](../2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/README.md) | 7.3 | 38 | 9 |
 | 2021-03-04 | [Kermadec Islands New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/README.md) | 7.4 | 34 | 8 |
 | 2023-04-24 | [Kermadec Islands New Zealand](../2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/README.md) | 7.1 | 14 | 3 |
 | 2006-05-16 | [Kermadec Islands region](../2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/README.md) | 7.4 | 34 | 8 |
@@ -244,7 +244,7 @@ Sorted by earthquake, ascending.
 | 2016-04-28 | [Norsup Vanuatu](../2016/2016_04_28_M7.0_Norsup_Vanuatu_us10005c88/README.md) | 7.0 | 14 | 3 |
 | 2016-08-29 | [North of Ascension Island](../2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) | 7.1 | 14 | 3 |
 | 2015-02-13 | [Northern Mid Atlantic Ridge](../2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) | 7.1 | 30 | 7 |
-| 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) | 8.0 | 22 | 5 |
+| 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) | 8.0 | 26 | 6 |
 | 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) | 7.5 | 14 | 3 |
 | 2013-10-25 | [Off the east coast of Honshu Japan](../2013/2013_10_25_M7.1_Off_the_east_coast_of_Honshu_Japan_usc000kn4n/README.md) | 7.1 | 30 | 7 |
 | 2012-01-10 | [Off the west coast of northern Sumatra](../2012/2012_01_10_M7.2_Off_the_west_coast_of_northern_Sumatra_usp000jdar/README.md) | 7.2 | 34 | 8 |
@@ -334,7 +334,7 @@ Sorted by earthquake, ascending.
 | 2008-02-20 | [Sinabang Indonesia](../2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) | 7.4 | 50 | 12 |
 | 2010-04-06 | [Sinabang Indonesia](../2010/2010_04_06_M7.8_Sinabang_Indonesia_usp000hat0/README.md) | 7.8 | 38 | 9 |
 | 2006-07-17 | [Singaparna Indonesia](../2006/2006_07_17_M7.7_Singaparna_Indonesia_usp000ensm/README.md) | 7.7 | 30 | 7 |
-| 2019-07-14 | [Sofifi Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | 7.2 | 26 | 6 |
+| 2019-07-14 | [Sofifi Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | 7.2 | 34 | 8 |
 | 2009-10-07 | [Sola Vanuatu](../2009/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/README.md) | 7.7 | 26 | 6 |
 | 2009-10-07 | [Sola Vanuatu](../2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/README.md) | 7.8 | 22 | 5 |
 | 2009-10-07 | [Sola Vanuatu](../2009/2009_10_07_M7.4_Sola_Vanuatu_usp000h2gr/README.md) | 7.4 | 14 | 3 |
@@ -346,7 +346,7 @@ Sorted by earthquake, ascending.
 | 2002-08-19 | [South of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) | 7.7 | 14 | 3 |
 | 2007-12-09 | [South of the Fiji Islands](../2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) | 7.8 | 46 | 11 |
 | 2022-11-09 | [South of the Fiji Islands](../2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) | 7.0 | 5 | 1 |
-| 2020-06-18 | [South of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 18 | 4 |
+| 2020-06-18 | [South of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 26 | 6 |
 | 2008-06-30 | [South Sandwich Islands region](../2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) | 7.0 | 30 | 7 |
 | 2013-07-15 | [South Sandwich Islands region](../2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) | 7.3 | 18 | 4 |
 | 2016-05-28 | [South Sandwich Islands region](../2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) | 7.2 | 18 | 4 |
@@ -387,7 +387,7 @@ Sorted by earthquake, ascending.
 | 2001-02-24 | [Ternate Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/README.md) | 7.1 | 30 | 7 |
 | 2007-01-21 | [Ternate Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) | 7.5 | 26 | 6 |
 | 2014-11-15 | [Ternate Indonesia](../2014/2014_11_15_M7.1_Ternate_Indonesia_usc000sxh8/README.md) | 7.1 | 38 | 9 |
-| 2019-11-14 | [Ternate Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/README.md) | 7.1 | 34 | 8 |
+| 2019-11-14 | [Ternate Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/README.md) | 7.1 | 42 | 10 |
 | 2006-04-20 | [Tilichiki Russia](../2006/2006_04_20_M7.6_Tilichiki_Russia_usp000ef1h/README.md) | 7.6 | 38 | 9 |
 | 2003-05-26 | [Tobelo Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/README.md) | 7.0 | 22 | 5 |
 | 2023-01-18 | [Tobelo Indonesia](../2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) | 7.0 | 5 | 1 |

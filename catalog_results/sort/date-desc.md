@@ -100,16 +100,16 @@ Sorted by date (utc), descending.
 | 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.md) | 7.8 | 18 | 4 |
 | 2020-07-17 | [Popondetta Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/README.md) | 7.0 | 14 | 3 |
 | 2020-06-23 | [Santa Maria Xadani Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/README.md) | 7.4 | 14 | 3 |
-| 2020-06-18 | [South of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 18 | 4 |
+| 2020-06-18 | [South of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) | 7.4 | 26 | 6 |
 | 2020-03-25 | [Severo Kurilsk Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md) | 7.5 | 22 | 5 |
 | 2020-02-13 | [Kurilsk Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/README.md) | 7.0 | 18 | 4 |
 | 2020-01-28 | [Lucea Jamaica](../2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) | 7.7 | 14 | 3 |
-| 2019-11-14 | [Ternate Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/README.md) | 7.1 | 34 | 8 |
-| 2019-07-14 | [Sofifi Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | 7.2 | 26 | 6 |
+| 2019-11-14 | [Ternate Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/README.md) | 7.1 | 42 | 10 |
+| 2019-07-14 | [Sofifi Indonesia](../2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) | 7.2 | 34 | 8 |
 | 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/README.md) | 7.1 | 18 | 4 |
-| 2019-06-24 | [Banda Sea](../2019/2019_06_24_M7.3_Banda_Sea_us600044zz/README.md) | 7.3 | 34 | 8 |
-| 2019-06-15 | [Kermadec Islands New Zealand](../2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/README.md) | 7.3 | 26 | 6 |
-| 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) | 8.0 | 22 | 5 |
+| 2019-06-24 | [Banda Sea](../2019/2019_06_24_M7.3_Banda_Sea_us600044zz/README.md) | 7.3 | 46 | 11 |
+| 2019-06-15 | [Kermadec Islands New Zealand](../2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/README.md) | 7.3 | 38 | 9 |
+| 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) | 8.0 | 26 | 6 |
 | 2019-05-14 | [Kokopo Papua New Guinea](../2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) | 7.6 | 30 | 7 |
 | 2019-05-06 | [Bulolo Papua New Guinea](../2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/README.md) | 7.1 | 38 | 9 |
 | 2019-03-01 | [Azangaro Peru](../2019/2019_03_01_M7.0_Azangaro_Peru_us1000j96d/README.md) | 7.0 | 38 | 9 |
