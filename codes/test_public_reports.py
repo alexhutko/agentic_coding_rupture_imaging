@@ -98,3 +98,8 @@ class ReportTests(unittest.TestCase):
             self.assertLessEqual(max(map(len, display.splitlines())), 88)
             self.assertEqual(display.split(), line.split())
             self.assertEqual(source.read_text(), line + "\n")
+            source.write_text("New station count: 40\n")
+            with patch.object(print_docs, "REPO", root):
+                print_docs.wrapped_markdown(source)
+            self.assertIn("New station count: 40", source.with_suffix(".md").read_text())
+            self.assertNotIn("EU TEST", source.with_suffix(".md").read_text())

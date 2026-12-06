@@ -29,8 +29,20 @@ def wrapped_markdown(source):
     """Write a reading copy of a text report or a station table. Preserve the raw file."""
     original = source.read_text()
     title = TEXT_TITLES.get(source.name)
-    if title is None and (source.suffix != ".txt" or max(map(len, original.splitlines()), default=0) <= 100):
-        return
+    if title is None:
+        if source.suffix != ".txt":
+            return
+        if max(map(len, original.splitlines()), default=0) <= 100:
+            # A revised caption can fit on shorter lines. Refresh any reading
+            # copy we previously generated from a longer version of the text.
+            companion = source.with_suffix(".md")
+            if not companion.is_file():
+                return
+            sections = companion.read_text().split("\n\n", 2)
+            if (len(sections) != 3
+                    or not sections[1].startswith(f"[Plain text]({source.name}) · [PDF](")
+                    or not sections[2].startswith(("One station per entry.", "```text\n"))):
+                return
     title = title or source.stem.replace("_", " ").replace("beam interval", "stack sampling")
     if source.parent == REPO:
         pdf = f"pdfs/{source.stem}.pdf"
