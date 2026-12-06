@@ -24,6 +24,8 @@ Assumptions and warnings
     shallow events), NOT a fit and not a reference result.
 """
 
+from figure_titles import heading as figure_heading
+
 import os
 import sys
 
@@ -189,7 +191,7 @@ def main():
             [], [], marker="o", ls="", ms=5, color=colors[k % len(colors)], label=name
         )
     axes[2].legend(loc="best")
-    fig.suptitle(
+    figure_heading(fig,
         ", ".join(events)
         + "\nBackprojection results, stacking root N = %d.  Circle: regional array; square: global "
         "low band; diamond: combined.\nOpen symbol: source not resolved.  Gray curve: scaling rule "

@@ -1,5 +1,7 @@
 """Compare the early and late Kaikōura P-wave radiation seen by independent arrays."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 import json
@@ -51,7 +53,7 @@ def main():
         w.writerows(table)
     fig, axs = plt.subplots(len(curves), 1, sharex=True, figsize=(7.4, 6.9))
     fig.subplots_adjust(left=0.30, right=0.95, top=0.91, bottom=0.115, hspace=0.16)
-    fig.suptitle(
+    figure_heading(fig,
         "Kaikōura, New Zealand  ·  13 November 2016\nPeak beam power at independent arrays",
         fontsize=12,
         y=0.985,

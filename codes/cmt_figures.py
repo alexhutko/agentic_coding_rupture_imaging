@@ -1,5 +1,7 @@
 """Plot the centroid mechanisms, absolute moment rate and predictions at withheld stations."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 import textwrap
@@ -231,7 +233,7 @@ def source_figure(out, models, params, event):
     fig.subplots_adjust(
         left=0.085, right=0.965, top=0.85, bottom=0.16, wspace=0.31, hspace=0.49
     )
-    fig.suptitle(event_title(event), fontsize=15, y=0.975, fontweight="bold")
+    figure_heading(fig, event_title(event), fontsize=15, y=0.975, fontweight="bold")
     fig.text(
         0.5,
         0.918,
@@ -411,7 +413,7 @@ def plot_displacement(out, params, event):
     fig.subplots_adjust(
         left=0.09, right=0.97, bottom=0.17, top=0.89, hspace=0.80, wspace=0.32
     )
-    fig.suptitle(event_title(event), fontweight="bold", fontsize=15, y=0.975)
+    figure_heading(fig, event_title(event), fontweight="bold", fontsize=15, y=0.975)
     station = fig.add_subplot(gs[0, :2])
     coast_x, coast_y = read_lines("coast_110m.txt")
     from bp_plots import distance_rings
@@ -522,7 +524,7 @@ def animation(out, models, params, event, from_tables=False):
     power = 10.0 ** int(np.floor(np.log10(rates.sum(axis=0).max())))
     fig, (ax, curve) = plt.subplots(1, 2, figsize=(8, 4.4))
     fig.subplots_adjust(left=0.1, right=0.97, bottom=0.23, top=0.76, wspace=0.34)
-    fig.suptitle(event_title(event) + f"  ·  Global (N={params['stations']})", y=0.97, fontsize=13, fontweight="bold")
+    figure_heading(fig, event_title(event) + f"  ·  Global (N={params['stations']})", y=0.97, fontsize=13, fontweight="bold")
     ext = bounds(src[:, :2])
     region(ax, float(event["lat"]), float(event["lon"]), ext)
     ax.set_title("Centroid locations", fontsize=10)

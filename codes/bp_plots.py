@@ -35,6 +35,8 @@ methods can be compared directly)
     - Each beam-power curve is normalized to its event and array maximum.
 """
 
+from figure_titles import heading as figure_heading
+
 import math
 import os
 import shutil
@@ -724,7 +726,7 @@ def station_map(arrays, ev, out_dir, make_pdf):
         fontsize=7,
         frameon=False,
     )
-    fig.suptitle(
+    figure_heading(fig,
         f"{ev['place']}  ·  M{ev['mag']:.1f}  ·  {str(ev['time'])[:10]}  ·  station coverage",
         fontsize=11,
     )
@@ -747,7 +749,7 @@ def station_cc_panels(res, ev, par, dist, azimuth, cc):
     fig = plt.figure(figsize=(6.35, 8.35))
     gs = fig.add_gridspec(3, 2, height_ratios=[1.58, 1.15, .89],
                           left=.115, right=.97, top=.93, bottom=.065, hspace=.40, wspace=.27)
-    fig.suptitle(title_text(res, ev, par), fontsize=10, y=.985)
+    figure_heading(fig, title_text(res, ev, par), fontsize=10, y=.985)
     ax = fig.add_subplot(gs[0, 0])
     station_projection(ax, ev)
     az = np.radians(azimuth)
@@ -755,8 +757,7 @@ def station_cc_panels(res, ev, par, dist, azimuth, cc):
     omitted = len(cc) - len(colored)
     # Some older stacks accepted a station at the imaging band whose broad-band
     # correlation is negative. Keep the signed measurement in the station table.
-    cmap = matplotlib.colors.LinearSegmentedColormap.from_list(
-        "station_cc", ["#fdd5af", "#e67e55", "#b33137", "#620525"])
+    cmap = STATION_CMAP
     if len(colored):
         order = colored[np.argsort(cc[colored])[::-1]]
         weakest = float(min(cc[order]))
@@ -885,7 +886,7 @@ def fig_summary(res, ev, par, out_dir, make_pdf):
         wspace=0.36,
         hspace=0.64,
     )
-    fig.suptitle(title_text(res, ev, par), fontsize=10.5, y=0.986)
+    figure_heading(fig, title_text(res, ev, par), fontsize=10.5, y=0.986)
     ax = fig.add_subplot(gs[0, 0])
     im = draw_image(ax, d["sum_root"], d)
     draw_base(ax, d, ev)
@@ -1002,7 +1003,7 @@ def fig_velocity(res, ev, par, out_dir, make_pdf):
     )
     fig, ax = plt.subplots(figsize=(6.0, 5.0))
     fig.subplots_adjust(left=0.12, right=0.96, bottom=0.11, top=0.86)
-    fig.suptitle(title_text(res, ev, par), fontsize=8.5, y=0.925)
+    figure_heading(fig, title_text(res, ev, par), fontsize=8.5, y=0.925)
     add_banner(fig, res, par)
     if not len(t_tr):
         # There is no rupture axis to project onto. Show the recorded power
@@ -1232,7 +1233,7 @@ def fig_arf(res, ev, par, out_dir, make_pdf):
         hspace=0.24,
         wspace=0.16,
     )
-    fig.suptitle(title_text(res, ev, par), fontsize=9, y=0.95)
+    figure_heading(fig, title_text(res, ev, par), fontsize=9, y=0.95)
     add_banner(fig, res, par)
     for col, (key, label, snapshots, maps) in enumerate(series):
         times = tau[snapshots]
@@ -1329,7 +1330,7 @@ def fig_arrays(good, combined, ev, par, out_dir, make_pdf):
         hspace=0.26,
         wspace=0.12,
     )
-    fig.suptitle(
+    figure_heading(fig,
         "%s  ·  %s   M %.1f   depth %.0f km   |   all arrays, Nth-root stack N = %d"
         % (ev["place"], str(ev["time"])[:10], par["mag"], ev["depth"], par["nroot"]),
         fontsize=9,
@@ -1458,7 +1459,7 @@ def fig_lin_vs_root(res, ev, par, out_dir, make_pdf):
         hspace=0.52,
         wspace=0.16,
     )
-    fig.suptitle(title_text(res, ev, par), fontsize=9, y=0.945)
+    figure_heading(fig, title_text(res, ev, par), fontsize=9, y=0.945)
     add_banner(fig, res, par)
     for col, (key, label) in enumerate(
         [("lin", "Linear stack "), ("root", "Nth-root stack, N = %d" % res["nroot"])]
@@ -1605,7 +1606,7 @@ def animation(res, ev, par, out_dir, fields=None):
         hspace=0.67,
         wspace=0.16,
     )
-    fig.suptitle(title_text(res, ev, par), fontsize=11.5, y=0.988, linespacing=1.22)
+    figure_heading(fig, title_text(res, ev, par), fontsize=11.5, y=0.988, linespacing=1.22)
     images, circles, dots = [], [], []
     for col, (cube, label) in enumerate(
         [

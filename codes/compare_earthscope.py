@@ -6,6 +6,8 @@ source times to the catalog origin. Use published station IDs and epoch-specific
 coordinates wherever EarthScope provides a final trace list.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import json
 from pathlib import Path
@@ -208,7 +210,7 @@ def compare(event_dir, archive):
             layout="constrained",
             gridspec_kw={"height_ratios": [1, 1.1]},
         )
-        fig.suptitle(
+        figure_heading(fig,
             ev["place"]
             + "  ·  "
             + str(ev["time"])[:10]

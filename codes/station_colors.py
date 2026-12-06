@@ -1,7 +1,7 @@
-"""Station symbols on white maps, from light teal to dark blue as the fit improves."""
+"""Station symbols on white maps, from indigo through magenta and coral to burnt orange as the fit improves."""
 
 from matplotlib.colors import LinearSegmentedColormap
 
 STATION_CMAP = LinearSegmentedColormap.from_list(
-    "station_fit", ["#68a6ad", "#43899f", "#306989", "#26496e", "#19274e"]
+    "station_fit", ["#273487", "#6542a2", "#a03990", "#cb486d", "#df6248", "#df8636"]
 )

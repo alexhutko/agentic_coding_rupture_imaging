@@ -6,6 +6,8 @@ the hypocentral iasp91 P takeoff angles. The centroid mechanism is independent
 of the alignment and can differ from the mechanism at rupture initiation.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from pathlib import Path
@@ -166,7 +168,7 @@ def make(checks, out):
                         int(matches[k]),
                     )
                 )
-    fig.suptitle("First-P polarity at global IU and II stations", fontsize=14, y=0.967)
+    figure_heading(fig, "First-P polarity at global IU and II stations", fontsize=14, y=0.967)
     keys = [
         Line2D(
             [],

@@ -1,5 +1,7 @@
 """Map the two Wenchuan and Maule response-removal comparisons on the catalog grids."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from pathlib import Path
@@ -94,7 +96,7 @@ def plot_stations(event, work, results):
                 ax.set_xlabel("Time from predicted P (s)")
             if j == 1:
                 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.52), ncol=2, fontsize=7)
-    fig.suptitle(
+    figure_heading(fig,
         f"{str(ev['time'])[:10]} M{ev['mag']:.1f} {ev['place']}  ·  {region}\n"
         f"Station selection and {array['fmin']:g}–{array['fmax']:g} Hz P waves",
         y=0.985,
@@ -129,7 +131,7 @@ def plot(event, work, results):
     fig.subplots_adjust(
         left=0.09, right=0.975, bottom=0.195, top=0.865, wspace=0.15, hspace=0.21
     )
-    fig.suptitle(
+    figure_heading(fig,
         f"{str(ev['time'])[:10]} M{ev['mag']:.1f} {ev['place']}  ·  {region}\n"
         f"Instrument response at {array['fmin']:g}–{array['fmax']:g} Hz",
         y=0.985,

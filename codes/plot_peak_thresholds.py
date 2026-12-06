@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Plot locations measured before display to show how the threshold and footprint change a rupture map."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import ast
 from pathlib import Path
@@ -43,7 +45,7 @@ def plot_arrays(root, event, arrays, ev, out):
             label=f"{bp_plots.array_name(array)} (N={len(stations)})",
         )
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.045), frameon=False, fontsize=8, ncol=2)
-    fig.suptitle(f"{ev['date']} M{ev['mag']:.1f} {EVENTS[event]}   ·   Stations used", fontsize=14, y=0.955)
+    figure_heading(fig, f"{ev['date']} M{ev['mag']:.1f} {EVENTS[event]}   ·   Stations used", fontsize=14, y=0.955)
     for ext in ("png", "pdf"):
         fig.savefig(out / event / f"{event}_station_arrays.{ext}", dpi=190)
     plt.close(fig)
@@ -89,7 +91,7 @@ def run(root, catalog, out, threshold, ring_threshold, selected_event):
             fig.subplots_adjust(
                 left=0.074, right=0.978, top=0.845, bottom=0.133, hspace=0.19, wspace=0.17
             )
-            fig.suptitle(
+            figure_heading(fig,
                 f"{ev['date']} M{ev['mag']:.1f} {EVENTS[event]}\n{bp_plots.array_name(array)} (N={len(stations)})",
                 fontsize=12,
                 y=0.977,

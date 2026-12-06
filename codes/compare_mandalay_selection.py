@@ -6,6 +6,8 @@ tables, and its MCCC-shifted 0.02–1 Hz seismograms from −5 to +30 s. Both
 lower panels use the same station identifiers, time axis and normalization.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 import gzip
@@ -122,7 +124,7 @@ def plot_pair(old, new, out):
     fig.subplots_adjust(
         left=0.10, right=0.944, top=0.83, bottom=0.09, hspace=0.40, wspace=0.30
     )
-    fig.suptitle(
+    figure_heading(fig,
         "2025-03-28 M7.7 Mandalay, Myanmar  ·  Europe\nBroadband P seismograms before and after station selection",
         y=0.985,
         fontsize=12,

@@ -1,5 +1,7 @@
 """Show Wenchuan Hann-taper trials on the catalog movie scale and at two source pulses."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -51,7 +53,7 @@ def movie(args):
     fig.subplots_adjust(
         left=0.071, right=0.985, bottom=0.133, top=0.863, wspace=0.08, hspace=0.10
     )
-    fig.suptitle(
+    figure_heading(fig,
         f"2008-05-12 M7.9 Wenchuan, China  ·  {REGION[region]}  ·  0.25–1 Hz",
         fontsize=16,
         y=0.976,
@@ -143,7 +145,7 @@ def snapshots(inputs, work, dest):
     fig.subplots_adjust(
         left=0.102, right=0.970, bottom=0.141, top=0.841, hspace=0.45, wspace=0.21
     )
-    fig.suptitle(
+    figure_heading(fig,
         "2008-05-12 M7.9 Wenchuan, China  ·  Sensitivity to Hann taper truncation",
         y=0.987,
         fontsize=15,

@@ -1,5 +1,7 @@
 """Plot the Wenchuan sampling experiment and tabulate individual pulse shifts."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from pathlib import Path
@@ -58,7 +60,7 @@ def main(dest):
     fig, axes = plt.subplots(
         3, 2, figsize=(9.4, 8.2), layout="constrained", height_ratios=[1.0, 0.94, 1.12]
     )
-    fig.suptitle(
+    figure_heading(fig,
         "2008-05-12 M7.9 Wenchuan, China  ·  Sampling the regional P-wave beam",
         fontsize=15,
         weight="medium",
@@ -228,7 +230,7 @@ def main(dest):
     figure_files(fig, dest, "Wenchuan_beam_interval", caption)
 
     fig, axs = plt.subplots(1, 2, figsize=(9.3, 3.75), layout="constrained")
-    fig.suptitle(
+    figure_heading(fig,
         "2008-05-12 M7.9 Wenchuan, China  ·  Stations used in the sampling test", fontsize=14
     )
     coast_lon, coast_lat = bp_plots.read_lines("coast_110m.txt")

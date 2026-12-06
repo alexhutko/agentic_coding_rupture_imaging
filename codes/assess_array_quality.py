@@ -5,6 +5,8 @@ Use the usual BP, MUSIC and CS settings on each half. The diagnostic takes
 both half solutions and the original result solely from their peak tables.
 """
 
+from figure_titles import heading as figure_heading
+
 import csv
 from source_time_colors import SOURCE_TIME
 import numpy as np
@@ -149,7 +151,7 @@ def quality_figure(out, cases, fold):
     )
     ax.tick_params(axis="y", length=0, pad=42, labelsize=8)
     ax.set_xticks([0, 0.25, 0.5, 0.75, 1])
-    fig.suptitle(
+    figure_heading(fig,
         "Do independent halves of the array locate the same radiation?",
         fontsize=13,
         y=0.95,
@@ -314,7 +316,7 @@ def combination(out, event, arrays, movie=True):
         pos, cax=fig.add_axes([0.32, 0.13, 0.36, 0.017]), orientation="horizontal"
     )
     bar.set_label("Time after origin (s)", fontsize=8)
-    fig.suptitle(
+    figure_heading(fig,
         f"{str(event['time'])[:10]}   M{event['mag']:.1f} {place}   ·   Combining {len(tracks)} arrays",
         fontsize=13,
         y=0.953,
@@ -351,7 +353,7 @@ def combined_movie(
         hspace=0.48,
         wspace=0.28,
     )
-    fig.suptitle(
+    figure_heading(fig,
         f"{str(event['time'])[:10]}  M{event['mag']:.1f} {place}   ·   Quality-weighted array locations",
         fontsize=13,
         y=0.929,

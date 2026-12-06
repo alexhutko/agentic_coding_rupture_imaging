@@ -1,5 +1,7 @@
 """Measure radial migration and compare array support for the observed rupture tracks."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 from collections import Counter
@@ -160,7 +162,7 @@ def event_velocity(out, event, arrays):
                     fontsize=7.5,
                 )
     name = event_place(event["time"], event.get("place", event["id"]))
-    fig.suptitle(
+    figure_heading(fig,
         f"{str(event['time'])[:10]}   M{event['mag']:.1f} {name}   ·   Rupture migration",
         y=1 - 0.12 / fig.get_figheight(),
         size=13,

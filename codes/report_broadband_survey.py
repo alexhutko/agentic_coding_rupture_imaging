@@ -1,5 +1,7 @@
 """Map observed broadband stations and compare randomized timeout assignments."""
 
+from figure_titles import heading as figure_heading
+
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -171,7 +173,7 @@ def report(work, out):
         50,
     )
     fig = plt.figure(figsize=(9, 7.85))
-    fig.suptitle(
+    figure_heading(fig,
         "Broadband stations that returned vertical seismograms", size=15, y=0.976
     )
     fig.text(

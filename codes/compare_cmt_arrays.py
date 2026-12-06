@@ -5,6 +5,8 @@ array. The last column gives global long-period centroids and their moment
 rates. It uses a separate station set and keeps moment in N m.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from pathlib import Path
@@ -190,7 +192,7 @@ def figure(root, tag, out, movie=True, p_results=None, cmt_results=None, policy=
     fig.subplots_adjust(
         left=0.055, right=0.975, top=0.835, bottom=0.185, hspace=0.48, wspace=0.32
     )
-    fig.suptitle(event_title(event), fontsize=15, y=0.951, fontweight="bold")
+    figure_heading(fig, event_title(event), fontsize=15, y=0.951, fontweight="bold")
     phase = fig.text(
         0.5,
         0.90,

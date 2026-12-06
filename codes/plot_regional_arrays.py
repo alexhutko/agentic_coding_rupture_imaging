@@ -1,4 +1,6 @@
 """Map stations retained in five regional BP tests from their final station lists."""
+
+from figure_titles import heading as figure_heading
 import argparse
 import csv
 from pathlib import Path
@@ -18,7 +20,7 @@ def plot(directory):
     coast_x, coast_y = read_lines("coast_10m.txt")
     fig, axes = plt.subplots(2, 3, figsize=(11.0, 6.5))
     fig.subplots_adjust(left=.06, right=.95, top=.85, bottom=.13, wspace=.34, hspace=.44)
-    fig.suptitle("Regional arrays that recorded teleseismic P", y=.97, fontsize=16)
+    figure_heading(fig, "Regional arrays that recorded teleseismic P", y=.97, fontsize=16)
     with (Path(__file__).resolve().parents[1] / "catalog/events.csv").open() as f:
         origins = {r["event_name"]: r for r in csv.DictReader(f)}
     for ax, case in zip(axes.flat, cases):

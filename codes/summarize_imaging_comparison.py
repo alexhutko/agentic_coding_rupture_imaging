@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Summarize paired location differences on the same eligible source times in each array."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from pathlib import Path
@@ -229,7 +231,7 @@ def run(root):
     groups = [(e, a) for e, arr in CASES.items() for a in arr]
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(10, 2.3 + 0.5 * len(groups)), gridspec_kw={"width_ratios": (1.15, 1)})
     fig.subplots_adjust(left=0.267, right=0.975, top=0.92, bottom=0.24, wspace=0.27)
-    fig.suptitle("Rupture locations on common stations", fontsize=15, y=0.97)
+    figure_heading(fig, "Rupture locations on common stations", fontsize=15, y=0.97)
     grid = {(e, a, k): (n, x, r, j) for e, a, k, n, x, r, j in stats}
 
     def vals(k, col):

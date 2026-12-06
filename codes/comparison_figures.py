@@ -1,5 +1,7 @@
 """Rupture extent, migration and resolving power on the common BP and MUSIC grid."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 
@@ -82,7 +84,7 @@ def report(
             1, 2, figsize=(8.0, 4.4), gridspec_kw={"width_ratios": [1.05, 1]}
         )
         fig.subplots_adjust(left=0.07, right=0.97, bottom=0.31, top=0.79, wspace=0.32)
-        fig.suptitle(title + "\n" + label, fontsize=12, y=0.97)
+        figure_heading(fig, title + "\n" + label, fontsize=12, y=0.97)
         im = panel(ax, grid, ev, sums[i], valid, az, True)
         pk = positions[i]
         glat, glon = geometry[:2]
@@ -134,7 +136,7 @@ def report(
                 1, 1 + len(chosen), figsize=(3.15 * (1 + len(chosen)), 4.3), squeeze=False
             )
             fig.subplots_adjust(left=0.075, right=0.975, top=0.76, bottom=0.29, wspace=0.25)
-            fig.suptitle(title + "\n" + label, fontsize=12, y=0.97)
+            figure_heading(fig, title + "\n" + label, fontsize=12, y=0.97)
             maps = [kernels[i], *[relative(fields[i][j]) for j in chosen]]
             titles = [
                 "BP point-source response",
@@ -247,10 +249,7 @@ def animate(path, title, ev, grid, valid, az, band, times, fields, positions, in
     first,dot,rest=title.partition("·")
     heading=first.strip()+"\n"+rest.strip() if dot else title
     heading+="  ·  Calculated W-phase Mw = "+calculated_magnitude(ev)
-    artist=fig.suptitle(heading,fontsize=12,y=.933,linespacing=1.1)
-    width=artist.get_window_extent(fig.canvas.get_renderer()).width
-    artist.set_fontsize(min(12,12*.95*fig.bbox.width/max(width,1)))
-    bottom=artist.get_window_extent(fig.canvas.get_renderer()).transformed(fig.transFigure.inverted()).y0
+    bottom = figure_heading(fig, heading, fontsize=12, y=.933).y0
     clock=fig.text(.5,bottom-.015,"",ha="center",va="top",fontsize=10)
     samples=[]
     for loc,amp,isolated,edge in positions:
@@ -381,7 +380,7 @@ def option_pair(
     title = f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {ev['place']}  ·  {bp_plots.array_name(array)} (N={station_count})  ·  {LABELS[method]}\n{experiment}"
     fig, axes = plt.subplots(2, 2, figsize=(8.2, 7.8), height_ratios=(1.25, 1))
     fig.subplots_adjust(left=0.10, right=0.96, top=0.87, bottom=0.265, hspace=0.46, wspace=0.30)
-    fig.suptitle(
+    figure_heading(fig,
         title, fontsize=12, y=0.975
     )
     labels, fields, positions, sums = [], [], [], []
@@ -568,7 +567,7 @@ def event_figures(out, event, arrays, methods):
             title="Peak through time",
             ylim=(0, 1.06),
         )
-        fig.suptitle(f"{str(event['time'])[:10]}  M{event['mag']:.1f} {name}   ·   {LABELS[method]}", fontsize=13)
+        figure_heading(fig, f"{str(event['time'])[:10]}  M{event['mag']:.1f} {name}   ·   {LABELS[method]}", fontsize=13)
         fig.legend(
             handles=recorded,
             loc="lower center",

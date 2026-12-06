@@ -1,5 +1,7 @@
 """Compare stacking roots on the six reference earthquakes, Haiti and the Venezuela doublet."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 
@@ -129,7 +131,7 @@ def review():
             )
     if len(lines) != len(CASES):
         raise ValueError("At least one reference earthquake or array is missing")
-    fig.suptitle(
+    figure_heading(fig,
         "Effect of stacking root on peak P-wave beam amplitude", fontsize=13, y=0.98
     )
     fig.legend(

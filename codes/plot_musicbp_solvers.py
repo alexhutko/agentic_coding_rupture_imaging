@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Show the authors' MUSIC map alongside the two Python frequency selections."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 from pathlib import Path
 
@@ -37,7 +39,7 @@ def plot(name, source, scratch, output):
     fig, axs = plt.subplots(1, 3, figsize=(8.0, 5.3))
     fig.subplots_adjust(left=0.076, right=0.98, top=0.79, bottom=0.36, wspace=0.16)
     alignment = "archive-aligned P" if name == "Palu" else "MCCC-shifted P"
-    fig.suptitle(
+    figure_heading(fig,
         f"{date} M{mag} {name}, {country}   ·   MUSIC solver comparison\n"
         f"{start}–{start + 10} s from {alignment}   ·   N stations = {len(set(par['nm']))}",
         y=0.965,

@@ -1,5 +1,7 @@
 """Plot the archived station-funnel, distance trials and GSN polarity controls."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 import numpy as np
@@ -115,7 +117,7 @@ def plots(checks, out):
     )
     bx.set_ylim(0, max(int(q["accepted"]) for q in results) * 1.29)
     bx.legend(loc="upper left", frameon=False, fontsize=7)
-    fig.suptitle(
+    figure_heading(fig,
         "2025-12-06  M7.0 Hubbard Glacier   ·   North America (azimuth 100°)",
         fontsize=13,
         y=0.95,
@@ -158,7 +160,7 @@ def plots(checks, out):
             "N=" + rows[0]["downloaded"] + " downloaded IU + II stations", fontsize=8
         )
     axes[0].set_ylabel("Accepted stations")
-    fig.suptitle(
+    figure_heading(fig,
         "First-P polarity and lag in the global low-frequency array", size=13, y=0.946
     )
     from matplotlib.patches import Patch

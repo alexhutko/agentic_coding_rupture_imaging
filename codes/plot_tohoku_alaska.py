@@ -6,6 +6,8 @@ responses to a pulse at the hypocenter; symbols show observed P-wave maxima
 on the fixed common stations at the same source times.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 import json
@@ -83,7 +85,7 @@ def first_p_sections(directories, output, waveform_dir=None):
         record["region"] = "Alaska"
         panel(ax, record, traces, "production")
         ax.set_title(f"{band}  ·  N={array['n_used']}", fontsize=9)
-    fig.suptitle(f"{str(event['time'])[:10]} M{event['mag']:.1f} Tohoku, Japan  ·  First P recorded in Alaska", fontsize=12, y=.97)
+    figure_heading(fig, f"{str(event['time'])[:10]} M{event['mag']:.1f} Tohoku, Japan  ·  First P recorded in Alaska", fontsize=12, y=.97)
     fig.text(.06, .048, "MCCC-shifted seismograms span the accepted first-P correlations in each band. Shading marks the correlation window.\n"
              "Numbers give CCC with the stack of the other stations. Each trace is normalized by peak amplitude.", fontsize=8)
     for ext in ("png", "pdf"):
@@ -165,7 +167,7 @@ def plot(directories, output):
     gs = fig.add_gridspec(
         2, 2, left=0.088, right=0.976, top=0.853, bottom=0.11, wspace=0.29, hspace=0.42
     )
-    fig.suptitle(
+    figure_heading(fig,
         "2011-03-11 M9.1 Tohoku, Japan  ·  Alaska-centered backprojection", y=0.98, fontsize=13
     )
     ax = fig.add_subplot(gs[0, 0])

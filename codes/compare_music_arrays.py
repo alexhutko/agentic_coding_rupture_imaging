@@ -6,6 +6,8 @@ run. Align to each array's observed first P. Image ten-second windows on the
 same 2 km grid in each array and retain the peak table, record section and movie.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import json
 import subprocess
@@ -136,7 +138,7 @@ def movie(out, prefix, ev, region, n, lat, lon, az, centers, maps, rows):
     """Display each MUSIC map with a common legend and source-time label; bookend with the integrated image."""
     fig, ax = plt.subplots(figsize=(5.2, 5.35), dpi=110)
     fig.subplots_adjust(left=0.15, right=0.93, top=0.83, bottom=0.20)
-    fig.suptitle(
+    figure_heading(fig,
         f"{str(ev['time'])[:10]}   M{ev['mag']:.1f} {ev['place']}  ·  {region}\nMUSIC   ·   N stations = {n}   ·   0.5–1 Hz",
         y=0.98,
         fontsize=11,
@@ -345,7 +347,7 @@ def run(name, code, root, out, options=None):
         1, 2, figsize=(7, 4.0), gridspec_kw={"width_ratios": [1, 1.15]}
     )
     fig.subplots_adjust(left=0.07, right=0.94, bottom=0.18, top=0.83, wspace=0.24)
-    fig.suptitle(
+    figure_heading(fig,
         f"{str(ev['time'])[:10]}   M{ev['mag']:.1f} {ev['place']}  ·  {region}\nN stations = {len(station)}   ·   0.5–1 Hz",
         y=0.98,
         fontsize=11,

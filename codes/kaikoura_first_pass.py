@@ -1,5 +1,7 @@
 """Compare first-pass filters and 25% versus 50% stack-amplitude windows at Kaikōura."""
 
+from figure_titles import heading as figure_heading
+
 from argparse import ArgumentParser
 from pathlib import Path
 
@@ -207,7 +209,7 @@ def main():
     fig.subplots_adjust(
         left=0.1, right=0.98, bottom=0.09, top=0.85, wspace=0.3, hspace=0.55
     )
-    fig.suptitle(
+    figure_heading(fig,
         "Kaikōura, New Zealand  ·  13 November 2016\nAntarctica and southern South America  ·  lower-frequency first-pass test",
         y=0.987,
         fontsize=11,

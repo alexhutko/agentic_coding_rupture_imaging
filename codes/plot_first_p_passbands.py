@@ -1,5 +1,7 @@
 """Compare the same P arrivals in two passbands on the Wharton and Wenchuan arrays."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 from pathlib import Path
 
@@ -59,6 +61,10 @@ def plot(project, cache, out):
                     fontsize=7,
                     va="center",
                 )
+            # Stack all accepted records for this band, using the same peak normalization as the displayed traces.
+            accepted = p["trace"][:, keep]
+            normalized = accepted / np.maximum(np.abs(accepted).max(axis=1, keepdims=True), 1e-30)
+            ax.plot(t[keep], -1 + 0.8 * normalized.mean(axis=0), color=".08", lw=1.55)
             cc = np.array([float(r["first_P_CCC"]) for r in p["stations"]])
             snr = np.array([float(r["peak_SNR"]) for r in p["stations"]])
             summary.append(
@@ -73,10 +79,10 @@ def plot(project, cache, out):
                 )
             )
             ax.set(
-                yticks=range(len(sample)),
-                yticklabels=[common[k].split(".")[1] for k in sample],
+                yticks=range(-1, len(sample)),
+                yticklabels=["Stack"] + [common[k].split(".")[1] for k in sample],
                 xlim=(-10, 30),
-                ylim=(-1, len(sample)),
+                ylim=(-1.95, len(sample)),
                 xlabel="Time from aligned P (s)",
             )
             ax.set_title(
@@ -85,12 +91,12 @@ def plot(project, cache, out):
                 fontsize=9,
             )
             ax.tick_params(labelsize=8)
-    fig.suptitle("Frequency dependence of first-P coherence", fontsize=15, y=0.97)
+    figure_heading(fig, "Frequency dependence of first-P coherence", fontsize=15, y=0.97)
     fig.text(
         0.06,
         0.036,
         "Both bands show the same seven stations, ordered by their lower-band CCC. Numbers give CCC with the other stations’ stack.\n"
-        "Shading marks the MCCC window in each band. The shifted traces are normalized by peak amplitude.",
+        "Shading marks the MCCC window in each band. Traces are normalized by peak amplitude. The bold stack averages all accepted traces in that band.",
         fontsize=8,
     )
     for ext in ("png", "pdf"):

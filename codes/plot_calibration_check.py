@@ -5,6 +5,8 @@ give the uncorrected error. A correction fitted without that earthquake gives
 the third location. All lengths are horizontal epicentral distances.
 """
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 
@@ -129,7 +131,7 @@ def draw(out):
         )
         bx.tick_params(labelsize=8)
         bx.grid(axis="y", lw=0.4, alpha=0.4)
-    fig.suptitle(
+    figure_heading(fig,
         "Testing the travel-time correction on earthquakes left out of the fit",
         fontsize=14,
         y=0.98,
@@ -194,7 +196,7 @@ def plot_accepted_arrivals(out):
         for side in ("top", "right", "left"):
             ax.spines[side].set_visible(False)
         ax.set_title(title, loc="left", fontsize=12, pad=16)
-    fig.suptitle("European P arrivals from nearby earthquakes", y=.98, fontsize=15)
+    figure_heading(fig, "European P arrivals from nearby earthquakes", y=.98, fontsize=15)
     fig.legend(*axes[0].get_legend_handles_labels(), loc="upper center",
                bbox_to_anchor=(.5, .92), ncol=2, frameon=False, fontsize=9)
     fig.text(.5, .035, "*  Earthquake before the mainshock. Dates and times in UTC.",
@@ -211,7 +213,7 @@ def gorkha_mainshock(out):
     n = sum(row["trial"]=="common" for row in rows(source/"Gorkha_EU_az315_stations.tsv"))
     fig,(ax,bx)=plt.subplots(1,2,figsize=(9.6,4.4),gridspec_kw={"width_ratios":[1.65,1]})
     fig.subplots_adjust(left=.08,right=.98,bottom=.27,top=.80,wspace=.33)
-    fig.suptitle(f"2015-04-25 M7.8 Gorkha  ·  Europe (N={n})",fontsize=15)
+    figure_heading(fig, f"2015-04-25 M7.8 Gorkha  ·  Europe (N={n})",fontsize=15)
     ordinary, corrected = (("ordinary", "common") if any(r["trial"] == "ordinary" for r in lobes)
                            else ("common", "calibrated"))
     for name,label,color in ((ordinary,"Ordinary iasp91","#384855"),(corrected,"Slowness corrected","#a23d26")):

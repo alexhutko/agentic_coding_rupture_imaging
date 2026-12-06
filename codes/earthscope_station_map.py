@@ -1,5 +1,7 @@
 """Draw one archived EarthScope R2 array from its epoch-matched station coordinates."""
 
+from figure_titles import heading as figure_heading
+
 from argparse import ArgumentParser
 import json
 from pathlib import Path
@@ -30,7 +32,7 @@ if __name__ == "__main__":
     bp_plots.station_projection(ax, ev)
     station_points(ax, ev, stations, stations.keys(), "^", "#bb3832", "EarthScope station")
     ax.set_title(f"EarthScope {args.array} · N stations = {len(stations)}", fontsize=10)
-    fig.suptitle(f"{args.place} · M{ev['mag']:.1f} · {ev['time'][:10]}", fontsize=13)
+    figure_heading(fig, f"{args.place} · M{ev['mag']:.1f} · {ev['time'][:10]}", fontsize=13)
     located = sum(np.isfinite(xy).all() for xy in stations.values())
     bp_plots.save_figure(fig, ev, args.output, "EarthScope_" + args.array + "_stations",
                          f"EarthScope {args.array} station coverage for the M{ev['mag']:.1f} {args.place} earthquake. "

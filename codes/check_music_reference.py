@@ -7,6 +7,8 @@ map axes. Compare with the archived conventional 0.5–2 Hz location at every
 window. The raw aligned broad-band array is absent from this workspace.
 """
 
+from figure_titles import heading as figure_heading
+
 import csv
 from argparse import ArgumentParser
 from pathlib import Path
@@ -177,7 +179,7 @@ def plot_comparison(out, saved, glat, glon, music, conventional):
         1, 2, figsize=(7.6, 5.3), gridspec_kw={"width_ratios": (1, 1.3)}
     )
     fig.subplots_adjust(left=0.075, right=0.98, bottom=0.35, top=0.85, wspace=0.31)
-    fig.suptitle(
+    figure_heading(fig,
         "2018-09-28 M7.5 Palu, Indonesia   ·   Published alignment\n50 archived records   ·   N stations = 49",
         y=0.975,
     )

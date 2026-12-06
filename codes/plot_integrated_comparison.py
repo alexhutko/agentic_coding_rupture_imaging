@@ -5,6 +5,8 @@ normalized time integral. Coastlines, symbols, ticks and titles are separate PDF
 objects. Reuse that raster at its original geographic extent and draw peak
 locations from the numerical table. No new beam calculation is needed.
 """
+
+from figure_titles import heading as figure_heading
 import argparse
 import csv
 from pathlib import Path
@@ -192,7 +194,7 @@ def event_integrals(out, event, arrays, methods):
         )
         bar.set_label(label, fontsize=8)
         bar.ax.tick_params(labelsize=7)
-    fig.suptitle(
+    figure_heading(fig,
         f"{str(event['time'])[:10]}   M{event['mag']:.1f} {event['place']}   ·   Time-integrated rupture images",
         y=1 - 0.075 / height,
         fontsize=13,
@@ -224,7 +226,7 @@ def draw(array_dir, dest, title, red=True):
     colors = time_colors(red)
     fig, axes = plt.subplots(1,3, figsize=(8.4,5.8))
     fig.subplots_adjust(left=.07,right=.97,top=.81,bottom=.265,wspace=.24)
-    fig.suptitle(title, y=.966, fontsize=14)
+    figure_heading(fig, title, y=.966, fontsize=14)
     fig.text(.5,.885,f"Time-integrated image  ·  N={settings['accepted_stations']}  ·  "+
              '–'.join(settings['band_Hz'].strip('()').replace(' ','').split(','))+" Hz  ·  "+settings["primary_travel_times"]+" P times", ha="center",size=10)
     for ax,(method,short,label) in zip(axes,methods):

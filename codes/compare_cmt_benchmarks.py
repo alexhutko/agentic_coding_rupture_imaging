@@ -1,5 +1,7 @@
 """Compare the published and independently fitted centroids of three literature earthquakes."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 from pathlib import Path
 import numpy as np
@@ -27,7 +29,7 @@ def draw(folder):
     fig.subplots_adjust(
         left=0.08, right=0.975, top=0.875, bottom=0.21, wspace=0.34, hspace=0.43
     )
-    fig.suptitle(
+    figure_heading(fig,
         "Published and independently fitted sources",
         fontweight="bold",
         fontsize=16,
@@ -165,7 +167,7 @@ def station_maps(folder):
     fig.subplots_adjust(
         left=0.07, right=0.966, top=0.85, bottom=0.18, hspace=0.55, wspace=0.33
     )
-    fig.suptitle(
+    figure_heading(fig,
         "Centroid locations from independent station sets",
         fontsize=16,
         fontweight="bold",

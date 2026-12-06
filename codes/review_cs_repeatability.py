@@ -1,5 +1,7 @@
 """Compare CS peak tracks from two disjoint station sets at the same source times."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 
@@ -45,7 +47,7 @@ def draw(cases, out):
     fig.subplots_adjust(
         left=0.075, right=0.97, bottom=0.175, top=0.82, hspace=0.65, wspace=0.31
     )
-    fig.suptitle(
+    figure_heading(fig,
         "Can two sets of stations recover the same CS rupture?", y=0.966, size=14
     )
     fig.legend(

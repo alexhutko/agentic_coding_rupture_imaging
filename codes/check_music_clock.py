@@ -1,5 +1,7 @@
 """Test MUSIC source time with a prescribed P pulse on the Tohoku station geometry."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from pathlib import Path
@@ -182,7 +184,7 @@ def timing_figure(out, suite):
             ax.grid(axis="y", lw=0.4, alpha=0.35)
             ax.set_xlabel("Time after origin (s)", fontsize=9)
         pair[0].set_ylabel("Relative peak strength", fontsize=9)
-    fig.suptitle("2011-03-11 M9.1 Tohoku  ·  MUSIC source time and the first P", fontsize=15, y=0.985)
+    figure_heading(fig, "2011-03-11 M9.1 Tohoku  ·  MUSIC source time and the first P", fontsize=15, y=0.985)
     fig.legend(
         *axes[1, 0].get_legend_handles_labels(),
         loc="upper center",

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Compare MUSIC peak locations on two independent arrays against common source times."""
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from pathlib import Path
@@ -164,7 +166,7 @@ def compare(event, directory):
             ]
         )
         wt.writerows(out)
-    fig.suptitle(
+    figure_heading(fig,
         f"{CASES[event][0][:10].replace(chr(95),chr(45))}   M{mag:.1f} {title}  ·  Two-array MUSIC, 0.5–1 Hz", y=0.97, fontsize=12
     )
     for ext in ("png", "pdf"):

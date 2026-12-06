@@ -1,5 +1,7 @@
 """Compare signed linear, second-root and third-root BP on identical seismograms."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 from source_time_colors import SOURCE_TIME
@@ -168,8 +170,8 @@ def root_experiment(
         dots, cax=fig.add_axes([0.32, 0.105, 0.36, 0.013]), orientation="horizontal"
     )
     cb.set_label("Time after origin (s)", fontsize=8)
-    fig.suptitle(
-        f"{str(ev['time'])[:10]}   M{ev['mag']:.1f} {ev.get('place', '')}\n{array_name(array)}  (N={len(tr)})   ·   {band[0]:g}–{band[1]:g} Hz",
+    figure_heading(fig,
+        f"Backprojection   {str(ev['time'])[:10]}   M{ev['mag']:.1f} {ev.get('place', '')}\n{array_name(array)}  (N={len(tr)})   ·   {band[0]:g}–{band[1]:g} Hz",
         size=12,
         y=0.96,
     )
@@ -182,7 +184,7 @@ def root_experiment(
     if make_movie:
         from comparison_figures import animate
 
-        title = f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {ev.get('place', '')} · {array_name(array)} (N={len(tr)})"
+        title = f"Backprojection   {str(ev['time'])[:10]}  M{ev['mag']:.1f} {ev.get('place', '')} · {array_name(array)} (N={len(tr)})"
         movie = out / (name + ".mp4")
         staging = out / (name + ".part.mp4")
         animate(

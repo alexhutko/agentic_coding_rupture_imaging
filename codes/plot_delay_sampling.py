@@ -5,6 +5,8 @@ two products EVENT.npz and EVENT.tsv. The event directories hold the original
 earthquake coordinates and the mean azimuth of the stations used in the test.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 import json
@@ -21,7 +23,7 @@ from bp_stack import local_km
 def plot(inputs, original, output):
     fig, axes = plt.subplots(2, 2, figsize=(7.0, 7.7))
     fig.subplots_adjust(left=.12, right=.83, bottom=.175, top=.89, wspace=.22, hspace=.40)
-    fig.suptitle("Effect of rounding direct-P delays to 0.01 s", fontsize=14, y=.98)
+    figure_heading(fig, "Effect of rounding direct-P delays to 0.01 s", fontsize=14, y=.98)
     for pair, name in zip(axes, ("Wenchuan", "Mandalay"), strict=True):
         state_file, = original.glob(f"*_{name}_*/render-state.json")
         state = json.loads(state_file.read_text())

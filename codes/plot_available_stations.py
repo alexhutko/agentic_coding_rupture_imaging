@@ -4,6 +4,8 @@ Use the same catalog-wide request queue, EarthScope control and time budget as e
 Read MiniSEED headers to verify each network and station. Keep the map sample separate from
 the full roster and from the 10 km minimum spacing used for an earthquake.
 """
+
+from figure_titles import heading as figure_heading
 import argparse
 import csv
 import os
@@ -170,7 +172,7 @@ def draw(out, day, sites, offered, failures=()):
         ax.plot(x,y,"+",ms=17,mew=3,color=color,zorder=5)
         ax.annotate(name,(x,y),xytext=(6,8),textcoords="offset points",fontsize=8,zorder=6,
                     bbox=dict(fc="white",ec="none",alpha=.86,pad=1))
-    fig.suptitle(f"Broadband stations with returned waveforms  ·  {day} 00:00 UTC",fontsize=14,y=.95)
+    figure_heading(fig, f"Broadband stations with returned waveforms  ·  {day} 00:00 UTC",fontsize=14,y=.95)
     fig.text(.5,.865,("Incomplete archive coverage" if failures else "Waveform search complete")+
              f"  ·  N={len(sites):,} verified stations",ha="center",fontsize=10)
     fig.text(.5,.105,f"Triangles show {int(keep.sum()):,} verified stations at least 50 km apart. Colors match the regional centers (+).",

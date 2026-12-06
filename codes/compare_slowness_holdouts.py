@@ -1,5 +1,7 @@
 """Measure the location error for earthquakes left out of each array's slowness fit."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 from pathlib import Path
 import matplotlib.pyplot as plt
@@ -29,7 +31,7 @@ def report(repo):
     fig.subplots_adjust(
         left=0.075, right=0.975, top=0.83, bottom=0.20, wspace=0.20, hspace=0.55
     )
-    fig.suptitle(
+    figure_heading(fig,
         "Do calibrated P times locate nearby earthquakes more accurately?",
         size=13,
         y=0.958,

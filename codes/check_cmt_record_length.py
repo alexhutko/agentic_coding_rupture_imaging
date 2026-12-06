@@ -4,6 +4,8 @@ Use only new three-component stations shared by the two recording windows. No
 tensor is re-estimated on these observations. Each column of the comparison
 therefore ranks both models against exactly the same samples and station gains.
 """
+
+from figure_titles import heading as figure_heading
 import argparse
 from pathlib import Path
 
@@ -62,7 +64,7 @@ def figure(root):
               "Tsai et al. (2005; N=81)")
     fig, axes = plt.subplots(1,3,figsize=(10.9,5.0))
     fig.subplots_adjust(left=.075,right=.975,top=.82,bottom=.34,wspace=.38)
-    fig.suptitle("2004-12-26 M9.1 Sumatra–Andaman  ·  Subevent mechanisms and centroid times", fontsize=14, y=.96)
+    figure_heading(fig, "2004-12-26 M9.1 Sumatra–Andaman  ·  Subevent mechanisms and centroid times", fontsize=14, y=.96)
     norm=Normalize(0,500);cmap=SOURCE_TIME
     for i,(ax, model, centers, title) in enumerate(zip(axes, sets, xy, titles, strict=True)):
         region(ax,3.295,95.982,ext)

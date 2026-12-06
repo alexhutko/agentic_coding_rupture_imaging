@@ -6,6 +6,8 @@ pulse. Extents and slopes use contemporaneous lobe centroids on both images.
 The retained centroid and contour tables also show ambiguous or truncated lobes.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import csv
 from pathlib import Path
@@ -302,7 +304,7 @@ def draw(root, plots):
     fig.subplots_adjust(
         left=0.102, right=0.976, top=0.916, bottom=0.10, hspace=0.67, wspace=0.20
     )
-    fig.suptitle("Migration of coherent P-wave radiation", y=0.98, fontsize=16)
+    figure_heading(fig, "Migration of coherent P-wave radiation", y=0.98, fontsize=16)
     fig.legend(
         handles=handles,
         loc="upper center",

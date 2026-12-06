@@ -1,5 +1,7 @@
 """Compare rupture extent and migration on the same stations, source grid and clock."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 import subprocess
 from textwrap import fill
@@ -260,7 +262,7 @@ def input_figure(name, arrays, project, cache, out, band_name="HF", cases=None):
             bar.ax.tick_params(labelsize=7)
         record_section(fig.add_subplot(gs[j+1]),data,region)
     ax.legend(loc="lower center",bbox_to_anchor=(.5,-.15),ncol=len(arrays),frameon=False,fontsize=7)
-    fig.suptitle(f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {name}  ·  Stations and MCCC-shifted P seismograms",fontsize=13,y=.96)
+    figure_heading(fig, f"{str(ev['time'])[:10]}  M{ev['mag']:.1f} {name}  ·  Stations and MCCC-shifted P seismograms",fontsize=13,y=.96)
     fig.text(.035,.028,fill("Triangles show stations used by BP, MUSIC and CS. Shading marks the first P used for correlation. Traces are normalized by peak amplitude and span the accepted correlations with the stack of the other stations.",151 if len(arrays)>1 else 105),fontsize=8)
     save(fig,out,name+"_station_arrays_and_P")
 
@@ -300,7 +302,7 @@ def draw_summary(p, out, name, array, fields, series, angle, common, tag):
     ts = p["times"]
     maxt = max([r[1] for rows in series for r in rows if r[7]] or [ts[-1]])
     norm = Normalize(min(0, min((r[1] for rows in series for r in rows if r[7]), default=0)), max(1, maxt))
-    fig.suptitle(title(p, name, array), fontsize=15, y=0.975)
+    figure_heading(fig, title(p, name, array), fontsize=15, y=0.975)
     for j, (cube, rows, method) in enumerate(zip(fields, series, LABELS, strict=True)):
         ax = fig.add_subplot(gs[0, 2 * j : 2 * j + 2])
         total = cube[p["times"] >= 0].sum(axis=0)
@@ -406,7 +408,7 @@ def movie(p, out, name, array, fields, series, mask, tag):
     fig, axs = plt.subplots(1, 3, figsize=(10.8, 4.8), dpi=100)
     fig.subplots_adjust(left=0.055, right=0.97, bottom=0.23, top=0.75, wspace=0.18)
     from comparison_figures import calculated_magnitude
-    fig.suptitle(title(p, name, array)+"\nCalculated W-phase Mw = "+calculated_magnitude(p["ev"]), fontsize=12, y=0.944)
+    figure_heading(fig, title(p, name, array)+"\nCalculated W-phase Mw = "+calculated_magnitude(p["ev"]), fontsize=12, y=0.944)
     heading = fig.text(0.5, 0.815, "", ha="center", fontsize=10)
     artists = []
     dots = []

@@ -1,5 +1,7 @@
 """Re-examine the 53 seismograms used in the supplied Kaikōura Antarctic-array figure."""
 
+from figure_titles import heading as figure_heading
+
 from argparse import ArgumentParser
 from pathlib import Path
 
@@ -67,7 +69,7 @@ def main():
         ax.set_xlabel("Time after predicted P, shifted (s)", fontsize=8)
         ax.set_title(title + "\nN stations = " + str(sel.sum()), fontsize=9)
     axes[0].set_ylabel("Epicentral distance (°)")
-    fig.suptitle(
+    figure_heading(fig,
         "Kaikōura, New Zealand  ·  13 November 2016  ·  0.02–2 Hz", fontsize=11
     )
     import bp_plots

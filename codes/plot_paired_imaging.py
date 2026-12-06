@@ -1,5 +1,7 @@
 """Maps, P seismograms and source-time movie for a common-station comparison."""
 
+from figure_titles import heading as figure_heading
+
 import matplotlib
 
 matplotlib.use("Agg")
@@ -130,7 +132,7 @@ def products(
 
     fig, axes = plt.subplots(2, n, figsize=(max(6.1, 3.4*n), 6.7), squeeze=False)
     fig.subplots_adjust(left=0.07, right=0.985, top=0.83, bottom=0.23, hspace=0.17, wspace=0.14)
-    fig.suptitle(
+    figure_heading(fig,
         title + f"\nSource time {times[j]:g} s   ·   {band[0]:g}–{band[1]:g} Hz",
         y=0.966,
         fontsize=13,
@@ -175,7 +177,7 @@ def station_section(out, prefix, title, ev, band, ids, slat, slon, tr, t0, dt, s
     from station_maps import StationMap
     fig,(ax,bx)=plt.subplots(1,2,figsize=(8.4,4.85),gridspec_kw={"width_ratios":(1.15,.92)})
     fig.subplots_adjust(left=.04,right=.862,top=.80,bottom=.245,wspace=.33)
-    fig.suptitle(title,y=.947,fontsize=12)
+    figure_heading(fig, title,y=.947,fontsize=12)
     ax.set_title("Accepted stations",fontsize=10)
     bx.set_title("MCCC-shifted P seismograms",fontsize=10)
     geo=StationMap(ax,slon,slat)

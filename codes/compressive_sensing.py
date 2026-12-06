@@ -7,6 +7,8 @@ absolute values couple the real and imaginary parts of each source. Reserve
 entire stations to test whether the inferred sources predict unseen data.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 import json
 from pathlib import Path
@@ -210,7 +212,7 @@ def study(project, cache, out, spacing=4.0):
                     "NA" if clock is None else clock - delay[j].mean(),
                 )
             )
-    fig.suptitle(
+    figure_heading(fig,
         f"2011-03-11 M9.1 Tohoku, Japan  ·  North America (N={len(ids)})\nCompressive sensing of 0.5 Hz P waves",
         fontsize=13,
         y=0.975,

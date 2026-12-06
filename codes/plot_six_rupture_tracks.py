@@ -3,6 +3,8 @@
 Read the published one-second tracks. Use one geographic projection for all three
 P methods and both arrays of each earthquake, including the different Illapel bands.
 """
+
+from figure_titles import heading as figure_heading
 import ast
 import csv
 from pathlib import Path
@@ -59,7 +61,7 @@ def plot(root, relative=False):
     fig, axes = plt.subplots(3, 4, figsize=(13.9, 8.1))
     fig.subplots_adjust(left=.064, right=.982, top=.847, bottom=.165, hspace=.55, wspace=.29)
     title = "P radiation relative to the first shared pulse" if relative else "Rupture migration and long-period centroid times"
-    fig.suptitle(title, y=.974,
+    figure_heading(fig, title, y=.974,
                  fontsize=17, fontweight="bold")
     handles = [Line2D([], [], ls="", marker=markers[m], ms=5, color=colors[m], label="BP (N=3)" if m == "BP" else m) for m in METHODS]
     handles.append(Line2D([], [], ls="", marker="|", ms=11, color="#26303b", label="Long-period centroid time"))

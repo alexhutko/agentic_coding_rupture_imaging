@@ -8,6 +8,8 @@ authors' archived 20–30 s interval. Each reported peak also has a source-time
 interval corrected for the mean differential P travel time to that location.
 """
 
+from figure_titles import heading as figure_heading
+
 import csv
 import time
 from argparse import ArgumentParser
@@ -234,7 +236,7 @@ def figures(
         bottom=1.85 / height, wspace=0.17, hspace=0.26
     )
     tname = f"{str(ev['time'])[:10]} M{ev['mag']:.1f} {ev['place']}  ·  {region}"
-    fig.suptitle(
+    figure_heading(fig,
         tname + f"\nN stations = {len(kept)}   ·   {band[0]:g}–{band[1]:g} Hz", y=0.985
     )
     for row, (method, field) in enumerate(
@@ -292,7 +294,7 @@ def figures(
         1, 2, figsize=(7.4, max(4.8, 1.9 + 0.105 * count)), gridspec_kw={"width_ratios": (1, 1.2)}
     )
     fig.subplots_adjust(left=0.055, right=0.97, top=0.82, bottom=0.24, wspace=0.30)
-    fig.suptitle(
+    figure_heading(fig,
         tname + f"\nN stations = {len(kept)}   ·   {band[0]:g}–{band[1]:g} Hz", y=0.98
     )
     bp_plots.station_projection(ax, ev)

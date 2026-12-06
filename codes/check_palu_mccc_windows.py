@@ -7,6 +7,8 @@ recognizable early P pulse and from the station corrections saved by MUSICBP.
 Then reopen station selection and check the source windows on both time references.
 """
 
+from figure_titles import heading as figure_heading
+
 import argparse
 from pathlib import Path
 
@@ -110,7 +112,7 @@ def sections(out, records, t, marks, old, new):
     near = np.array([r["dist"] < 41 for r in records])
     fig, axes = plt.subplots(1, 3, sharex=True, sharey=True, figsize=(9.25, 7.2))
     fig.subplots_adjust(left=0.153, right=0.98, top=0.873, bottom=0.21, wspace=0.085)
-    fig.suptitle(
+    figure_heading(fig,
         "2018-09-28 M7.5 Palu, Indonesia   ·   Australian P seismograms\n"
         "0.25–1 Hz   ·   The same 26 stations in each panel",
         y=0.972,
@@ -275,7 +277,7 @@ def plot_matched_windows(out, history):
 
     fig, axes = plt.subplots(1, 2, sharex=True, sharey=True, figsize=(7.3, 4.85))
     fig.subplots_adjust(left=0.1, right=0.97, top=0.78, bottom=0.35, wspace=0.15)
-    fig.suptitle(
+    figure_heading(fig,
         "2018-09-28 M7.5 Palu, Indonesia   ·   Matched ten-second P windows\n"
         "Separation from the MUSICBP conventional maximum",
         y=0.97,
@@ -352,7 +354,7 @@ def eastern_station_check(
     shown = [ood, *np.flatnonzero(~use)]
     fig, ax = plt.subplots(figsize=(6.8, 4.25))
     fig.subplots_adjust(left=0.18, right=0.95, top=0.81, bottom=0.37)
-    fig.suptitle(
+    figure_heading(fig,
         "2018-09-28 M7.5 Palu, Indonesia   ·   Eastern Australian P seismograms\n"
         "30 s first MCCC window   ·   0.25–1 Hz",
         y=0.97,

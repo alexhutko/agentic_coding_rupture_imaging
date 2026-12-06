@@ -1,5 +1,7 @@
 """Draw the station distribution and source stability for the three-array station-spacing experiment."""
 
+from figure_titles import heading as figure_heading
+
 import csv
 import bp_plots
 import sys
@@ -158,7 +160,7 @@ def main():
             )
     for axis in axs[2]:
         axis.set_ylim(-0.55, max(6, max_dist * 1.18))
-    fig.suptitle(
+    figure_heading(fig,
         "Station spacing and P-wave backprojection", fontsize=13, fontweight="medium"
     )
     for suffix in ("pdf", "png"):
