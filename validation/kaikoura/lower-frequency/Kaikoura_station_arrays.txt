@@ -1,2 +1,2 @@
-Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Colors identify the regional arrays.
-Open black circles identify GSN stations included in the low-frequency stack.
+Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Color gives the signed low-frequency
+first-P CCC.

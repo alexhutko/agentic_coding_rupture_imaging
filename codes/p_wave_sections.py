@@ -99,10 +99,18 @@ def display_end(broad, t0, dt, shifts, signal_end):
     return min(int(np.floor(last)), int(15 * np.ceil((seconds[hits[0]] + 8) / 15)))
 
 
+def station_rows(path):
+    """Read the native BP station table, including the rejected stations."""
+    with path.open() as source:
+        header = next(source).lstrip("#").split()
+        return [dict(zip(header, line.split())) for line in source if line.strip()]
+
+
 def load_records(path):
     """Read accepted seismograms and geometry only, including from older full-grid archives."""
+    path = Path(path)
     with np.load(path, allow_pickle=False) as f:
-        return {
+        records = {
             k: f[k]
             for k in (
                 "tr_bb",
@@ -110,7 +118,6 @@ def load_records(path):
                 "tr_dt",
                 "tr_t0",
                 "used_shift",
-                "used_id",
                 "used_dist",
                 "used_az",
                 "all_keep",
@@ -118,6 +125,22 @@ def load_records(path):
                 "all_dist",
             )
         }
+        if "used_id" in f:
+            records["used_id"] = f["used_id"]
+            return records
+
+    # Early full-grid files kept station names in the adjacent text table.
+    array = path.stem.split("_", 1)[1]
+    rows = [r for r in station_rows(path.with_name(f"stations_{array}.txt")) if r["USED"] == "1"]
+    distance = np.array([float(row["DIST"]) for row in rows])
+    if distance.shape != records["used_dist"].shape or not np.allclose(
+        distance, records["used_dist"], rtol=0, atol=0.001
+    ):
+        raise ValueError(f"{path.name}: stored traces and station table disagree in distance or order")
+    records["used_id"] = np.array([
+        ".".join((r["NET"], r["STA"], r["LOC"].replace("--", ""), r["CHA"])) for r in rows
+    ])
+    return records
 
 
 def catalog_records(directory, array, event, par, *, full_record=False, data_dir=None):
@@ -143,9 +166,7 @@ def catalog_records(directory, array, event, par, *, full_record=False, data_dir
 
     event = dict(event, time=UTCDateTime(event["time"]))
     table = directory / ("stations_" + array["name"] + ".txt")
-    with table.open() as source:
-        header = next(source).lstrip("#").split()
-        rows = [dict(zip(header, line.split())) for line in source if line.strip()]
+    rows = station_rows(table)
     accepted = np.array([r["USED"] == "1" for r in rows])
     used = [r for r, keep in zip(rows, accepted, strict=True) if keep]
     if not used:
