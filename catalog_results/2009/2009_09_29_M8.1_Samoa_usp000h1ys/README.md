@@ -1,4 +1,4 @@
-# M8.1 Samoa · 2009-09-29
+# 2009-09-29 · M8.1 Samoa
 
 Origin 2009-09-29T17:48:10.990000Z at -15.489°, -172.095°, depth 18.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000h1ys) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2009/2009_09_29_M8.1_Samoa_usp000h1ys/README.pdf)
 

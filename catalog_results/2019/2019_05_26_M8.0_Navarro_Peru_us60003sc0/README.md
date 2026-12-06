@@ -1,4 +1,4 @@
-# M8.0 Navarro Peru · 2019-05-26
+# 2019-05-26 · M8.0 Northern Peru
 
 Origin 2019-05-26T07:41:15.073000Z at -5.812°, -75.270°, depth 122.6 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us60003sc0) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.pdf)
 

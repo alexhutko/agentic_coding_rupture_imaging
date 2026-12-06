@@ -1,4 +1,4 @@
-# M8.2 Tokachi Oki · 2003-09-25
+# 2003-09-25 · M8.2 Tokachi-Oki
 
 Origin 2003-09-25T19:50:06.360000Z at 41.815°, 143.910°, depth 27.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20030925195006360_27) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.pdf)
 

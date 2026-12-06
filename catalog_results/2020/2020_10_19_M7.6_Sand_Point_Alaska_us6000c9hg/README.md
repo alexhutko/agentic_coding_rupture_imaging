@@ -1,4 +1,4 @@
-# M7.6 Sand Point Alaska · 2020-10-19
+# 2020-10-19 · M7.6 Sand Point, Alaska
 
 Origin 2020-10-19T20:54:38.950000Z at 54.602°, -159.626°, depth 28.4 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000c9hg) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.pdf)
 

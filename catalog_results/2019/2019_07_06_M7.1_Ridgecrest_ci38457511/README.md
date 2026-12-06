@@ -1,4 +1,4 @@
-# M7.1 Ridgecrest · 2019-07-06
+# 2019-07-06 · M7.1 Ridgecrest Earthquake Sequence
 
 Origin 2019-07-06T03:19:53.040000Z at 35.770°, -117.599°, depth 8.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/ci38457511) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2019/2019_07_06_M7.1_Ridgecrest_ci38457511/README.pdf)
 

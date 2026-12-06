@@ -1,4 +1,4 @@
-# M7.8 Kaikōura, New Zealand · 2016-11-13
+# 2016-11-13 · M7.8 Kaikōura, New Zealand
 
 Origin 2016-11-13T11:02:56.340000Z at -42.737°, 173.054°, depth 15.1 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.pdf)
 

@@ -1,4 +1,4 @@
-# M8.8 Kamchatka Peninsula Russia · 2025-07-29
+# 2025-07-29 · M8.8 Kamchatka Peninsula, Russia
 
 Origin 2025-07-29T23:24:52.483000Z at 52.495°, 160.239°, depth 35.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000qw60) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.pdf)
 

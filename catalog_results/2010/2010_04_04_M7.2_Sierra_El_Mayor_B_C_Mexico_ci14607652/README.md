@@ -1,4 +1,4 @@
-# M7.2 Sierra El Mayor B C Mexico · 2010-04-04
+# 2010-04-04 · M7.2 Sierra El Mayor, B.C., Mexico
 
 Origin 2010-04-04T22:40:42.360000Z at 32.286°, -115.295°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/ci14607652) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.pdf)
 

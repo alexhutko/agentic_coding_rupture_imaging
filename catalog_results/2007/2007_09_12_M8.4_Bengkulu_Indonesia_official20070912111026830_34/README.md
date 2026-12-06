@@ -1,4 +1,4 @@
-# M8.4 Bengkulu Indonesia · 2007-09-12
+# 2007-09-12 · M8.4 Bengkulu
 
 Origin 2007-09-12T11:10:26.830000Z at -4.438°, 101.367°, depth 34.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20070912111026830_34) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.pdf)
 

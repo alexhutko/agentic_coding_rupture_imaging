@@ -1,21 +1,21 @@
-# Earthquake catalog
+# Catalog of earthquake rupture images
 
 Sorted by arrays, descending.
 
-[Catalog and method settings](../README.md)
+[Catalog and methods](../README.md)
 
 | [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-asc.md) | [Arrays](arrays-asc.md) |
 |---|---|---:|---:|
 | 2008-03-20 | [226 km SE of Hotan, China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) | 7.2 | 11 |
-| 2023-02-06 | [Elbistan, Türkiye](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) | 7.5 | 10 |
+| 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) | 7.5 | 10 |
 | 2018-11-30 | [1 km SE of Point MacKenzie, Alaska](../2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md) | 7.1 | 10 |
 | 2016-07-29 | [Pagan region, Northern Mariana Islands](../2016/2016_07_29_M7.7_Pagan_region_Northern_Mariana_Islands_us100068jg/full/README.md) | 7.7 | 10 |
 | 2016-01-30 | [80 km S of Mil’kovo, Russia](../2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/full/README.md) | 7.2 | 10 |
-| 2011-03-11 | [Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/README.md) | 9.1 | 10 |
+| 2011-03-11 | [Great Tohoku, Japan](../2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/README.md) | 9.1 | 10 |
 | 2008-02-20 | [56 km NW of Sinabang, Indonesia](../2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/full/README.md) | 7.4 | 10 |
 | 2007-12-19 | [207 km WSW of Adak, Alaska](../2007/2007_12_19_M7.2_Adak_Alaska_usp000fuse/full/README.md) | 7.2 | 10 |
-| 2007-01-13 | [2007 Kuril Islands Earthquake](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) | 8.1 | 10 |
-| 2006-11-15 | [2006 Kuril Islands Earthquake](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.md) | 8.3 | 10 |
+| 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md) | 8.1 | 10 |
+| 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.md) | 8.3 | 10 |
 | 2026-11-30 | [295 km ESE of Attu Station, Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md) | 7.4 | 9 |
 | 2021-03-04 | [182 km NE of Gisborne, New Zealand](../2021/2021_03_04_M7.3_Gisborne_New_Zealand_us7000dffl/full/README.md) | 7.3 | 9 |
 | 2018-12-05 | [166 km ESE of Tadine, New Caledonia](../2018/2018_12_05_M7.5_Tadine_New_Caledonia_us1000i2gt/full/README.md) | 7.5 | 9 |
@@ -33,7 +33,7 @@ Sorted by arrays, descending.
 | 2004-09-05 | [94 km SE of Shing?, Japan](../2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md) | 7.2 | 9 |
 | 2026-10-22 | [192 km ENE of Nagqu, China](../2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md) | 7.0 | 8 |
 | 2026-08-14 | [66 km NNW of Ende, Indonesia](../2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/full/README.md) | 7.8 | 8 |
-| 2025-03-28 | [Mandalay, Myanmar](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 8 |
+| 2025-03-28 | [Mandalay, Burma (Myanmar)](../2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/full/README.md) | 7.7 | 8 |
 | 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M7.4_Kermadec_Islands_New_Zealand_us7000dfk3/full/README.md) | 7.4 | 8 |
 | 2019-11-14 | [141 km NW of Ternate, Indonesia](../2019/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/full/README.md) | 7.1 | 8 |
 | 2019-06-24 | [Banda Sea](../2019/2019_06_24_M7.3_Banda_Sea_us600044zz/full/README.md) | 7.3 | 8 |
@@ -53,11 +53,11 @@ Sorted by arrays, descending.
 | 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/README.md) | 7.9 | 8 |
 | 2008-02-25 | [164 km WSW of Sungai Penuh, Indonesia](../2008/2008_02_25_M7.2_Sungai_Penuh_Indonesia_usp000fzx4/full/README.md) | 7.2 | 8 |
 | 2007-09-13 | [153 km SSW of Padang, Indonesia](../2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md) | 7.0 | 8 |
-| 2007-09-12 | [122 km SW of Bengkulu, Indonesia](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.md) | 8.4 | 8 |
+| 2007-09-12 | [Bengkulu](../2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.md) | 8.4 | 8 |
 | 2007-09-12 | [87 km SW of Sungai Penuh, Indonesia](../2007/2007_09_12_M7.9_Sungai_Penuh_Indonesia_usp000fn2b/full/README.md) | 7.9 | 8 |
-| 2007-04-01 | [2007 Solomon Islands Earthquake](../2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) | 8.1 | 8 |
+| 2007-04-01 | [Solomon Islands](../2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md) | 8.1 | 8 |
 | 2006-05-16 | [Kermadec Islands region](../2006/2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87/full/README.md) | 7.4 | 8 |
-| 2006-05-03 | [2006 Tonga Earthquake](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.md) | 8.0 | 8 |
+| 2006-05-03 | [Tonga](../2006/2006_05_03_M8.0_Tonga_usp000eg5g/full/README.md) | 8.0 | 8 |
 | 2006-01-02 | [Fiji region](../2006/2006_01_02_M7.2_Fiji_region_usp000e7f0/full/README.md) | 7.2 | 8 |
 | 2005-11-14 | [293 km ESE of Kamaishi, Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/full/README.md) | 7.0 | 8 |
 | 2004-09-05 | [118 km ESE of Shing?, Japan](../2004/2004_09_05_M7.4_Shing_Japan_usp000d3mb/full/README.md) | 7.4 | 8 |
@@ -85,10 +85,10 @@ Sorted by arrays, descending.
 | 2005-06-15 | [153 km W of Big Lagoon, California](../2005/2005_06_15_M7.2_Big_Lagoon_California_usp000dt25/full/README.md) | 7.2 | 7 |
 | 2004-11-28 | [51 km SW of Nemuro, Japan](../2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md) | 7.0 | 7 |
 | 2026-04-01 | [129 km ESE of Bitung, Indonesia](../2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md) | 7.4 | 6 |
-| 2025-12-06 | [2025 Hubbard Glacier Earthquake](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 6 |
-| 2025-08-22 | [2025 Southern Drake Passage Earthquake](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md) | 7.5 | 6 |
-| 2025-05-02 | [2025 Drake Passage Earthquake](../2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 6 |
-| 2024-12-05 | [2024 Offshore Cape Mendocino, California Earthquake](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
+| 2025-12-06 | [Hubbard Glacier](../2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/full/README.md) | 7.0 | 6 |
+| 2025-08-22 | [Southern Drake Passage](../2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md) | 7.5 | 6 |
+| 2025-05-02 | [Drake Passage](../2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md) | 7.4 | 6 |
+| 2024-12-05 | [Offshore Cape Mendocino, California](../2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md) | 7.0 | 6 |
 | 2024-07-11 | [106 km WSW of Sangay, Philippines](../2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md) | 7.1 | 6 |
 | 2023-08-28 | [180 km NNE of Gili Air, Indonesia](../2023/2023_08_28_M7.1_Gili_Air_Indonesia_us7000krjx/full/README.md) | 7.1 | 6 |
 | 2021-12-14 | [Flores Sea](../2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md) | 7.3 | 6 |
@@ -111,7 +111,7 @@ Sorted by arrays, descending.
 | 2011-10-23 | [27 km NNE of Van, Turkey](../2011/2011_10_23_M7.1_Van_Turkey_usp000j9rr/full/README.md) | 7.1 | 6 |
 | 2010-08-04 | [72 km ESE of Kimbe, Papua New Guinea](../2010/2010_08_04_M7.0_Kimbe_Papua_New_Guinea_usp000hhhx/full/README.md) | 7.0 | 6 |
 | 2010-05-27 | [100 km WNW of Sola, Vanuatu](../2010/2010_05_27_M7.2_Sola_Vanuatu_usp000hd84/full/README.md) | 7.2 | 6 |
-| 2010-04-04 | [The 2010 Sierra El Mayor, B.C., Mexico Earthquake](../2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/full/README.md) | 7.2 | 6 |
+| 2010-04-04 | [Sierra El Mayor, B.C., Mexico](../2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/full/README.md) | 7.2 | 6 |
 | 2010-02-26 | [70 km SE of Katsuren-haebaru, Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md) | 7.0 | 6 |
 | 2009-11-09 | [77 km ENE of Ba, Fiji](../2009/2009_11_09_M7.3_Ba_Fiji_usp000h3wn/full/README.md) | 7.3 | 6 |
 | 2009-08-10 | [266 km N of Bamboo Flat, India](../2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/full/README.md) | 7.5 | 6 |
@@ -124,8 +124,8 @@ Sorted by arrays, descending.
 | 2005-02-05 | [138 km SW of Palimbang, Philippines](../2005/2005_02_05_M7.1_Palimbang_Philippines_usp000dfj2/full/README.md) | 7.1 | 6 |
 | 2003-11-17 | [Rat Islands, Aleutian Islands, Alaska](../2003/2003_11_17_M7.8_Rat_Islands_Aleutian_Islands_Alaska_usp000cd1n/full/README.md) | 7.8 | 6 |
 | 2003-09-27 | [29 km S of Aktash, Russia](../2003/2003_09_27_M7.3_Aktash_Russia_usp000c8sz/full/README.md) | 7.3 | 6 |
-| 2003-09-25 | [2003 Tokachi-Oki Earthquake](../2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md) | 8.2 | 6 |
-| 2002-11-03 | [Denali, Alaska](../2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.md) | 7.9 | 6 |
+| 2003-09-25 | [Tokachi-Oki](../2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md) | 8.16 | 6 |
+| 2002-11-03 | [Denali Fault, Alaska](../2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/README.md) | 7.9 | 6 |
 | 2002-03-05 | [Mindanao, Philippines](../2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/full/README.md) | 7.5 | 6 |
 | 2001-02-24 | [137 km WNW of Ternate, Indonesia](../2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md) | 7.1 | 6 |
 | 2001-01-26 | [17 km NW of Bhach?u, India](../2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md) | 7.7 | 6 |
@@ -140,13 +140,13 @@ Sorted by arrays, descending.
 | 2021-08-11 | [60 km ENE of Pondaguitan, Philippines](../2021/2021_08_11_M7.1_Pondaguitan_Philippines_us6000f48v/full/README.md) | 7.1 | 5 |
 | 2021-03-20 | [30 km E of Ishinomaki, Japan](../2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md) | 7.0 | 5 |
 | 2021-01-21 | [211 km SE of Pondaguitan, Philippines](../2021/2021_01_21_M7.0_Pondaguitan_Philippines_us7000d20e/full/README.md) | 7.0 | 5 |
-| 2020-10-19 | [2020 Sand Point, Alaska Earthquake](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) | 7.6 | 5 |
+| 2020-10-19 | [Sand Point, Alaska](../2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md) | 7.6 | 5 |
 | 2020-03-25 | [221 km SSE of Severo-Kuril’sk, Russia](../2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md) | 7.5 | 5 |
-| 2019-05-26 | [78 km NE of Navarro, Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 5 |
+| 2019-05-26 | [Northern Peru](../2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md) | 8.0 | 5 |
 | 2018-10-10 | [119 km E of Kimbe, Papua New Guinea](../2018/2018_10_10_M7.0_Kimbe_Papua_New_Guinea_us1000haa3/full/README.md) | 7.0 | 5 |
 | 2018-09-06 | [45 km S of Levuka, Fiji](../2018/2018_09_06_M7.9_Levuka_Fiji_us2000h9e2/full/README.md) | 7.9 | 5 |
 | 2018-08-24 | [136 km W of Iñapari, Peru](../2018/2018_08_24_M7.1_Inapari_Peru_us1000ggj4/full/README.md) | 7.1 | 5 |
-| 2018-08-19 | [2018 Fiji Earthquake](../2018/2018_08_19_M8.2_Fiji_us1000gcii/full/README.md) | 8.2 | 5 |
+| 2018-08-19 | [Fiji](../2018/2018_08_19_M8.2_Fiji_us1000gcii/full/README.md) | 8.2 | 5 |
 | 2017-11-12 | [29 km S of ?alabja, Iraq](../2017/2017_11_12_M7.3_Alabja_Iraq_us2000bmcg/full/README.md) | 7.3 | 5 |
 | 2017-01-22 | [35 km WNW of Panguna, Papua New Guinea](../2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/full/README.md) | 7.9 | 5 |
 | 2016-03-02 | [southwest of Sumatra, Indonesia](../2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/full/README.md) | 7.8 | 5 |
@@ -157,15 +157,15 @@ Sorted by arrays, descending.
 | 2014-04-12 | [93 km SSE of Kirakira, Solomon Islands](../2014/2014_04_12_M7.6_Kirakira_Solomon_Islands_usc000phx5/full/README.md) | 7.6 | 5 |
 | 2014-04-11 | [56 km WSW of Panguna, Papua New Guinea](../2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md) | 7.1 | 5 |
 | 2013-09-24 | [113 km NW of Bela, Pakistan](../2013/2013_09_24_M7.7_Bela_Pakistan_usb000jyiv/full/README.md) | 7.7 | 5 |
-| 2013-05-24 | [2013 Sea of Okhotsk Earthquake](../2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md) | 8.3 | 5 |
+| 2013-05-24 | [Sea of Okhotsk](../2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/full/README.md) | 8.3 | 5 |
 | 2013-04-19 | [252 km ENE of Kuril’sk, Russia](../2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/full/README.md) | 7.2 | 5 |
 | 2013-01-05 | [110 km SW of Edna Bay, Alaska](../2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md) | 7.5 | 5 |
 | 2012-12-07 | [234 km SE of ?funato, Japan](../2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/full/README.md) | 7.3 | 5 |
 | 2012-08-14 | [156 km ENE of Poronaysk, Russia](../2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/full/README.md) | 7.7 | 5 |
 | 2011-01-18 | [46 km WSW of Dalbandin, Pakistan](../2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md) | 7.2 | 5 |
 | 2010-10-25 | [215 km SW of Sungai Penuh, Indonesia](../2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.md) | 7.8 | 5 |
-| 2010-07-23 | [72 km S of Panubigan, Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.md) | 7.5 | 5 |
 | 2010-07-23 | [68 km W of Gadung, Philippines](../2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/full/README.md) | 7.3 | 5 |
+| 2010-07-23 | [72 km S of Panubigan, Philippines](../2010/2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq/full/README.md) | 7.5 | 5 |
 | 2010-06-16 | [121 km SSE of Biak, Indonesia](../2010/2010_06_16_M7.0_Biak_Indonesia_usp000he3f/full/README.md) | 7.0 | 5 |
 | 2010-05-09 | [45 km SSW of Meulaboh, Indonesia](../2010/2010_05_09_M7.2_Meulaboh_Indonesia_usp000hchk/full/README.md) | 7.2 | 5 |
 | 2010-01-12 | [10 km SE of Léogâne, Haiti](../2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md) | 7.0 | 5 |
@@ -179,13 +179,13 @@ Sorted by arrays, descending.
 | 2007-01-21 | [126 km WNW of Ternate, Indonesia](../2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.md) | 7.5 | 5 |
 | 2005-09-26 | [39 km NW of Yurimaguas, Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.md) | 7.5 | 5 |
 | 2005-06-13 | [102 km ENE of Iquique, Chile](../2005/2005_06_13_M7.8_Iquique_Chile_usp000dsw1/full/README.md) | 7.8 | 5 |
-| 2004-12-26 | [Sumatra–Andaman](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/README.md) | 9.1 | 5 |
+| 2004-12-26 | [Great Sumatra-Andaman Islands](../2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/README.md) | 9.1 | 5 |
 | 2004-11-15 | [32 km SSW of Pizarro, Colombia](../2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/full/README.md) | 7.2 | 5 |
 | 2004-07-15 | [208 km ENE of Levuka, Fiji](../2004/2004_07_15_M7.1_Levuka_Fiji_usp000d06s/full/README.md) | 7.1 | 5 |
 | 2003-10-31 | [133 km ESE of Ishinomaki, Japan](../2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/full/README.md) | 7.0 | 5 |
 | 2003-07-15 | [Carlsberg Ridge](../2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/full/README.md) | 7.6 | 5 |
-| 2003-05-26 | [116 km NE of Tobelo, Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md) | 7.0 | 5 |
 | 2003-05-26 | [27 km SSW of ?funato, Japan](../2003/2003_05_26_M7.0_Funato_Japan_usp000by66/full/README.md) | 7.0 | 5 |
+| 2003-05-26 | [116 km NE of Tobelo, Indonesia](../2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md) | 7.0 | 5 |
 | 2003-03-17 | [Rat Islands, Aleutian Islands, Alaska](../2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/full/README.md) | 7.1 | 5 |
 | 2002-11-17 | [262 km E of Dolinsk, Russia](../2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/full/README.md) | 7.3 | 5 |
 | 2002-06-28 | [50 km SW of Dongning, China](../2002/2002_06_28_M7.3_Dongning_China_usp000b73z/full/README.md) | 7.3 | 5 |
@@ -196,16 +196,16 @@ Sorted by arrays, descending.
 | 2000-08-06 | [Bonin Islands, Japan region](../2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md) | 7.4 | 5 |
 | 2000-05-04 | [89 km E of Luwuk, Indonesia](../2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md) | 7.6 | 5 |
 | 2026-04-20 | [102 km ENE of Miyako, Japan](../2026/2026_04_20_M7.4_Miyako_Japan_us6000sri7/full/README.md) | 7.4 | 4 |
-| 2025-12-08 | [2025 Aomori Prefecture, Japan Earthquake](../2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md) | 7.6 | 4 |
+| 2025-12-08 | [Aomori Prefecture, Japan](../2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md) | 7.6 | 4 |
 | 2025-10-10 | [12 km E of Santiago, Philippines](../2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md) | 7.4 | 4 |
 | 2025-09-18 | [140 km E of Petropavlovsk-Kamchatsky, Russia](../2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/full/README.md) | 7.8 | 4 |
 | 2025-09-13 | [105 km E of Petropavlovsk-Kamchatsky, Russia](../2025/2025_09_13_M7.4_Petropavlovsk_Kamchatsky_Russia_us7000qvw5/full/README.md) | 7.4 | 4 |
-| 2025-07-29 | [2025 Kamchatka Peninsula, Russia Earthquake](../2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.md) | 8.8 | 4 |
+| 2025-07-29 | [Kamchatka Peninsula, Russia](../2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/full/README.md) | 8.8 | 4 |
 | 2025-07-28 | [Macquarie Island region](../2025/2025_07_28_M7.0_Macquarie_Island_region_us6000qvsf/full/README.md) | 7.0 | 4 |
-| 2025-07-16 | [2025 Sand Point, Alaska Earthquake](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 4 |
-| 2025-01-07 | [2025 Southern Tibetan Plateau Earthquake](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 4 |
+| 2025-07-16 | [Sand Point, Alaska](../2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/full/README.md) | 7.3 | 4 |
+| 2025-01-07 | [Southern Tibetan Plateau](../2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md) | 7.1 | 4 |
 | 2024-08-17 | [102 km E of Petropavlovsk-Kamchatsky, Russia](../2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md) | 7.0 | 4 |
-| 2024-08-08 | [2024 Hyuganada Sea, Japan Earthquake](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 4 |
+| 2024-08-08 | [Hyuganada Sea, Japan](../2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md) | 7.1 | 4 |
 | 2024-07-19 | [41 km ESE of San Pedro de Atacama, Chile](../2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/full/README.md) | 7.4 | 4 |
 | 2024-06-28 | [10 km WSW of Atiquipa, Peru](../2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md) | 7.2 | 4 |
 | 2024-04-02 | [15 km S of Hualien City, Taiwan](../2024/2024_04_02_M7.4_Hualien_City_Taiwan_us7000m9g4/full/README.md) | 7.4 | 4 |
@@ -215,21 +215,21 @@ Sorted by arrays, descending.
 | 2021-08-22 | [South Sandwich Islands region](../2021/2021_08_22_M7.1_South_Sandwich_Islands_region_us6000f9sq/full/README.md) | 7.1 | 4 |
 | 2021-08-14 | [Nippes, Haiti](../2021/2021_08_14_M7.2_Nippes_Haiti_us6000f65h/full/README.md) | 7.2 | 4 |
 | 2021-08-12 | [South Sandwich Islands region](../2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md) | 7.5 | 4 |
-| 2021-07-29 | [2021 Chignik, Alaska Earthquake](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 4 |
+| 2021-07-29 | [Chignik, Alaska](../2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md) | 8.2 | 4 |
 | 2021-05-21 | [Southern Qinghai, China](../2021/2021_05_21_M7.3_Southern_Qinghai_China_us7000e54r/full/README.md) | 7.3 | 4 |
 | 2021-02-13 | [73 km ENE of Namie, Japan](../2021/2021_02_13_M7.1_Namie_Japan_us6000dher/full/README.md) | 7.1 | 4 |
-| 2020-07-22 | [2020 Perryville, Alaska Earthquake](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md) | 7.8 | 4 |
+| 2020-07-22 | [Perryville, Alaska](../2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/full/README.md) | 7.8 | 4 |
 | 2020-06-18 | [south of the Kermadec Islands](../2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md) | 7.4 | 4 |
 | 2020-02-13 | [95 km ENE of Kuril’sk, Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md) | 7.0 | 4 |
 | 2019-07-06 | [Ridgecrest Earthquake Sequence](../2019/2019_07_06_M7.1_Ridgecrest_ci38457511/full/README.md) | 7.1 | 4 |
 | 2018-02-16 | [4 km S of Pinotepa de Don Luis, Mexico](../2018/2018_02_16_M7.2_Pinotepa_de_Don_Luis_Mexico_us2000d3km/full/README.md) | 7.2 | 4 |
 | 2018-01-10 | [203 km NNE of Barra Patuca, Honduras](../2018/2018_01_10_M7.5_Barra_Patuca_Honduras_us1000c2zy/full/README.md) | 7.5 | 4 |
 | 2017-09-19 | [1 km S of Matzaco, Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md) | 7.1 | 4 |
-| 2017-09-08 | [2017 Tehuantepec, Mexico Earthquake](../2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md) | 8.2 | 4 |
+| 2017-09-08 | [Tehuantepec, Mexico](../2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md) | 8.2 | 4 |
 | 2016-08-19 | [South Georgia Island region](../2016/2016_08_19_M7.4_South_Georgia_Island_region_us10006exl/full/README.md) | 7.4 | 4 |
 | 2016-04-16 | [27 km SSE of Muisne, Ecuador](../2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/full/README.md) | 7.8 | 4 |
-| 2015-11-24 | [185 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.md) | 7.6 | 4 |
 | 2015-11-24 | [155 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040ww/full/README.md) | 7.6 | 4 |
+| 2015-11-24 | [185 km WNW of Iñapari, Peru](../2015/2015_11_24_M7.6_Inapari_Peru_us100040x6/full/README.md) | 7.6 | 4 |
 | 2015-10-20 | [31 km NE of Port-Olry, Vanuatu](../2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md) | 7.1 | 4 |
 | 2015-07-18 | [80 km WNW of Lata, Solomon Islands](../2015/2015_07_18_M7.0_Lata_Solomon_Islands_us20002yaw/full/README.md) | 7.0 | 4 |
 | 2014-11-01 | [Fiji region](../2014/2014_11_01_M7.1_Fiji_region_usc000stdc/full/README.md) | 7.1 | 4 |
@@ -244,9 +244,9 @@ Sorted by arrays, descending.
 | 2011-12-14 | [25 km SSE of Wau, Papua New Guinea](../2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md) | 7.1 | 4 |
 | 2010-03-11 | [52 km NW of Santa Cruz, Chile](../2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/full/README.md) | 7.0 | 4 |
 | 2009-10-07 | [196 km NW of Sola, Vanuatu](../2009/2009_10_07_M7.8_Sola_Vanuatu_usp000h2gd/full/README.md) | 7.8 | 4 |
-| 2009-09-29 | [2009 Samoa Earthquake](../2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) | 8.1 | 4 |
+| 2009-09-29 | [Samoa](../2009/2009_09_29_M8.1_Samoa_usp000h1ys/full/README.md) | 8.1 | 4 |
 | 2009-03-19 | [191 km S of ‘Ohonua, Tonga](../2009/2009_03_19_M7.6_Ohonua_Tonga_usp000gv5p/full/README.md) | 7.6 | 4 |
-| 2007-08-15 | [41 km SW of San Vicente de Cañete, Peru](../2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/full/README.md) | 8.0 | 4 |
+| 2007-08-15 | [Pisco, Peru](../2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/full/README.md) | 8.0 | 4 |
 | 2006-01-02 | [east of the South Sandwich Islands](../2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/full/README.md) | 7.4 | 4 |
 | 2005-03-28 | [Nias–Simeulue, Indonesia](../2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/full/README.md) | 8.6 | 4 |
 | 2005-03-02 | [Banda Sea](../2005/2005_03_02_M7.1_Banda_Sea_usp000dhc1/full/README.md) | 7.1 | 4 |
@@ -275,20 +275,20 @@ Sorted by arrays, descending.
 | 2026-07-17 | [60 km WSW of Puerto Madero, Mexico](../2026/2026_07_17_M7.3_Puerto_Madero_Mexico_us7000t1bu/full/README.md) | 7.3 | 3 |
 | 2026-06-24 | [20 km E of San Felipe, Venezuela](../2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/full/README.md) | 7.2 | 3 |
 | 2026-03-24 | [158 km W of Neiafu, Tonga](../2026/2026_03_24_M7.5_Neiafu_Tonga_us7000s789/full/README.md) | 7.5 | 3 |
-| 2025-07-20 | [2025 Eastern Kamchatka, Russia Earthquake](../2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 3 |
+| 2025-07-20 | [Eastern Kamchatka, Russia](../2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/full/README.md) | 7.4 | 3 |
 | 2025-02-08 | [210 km SSW of George Town, Cayman Islands](../2025/2025_02_08_M7.6_George_Town_Cayman_Islands_us7000pcdl/full/README.md) | 7.6 | 3 |
-| 2024-01-01 | [2024 Noto Peninsula, Japan Earthquake](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 3 |
-| 2023-07-16 | [2023 Sand Point, Alaska Earthquake](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 3 |
+| 2024-01-01 | [Noto Peninsula, Japan](../2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md) | 7.5 | 3 |
+| 2023-07-16 | [Sand Point, Alaska](../2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md) | 7.2 | 3 |
 | 2023-04-24 | [Kermadec Islands, New Zealand](../2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md) | 7.1 | 3 |
 | 2023-04-14 | [Java, Indonesia](../2023/2023_04_14_M7.0_Java_Indonesia_us6000k49j/full/README.md) | 7.0 | 3 |
 | 2023-03-16 | [Kermadec Islands region](../2023/2023_03_16_M7.0_Kermadec_Islands_region_us7000jkbd/full/README.md) | 7.0 | 3 |
-| 2023-02-06 | [Pazarcik earthquake, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md) | 7.8 | 3 |
+| 2023-02-06 | [Pazarcik, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.8_Pazarcik_us6000jllz/full/README.md) | 7.8 | 3 |
 | 2022-09-19 | [35 km SSW of Aguililla, Mexico](../2022/2022_09_19_M7.6_Aguililla_Mexico_us7000i9bw/full/README.md) | 7.6 | 3 |
 | 2022-07-27 | [11 km NE of Bantay, Philippines](../2022/2022_07_27_M7.0_Bantay_Philippines_us6000i5rd/full/README.md) | 7.0 | 3 |
 | 2022-03-31 | [southeast of the Loyalty Islands](../2022/2022_03_31_M7.0_Southeast_of_the_Loyalty_Islands_us7000gymk/full/README.md) | 7.0 | 3 |
 | 2021-11-28 | [43 km NNW of Barranca, Peru](../2021/2021_11_28_M7.5_Barranca_Peru_us7000fxq2/full/README.md) | 7.5 | 3 |
 | 2021-09-08 | [Acapulco, Mexico](../2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md) | 7.0 | 3 |
-| 2021-03-04 | [2021 Kermadec Islands, New Zealand Earthquake](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 3 |
+| 2021-03-04 | [Kermadec Islands, New Zealand](../2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/full/README.md) | 8.1 | 3 |
 | 2020-10-30 | [13 km NNE of Néon Karlovásion, Greece](../2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md) | 7.0 | 3 |
 | 2020-07-17 | [114 km NNW of Popondetta, Papua New Guinea](../2020/2020_07_17_M7.0_Popondetta_Papua_New_Guinea_us7000aq3e/full/README.md) | 7.0 | 3 |
 | 2020-06-23 | [9 km SE of Santa María Xadani, Mexico](../2020/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/full/README.md) | 7.4 | 3 |
@@ -316,7 +316,7 @@ Sorted by arrays, descending.
 | 2011-01-02 | [42 km NNW of Carahue, Chile](../2011/2011_01_02_M7.2_Carahue_Chile_usp000hsfq/full/README.md) | 7.2 | 3 |
 | 2010-08-12 | [Ecuador](../2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md) | 7.1 | 3 |
 | 2007-09-30 | [Auckland Islands, New Zealand region](../2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/full/README.md) | 7.4 | 3 |
-| 2004-12-23 | [2004 Tasman Sea Earthquake](../2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md) | 8.1 | 3 |
+| 2004-12-23 | [Tasman Sea](../2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/full/README.md) | 8.1 | 3 |
 | 2004-11-11 | [63 km NW of Maubara, Timor Leste](../2004/2004_11_11_M7.5_Maubara_Timor_Leste_usp000d85g/full/README.md) | 7.5 | 3 |
 | 2004-02-07 | [Near the south coast of Papua, Indonesia](../2004/2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks/full/README.md) | 7.3 | 3 |
 | 2003-09-25 | [119 km ESE of Shizunai-furukawach?, Japan](../2003/2003_09_25_M7.4_Shizunai_furukawach_Japan_usp000c8mb/full/README.md) | 7.4 | 3 |
@@ -326,7 +326,7 @@ Sorted by arrays, descending.
 | 2001-11-14 | [Southern Qinghai, China](../2001/2001_11_14_M7.8_Southern_Qinghai_China_usp000asvm/full/README.md) | 7.8 | 3 |
 | 2001-10-19 | [155 km E of Kendari, Indonesia](../2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/full/README.md) | 7.5 | 3 |
 | 2001-07-07 | [51 km SW of Punta de Bombón, Peru](../2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md) | 7.6 | 3 |
-| 2001-06-23 | [6 km SSW of Atico, Peru](../2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) | 8.4 | 3 |
+| 2001-06-23 | [Arequipa, Peru](../2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md) | 8.4 | 3 |
 | 2001-06-03 | [Kermadec Islands, New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/full/README.md) | 7.2 | 3 |
 | 2001-01-13 | [28 km SSW of Puerto El Triunfo, El Salvador](../2001/2001_01_13_M7.7_Puerto_El_Triunfo_El_Salvador_usp000a7m5/full/README.md) | 7.7 | 3 |
 | 2000-11-17 | [138 km SSW of Kokopo, Papua New Guinea](../2000/2000_11_17_M7.8_Kokopo_Papua_New_Guinea_usp000a45f/full/README.md) | 7.8 | 3 |
@@ -349,7 +349,7 @@ Sorted by arrays, descending.
 | 2015-10-26 | [Hindu Kush region, Afghanistan](../2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.md) | 7.5 | 2 |
 | 2015-06-17 | [southern Mid-Atlantic Ridge](../2015/2015_06_17_M7.0_Southern_Mid_Atlantic_Ridge_us20002qn7/full/README.md) | 7.0 | 2 |
 | 2015-05-07 | [143 km SW of Panguna, Papua New Guinea](../2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md) | 7.1 | 2 |
-| 2014-04-01 | [93 km NW of Iquique, Chile](../2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/full/README.md) | 8.2 | 2 |
+| 2014-04-01 | [Iquique, Chile](../2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/full/README.md) | 8.2 | 2 |
 | 2013-11-25 | [Falkland Islands region](../2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md) | 7.0 | 2 |
 | 2013-09-25 | [16 km WSW of Atiquipa, Peru](../2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md) | 7.1 | 2 |
 | 2013-05-23 | [292 km SW of Vaini, Tonga](../2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/full/README.md) | 7.4 | 2 |
@@ -373,7 +373,7 @@ Sorted by arrays, descending.
 | 2003-08-04 | [Scotia Sea](../2003/2003_08_04_M7.6_Scotia_Sea_usp000c41f/full/README.md) | 7.6 | 2 |
 | 2002-08-19 | [south of the Fiji Islands](../2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md) | 7.7 | 2 |
 | 2001-10-31 | [40 km S of Kimbe, Papua New Guinea](../2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/full/README.md) | 7.0 | 2 |
-| 2000-11-16 | [2000 New Ireland Earthquake](../2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/full/README.md) | 8.0 | 2 |
+| 2000-11-16 | [New Ireland](../2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/full/README.md) | 8.0 | 2 |
 | 2000-11-16 | [135 km SE of Kokopo, Papua New Guinea](../2000/2000_11_16_M7.8_Kokopo_Papua_New_Guinea_usp000a3sp/full/README.md) | 7.8 | 2 |
 | 2000-04-23 | [22 km NW of Añatuya, Argentina](../2000/2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc/full/README.md) | 7.0 | 2 |
 | 2026-06-24 | [20 km W of Catia La Mar, Venezuela](../2026/2026_06_24_M7.5_Catia_La_Mar_Venezuela_us6000t7zp/full/README.md) | 7.5 | 1 |
@@ -388,7 +388,7 @@ Sorted by arrays, descending.
 | 2021-02-10 | [southeast of the Loyalty Islands](../2021/2021_02_10_M7.7_Southeast_of_the_Loyalty_Islands_us6000dg77/full/README.md) | 7.7 | 1 |
 | 2016-12-08 | [69 km WSW of Kirakira, Solomon Islands](../2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md) | 7.8 | 1 |
 | 2015-09-16 | [25 km WNW of Illapel, Chile](../2015/2015_09_16_M7.0_Illapel_Chile_us20003k7w/full/README.md) | 7.0 | 1 |
-| 2013-02-06 | [2013 Santa Cruz Islands Earthquake](../2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) | 8.0 | 1 |
+| 2013-02-06 | [Santa Cruz Islands](../2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/full/README.md) | 8.0 | 1 |
 | 2013-02-06 | [33 km NW of Lata, Solomon Islands](../2013/2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts/full/README.md) | 7.0 | 1 |
 | 2012-08-27 | [126 km S of Puerto El Triunfo, El Salvador](../2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/full/README.md) | 7.3 | 1 |
 | 2011-09-03 | [133 km SSE of Isangel, Vanuatu](../2011/2011_09_03_M7.0_Isangel_Vanuatu_usp000j7jb/full/README.md) | 7.0 | 1 |
@@ -401,7 +401,7 @@ Sorted by arrays, descending.
 | 2003-12-27 | [201 km ESE of Tadine, New Caledonia](../2003/2003_12_27_M7.3_Tadine_New_Caledonia_usp000cg90/full/README.md) | 7.3 | 1 |
 | 2001-08-21 | [295 km NE of Gisborne, New Zealand](../2001/2001_08_21_M7.1_Gisborne_New_Zealand_usp000amsn/full/README.md) | 7.1 | 1 |
 | 2000-05-12 | [75 km N of San Antonio de los Cobres, Argentina](../2000/2000_05_12_M7.2_San_Antonio_de_los_Cobres_Argentina_usp0009suu/full/README.md) | 7.2 | 1 |
-| 2021-08-12 | [2021 South Sandwich Islands Earthquake](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) | 8.1 | 0 |
+| 2021-08-12 | [South Sandwich Islands](../2021/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/full/README.md) | 8.1 | 0 |
 | 2016-09-01 | [175 km NE of Gisborne, New Zealand](../2016/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/full/README.md) | 7.0 | 0 |
 | 2011-08-20 | [71 km SSW of Port-Vila, Vanuatu](../2011/2011_08_20_M7.2_Port_Vila_Vanuatu_usp000j6r4/full/README.md) | 7.2 | 0 |
 | 2011-08-20 | [64 km S of Port-Vila, Vanuatu](../2011/2011_08_20_M7.1_Port_Vila_Vanuatu_usp000j6rj/full/README.md) | 7.1 | 0 |

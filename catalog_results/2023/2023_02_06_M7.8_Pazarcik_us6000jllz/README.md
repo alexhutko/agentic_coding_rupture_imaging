@@ -1,4 +1,4 @@
-# M7.8 Pazarcik · 2023-02-06
+# 2023-02-06 · M7.8 Pazarcik, Kahramanmaras earthquake sequence
 
 Origin 2023-02-06T01:17:34.342000Z at 37.226°, 37.014°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2023/2023_02_06_M7.8_Pazarcik_us6000jllz/README.pdf)
 

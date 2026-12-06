@@ -1,4 +1,4 @@
-# M8.0 Tonga · 2006-05-03
+# 2006-05-03 · M8.0 Tonga
 
 Origin 2006-05-03T15:26:40.290000Z at -20.187°, -174.123°, depth 55.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000eg5g) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2006/2006_05_03_M8.0_Tonga_usp000eg5g/README.pdf)
 

@@ -1,4 +1,4 @@
-# M8.1 Tasman Sea · 2004-12-23
+# 2004-12-23 · M8.1 Tasman Sea
 
 Origin 2004-12-23T14:59:04.410000Z at -49.312°, 161.345°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000db93) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2004/2004_12_23_M8.1_Tasman_Sea_usp000db93/README.pdf)
 

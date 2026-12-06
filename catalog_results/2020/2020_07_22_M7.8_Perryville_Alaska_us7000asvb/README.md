@@ -1,4 +1,4 @@
-# M7.8 Perryville Alaska · 2020-07-22
+# 2020-07-22 · M7.8 Perryville, Alaska
 
 Origin 2020-07-22T06:12:44.810000Z at 55.072°, -158.596°, depth 28.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000asvb) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2020/2020_07_22_M7.8_Perryville_Alaska_us7000asvb/README.pdf)
 

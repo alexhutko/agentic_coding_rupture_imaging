@@ -1,4 +1,4 @@
-# M8.1 Solomon Islands · 2007-04-01
+# 2007-04-01 · M8.1 Solomon Islands
 
 Origin 2007-04-01T20:39:58.710000Z at -8.466°, 157.043°, depth 24.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000f83m) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.pdf)
 

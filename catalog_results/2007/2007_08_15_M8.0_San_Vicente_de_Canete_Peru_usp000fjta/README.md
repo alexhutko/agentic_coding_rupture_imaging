@@ -1,4 +1,4 @@
-# M8.0 San Vicente de Canete Peru · 2007-08-15
+# 2007-08-15 · M8.0 Pisco, Peru
 
 Origin 2007-08-15T23:40:57.890000Z at -13.386°, -76.603°, depth 39.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000fjta) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/README.pdf)
 

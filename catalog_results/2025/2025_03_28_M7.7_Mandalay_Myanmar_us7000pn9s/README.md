@@ -1,4 +1,4 @@
-# M7.7 Mandalay, Myanmar · 2025-03-28
+# 2025-03-28 · M7.7 Mandalay, Burma (Myanmar)
 
 Origin 2025-03-28T06:20:52.715000Z at 22.011°, 95.936°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_03_28_M7.7_Mandalay_Myanmar_us7000pn9s/README.pdf)
 

@@ -1,4 +1,4 @@
-# M7.4 Eastern Kamchatka Russia · 2025-07-20
+# 2025-07-20 · M7.4 Eastern Kamchatka, Russia
 
 Origin 2025-07-20T06:49:04.327000Z at 52.830°, 160.682°, depth 34.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000qdyl) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_07_20_M7.4_Eastern_Kamchatka_Russia_us7000qdyl/README.pdf)
 

@@ -1,4 +1,4 @@
-# M7.3 Sand Point Alaska · 2025-07-16
+# 2025-07-16 · M7.3 Sand Point, Alaska
 
 Origin 2025-07-16T20:37:41.667000Z at 54.565°, -160.469°, depth 38.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000qd1y) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_07_16_M7.3_Sand_Point_Alaska_us7000qd1y/README.pdf)
 

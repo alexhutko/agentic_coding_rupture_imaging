@@ -1,4 +1,4 @@
-# M8.3 Kuril Islands · 2006-11-15
+# 2006-11-15 · M8.3 Kuril Islands
 
 Origin 2006-11-15T11:14:13.570000Z at 46.592°, 153.266°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000exfn) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.pdf)
 

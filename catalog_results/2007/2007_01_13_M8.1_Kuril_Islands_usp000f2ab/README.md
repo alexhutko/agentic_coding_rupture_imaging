@@ -1,4 +1,4 @@
-# M8.1 Kuril Islands · 2007-01-13
+# 2007-01-13 · M8.1 Kuril Islands
 
 Origin 2007-01-13T04:23:21.160000Z at 46.243°, 154.524°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000f2ab) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.pdf)
 

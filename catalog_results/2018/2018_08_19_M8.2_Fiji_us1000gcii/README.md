@@ -1,4 +1,4 @@
-# M8.2 Fiji · 2018-08-19
+# 2018-08-19 · M8.2 Fiji
 
 Origin 2018-08-19T00:19:40.670000Z at -18.113°, -178.153°, depth 600.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us1000gcii) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2018/2018_08_19_M8.2_Fiji_us1000gcii/README.pdf)
 

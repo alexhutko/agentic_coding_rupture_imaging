@@ -1,4 +1,4 @@
-# M7.1 Hyuganada Sea Japan · 2024-08-08
+# 2024-08-08 · M7.1 Hyuganada Sea, Japan
 
 Origin 2024-08-08T07:42:55.206000Z at 31.760°, 131.502°, depth 24.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000nith) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.pdf)
 

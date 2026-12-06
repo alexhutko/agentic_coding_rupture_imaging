@@ -1,4 +1,4 @@
-# M8.4 Atico Peru · 2001-06-23
+# 2001-06-23 · M8.4 Arequipa, Peru
 
 Origin 2001-06-23T20:33:14.130000Z at -16.265°, -73.641°, depth 33.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20010623203314130_33) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/README.pdf)
 

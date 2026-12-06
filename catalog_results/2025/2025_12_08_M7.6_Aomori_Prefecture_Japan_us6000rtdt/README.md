@@ -1,4 +1,4 @@
-# M7.6 Aomori Prefecture Japan · 2025-12-08
+# 2025-12-08 · M7.6 Aomori Prefecture, Japan
 
 Origin 2025-12-08T14:15:09.896000Z at 40.998°, 142.184°, depth 40.7 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000rtdt) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.pdf)
 

@@ -1,4 +1,4 @@
-# M7.5 Elbistan, Türkiye · 2023-02-06
+# 2023-02-06 · M7.5 Elbistan, Kahramanmaras earthquake sequence
 
 Origin 2023-02-06T10:24:48.811000Z at 38.011°, 37.196°, depth 7.4 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000jlqa) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/README.pdf)
 

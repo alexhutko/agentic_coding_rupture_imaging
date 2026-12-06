@@ -1,4 +1,4 @@
-# M8.8 Maule, Chile · 2010-02-27
+# 2010-02-27 · M8.8 Maule, Chile
 
 Origin 2010-02-27T06:34:11.530000Z at -36.122°, -72.898°, depth 22.9 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20100227063411530_30) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.pdf)
 

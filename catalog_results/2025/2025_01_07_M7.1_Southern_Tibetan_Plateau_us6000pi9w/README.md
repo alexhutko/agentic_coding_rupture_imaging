@@ -1,4 +1,4 @@
-# M7.1 Southern Tibetan Plateau · 2025-01-07
+# 2025-01-07 · M7.1 Southern Tibetan Plateau
 
 Origin 2025-01-07T01:05:16.734000Z at 28.604°, 87.378°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000pi9w) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.pdf)
 

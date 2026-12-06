@@ -1,4 +1,4 @@
-# M8.2 Iquique Chile · 2014-04-01
+# 2014-04-01 · M8.2 Iquique, Chile
 
 Origin 2014-04-01T23:46:47.260000Z at -19.610°, -70.769°, depth 25.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usc000nzvd) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2014/2014_04_01_M8.2_Iquique_Chile_usc000nzvd/README.pdf)
 

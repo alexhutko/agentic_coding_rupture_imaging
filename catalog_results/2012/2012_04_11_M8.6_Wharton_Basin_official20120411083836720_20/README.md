@@ -1,4 +1,4 @@
-# M8.6 Wharton Basin · 2012-04-11
+# 2012-04-11 · M8.6 Wharton Basin
 
 Origin 2012-04-11T08:38:36.720000Z at 2.327°, 93.063°, depth 20.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20120411083836720_20) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.pdf)
 

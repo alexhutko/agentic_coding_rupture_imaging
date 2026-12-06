@@ -1,4 +1,4 @@
-# M9.1 Tohoku, Japan · 2011-03-11
+# 2011-03-11 · M9.1 Great Tohoku, Japan
 
 Origin 2011-03-11T05:46:24.120000Z at 38.297°, 142.373°, depth 29.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20110311054624120_30) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/README.pdf)
 

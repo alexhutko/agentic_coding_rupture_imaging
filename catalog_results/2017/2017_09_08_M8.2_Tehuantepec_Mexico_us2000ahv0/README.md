@@ -1,4 +1,4 @@
-# M8.2 Tehuantepec Mexico · 2017-09-08
+# 2017-09-08 · M8.2 Tehuantepec, Mexico
 
 Origin 2017-09-08T04:49:19.180000Z at 15.022°, -93.899°, depth 47.4 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us2000ahv0) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.pdf)
 

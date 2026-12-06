@@ -1,4 +1,4 @@
-# M9.1 Sumatra–Andaman · 2004-12-26
+# 2004-12-26 · M9.1 Great Sumatra-Andaman Islands
 
 Origin 2004-12-26T00:58:53.450000Z at 3.295°, 95.982°, depth 30.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/official20041226005853450_30) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.pdf)
 

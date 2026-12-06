@@ -1,4 +1,4 @@
-# M8.3 Sea of Okhotsk · 2013-05-24
+# 2013-05-24 · M8.3 Sea of Okhotsk
 
 Origin 2013-05-24T05:44:48.980000Z at 54.892°, 153.221°, depth 598.1 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usb000h4jh) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2013/2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh/README.pdf)
 

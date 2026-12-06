@@ -1,4 +1,4 @@
-# M7.5 Southern Drake Passage · 2025-08-22
+# 2025-08-22 · M7.5 Southern Drake Passage
 
 Origin 2025-08-22T02:16:18.246000Z at -60.319°, -61.922°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000r2xq) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.pdf)
 

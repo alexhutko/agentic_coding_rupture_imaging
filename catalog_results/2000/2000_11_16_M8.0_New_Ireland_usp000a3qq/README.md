@@ -1,4 +1,4 @@
-# M8.0 New Ireland · 2000-11-16
+# 2000-11-16 · M8.0 New Ireland
 
 Origin 2000-11-16T04:54:56.740000Z at -3.980°, 152.169°, depth 33.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000a3qq) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2000/2000_11_16_M8.0_New_Ireland_usp000a3qq/README.pdf)
 

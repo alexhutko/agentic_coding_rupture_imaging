@@ -1,4 +1,4 @@
-# M8.2 Chignik Alaska · 2021-07-29
+# 2021-07-29 · M8.2 Chignik, Alaska
 
 Origin 2021-07-29T06:15:49.188000Z at 55.364°, -157.888°, depth 35.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/ak0219neiszm) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.pdf)
 

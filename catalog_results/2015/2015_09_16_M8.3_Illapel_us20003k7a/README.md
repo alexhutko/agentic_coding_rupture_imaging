@@ -1,4 +1,4 @@
-# M8.3 Illapel, Chile · 2015-09-16
+# 2015-09-16 · M8.3 Illapel, Chile
 
 Origin 2015-09-16T22:54:32.860000Z at -31.573°, -71.674°, depth 22.4 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us20003k7a) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2015/2015_09_16_M8.3_Illapel_us20003k7a/README.pdf)
 

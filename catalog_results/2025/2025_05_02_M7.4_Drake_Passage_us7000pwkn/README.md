@@ -1,4 +1,4 @@
-# M7.4 Drake Passage · 2025-05-02
+# 2025-05-02 · M7.4 Drake Passage
 
 Origin 2025-05-02T12:58:26.014000Z at -56.809°, -68.102°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000pwkn) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.pdf)
 

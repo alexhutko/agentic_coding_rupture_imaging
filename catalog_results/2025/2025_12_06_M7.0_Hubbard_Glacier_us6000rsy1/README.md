@@ -1,4 +1,4 @@
-# M7.0 Hubbard Glacier · 2025-12-06
+# 2025-12-06 · M7.0 Hubbard Glacier
 
 Origin 2025-12-06T20:41:49.288000Z at 60.313°, -139.541°, depth 10.3 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000rsy1) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2025/2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1/README.pdf)
 

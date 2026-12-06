@@ -1,4 +1,4 @@
-# M7.0 Offshore Cape Mendocino California · 2024-12-05
+# 2024-12-05 · M7.0 Offshore Cape Mendocino, California
 
 Origin 2024-12-05T18:44:21.110000Z at 40.374°, -125.022°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/nc75095651) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.pdf)
 

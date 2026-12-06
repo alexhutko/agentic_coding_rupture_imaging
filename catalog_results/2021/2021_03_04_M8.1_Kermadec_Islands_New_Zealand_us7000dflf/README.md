@@ -1,4 +1,4 @@
-# M8.1 Kermadec Islands New Zealand · 2021-03-04
+# 2021-03-04 · M8.1 Kermadec Islands, New Zealand
 
 Origin 2021-03-04T19:28:33.178000Z at -29.723°, -177.279°, depth 28.9 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us7000dflf) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2021/2021_03_04_M8.1_Kermadec_Islands_New_Zealand_us7000dflf/README.pdf)
 

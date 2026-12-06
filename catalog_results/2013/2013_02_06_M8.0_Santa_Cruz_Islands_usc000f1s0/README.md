@@ -1,4 +1,4 @@
-# M8.0 Santa Cruz Islands · 2013-02-06
+# 2013-02-06 · M8.0 Santa Cruz Islands
 
 Origin 2013-02-06T01:12:25.830000Z at -10.799°, 165.114°, depth 24.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usc000f1s0) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2013/2013_02_06_M8.0_Santa_Cruz_Islands_usc000f1s0/README.pdf)
 

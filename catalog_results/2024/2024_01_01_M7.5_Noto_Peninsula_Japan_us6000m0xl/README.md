@@ -1,4 +1,4 @@
-# M7.5 Noto Peninsula Japan · 2024-01-01
+# 2024-01-01 · M7.5 Noto Peninsula, Japan
 
 Origin 2024-01-01T07:10:09.476000Z at 37.487°, 137.271°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000m0xl) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.pdf)
 

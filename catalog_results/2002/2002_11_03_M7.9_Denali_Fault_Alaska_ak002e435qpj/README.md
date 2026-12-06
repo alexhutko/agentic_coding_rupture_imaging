@@ -1,4 +1,4 @@
-# M7.9 Denali, Alaska · 2002-11-03
+# 2002-11-03 · M7.9 Denali Fault, Alaska
 
 Origin 2002-11-03T22:12:41.518000Z at 63.514°, -147.453°, depth 4.2 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/ak002e435qpj) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/README.pdf)
 
