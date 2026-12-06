@@ -152,7 +152,7 @@ def arrange(rows):
 
 
 def minute(root, out, day, hour, factor, sites, order, batch=48, *,
-           minute_of_hour=None, complete_minute=False):
+           minute_of_hour=None):
     """Request a minute on HHZ and BHZ, trying EarthScope before the other archives."""
     clock = f"{hour:02d}" if minute_of_hour is None else f"{hour:02d}{minute_of_hour:02d}"
     name = f"{day}_{clock}UTC_{factor}x"
@@ -184,7 +184,6 @@ def minute(root, out, day, hour, factor, sites, order, batch=48, *,
                 True,
                 center_name(host),
             )
-            segments = defaultdict(list)
             for tr in read_mseed(BytesIO(data), headonly=True) if data else []:
                 st = tr.stats
                 k = (st.network, st.station, st.location or "--", st.channel)
@@ -194,17 +193,6 @@ def minute(root, out, day, hour, factor, sites, order, batch=48, *,
                     and st.endtime >= start
                     and st.starttime < end
                 ):
-                    if complete_minute:
-                        segments[k].append((st.starttime - start, st.endtime - start, st.delta))
-                    else:
-                        returned.add(k)
-            for k, pieces in segments.items():
-                end_s = 0.0
-                for a, b, dt in sorted(pieces):
-                    if a > end_s + 0.001:
-                        break
-                    end_s = max(end_s, b + dt)
-                if end_s >= 59.999:
                     returned.add(k)
             msg = "waveforms" if returned else "empty"
         except (requests.RequestException, ValueError, OSError) as e:
@@ -215,7 +203,7 @@ def minute(root, out, day, hour, factor, sites, order, batch=48, *,
         with ThreadPoolExecutor(9) as pool:
             for host, entries, keys, msg in pool.map(send, jobs):
                 logs.append((host, len(entries), len(keys), msg))
-                for k in keys:
+                for k in sorted(keys, key=lambda k: (k[3] != "HHZ", k)):
                     hits.setdefault(k[:2], (k, host))
                 for k in entries:
                     tries[host, k] += 1

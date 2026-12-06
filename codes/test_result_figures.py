@@ -45,7 +45,9 @@ class ResultFigureTests(unittest.TestCase):
         from publish_catalog_media import wphase_section
 
         wharton = wphase_section("2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20")
-        self.assertIn("| +45 min | 69 | 20.2° | 8.423 |", wharton)
+        self.assertIn("| +45 min | 69 | 20.2° | 8.423 | 8.6 |", wharton)
+        self.assertIn("All three stations shown were accepted", wharton)
+        self.assertIn("100–500 s", wharton)
         self.assertIn("poorest, median and best", wharton)
         coverage = wphase_section("2000_04_23_M7.0_Anatuya_Argentina_usp0009rrc")
         self.assertIn("No waveform fit qualified", coverage)

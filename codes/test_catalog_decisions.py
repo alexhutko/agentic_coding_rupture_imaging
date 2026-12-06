@@ -113,3 +113,15 @@ def test_antarctic_array_keeps_distances_from_the_pole():
     assert np.ptp(radii) < 0.01 and np.all((2400 < radii) & (radii < 2500))
     assert np.isclose(np.ptp(x), np.ptp(y))
     plt.close(fig)
+
+
+def test_magnitude_heading_starts_largest_first_and_then_reverses(tmp_path):
+    from catalog_tables import sortable_catalog
+    catalog = tmp_path / "catalog"
+    columns = (("date", "Date"), ("earthquake", "Earthquake"), ("magnitude", "Mag"))
+    records = [(("2001", "First", 7.1), "one.md"), (("2002", "Second", 8.8), "two.md")]
+    sortable_catalog(catalog, ["# Earthquakes", ""], columns, records)
+    assert "[Mag](sort/magnitude-desc.md)" in (catalog/"README.md").read_text()
+    page = (catalog/"sort/magnitude-desc.md").read_text()
+    assert "[Mag](magnitude-asc.md)" in page
+    assert page.index("[Second]") < page.index("[First]")

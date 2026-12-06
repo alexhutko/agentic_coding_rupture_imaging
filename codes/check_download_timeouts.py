@@ -17,7 +17,7 @@ from survey_broadband import arrange, inventory, minute, read_table, write_table
 
 
 def reference_minutes(today):
-    random = Random("historical-broadband-minutes:" + today.isoformat())
+    random = Random("waveform-return-control:" + today.isoformat())
     return [
         (today - timedelta(days=days), m)
         for days in (21, 14)
@@ -39,7 +39,6 @@ def fetch_minute(cache, work, day, clock, factor, sites, stations):
             stations,
             batch=96,
             minute_of_hour=mi,
-            complete_minute=True,
         )
     return read_table(path)
 
@@ -81,7 +80,7 @@ def run(today, work, cache, test_end=None):
     )
     if not returned:
         raise RuntimeError(
-            "None of the four control minutes returned complete records."
+            "None of the four control minutes returned waveform samples."
         )
     roster = sorted(returned)
     rows = []
@@ -214,13 +213,13 @@ def report(today, controls, work, test_times):
         "",
         "## Which stations did we expect?",
         "",
-        f"We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned a full minute on HHZ or BHZ at least once. That gave **{n:,} expected stations**. The control used 100 s to connect, 200 s waiting for data and 400 s to finish each request. The control is repeated once per UTC day. This comparison uses the list from {today}.",
+        f"We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned HHZ or BHZ samples in any of the four minutes. That gave **{n:,} expected stations**. The control used 100 s to connect, 200 s waiting for data and 400 s to finish each request. The control is repeated once per UTC day. This comparison uses the list from {today}.",
         "",
         "The four UTC minutes were "
         + ", ".join(f"{day} {m // 60:02d}:{m % 60:02d}" for day, m in controls)
         + ".",
         "",
-        f"We then requested the same {n:,} stations at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code and required continuous waveform samples for the minute.",
+        f"We then requested the same {n:,} stations at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.",
         "",
         "A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. The table measures the number of stations the complete search delivered under each setting.",
         "",
