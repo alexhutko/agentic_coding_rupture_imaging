@@ -6,6 +6,8 @@
 
 ![Station arrays for Wau Papua New Guinea](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_station_arrays.png)
 
+![Radial migration for each array and method](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_rupture_velocity.png)
+
 Rupture migration by array · [BP](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_BP_fig5_arrays.pdf) · [MUSIC](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_MUSIC_fig5_arrays.pdf) · [CS](2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Tadine New Caledonia](2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15_station_arrays.png)
 
+![Radial migration for each array and method](2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15_rupture_velocity.png)
+
 Rupture migration by array · [BP](2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15_BP_fig5_arrays.pdf) · [MUSIC](2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15_MUSIC_fig5_arrays.pdf) · [CS](2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

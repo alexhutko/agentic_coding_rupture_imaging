@@ -1,4 +1,4 @@
-# 2011-08-20 · M7.2 71 km SSW of Port-Vila, Vanuatu
+# 2011-08-20 · M7.2 Port Vila Vanuatu
 
 2011-08-20. BP (N = 2), MUSIC and compressive sensing use identical aligned P seismograms.
 

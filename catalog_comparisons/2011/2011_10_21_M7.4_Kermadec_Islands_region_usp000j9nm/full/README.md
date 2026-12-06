@@ -6,6 +6,8 @@
 
 ![Station arrays for Kermadec Islands region](2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm_station_arrays.png)
 
+![Radial migration for each array and method](2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm_rupture_velocity.png)
+
 Rupture migration by array · [BP](2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm_BP_fig5_arrays.pdf) · [MUSIC](2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm_MUSIC_fig5_arrays.pdf) · [CS](2011_10_21_M7.4_Kermadec_Islands_region_usp000j9nm_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

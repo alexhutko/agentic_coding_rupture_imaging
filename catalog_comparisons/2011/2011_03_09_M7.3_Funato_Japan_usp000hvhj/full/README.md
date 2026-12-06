@@ -6,6 +6,8 @@
 
 ![Station arrays for Funato Japan](2011_03_09_M7.3_Funato_Japan_usp000hvhj_station_arrays.png)
 
+![Radial migration for each array and method](2011_03_09_M7.3_Funato_Japan_usp000hvhj_rupture_velocity.png)
+
 Rupture migration by array · [BP](2011_03_09_M7.3_Funato_Japan_usp000hvhj_BP_fig5_arrays.pdf) · [MUSIC](2011_03_09_M7.3_Funato_Japan_usp000hvhj_MUSIC_fig5_arrays.pdf) · [CS](2011_03_09_M7.3_Funato_Japan_usp000hvhj_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
