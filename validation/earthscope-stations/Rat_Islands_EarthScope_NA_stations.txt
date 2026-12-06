@@ -1,4 +1,1 @@
-EarthScope NA station coverage for the M7.4 Rat Islands, Aleutian Islands earthquake. Red triangles
-mark 51 stations with coordinates at the event epoch. The dotted
-circles give epicentral distances of 30°, 60° and 90°. Stations are counted once per network and
-station code.
+EarthScope NA station coverage for the M7.4 Rat Islands, Aleutian Islands earthquake. Red triangles mark 51 stations with coordinates at the event epoch. Stations are counted once per network and station code.
