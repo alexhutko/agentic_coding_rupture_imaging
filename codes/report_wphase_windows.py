@@ -193,7 +193,11 @@ def summarize(catalog, checks, out):
         for r in rows
         if r.get("Mw_minus_USGS") and r["USGS_type"].lower().startswith("mw")
     ]
-    limit = max([0.62] + [a + 0.05 for a in comparable])
+    limit = max([0.62] + [1.11 * a for a in comparable])
+    # These aftershocks closely followed larger earthquakes. Label their large
+    # residuals to help readers find the corresponding long-period fits.
+    aftershocks = {"usp000h7sq": "Lebu", "usc000f1se": "Lata"}
+    large_aftershocks = {}
     for m, ax in zip(MINUTES, axes, strict=True):
         window = [r for r in rows if int(r["minutes"]) == m]
         fits = [
@@ -238,6 +242,21 @@ def summarize(catalog, checks, out):
         )
         ax.set_ylabel("ΔMw", fontsize=9)
         ax.set_ylim(-limit, limit)
+        if m == 45:
+            for row in fits:
+                label = aftershocks.get(row["event"].rsplit("_", 1)[-1])
+                residual = float(row["Mw_minus_USGS"])
+                if label and abs(residual) > 0.6:
+                    large_aftershocks[label] = row
+                    ax.annotate(
+                        f"{label} {residual:+.2f}",
+                        (offsets[row["event"]], residual),
+                        xytext=(5, -1),
+                        textcoords="offset points",
+                        va="center",
+                        color="#294453",
+                        fontsize=7,
+                    )
         unavailable = [
             offsets[r["event"]]
             for r in window
@@ -358,6 +377,20 @@ def summarize(catalog, checks, out):
         "",
         "[Multiple-centroid inversion](multi-cmt.md) · [Settings and examples](README.md) · [Print guide](../pdfs/guides/wphase.pdf)",
     ]
+    if set(large_aftershocks) == {"Lebu", "Lata"}:
+        lebu, lata = (large_aftershocks[k] for k in ("Lebu", "Lata"))
+        pos = lines.index("## Choosing a deadline")
+        lines[pos:pos] = [
+            f"Two aftershocks give large errors. At +45 min Lebu gave Mw {float(lebu['Mw']):.2f} "
+            f"(USGS {float(lebu['USGS_magnitude']):.1f}), 87 min after the Mw 8.8 Maule mainshock. "
+            f"Lata gave Mw {float(lata['Mw']):.2f} (USGS {float(lata['USGS_magnitude']):.1f}), "
+            "11 min after the Mw 8.0 Santa Cruz mainshock. The two fits explain only "
+            f"{100 * float(lebu['variance_reduction']):.0f}% and {100 * float(lata['variance_reduction']):.1f}% "
+            "of the waveform variance. Long-period motion from the preceding earthquakes may contribute. "
+            "[USGS Lebu](https://earthquake.usgs.gov/earthquakes/eventpage/usp000h7sq) · "
+            "[USGS Lata](https://earthquake.usgs.gov/earthquakes/eventpage/usc000f1se)",
+            "",
+        ]
     fits = {
         m: {
             r["event"]: float(r["Mw"])

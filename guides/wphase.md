@@ -24,6 +24,8 @@ Use the 45-minute qualifying fit for the calculated Mw in comparison movie title
 
 [All catalog events and data windows](wphase/catalog.tsv) · [Full-size residual figure](wphase/W_phase_elapsed_time_residuals.pdf)
 
+Two aftershocks give large errors. At +45 min Lebu gave Mw 9.22 (USGS 7.4), 87 min after the Mw 8.8 Maule mainshock. Lata gave Mw 7.82 (USGS 7.1), 11 min after the Mw 8.0 Santa Cruz mainshock. The two fits explain only 9% and 0.8% of the waveform variance. Long-period motion from the preceding earthquakes may contribute. [USGS Lebu](https://earthquake.usgs.gov/earthquakes/eventpage/usp000h7sq) · [USGS Lata](https://earthquake.usgs.gov/earthquakes/eventpage/usc000f1se)
+
 ## Choosing a deadline
 
 Use +20 min for an early estimate when at least eight stations span the source, +30 min for a routine update, and +45 min when more distant stations add coverage. Distance follows from the P travel time, the length of the W-phase window and the 100 s filter margin.

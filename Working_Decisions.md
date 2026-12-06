@@ -1,6 +1,6 @@
 # Working decisions
 
-## 2026-12-05 17:57 PST · For review
+## 2026-12-05 18:50 PST · For review
 
 | Choice | What the test shows | Figures |
 |---|---|---|
@@ -13,7 +13,7 @@
 | Rupture velocity and zoom | Four layouts use the same data. Zoom adds 50% around all three tracks, up to the original grid. Some scattered tracks occupy the full map. | [Wenchuan velocity](catalog_comparisons/2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/2008_05_12_M7.9_Wenchuan_usp000g650_rupture_velocity.png) · Gorkha WA [maps](catalog_comparisons/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/WA_az300/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_WA_az300_comparison.mp4) / [velocity](catalog_comparisons/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/WA_az300/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_WA_az300_comparison_velocity.mp4) / [zoom](catalog_comparisons/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/WA_az300/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_WA_az300_comparison_zoom.mp4) / [zoom & velocity](catalog_comparisons/2015/2015_04_25_M7.8_Bharatpur_Nepal_us20002926/full/WA_az300/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_WA_az300_comparison_zoom_velocity.mp4) |
 | Weak arrays and CS | Proposed review flag: neither half independently reproduces a location within one point-source radius at any active time. Denali Pacific (215°) meets it for all three methods. Kablalan CS agrees within 49 km in 8 of 22 jointly isolated slices. Keep it visible for your judgment. | [Independent halves](decisions/figures/Kablalan_Denali_independent_station_halves.png) · [Denali Pacific movie](catalog_comparisons/2002/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj/full/PAC_az215/2002_11_03_M7.9_Denali_Fault_Alaska_ak002e435qpj_PAC_az215_comparison.mp4) · [Kablalan WA](catalog_comparisons/2026/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1/full/WA_az308/2026_06_07_M7.8_Kablalan_Philippines_us7000srb1_WA_az308_comparison.mp4) |
 | Combine arrays | Weighting reduced the larger Denali BP and CS offsets from the mapped rupture. The median offsets did not improve. | [Equal vs weighted Denali](decisions/figures/Denali_equal_and_quality_weighted_arrays.png) · [Distances to mapped rupture](decisions/figures/Denali_distance_to_mapped_rupture.tsv) · [Movie](decisions/figures/Denali_combined_arrays.mp4) / [with velocity](decisions/figures/Denali_combined_arrays_velocity.mp4) |
-| W-phase Mw | Compare data available 20, 30 and 45 minutes after origin against USGS Mw. The page gives coverage and accuracy separately. | [Residuals](guides/wphase/W_phase_elapsed_time_residuals.png) · [Method and counts](guides/wphase.md) |
+| W-phase Mw | At +20, +30 and +45 min, 176, 350 and 370 of 401 earthquakes qualified. The median change from +30 to +45 min was 0.01 Mw. Lebu and Lata show why low variance reduction matters. | [Residuals](guides/wphase/W_phase_elapsed_time_residuals.png) · [Method and counts](guides/wphase.md) |
 | Catalog and BP roots | Sort by date, earthquake, magnitude or array count. Kaikōura and Nias–Simeulue use their earthquake names. BP defaults to N=2. | [Sort by magnitude](catalog_comparisons/sort/magnitude-desc.md) · [N=1, 2 and 3](validation/bp-roots/README.md) |
 
 ## Earlier decisions · Newest first
