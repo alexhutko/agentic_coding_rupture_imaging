@@ -66,9 +66,9 @@ run_rupture_imaging --method BP --time 2008-05-12T06:28:01.57Z \
 
 `--array Alaska` selects stations within 1,500 km of central Alaska. `--array EU`, `NA` or `AU` selects a bearing toward that region. Use `--end 120` to end at 120 s after origin. By default, magnitude sets the duration and map extent. `--work` sets the waveform cache and results directory. `--out` names a particular result. [Downloading seismograms from FDSN centers](data-acquisition.md) · [Which Asian arrays have usable data?](asian-arrays.md)
 
-![Open broadband stations with returned waveforms on the previous UTC day](figures/available_stations.png)
+![Broadband stations with verified waveforms last week](figures/available_stations.png)
 
-**Current station availability.** Each triangle returned a vertical broadband waveform during the dated test minute. The display uses 50 km spacing. Earthquake imaging uses 10 km. Matching crosses mark the centers for Alaska, North America, Europe, East Asia, Australia and South America. [Full map, station list and search details](station-availability.md)
+**Current station availability.** Each station returned a vertical broadband seismogram during the three-day survey at 00 and 12 UTC. The display uses 50 km spacing. Earthquake imaging uses 10 km. Matching crosses mark the centers for Alaska, North America, Europe, East Asia, Australia and South America. [Full map, station list and search details](station-availability.md)
 
 ## Choose corrections and weights
 

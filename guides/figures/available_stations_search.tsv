@@ -1,2 +1,2 @@
-date_UTC	offered_stations	waveform_confirmed_stations	search	incomplete_archives	archives_at_error_limit	minute_UTC
-2026-12-05	8000	4578	partial	earthscope, eida-france, eida.bgr.de, erde.geophysik.uni-muenchen.de, koeri, webservices.ingv.it	earthscope, eida-france, eida.bgr.de, koeri, webservices.ingv.it	00:00
+date_UTC	first_date_UTC	offered_stations	waveform_confirmed_stations	search	incomplete_archives	archives_at_error_limit	minute_UTC
+2026-11-29	2026-11-27	7898	5422	partial	earthscope, eida.bgr.de, erde.geophysik.uni-muenchen.de, https:/fdsnws/dataselect/1/query, koeri, service.ncedc.org, webservices.ingv.it, ws.icgc.cat, ws.ipgp.fr		00:00,12:00
