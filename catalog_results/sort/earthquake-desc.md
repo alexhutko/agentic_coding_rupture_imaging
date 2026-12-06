@@ -231,7 +231,7 @@ Sorted by earthquake, descending.
 | 2007-09-02 | [Lata Solomon Islands](../2007/2007_09_02_M7.2_Lata_Solomon_Islands_usp000fm6b/README.md) | 7.2 | 30 | 7 |
 | 2020-02-13 | [Kurilsk Russia](../2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/README.md) | 7.0 | 18 | 4 |
 | 2013-04-19 | [Kurilsk Russia](../2013/2013_04_19_M7.2_Kurilsk_Russia_usb000gbf8/README.md) | 7.2 | 26 | 6 |
-| 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.md) | 8.1 | 42 | 10 |
+| 2007-01-13 | [Kuril Islands](../2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.md) | 8.1 | 50 | 12 |
 | 2006-11-15 | [Kuril Islands](../2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) | 8.3 | 50 | 12 |
 | 2016-04-15 | [Kumamoto Japan](../2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) | 7.0 | 14 | 3 |
 | 2026-02-22 | [Kota Belud Malaysia](../2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/README.md) | 7.1 | 22 | 5 |
@@ -266,7 +266,7 @@ Sorted by earthquake, descending.
 | 2001-06-03 | [Kermadec Islands New Zealand](../2001/2001_06_03_M7.2_Kermadec_Islands_New_Zealand_usp000afyg/README.md) | 7.2 | 18 | 4 |
 | 2001-10-19 | [Kendari Indonesia](../2001/2001_10_19_M7.5_Kendari_Indonesia_usp000ar78/README.md) | 7.5 | 18 | 4 |
 | 2010-02-26 | [Katsuren haebaru Japan](../2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) | 7.0 | 30 | 7 |
-| 2025-07-29 | [Kamchatka Peninsula, Russia](../2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md) | 8.8 | 18 | 4 |
+| 2025-07-29 | [Kamchatka Peninsula, Russia](../2025/2025_07_29_M8.8_Kamchatka_Peninsula_Russia_us6000qw60/README.md) | 8.8 | 22 | 5 |
 | 2011-03-11 | [Kamaishi Japan](../2011/2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg/README.md) | 7.7 | 5 | 1 |
 | 2005-11-14 | [Kamaishi Japan](../2005/2005_11_14_M7.0_Kamaishi_Japan_usp000e462/README.md) | 7.0 | 38 | 9 |
 | 2022-09-10 | [Kainantu Papua New Guinea](../2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) | 7.6 | 5 | 1 |
