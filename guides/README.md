@@ -8,7 +8,7 @@
 
 **[Multiple centroid moment tensors (multi-CMT)](multi-cmt.md)** estimate when and where seismic moment was released and how the focal mechanism changed. Use long-period, three-component displacement and inspect the fit at withheld stations. Allow about 5–33 s for the shorter reference runs and up to 127 s for nine-hour Sumatra. This independent Python inversion follows the published multiple-centroid and W-phase methods and runs the original Fortran QSSP. [Tsai et al.](https://doi.org/10.1029/2005GL023813) · [Duputel et al.](https://doi.org/10.1016/j.epsl.2012.07.017) · [Duputel & Rivera](https://doi.org/10.1016/j.pepi.2017.02.004) · [QSSP](https://doi.org/10.1093/gji/ggx259)
 
-**[W-phase magnitude](wphase.md)** fits a single long-period moment tensor to estimate Mw with 20, 30 or 45 minutes of data. The catalog figure shows how accuracy and station coverage change with elapsed time. [Catalog residuals](wphase/W_phase_elapsed_time_residuals.png)
+**[W-phase magnitude](wphase.md)** fits a single long-period moment tensor with 20, 30 or 45 minutes of data. The fast and full estimates took a median 4.5 and 4.4 s on one CPU with downloaded records. [Catalog residuals and station coverage](wphase.md)
 
 | Run with figures and movies | Fast | Full | Data needed after origin |
 |---|---:|---:|---|
@@ -16,6 +16,7 @@
 | MUSIC, same stations | 13 s | 17 s | about +15 min |
 | Compare BP, MUSIC and CS, same stations | 31 s | 39 s | about +15 min |
 | Tohoku CS tutorial, 148 stations and three methods | 35 s | 75 s | released records, about +17 min for comparable live P data |
+| W-phase magnitude, catalog medians on one CPU | 4.5 s | 4.4 s | +20 or +45 min |
 | Multi-CMT, Wharton Basin | 5 s | 13 s | +1 h 25 min |
 | Multi-CMT, Sumatra, first-hour W phase | 10 s | 33 s | +1 h |
 | Multi-CMT, Sumatra, mantle waves | 14 s | 127 s | +9 h 27 min |

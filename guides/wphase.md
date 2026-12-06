@@ -6,15 +6,15 @@ Choose **20, 30 or 45 minutes after origin**. The earlier solution uses closer s
 
 | Data through | Accepted / checked | Poor fit or azimuth coverage | Too few records | Archive unavailable |
 |---|---:|---:|---:|---:|
-| +20 min | 101/176 (57%) | 1 | 74 | 0 |
-| +30 min | 160/176 (91%) | 1 | 15 | 0 |
-| +45 min | 167/176 (95%) | 0 | 9 | 0 |
+| +20 min | 176/401 (44%) | 5 | 220 | 0 |
+| +30 min | 350/401 (87%) | 3 | 48 | 0 |
+| +45 min | 370/401 (92%) | 1 | 30 | 0 |
 
 | Data through | Comparisons with USGS Mw | Within ±0.4 | Within ±0.2 | Median ΔMw | Median stations |
 |---|---:|---:|---:|---:|---:|
-| +20 min | 101 | 98% | 91% | -0.02 | 10 |
-| +30 min | 160 | 99% | 92% | -0.01 | 18 |
-| +45 min | 167 | 99% | 92% | -0.02 | 25 |
+| +20 min | 176 | 99% | 90% | -0.01 | 10 |
+| +30 min | 350 | 99% | 91% | -0.01 | 16 |
+| +45 min | 370 | 99% | 92% | -0.01 | 19 |
 
 The accuracy percentages use only qualifying fits with a USGS moment magnitude. The USGS W-phase solution may use some of the same seismograms.
 
@@ -28,7 +28,7 @@ Use the 45-minute qualifying fit for the calculated Mw in comparison movie title
 
 Use +20 min for an early estimate when at least eight stations span the source, +30 min for a routine update, and +45 min when more distant stations add coverage. Distance follows from the P travel time, the length of the W-phase window and the 100 s filter margin.
 
-Waiting from +30 to +45 min yielded a qualifying solution for 7 additional earthquakes. For the 160 with both estimates, the median absolute change was 0.01 magnitude units and the 90th percentile was 0.03.
+Waiting from +30 to +45 min yielded a qualifying solution for 20 additional earthquakes. For the 350 with both estimates, the median absolute change was 0.01 magnitude units and the 90th percentile was 0.03.
 
 ![Record length and farthest accepted station at three deadlines](wphase/W_phase_data_by_distance.png)
 
@@ -40,15 +40,17 @@ These timings start with downloaded records and include response removal, filter
 
 | Elapsed waveform data | Timed fits | Median | 90th percentile |
 |---|---:|---:|---:|
-| +20 min | 69 | 4.1 s | 88.7 s |
-| +30 min | 96 | 3.7 s | 5.3 s |
-| +45 min | 99 | 3.7 s | 5.2 s |
+| +20 min | 144 | 4.5 s | 86.6 s |
+| +30 min | 286 | 4.4 s | 6.7 s |
+| +45 min | 302 | 4.4 s | 6.3 s |
 
 ## Calculate a magnitude
 
 `run_rupture_imaging --method wphase --event Tohoku --minutes 30`
 
 Fast requests +20 min and full requests +45 min. To measure all three, add `--minutes 20 30 45`. A later update retains earlier estimates and requests the missing part of an already downloaded channel.
+
+From a checkout, `python -m resource_monitoring.wphase_catalog --jobs 4` runs all three windows for the catalog and resumes completed events. Add `--offline` to use downloaded records.
 
 Records span 20°–90°. Fit P to P + 15 seconds per degree in the 100–500 s band. The search varies centroid time and duration at the catalog hypocenter, with the triangular source constrained to start at or after the origin. At least eight stations, positive variance reduction and an azimuthal gap no larger than 200° are required for a reported magnitude. Inspect the station coverage for one-sided geometries. A single centroid can underestimate long or complex ruptures.
 

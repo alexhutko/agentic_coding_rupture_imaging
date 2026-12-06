@@ -352,6 +352,8 @@ def summarize(catalog, checks, out):
         "",
         "Fast requests +20 min and full requests +45 min. To measure all three, add `--minutes 20 30 45`. A later update retains earlier estimates and requests the missing part of an already downloaded channel.",
         "",
+        "From a checkout, `python -m resource_monitoring.wphase_catalog --jobs 4` runs all three windows for the catalog and resumes completed events. Add `--offline` to use downloaded records.",
+        "",
         "Records span 20°–90°. Fit P to P + 15 seconds per degree in the 100–500 s band. The search varies centroid time and duration at the catalog hypocenter, with the triangular source constrained to start at or after the origin. At least eight stations, positive variance reduction and an azimuthal gap no larger than 200° are required for a reported magnitude. Inspect the station coverage for one-sided geometries. A single centroid can underestimate long or complex ruptures.",
         "",
         "[Multiple-centroid inversion](multi-cmt.md) · [Settings and examples](README.md) · [Print guide](../pdfs/guides/wphase.pdf)",
