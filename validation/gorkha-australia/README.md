@@ -16,6 +16,22 @@ Longer read limits recovered additional stations. The 280 s event budget also ma
 
 [Waveform outcomes by channel](AU_one_minute_waveforms.tsv) · [Full-size map](Gorkha_Australia_waveform_downloads.pdf)
 
+## Expanded Australian array
+
+EarthScope returned 67 full AU records on BHZ. Together with 16 records from four other networks, 83 stations covered the earthquake. Of these, 81 passed the SNR and continuity checks and 78 had coherent P arrivals. Applying 10 km minimum spacing left **47 stations**, at 58.0°–88.1°, for BP, MUSIC and CS. All three methods used the same aligned records and ordinary iasp91 travel times. The initial search had yielded 13 accepted stations.
+
+![47 accepted Australian P records](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_stations_and_P.png)
+
+[BP](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_BP_fig2_summary.pdf) · [MUSIC](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_MUSIC_fig2_summary.pdf) · [CS](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_CS_fig2_summary.pdf) · [Station list and first-P correlations](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_stations.tsv) · [Native BP velocity](expanded/Gorkha_fig3_velocity_AU_az134.228.pdf)
+
+[Maps](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_comparison.mp4) · [Maps and velocity](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_comparison_velocity.mp4) · [Zoom](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_comparison_zoom.mp4) · [Zoom and velocity](expanded/2015_04_25_M7.8_Bharatpur_Nepal_us20002926_AU_az134.228_comparison_zoom_velocity.mp4)
+
+![European, Alaskan, West Asian and Australian arrays](Gorkha_all_arrays_station_arrays.png)
+
+[Velocity by array](Gorkha_all_arrays_rupture_velocity.pdf) · [Equal and quality-weighted combinations](Gorkha_equal_and_quality_weighted_arrays.png) · [Combined movie](Gorkha_combined_arrays.mp4) · [Combined movie with velocity](Gorkha_combined_arrays_velocity.mp4)
+
+[Recording networks for the expanded array](expanded/networks.tsv)
+
 ## Initial 13-station image
 
 The original Australian image uses ordinary iasp91 P times and the same 13 stations for BP, MUSIC and CS at 0.25–1 Hz. The mean array azimuth is 133°.

@@ -1,6 +1,6 @@
 # 2015-04-25 · M7.8 Gorkha, Nepal
 
-**Australia.** The original search downloaded no Australian station despite 273 listed by the federation. The targeted search recovered 16 stations, of which 13 passed. [Australian stations and rupture images](../../../../validation/gorkha-australia/README.md) · [All arrays including Australia](../../../../validation/gorkha-australia/Gorkha_including_Australia_station_arrays.png).
+**Australia (N=47).** EarthScope timed out on all 49 AU requests in the original search. A fresh download recovered 83 records across networks. Forty-seven Australian stations passed the P and spacing checks for all three methods. [Australian records and movies](../../../../validation/gorkha-australia/README.md#expanded-australian-array) · [All four arrays](../../../../validation/gorkha-australia/Gorkha_all_arrays_station_arrays.png) · [Combined rupture tracks](../../../../validation/gorkha-australia/Gorkha_equal_and_quality_weighted_arrays.png).
 
 
 
