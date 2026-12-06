@@ -8,15 +8,17 @@ Station coverage for the M7.6 Sand Point, Alaska earthquake. Colors identify the
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 9 | 177.0° | 7.545 | 76.1% |
-| +30 min | 24 | 71.5° | 7.569 | 60.8% |
-| +45 min | 30 | 78.8° | 7.571 | 72.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 9 | 177.0° | 7.545 | 7.6 | 76.1% |
+| +30 min | 24 | 71.5° | 7.569 | 7.6 | 60.8% |
+| +45 min | 30 | 78.8° | 7.571 | 7.6 | 72.8% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000c9hg&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_10_19_M7.6_Sand_Point_Alaska_us6000c9hg/full/README.md)
 

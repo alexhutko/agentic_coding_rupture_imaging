@@ -8,15 +8,17 @@ Station coverage for the M7.4 South of the Kermadec Islands earthquake. Colors i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — |
-| +30 min | 5 | — | insufficient records | — |
-| +45 min | 8 | 106.2° | 7.464 | 91.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | 7.4 | — |
+| +30 min | 5 | — | insufficient records | 7.4 | — |
+| +45 min | 8 | 106.2° | 7.464 | 7.4 | 91.9% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ae4n&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md)
 

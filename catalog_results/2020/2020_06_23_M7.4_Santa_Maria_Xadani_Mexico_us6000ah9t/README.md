@@ -8,11 +8,13 @@ Station coverage for the M7.4 Santa Maria Xadani Mexico earthquake. Colors ident
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | — |
-| +30 min | 5 | — | insufficient records | — |
-| +45 min | 5 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | 7.4 | — |
+| +30 min | 5 | — | insufficient records | 7.4 | — |
+| +45 min | 5 | — | insufficient records | 7.4 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ah9t&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t/2020_06_23_M7.4_Santa_Maria_Xadani_Mexico_us6000ah9t_W_phase_station_fits.png)
 
