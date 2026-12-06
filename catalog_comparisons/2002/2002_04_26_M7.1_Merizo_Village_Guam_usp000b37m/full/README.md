@@ -1,12 +1,14 @@
 # 2002-04-26 · M7.1 Merizo Village Guam
 
+![Time-integrated rupture images and isolated peaks](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_time_integrated.png)
+
+![Rupture migration by array](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_rupture_velocity.png)
+
+[Time-integrated maps (PDF)](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_time_integrated.pdf) · [Rupture migration (PDF)](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_rupture_velocity.pdf)
+
 2002-04-26. BP (N = 3), MUSIC and compressive sensing use identical aligned P seismograms.
 
 [Methods and citations](../../../../guides/README.md) · [Recording networks and dataset DOIs](networks.tsv) · [Event-wide BP station selection](../../../../catalog_results/2002/2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m/README.md)
-
-![Time-integrated rupture images and isolated peaks for Merizo Village Guam](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_time_integrated.png)
-
-![Distance from the epicenter through time for each array and method](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_rupture_velocity.png)
 
 ![Station arrays for Merizo Village Guam](2002_04_26_M7.1_Merizo_Village_Guam_usp000b37m_station_arrays.png)
 
