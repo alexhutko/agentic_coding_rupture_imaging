@@ -1,5 +1,9 @@
 # Working decisions
 
+<!-- current matched waveform test -->
+**Download test in progress.** All three limits have been checked for 2 of the six minutes. For 2026-11-27 12:00 UTC, 4,956, 5,305 and 5,328 stations returned waveforms with 280, 560 and 840 seconds for the search. Each count is for that minute alone. [Control station list](validation/download-timeouts/expected_stations.tsv)
+<!-- end current matched waveform test -->
+
 ## 2026-12-06 22:48 UTC · Check each calibrated array against independent earthquakes
 
 All 17 catalog arrays using a station travel-time correction now show mainshock BP and MUSIC distances beside the independent location errors. For Tohoku, North America (N=394), 3 of 5 withheld earthquakes moved closer to their catalog locations. Median error changed from 27.3 to 19.5 km. [Tohoku comparison](catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_mainshock_and_calibration.png) · [All Tohoku arrays](catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/README.md)
