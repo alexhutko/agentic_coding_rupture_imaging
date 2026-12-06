@@ -3,30 +3,31 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-06 04:20:01 UTC
-AI dollars, estimated  $738.01 cumulative | cap $1000
-AI time, estimated     max/standard 22.53 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              392.5185 core-h | now 30.0 busy | peak 50.9 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 04:30:01 UTC
+AI dollars, estimated  $743.53 cumulative | cap $1000
+AI time, estimated     max/standard 22.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              397.8388 core-h | now 34.0 busy | peak 50.9 | cap 50
+CPU allocation         35 reserved (35 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           358.62 GB | cap 500 GB
-AI estimate through    2026-12-06 04:19:56 UTC | unpriced or missing 0
-Active worker groups   34 | within limits | reasoning floor xhigh; validation and
+Project disk           359.28 GB | cap 500 GB
+AI estimate through    2026-12-06 04:30:01 UTC | unpriced or missing 0
+Active worker groups   35 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Applying approved figure conventions; testing EarthScope-first
-                       downloads and constructing station-level W-phase fit examples.
+Phase                  Validating the revised station coverage and publishing the
+    approved
+                       figures and movies across the catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      394/401 completed | 388 imaged | 6 insufficient recordings | 0
+Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recordings | 1
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,226 figures | 1,865 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -36,21 +37,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  7 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The new figure, station-coverage and calibration tests are
-    authorized
-                       and in progress.
-Questions for operator  The weak-array decision remains under review. Additional
-                       station-split comparisons are being calculated. |
+Current constraint     Catalog processing and publication are active within the shared
+                       resource limits.
+Questions for operator  Weak arrays remain visible and are flagged for investigator
+    review.
+                       See validation/cs-array-quality/README.md. |
                        Current_sticking_points.md
-Developing geographic-coverage and timeout checks, W-phase waveform diagnostics and the
-                       revised catalog figures.
-401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
-    source
-                       times, the independent N=2 control reproduced the catalog peak
-                       location.
-Next milestone         Measure three dates at 00 and 12 UTC, publish W-phase fits for
-    all
-                       events, and validate redrawn figures and movies.
+Validating the revised station coverage and publishing the approved figures and movies
+                       across the catalog.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+    401/401
+                       event overviews checked; 14/401 complete event updates verified
+    on
+                       GitHub.
+Next milestone         Finish the three-day archive experiment, inspect Australian P
+    records
+                       and publish the remaining event media.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -61,7 +63,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.53              623.78                 5,742
+max/standard                    22.69              629.30                 5,795
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 ```

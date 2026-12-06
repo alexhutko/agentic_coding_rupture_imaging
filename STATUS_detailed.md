@@ -5,30 +5,31 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 04:20:01 UTC
-AI dollars, estimated  $738.01 cumulative | cap $1000
-AI time, estimated     max/standard 22.53 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              392.5185 core-h | now 30.0 busy | peak 50.9 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 04:30:01 UTC
+AI dollars, estimated  $743.53 cumulative | cap $1000
+AI time, estimated     max/standard 22.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              397.8388 core-h | now 34.0 busy | peak 50.9 | cap 50
+CPU allocation         35 reserved (35 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           358.62 GB | cap 500 GB
-AI estimate through    2026-12-06 04:19:56 UTC | unpriced or missing 0
-Active worker groups   34 | within limits | reasoning floor xhigh; validation and
+Project disk           359.28 GB | cap 500 GB
+AI estimate through    2026-12-06 04:30:01 UTC | unpriced or missing 0
+Active worker groups   35 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Applying approved figure conventions; testing EarthScope-first
-                       downloads and constructing station-level W-phase fit examples.
+Phase                  Validating the revised station coverage and publishing the
+    approved
+                       figures and movies across the catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      394/401 completed | 388 imaged | 6 insufficient recordings | 0
+Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recordings | 1
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,226 figures | 1,865 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -38,21 +39,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  7 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The new figure, station-coverage and calibration tests are
-    authorized
-                       and in progress.
-Questions for operator  The weak-array decision remains under review. Additional
-                       station-split comparisons are being calculated. |
+Current constraint     Catalog processing and publication are active within the shared
+                       resource limits.
+Questions for operator  Weak arrays remain visible and are flagged for investigator
+    review.
+                       See validation/cs-array-quality/README.md. |
                        Current_sticking_points.md
-Developing geographic-coverage and timeout checks, W-phase waveform diagnostics and the
-                       revised catalog figures.
-401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
-    source
-                       times, the independent N=2 control reproduced the catalog peak
-                       location.
-Next milestone         Measure three dates at 00 and 12 UTC, publish W-phase fits for
-    all
-                       events, and validate redrawn figures and movies.
+Validating the revised station coverage and publishing the approved figures and movies
+                       across the catalog.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+    401/401
+                       event overviews checked; 14/401 complete event updates verified
+    on
+                       GitHub.
+Next milestone         Finish the three-day archive experiment, inspect Australian P
+    records
+                       and publish the remaining event media.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -63,36 +65,37 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.53              623.78                 5,742
+max/standard                    22.69              629.30                 5,795
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 04:20:01 UTC
-AI dollars, estimated  $738.01 cumulative | cap $1000
-AI time, estimated     max/standard 22.53 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              392.5185 core-h | now 30.0 busy | peak 50.9 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 04:30:01 UTC
+AI dollars, estimated  $743.53 cumulative | cap $1000
+AI time, estimated     max/standard 22.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              397.8388 core-h | now 34.0 busy | peak 50.9 | cap 50
+CPU allocation         35 reserved (35 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           358.62 GB | cap 500 GB
-AI estimate through    2026-12-06 04:19:56 UTC | unpriced or missing 0
-Active worker groups   34 | within limits | reasoning floor xhigh; validation and
+Project disk           359.28 GB | cap 500 GB
+AI estimate through    2026-12-06 04:30:01 UTC | unpriced or missing 0
+Active worker groups   35 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Applying approved figure conventions; testing EarthScope-first
-                       downloads and constructing station-level W-phase fit examples.
+Phase                  Validating the revised station coverage and publishing the
+    approved
+                       figures and movies across the catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      394/401 completed | 388 imaged | 6 insufficient recordings | 0
+Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recordings | 1
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,226 figures | 1,865 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -102,21 +105,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  7 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The new figure, station-coverage and calibration tests are
-    authorized
-                       and in progress.
-Questions for operator  The weak-array decision remains under review. Additional
-                       station-split comparisons are being calculated. |
+Current constraint     Catalog processing and publication are active within the shared
+                       resource limits.
+Questions for operator  Weak arrays remain visible and are flagged for investigator
+    review.
+                       See validation/cs-array-quality/README.md. |
                        Current_sticking_points.md
-Developing geographic-coverage and timeout checks, W-phase waveform diagnostics and the
-                       revised catalog figures.
-401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
-    source
-                       times, the independent N=2 control reproduced the catalog peak
-                       location.
-Next milestone         Measure three dates at 00 and 12 UTC, publish W-phase fits for
-    all
-                       events, and validate redrawn figures and movies.
+Validating the revised station coverage and publishing the approved figures and movies
+                       across the catalog.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+    401/401
+                       event overviews checked; 14/401 complete event updates verified
+    on
+                       GitHub.
+Next milestone         Finish the three-day archive experiment, inspect Australian P
+    records
+                       and publish the remaining event media.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -127,49 +131,55 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.53              623.78                 5,742
+max/standard                    22.69              629.30                 5,795
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Developing geographic-coverage and timeout checks, W-phase waveform diagnostics and
-the revised catalog figures.
+Validating the revised station coverage and publishing the approved figures and movies
+across the catalog.
 
-Measure three dates at 00 and 12 UTC, publish W-phase fits for all events, and
-validate redrawn figures and movies.
+Finish the three-day archive experiment, inspect Australian P records and publish the
+remaining event media.
 
-The investigator approved late source time in red, the 50% track zoom and equal versus
-quality-weighted array comparisons. All calculations use the shared host limits.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+401/401 event overviews checked; 14/401 complete event updates verified on GitHub.
 
-The W-phase fit pages will show observed and predicted displacement at accepted
-stations. Calibration examples cover Gorkha, Wenchuan, Tohoku and the 2004 Sumatra
-earthquake.
+W-phase station pages generated for 401/401 earthquakes. From +20 to +30 minutes, 174
+more earthquakes qualified; median |ΔMw| 0.01, 90th percentile 0.07.
+
+Completed 7/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
+at 00 and 12 UTC against the EarthScope preflight.
+
+Gorkha AU: 49 original read-timeout entries. Repeat P-minute probes recovered 43, 71
+and 59 AU stations with standard, doubled and tripled timeouts.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 04:20:01 UTC
-AI dollars, estimated  $738.01 cumulative | cap $1000
-AI time, estimated     max/standard 22.53 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              392.5185 core-h | now 30.0 busy | peak 50.9 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 04:30:01 UTC
+AI dollars, estimated  $743.53 cumulative | cap $1000
+AI time, estimated     max/standard 22.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              397.8388 core-h | now 34.0 busy | peak 50.9 | cap 50
+CPU allocation         35 reserved (35 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           358.62 GB | cap 500 GB
-AI estimate through    2026-12-06 04:19:56 UTC | unpriced or missing 0
-Active worker groups   34 | within limits | reasoning floor xhigh; validation and
+Project disk           359.28 GB | cap 500 GB
+AI estimate through    2026-12-06 04:30:01 UTC | unpriced or missing 0
+Active worker groups   35 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Applying approved figure conventions; testing EarthScope-first
-                       downloads and constructing station-level W-phase fit examples.
+Phase                  Validating the revised station coverage and publishing the
+    approved
+                       figures and movies across the catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      394/401 completed | 388 imaged | 6 insufficient recordings | 0
+Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recordings | 1
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,226 figures | 1,865 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -179,21 +189,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  7 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The new figure, station-coverage and calibration tests are
-    authorized
-                       and in progress.
-Questions for operator  The weak-array decision remains under review. Additional
-                       station-split comparisons are being calculated. |
+Current constraint     Catalog processing and publication are active within the shared
+                       resource limits.
+Questions for operator  Weak arrays remain visible and are flagged for investigator
+    review.
+                       See validation/cs-array-quality/README.md. |
                        Current_sticking_points.md
-Developing geographic-coverage and timeout checks, W-phase waveform diagnostics and the
-                       revised catalog figures.
-401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
-    source
-                       times, the independent N=2 control reproduced the catalog peak
-                       location.
-Next milestone         Measure three dates at 00 and 12 UTC, publish W-phase fits for
-    all
-                       events, and validate redrawn figures and movies.
+Validating the revised station coverage and publishing the approved figures and movies
+                       across the catalog.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+    401/401
+                       event overviews checked; 14/401 complete event updates verified
+    on
+                       GitHub.
+Next milestone         Finish the three-day archive experiment, inspect Australian P
+    records
+                       and publish the remaining event media.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -204,53 +215,65 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.53              623.78                 5,742
+max/standard                    22.69              629.30                 5,795
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Developing geographic-coverage and timeout checks, W-phase waveform diagnostics and
-the revised catalog figures.
+Validating the revised station coverage and publishing the approved figures and movies
+across the catalog.
 
-Measure three dates at 00 and 12 UTC, publish W-phase fits for all events, and
-validate redrawn figures and movies.
+Finish the three-day archive experiment, inspect Australian P records and publish the
+remaining event media.
 
-The investigator approved late source time in red, the 50% track zoom and equal versus
-quality-weighted array comparisons. All calculations use the shared host limits.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+401/401 event overviews checked; 14/401 complete event updates verified on GitHub.
 
-The W-phase fit pages will show observed and predicted displacement at accepted
-stations. Calibration examples cover Gorkha, Wenchuan, Tohoku and the 2004 Sumatra
-earthquake.
+W-phase station pages generated for 401/401 earthquakes. From +20 to +30 minutes, 174
+more earthquakes qualified; median |ΔMw| 0.01, 90th percentile 0.07.
 
-The new real-data trial will distinguish deadline losses from archives with no
-waveform return. Previously published estimates and source tracks supply independent
-checks.
+Completed 7/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
+at 00 and 12 UTC against the EarthScope preflight.
+
+Gorkha AU: 49 original read-timeout entries. Repeat P-minute probes recovered 43, 71
+and 59 AU stations with standard, doubled and tripled timeouts.
+
+Independent station-split CS tests: Tohoku NA agreed within the point-source contour
+in 42/42 jointly isolated seconds; Denali Pacific 0/17.
+
+European slowness holdouts: Sumatra 31.1 to 10.2 km, Tohoku 39.9 to 8.9 km; Wenchuan
+Europe and Alaska had only three usable calibration locations. 2 of four mainshock
+array comparisons have completed their paired movie.
+
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+401/401 event overviews checked; 14/401 complete event updates verified on GitHub.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 04:20:01 UTC
-AI dollars, estimated  $738.01 cumulative | cap $1000
-AI time, estimated     max/standard 22.53 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              392.5185 core-h | now 30.0 busy | peak 50.9 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 04:30:01 UTC
+AI dollars, estimated  $743.53 cumulative | cap $1000
+AI time, estimated     max/standard 22.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              397.8388 core-h | now 34.0 busy | peak 50.9 | cap 50
+CPU allocation         35 reserved (35 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           358.62 GB | cap 500 GB
-AI estimate through    2026-12-06 04:19:56 UTC | unpriced or missing 0
-Active worker groups   34 | within limits | reasoning floor xhigh; validation and
+Project disk           359.28 GB | cap 500 GB
+AI estimate through    2026-12-06 04:30:01 UTC | unpriced or missing 0
+Active worker groups   35 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Applying approved figure conventions; testing EarthScope-first
-                       downloads and constructing station-level W-phase fit examples.
+Phase                  Validating the revised station coverage and publishing the
+    approved
+                       figures and movies across the catalog.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
-Native BP rebuild      394/401 completed | 388 imaged | 6 insufficient recordings | 0
+Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recordings | 1
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on
     GitHub
 Catalog validation     401/401 travel-time checks | 401/401 first-P window checks
-BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
+BP archive on GitHub   395/401 earthquakes imaged | 8,226 figures | 1,865 movies |
     rebuilt
                        edition
 W-phase windows        401/401 earthquakes checked | 370 accepted at +45 min
@@ -260,21 +283,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  7 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The new figure, station-coverage and calibration tests are
-    authorized
-                       and in progress.
-Questions for operator  The weak-array decision remains under review. Additional
-                       station-split comparisons are being calculated. |
+Current constraint     Catalog processing and publication are active within the shared
+                       resource limits.
+Questions for operator  Weak arrays remain visible and are flagged for investigator
+    review.
+                       See validation/cs-array-quality/README.md. |
                        Current_sticking_points.md
-Developing geographic-coverage and timeout checks, W-phase waveform diagnostics and the
-                       revised catalog figures.
-401 catalog outcomes; 395 imaged events, six with insufficient P records. At 247,121
-    source
-                       times, the independent N=2 control reproduced the catalog peak
-                       location.
-Next milestone         Measure three dates at 00 and 12 UTC, publish W-phase fits for
-    all
-                       events, and validate redrawn figures and movies.
+Validating the revised station coverage and publishing the approved figures and movies
+                       across the catalog.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+    401/401
+                       event overviews checked; 14/401 complete event updates verified
+    on
+                       GitHub.
+Next milestone         Finish the three-day archive experiment, inspect Australian P
+    records
+                       and publish the remaining event media.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -285,44 +309,52 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.53              623.78                 5,742
+max/standard                    22.69              629.30                 5,795
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
-Developing geographic-coverage and timeout checks, W-phase waveform diagnostics and
-the revised catalog figures.
+Validating the revised station coverage and publishing the approved figures and movies
+across the catalog.
 
-Measure three dates at 00 and 12 UTC, publish W-phase fits for all events, and
-validate redrawn figures and movies.
+Finish the three-day archive experiment, inspect Australian P records and publish the
+remaining event media.
 
-The investigator approved late source time in red, the 50% track zoom and equal versus
-quality-weighted array comparisons. All calculations use the shared host limits.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+401/401 event overviews checked; 14/401 complete event updates verified on GitHub.
 
-The W-phase fit pages will show observed and predicted displacement at accepted
-stations. Calibration examples cover Gorkha, Wenchuan, Tohoku and the 2004 Sumatra
-earthquake.
+W-phase station pages generated for 401/401 earthquakes. From +20 to +30 minutes, 174
+more earthquakes qualified; median |ΔMw| 0.01, 90th percentile 0.07.
 
-The new real-data trial will distinguish deadline losses from archives with no
-waveform return. Previously published estimates and source tracks supply independent
-checks.
+Completed 7/18 date/hour/timeout groups for 27–29 November. Checking waveform returns
+at 00 and 12 UTC against the EarthScope preflight.
 
-All 1,203 W-phase outcomes list stations, data windows, fit measures and USGS Mw. Low-
-variance Lebu and Lata estimates are labeled on the residual plot.
+Gorkha AU: 49 original read-timeout entries. Repeat P-minute probes recovered 43, 71
+and 59 AU stations with standard, doubled and tripled timeouts.
 
-At all 247,121 time slices on 1,838 arrays, N=2 located the peak on the same grid
-point as the published full BP catalog. All three runs used the archived stations, P
-shifts and station weights.
+Independent station-split CS tests: Tohoku NA agreed within the point-source contour
+in 42/42 jointly isolated seconds; Denali Pacific 0/17.
 
-The maps use Equal Earth or azimuthal equidistant projections. Dated station counts,
-trace–stack correlations and distances are shown with the data.
+European slowness holdouts: Sumatra 31.1 to 10.2 km, Tohoku 39.9 to 8.9 km; Wenchuan
+Europe and Alaska had only three usable calibration locations. 2 of four mainshock
+array comparisons have completed their paired movie.
 
-Two halves of the Denali Pacific array failed to reproduce its CS peak inside one
-point-source radius in all 17 jointly isolated slices. For Kablalan West Asia, eight
-of 22 agreed within 49 km. Weighting reduced extreme offsets for Denali BP and CS,
-while MUSIC offsets grew.
+Redrawn on fixed data: 50/1838 BP–MUSIC–CS arrays and 273/1838 BP root comparisons.
+401/401 event overviews checked; 14/401 complete event updates verified on GitHub.
 
-Details of the Hubbard Glacier, Gorkha and low-frequency global station searches, and
-original versus revised figures, are in the dated Working Decisions page.
+Three-day station survey uses actual BHZ/HHZ records, fresh live EarthScope checks,
+balanced station assignments and the same shared per-center queue.
+
+Every W-phase fit example re-solves at the reported centroid delay and duration. The
+archived Mw and overall variance reduction must agree within the rounding of the
+published table.
+
+Source times now use the approved Sumatra scale ending in red. Individual-array
+redrawing checks the published coordinates, times and isolation decisions before
+replacing media.
+
+The combined location requires two independent array votes at the same source time.
+Shared stations reduce array weight. Events without simultaneous peaks retain their
+individual results.
 
 Time is estimated from response timestamps, excluding tool waits. Dollar estimates use
 recorded tokens, cached inputs, model and service tier. Unpriced records are omitted

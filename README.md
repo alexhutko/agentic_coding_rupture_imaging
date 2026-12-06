@@ -7,22 +7,22 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 04:20:01 UTC
-AI dollars, estimated  $738.01 cumulative | cap $1000
-AI time, estimated     max/standard 22.53 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              392.5185 core-h | now 30.0 busy | peak 50.9 | cap 50
-CPU allocation         34 reserved (34 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 04:30:01 UTC
+AI dollars, estimated  $743.53 cumulative | cap $1000
+AI time, estimated     max/standard 22.69 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              397.8388 core-h | now 34.0 busy | peak 50.9 | cap 50
+CPU allocation         35 reserved (35 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           358.62 GB | cap 500 GB
-Phase                  Applying approved figure conventions; testing EarthScope-first
-                       downloads and constructing station-level W-phase fit examples.
-Native BP rebuild      394/401 completed | 388 imaged | 6 insufficient recordings | 0
+Project disk           359.28 GB | cap 500 GB
+Phase                  Validating the revised station coverage and publishing the approved
+                       figures and movies across the catalog.
+Native BP rebuild      393/401 completed | 387 imaged | 6 insufficient recordings | 1
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
-BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies | rebuilt
+BP archive on GitHub   395/401 earthquakes imaged | 8,226 figures | 1,865 movies | rebuilt
                        edition
-Current constraint     The new figure, station-coverage and calibration tests are authorized
-                       and in progress.
+Current constraint     Catalog processing and publication are active within the shared
+                       resource limits.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
