@@ -2,18 +2,24 @@
 
 We use teleseismic P waves to compare the path, extent and apparent speed of rupture with signed third-root backprojection (N = 3), MUSIC and compressive sensing. Long-period multiple centroid moment tensors (multi-CMT) give an independent estimate of moment release. This project was developed by AI using publicly available seismic data. The catalog contains 401 earthquakes.
 
+## Catalog results
+
+**[Browse rupture images and movies for 401 earthquakes](catalog_comparisons/README.md)**
+
+Each event page opens with time-integrated BP, MUSIC and compressive-sensing maps, followed by rupture velocity. Select **Mag** to see the largest earthquakes first. [Standalone BP and W-phase fits](catalog_results/README.md)
+
 <!-- live -->
 
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 15:20:00 UTC
-AI dollars, estimated  $826.55 cumulative | cap $1000
-AI time, estimated     max/standard 24.63 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              555.6111 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 15:30:00 UTC
+AI dollars, estimated  $829.76 cumulative | cap $1000
+AI time, estimated     max/standard 24.74 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              555.7506 core-h | now 17.7 busy | peak 51.9 | cap 50
+CPU allocation         28 reserved (28 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           374.50 GB | cap 500 GB
+Project disk           374.55 GB | cap 500 GB
 Phase                  Third-root catalog and reference validation complete.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors

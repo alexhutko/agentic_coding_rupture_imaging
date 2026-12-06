@@ -4,7 +4,7 @@ Sorted by earthquake, ascending.
 
 [Catalog and methods](../README.md)
 
-| [Date](../README.md) | [Earthquake](earthquake-desc.md) | [Mag](magnitude-asc.md) | [Arrays](arrays-asc.md) |
+| [Date](../README.md) | [Earthquake](earthquake-desc.md) | [Mag](magnitude-desc.md) | [Arrays](arrays-asc.md) |
 |---|---|---:|---:|
 | 2017-09-19 | [1 km S of Matzaco, Mexico](../2017/2017_09_19_M7.1_Matzaco_Mexico_us2000ar20/full/README.md) | 7.1 | 4 |
 | 2018-11-30 | [1 km SE of Point MacKenzie, Alaska](../2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md) | 7.1 | 10 |

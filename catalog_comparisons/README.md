@@ -10,7 +10,7 @@ Nearby-earthquake tests supported slowness corrections on 17 of 1,840 arrays. [L
 
 Select a column to sort the catalog. Each heading switches between ascending and descending order.
 
-| [Date](sort/date-desc.md) | [Earthquake](sort/earthquake-asc.md) | [Mag](sort/magnitude-asc.md) | [Arrays](sort/arrays-asc.md) |
+| [Date](sort/date-desc.md) | [Earthquake](sort/earthquake-asc.md) | [Mag](sort/magnitude-desc.md) | [Arrays](sort/arrays-asc.md) |
 |---|---|---:|---:|
 | 2000-01-08 | [117 km SSW of Hihifo, Tonga](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/full/README.md) | 7.2 | 4 |
 | 2000-02-25 | [Vanuatu region](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/full/README.md) | 7.1 | 3 |

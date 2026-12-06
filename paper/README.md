@@ -6,7 +6,7 @@ We compare third-root backprojection, MUSIC and compressive sensing on two array
 
 ![BP, MUSIC and CS rupture migration on twelve arrays with the global centroid times](comparisons/Six_earthquakes_BP_MUSIC_CS_and_CMT_times.png)
 
-**Figure 1.** Distance from the hypocenter along the indicated azimuth for compact P sources located by third-root BP, MUSIC and CS. The two arrays for each earthquake share the same time and distance limits. Black ticks mark long-period centroid times. Gaps identify intervals with no accepted P source. The individual maps show where the rupture departs from the projection axis. [Vector figure](comparisons/Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf) · [Source maps, station counts and rupture movies](comparisons/README.md)
+**Figure 1.** Rupture migration on two arrays for each of six earthquakes, using the full catalog settings. Third-root BP, MUSIC and CS use identical stations on a 2 km grid at 1 s intervals. Each point locates the center of an isolated half-height lobe along the indicated azimuth. Black ticks give the long-period centroid times. [Vector figure](comparisons/Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf) · [Station counts, passbands and source tracks](comparisons/figure1_arrays.tsv) · [Reference-event comparisons](comparisons/README.md)
 
 ## Paths, extents and speeds
 

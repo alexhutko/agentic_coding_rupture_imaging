@@ -10,7 +10,7 @@ Start at EarthScope with a known one-minute seismogram. Search all networks thro
 
 An event request has 10 s to connect, 20 s without incoming bytes and 40 s total. Routing gets 60 s to read. A 60 s stall across all centers stops the event. No new request starts after 280 s. An empty search prompts a known waveform check when data were expected. Only an empty known minute triggers a 330 s cooldown. [Request rules and receipts](../guides/data-acquisition.md) · [Gorkha, Australia](gorkha-australia/README.md) · [Weekly waveform coverage](../guides/station-availability.md)
 
-[Three-day trial of standard, double and triple timeouts](download-timeouts/README.md) · [Australian P records recovered for Gorkha](gorkha-australia/README.md)
+[Which stations return with standard, double or triple timeouts?](download-timeouts/README.md) · [Australian P records recovered for Gorkha](gorkha-australia/README.md)
 
 ## Data selection
 

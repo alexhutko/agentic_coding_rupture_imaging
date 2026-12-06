@@ -4,7 +4,7 @@ Sorted by date, descending.
 
 [Catalog and methods](../README.md)
 
-| [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-asc.md) | [Arrays](arrays-asc.md) |
+| [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Arrays](arrays-asc.md) |
 |---|---|---:|---:|
 | 2026-11-30 | [295 km ESE of Attu Station, Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/full/README.md) | 7.4 | 9 |
 | 2026-10-22 | [192 km ENE of Nagqu, China](../2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/full/README.md) | 7.0 | 8 |

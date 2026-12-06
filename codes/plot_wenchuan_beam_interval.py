@@ -13,6 +13,7 @@ from matplotlib.colors import Normalize
 from matplotlib.ticker import FuncFormatter
 from matplotlib.lines import Line2D
 import matplotlib.pyplot as plt
+from station_colors import STATION_CMAP
 import numpy as np
 
 
@@ -249,7 +250,7 @@ def main(dest):
         ax.plot(shore, coast_lat, c=".4", lw=.45, zorder=1)
         norm = Normalize(vmin=cc[used].min(), vmax=1)
         for mask, marker, size, edge in ((main, "^", 15, ".65"), (sparse, "o", 21, ".1")):
-            points = ax.scatter(lon[mask], lat[mask], s=size, marker=marker, c=cc[mask], cmap="viridis",
+            points = ax.scatter(lon[mask], lat[mask], s=size, marker=marker, c=cc[mask], cmap=STATION_CMAP,
                                 norm=norm, edgecolors=edge, linewidths=.4, zorder=3)
         ax.set(xlim=xl, ylim=yl, aspect=1 / np.cos(np.radians(midlat)),
                title=names[reg], xlabel="Longitude (°)", ylabel="Latitude (°N)")

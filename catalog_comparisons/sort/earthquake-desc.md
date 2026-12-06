@@ -4,7 +4,7 @@ Sorted by earthquake, descending.
 
 [Catalog and methods](../README.md)
 
-| [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-asc.md) | [Arrays](arrays-asc.md) |
+| [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Arrays](arrays-asc.md) |
 |---|---|---:|---:|
 | 2012-04-11 | [Wharton Basin](../2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/full/README.md) | 8.6 | 8 |
 | 2008-05-12 | [Wenchuan, China](../2008/2008_05_12_M7.9_Wenchuan_usp000g650/full/README.md) | 7.9 | 8 |

@@ -5,6 +5,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator, FuncFormatter
+from station_colors import STATION_CMAP
 import numpy as np
 from scipy.stats import rankdata
 
@@ -179,7 +180,7 @@ def station_section(out, prefix, title, ev, band, ids, slat, slon, tr, t0, dt, s
     bx.set_title("MCCC-shifted P seismograms",fontsize=10)
     geo=StationMap(ax,slon,slat)
     geo.rings(ev)
-    points=geo.stations(slon,slat,s=17,marker="^",c=cc,cmap="viridis",
+    points=geo.stations(slon,slat,s=17,marker="^",c=cc,cmap=STATION_CMAP,
                         vmin=min(float(np.min(cc)),.9999),vmax=1,edgecolor="white",linewidth=.24,zorder=3)
     bar=fig.colorbar(points,ax=ax,orientation="horizontal",fraction=.045,pad=.07,aspect=28)
     bar.set_label("First-P correlation (CCC)",fontsize=8)

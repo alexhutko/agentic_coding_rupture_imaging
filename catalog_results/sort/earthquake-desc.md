@@ -4,7 +4,7 @@ Sorted by earthquake, descending.
 
 [Catalog and methods](../README.md)
 
-| [Date (UTC)](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-asc.md) | [Figures](figures-asc.md) | [Movies](movies-asc.md) |
+| [Date (UTC)](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Figures](figures-asc.md) | [Movies](movies-asc.md) |
 |---|---|---:|---:|---:|
 | 2005-09-26 | [Yurimaguas Peru](../2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) | 7.5 | 26 | 6 |
 | 2009-08-09 | [Yama Japan](../2009/2009_08_09_M7.1_Yama_Japan_usp000h04j/README.md) | 7.1 | 10 | 2 |

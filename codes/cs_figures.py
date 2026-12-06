@@ -12,6 +12,7 @@ import bp_plots
 import bp_stack
 import matplotlib.pyplot as plt
 from source_time_colors import SOURCE_TIME
+from station_colors import STATION_CMAP
 import numpy as np
 from compare_imaging import write_table
 from comparison_figures import panel
@@ -249,7 +250,7 @@ def input_figure(name, arrays, project, cache, out, band_name="HF", cases=None):
         dist,az=bp_stack.dist_az(ev["lat"],ev["lon"],y,x)
         region=regions[array.split("_")[0]]
         mark = ax.scatter(dist*np.sin(np.deg2rad(az)),dist*np.cos(np.deg2rad(az)),s=10,marker="^",
-                   **(dict(c=[float(r["first_P_CCC"]) for r in rows], cmap="viridis",
+                   **(dict(c=[float(r["first_P_CCC"]) for r in rows], cmap=STATION_CMAP,
                            vmin=min(.9999,min(float(r["first_P_CCC"]) for r in rows)), vmax=1)
                       if len(arrays)==1 else dict(color=("#b33636","#286f9e")[j])),
                    edgecolor="white",linewidth=.2,zorder=3,label=f"{region} (N={len(rows)})")

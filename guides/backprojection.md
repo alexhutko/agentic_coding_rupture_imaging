@@ -45,6 +45,18 @@ After station selection, count the other retained stations in the same array wit
 
 For the Mandalay European array at 70°–90°, 663 stations passed selection with 10 km minimum spacing. The median station had 67 neighbors within 250 km. Station WM.AVE had none and carried 4.36% of the array weight. FR.OGCN had 156 neighbors and carried 0.028%. Each spacing trial repeated the neighbor count on the retained set with the radius fixed at 250 km. [Mandalay station list](../validation/station-spacing/Mandalay-stations.tsv)
 
+## Stacking roots N=1, 2 and 3
+
+With **N=1**, BP shifts the seismograms for each grid point and takes their weighted arithmetic mean. With **N=2** or **N=3**, take the square or cube root of each sample's absolute amplitude, preserve its sign, and average the shifted traces with the same station weights. Raise the absolute value of the mean back to the same power and restore its sign. Arrivals that line up in time and polarity survive. As N increases, arrivals recorded coherently at only part of the array tend to weaken. [Muirhead and Datt (1976)](https://doi.org/10.1111/j.1365-246X.1976.tb01269.x)
+
+**N=3 is the default** for both the observed seismograms and the point-source test. The first-P record section always shows a linear mean. For Wharton Basin, the European array (747 stations) places a secondary pulse at 101 s with all three roots. Its amplitude relative to the largest pulse falls from 0.82 (N=1) to 0.63 (N=2) and 0.52 (N=3). Changing N can therefore change how much of the rupture passes the plotting threshold. [Peak-amplitude histories, maps and movies](../validation/bp-roots/README.md)
+
+This command compares all three roots on the same stations.
+
+```sh
+python codes/run_rupture_imaging.py --method compare --example --preset full --bp-root-comparison
+```
+
 ## Time sampling
 
 After removing the instrument response, preprocessing resamples each seismogram once to 50 samples/s with Lanczos interpolation. Time zero on each station’s record is its predicted P arrival. A low-pass filter precedes downsampling. At each grid point the beam reads the nearest waveform sample after applying the MCCC correction and the differential P travel time. Half-sample ties use the later sample. The stack sampling interval is 0.26 of the shortest period in the array passband. With a high-frequency corner of 1 Hz the regional arrays use 0.26 s. With a high corner of 0.25 Hz the global low-frequency array uses 1.04 s. These intervals correspond to 13 and 52 waveform samples at 50 Hz. For other bands the code rounds down to a whole number of waveform samples. An optional 2 Hz regional band gives 0.12 s at 50 Hz and 0.13 s at 100 Hz. Set `-beamfraction` to change the fraction for both arrays. To reproduce the earlier interpolated regional control, use `-samplerate 25 -delay interpolated -beamfraction 0.08 -nolf`.
@@ -122,5 +134,3 @@ Figure 3 projects the locations onto the rupture axis. The backward branch is el
 Figure 4 selects up to six local maxima separately from the observed beam-power history and from the synthetic point-source history. Each column includes its own strongest pulse. Additional pulses must follow origin time, reach the plotting threshold and be separated by at least half the averaging window. Open circles below each column mark its snapshot times. A point source with one qualifying peak has one snapshot. The movie shows both maps at the same second for a simultaneous comparison. Figures 2 and 6 label local power peaks in each continuous sequence of isolated positions. [Station-roster comparison](../validation/earthscope-stations/README.md)
 
 The [Wenchuan station-density test](../validation/station-density/README.md) compares matched subsets of 23, 50 and 100 stations with all 215 European stations. The point-source footprint constrains how much station thinning is appropriate for that particular aperture.
-
-[Compare signed stacking roots 1, 2 and 3 on the same stations](../validation/bp-roots/README.md).

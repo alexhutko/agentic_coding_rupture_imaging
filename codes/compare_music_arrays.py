@@ -15,6 +15,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from station_colors import STATION_CMAP
 import numpy as np
 from scipy import signal
 from obspy import UTCDateTime
@@ -352,7 +353,7 @@ def run(name, code, root, out, options=None):
     bp_plots.station_projection(ax, ev)
     rad = np.radians(sta_az)
     dots = ax.scatter(dist*np.sin(rad), dist*np.cos(rad), c=cc, vmin=cc.min(), vmax=1,
-                      cmap="magma_r", marker="^", s=12, edgecolors=".3", linewidths=.2, zorder=4)
+                      cmap=STATION_CMAP, marker="^", s=12, edgecolors=".3", linewidths=.2, zorder=4)
     bar = fig.colorbar(dots, ax=ax, orientation="horizontal", pad=.015, shrink=.75, fraction=.05)
     bar.set_label("First-P CCC", fontsize=7)
     bar.ax.tick_params(labelsize=6)

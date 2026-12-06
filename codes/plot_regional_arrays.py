@@ -6,6 +6,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from station_colors import STATION_CMAP
 import numpy as np
 from matplotlib.ticker import MaxNLocator
 from bp_plots import distance_rings, read_lines
@@ -33,7 +34,7 @@ def plot(directory):
         origin = origins[case["event_id"]]
         distance_rings(ax, {k: float(origin[k]) for k in ("lat","lon")}, np.mean(xlim), xlim, ylim)
         cc = np.array([float(st["first_P_CCC"]) for st in stations])
-        points = ax.scatter(lon, lat, s=17, marker="^", c=cc, cmap="magma_r", vmin=min(cc), vmax=1,
+        points = ax.scatter(lon, lat, s=17, marker="^", c=cc, cmap=STATION_CMAP, vmin=min(cc), vmax=1,
                             edgecolor=".35", linewidth=.25, zorder=4)
         bar = fig.colorbar(points, ax=ax, fraction=.035, pad=.025)
         bar.ax.tick_params(labelsize=6)

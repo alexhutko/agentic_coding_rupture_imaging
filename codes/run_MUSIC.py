@@ -19,6 +19,7 @@ import bp_plots
 import bp_stack
 import imaging_options
 import sebp
+from station_colors import STATION_CMAP
 import numpy as np
 from bp_data import spaced_stations
 from check_music_reference import archive_time_reference, distance
@@ -303,7 +304,7 @@ def figures(
         dist * np.cos(angles),
         marker="^",
         s=17,
-        c=cc, cmap="viridis", vmin=cc.min(), vmax=1.0,
+        c=cc, cmap=STATION_CMAP, vmin=cc.min(), vmax=1.0,
         edgecolors="white",
         linewidths=0.4,
     )

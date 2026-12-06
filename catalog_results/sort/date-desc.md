@@ -4,7 +4,7 @@ Sorted by date (utc), descending.
 
 [Catalog and methods](../README.md)
 
-| [Date (UTC)](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-asc.md) | [Figures](figures-asc.md) | [Movies](movies-asc.md) |
+| [Date (UTC)](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Figures](figures-asc.md) | [Movies](movies-asc.md) |
 |---|---|---:|---:|---:|
 | 2026-11-30 | [Attu Station Alaska](../2026/2026_11_30_M7.4_Attu_Station_Alaska_us6000uee5/README.md) | 7.4 | 46 | 11 |
 | 2026-10-22 | [Nagqu China](../2026/2026_10_22_M7.0_Nagqu_China_us6000u43g/README.md) | 7.0 | 38 | 9 |

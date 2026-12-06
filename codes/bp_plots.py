@@ -40,6 +40,7 @@ import os
 import shutil
 import textwrap
 
+from station_colors import STATION_CMAP
 import numpy as np
 import matplotlib
 
@@ -693,7 +694,7 @@ def station_map(arrays, ev, out_dir, make_pdf):
             measured = np.isfinite(cc) & (cc >= 0)
             if np.any(measured):
                 points = ax.scatter((dist*np.sin(az))[measured], (dist*np.cos(az))[measured],
-                                    c=cc[measured], cmap="magma_r", vmin=cc[measured].min(),
+                                    c=cc[measured], cmap=STATION_CMAP, vmin=cc[measured].min(),
                                     vmax=1, marker="^", s=18, edgecolors=".35", linewidths=.25,
                                     label=f"{res.get('region', array_name(res['name']))} (N={len(used)})", zorder=3)
                 bar = fig.colorbar(points, cax=fig.add_axes([.74,.31,.20,.025]), orientation="horizontal")

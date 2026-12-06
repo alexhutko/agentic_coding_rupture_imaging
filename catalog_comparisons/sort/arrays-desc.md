@@ -4,7 +4,7 @@ Sorted by arrays, descending.
 
 [Catalog and methods](../README.md)
 
-| [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-asc.md) | [Arrays](arrays-asc.md) |
+| [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Arrays](arrays-asc.md) |
 |---|---|---:|---:|
 | 2008-03-20 | [226 km SE of Hotan, China](../2008/2008_03_20_M7.2_Hotan_China_usp000g1w2/full/README.md) | 7.2 | 11 |
 | 2023-02-06 | [Elbistan, Kahramanmaras earthquake sequence](../2023/2023_02_06_M7.5_Elbistan_Turkiye_us6000jlqa/full/README.md) | 7.5 | 10 |

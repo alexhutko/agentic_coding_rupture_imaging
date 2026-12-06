@@ -4,7 +4,7 @@ Sorted by earthquake, ascending.
 
 [Catalog and methods](../README.md)
 
-| [Date (UTC)](../README.md) | [Earthquake](earthquake-desc.md) | [Mag](magnitude-asc.md) | [Figures](figures-asc.md) | [Movies](movies-asc.md) |
+| [Date (UTC)](../README.md) | [Earthquake](earthquake-desc.md) | [Mag](magnitude-desc.md) | [Figures](figures-asc.md) | [Movies](movies-asc.md) |
 |---|---|---:|---:|---:|
 | 2013-04-06 | [Abepura Indonesia](../2013/2013_04_06_M7.0_Abepura_Indonesia_usb000g13s/README.md) | 7.0 | 34 | 8 |
 | 2015-07-27 | [Abepura Indonesia](../2015/2015_07_27_M7.0_Abepura_Indonesia_us200030kn/README.md) | 7.0 | 34 | 8 |

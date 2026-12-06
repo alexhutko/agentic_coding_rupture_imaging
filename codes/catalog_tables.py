@@ -28,7 +28,10 @@ def sortable_catalog(directory, introduction, columns, records):
             )
             headings = []
             for j, (other_key, label) in enumerate(columns):
-                target_order = "desc" if j == column and not descending else "asc"
+                if j == column:
+                    target_order = "asc" if descending else "desc"
+                else:
+                    target_order = "desc" if other_key == "magnitude" else "asc"
                 if j == 0 and target_order == "asc":
                     target = root + "README.md"
                 else:

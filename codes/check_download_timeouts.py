@@ -1,0 +1,248 @@
+"""Measure how many of the same broadband stations return data at three timeout lengths.
+
+Build a reference list once per UTC day from four older waveform minutes. For
+the weekly comparison, request the same stations and minutes at all three
+settings. Rotating the order gives each setting two turns going first.
+"""
+
+import argparse
+from collections import defaultdict
+from datetime import date, datetime, timedelta, timezone
+from itertools import permutations
+import os
+from pathlib import Path
+from random import Random
+
+from survey_broadband import arrange, inventory, minute, read_table, write_table
+
+
+def reference_minutes(today):
+    random = Random("historical-broadband-minutes:" + today.isoformat())
+    return [
+        (today - timedelta(days=days), m)
+        for days in (21, 14)
+        for m in sorted(random.sample(range(1440), 2))
+    ]
+
+
+def fetch_minute(cache, work, day, clock, factor, sites, stations):
+    hour, mi = divmod(clock, 60)
+    path = work / f"{day}_{hour:02d}{mi:02d}UTC_{factor}x" / "sites.tsv"
+    if not path.is_file():
+        minute(
+            cache,
+            work,
+            day.isoformat(),
+            hour,
+            factor,
+            sites,
+            stations,
+            batch=96,
+            minute_of_hour=mi,
+            complete_minute=True,
+        )
+    return read_table(path)
+
+
+def run(today, work, cache, test_end=None):
+    work.mkdir(parents=True, exist_ok=True)
+    os.environ["RUPTURE_DOWNLOAD_RUN"] = "timeout-control-" + today.isoformat()
+    controls = reference_minutes(today)
+    if not (work / "inventory.tsv").is_file():
+        inventory(
+            cache,
+            [controls[0][0].isoformat(), (today - timedelta(days=7)).isoformat()],
+            work,
+        )
+    sites, _ = arrange(read_table(work / "inventory.tsv"))
+    # Keep each network's channels together in a bulk request. This is also
+    # how the North American national networks are requested by the collector.
+    offered = sorted(sites)
+    returned = defaultdict(dict)
+    control_counts = []
+    for day, clock in controls:
+        key = f"{day}T{clock // 60:02d}:{clock % 60:02d}Z"
+        result = fetch_minute(cache, work, day, clock, 10, sites, offered)
+        control_counts.append(
+            (today, key, len(offered), sum(r["confirmed"] == "1" for r in result))
+        )
+        for r in result:
+            if r["confirmed"] == "1":
+                returned[r["network"], r["station"]][key] = r
+    write_table(
+        work / "control_minutes.tsv",
+        (
+            "date_checked_UTC",
+            "requested_UTC_minute",
+            "stations_requested",
+            "stations_returned",
+        ),
+        control_counts,
+    )
+    if not returned:
+        raise RuntimeError(
+            "None of the four control minutes returned complete records."
+        )
+    roster = sorted(returned)
+    rows = []
+    for sta in roster:
+        entries = returned[sta]
+        times = sorted(entries)
+        r = entries[times[0]]
+        rows.append(
+            (
+                *sta,
+                r["latitude"],
+                r["longitude"],
+                len(times),
+                ",".join(times),
+                r["channel"],
+                r["returned_by"],
+            )
+        )
+    write_table(
+        work / "expected_stations.tsv",
+        (
+            "network",
+            "station",
+            "latitude",
+            "longitude",
+            "minutes_returned",
+            "UTC_minutes",
+            "first_channel",
+            "first_archive",
+        ),
+        rows,
+    )
+    if test_end is None:
+        return
+    compare = work / "comparison"
+    compare.mkdir(exist_ok=True)
+    test_times = [
+        (test_end - timedelta(days=d), m) for d in (2, 1, 0) for m in (0, 720)
+    ]
+    trials = list(permutations((1, 2, 3)))
+    Random("weekly-order:" + str(test_end)).shuffle(trials)
+    outcomes = defaultdict(dict)
+    summary = []
+    for (day, m), order in zip(test_times, trials, strict=True):
+        time = f"{day}T{m // 60:02d}:00Z"
+        for turn, factor in enumerate(order, 1):
+            result = fetch_minute(cache, compare, day, m, factor, sites, roster)
+            if {(q["network"], q["station"]) for q in result} != set(roster):
+                raise ValueError("The station list changed during the timeout test")
+            hits = {
+                (q["network"], q["station"]) for q in result if q["confirmed"] == "1"
+            }
+            outcomes[factor][time] = hits
+            path = compare / f"{day}_{m // 60:02d}00UTC_{factor}x"
+            calls = read_table(path / "download_requests.tsv")
+            attempts = sum(q["service"] == "waveform" for q in calls)
+            summary.append(
+                (
+                    time,
+                    factor,
+                    turn,
+                    len(roster),
+                    len(hits),
+                    attempts,
+                    sum(q["status"] == "429" for q in calls),
+                )
+            )
+    write_table(
+        work / "test_minutes.tsv",
+        (
+            "UTC_minute",
+            "timeout_multiplier",
+            "order_requested",
+            "stations_requested",
+            "stations_returned",
+            "waveform_requests_started",
+            "HTTP_429",
+        ),
+        summary,
+    )
+    times = sorted(outcomes[1])
+    write_table(
+        work / "station_returns.tsv",
+        ("network", "station", *(f"{t}_{f}x" for t in times for f in (1, 2, 3))),
+        [
+            (*s, *(int(s in outcomes[f][t]) for t in times for f in (1, 2, 3)))
+            for s in roster
+        ],
+    )
+    report(today, controls, work, test_times)
+
+
+def report(today, controls, work, test_times):
+    records = read_table(work / "station_returns.tsv")
+    n = len(records)
+    found = {}
+    for f in (1, 2, 3):
+        cols = [k for k in records[0] if k.endswith(f"_{f}x")]
+        found[f] = {
+            (r["network"], r["station"])
+            for r in records
+            if any(r[k] == "1" for k in cols)
+        }
+    base = len(found[1])
+
+    def change(f):
+        diff = len(found[f]) - base
+        if not base:
+            return "undefined because standard returned zero stations"
+        return (
+            f"{'increased' if diff > 0 else 'decreased'} by {abs(100 * diff / base):.2f}%"
+            if diff
+            else "stayed the same (0.00% change)"
+        )
+
+    lines = [
+        "# How long should a waveform request wait?",
+        "",
+        f"When the timeouts were doubled, the number of stations returning waveforms {change(2)}. When the timeouts were tripled, it {change(3)}. Each station counts once, even if it returned all six minutes.",
+        "",
+        "| Request timeouts | Connect | Wait for data | Finish request | Stations that returned data | Share of expected stations |",
+        "|---|---:|---:|---:|---:|---:|",
+    ]
+    for f, label in ((1, "Standard"), (2, "Double"), (3, "Triple")):
+        k = len(found[f])
+        lines.append(
+            f"| {label} | {10 * f} s | {20 * f} s | {40 * f} s | {k:,} of {n:,} | {100 * k / n:.1f}% |"
+        )
+    lines += [
+        "",
+        "## Which stations did we expect?",
+        "",
+        f"We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned a full minute on HHZ or BHZ at least once. That gave **{n:,} expected stations**. The control used 100 s to connect, 200 s waiting for data and 400 s to finish each request. The control is repeated once per UTC day. This comparison uses the list from {today}.",
+        "",
+        "The four UTC minutes were "
+        + ", ".join(f"{day} {m // 60:02d}:{m % 60:02d}" for day, m in controls)
+        + ".",
+        "",
+        f"We then requested the same {n:,} stations at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code and required continuous waveform samples for the minute.",
+        "",
+        "A station that worked two weeks ago can be offline in the test week. A longer timeout can also leave less time to reach later stations before the 280 s search ends. The table measures the number of stations the complete search delivered under each setting.",
+        "",
+        "[Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)",
+        "",
+        "## Why did the earlier test give different counts?",
+        "",
+        "In the November survey, standard timeouts returned 5,243 stations. Doubling the timeouts increased that count by 2.7% to 5,385. Tripling them decreased it by 3.6% to 5,055. Different stations were requested at a given minute under each setting. Those totals alone could not show whether a shorter timeout helped a particular station.",
+        "",
+        "[November survey counts](timeout_yield.tsv) · [Stations verified in the November survey](available_stations.png) · [Timing individual transfers](timed_transfers.tsv)",
+        "",
+    ]
+    (work / "README.md").write_text("\n".join(lines))
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument(
+        "--day", type=date.fromisoformat, default=datetime.now(timezone.utc).date()
+    )
+    p.add_argument("--test-end", type=date.fromisoformat)
+    p.add_argument("--work", type=Path, required=True)
+    p.add_argument("--cache", type=Path, required=True)
+    a = p.parse_args()
+    run(a.day, a.work, a.cache, a.test_end)

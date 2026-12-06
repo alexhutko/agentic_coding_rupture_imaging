@@ -10,6 +10,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import Normalize
 from matplotlib.cm import ScalarMappable
+from station_colors import STATION_CMAP
 import numpy as np
 from obspy.taup import TauPyModel
 from scipy.optimize import brentq
@@ -19,6 +20,7 @@ from cmt_inversion import Fit, Greens, read_records, moment
 from cmt_records import prepare
 from station_maps import StationMap
 from wphase_magnitude import PERIODS
+from usgs_wphase_catalog import catalog_value, catalog_credit
 
 
 def distance_limits(depth):
@@ -46,6 +48,7 @@ def gallery(event, raw_dirs, green, rows, out):
     out = Path(out)
     out.mkdir(exist_ok=True, parents=True)
     name = event["event_name"]
+    catalog_mw, catalog_url = catalog_value(name)
     m = int(row["minutes"])
     obs = model = pred = vr = None
     with tempfile.TemporaryDirectory() as scratch:
@@ -131,7 +134,7 @@ def gallery(event, raw_dirs, green, rows, out):
     )
     if counts:
         opts = (
-            dict(c=vr, cmap="cividis", norm=norm)
+            dict(c=vr, cmap=STATION_CMAP, norm=norm)
             if vr is not None
             else dict(color="#3f7584")
         )
@@ -162,7 +165,7 @@ def gallery(event, raw_dirs, green, rows, out):
     )
     if vr is not None:
         cb = fig.colorbar(
-            ScalarMappable(norm=norm, cmap="cividis"),
+            ScalarMappable(norm=norm, cmap=STATION_CMAP),
             cax=fig.add_axes([0.775, 0.59, 0.013, 0.21]),
         )
         cb.set_label("Station variance reduction", fontsize=8)
@@ -208,8 +211,8 @@ def gallery(event, raw_dirs, green, rows, out):
         fig.text(
             0.5,
             0.035,
-            "Black: observed displacement. Orange: synthetic. All three components share one amplitude scale per station.\n"
-            "Station variance reduction is 1 − residual energy / observed energy in the fitted W-phase window.",
+            "All three stations were accepted. Black curves show recorded displacement and orange curves show the synthetic fit.\n"
+            "Both were filtered to periods of 100–500 s (0.002–0.010 Hz). Each station has one scale for all three components.",
             ha="center",
             fontsize=8,
         )
@@ -225,18 +228,21 @@ def gallery(event, raw_dirs, green, rows, out):
     for ext in ("png", "pdf"):
         fig.savefig(out / (figure + "." + ext), dpi=165, facecolor="white")
     plt.close(fig)
-    table = "| Data through | Stations | Azimuthal gap | Calculated Mw | Result |\n|---|---:|---:|---:|---|\n"
+    table = "| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |\n|---|---:|---:|---:|---:|---|\n"
     for r in rows:
-        table += f"| +{r['minutes']} min | {r.get('stations') or 0} | {r.get('azimuth_gap_deg') or '—'} | {r.get('Mw') or '—'} | {r['status']} |\n"
+        table += f"| +{r['minutes']} min | {r.get('stations') or 0} | {r.get('azimuth_gap_deg') or '—'} | {r.get('Mw') or '—'} | {catalog_mw} | {r['status']} |\n"
     page = f"# {title} · W phase\n\n{table}\n![Observed and synthetic displacement and station coverage]({figure}.png)\n\n"
     page += f"The map shows the +{m} min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion."
     if vr is not None:
-        page += f" The three panels rank accepted seismograms by their three-component variance reduction. A value below zero means the residual has more energy than the observation."
+        page += f" All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation."
         if row["status"] != "fit":
             page += (
                 " This event failed the overall fit or azimuthal coverage requirement."
             )
     page += f"\n\n[Full-size figure]({figure}.pdf)\n"
+    if catalog_url:
+        page += f"\n[USGS catalog magnitudes]({catalog_url}). A dash means ComCat lists no W-phase magnitude for this earthquake.\n" if catalog_mw == "—" else f"\n{catalog_credit(name)}[USGS catalog entry for Mww]({catalog_url})\n"
+    page += "\n[W-phase method and catalog results](../../../wphase.md) · [Recording networks](../../recording_networks.tsv)\n"
     (out / "README.md").write_text(page)
     with (out / "station_fits.tsv").open("w") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")

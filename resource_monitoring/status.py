@@ -678,6 +678,12 @@ if __name__ == "__main__":
             if not scheduled_report_due(scheduled, prior.get("stamp", 0)):
                 sys.exit()
         refresh()
+    if action == "tick" and (STATE / "daily-timeout-control").is_file():
+        day = datetime.now(timezone.utc).date().isoformat()
+        if not (STATE / "timeout-control" / day / "published").exists():
+            with (STATE / "timeout-control.log").open("a") as log:
+                subprocess.Popen([sys.executable, str(REPO / "resource_monitoring/update_download_timeouts.py")],
+                                 cwd=REPO, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
     if action == "tick" and (STATE / "daily-waveform-map").is_file():
         with (STATE/"daily-station-map.log").open("a") as log:
             subprocess.Popen([sys.executable, str(REPO/"resource_monitoring/update_station_map.py")],

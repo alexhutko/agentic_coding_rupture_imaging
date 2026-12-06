@@ -136,6 +136,8 @@ def wphase_catalog(stamp):
 
 def wphase_section(name):
     """Show the station counts, magnitudes and observed fits on the BP event page."""
+    from usgs_wphase_catalog import catalog_value, catalog_credit
+    catalog_mw, catalog_url = catalog_value(name)
     base = ROOT / "guides/wphase"
     catalog = base / "catalog.tsv"
     folder = base / "events" / name
@@ -147,18 +149,22 @@ def wphase_section(name):
         return ""
     url = "../../../guides/wphase/events/" + name + "/"
     lines = ["## W-phase magnitude", "",
-             "| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |",
-             "|---|---:|---:|---:|---:|"]
+             "| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |",
+             "|---|---:|---:|---:|---:|---:|"]
     for r in sorted(rows, key=lambda row: int(row["minutes"])):
         gap = r["azimuth_gap_deg"] + "°" if r["azimuth_gap_deg"] else "—"
         vr = f'{100 * float(r["variance_reduction"]):.1f}%' if r["variance_reduction"] else "—"
         solution = r["Mw"] if r["status"] == "fit" else r["status"]
-        lines.append(f'| +{r["minutes"]} min | {r["stations"]} | {gap} | {solution} | {vr} |')
+        lines.append(f'| +{r["minutes"]} min | {r["stations"]} | {gap} | {solution} | {catalog_mw} | {vr} |')
+    if catalog_url:
+        link = f"[USGS catalog]({catalog_url})"
+        lines.extend(["", (f"The {link} lists no W-phase magnitude for this earthquake." if catalog_mw == "—" else f"{catalog_credit(name)}[Catalog W-phase magnitude]({catalog_url}).")])
     # The station figure uses the latest deadline with an estimated tensor.
     with (folder / "station_fits.tsv").open() as stream:
         fitted = any(row["variance_reduction"] not in ("", "unavailable") for row in csv.DictReader(stream, delimiter="\t"))
-    description = ("Observed and calculated displacement at the poorest, median and best fitting "
-                   "accepted stations. Map colors give the station variance reduction."
+    description = ("All three stations shown were accepted. Their seismograms show the poorest, median and best "
+                   "three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s "
+                   "(0.002–0.010 Hz). Map colors give the station variance reduction."
                    if fitted else "Station coverage for the W-phase estimate. No waveform fit qualified.")
     if fitted and not any(r["status"] == "fit" for r in rows):
         description += " The event solution failed the azimuthal coverage or overall fit test."

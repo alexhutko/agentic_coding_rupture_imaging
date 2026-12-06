@@ -14,6 +14,7 @@ from pathlib import Path
 import bp_plots
 import bp_stack
 import matplotlib.pyplot as plt
+from station_colors import STATION_CMAP
 import numpy as np
 from compare_tohoku_alaska import write_tsv
 from matplotlib.lines import Line2D
@@ -178,7 +179,7 @@ def plot(directories, output):
         if not points:
             continue
         lon, lat, cc = np.array(points).T
-        artist = ax.scatter(lon, lat, s=16 if all_bands else 19, c=cc, cmap="viridis",
+        artist = ax.scatter(lon, lat, s=16 if all_bands else 19, c=cc, cmap=STATION_CMAP,
                             vmin=cc_min, vmax=1, marker=mark, edgecolors=".25", linewidths=.35,
                             zorder=3 if all_bands else 4, label=f"{label} (N={len(points)})")
     bar = fig.colorbar(artist, cax=fig.add_axes([.115, .914, .265, .010]), orientation="horizontal")

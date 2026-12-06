@@ -9,6 +9,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from station_colors import STATION_CMAP
 import numpy as np
 from matplotlib.ticker import MaxNLocator
 
@@ -60,7 +61,7 @@ def main():
         points = a.scatter(
             x[kept],
             y[kept],
-            c=cc, cmap="viridis", vmin=cc.min(), vmax=1.0,
+            c=cc, cmap=STATION_CMAP, vmin=cc.min(), vmax=1.0,
             edgecolors="white",
             linewidths=0.35,
             marker="^",

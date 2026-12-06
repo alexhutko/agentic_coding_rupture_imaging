@@ -4,7 +4,7 @@ Sorted by arrays, ascending.
 
 [Catalog and methods](../README.md)
 
-| [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-asc.md) | [Arrays](arrays-desc.md) |
+| [Date](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Arrays](arrays-desc.md) |
 |---|---|---:|---:|
 | 2009-07-15 | [97 km WSW of Te Anau, New Zealand](../2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/full/README.md) | 7.8 | 0 |
 | 2011-07-06 | [Kermadec Islands region](../2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/full/README.md) | 7.6 | 0 |

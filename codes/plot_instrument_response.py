@@ -8,6 +8,7 @@ from textwrap import fill
 import bp_plots
 import bp_stack as bp
 import matplotlib.pyplot as plt
+from station_colors import STATION_CMAP
 import numpy as np
 from matplotlib.lines import Line2D
 from prepare_response_comparison import EVENTS, event_inputs
@@ -50,7 +51,7 @@ def plot_stations(event, work, results):
         for mask, marker, label in ((v & c, "^", "Both"), (v & ~c, "o", "Velocity only"),
                                      (c & ~v, "s", "Counts only")):
             if mask.any():
-                points = ax.scatter(x[mask], y[mask], s=23, marker=marker, c=cc[mask], cmap="viridis",
+                points = ax.scatter(x[mask], y[mask], s=23, marker=marker, c=cc[mask], cmap=STATION_CMAP,
                                     vmin=np.nanmin(cc), vmax=1, edgecolors=".25", linewidths=.4,
                                     label=f"{label} (N={mask.sum()})", zorder=4)
         ax.legend(loc="upper center", bbox_to_anchor=(.5, -.015), ncol=2, fontsize=6.5)

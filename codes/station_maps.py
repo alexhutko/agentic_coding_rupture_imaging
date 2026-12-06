@@ -6,6 +6,7 @@ for arrays spread across continents. Both axes have the same scale
 in projected kilometres, independent of the space left by the page layout.
 """
 
+from station_colors import STATION_CMAP
 import numpy as np
 from matplotlib.lines import Line2D
 from pyproj import Geod, Transformer
@@ -181,7 +182,7 @@ def event_station_map(fig, ax, event, arrays, rosters):
         label = f"{array_name(name)} (N={len(rr)})"
         cc = [float(q["first_P_CCC"]) for q in rr]
         colors = (
-            dict(c=cc, cmap="viridis", vmin=min(0.9999, min(cc)), vmax=1.0)
+            dict(c=cc, cmap=STATION_CMAP, vmin=min(0.9999, min(cc)), vmax=1.0)
             if len(arrays) == 1
             else dict(color=palette((2 * i) % 20))
         )

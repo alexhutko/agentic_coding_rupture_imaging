@@ -12,7 +12,7 @@ The first three methods are third-root BP, MUSIC and compressive sensing. The ma
 
 ![Three P methods on twelve arrays, with long-period centroid times](Six_earthquakes_BP_MUSIC_CS_and_CMT_times.png)
 
-**Along-strike migration.** The same axis is used for both arrays and all three P methods at each earthquake. At Wharton the gaps between bursts and the changes in direction on the maps limit the interpretation of a single apparent speed. The time of each long-period centroid is marked at the top of the corresponding panels. [Vector figure](Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf)
+**Along-strike migration in the full catalog.** The three methods use the current catalog stations, passbands, weighting and travel times. [Station counts and source tracks](figure1_arrays.tsv). The same axis is used for both arrays and all three P methods at each earthquake. At Wharton the gaps between bursts and the changes in direction on the maps limit the interpretation of a single apparent speed. The time of each long-period centroid is marked at the top of the corresponding panels. [Vector figure](Six_earthquakes_BP_MUSIC_CS_and_CMT_times.pdf)
 
 ## Distance from a shared early pulse
 

@@ -151,15 +151,21 @@ def arrange(rows):
     return sites, order
 
 
-def minute(root, out, day, hour, factor, sites, order, batch=48):
-    name = f"{day}_{hour:02d}UTC_{factor}x"
+def minute(root, out, day, hour, factor, sites, order, batch=48, *,
+           minute_of_hour=None, complete_minute=False):
+    """Request a minute on HHZ and BHZ, trying EarthScope before the other archives."""
+    clock = f"{hour:02d}" if minute_of_hour is None else f"{hour:02d}{minute_of_hour:02d}"
+    name = f"{day}_{clock}UTC_{factor}x"
     path = out / name
     path.mkdir(exist_ok=True)
     # Isolate request timeouts. Identical global stall/budget and center rules for all three arms.
-    c = Cache(root, run=DownloadRun(name))
+    # Only the 10x reference search gets longer overall limits. The three
+    # production tests retain the same stall and total search budget.
+    run = DownloadRun(name, stall=600, budget=2800, grace=200) if factor == 10 else DownloadRun(name)
+    c = Cache(root, run=run)
     c.run.timeout_factor = factor
     c.verify_earthscope()
-    start = UTCDateTime(day) + 3600 * hour
+    start = UTCDateTime(day) + 3600 * hour + 60 * (minute_of_hour or 0)
     end = start + 60
     tries = Counter()
     hits = {}
@@ -178,6 +184,7 @@ def minute(root, out, day, hour, factor, sites, order, batch=48):
                 True,
                 center_name(host),
             )
+            segments = defaultdict(list)
             for tr in read_mseed(BytesIO(data), headonly=True) if data else []:
                 st = tr.stats
                 k = (st.network, st.station, st.location or "--", st.channel)
@@ -187,6 +194,17 @@ def minute(root, out, day, hour, factor, sites, order, batch=48):
                     and st.endtime >= start
                     and st.starttime < end
                 ):
+                    if complete_minute:
+                        segments[k].append((st.starttime - start, st.endtime - start, st.delta))
+                    else:
+                        returned.add(k)
+            for k, pieces in segments.items():
+                end_s = 0.0
+                for a, b, dt in sorted(pieces):
+                    if a > end_s + 0.001:
+                        break
+                    end_s = max(end_s, b + dt)
+                if end_s >= 59.999:
                     returned.add(k)
             msg = "waveforms" if returned else "empty"
         except (requests.RequestException, ValueError, OSError) as e:
@@ -252,7 +270,7 @@ def minute(root, out, day, hour, factor, sites, order, batch=48):
             )
         )
     write_table(
-        path / "sites.tsv",
+        path / "sites.part",
         (
             "date_UTC",
             "hour_UTC",
@@ -263,7 +281,9 @@ def minute(root, out, day, hour, factor, sites, order, batch=48):
         ),
         result,
     )
+    (path / "sites.part").replace(path / "sites.tsv")
     print(name, len(order), len(hits), flush=True)
+    return path / "sites.tsv"
 
 
 def main():

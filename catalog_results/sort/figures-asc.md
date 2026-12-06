@@ -4,7 +4,7 @@ Sorted by figures, ascending.
 
 [Catalog and methods](../README.md)
 
-| [Date (UTC)](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-asc.md) | [Figures](figures-desc.md) | [Movies](movies-asc.md) |
+| [Date (UTC)](../README.md) | [Earthquake](earthquake-asc.md) | [Mag](magnitude-desc.md) | [Figures](figures-desc.md) | [Movies](movies-asc.md) |
 |---|---|---:|---:|---:|
 | 2009-07-15 | [Te Anau New Zealand · Too few usable stations for an array](../2009/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md) | 7.8 | 0 | 0 |
 | 2011-07-06 | [Kermadec Islands region · Too few usable stations for an array](../2011/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/README.md) | 7.6 | 0 | 0 |

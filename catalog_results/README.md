@@ -6,7 +6,7 @@ The earthquake parameters come from USGS ComCat. Each event credits the recordin
 
 Select any column heading to sort the table.
 
-| [Date (UTC)](sort/date-desc.md) | [Earthquake](sort/earthquake-asc.md) | [Mag](sort/magnitude-asc.md) | [Figures](sort/figures-asc.md) | [Movies](sort/movies-asc.md) |
+| [Date (UTC)](sort/date-desc.md) | [Earthquake](sort/earthquake-asc.md) | [Mag](sort/magnitude-desc.md) | [Figures](sort/figures-asc.md) | [Movies](sort/movies-asc.md) |
 |---|---|---:|---:|---:|
 | 2000-01-08 | [Hihifo Tonga](2000/2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3/README.md) | 7.2 | 30 | 7 |
 | 2000-02-25 | [Vanuatu region](2000/2000_02_25_M7.1_Vanuatu_region_usp0009nxg/README.md) | 7.1 | 18 | 4 |
