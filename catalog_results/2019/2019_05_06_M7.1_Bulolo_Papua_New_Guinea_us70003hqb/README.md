@@ -8,15 +8,17 @@ Station coverage for the M7.1 Bulolo Papua New Guinea earthquake. Colors identif
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | — |
-| +30 min | 17 | 67.8° | 7.112 | 60.1% |
-| +45 min | 19 | 88.2° | 7.118 | 72.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | 7.1 | — |
+| +30 min | 17 | 67.8° | 7.112 | 7.1 | 60.1% |
+| +45 min | 19 | 88.2° | 7.118 | 7.1 | 72.5% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70003hqb&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2019/2019_05_06_M7.1_Bulolo_Papua_New_Guinea_us70003hqb/full/README.md)
 

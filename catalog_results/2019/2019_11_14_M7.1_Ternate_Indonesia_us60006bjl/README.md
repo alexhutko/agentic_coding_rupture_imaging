@@ -8,11 +8,13 @@ Station coverage for the M7.1 Ternate Indonesia earthquake. Colors identify the 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 1 | — | insufficient records | — |
-| +30 min | 4 | — | insufficient records | — |
-| +45 min | 4 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 1 | — | insufficient records | 7.1 | — |
+| +30 min | 4 | — | insufficient records | 7.1 | — |
+| +45 min | 4 | — | insufficient records | 7.1 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us60006bjl&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl/2019_11_14_M7.1_Ternate_Indonesia_us60006bjl_W_phase_station_fits.png)
 

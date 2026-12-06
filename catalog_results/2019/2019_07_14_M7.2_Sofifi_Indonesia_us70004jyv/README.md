@@ -8,15 +8,17 @@ Station coverage for the M7.2 Sofifi Indonesia earthquake. Colors identify the r
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 113.1° | 7.326 | 89.8% |
-| +30 min | 19 | 113.1° | 7.341 | 88.7% |
-| +45 min | 23 | 77.3° | 7.335 | 88.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 113.1° | 7.326 | 7.2 | 89.8% |
+| +30 min | 19 | 113.1° | 7.341 | 7.2 | 88.7% |
+| +45 min | 23 | 77.3° | 7.335 | 7.2 | 88.2% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70004jyv&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2019/2019_07_14_M7.2_Sofifi_Indonesia_us70004jyv/full/README.md)
 

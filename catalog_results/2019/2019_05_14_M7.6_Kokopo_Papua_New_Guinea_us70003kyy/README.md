@@ -8,15 +8,17 @@ Station coverage for the M7.6 Kokopo Papua New Guinea earthquake. Colors identif
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 8 | 179.2° | 7.786 | 83.9% |
-| +30 min | 22 | 63.0° | 7.675 | 75.7% |
-| +45 min | 30 | 29.4° | 7.664 | 76.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 8 | 179.2° | 7.786 | 7.6 | 83.9% |
+| +30 min | 22 | 63.0° | 7.675 | 7.6 | 75.7% |
+| +45 min | 30 | 29.4° | 7.664 | 7.6 | 76.0% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70003kyy&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2019/2019_05_14_M7.6_Kokopo_Papua_New_Guinea_us70003kyy/full/README.md)
 

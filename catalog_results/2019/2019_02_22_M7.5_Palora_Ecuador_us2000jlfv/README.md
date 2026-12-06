@@ -8,15 +8,17 @@ Station coverage for the M7.5 Palora Ecuador earthquake. Colors identify the reg
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 10 | 132.0° | 7.488 | 80.3% |
-| +30 min | 17 | 87.2° | 7.489 | 81.9% |
-| +45 min | 27 | 59.1° | 7.486 | 81.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 10 | 132.0° | 7.488 | 7.5 | 80.3% |
+| +30 min | 17 | 87.2° | 7.489 | 7.5 | 81.9% |
+| +45 min | 27 | 59.1° | 7.486 | 7.5 | 81.6% |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000jlfv&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv_W_phase_station_fits.png)
 
-Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2019/2019_02_22_M7.5_Palora_Ecuador_us2000jlfv/full/README.md)
 

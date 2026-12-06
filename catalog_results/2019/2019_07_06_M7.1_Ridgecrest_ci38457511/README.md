@@ -8,11 +8,13 @@ Station coverage for the M7.1 Ridgecrest Earthquake Sequence earthquake. Colors 
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
-|---|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — |
-| +30 min | 1 | — | insufficient records | — |
-| +45 min | 1 | — | insufficient records | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
+|---|---:|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | 7.1 | — |
+| +30 min | 1 | — | insufficient records | 7.1 | — |
+| +45 min | 1 | — | insufficient records | 7.1 | — |
+
+[Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci38457511&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_07_06_M7.1_Ridgecrest_ci38457511/2019_07_06_M7.1_Ridgecrest_ci38457511_W_phase_station_fits.png)
 
