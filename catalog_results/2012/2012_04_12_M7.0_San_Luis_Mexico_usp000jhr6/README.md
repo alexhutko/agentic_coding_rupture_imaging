@@ -6,6 +6,18 @@ Origin 2012-04-12T07:15:48.500000Z at 28.696°, -113.104°, depth 13.0 km. [USGS
 
 Station coverage for the M7.0 San Luis Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](San_Luis_Mexico_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 1 | — | insufficient records | — |
+| +30 min | 1 | — | insufficient records | — |
+| +45 min | 1 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6/full/README.md)
 
 San Luis Mexico. Figure 5. All arrays for the event of 2012-04-12T07:15:48 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](San_Luis_Mexico_fig5_arrays.pdf)

@@ -6,6 +6,18 @@ Origin 2012-08-27T04:37:19.430000Z at 12.139°, -88.590°, depth 28.0 km. [USGS 
 
 Station coverage for the M7.3 Puerto El Triunfo El Salvador earthquake. Color gives the signed low- frequency first-P CCC. [Full-resolution station map](Puerto_El_Triunfo_El_Salvador_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | — |
+| +30 min | 10 | 78.6° | 7.222 | 80.8% |
+| +45 min | 13 | 78.6° | 7.212 | 81.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_08_27_M7.3_Puerto_El_Triunfo_El_Salvador_usp000jqvm/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

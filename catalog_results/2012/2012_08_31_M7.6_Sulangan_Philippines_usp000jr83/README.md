@@ -6,6 +6,18 @@ Origin 2012-08-31T12:47:33.380000Z at 10.811°, 126.638°, depth 28.0 km. [USGS 
 
 Station coverage for the M7.6 Sulangan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sulangan_Philippines_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 15 | 53.2° | 7.623 | 84.7% |
+| +30 min | 30 | 42.8° | 7.609 | 80.1% |
+| +45 min | 33 | 42.8° | 7.612 | 79.6% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_08_31_M7.6_Sulangan_Philippines_usp000jr83/full/README.md)
 
 Sulangan Philippines. Figure 5. All arrays for the event of 2012-08-31T12:47:33 (M 7.6). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Sulangan_Philippines_fig5_arrays.pdf)
