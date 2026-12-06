@@ -6,6 +6,18 @@ Origin 2013-10-15T00:12:32.050000Z at 9.880°, 124.117°, depth 19.0 km. [USGS e
 
 Station coverage for the M7.1 Sagbayan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sagbayan_Philippines_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 12 | 66.1° | 7.089 | 87.9% |
+| +30 min | 17 | 66.1° | 7.109 | 85.1% |
+| +45 min | 17 | 66.1° | 7.110 | 85.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md)
 
 Sagbayan Philippines. Figure 5. All arrays for the event of 2013-10-15T00:12:32 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Sagbayan_Philippines_fig5_arrays.pdf)

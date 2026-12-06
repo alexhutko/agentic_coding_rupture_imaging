@@ -6,6 +6,18 @@ Origin 2013-05-23T17:19:04.750000Z at -23.009°, -177.232°, depth 173.7 km. [US
 
 Station coverage for the M7.4 Vaini Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Vaini_Tonga_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — |
+| +30 min | 9 | 132.7° | 7.377 | 76.5% |
+| +45 min | 13 | 49.7° | 7.381 | 71.6% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_05_23_M7.4_Vaini_Tonga_usb000h3k3/full/README.md)
 
 Vaini Tonga. Figure 5. All arrays for the event of 2013-05-23T17:19:04 (M 7.4). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Vaini_Tonga_fig5_arrays.pdf)

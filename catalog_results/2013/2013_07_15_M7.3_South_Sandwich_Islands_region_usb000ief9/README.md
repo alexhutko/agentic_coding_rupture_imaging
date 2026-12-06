@@ -6,6 +6,18 @@ Origin 2013-07-15T14:03:39.880000Z at -60.857°, -25.070°, depth 11.0 km. [USGS
 
 Station coverage for the M7.3 South Sandwich Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](South_Sandwich_Islands_region_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 7 | — | insufficient records | — |
+| +30 min | 18 | 57.2° | 7.507 | 58.1% |
+| +45 min | 22 | 61.4° | 7.463 | 57.0% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_07_15_M7.3_South_Sandwich_Islands_region_usb000ief9/full/README.md)
 
 South Sandwich Islands region. Figure 5. All arrays for the event of 2013-07-15T14:03:39 (M 7.3). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](South_Sandwich_Islands_region_fig5_arrays.pdf)

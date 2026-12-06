@@ -6,6 +6,18 @@ Origin 2013-01-05T08:58:14.957000Z at 55.228°, -134.859°, depth 8.7 km. [USGS 
 
 Station coverage for the M7.5 Edna Bay Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Edna_Bay_Alaska_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 11 | 106.6° | 7.703 | 64.6% |
+| +30 min | 21 | 89.0° | 7.708 | 53.5% |
+| +45 min | 26 | 37.3° | 7.793 | 49.4% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_01_05_M7.5_Edna_Bay_Alaska_ak0138esnzr/full/README.md)
 
 Edna Bay Alaska. Figure 5. All arrays for the event of 2013-01-05T08:58:14 (M 7.5). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Edna_Bay_Alaska_fig5_arrays.pdf)

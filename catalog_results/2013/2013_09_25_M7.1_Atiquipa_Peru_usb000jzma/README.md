@@ -6,6 +6,18 @@ Origin 2013-09-25T16:42:43.170000Z at -15.838°, -74.511°, depth 40.0 km. [USGS
 
 Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Atiquipa_Peru_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 2 | — | insufficient records | — |
+| +30 min | 6 | — | insufficient records | — |
+| +45 min | 6 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_09_25_M7.1_Atiquipa_Peru_usb000jzma/full/README.md)
 
 Atiquipa Peru. Figure 5. All arrays for the event of 2013-09-25T16:42:43 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Atiquipa_Peru_fig5_arrays.pdf)
