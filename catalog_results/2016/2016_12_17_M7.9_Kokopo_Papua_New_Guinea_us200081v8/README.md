@@ -6,6 +6,18 @@ Origin 2016-12-17T10:51:10.500000Z at -4.505°, 153.522°, depth 94.5 km. [USGS 
 
 Station coverage for the M7.9 Kokopo Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kokopo_Papua_New_Guinea_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 141.5° | 7.826 | 72.4% |
+| +30 min | 25 | 34.8° | 7.799 | 70.5% |
+| +45 min | 37 | 30.6° | 7.795 | 69.1% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_12_17_M7.9_Kokopo_Papua_New_Guinea_us200081v8/full/README.md)
 
 Kokopo Papua New Guinea. Figure 5. All arrays for the event of 2016-12-17T10:51:10 (M 7.9). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Kokopo_Papua_New_Guinea_fig5_arrays.pdf)

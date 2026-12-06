@@ -1,10 +1,22 @@
-# 2016-11-13 · M7.8 Kaikōura, New Zealand
+# M7.8 Kaikōura, New Zealand · 2016-11-13
 
 Origin 2016-11-13T11:02:56.340000Z at -42.737°, 173.054°, depth 15.1 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us1000778i) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.pdf)
 
 ![Stations retained by each array](Kaikoura_station_arrays.png)
 
 Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kaikoura_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 10 | 142.5° | 7.836 | 50.3% |
+| +30 min | 28 | 53.1° | 7.853 | 43.1% |
+| +45 min | 32 | 33.7° | 7.855 | 43.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_11_13_M7.8_Amberley_New_Zealand_us1000778i/full/README.md)
 

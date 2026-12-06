@@ -6,6 +6,18 @@ Origin 2016-08-12T01:26:36.280000Z at -22.477°, 173.117°, depth 16.4 km. [USGS
 
 Station coverage for the M7.2 Southeast of the Loyalty Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southeast_of_the_Loyalty_Islands_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 5 | — | insufficient records | — |
+| +30 min | 12 | 95.6° | 7.376 | 87.6% |
+| +45 min | 13 | 72.9° | 7.370 | 86.7% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_08_12_M7.2_Southeast_of_the_Loyalty_Islands_us10006d5h/full/README.md)
 
 Southeast of the Loyalty Islands. Figure 5. All arrays for the event of 2016-08-12T01:26:36 (M 7.2). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Southeast_of_the_Loyalty_Islands_fig5_arrays.pdf)

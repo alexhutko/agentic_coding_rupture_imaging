@@ -6,6 +6,18 @@ Origin 2016-12-08T17:38:46.280000Z at -10.681°, 161.327°, depth 40.0 km. [USGS
 
 Station coverage for the M7.8 Kirakira Solomon Islands earthquake. Color gives the signed low- frequency first-P CCC. [Full-resolution station map](Kirakira_Solomon_Islands_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 15 | 81.6° | 7.801 | 92.2% |
+| +30 min | 28 | 81.6° | 7.805 | 87.0% |
+| +45 min | 35 | 81.6° | 7.799 | 85.9% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_12_08_M7.8_Kirakira_Solomon_Islands_us20007z80/full/README.md)
 
 Each row links the original figure or movie. The station lists and network datasets identify the recording networks that contributed to these images. [Stations and channels](stations.tsv) · [Network datasets](networks.tsv) · [Methods and map sources](../../../REFERENCES.md) · [File checksums](media.tsv)

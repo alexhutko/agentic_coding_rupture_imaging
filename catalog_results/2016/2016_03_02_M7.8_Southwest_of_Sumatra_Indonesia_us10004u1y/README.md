@@ -6,6 +6,18 @@ Origin 2016-03-02T12:49:48.110000Z at -4.952°, 94.330°, depth 24.0 km. [USGS e
 
 Station coverage for the M7.8 Southwest of Sumatra Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southwest_of_Sumatra_Indonesia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 12 | 76.2° | 7.808 | 72.6% |
+| +30 min | 25 | 69.0° | 7.762 | 81.7% |
+| +45 min | 35 | 69.0° | 7.763 | 79.5% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/full/README.md)
 
 Southwest of Sumatra Indonesia. Figure 5. All arrays for the event of 2016-03-02T12:49:48 (M 7.8). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Southwest_of_Sumatra_Indonesia_fig5_arrays.pdf)
