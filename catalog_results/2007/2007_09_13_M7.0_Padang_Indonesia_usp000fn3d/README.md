@@ -6,6 +6,18 @@ Origin 2007-09-13T03:35:28.720000Z at -2.130°, 99.627°, depth 22.0 km. [USGS e
 
 Station coverage for the M7.0 Padang Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Padang_Indonesia_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 0 | — | insufficient records | — |
+| +30 min | 1 | — | insufficient records | — |
+| +45 min | 0 | — | insufficient records | — |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d_W_phase_station_fits.png)
+
+Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_09_13_M7.0_Padang_Indonesia_usp000fn3d/full/README.md)
 
 Padang Indonesia. Figure 5. All arrays for the event of 2007-09-13T03:35:28 (M 7.0). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Padang_Indonesia_fig5_arrays.pdf)

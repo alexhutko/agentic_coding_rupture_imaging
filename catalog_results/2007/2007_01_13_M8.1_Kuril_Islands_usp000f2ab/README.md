@@ -1,10 +1,22 @@
-# 2007-01-13 · M8.1 Kuril Islands
+# M8.1 Kuril Islands · 2007-01-13
 
 Origin 2007-01-13T04:23:21.160000Z at 46.243°, 154.524°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/usp000f2ab) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.pdf)
 
 ![Stations retained by each array](Kuril_Islands_station_arrays.png)
 
 Station coverage for the M8.1 Kuril Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Kuril_Islands_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 9 | 123.7° | 7.942 | 80.8% |
+| +30 min | 25 | 89.2° | 7.967 | 70.5% |
+| +45 min | 27 | 64.9° | 7.974 | 70.2% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/2007_01_13_M8.1_Kuril_Islands_usp000f2ab_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_01_13_M8.1_Kuril_Islands_usp000f2ab/full/README.md)
 
