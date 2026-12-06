@@ -1,10 +1,22 @@
-# 2024-08-08 · M7.1 Hyuganada Sea, Japan
+# M7.1 Hyuganada Sea, Japan · 2024-08-08
 
 Origin 2024-08-08T07:42:55.206000Z at 31.760°, 131.502°, depth 24.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000nith) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.pdf)
 
 ![Stations retained by each array](Hyuganada_Sea_Japan_station_arrays.png)
 
 Station coverage for the M7.1 Hyuganada Sea Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Hyuganada_Sea_Japan_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 4 | — | insufficient records | — |
+| +30 min | 11 | 140.6° | 7.067 | 69.7% |
+| +45 min | 12 | 83.2° | 7.077 | 71.8% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_08_08_M7.1_Hyuganada_Sea_Japan_us6000nith/full/README.md)
 

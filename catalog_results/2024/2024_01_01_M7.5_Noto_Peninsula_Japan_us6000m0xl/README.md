@@ -1,10 +1,22 @@
-# 2024-01-01 · M7.5 Noto Peninsula, Japan
+# M7.5 Noto Peninsula, Japan · 2024-01-01
 
 Origin 2024-01-01T07:10:09.476000Z at 37.487°, 137.271°, depth 10.0 km. [USGS event](https://earthquake.usgs.gov/earthquakes/eventpage/us6000m0xl) · [Catalog index](../../README.md) · [Print page](../../../pdfs/catalog_results/2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.pdf)
 
 ![Stations retained by each array](Noto_Peninsula_Japan_station_arrays.png)
 
 Station coverage for the M7.5 Noto Peninsula Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Noto_Peninsula_Japan_station_arrays.pdf)
+
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 14 | 53.2° | 7.499 | 80.5% |
+| +30 min | 26 | 53.2° | 7.507 | 81.9% |
+| +45 min | 29 | 53.2° | 7.509 | 82.6% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md)
 

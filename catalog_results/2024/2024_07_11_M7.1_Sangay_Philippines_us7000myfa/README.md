@@ -6,6 +6,18 @@ Origin 2024-07-11T02:13:18.585000Z at 6.084°, 123.150°, depth 639.5 km. [USGS 
 
 Station coverage for the M7.1 Sangay Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. The star is the epicenter. Circles give epicentral distance at 30°, 60° and 90°. [Full-resolution station map](Sangay_Philippines_station_arrays.pdf)
 
+## W-phase magnitude
+
+| Data through | Stations | Azimuthal gap | Calculated Mw | Variance reduction |
+|---|---:|---:|---:|---:|
+| +20 min | 6 | — | insufficient records | — |
+| +30 min | 11 | 112.3° | 7.085 | 92.7% |
+| +45 min | 11 | 112.3° | 7.086 | 93.0% |
+
+![W-phase stations and displacement records](../../../guides/wphase/events/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/2024_07_11_M7.1_Sangay_Philippines_us7000myfa_W_phase_station_fits.png)
+
+Observed and calculated displacement at the poorest, median and best fitting accepted stations. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/README.md) · [W-phase method](../../../guides/wphase.md)
+
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_07_11_M7.1_Sangay_Philippines_us7000myfa/full/README.md)
 
 Sangay Philippines. Figure 5. All arrays for the event of 2024-07-11T02:13:18 (M 7.1). Each map shows the time-summed beam power of the Nth-root stack for one array, normalized to its maximum; circles are the location of the largest beam power at each second, colored by time after origin, area proportional to power (same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays with quality grade A or B; each array was aligned separately, so this is an incoherent sum, not a joint stack. GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where needed. Bottom: largest beam power against time for every array, and a table of the rupture numbers ("n/a" where the source is not resolved or a value could not be measured). Beam power is relative beam power. [All-array comparison](Sangay_Philippines_fig5_arrays.pdf)
