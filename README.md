@@ -7,22 +7,24 @@ We use teleseismic P waves to compare the path, extent and apparent speed of rup
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 07:10:01 UTC
-AI dollars, estimated  $793.47 cumulative | cap $1000
-AI time, estimated     max/standard 23.89 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              496.7907 core-h | now 40.4 busy | peak 51.9 | cap 50
-CPU allocation         47 reserved (47 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 07:20:01 UTC
+AI dollars, estimated  $798.14 cumulative | cap $1000
+AI time, estimated     max/standard 24.01 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              503.4270 core-h | now 43.1 busy | peak 51.9 | cap 50
+CPU allocation         46 reserved (46 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           374.74 GB | cap 500 GB
-Phase                  Checking third-root backprojection on the six reference earthquakes,
-                       Haiti and the Venezuela doublet.
-Native BP rebuild      160/401 completed | 157 imaged | 3 insufficient recordings | 0
+Project disk           376.75 GB | cap 500 GB
+Phase                  Recalculating the 401-event third-root BP catalog and the matched BP,
+                       MUSIC and CS comparisons. Verifying the published reference figures
+                       and movies.
+Native BP rebuild      169/401 completed | 166 imaged | 3 insufficient recordings | 0
                        execution errors
-BP, MUSIC and CS        Full-resolution catalog 131/401 outcomes | 127 verified on GitHub
+BP, MUSIC and CS        Full-resolution catalog 174/401 outcomes | 151 verified on GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 9,226 figures | 2,114 movies | includes
                        earlier pages
-Current constraint     The N=2 jobs were stopped at the change of production default.
-                       Third-root validation is in progress.
+Current constraint     The native and matched catalog jobs are running on cached
+                       seismograms. Independent checks use the same stations, weights and P
+                       shifts.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
