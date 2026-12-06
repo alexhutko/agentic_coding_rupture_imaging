@@ -1,5 +1,9 @@
 # Working decisions
 
+## 2026-12-06 22:48 UTC · Check each calibrated array against independent earthquakes
+
+All 17 catalog arrays using a station travel-time correction now show mainshock BP and MUSIC distances beside the independent location errors. For Tohoku, North America (N=394), 3 of 5 withheld earthquakes moved closer to their catalog locations. Median error changed from 27.3 to 19.5 km. [Tohoku comparison](catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/NA_az040/2011_03_11_M9.1_Tohoku_official20110311054624120_30_NA_az040_mainshock_and_calibration.png) · [All Tohoku arrays](catalog_comparisons/2011/2011_03_11_M9.1_Tohoku_official20110311054624120_30/full/README.md)
+
 ## 2026-12-06 22:30 UTC · Taiwan passband
 
 For M8.4 Bengkulu, Taiwan retained 27 stations at 0.25–1 Hz, 15 at 0.5–1.5 Hz and 13 at 0.5–2 Hz. None of the three bands produced an isolated interior peak above 5% in BP, MUSIC or CS. Keep 0.25–1 Hz as the starting band for this array. [Point-source responses](validation/regional-arrays/TW/Bengkulu_Taiwan_point_source_passbands.png) · [Seismograms and movies](validation/regional-arrays/README.md)
