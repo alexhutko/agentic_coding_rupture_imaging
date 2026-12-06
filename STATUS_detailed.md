@@ -5,16 +5,16 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-06 02:20:00 UTC
-AI dollars, estimated  $710.08 cumulative | cap $1000
-AI time, estimated     max/standard 21.81 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              368.3290 core-h | now 24.0 busy | peak 50.9 | cap 50
-CPU allocation         31 reserved (31 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 02:30:00 UTC
+AI dollars, estimated  $711.32 cumulative | cap $1000
+AI time, estimated     max/standard 21.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              372.2542 core-h | now 19.0 busy | peak 50.9 | cap 50
+CPU allocation         23 reserved (23 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           352.25 GB | cap 500 GB
-AI estimate through    2026-12-06 02:19:18 UTC | unpriced or missing 0
-Active worker groups   31 | within limits | reasoning floor xhigh; validation and
+Project disk           353.64 GB | cap 500 GB
+AI estimate through    2026-12-06 02:29:47 UTC | unpriced or missing 0
+Active worker groups   23 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -31,7 +31,7 @@ Catalog validation     401/401 travel-time checks | 401/401 first-P window check
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
     rebuilt
                        edition
-W-phase windows        281/401 earthquakes checked | 263 accepted at +45 min
+W-phase windows        324/401 earthquakes checked | 304 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -56,25 +56,25 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,072/1,838 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,309/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    21.81              595.85                 5,464
+max/standard                    21.85              597.10                 5,485
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-06 02:20:00 UTC
-AI dollars, estimated  $710.08 cumulative | cap $1000
-AI time, estimated     max/standard 21.81 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              368.3290 core-h | now 24.0 busy | peak 50.9 | cap 50
-CPU allocation         31 reserved (31 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 02:30:00 UTC
+AI dollars, estimated  $711.32 cumulative | cap $1000
+AI time, estimated     max/standard 21.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              372.2542 core-h | now 19.0 busy | peak 50.9 | cap 50
+CPU allocation         23 reserved (23 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           352.25 GB | cap 500 GB
-AI estimate through    2026-12-06 02:19:18 UTC | unpriced or missing 0
-Active worker groups   31 | within limits | reasoning floor xhigh; validation and
+Project disk           353.64 GB | cap 500 GB
+AI estimate through    2026-12-06 02:29:47 UTC | unpriced or missing 0
+Active worker groups   23 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -91,7 +91,7 @@ Catalog validation     401/401 travel-time checks | 401/401 first-P window check
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
     rebuilt
                        edition
-W-phase windows        281/401 earthquakes checked | 263 accepted at +45 min
+W-phase windows        324/401 earthquakes checked | 304 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -116,10 +116,10 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,072/1,838 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,309/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    21.81              595.85                 5,464
+max/standard                    21.85              597.10                 5,485
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -137,16 +137,16 @@ separate accounted workers. Catalog BP stays at N=2.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-06 02:20:00 UTC
-AI dollars, estimated  $710.08 cumulative | cap $1000
-AI time, estimated     max/standard 21.81 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              368.3290 core-h | now 24.0 busy | peak 50.9 | cap 50
-CPU allocation         31 reserved (31 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 02:30:00 UTC
+AI dollars, estimated  $711.32 cumulative | cap $1000
+AI time, estimated     max/standard 21.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              372.2542 core-h | now 19.0 busy | peak 50.9 | cap 50
+CPU allocation         23 reserved (23 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           352.25 GB | cap 500 GB
-AI estimate through    2026-12-06 02:19:18 UTC | unpriced or missing 0
-Active worker groups   31 | within limits | reasoning floor xhigh; validation and
+Project disk           353.64 GB | cap 500 GB
+AI estimate through    2026-12-06 02:29:47 UTC | unpriced or missing 0
+Active worker groups   23 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -163,7 +163,7 @@ Catalog validation     401/401 travel-time checks | 401/401 first-P window check
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
     rebuilt
                        edition
-W-phase windows        281/401 earthquakes checked | 263 accepted at +45 min
+W-phase windows        324/401 earthquakes checked | 304 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -188,10 +188,10 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,072/1,838 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,309/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    21.81              595.85                 5,464
+max/standard                    21.85              597.10                 5,485
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -215,16 +215,16 @@ panels show CCC, distance and the stack of all accepted traces.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-06 02:20:00 UTC
-AI dollars, estimated  $710.08 cumulative | cap $1000
-AI time, estimated     max/standard 21.81 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              368.3290 core-h | now 24.0 busy | peak 50.9 | cap 50
-CPU allocation         31 reserved (31 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-06 02:30:00 UTC
+AI dollars, estimated  $711.32 cumulative | cap $1000
+AI time, estimated     max/standard 21.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              372.2542 core-h | now 19.0 busy | peak 50.9 | cap 50
+CPU allocation         23 reserved (23 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           352.25 GB | cap 500 GB
-AI estimate through    2026-12-06 02:19:18 UTC | unpriced or missing 0
-Active worker groups   31 | within limits | reasoning floor xhigh; validation and
+Project disk           353.64 GB | cap 500 GB
+AI estimate through    2026-12-06 02:29:47 UTC | unpriced or missing 0
+Active worker groups   23 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -241,7 +241,7 @@ Catalog validation     401/401 travel-time checks | 401/401 first-P window check
 BP archive on GitHub   395/401 earthquakes imaged | 8,117 figures | 1,838 movies |
     rebuilt
                        edition
-W-phase windows        281/401 earthquakes checked | 263 accepted at +45 min
+W-phase windows        324/401 earthquakes checked | 304 accepted at +45 min
 Development subsets    3 frozen event images | 0 imaging | separate from final
     event-wide
                        searches
@@ -266,10 +266,10 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
     hour
                        of records or 14/127 s with nine hours fitted.
 
-BP stacking roots      1,072/1,838 arrays compared at N=1, 2 and 3.
+BP stacking roots      1,309/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    21.81              595.85                 5,464
+max/standard                    21.85              597.10                 5,485
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
