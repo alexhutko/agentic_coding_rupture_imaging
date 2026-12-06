@@ -1,12 +1,12 @@
-RUPTURE IMAGING   2026-12-06 04:00:00 UTC
-AI dollars, estimated  $725.10 cumulative | cap $1000
-AI time, estimated     max/standard 22.17 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              384.3800 core-h | now 6.0 busy | peak 50.9 | cap 50
-CPU allocation         6 reserved (6 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-06 04:10:01 UTC
+AI dollars, estimated  $731.19 cumulative | cap $1000
+AI time, estimated     max/standard 22.37 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              387.9422 core-h | now 31.1 busy | peak 50.9 | cap 50
+CPU allocation         36 reserved (36 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           357.57 GB | cap 500 GB
-AI estimate through    2026-12-06 03:57:45 UTC | unpriced or missing 0
-Active worker groups   6 | within limits | reasoning floor xhigh; validation and iteration
+Project disk           357.79 GB | cap 500 GB
+AI estimate through    2026-12-06 04:10:02 UTC | unpriced or missing 0
+Active worker groups   36 | within limits | reasoning floor xhigh; validation and iteration
                        max
 
 Phase                  Applying approved figure conventions; testing EarthScope-first
@@ -45,6 +45,6 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,838/1,838 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    22.17              610.88                 5,625
+max/standard                    22.37              616.96                 5,682
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
