@@ -7,6 +7,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 AE	1	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
 AK	88	Alaska Geophysical Network	10.7914/SN/AK	https://www.fdsn.org/networks/detail/AK/
 AT	8	National Tsunami Warning Center Alaska Seismic Network	10.7914/SN/AT	https://www.fdsn.org/networks/detail/AT/
+AU	9	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.org/networks/detail/AU/
 AV	18	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 AZ	11	ANZA Regional Network	10.7914/SN/AZ	https://www.fdsn.org/networks/detail/AZ/
 BC	7	Red Sísmica del Noroeste de México	10.7914/SN/BC	https://www.fdsn.org/networks/detail/BC/

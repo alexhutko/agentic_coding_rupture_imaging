@@ -1,5 +1,6 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 5F	6	Magnetotelluric and seismic investigation of arc melt generation, delivery, and storage beneath Okmok Volcano	10.7914/SN/5F_2015	https://www.fdsn.org/networks/detail/5F_2015/
+5K	1	Wanrong Network	10.14470/0X7560499728	https://www.fdsn.org/networks/detail/5K_2015/
 7C	2	The Mackenzie Mountains Transect: Active Deformation from Margin to Craton	10.7914/SN/7C_2015	https://www.fdsn.org/networks/detail/7C_2015/
 9C	1	Aleutian Array of Arrays	10.7914/SN/9C_2014	https://www.fdsn.org/networks/detail/9C_2014/
 AE	3	Arizona Broadband Seismic Network	10.7914/SN/AE	https://www.fdsn.org/networks/detail/AE/
@@ -13,6 +14,7 @@ C8	7	Canadian Seismic Research Network	10.7914/601s-ak68	https://www.fdsn.org/ne
 CN	2	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
 G	1	GEOSCOPE - French Global Network of Seismological Broadband Stations	10.18715/GEOSCOPE.G	https://www.fdsn.org/networks/detail/G/
 GE	4	GEOFON	10.14470/TR560404	https://www.fdsn.org/networks/detail/GE/
+HK	1	Hong Kong Seismograph Network		https://www.fdsn.org/networks/detail/HK/
 HV	10	Hawaiian Volcano Observatory Network	10.7914/SN/HV	https://www.fdsn.org/networks/detail/HV/
 IC	9	New China Digital Seismograph Network	10.7914/SN/IC	https://www.fdsn.org/networks/detail/IC/
 II	7	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/networks/detail/II/

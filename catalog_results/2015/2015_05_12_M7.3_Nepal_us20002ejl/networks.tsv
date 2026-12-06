@@ -1,9 +1,10 @@
 network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 1G	45	ScanArray core	10.14470/6T569239	https://www.fdsn.org/networks/detail/1G_2012/
 1P	6	DEEP-TEE Phase 1	10.14470/6C709520	https://www.fdsn.org/networks/detail/1P_2014/
-1U	4	Mt. Paektu Seismic Network	10.7914/SN/1U_2013	https://www.fdsn.org/networks/detail/1U_2013/
+1U	5	Mt. Paektu Seismic Network	10.7914/SN/1U_2013	https://www.fdsn.org/networks/detail/1U_2013/
 3J	8	HIRE-II	10.14470/8W7568280780	https://www.fdsn.org/networks/detail/3J_2013/
 4V	10	Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs)	10.14470/9I744537	https://www.fdsn.org/networks/detail/4V_2011/
+5K	1	Wanrong Network	10.14470/0X7560499728	https://www.fdsn.org/networks/detail/5K_2015/
 5L	1	Seismic array data for monitoring and tracking tremor sources during subglacial floods and volcanic eruptions at Vatnajökull (Vatna Glacier), Iceland	10.14470/0Y7568667884	https://www.fdsn.org/networks/detail/5L_2013/
 5T	12	Ireland Array	10.14470/0G7565901444	https://www.fdsn.org/networks/detail/5T_2010/
 8A	9	AfricaArray - Namibia	10.7914/SN/8A_2015	https://www.fdsn.org/networks/detail/8A_2015/
@@ -15,7 +16,7 @@ AU	14	Australian National Seismograph Network	10.26186/144675	https://www.fdsn.o
 AV	12	Alaska Volcano Observatory	10.7914/SN/AV	https://www.fdsn.org/networks/detail/AV/
 BE	3	Belgian Seismic Network	10.7914/SN/BE	https://www.fdsn.org/networks/detail/BE/
 BS	2	National Seismic Network of Bulgaria	10.7914/SN/BS	https://www.fdsn.org/networks/detail/BS/
-CB	3	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
+CB	4	China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA	10.7914/SN/CB	https://www.fdsn.org/networks/detail/CB/
 CH	41	Switzerland Seismological Network	10.12686/sed/networks/ch	https://www.fdsn.org/networks/detail/CH/
 CL	4	Corinth Riff Laboratory	10.15778/RESIF.CL	https://www.fdsn.org/networks/detail/CL/
 CN	17	Canadian National Seismograph Network	10.7914/SN/CN	https://www.fdsn.org/networks/detail/CN/
@@ -44,7 +45,7 @@ II	14	Global Seismograph Network - II	10.7914/SN/II	https://www.fdsn.org/network
 IM	2	International Miscellaneous Stations	10.7914/vefq-vh75	https://www.fdsn.org/networks/detail/IM/
 IS	4	Israel Seismic Network		https://www.fdsn.org/networks/detail/IS/
 IU	15	Global Seismograph Network (GSN - IRIS/USGS)	10.7914/SN/IU	https://www.fdsn.org/networks/detail/IU/
-JP	1	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
+JP	2	Japan Meteorological Agency Seismic Network		https://www.fdsn.org/networks/detail/JP/
 LU	8	Luxembourg National Seismic Network	10.7914/haet-1d18	https://www.fdsn.org/networks/detail/LU/
 MD	1	Moldova Digital Seismic Network	10.7914/SN/MD	https://www.fdsn.org/networks/detail/MD/
 MT	2	French Landslide Observatory / OMIV: Permanent seismological records on unstable slopes	10.15778/RESIF.MT	https://www.fdsn.org/networks/detail/MT/
