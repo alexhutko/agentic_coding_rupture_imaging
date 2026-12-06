@@ -6,6 +6,8 @@
 
 ![Station arrays for East of the South Sandwich Islands](2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd_station_arrays.png)
 
+![Radial migration for each array and method](2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd_rupture_velocity.png)
+
 Rupture migration by array · [BP](2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd_BP_fig5_arrays.pdf) · [MUSIC](2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd_MUSIC_fig5_arrays.pdf) · [CS](2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

@@ -6,6 +6,8 @@
 
 ![Station arrays for Chipinge Zimbabwe](2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh_station_arrays.png)
 
+![Radial migration for each array and method](2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh_rupture_velocity.png)
+
 Rupture migration by array · [BP](2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh_BP_fig5_arrays.pdf) · [MUSIC](2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh_MUSIC_fig5_arrays.pdf) · [CS](2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

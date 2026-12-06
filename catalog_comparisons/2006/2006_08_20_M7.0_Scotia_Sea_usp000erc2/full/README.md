@@ -6,6 +6,8 @@
 
 ![Station arrays for Scotia Sea](2006_08_20_M7.0_Scotia_Sea_usp000erc2_station_arrays.png)
 
+![Radial migration for each array and method](2006_08_20_M7.0_Scotia_Sea_usp000erc2_rupture_velocity.png)
+
 Rupture migration by array · [BP](2006_08_20_M7.0_Scotia_Sea_usp000erc2_BP_fig5_arrays.pdf) · [MUSIC](2006_08_20_M7.0_Scotia_Sea_usp000erc2_MUSIC_fig5_arrays.pdf) · [CS](2006_08_20_M7.0_Scotia_Sea_usp000erc2_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |

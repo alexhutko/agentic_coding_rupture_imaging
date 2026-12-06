@@ -6,6 +6,8 @@
 
 ![Station arrays for Ambon Indonesia](2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys_station_arrays.png)
 
+![Radial migration for each array and method](2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys_rupture_velocity.png)
+
 Rupture migration by array · [BP](2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys_BP_fig5_arrays.pdf) · [MUSIC](2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys_MUSIC_fig5_arrays.pdf) · [CS](2006_01_27_M7.6_Ambon_Indonesia_usp000e8ys_CS_fig5_arrays.pdf)
 
 | Array | Stations | Hz | Travel times | Data | Summary | Point source and snapshots | Movies |
