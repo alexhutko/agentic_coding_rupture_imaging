@@ -1,5 +1,10 @@
 # Working decisions
 
+## 2026-12-07 02:24 UTC · Compare Tohoku corrections on the same earthquakes
+
+<!-- matched Tohoku location corrections -->
+For Europe (N=618 stations), 17 withheld BP earthquakes supported all three corrections. Median epicentral errors were 25.5 km before correction, 10.0 km with station travel times, 10.1 km with a single spatial shift and 9.4 km with local spatial shifts. [Location errors for BP and MUSIC](validation/location-corrections/extended/same_earthquake_errors.png)
+
 ## 2026-12-07 01:56 UTC · Waveform download limits
 
 <!-- matched-timeouts 2026-11-29-full-route -->
@@ -23,7 +28,7 @@ For the test week ending 2026-11-29, **5,387, 5,391 and 5,391** of 5,480 expecte
 ## 2026-12-06 23:09 UTC · Tohoku calibration earthquake spacing
 
 <!-- Tohoku density and withheld locations -->
-Checking 18 additional archived earthquakes gave 13 usable locations in Europe (N=618 stations) and 11 in North America (N=394). When each earthquake was withheld, none had three others within 100 km. A second search samples three areas along the rupture to test a local correction. [Calibration earthquake spacing](validation/location-corrections/Tohoku/additional_recordings/earthquake_spacing.png)
+Checking 18 additional archived earthquakes gave 13 usable locations in Europe (N=618 stations) and 11 in North America (N=394). When each earthquake was withheld, none had three others within 100 km. The subsequent search sampled three denser areas along the rupture. [Calibration earthquake spacing](validation/location-corrections/Tohoku/additional_recordings/earthquake_spacing.png)
 
 ## 2026-12-06 23:08 UTC · Station weights and P travel times
 
