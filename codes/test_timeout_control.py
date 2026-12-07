@@ -76,3 +76,12 @@ def test_station_returning_twice_counts_once(tmp_path):
     assert "**1, 2 and 1** of 2 expected" in decisions.read_text()
     assert "over 1% more stations in 6 of 6" in decisions.read_text()
     assert decisions.read_text().endswith("## Earlier decision\n")
+    update_working_decisions(
+        decisions, tmp_path / "station_returns.tsv", trials[-1][0], now,
+        record_id=f"{trials[-1][0]}-corrected-roster",
+    )
+    markers = [line for line in decisions.read_text().splitlines() if line.startswith("<!-- matched")]
+    assert markers == [
+        f"<!-- matched-timeouts {trials[-1][0]}-corrected-roster -->",
+        f"<!-- matched-timeouts {trials[-1][0]} -->",
+    ]
