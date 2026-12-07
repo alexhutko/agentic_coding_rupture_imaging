@@ -12,7 +12,7 @@ For Europe (N=618 stations), 17 withheld BP earthquakes supported all three corr
 ## 2026-12-07 01:56 UTC · Waveform download limits
 
 <!-- matched-timeouts 2026-11-29-full-route -->
-For the test week ending 2026-11-29, **5,334, 5,449 and 5,449** of 5,539 expected stations returned waveforms at the standard, double and triple limits. The searches had 280, 560 and 840 seconds, respectively. For individual minutes, doubling returned over 1% more stations in 5 of 6. Changes ranged from -20.3% to 15.5%. [Six minutes and station counts](validation/download-timeouts/README.md)
+For the test week ending 2026-11-29, **5,334, 5,449 and 5,449** of 5,539 expected stations returned waveforms at the standard, double and triple limits. The searches had 280, 560 and 840 seconds, respectively. For individual minutes, doubling returned over 1% more stations in 5 of 6. Changes ranged from -20.3% to 15.5%. The two longer settings returned exactly the same station list, 115 more stations than standard (+2.16%). [Six minutes and station counts](validation/download-timeouts/README.md)
 
 ## 2026-12-07 01:23 UTC · Bulk waveform errors after a successful control
 
