@@ -186,6 +186,30 @@ def run(today, work, cache, test_end=None):
     report(today, controls, work, test_times)
 
 
+
+def archives_stopped_after_errors(work, attempts):
+    """Count the bulk requests skipped when an archive reached three errors."""
+    root = work / "comparison_scaled"
+    if not root.is_dir():
+        return []
+    stops = []
+    for trial in attempts:
+        stamp = trial["UTC_minute"].replace("T", "_").replace(":", "").removesuffix("Z")
+        factor = int(trial["timeout_multiplier"])
+        requests = read_table(root / f"{stamp}UTC_{factor}x" / "requests.tsv")
+        skipped = defaultdict(list)
+        for row in requests:
+            if "three request errors" in row["outcome"]:
+                skipped[row["provider"]].append(int(row["rows"]))
+        for provider, batches in sorted(skipped.items()):
+            stops.append((trial["UTC_minute"], factor, provider, len(batches), sum(batches)))
+    write_table(
+        work / "archive_stops.tsv",
+        ("UTC_minute", "timeout_multiplier", "archive", "bulk_requests_skipped", "channel_windows_in_skipped_requests"),
+        stops,
+    )
+    return stops
+
 def report(today, controls, work, test_times):
     records = read_table(work / "station_returns.tsv")
     n = len(records)
@@ -299,6 +323,24 @@ def report(today, controls, work, test_times):
         "[November survey counts](timeout_yield.tsv) · [Stations verified in the November survey](available_stations.png) · [Timing individual transfers](timed_transfers.tsv)",
         "",
     ]
+    stops = archives_stopped_after_errors(work, attempts)
+    source_minutes = [stamp for stamp, factor, host, _, _ in stops
+                      if factor == 1 and "earthscope.org" in host]
+    if source_minutes:
+        stamp = max(source_minutes, key=lambda t: max(counts_by_minute[t].values()) - min(counts_by_minute[t].values()))
+        counts = counts_by_minute[stamp]
+        affected = sorted({factor for t, factor, host, _, _ in stops if t == stamp and "earthscope.org" in host})
+        retired = " and ".join(f"{280 * k} s" for k in affected)
+        search_word = "search" if len(affected) == 1 else "searches"
+        utc = stamp.replace("T", " ").removesuffix("Z")
+        pos = lines.index("## Which stations did we expect?")
+        lines[pos:pos] = [
+            f"At {utc} UTC, EarthScope reached the three-error limit during the {retired} {search_word}. "
+            f"The known waveform minute had succeeded before the search. Across all archives that minute, "
+            f"{counts[1]:,} stations returned at 280 s, {counts[2]:,} at 560 s and {counts[3]:,} at 840 s. "
+            "[Archives that reached three errors](archive_stops.tsv)",
+            "",
+        ]
     public = Path(__file__).resolve().parents[1] / "validation/download-timeouts"
     if (public / "fallback_archive_check.tsv").is_file():
         before = lines.index("## What happened when every search stopped at 280 seconds?")
@@ -310,6 +352,19 @@ def report(today, controls, work, test_times):
             "On the original 5,480-station list, the 280, 560 and 840 s searches returned 5,387, 5,391 and 5,391 distinct stations. Longer waits mattered more for some individual minutes. On November 29 at 12:00 UTC, doubling recovered 519 stations, including 416 from Italy’s INGV archive. At the standard limits, that archive stopped after three request errors. [Original counts](original_5480_test_minutes.tsv) · [Stations recovered by archive](original_5480_extra_stations_by_archive.tsv) · [Original 10× control](original_5480_control_minutes.tsv)",
             "",
         ]
+    earlier_roster = public / "original_5480_expected_stations.tsv"
+    if test_times[-1][0] == date(2026, 11, 29) and earlier_roster.is_file():
+        original = {(r["network"], r["station"]) for r in read_table(earlier_roster)}
+        expected = {(r["network"], r["station"]) for r in records}
+        if original < expected:
+            common = [len(found[k] & original) for k in (1, 2, 3)]
+            added = [len(found[k] - original) for k in (1, 2, 3)]
+            pos = lines.index("## What happened when every search stopped at 280 seconds?")
+            lines[pos:pos] = [
+                f"On the {len(original):,} stations shared by the two tests, the repeat returned {common[0]:,}, {common[1]:,} and {common[2]:,} stations. "
+                f"On the {len(expected - original):,} added stations, it returned {added[0]}, {added[1]} and {added[2]}. Both tests used the same historical minutes. The requests reached the archives at different times. [Original station list](original_5480_expected_stations.tsv)",
+                "",
+            ]
     (work / "README.md").write_text("\n".join(lines))
 
 

@@ -135,6 +135,7 @@ def update():
                     "expected_stations.tsv",
                     "test_minutes.tsv",
                     "station_returns.tsv",
+                    "archive_stops.tsv",
                     "README.md",
                 ):
                     write(target / file, (work / file).read_bytes(), 0o644)

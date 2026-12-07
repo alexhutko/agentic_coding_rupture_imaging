@@ -2,7 +2,7 @@
 
 from datetime import date, timedelta
 
-from check_download_timeouts import reference_minutes, report
+from check_download_timeouts import archives_stopped_after_errors, reference_minutes, report
 from survey_broadband import archive_root, write_table
 
 
@@ -10,6 +10,19 @@ def test_archive_hostname_beginning_with_fdsnws():
     service = "https://fdsnws.example.es/fdsnws/dataselect/1/query"
     assert archive_root(service) == "https://fdsnws.example.es"
     assert archive_root("https://example.org/archive/") == "https://example.org/archive"
+
+
+def test_count_skipped_requests_after_three_archive_errors(tmp_path):
+    trial = {"UTC_minute": "2026-11-28T00:00Z", "timeout_multiplier": "1"}
+    directory = tmp_path / "comparison_scaled/2026-11-28_0000UTC_1x"
+    directory.mkdir(parents=True)
+    host = "https://service.earthscope.org"
+    retired = "earthscope: three request errors in this event"
+    write_table(directory / "requests.tsv", ("provider", "rows", "outcome"),
+                [(host, 12, "waveforms"), (host, 96, retired), (host, 48, retired)])
+    assert archives_stopped_after_errors(tmp_path, [trial]) == [
+        ("2026-11-28T00:00Z", 1, host, 2, 144)
+    ]
 
 
 def test_daily_reference_minutes():
