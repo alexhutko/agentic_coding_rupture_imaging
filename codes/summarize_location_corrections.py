@@ -125,6 +125,78 @@ def compare_earthquake_spacing(original, denser, arrays, center, title,
     if measurements:
         table(name.with_suffix(".tsv"), tuple(measurements[0]), measurements)
 
+
+def compare_on_common_earthquakes(source):
+    """Plot all four epicentral errors on the same held-out earthquakes in each array.
+
+    A spatially varying shift is only defined where three other earthquakes
+    lie nearby. Requiring all four locations prevents a denser subset from
+    making one correction appear more accurate than another.
+    """
+    options = ("ordinary", "station_time", "static", "smooth")
+    labels = ("Ordinary P", "Station\ntimes", "One shift", "Local\nshifts")
+    records, arrays = [], []
+    for event, _, *codes in EVENTS:
+        for array in codes:
+            folder = source / event / array
+            for method in ("BP", "MUSIC"):
+                path = folder / (method + "_withheld.tsv")
+                if not path.is_file():
+                    continue
+                by_event = {}
+                for row in read_rows(path):
+                    if row["error_km"]:
+                        by_event.setdefault(row["event"], {})[row["correction"]] = float(row["error_km"])
+                complete = {ev: errors for ev, errors in by_event.items() if all(k in errors for k in options)}
+                if not complete:
+                    continue
+                if (event, array) not in arrays:
+                    arrays.append((event, array))
+                for ev, errors in complete.items():
+                    records.append(dict(mainshock=event, array=array, method=method, earthquake=ev,
+                                        **{k: errors[k] for k in options}))
+    if not arrays:
+        return records
+    cols = min(3, len(arrays))
+    rows = (len(arrays) + cols - 1) // cols
+    fig, panels = plt.subplots(rows, cols, figsize=(3.8 * cols + .55, 2.6 * rows + 1.7), squeeze=False)
+    fig.subplots_adjust(left=.09, right=.975, top=1 - .91 / fig.get_figheight(),
+                        bottom=.88 / fig.get_figheight(), wspace=.33, hspace=.60)
+    heading(fig, "Epicentral errors on the same calibration earthquakes\nEach earthquake is withheld before estimating any correction",
+            fontsize=14, y=.976)
+    colors = {"BP": "#244e86", "MUSIC": "#ad4e35"}
+    max_error = max(q[k] for q in records for k in options)
+    upper_km = max(5, 5 * np.ceil(1.05 * max_error / 5))
+    for axis, (event, array) in zip(panels.flat, arrays):
+        folder = source / event / array
+        first = (folder / "README.md").read_text().splitlines()[0].lstrip("# ")
+        title, region = first.split(" · ", 1)
+        axis.set_title(" ".join(title.split()) + "\n" + region.replace("N = ", "N="), fontsize=9)
+        for method, offset in (("BP", -.08), ("MUSIC", .08)):
+            accepted = [q for q in records if (q['mainshock'], q['array'], q['method']) == (event, array, method)]
+            if not accepted:
+                continue
+            errors = np.array([[q[k] for k in options] for q in accepted])
+            x = np.arange(len(options)) + offset
+            axis.plot(x, errors.T, lw=.45, color=colors[method], alpha=.14)
+            axis.plot(x, np.median(errors, axis=0), color=colors[method], marker="o",
+                      ms=4, lw=1.9, label=f"{method} ({len(accepted)})")
+        axis.set_xticks(range(4), labels, fontsize=8)
+        axis.set_xlim(-.30,3.32)
+        axis.set_ylim(0, upper_km)
+        axis.set_ylabel("Epicentral error (km)", fontsize=8)
+        axis.grid(axis="y", lw=.5, color=".9")
+        axis.legend(loc="upper right", framealpha=.90, fontsize=8, borderpad=.2)
+    for axis in list(panels.flat)[len(arrays):]:
+        axis.set_axis_off()
+    fig.text(.09, .025, "Thin lines show individual earthquakes. Thick lines give median errors for BP and MUSIC. "
+             "Parentheses give the number\nof withheld earthquakes with all three corrections. N in each title gives the size of the mainshock array.", fontsize=8.4)
+    for ext in ("png","pdf"):
+        fig.savefig(source / ("same_earthquake_errors." + ext), dpi=190)
+    plt.close(fig)
+    table(source/"same_earthquake_errors.tsv", tuple(records[0]), records)
+    return records
+
 def summary(source, repo):
     fig, axes = plt.subplots(2, 3, figsize=(10.9, 6.5), sharex=True)
     fig.subplots_adjust(
