@@ -1,6 +1,6 @@
 # How long should a waveform request wait?
 
-**Correction to the station list.** The Spanish archive address was cut short when the station inventory was built. Rechecking the four 10× control minutes recovered 59 additional stations, bringing the verified list from 5,480 to 5,539. The two Spanish stations on the original list returned in all 18 searches. The measurements below used the original list. All 18 searches are being repeated with the corrected list. [Spanish station check](fallback_archive_check.tsv)
+**Correction to the station list.** The Spanish archive address was cut short when the station inventory was built. Rechecking the four 10× control minutes recovered 59 additional stations, bringing the verified list from 5,480 to 5,539. The two Spanish stations on the original list returned in all 18 searches. The measurements below used the original list. All 18 searches are being repeated with the corrected list. [Corrected 10× counts](control_minutes.tsv) · [5,539 expected stations](expected_stations.tsv) · [Spanish station check](fallback_archive_check.tsv)
 
 When the time allowed for each request and the whole search was doubled, the number of stations returning waveforms increased by 0.07%. When both were tripled, it increased by 0.07%. Each station counts once, even if it returned all six minutes.
 
@@ -39,7 +39,7 @@ EarthScope returned the known waveform minute before 18 of 18 searches. The arch
 
 The six searches started 1,357 waveform requests at standard timeouts, 1,460 at double and 1,460 at triple. Time limits for a search with no incoming data were 60, 120 and 180 s. Across all settings, 3 of 18 searches reached their respective time limits with requests still waiting.
 
-[Station counts at the four 10× baseline minutes](control_minutes.tsv) · [Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)
+[Station counts at the four 10× baseline minutes](original_5480_control_minutes.tsv) · [Expected station list for this comparison](original_5480_expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)
 
 ## What happened when every search stopped at 280 seconds?
 
