@@ -31,13 +31,17 @@ def update_working_decisions(page, station_returns, week, completed, *, record_i
         totals = [0, 0, 0]
         per_minute = [[0] * len(minutes) for _ in columns]
         expected = 0
+        different_longer_returns = 0
         for row in reader:
             expected += 1
+            recovered = []
             for i, names in enumerate(columns):
                 returns = [row[name] == "1" for name in names]
-                totals[i] += any(returns)
+                recovered.append(any(returns))
+                totals[i] += recovered[-1]
                 for j, returned in enumerate(returns):
                     per_minute[i][j] += returned
+            different_longer_returns += recovered[1] != recovered[2]
     if not expected:
         raise ValueError("No stations in the completed timeout comparison")
     paired = [(a, b) for a, b in zip(per_minute[0], per_minute[1], strict=True) if a]
@@ -47,11 +51,13 @@ def update_working_decisions(page, station_returns, week, completed, *, record_i
         gained = sum(100 * b > 101 * a for a, b in paired)
         single_minute = (f"For individual minutes, doubling returned over 1% more stations in {gained} of "
                          f"{len(paired)}. Changes ranged from {min(differences):.1f}% to {max(differences):.1f}%. ")
+    same_sites = ("The two longer settings returned exactly the same station list. "
+                  if not different_longer_returns else "")
     line = (f"## {completed:%Y-%m-%d %H:%M} UTC · Waveform download limits\n\n"
             f"{marker}\n"
             f"For the test week ending {week}, **{totals[0]:,}, {totals[1]:,} and {totals[2]:,}** of "
             f"{expected:,} expected stations returned waveforms at the standard, double and triple limits. "
-            f"The searches had 280, 560 and 840 seconds, respectively. {single_minute}"
+            f"The searches had 280, 560 and 840 seconds, respectively. {single_minute}{same_sites}"
             "[Six minutes and station counts](validation/download-timeouts/README.md)\n\n")
     title, separator, body = original.partition("\n\n")
     if not separator:

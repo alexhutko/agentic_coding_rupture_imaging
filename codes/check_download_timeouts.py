@@ -286,15 +286,24 @@ def report(today, controls, work, test_times):
     for stamp, counts in sorted(counts_by_minute.items()):
         utc = stamp.replace("T", " ").removesuffix("Z")
         lines.append(f"| {utc} | {counts[1]:,} | {counts[2]:,} | {counts[3]:,} |")
+    gained, lost = len(found[2] - found[1]), len(found[1] - found[2])
+    station_sets = (
+        f"All {len(found[1]):,} stations that returned at 280 s also returned at 560 s, which recovered {gained:,} additional stations."
+        if not lost else
+        f"Across the six minutes, {gained:,} stations returned at 560 s and missed at 280 s, while {lost:,} returned at 280 s and missed at 560 s."
+    )
+    if found[2] == found[3]:
+        station_sets += " The 560 s and 840 s searches returned exactly the same station list across the six minutes."
+    else:
+        station_sets += (f" Comparing 560 with 840 s, {len(found[3] - found[2]):,} stations appeared at the longer limit "
+                         f"and {len(found[2] - found[3]):,} appeared only at 560 s.")
     lines += [
         "",
         f"Doubling the limits returned more than 1% additional stations in {above_one_percent[2]} of {comparable} minutes. "
         f"Tripling them did so in {above_one_percent[3]} of {comparable}. "
         f"Standard timeouts returned more stations than double in {standard_ahead} of {len(counts_by_minute)} individual minutes. [Request counts](test_minutes.tsv)",
         "",
-        f"Across the six minutes, {len(found[2] - found[1]):,} stations returned only at double in the comparison with standard, "
-        f"and {len(found[1] - found[2]):,} returned only at standard. "
-        "An archive can answer differently on successive requests for the same historical data.",
+        station_sets,
         "",
         "## Which stations did we expect?",
         "",

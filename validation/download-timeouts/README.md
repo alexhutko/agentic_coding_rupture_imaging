@@ -23,7 +23,7 @@ After 280, 560 or 840 s, no new request starts. A download already in progress c
 
 Doubling the limits returned more than 1% additional stations in 5 of 6 minutes. Tripling them did so in 5 of 6. Standard timeouts returned more stations than double in 1 of 6 individual minutes. [Request counts](test_minutes.tsv)
 
-Across the six minutes, 115 stations returned only at double in the comparison with standard, and 0 returned only at standard. An archive can answer differently on successive requests for the same historical data.
+All 5,334 stations that returned at 280 s also returned at 560 s, which recovered 115 additional stations. The 560 s and 840 s searches returned exactly the same station list across the six minutes.
 
 At 2026-11-28 00:00 UTC, EarthScope reached the three-error limit during the 280 s and 560 s searches. The known waveform minute had succeeded before the search. Across all archives that minute, 3,342 stations returned at 280 s, 2,664 at 560 s and 5,274 at 840 s. [Archives that reached three errors](archive_stops.tsv)
 
