@@ -13,15 +13,15 @@ Each event page opens with time-integrated BP, MUSIC and compressive-sensing map
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-06 23:50:00 UTC
-AI dollars, estimated  $893.97 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.51 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              580.7715 core-h | now 0.1 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-07 00:00:00 UTC
+AI dollars, estimated  $896.68 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.60 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              580.8596 core-h | now 1.0 busy | peak 51.9 | cap 50
+CPU allocation         8 reserved (8 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           390.11 GB | cap 500 GB
-Phase                  Measuring whole-search timeouts and testing closer earthquake spacing
-                       for independently checked location corrections.
+Project disk           390.39 GB | cap 500 GB
+Phase                  Validating download time limits on the corrected 5,539-station list
+                       and testing spatial earthquake corrections.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
