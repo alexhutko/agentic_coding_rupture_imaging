@@ -1,0 +1,17 @@
+UTC_minute	timeout_multiplier	archive	bulk_requests_skipped	channel_windows_in_skipped_requests
+2026-11-27T00:00Z	1	https://eida.bgr.de	2	61
+2026-11-27T00:00Z	1	https://webservices.ingv.it	7	299
+2026-11-27T00:00Z	2	https://eida.bgr.de	2	61
+2026-11-27T00:00Z	3	https://eida.bgr.de	2	61
+2026-11-27T12:00Z	1	https://eida.bgr.de	2	61
+2026-11-27T12:00Z	1	https://webservices.ingv.it	2	96
+2026-11-27T12:00Z	2	https://eida.bgr.de	2	61
+2026-11-27T12:00Z	3	https://eida.bgr.de	2	61
+2026-11-28T00:00Z	1	https://eida.bgr.de	2	63
+2026-11-28T00:00Z	1	https://service.earthscope.org	192	11855
+2026-11-28T00:00Z	2	https://eida.bgr.de	2	96
+2026-11-28T00:00Z	2	https://service.earthscope.org	227	14382
+2026-11-28T00:00Z	3	https://eida.bgr.de	1	48
+2026-11-28T12:00Z	1	https://eida.bgr.de	2	96
+2026-11-28T12:00Z	3	https://eida.bgr.de	2	63
+2026-11-28T12:00Z	3	https://service.earthscope.org	227	14382
