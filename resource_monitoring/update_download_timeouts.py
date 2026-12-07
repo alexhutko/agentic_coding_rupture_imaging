@@ -15,9 +15,9 @@ from resource_monitoring.print_docs import print_docs
 from resource_monitoring.publish_catalog import git_release
 
 
-def update_working_decisions(page, station_returns, week, completed):
+def update_working_decisions(page, station_returns, week, completed, *, record_id=None):
     """Record a completed weekly comparison once, ahead of the older decisions."""
-    marker = f"<!-- matched-timeouts {week} -->"
+    marker = f"<!-- matched-timeouts {record_id or week} -->"
     original = page.read_text()
     if marker in original:
         return

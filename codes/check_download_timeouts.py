@@ -299,6 +299,17 @@ def report(today, controls, work, test_times):
         "[November survey counts](timeout_yield.tsv) · [Stations verified in the November survey](available_stations.png) · [Timing individual transfers](timed_transfers.tsv)",
         "",
     ]
+    public = Path(__file__).resolve().parents[1] / "validation/download-timeouts"
+    if (public / "fallback_archive_check.tsv").is_file():
+        before = lines.index("## What happened when every search stopped at 280 seconds?")
+        lines[before:before] = [
+            "## What changed when the Spanish archive address was corrected?",
+            "",
+            "The original inventory shortened the Spanish waveform archive address. Four 10× control minutes at the corrected address recovered 59 additional stations. The original list had 5,480 stations and the revised list had 5,539. The two Spanish stations already on the original list returned data in all 18 searches. [Four-minute check for Spain](fallback_archive_check.tsv)",
+            "",
+            "On the original 5,480-station list, the 280, 560 and 840 s searches returned 5,387, 5,391 and 5,391 distinct stations. Longer waits mattered more for some individual minutes. On November 29 at 12:00 UTC, doubling recovered 519 stations, including 416 from Italy’s INGV archive. At the standard limits, that archive stopped after three request errors. [Original counts](original_5480_test_minutes.tsv) · [Stations recovered by archive](original_5480_extra_stations_by_archive.tsv) · [Original 10× control](original_5480_control_minutes.tsv)",
+            "",
+        ]
     (work / "README.md").write_text("\n".join(lines))
 
 

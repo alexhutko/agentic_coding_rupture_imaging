@@ -2,9 +2,9 @@
 
 ## Station colors, catalog W-phase magnitudes and daily waveform controls
 
-The four historical waveform minutes returned 5,480 distinct stations. The same six test minutes returned 5,117 stations at standard timeouts, 5,178 at double and 4,945 at triple. Doubling the timeouts gave an increase of 1.19% in stations returned. Tripling them gave a decrease of 3.36%. The station roster is checked once each UTC day. [Measured station counts](validation/download-timeouts/README.md)
+The first comparison kept the whole search at 280 s while doubling or tripling the individual request limits. The investigator asked for the whole search to scale as well. At 280, 560 and 840 s, the same 5,480-station list returned 5,387, 5,391 and 5,391 distinct stations across the six minutes. Doubling improved five individual minutes by more than 1%. A routing error also cut off the Spanish archive address. Rechecking the four historical control minutes added 59 stations to the list. [Original counts](validation/download-timeouts/original_5480_test_minutes.tsv) · [Corrected timeout comparison](validation/download-timeouts/README.md)
 
-All 401 BP event pages list W-phase coverage and the catalog Mww when available. ComCat reports Mww for 383 events. The paper's opening figure uses twelve full-preset catalog arrays. Station triangles use a teal-to-blue scale. The BP guide explains how changing the root affects a secondary pulse at Wharton. [Wharton station fits](guides/wphase/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) · [BP stacking roots](guides/backprojection.md#stacking-roots-n1-2-and-3) · [Paper](paper/README.md)
+All 401 BP event pages list W-phase coverage and the catalog Mww when available. ComCat reports Mww for 383 events. The paper's opening figure uses twelve full-preset catalog arrays. Station triangles show the correlation with the stack on a multicolor scale. The BP guide explains how changing the root affects a secondary pulse at Wharton. [Wharton station fits](guides/wphase/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) · [BP stacking roots](guides/backprojection.md#stacking-roots-n1-2-and-3) · [Paper](paper/README.md)
 
 ## Third-root catalog verification
 
