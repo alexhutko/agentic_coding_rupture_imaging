@@ -13,10 +13,10 @@ Each event page opens with time-integrated BP, MUSIC and compressive-sensing map
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-07 00:50:00 UTC
-AI dollars, estimated  $903.17 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.74 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              581.2182 core-h | now 0.1 busy | peak 51.9 | cap 50
+RUPTURE IMAGING   2026-12-07 01:00:00 UTC
+AI dollars, estimated  $904.40 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.76 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              581.2324 core-h | now 0.1 busy | peak 51.9 | cap 50
 CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           390.54 GB | cap 500 GB
