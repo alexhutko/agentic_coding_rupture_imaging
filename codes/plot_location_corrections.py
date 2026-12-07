@@ -142,9 +142,9 @@ def map_field(axis, event, apparent, catalog, half_width, folder, method):
         xlabel="East (km)",
         ylabel="North (km)",
     )
-    axis.set_title(
-        f"{len(keep)} calibration earthquakes   ·   {width:g} km smoothing", fontsize=9
-    )
+    noun = "earthquake" if len(keep) == 1 else "earthquakes"
+    support = f"{width:g} km smoothing" if valid.any() else "no local shift"
+    axis.set_title(f"{len(keep)} calibration {noun}   ·   {support}", fontsize=9)
     return app, cat, width
 
 
@@ -250,7 +250,7 @@ def plot_one(
             ylabel="Epicentral error (km)",
             ylim=(0, None),
         )
-        axs[1].set_title("Earthquakes omitted from the fit", fontsize=9)
+        axs[1].set_title("Errors for withheld earthquakes", fontsize=9)
         track_rows = []
         for t, xy in sorted(baseline.items()):
             points = {"ordinary": xy}

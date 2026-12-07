@@ -2,9 +2,9 @@
 
 ![Calibration earthquakes, independent location errors and mainshock rupture peaks](location_corrections.png)
 
-The middle panels pair each corrected location with the ordinary location of the same earthquake withheld from the fit. Shorter epicentral errors indicate better agreement with the catalog. Purple shading shows where at least three calibration earthquakes constrain a spatial shift. Horizontal coordinates are relative to the mainshock hypocenter.
+Each gray line in the middle panels joins the ordinary and corrected epicentral errors for one earthquake withheld from the fit. A smaller error indicates a better location. Purple shading shows where at least three calibration earthquakes constrain a spatial shift. Horizontal coordinates are relative to the mainshock hypocenter.
 
-We attempted 12 reviewed earthquakes. BP located 4 and retained 4 for the final fit, MUSIC located 4 and retained 4 for the final fit.
+We attempted 12 reviewed earthquakes. BP located 4 and retained 4 for estimating offsets. MUSIC located 4 and retained 4 for estimating offsets.
 
 [Full-size figure](location_corrections.pdf) · [Earthquakes and reasons for exclusion](selection.tsv)
 
