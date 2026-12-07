@@ -3,21 +3,20 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-07 02:00:00 UTC
-AI dollars, estimated  $911.39 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.88 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              581.3350 core-h | now 0.2 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-07 02:10:00 UTC
+AI dollars, estimated  $912.72 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.90 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              581.4176 core-h | now 0.6 busy | peak 51.9 | cap 50
+CPU allocation         6 reserved (6 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           390.61 GB | cap 500 GB
-AI estimate through    2026-12-07 01:59:13 UTC | unpriced or missing 0
-Active worker groups   2 | within limits | reasoning floor xhigh; validation and
+Project disk           390.75 GB | cap 500 GB
+AI estimate through    2026-12-07 02:09:33 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Validating download time limits on the corrected 5,539-station
-    list
-                       and testing spatial earthquake corrections.
+Phase                  Download comparison published. Finishing the six-event
+                       earthquake-calibration review.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -36,22 +35,22 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     The complete catalog is published. The six-minute timeout
-    comparison
-                       runs one setting at a time. Scientific jobs use the cached
-                       seismograms alongside it.
+Current constraint     Some earlier-event downloads stopped after an EarthScope timeout
+    or
+                       HTTP 503 response. The incomplete earthquakes are resuming
+    through
+                       the shared request queue.
 Questions for operator  No investigator decision is needed for the current tests. |
                        Current_sticking_points.md
-Validating download time limits on the corrected 5,539-station list and testing spatial
-                       earthquake corrections.
+Download comparison published. Finishing the six-event earthquake-calibration review.
 The corrected 5,539-station test returned 5,334, 5,449 and 5,449 distinct stations at
     280,
                        560 and 840 seconds; EarthScope returned the control before all
     18
                        searches.
-Next milestone         Repeat 18 searches on the 5,539 verified stations. The six-event
-                       calibration and its denser Tohoku test use separate earthquake
-    data.
+Next milestone         Finish the remaining Gorkha, Wenchuan and Tohoku calibration
+                       earthquakes, inspect the figures and publish the six-event
+                       comparison.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -62,7 +61,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.88              797.17                 7,579
+max/standard                    26.90              798.49                 7,593
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 ```

@@ -13,23 +13,23 @@ Each event page opens with time-integrated BP, MUSIC and compressive-sensing map
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-07 02:00:00 UTC
-AI dollars, estimated  $911.39 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.88 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              581.3350 core-h | now 0.2 busy | peak 51.9 | cap 50
-CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-07 02:10:00 UTC
+AI dollars, estimated  $912.72 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.90 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              581.4176 core-h | now 0.6 busy | peak 51.9 | cap 50
+CPU allocation         6 reserved (6 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           390.61 GB | cap 500 GB
-Phase                  Validating download time limits on the corrected 5,539-station list
-                       and testing spatial earthquake corrections.
+Project disk           390.75 GB | cap 500 GB
+Phase                  Download comparison published. Finishing the six-event
+                       earthquake-calibration review.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 9,562 figures | 2,198 movies | rebuilt
                        edition
-Current constraint     The complete catalog is published. The six-minute timeout comparison
-                       runs one setting at a time. Scientific jobs use the cached
-                       seismograms alongside it.
+Current constraint     Some earlier-event downloads stopped after an EarthScope timeout or
+                       HTTP 503 response. The incomplete earthquakes are resuming through
+                       the shared request queue.
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
