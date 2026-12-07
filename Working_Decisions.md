@@ -3,7 +3,7 @@
 ## 2026-12-06 23:59 UTC · Correct the Spanish waveform archive address
 
 <!-- Spain broadband route -->
-Four 10× control minutes returned 59 additional stations after correcting the Spanish archive address. The verified list now contains 5,539 stations. The 5,480-station test below used the original list. All 18 searches are being repeated on the wider list. [Four-minute check](validation/download-timeouts/fallback_archive_check.tsv) · [Timeout results](validation/download-timeouts/README.md)
+Four 10× control minutes returned 59 additional stations after correcting the Spanish archive address. The verified list now contains 5,539 stations. The 5,480-station test below used the original list. All 18 searches are being repeated on the wider list. [Four corrected 10× counts](validation/download-timeouts/control_minutes.tsv) · [Spanish stations](validation/download-timeouts/fallback_archive_check.tsv) · [Timeout results](validation/download-timeouts/README.md)
 
 ## 2026-12-06 23:54 UTC · Waveform download limits
 
@@ -38,7 +38,7 @@ At Mandalay the old West Asia overview showed a pairwise MCCC of 0.22. The small
 
 | Decision | Evidence or current test |
 |---|---|
-| Double and triple **all** download time limits, including the whole search. Compare 280, 560 and 840 s on the same six minutes and station list. | The four older 10× minutes returned 5,480 stations. The all-limits comparison is complete. [Baseline counts](validation/download-timeouts/control_minutes.tsv) · [Timeout experiment](validation/download-timeouts/README.md) |
+| Double and triple **all** download time limits, including the whole search. Compare 280, 560 and 840 s on the same six minutes and station list. | The original 10× list contained 5,480 stations. [Original baseline counts](validation/download-timeouts/original_5480_control_minutes.tsv) · [Timeout experiment](validation/download-timeouts/README.md) |
 | Try 12 nearby earthquakes and up to 100 stations per calibration earthquake. Use independent earthquakes to compare station travel times, one spatial shift and a map of shifts. | Tested two arrays each for Gorkha, Wenchuan, Haiti, Tohoku, Denali and Mandalay. [Six mainshocks and two arrays per earthquake](validation/location-corrections/README.md). [Earlier location tests](validation/sebp/README.md) |
 | Use third-root BP in the station-weight and correction comparisons. MUSIC has its own spectral estimator. Show the effect of each option on the same mainshock stations. | [Weights and corrections](validation/station-treatments/README.md) · [Stacking roots](validation/bp-roots/README.md) |
 | Report calculated W-phase Mw to two decimal places. At Maule the +20, +30 and +45 min estimates are 8.71, 8.68 and 8.76. Positive variance reduction means the inversion explains some of the waveform variance. | [Maule W-phase fits](catalog_results/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) · [Variance reduction](guides/wphase.md) |
