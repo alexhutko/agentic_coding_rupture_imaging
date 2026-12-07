@@ -1,5 +1,9 @@
 # Working decisions
 
+## 2026-12-07 02:42 UTC · Extended calibration search
+
+Among the withheld Tohoku BP locations, 20 of 28 in Europe and 12 of 21 in North America had three other calibration earthquakes within 100 km. The figures also compare the errors from station travel times, one map shift and locally smoothed shifts on both arrays for all six mainshocks. Wenchuan yielded 13 independent BP locations in Europe and 12 in Alaska. [Errors on common earthquakes](validation/location-corrections/extended/same_earthquake_errors.png) [Six-event figure](validation/location-corrections/extended/withheld_location_errors.png) · [Calibration earthquake spacing](validation/location-corrections/extended/calibration_earthquake_density.png) · [Mainshock results](validation/location-corrections/extended/README.md)
+
 ## 2026-12-07 02:24 UTC · Compare Tohoku corrections on the same earthquakes
 
 <!-- matched Tohoku location corrections -->

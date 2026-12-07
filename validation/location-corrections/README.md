@@ -32,3 +32,5 @@ The local map averages apparent-to-catalog displacement vectors with Gaussian we
 · [Additional Maule calibration](Maule/NA_az345/README.md)
 · [Additional Wharton calibration](Wharton/EU_az325/README.md)
 · [Additional Illapel calibration](Illapel/NA_az345/README.md)
+
+[Additional recorded earthquakes and the wider calibration search](extended/README.md)
