@@ -1,5 +1,10 @@
 # Working decisions
 
+## 2026-12-07 01:23 UTC · Bulk waveform errors after a successful control
+
+<!-- archive bulk errors after a successful control -->
+For November 28 at 00:00 UTC, EarthScope returned the control waveform at all three settings. It then reached the three-error limit in the 280 and 560 s searches. Across all archives, 3,342, 2,664 and 5,274 stations returned at 280, 560 and 840 s. [Archives and skipped requests](validation/download-timeouts/archive_stops.tsv)
+
 <!-- corrected-roster-progress -->
 **Corrected download test in progress.** All three limits have been checked for 4 of six minutes. On 2026-11-28 at 12:00 UTC, 4,978, 5,303 and 2,659 stations returned with 280, 560 and 840 s. [Corrected archive check](validation/download-timeouts/fallback_archive_check.tsv)
 <!-- end-corrected-roster-progress -->
