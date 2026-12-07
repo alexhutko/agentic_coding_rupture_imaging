@@ -3,7 +3,7 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-07 04:50:00 UTC
+RUPTURE IMAGING   2026-12-07 05:00:00 UTC
 AI dollars, estimated  $920.16 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.11 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              582.4491 core-h | now 0.0 busy | peak 51.9 | cap 50
