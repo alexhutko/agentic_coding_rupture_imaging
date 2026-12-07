@@ -5,15 +5,15 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-07 01:50:00 UTC
-AI dollars, estimated  $909.33 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              581.3083 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-07 02:00:00 UTC
+AI dollars, estimated  $911.39 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.88 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              581.3350 core-h | now 0.2 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           390.55 GB | cap 500 GB
-AI estimate through    2026-12-07 01:49:04 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           390.61 GB | cap 500 GB
+AI estimate through    2026-12-07 01:59:13 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -46,9 +46,11 @@ Questions for operator  No investigator decision is needed for the current tests
                        Current_sticking_points.md
 Validating download time limits on the corrected 5,539-station list and testing spatial
                        earthquake corrections.
-The original 5,480 stations yielded 5,387, 5,391 and 5,391 distinct sites. Correcting
-    the
-                       Spanish archive identified 59 more control stations.
+The corrected 5,539-station test returned 5,334, 5,449 and 5,449 distinct stations at
+    280,
+                       560 and 840 seconds; EarthScope returned the control before all
+    18
+                       searches.
 Next milestone         Repeat 18 searches on the 5,539 verified stations. The six-event
                        calibration and its denser Tohoku test use separate earthquake
     data.
@@ -62,21 +64,21 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.85              795.10                 7,558
+max/standard                    26.88              797.17                 7,579
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-07 01:50:00 UTC
-AI dollars, estimated  $909.33 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              581.3083 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-07 02:00:00 UTC
+AI dollars, estimated  $911.39 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.88 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              581.3350 core-h | now 0.2 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           390.55 GB | cap 500 GB
-AI estimate through    2026-12-07 01:49:04 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           390.61 GB | cap 500 GB
+AI estimate through    2026-12-07 01:59:13 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -109,9 +111,11 @@ Questions for operator  No investigator decision is needed for the current tests
                        Current_sticking_points.md
 Validating download time limits on the corrected 5,539-station list and testing spatial
                        earthquake corrections.
-The original 5,480 stations yielded 5,387, 5,391 and 5,391 distinct sites. Correcting
-    the
-                       Spanish archive identified 59 more control stations.
+The corrected 5,539-station test returned 5,334, 5,449 and 5,449 distinct stations at
+    280,
+                       560 and 840 seconds; EarthScope returned the control before all
+    18
+                       searches.
 Next milestone         Repeat 18 searches on the 5,539 verified stations. The six-event
                        calibration and its denser Tohoku test use separate earthquake
     data.
@@ -125,7 +129,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.85              795.10                 7,558
+max/standard                    26.88              797.17                 7,579
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -144,15 +148,15 @@ both travel-time models on all six reference earthquakes.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-07 01:50:00 UTC
-AI dollars, estimated  $909.33 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              581.3083 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-07 02:00:00 UTC
+AI dollars, estimated  $911.39 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.88 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              581.3350 core-h | now 0.2 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           390.55 GB | cap 500 GB
-AI estimate through    2026-12-07 01:49:04 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           390.61 GB | cap 500 GB
+AI estimate through    2026-12-07 01:59:13 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -185,9 +189,11 @@ Questions for operator  No investigator decision is needed for the current tests
                        Current_sticking_points.md
 Validating download time limits on the corrected 5,539-station list and testing spatial
                        earthquake corrections.
-The original 5,480 stations yielded 5,387, 5,391 and 5,391 distinct sites. Correcting
-    the
-                       Spanish archive identified 59 more control stations.
+The corrected 5,539-station test returned 5,334, 5,449 and 5,449 distinct stations at
+    280,
+                       560 and 840 seconds; EarthScope returned the control before all
+    18
+                       searches.
 Next milestone         Repeat 18 searches on the 5,539 verified stations. The six-event
                        calibration and its denser Tohoku test use separate earthquake
     data.
@@ -201,7 +207,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.85              795.10                 7,558
+max/standard                    26.88              797.17                 7,579
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -218,28 +224,27 @@ same mainshock station lists.
 Full BP and MUSIC comparisons now show both trace treatments, both station weights and
 both travel-time models on all six reference earthquakes.
 
+The corrected 5,539-station test returned 5,334, 5,449 and 5,449 distinct stations at
+280, 560 and 840 seconds; EarthScope returned the control before all 18 searches.
+
 The original 5,480 stations yielded 5,387, 5,391 and 5,391 distinct sites. Correcting
 the Spanish archive identified 59 more control stations.
 
 The 10× control used four earlier one-minute downloads, with 2,800 s for each search.
 The six matched minutes use the same station list with 280, 560 and 840 s and
 alternating request order.
-
-The additional recorded Tohoku earthquakes gave 13 usable locations in Europe and 11
-in North America. No withheld earthquake had three others within 100 km. Three smaller
-search areas will test a denser geometry.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-07 01:50:00 UTC
-AI dollars, estimated  $909.33 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 26.85 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              581.3083 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         2 reserved (2 nice + 0 non-nice) | 50.0 available incl. reserved
+RUPTURE IMAGING   2026-12-07 02:00:00 UTC
+AI dollars, estimated  $911.39 cumulative | cap $1000 | Astra 6.2
+AI time, estimated     max/standard 26.88 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Local CPU              581.3350 core-h | now 0.2 busy | peak 51.9 | cap 50
+CPU allocation         4 reserved (4 nice + 0 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           390.55 GB | cap 500 GB
-AI estimate through    2026-12-07 01:49:04 UTC | unpriced or missing 0
-Active worker groups   1 | within limits | reasoning floor xhigh; validation and
+Project disk           390.61 GB | cap 500 GB
+AI estimate through    2026-12-07 01:59:13 UTC | unpriced or missing 0
+Active worker groups   2 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -272,9 +277,11 @@ Questions for operator  No investigator decision is needed for the current tests
                        Current_sticking_points.md
 Validating download time limits on the corrected 5,539-station list and testing spatial
                        earthquake corrections.
-The original 5,480 stations yielded 5,387, 5,391 and 5,391 distinct sites. Correcting
-    the
-                       Spanish archive identified 59 more control stations.
+The corrected 5,539-station test returned 5,334, 5,449 and 5,449 distinct stations at
+    280,
+                       560 and 840 seconds; EarthScope returned the control before all
+    18
+                       searches.
 Next milestone         Repeat 18 searches on the 5,539 verified stations. The six-event
                        calibration and its denser Tohoku test use separate earthquake
     data.
@@ -288,7 +295,7 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 BP stacking roots      1,840/1,840 arrays compared at N=1, 2 and 3.
 
 AI effort / service       Active hours       Estimated USD      Priced responses
-max/standard                    26.85              795.10                 7,558
+max/standard                    26.88              797.17                 7,579
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
 
@@ -305,16 +312,15 @@ same mainshock station lists.
 Full BP and MUSIC comparisons now show both trace treatments, both station weights and
 both travel-time models on all six reference earthquakes.
 
+The corrected 5,539-station test returned 5,334, 5,449 and 5,449 distinct stations at
+280, 560 and 840 seconds; EarthScope returned the control before all 18 searches.
+
 The original 5,480 stations yielded 5,387, 5,391 and 5,391 distinct sites. Correcting
 the Spanish archive identified 59 more control stations.
 
 The 10× control used four earlier one-minute downloads, with 2,800 s for each search.
 The six matched minutes use the same station list with 280, 560 and 840 s and
 alternating request order.
-
-The additional recorded Tohoku earthquakes gave 13 usable locations in Europe and 11
-in North America. No withheld earthquake had three others within 100 km. Three smaller
-search areas will test a denser geometry.
 
 The six test minutes returned 5,387, 5,391 and 5,391 stations at 280, 560 and 840 s.
 Changes relative to 280 s were +0.07% and +0.07%.
