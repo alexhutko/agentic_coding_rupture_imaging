@@ -1,0 +1,73 @@
+earthquake	array	method	correction	imaged_earthquakes	independent_predictions	median_change_km	locations_improved
+Gorkha	EU_az315	BP	station_time	5	4	7.434298339286632	0
+Gorkha	EU_az315	BP	static	5	5	-1.4760332232020978	3
+Gorkha	EU_az315	BP	smooth	5	4	0.9179564187949989	1
+Gorkha	EU_az315	MUSIC	station_time	5	5	12.895101587498235	2
+Gorkha	EU_az315	MUSIC	static	5	5	-1.813786078488011	5
+Gorkha	EU_az315	MUSIC	smooth	5	4	-3.1908878369942872	3
+Gorkha	AU_az130	BP	station_time	1	0		0
+Gorkha	AU_az130	BP	static	1	0		0
+Gorkha	AU_az130	BP	smooth	1	0		0
+Gorkha	AU_az130	MUSIC	station_time	1	0		0
+Gorkha	AU_az130	MUSIC	static	1	0		0
+Gorkha	AU_az130	MUSIC	smooth	1	0		0
+Wenchuan	EU_az320	BP	station_time	13	13	1.1848284617815894	6
+Wenchuan	EU_az320	BP	static	13	13	-0.4691872817926033	8
+Wenchuan	EU_az320	BP	smooth	13	12	-1.725592762359467	8
+Wenchuan	EU_az320	MUSIC	station_time	13	13	-2.739275130577238	9
+Wenchuan	EU_az320	MUSIC	static	13	13	-2.855911931570322	10
+Wenchuan	EU_az320	MUSIC	smooth	13	10	-1.1459442492244012	7
+Wenchuan	AK_az020	BP	station_time	12	12	2.569910778521922	5
+Wenchuan	AK_az020	BP	static	12	12	-0.05405845526775366	7
+Wenchuan	AK_az020	BP	smooth	12	9	-1.528802167239504	5
+Wenchuan	AK_az020	MUSIC	station_time	12	12	1.6782136214338994	5
+Wenchuan	AK_az020	MUSIC	static	12	12	1.876335214312833	4
+Wenchuan	AK_az020	MUSIC	smooth	12	11	-0.4334835765379763	7
+Haiti	EU_az045	BP	station_time	2	0		0
+Haiti	EU_az045	BP	static	2	2	4.9020548573501745	0
+Haiti	EU_az045	BP	smooth	2	0		0
+Haiti	EU_az045	MUSIC	station_time	2	0		0
+Haiti	EU_az045	MUSIC	static	2	2	-12.451114464203766	2
+Haiti	EU_az045	MUSIC	smooth	2	0		0
+Haiti	AK_az320	BP	station_time	2	0		0
+Haiti	AK_az320	BP	static	2	2	0.5331836613164906	1
+Haiti	AK_az320	BP	smooth	2	0		0
+Haiti	AK_az320	MUSIC	station_time	2	0		0
+Haiti	AK_az320	MUSIC	static	2	2	-12.68160781822201	2
+Haiti	AK_az320	MUSIC	smooth	2	0		0
+Tohoku	EU_az330	BP	station_time	28	28	-16.588021651933396	24
+Tohoku	EU_az330	BP	static	28	28	-19.560095903397233	25
+Tohoku	EU_az330	BP	smooth	28	17	-16.977886019843446	16
+Tohoku	EU_az330	MUSIC	station_time	28	28	-15.681319567172684	25
+Tohoku	EU_az330	MUSIC	static	28	28	-19.720180517876564	26
+Tohoku	EU_az330	MUSIC	smooth	28	20	-17.73067855081791	19
+Tohoku	NA_az040	BP	station_time	21	21	-14.740989218166522	18
+Tohoku	NA_az040	BP	static	21	21	-21.009561133325644	16
+Tohoku	NA_az040	BP	smooth	21	12	-12.48018977899649	10
+Tohoku	NA_az040	MUSIC	station_time	21	21	-14.87162111025854	18
+Tohoku	NA_az040	MUSIC	static	21	21	-16.693093069237552	18
+Tohoku	NA_az040	MUSIC	smooth	21	12	-15.007242612578896	9
+Denali	EU_az020	BP	station_time	1	0		0
+Denali	EU_az020	BP	static	1	0		0
+Denali	EU_az020	BP	smooth	1	0		0
+Denali	EU_az020	MUSIC	station_time	1	0		0
+Denali	EU_az020	MUSIC	static	1	0		0
+Denali	EU_az020	MUSIC	smooth	1	0		0
+Denali	NA_az110	BP	station_time	1	0		0
+Denali	NA_az110	BP	static	1	0		0
+Denali	NA_az110	BP	smooth	1	0		0
+Denali	NA_az110	MUSIC	station_time	1	0		0
+Denali	NA_az110	MUSIC	static	1	0		0
+Denali	NA_az110	MUSIC	smooth	1	0		0
+Mandalay	EU_az320	BP	station_time	6	6	19.585219602874023	1
+Mandalay	EU_az320	BP	static	6	6	-1.0973319574971745	3
+Mandalay	EU_az320	BP	smooth	6	0		0
+Mandalay	EU_az320	MUSIC	station_time	6	6	16.843764759624694	1
+Mandalay	EU_az320	MUSIC	static	6	6	5.070650127941155	2
+Mandalay	EU_az320	MUSIC	smooth	6	0		0
+Mandalay	AK_az040	BP	station_time	7	7	-8.855851854748558	4
+Mandalay	AK_az040	BP	static	7	7	7.051727991503906	0
+Mandalay	AK_az040	BP	smooth	7	0		0
+Mandalay	AK_az040	MUSIC	station_time	7	7	9.676444970218316	1
+Mandalay	AK_az040	MUSIC	static	7	7	4.5933609768216215	3
+Mandalay	AK_az040	MUSIC	smooth	7	0		0
