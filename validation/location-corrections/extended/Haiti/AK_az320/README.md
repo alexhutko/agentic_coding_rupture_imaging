@@ -1,0 +1,13 @@
+# 2010-01-12  M7.0  Haiti · Alaska (N = 88)
+
+![Calibration earthquakes, independent location errors and mainshock rupture peaks](location_corrections.png)
+
+Each gray line in the middle panels joins the ordinary and corrected epicentral errors for one earthquake withheld from the fit. A smaller error indicates a better location. Purple shading shows where at least three calibration earthquakes constrain a spatial shift. Horizontal coordinates are relative to the mainshock hypocenter.
+
+We attempted 12 reviewed earthquakes. BP located 2 and retained 2 for estimating offsets. MUSIC located 2 and retained 2 for estimating offsets.
+
+[Full-size figure](location_corrections.pdf) · [Earthquakes and reasons for exclusion](selection.tsv)
+
+[All mainshocks](../../README.md)
+
+[Origin times, depths and magnitudes](../calibration_earthquakes.tsv)
