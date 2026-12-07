@@ -1,7 +1,7 @@
 # Working decisions
 
 <!-- corrected-roster-progress -->
-**Corrected download test in progress.** All three limits have been checked for 2 of six minutes. On 2026-11-27 at 12:00 UTC, 4,633, 5,273 and 5,273 stations returned with 280, 560 and 840 s. [Corrected archive check](validation/download-timeouts/fallback_archive_check.tsv)
+**Corrected download test in progress.** All three limits have been checked for 4 of six minutes. On 2026-11-28 at 12:00 UTC, 4,978, 5,303 and 2,659 stations returned with 280, 560 and 840 s. [Corrected archive check](validation/download-timeouts/fallback_archive_check.tsv)
 <!-- end-corrected-roster-progress -->
 
 ## 2026-12-06 23:59 UTC · Correct the Spanish waveform archive address
