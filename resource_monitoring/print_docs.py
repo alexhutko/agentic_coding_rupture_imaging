@@ -160,6 +160,9 @@ def print_docs(names):
             .replace("<!-- live -->", "")
             .replace("<!-- /live -->", "")
         )
+        if name == "Working_Decisions.md":
+            # Dated measurement markers belong to the publishing job and are hidden on GitHub.
+            text = re.sub(r"(?m)^<!--[^\n]*?-->[ \t]*\n?", "", text)
         if name == "README.md":
             text = re.sub(r"(?m)^</?details>|^<summary>.*?</summary>$", "", text)
         if name == "validation/mccc-review/README.md":
