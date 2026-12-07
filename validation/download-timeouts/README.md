@@ -25,6 +25,8 @@ Doubling the limits returned more than 1% additional stations in 5 of 6 minutes.
 
 Across the six minutes, 115 stations returned only at double in the comparison with standard, and 0 returned only at standard. An archive can answer differently on successive requests for the same historical data.
 
+At 2026-11-28 00:00 UTC, EarthScope reached the three-error limit during the 280 s and 560 s searches. The known waveform minute had succeeded before the search. Across all archives that minute, 3,342 stations returned at 280 s, 2,664 at 560 s and 5,274 at 840 s. [Archives that reached three errors](archive_stops.tsv)
+
 ## Which stations did we expect?
 
 We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned HHZ or BHZ samples in any of the four minutes. That gave **5,539 expected stations**. The **10× baseline** used 100 s to connect, 200 s waiting for data and 400 s to finish each waveform request. It allowed 600 s with no data and 2,800 s to start requests across all archives. The control is repeated once per UTC day. This comparison uses the list from 2026-12-06.
@@ -44,6 +46,8 @@ The six searches started 1,001 waveform requests at standard timeouts, 1,334 at 
 The original inventory shortened the Spanish waveform archive address. Four 10× control minutes at the corrected address recovered 59 additional stations. The original list had 5,480 stations and the revised list had 5,539. The two Spanish stations already on the original list returned data in all 18 searches. [Four-minute check for Spain](fallback_archive_check.tsv)
 
 On the original 5,480-station list, the 280, 560 and 840 s searches returned 5,387, 5,391 and 5,391 distinct stations. Longer waits mattered more for some individual minutes. On November 29 at 12:00 UTC, doubling recovered 519 stations, including 416 from Italy’s INGV archive. At the standard limits, that archive stopped after three request errors. [Original counts](original_5480_test_minutes.tsv) · [Stations recovered by archive](original_5480_extra_stations_by_archive.tsv) · [Original 10× control](original_5480_control_minutes.tsv)
+
+On the 5,480 stations shared by the two tests, the repeat returned 5,276, 5,391 and 5,391 stations. On the 59 added stations, it returned 58, 58 and 58. Both tests used the same historical minutes. The requests reached the archives at different times. [Original station list](original_5480_expected_stations.tsv)
 
 ## What happened when every search stopped at 280 seconds?
 
