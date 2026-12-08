@@ -5,11 +5,11 @@
 ```text
 1. High-level status
 
-RUPTURE IMAGING   2026-12-08 16:30:01 UTC
+RUPTURE IMAGING   2026-12-08 16:40:01 UTC
 AI dollars, estimated  $920.16 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.11 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              582.4491 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 49.9 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 6.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           391.14 GB | cap 500 GB
 AI estimate through    2026-12-07 02:50:51 UTC | unpriced or missing 0
@@ -70,11 +70,11 @@ xhigh/standard                   4.50              109.76                 1,015
 
 2. Project progress
 
-RUPTURE IMAGING   2026-12-08 16:30:01 UTC
+RUPTURE IMAGING   2026-12-08 16:40:01 UTC
 AI dollars, estimated  $920.16 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.11 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              582.4491 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 49.9 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 6.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           391.14 GB | cap 500 GB
 AI estimate through    2026-12-07 02:50:51 UTC | unpriced or missing 0
@@ -149,11 +149,11 @@ errors.
 
 3. Detailed status and measurements
 
-RUPTURE IMAGING   2026-12-08 16:30:01 UTC
+RUPTURE IMAGING   2026-12-08 16:40:01 UTC
 AI dollars, estimated  $920.16 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.11 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              582.4491 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 49.9 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 6.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           391.14 GB | cap 500 GB
 AI estimate through    2026-12-07 02:50:51 UTC | unpriced or missing 0
@@ -235,11 +235,11 @@ North America when each Tohoku BP location was withheld.
 
 4. Very detailed status, decisions and assumptions
 
-RUPTURE IMAGING   2026-12-08 16:30:01 UTC
+RUPTURE IMAGING   2026-12-08 16:40:01 UTC
 AI dollars, estimated  $920.16 cumulative | cap $1000 | Astra 6.2
 AI time, estimated     max/standard 27.11 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
 Local CPU              582.4491 core-h | now 0.0 busy | peak 51.9 | cap 50
-CPU allocation         0 reserved (0 nice + 0 non-nice) | 49.9 available incl. reserved
+CPU allocation         0 reserved (0 nice + 0 non-nice) | 6.3 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
 Project disk           391.14 GB | cap 500 GB
 AI estimate through    2026-12-07 02:50:51 UTC | unpriced or missing 0
