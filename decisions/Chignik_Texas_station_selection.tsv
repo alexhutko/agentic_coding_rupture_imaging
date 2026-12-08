@@ -1,0 +1,134 @@
+network.station	latitude_deg	longitude_deg	epicentral_distance_deg	source_azimuth_deg	downloaded_channel	recorded_outcome	P_SNR	early_window_lag_s	longer_window_lag_s
+2T.EF51	28.78970	-98.49790	49.57	97.05	2T.EF51.00.HHZ	low-band CC below 0.55	367.9	NA	NA
+2T.EF52	28.84362	-98.20175	49.70	96.74	2T.EF52.00.HHZ	ambiguous first P arrival	534.8	1.2621	0.2571
+2T.EF53	29.05510	-97.80440	49.76	96.21	2T.EF53.00.HHZ	ambiguous first P arrival	665.4	1.2013	0.1628
+2T.EF54	29.15770	-97.63010	49.78	95.98	2T.EF54.00.HHZ	ambiguous first P arrival	318.4	1.1948	0.2972
+2T.EF55	29.26280	-97.41530	49.82	95.70	2T.EF55.00.HHZ	ambiguous first P arrival	438.2	1.2916	0.3213
+2T.EF56	29.58280	-97.18940	49.71	95.23	2T.EF56.00.HHZ	ambiguous first P arrival	543.1	1.2002	0.2135
+2T.EF58	28.83650	-98.72300	49.41	97.21	2T.EF58.00.HHZ	low-band CC below 0.55	399.3	NA	NA
+2T.EF59	28.95010	-98.41910	49.49	96.84	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF61	29.12530	-97.98340	49.61	96.31	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF62	29.36510	-97.68500	49.59	95.85	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF63	29.57560	-97.46370	49.56	95.48	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF64	29.73970	-97.31280	49.52	95.20	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF65	29.67160	-96.98050	49.76	94.98	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF66	29.35100	-97.12390	49.92	95.37	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF67	29.12980	-97.36820	49.95	95.77	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF68	28.76850	-97.98930	49.87	96.62	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF69	28.63380	-98.28020	49.81	96.99	2T.EF69.00.HHZ	ambiguous first P arrival	263.3	1.3348	0.3525
+2T.EF71	28.62810	-98.04390	49.95	96.78	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF72	28.86060	-97.59140	50.03	96.19	2T.EF72.00.HHZ	ambiguous first P arrival	337.0	1.3515	0.3461
+2T.EF73	28.98260	-97.89660	49.76	96.36	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF74	28.43760	-98.42420	49.88	97.28	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF75	28.69330	-97.83200	50.02	96.54	NA	no continuous P record with matching response	NA	NA	NA
+2T.EF76	28.52030	-98.19470	49.95	97.01	NA	no continuous P record with matching response	NA	NA	NA
+GM.NMP41	32.00509	-103.59647	44.26	98.73	NA	download time limit reached	NA	NA	NA
+GM.NMP51	32.00448	-103.42168	44.36	98.57	NA	download time limit reached	NA	NA	NA
+HZ.MBBB1	32.24625	-101.89107	45.05	96.97	NA	download time limit reached	NA	NA	NA
+HZ.MBBB6	31.91720	-101.92309	45.27	97.31	NA	download time limit reached	NA	NA	NA
+IM.TX31	29.33430	-103.66770	46.24	101.25	NA	download time limit reached	NA	NA	NA
+IM.TX32	29.33400	-103.66770	46.24	101.25	NA	download time limit reached	NA	NA	NA
+IU.HKT	29.96478	-95.83812	50.19	93.75	NA	download time limit reached	NA	NA	NA
+N4.735B	28.85530	-97.80820	49.91	96.39	NA	download time limit reached	NA	NA	NA
+N4.ABTX	32.62380	-99.64310	46.05	94.64	NA	download time limit reached	NA	NA	NA
+N4.MSTX	33.96960	-102.77240	43.28	96.08	NA	download time limit reached	NA	NA	NA
+N4.WHTX	31.99130	-97.45610	47.76	93.35	NA	download time limit reached	NA	NA	NA
+N4.Z35B	33.33090	-97.25300	46.89	91.95	NA	download time limit reached	NA	NA	NA
+N4.Z38B	33.25990	-94.98520	48.24	90.13	NA	download time limit reached	NA	NA	NA
+SS.DAL	32.84640	-96.78430	47.51	92.00	NA	download time limit reached	NA	NA	NA
+TX.237B	32.00150	-95.80840	48.69	91.95	NA	download time limit reached	NA	NA	NA
+TX.435B	30.78270	-97.58500	48.58	94.53	NA	download time limit reached	NA	NA	NA
+TX.833A	28.32360	-99.39390	49.42	98.23	NA	download time limit reached	NA	NA	NA
+TX.ALPN	30.37448	-103.63852	45.46	100.29	NA	download time limit reached	NA	NA	NA
+TX.APMT	33.32512	-100.12155	45.26	94.39	NA	download time limit reached	NA	NA	NA
+TX.BRDY	31.28587	-98.99945	47.40	95.31	NA	download time limit reached	NA	NA	NA
+TX.CRHG	32.28884	-94.22517	49.38	90.38	NA	download time limit reached	NA	NA	NA
+TX.DKNS	33.66653	-100.92365	44.55	94.76	NA	download time limit reached	NA	NA	NA
+TX.DRIO	29.42311	-100.61888	47.89	98.39	NA	download time limit reached	NA	NA	NA
+TX.DRZT	36.44401	-100.29688	42.92	91.44	NA	download time limit reached	NA	NA	NA
+TX.EF02	28.77550	-98.53110	49.56	97.09	NA	download time limit reached	NA	NA	NA
+TX.EF03	28.94704	-97.98036	49.74	96.46	NA	download time limit reached	NA	NA	NA
+TX.EF04	29.21003	-97.78986	49.65	96.07	NA	download time limit reached	NA	NA	NA
+TX.EF05	28.98988	-97.51790	49.97	96.02	NA	download time limit reached	NA	NA	NA
+TX.ET01	31.46512	-94.36497	49.91	91.21	NA	download time limit reached	NA	NA	NA
+TX.FLRS	29.12809	-98.38039	49.38	96.66	NA	download time limit reached	NA	NA	NA
+TX.FW01	32.68405	-96.87833	47.58	92.23	NA	download time limit reached	NA	NA	NA
+TX.FW02	32.95020	-97.34225	47.12	92.37	NA	download time limit reached	NA	NA	NA
+TX.FW04	32.84763	-96.92325	47.43	92.12	NA	download time limit reached	NA	NA	NA
+TX.FW05	32.98867	-96.74708	47.43	91.84	NA	download time limit reached	NA	NA	NA
+TX.FW06	32.97256	-97.55693	46.98	92.53	NA	download time limit reached	NA	NA	NA
+TX.FW07	32.70247	-97.78609	47.05	92.98	NA	download time limit reached	NA	NA	NA
+TX.FW09	32.92282	-96.91392	47.38	92.04	NA	download time limit reached	NA	NA	NA
+TX.FW11	32.72273	-97.12787	47.41	92.40	NA	download time limit reached	NA	NA	NA
+TX.FW12	32.49908	-97.14876	47.56	92.63	NA	download time limit reached	NA	NA	NA
+TX.FW13	32.35172	-97.43112	47.51	93.00	NA	download time limit reached	NA	NA	NA
+TX.FW14	32.39910	-97.19230	47.61	92.75	NA	download time limit reached	NA	NA	NA
+TX.FW15	32.70440	-97.36950	47.28	92.62	NA	download time limit reached	NA	NA	NA
+TX.FW16	32.48187	-96.89716	47.72	92.43	NA	download time limit reached	NA	NA	NA
+TX.HBVL	27.06499	-98.66963	50.79	98.63	NA	download time limit reached	NA	NA	NA
+TX.HNDO	29.52880	-99.28081	48.56	97.11	NA	download time limit reached	NA	NA	NA
+TX.HNVL	30.75643	-95.46666	49.81	92.75	NA	download time limit reached	NA	NA	NA
+TX.INDO	28.46725	-100.29834	48.80	98.92	NA	download time limit reached	NA	NA	NA
+TX.MB01	31.66773	-102.08291	45.37	97.68	NA	download time limit reached	NA	NA	NA
+TX.MB02	31.19806	-102.03791	45.75	98.08	NA	download time limit reached	NA	NA	NA
+TX.MB04	32.62542	-102.48802	44.43	97.14	NA	download time limit reached	NA	NA	NA
+TX.MB05	32.62654	-101.85972	44.79	96.58	NA	download time limit reached	NA	NA	NA
+TX.MB06	31.97798	-101.79998	45.30	97.14	NA	download time limit reached	NA	NA	NA
+TX.MB07	32.00061	-102.25277	45.03	97.52	NA	download time limit reached	NA	NA	NA
+TX.MB09	32.33910	-101.82000	45.02	96.82	NA	download time limit reached	NA	NA	NA
+TX.MB10	32.26510	-101.79200	45.09	96.86	NA	download time limit reached	NA	NA	NA
+TX.MLDN	29.78275	-97.06863	49.63	94.96	NA	download time limit reached	NA	NA	NA
+TX.MNHN	31.34023	-102.76141	45.23	98.60	NA	download time limit reached	NA	NA	NA
+TX.ODSA	32.12009	-102.54913	44.77	97.68	NA	download time limit reached	NA	NA	NA
+TX.OZNA	30.92195	-101.12708	46.47	97.51	NA	download time limit reached	NA	NA	NA
+TX.PB01	30.94367	-103.78112	44.95	99.90	NA	download time limit reached	NA	NA	NA
+TX.PB03	31.08384	-103.51395	45.00	99.52	NA	download time limit reached	NA	NA	NA
+TX.PB04	31.18697	-103.26940	45.06	99.20	NA	download time limit reached	NA	NA	NA
+TX.PB05	30.91978	-103.32470	45.23	99.50	NA	download time limit reached	NA	NA	NA
+TX.PB06	31.64720	-103.21825	44.74	98.73	NA	download time limit reached	NA	NA	NA
+TX.PB08	30.89174	-102.90736	45.49	99.14	NA	download time limit reached	NA	NA	NA
+TX.PB09	31.77415	-104.30144	44.04	99.60	NA	download time limit reached	NA	NA	NA
+TX.PB10	31.28361	-103.75459	44.71	99.56	NA	download time limit reached	NA	NA	NA
+TX.PB11	31.93553	-104.03412	44.07	99.20	NA	download time limit reached	NA	NA	NA
+TX.PB12	31.21330	-103.95770	44.65	99.81	NA	download time limit reached	NA	NA	NA
+TX.PB13	31.55420	-103.84580	44.46	99.39	NA	download time limit reached	NA	NA	NA
+TX.PB14	31.12932	-103.15110	45.17	99.15	NA	download time limit reached	NA	NA	NA
+TX.PB16	31.12496	-103.25200	45.12	99.24	NA	download time limit reached	NA	NA	NA
+TX.PB17	30.99675	-103.15182	45.27	99.27	NA	download time limit reached	NA	NA	NA
+TX.PB18	31.20084	-103.19960	45.09	99.13	NA	download time limit reached	NA	NA	NA
+TX.PB19	31.30309	-103.09970	45.07	98.94	NA	download time limit reached	NA	NA	NA
+TX.PB21	31.34192	-103.06216	45.06	98.87	NA	download time limit reached	NA	NA	NA
+TX.PB22	31.21166	-103.07692	45.15	99.00	NA	download time limit reached	NA	NA	NA
+TX.PB28	31.66864	-104.50077	44.01	99.88	NA	download time limit reached	NA	NA	NA
+TX.PB29	31.75299	-104.51445	43.93	99.81	NA	download time limit reached	NA	NA	NA
+TX.PB30	31.28040	-103.32270	44.96	99.16	NA	download time limit reached	NA	NA	NA
+TX.PB32	31.10306	-103.37278	45.06	99.37	NA	download time limit reached	NA	NA	NA
+TX.PB33	31.53493	-104.05405	44.36	99.60	NA	download time limit reached	NA	NA	NA
+TX.PB34	31.67667	-104.03778	44.26	99.45	NA	download time limit reached	NA	NA	NA
+TX.PCOS	31.40892	-103.51015	44.76	99.22	NA	download time limit reached	NA	NA	NA
+TX.PECS	31.37045	-103.86697	44.59	99.58	NA	download time limit reached	NA	NA	NA
+TX.PH02	35.39086	-101.94743	42.73	93.93	NA	download time limit reached	NA	NA	NA
+TX.PH03	35.35740	-101.55140	42.97	93.62	NA	download time limit reached	NA	NA	NA
+TX.PLPT	32.81276	-98.31578	46.66	93.33	NA	download time limit reached	NA	NA	NA
+TX.POST	33.06620	-101.50105	44.66	95.85	NA	download time limit reached	NA	NA	NA
+TX.RTBA	36.43795	-102.73743	41.53	93.52	NA	download time limit reached	NA	NA	NA
+TX.SAND	29.95471	-102.12331	46.64	99.28	NA	download time limit reached	NA	NA	NA
+TX.SGCY	31.91436	-101.12639	45.73	96.60	NA	download time limit reached	NA	NA	NA
+TX.SMWD	35.10455	-100.24248	43.90	92.76	NA	download time limit reached	NA	NA	NA
+TX.SN02	32.86452	-100.91106	45.15	95.52	NA	download time limit reached	NA	NA	NA
+TX.SN03	32.92429	-100.94118	45.09	95.49	NA	download time limit reached	NA	NA	NA
+TX.SN04	32.89878	-100.86952	45.15	95.45	NA	download time limit reached	NA	NA	NA
+TX.SN07	33.09092	-100.89172	44.99	95.29	NA	download time limit reached	NA	NA	NA
+TX.SN08	32.78258	-101.06072	45.12	95.73	NA	download time limit reached	NA	NA	NA
+TX.SN09	32.67297	-100.73941	45.39	95.55	NA	download time limit reached	NA	NA	NA
+TX.SN10	33.04918	-100.72388	45.12	95.18	NA	download time limit reached	NA	NA	NA
+TX.SNAG	31.51818	-94.17877	49.98	91.01	NA	download time limit reached	NA	NA	NA
+TX.TREL	32.73039	-96.08933	47.99	91.52	NA	download time limit reached	NA	NA	NA
+TX.VHRN	30.78674	-104.98519	44.40	101.16	NA	download time limit reached	NA	NA	NA
+TX.WTFS	33.76622	-98.46455	45.88	92.56	NA	download time limit reached	NA	NA	NA
+US.AMTX	34.88370	-101.68080	43.24	94.21	NA	download time limit reached	NA	NA	NA
+US.JCT	30.47940	-99.80220	47.55	96.73	NA	download time limit reached	NA	NA	NA
+US.KVTX	27.54590	-97.89290	50.86	97.55	NA	download time limit reached	NA	NA	NA
+US.MNTX	31.69850	-105.38210	43.49	100.67	NA	download time limit reached	NA	NA	NA
+US.NATX	31.75980	-94.66100	49.52	91.20	NA	download time limit reached	NA	NA	NA
+ZW.IFDF	32.77560	-96.90440	47.50	92.17	NA	download time limit reached	NA	NA	NA

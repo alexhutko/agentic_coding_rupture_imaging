@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-08 18:11 UTC · Texas stations for the 2021 Chignik earthquake
+
+All 133 Texas stations in the federated inventory lay inside this array’s azimuth window (55°–105°) at distances of 41.5°–50.9°. The 280 s download limit expired for 110, including all 90 stations of network TX. For 14 more, the archive returned no continuous P record with a matching response. Nine stations from network 2T reached alignment, all with SNR above 260. Two fell below the 0.55 low-frequency correlation threshold. At the other seven, the early and longer first-P windows gave shifts differing by 0.90–1.04 s. The regional limit is 0.35 s. None reached the 10 km spacing test. [Texas station outcomes](decisions/Chignik_Texas_station_selection.tsv)
+
+Across the array, all 129 assigned records passed the SNR and continuity checks, 90 passed the P-wave checks, and 86 remained after thinning. BP, MUSIC and CS used those same 86 stations. [Published station map and seismograms](catalog_comparisons/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/NA_az080/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_NA_az080_stations_and_P.pdf) · [Station selection](guides/station-selection.md)
+
 ## 2026-12-07 02:42 UTC · Extended calibration search
 
 Among the withheld Tohoku BP locations, 20 of 28 in Europe and 12 of 21 in North America had three other calibration earthquakes within 100 km. The figures also compare the errors from station travel times, one map shift and locally smoothed shifts on both arrays for all six mainshocks. Wenchuan yielded 13 independent BP locations in Europe and 12 in Alaska. [Errors on common earthquakes](validation/location-corrections/extended/same_earthquake_errors.png) [Six-event figure](validation/location-corrections/extended/withheld_location_errors.png) · [Calibration earthquake spacing](validation/location-corrections/extended/calibration_earthquake_density.png) · [Mainshock results](validation/location-corrections/extended/README.md)
