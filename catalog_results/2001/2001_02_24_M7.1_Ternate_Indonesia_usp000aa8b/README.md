@@ -6,6 +6,29 @@ Origin 2001-02-24T07:23:48.730000Z at 1.271°, 126.249°, depth 35.0 km. [USGS e
 
 Station coverage for the M7.1 Ternate Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ternate_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 414 |
+| Stations with a usable record | 241 (58.2%) |
+| Stations without a usable record | 173 (41.8%) |
+| Stations used in the images | 171 |
+| From EarthScope | 191 (79.3%) |
+| From other data centers | 50 (20.7%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 191 | 79.3% |
+| EPOS-France | 30 | 12.4% |
+| GEOFON | 20 | 8.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

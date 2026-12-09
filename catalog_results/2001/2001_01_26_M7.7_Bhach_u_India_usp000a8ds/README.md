@@ -6,6 +6,35 @@ Origin 2001-01-26T03:16:40.500000Z at 23.419°, 70.232°, depth 16.0 km. [USGS e
 
 Station coverage for the M7.7 Bhach u India earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bhach_u_India_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 650 |
+| Stations with a usable record | 321 (49.4%) |
+| Stations without a usable record | 329 (50.6%) |
+| Stations used in the images | 251 |
+| From EarthScope | 155 (48.3%) |
+| From other data centers | 166 (51.7%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 155 | 48.3% |
+| GEOFON | 88 | 27.4% |
+| BGR | 24 | 7.5% |
+| ETH Zurich | 21 | 6.5% |
+| EPOS-France | 13 | 4.0% |
+| University of Bergen | 12 | 3.7% |
+| INGV | 4 | 1.2% |
+| ORFEUS | 3 | 0.9% |
+| 1 other | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

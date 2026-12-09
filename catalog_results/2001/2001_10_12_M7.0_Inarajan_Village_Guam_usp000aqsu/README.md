@@ -6,6 +6,31 @@ Origin 2001-10-12T15:02:16.840000Z at 12.686°, 144.980°, depth 37.0 km. [USGS 
 
 Station coverage for the M7.0 Inarajan Village Guam earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Inarajan_Village_Guam_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 728 |
+| Stations with a usable record | 228 (31.3%) |
+| Stations without a usable record | 500 (68.7%) |
+| Stations used in the images | 135 |
+| From EarthScope | 175 (76.8%) |
+| From other data centers | 53 (23.2%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 175 | 76.8% |
+| EPOS-France | 26 | 11.4% |
+| NCEDC | 20 | 8.8% |
+| GEOFON | 5 | 2.2% |
+| University of Bergen | 2 | 0.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,30 @@ Origin 2001-02-13T19:28:30.260000Z at -4.680°, 102.562°, depth 36.0 km. [USGS 
 
 Station coverage for the M7.4 Bengkulu Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bengkulu_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 463 |
+| Stations with a usable record | 293 (63.3%) |
+| Stations without a usable record | 170 (36.7%) |
+| Stations used in the images | 155 |
+| From EarthScope | 195 (66.6%) |
+| From other data centers | 98 (33.4%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 195 | 66.6% |
+| GEOFON | 69 | 23.5% |
+| EPOS-France | 28 | 9.6% |
+| University of Bergen | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

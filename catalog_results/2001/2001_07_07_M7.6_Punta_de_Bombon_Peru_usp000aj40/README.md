@@ -6,6 +6,30 @@ Origin 2001-07-07T09:38:43.520000Z at -17.543°, -72.077°, depth 33.0 km. [USGS
 
 Station coverage for the M7.6 Punta de Bombon Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Punta_de_Bombon_Peru_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 770 |
+| Stations with a usable record | 186 (24.2%) |
+| Stations without a usable record | 584 (75.8%) |
+| Stations used in the images | 95 |
+| From EarthScope | 146 (78.5%) |
+| From other data centers | 40 (21.5%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 146 | 78.5% |
+| NCEDC | 23 | 12.4% |
+| GEOFON | 12 | 6.5% |
+| EPOS-France | 5 | 2.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

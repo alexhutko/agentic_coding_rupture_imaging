@@ -6,6 +6,29 @@ Origin 2001-10-19T03:28:44.460000Z at -4.102°, 123.907°, depth 33.0 km. [USGS 
 
 Station coverage for the M7.5 Kendari Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kendari_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 453 |
+| Stations with a usable record | 187 (41.3%) |
+| Stations without a usable record | 266 (58.7%) |
+| Stations used in the images | 122 |
+| From EarthScope | 155 (82.9%) |
+| From other data centers | 32 (17.1%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 155 | 82.9% |
+| EPOS-France | 29 | 15.5% |
+| GEOFON | 3 | 1.6% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

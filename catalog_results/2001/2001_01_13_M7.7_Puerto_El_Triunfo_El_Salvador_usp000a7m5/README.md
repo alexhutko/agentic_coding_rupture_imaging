@@ -6,6 +6,35 @@ Origin 2001-01-13T17:33:32.380000Z at 13.049°, -88.660°, depth 60.0 km. [USGS 
 
 Station coverage for the M7.7 Puerto El Triunfo El Salvador earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Puerto_El_Triunfo_El_Salvador_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 824 |
+| Stations with a usable record | 330 (40.0%) |
+| Stations without a usable record | 494 (60.0%) |
+| Stations used in the images | 209 |
+| From EarthScope | 188 (57.0%) |
+| From other data centers | 142 (43.0%), 10 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 188 | 57.0% |
+| GEOFON | 41 | 12.4% |
+| BGR | 24 | 7.3% |
+| ETH Zurich | 21 | 6.4% |
+| NCEDC | 20 | 6.1% |
+| EPOS-France | 15 | 4.5% |
+| University of Bergen | 11 | 3.3% |
+| University of São Paulo | 4 | 1.2% |
+| 3 others | 6 | 1.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

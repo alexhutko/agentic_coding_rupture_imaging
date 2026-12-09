@@ -6,6 +6,35 @@ Origin 2001-11-14T09:26:10.010000Z at 35.946°, 90.541°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.8 Southern Qinghai China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southern_Qinghai_China_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 699 |
+| Stations with a usable record | 276 (39.5%) |
+| Stations without a usable record | 423 (60.5%) |
+| Stations used in the images | 170 |
+| From EarthScope | 122 (44.2%) |
+| From other data centers | 154 (55.8%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 122 | 44.2% |
+| GEOFON | 64 | 23.2% |
+| BGR | 23 | 8.3% |
+| ETH Zurich | 22 | 8.0% |
+| EPOS-France | 19 | 6.9% |
+| University of Bergen | 12 | 4.3% |
+| ICGC | 5 | 1.8% |
+| INGV | 5 | 1.8% |
+| 1 other | 4 | 1.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

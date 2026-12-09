@@ -6,6 +6,31 @@ Origin 2001-06-23T20:33:14.130000Z at -16.265°, -73.641°, depth 33.0 km. [USGS
 
 Station coverage for the M8.4 Arequipa, Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Arequipa_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 720 |
+| Stations with a usable record | 191 (26.5%) |
+| Stations without a usable record | 529 (73.5%) |
+| Stations used in the images | 143 |
+| From EarthScope | 147 (77.0%) |
+| From other data centers | 44 (23.0%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 147 | 77.0% |
+| NCEDC | 23 | 12.0% |
+| GEOFON | 15 | 7.9% |
+| EPOS-France | 5 | 2.6% |
+| ICGC | 1 | 0.5% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

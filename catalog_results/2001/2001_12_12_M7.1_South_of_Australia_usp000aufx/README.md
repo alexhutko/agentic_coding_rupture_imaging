@@ -6,6 +6,29 @@ Origin 2001-12-12T14:02:35.040000Z at -42.813°, 124.688°, depth 10.0 km. [USGS
 
 Station coverage for the M7.1 South of Australia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](South_of_Australia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 329 |
+| Stations with a usable record | 179 (54.4%) |
+| Stations without a usable record | 150 (45.6%) |
+| Stations used in the images | 112 |
+| From EarthScope | 163 (91.1%) |
+| From other data centers | 16 (8.9%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 163 | 91.1% |
+| EPOS-France | 12 | 6.7% |
+| GEOFON | 4 | 2.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

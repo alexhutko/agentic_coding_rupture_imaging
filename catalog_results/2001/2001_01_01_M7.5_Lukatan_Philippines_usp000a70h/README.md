@@ -6,6 +6,30 @@ Origin 2001-01-01T06:57:04.170000Z at 6.898°, 126.579°, depth 33.0 km. [USGS e
 
 Station coverage for the M7.5 Lukatan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Lukatan_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 481 |
+| Stations with a usable record | 235 (48.9%) |
+| Stations without a usable record | 246 (51.1%) |
+| Stations used in the images | 161 |
+| From EarthScope | 165 (70.2%) |
+| From other data centers | 70 (29.8%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 165 | 70.2% |
+| GEOFON | 44 | 18.7% |
+| EPOS-France | 24 | 10.2% |
+| University of Bergen | 2 | 0.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
