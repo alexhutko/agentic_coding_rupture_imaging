@@ -6,6 +6,44 @@ Origin 2012-01-10T18:36:59.080000Z at 2.433°, 93.210°, depth 19.0 km. [USGS ev
 
 Station coverage for the M7.2 Off the west coast of northern Sumatra earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Off_the_west_coast_of_northern_Sumatra_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 2,024 |
+| Stations with a usable record | 1,238 (61.2%) |
+| – downloaded in this search | 598 |
+| – already on disk | 640 |
+| No data at any data center | 762 (37.6%) |
+| Data center failed | 24 (1.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 369 |
+| From EarthScope | 339 (27.4%) |
+| From other data centers | 899 (72.6%), 13 centers |
+| Download time | 4 min 39 s with requests in progress; 6 min 8 s including waiting |
+| Longest data center | INGV, 4 min 10 s |
+| Longest single request | INGV, 3 min 42 s for waveforms from 200 stations |
+| Data received | 80 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 339 | 27.4% | 13 | 1 min 32 s | 27 MB |
+| INGV | 204 | 16.5% | 8 | 4 min 10 s | 15 MB |
+| GEOFON | 133 | 10.7% | 6 | 29 s | 2 MB |
+| EPOS-France | 124 | 10.0% | 16 | 36 s | 26 MB |
+| ORFEUS | 105 | 8.5% | 5 | 12 s | 812 kB |
+| NOA | 81 | 6.5% | 1 | 1 s | 0 kB |
+| KOERI | 73 | 5.9% | 2 | 1 min 1 s | 9 MB |
+| BGR | 56 | 4.5% | 1 | 1 s | 0 kB |
+| 6 others | 123 | 9.9% | 7 | — | 709 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

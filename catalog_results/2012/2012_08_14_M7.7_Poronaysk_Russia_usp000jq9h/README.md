@@ -6,6 +6,44 @@ Origin 2012-08-14T02:59:38.460000Z at 49.800°, 145.064°, depth 583.2 km. [USGS
 
 Station coverage for the M7.7 Poronaysk Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Poronaysk_Russia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 4,589 |
+| Stations with a usable record | 3,322 (72.4%) |
+| – downloaded in this search | 2,434 |
+| – already on disk | 888 |
+| No data at any data center | 1,252 (27.3%) |
+| Data center failed | 15 (0.3%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 557 |
+| From EarthScope | 1,977 (59.5%) |
+| From other data centers | 1,345 (40.5%), 15 centers |
+| Download time | 11 min 20 s with requests in progress; 20 min 9 s including waiting |
+| Longest data center | EarthScope, 8 min 22 s |
+| Longest single request | INGV, 3 min 38 s for waveforms from 200 stations |
+| Data received | 266 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,977 | 59.5% | 46 | 8 min 22 s | 148 MB |
+| INGV | 207 | 6.2% | 8 | 4 min 27 s | 17 MB |
+| GEOFON | 200 | 6.0% | 6 | 25 s | 2 MB |
+| EPOS-France | 171 | 5.1% | 7 | 19 s | 10 MB |
+| SCEDC | 171 | 5.1% | 32 | 6 min 13 s | 43 MB |
+| ORFEUS | 132 | 4.0% | 10 | 1 min 10 s | 12 MB |
+| NOA | 83 | 2.5% | 1 | 1 s | 0 kB |
+| KOERI | 70 | 2.1% | 2 | 46 s | 9 MB |
+| 9 others | 311 | 9.4% | 17 | — | 25 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

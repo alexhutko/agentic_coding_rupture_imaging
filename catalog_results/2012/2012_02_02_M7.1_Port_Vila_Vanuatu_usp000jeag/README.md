@@ -6,6 +6,41 @@ Origin 2012-02-02T13:34:40.650000Z at -17.827°, 167.133°, depth 23.0 km. [USGS
 
 Station coverage for the M7.1 Port Vila Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Port_Vila_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,111 |
+| Stations with a usable record | 784 (70.6%) |
+| – downloaded in this search | 522 |
+| – already on disk | 262 |
+| No data at any data center | 327 (29.4%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 125 |
+| From EarthScope | 554 (70.7%) |
+| From other data centers | 230 (29.3%), 5 centers |
+| Download time | 6 min 46 s with requests in progress; 13 min 21 s including waiting |
+| Longest data center | SCEDC, 6 min 14 s |
+| Longest single request | SCEDC, 1 min 24 s for responses from 168 stations |
+| Data received | 79 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 554 | 70.7% | 18 | 2 min 26 s | 25 MB |
+| SCEDC | 161 | 20.5% | 32 | 6 min 14 s | 37 MB |
+| NCEDC | 54 | 6.9% | 13 | 1 min 58 s | 17 MB |
+| EPOS-France | 8 | 1.0% | 0 | — | — |
+| GEOFON | 6 | 0.8% | 2 | 3 s | 74 kB |
+| INGV | 1 | 0.1% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

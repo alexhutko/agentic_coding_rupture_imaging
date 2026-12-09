@@ -6,6 +6,44 @@ Origin 2012-04-11T10:43:10.850000Z at 0.802°, 92.463°, depth 25.1 km. [USGS ev
 
 Station coverage for the M8.2 Wharton Basin Aftershock earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Wharton_Basin_Aftershock_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,028 |
+| Stations with a usable record | 1,283 (63.3%) |
+| – downloaded in this search | 653 |
+| – already on disk | 630 |
+| No data at any data center | 720 (35.5%) |
+| Data center failed | 25 (1.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 203 |
+| From EarthScope | 386 (30.1%) |
+| From other data centers | 897 (69.9%), 13 centers |
+| Download time | 7 min 5 s with requests in progress; 12 min 6 s including waiting |
+| Longest data center | EarthScope, 4 min 59 s |
+| Longest single request | INGV, 3 min 10 s for waveforms from 200 stations |
+| Data received | 85 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 386 | 30.1% | 34 | 4 min 59 s | 45 MB |
+| INGV | 206 | 16.1% | 8 | 3 min 43 s | 20 MB |
+| GEOFON | 133 | 10.4% | 7 | 39 s | 7 MB |
+| ORFEUS | 114 | 8.9% | 5 | 9 s | 885 kB |
+| EPOS-France | 104 | 8.1% | 3 | 3 s | 360 kB |
+| NOA | 85 | 6.6% | 1 | 3 s | 0 kB |
+| KOERI | 77 | 6.0% | 2 | 38 s | 10 MB |
+| BGR | 56 | 4.4% | 2 | 2 s | 116 kB |
+| 6 others | 122 | 9.5% | 6 | — | 840 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

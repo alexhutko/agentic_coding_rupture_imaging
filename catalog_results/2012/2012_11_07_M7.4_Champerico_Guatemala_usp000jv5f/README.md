@@ -6,6 +6,45 @@ Origin 2012-11-07T16:35:46.930000Z at 13.988°, -91.895°, depth 24.0 km. [USGS 
 
 Station coverage for the M7.4 Champerico Guatemala earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Champerico_Guatemala_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,852 |
+| Stations with a usable record | 1,971 (69.1%) |
+| – downloaded in this search | 1,066 |
+| – already on disk | 905 |
+| No data at any data center | 749 (26.3%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 132 (4.6%) |
+| Stations used in the images | 590 |
+| From EarthScope | 1,136 (57.6%) |
+| From other data centers | 835 (42.4%), 12 centers |
+| Download time | 5 min 51 s with requests in progress; 19 min 28 s including waiting |
+| Longest data center | SCEDC, 4 min 13 s |
+| Longest single request | ORFEUS, 1 min 10 s for waveforms from 200 stations |
+| Data received | 115 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,136 | 57.6% | 27 | 3 min 47 s | 72 MB |
+| EPOS-France | 161 | 8.2% | 22 | 29 s | 526 kB |
+| ORFEUS | 153 | 7.8% | 6 | 1 min 19 s | 10 MB |
+| GEOFON | 142 | 7.2% | 4 | 5 s | 394 kB |
+| University of Bergen | 67 | 3.4% | 3 | 3 s | 723 kB |
+| BGR | 64 | 3.2% | 2 | 2 s | 51 kB |
+| INGV | 59 | 3.0% | 3 | 13 s | 159 kB |
+| NCEDC | 59 | 3.0% | 7 | 1 min 26 s | 13 MB |
+| SCEDC | 0 | 0.0% | 17 | 4 min 13 s | 19 MB |
+| 5 others | 130 | 6.6% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,44 @@ Origin 2012-04-12T07:15:48.500000Z at 28.696°, -113.104°, depth 13.0 km. [USGS
 
 Station coverage for the M7.0 San Luis Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](San_Luis_Mexico_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,325 |
+| Stations with a usable record | 1,509 (64.9%) |
+| – downloaded in this search | 608 |
+| – already on disk | 901 |
+| No data at any data center | 816 (35.1%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 84 |
+| From EarthScope | 778 (51.6%) |
+| From other data centers | 731 (48.4%), 11 centers |
+| Download time | 6 min 0 s with requests in progress; 11 min 43 s including waiting |
+| Longest data center | EarthScope, 5 min 59 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 67 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 778 | 51.6% | 52 | 5 min 59 s | 64 MB |
+| GEOFON | 203 | 13.5% | 5 | 15 s | 1 MB |
+| ORFEUS | 161 | 10.7% | 2 | 3 s | 105 kB |
+| EPOS-France | 117 | 7.8% | 4 | 3 s | 208 kB |
+| BGR | 56 | 3.7% | 1 | 1 s | 0 kB |
+| IGN Spain | 52 | 3.4% | 0 | — | — |
+| University of Bergen | 37 | 2.5% | 4 | 7 s | 667 kB |
+| ETH Zurich | 36 | 2.4% | 1 | under 1 s | 0 kB |
+| 4 others | 69 | 4.6% | 3 | — | 99 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

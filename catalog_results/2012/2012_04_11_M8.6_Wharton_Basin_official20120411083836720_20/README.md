@@ -6,6 +6,35 @@ Origin 2012-04-11T08:38:36.720000Z at 2.327°, 93.063°, depth 20.0 km. [USGS ev
 
 Station coverage for the M8.6 Wharton Basin earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Wharton_Basin_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 2,071 |
+| Stations with a usable record | 1,388 (67.0%) |
+| Stations without a usable record | 683 (33.0%) |
+| Stations used in the images | 948 |
+| From EarthScope | 396 (28.5%) |
+| From other data centers | 992 (71.5%), 13 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 396 | 28.5% |
+| INGV | 208 | 15.0% |
+| GEOFON | 157 | 11.3% |
+| ORFEUS | 136 | 9.8% |
+| EPOS-France | 134 | 9.7% |
+| NOA | 85 | 6.1% |
+| KOERI | 79 | 5.7% |
+| BGR | 53 | 3.8% |
+| 6 others | 140 | 10.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

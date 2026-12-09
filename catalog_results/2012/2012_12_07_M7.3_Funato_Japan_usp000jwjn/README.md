@@ -6,6 +6,44 @@ Origin 2012-12-07T08:18:23.130000Z at 37.890°, 143.949°, depth 31.0 km. [USGS 
 
 Station coverage for the M7.3 Funato Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Funato_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 3,868 |
+| Stations with a usable record | 2,571 (66.5%) |
+| – downloaded in this search | 1,668 |
+| – already on disk | 903 |
+| No data at any data center | 1,106 (28.6%) |
+| Data center failed | 13 (0.3%) |
+| Never requested, or cut off | 178 (4.6%) |
+| Stations used in the images | 633 |
+| From EarthScope | 1,571 (61.1%) |
+| From other data centers | 1,000 (38.9%), 12 centers |
+| Download time | 7 min 38 s with requests in progress; 21 min 53 s including waiting |
+| Longest data center | EarthScope, 5 min 47 s |
+| Longest single request | INGV, 2 min 30 s for waveforms from 200 stations |
+| Data received | 181 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,571 | 61.1% | 46 | 5 min 47 s | 114 MB |
+| GEOFON | 219 | 8.5% | 7 | 19 s | 887 kB |
+| INGV | 162 | 6.3% | 6 | 3 min 20 s | 13 MB |
+| ORFEUS | 101 | 3.9% | 7 | 1 min 16 s | 7 MB |
+| EPOS-France | 97 | 3.8% | 2 | 2 s | 139 kB |
+| NOA | 83 | 3.2% | 1 | 1 s | 0 kB |
+| University of Bergen | 68 | 2.6% | 4 | 5 s | 692 kB |
+| BGR | 64 | 2.5% | 2 | 2 s | 50 kB |
+| 6 others | 206 | 8.0% | 27 | — | 46 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

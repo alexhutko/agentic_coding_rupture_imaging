@@ -6,6 +6,44 @@ Origin 2012-09-30T16:31:35.970000Z at 1.929°, -76.362°, depth 170.0 km. [USGS 
 
 Station coverage for the M7.3 San Agustin Colombia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](San_Agustin_Colombia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 3,720 |
+| Stations with a usable record | 2,797 (75.2%) |
+| – downloaded in this search | 2,050 |
+| – already on disk | 747 |
+| No data at any data center | 922 (24.8%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 544 |
+| From EarthScope | 1,792 (64.1%) |
+| From other data centers | 1,005 (35.9%), 13 centers |
+| Download time | 11 min 2 s with requests in progress; 14 min 40 s including waiting |
+| Longest data center | SCEDC, 6 min 48 s |
+| Longest single request | INGV, 3 min 43 s for waveforms from 200 stations |
+| Data received | 185 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,792 | 64.1% | 49 | 6 min 44 s | 110 MB |
+| SCEDC | 172 | 6.1% | 31 | 6 min 48 s | 35 MB |
+| EPOS-France | 159 | 5.7% | 1 | 1 s | 0 kB |
+| ORFEUS | 156 | 5.6% | 6 | 1 min 25 s | 10 MB |
+| INGV | 152 | 5.4% | 6 | 4 min 9 s | 12 MB |
+| GEOFON | 67 | 2.4% | 5 | 20 s | 248 kB |
+| University of Bergen | 63 | 2.3% | 3 | 4 s | 707 kB |
+| BGR | 60 | 2.1% | 2 | 2 s | 15 kB |
+| 7 others | 176 | 6.3% | 10 | — | 16 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

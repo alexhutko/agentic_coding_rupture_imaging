@@ -6,6 +6,44 @@ Origin 2012-09-05T14:42:07.800000Z at 10.085°, -85.315°, depth 35.0 km. [USGS 
 
 Station coverage for the M7.6 Hojancha Costa Rica earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hojancha_Costa_Rica_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 3,221 |
+| Stations with a usable record | 2,324 (72.2%) |
+| – downloaded in this search | 1,654 |
+| – already on disk | 670 |
+| No data at any data center | 896 (27.8%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 387 |
+| From EarthScope | 1,288 (55.4%) |
+| From other data centers | 1,036 (44.6%), 13 centers |
+| Download time | 10 min 52 s with requests in progress; 26 min 3 s including waiting |
+| Longest data center | EarthScope, 7 min 19 s |
+| Longest single request | INGV, 2 min 16 s for waveforms from 139 stations |
+| Data received | 194 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,288 | 55.4% | 73 | 7 min 19 s | 99 MB |
+| SCEDC | 170 | 7.3% | 30 | 6 min 48 s | 42 MB |
+| EPOS-France | 168 | 7.2% | 7 | 18 s | 10 MB |
+| ORFEUS | 156 | 6.7% | 9 | 2 min 0 s | 12 MB |
+| GEOFON | 124 | 5.3% | 5 | 32 s | 2 MB |
+| INGV | 115 | 4.9% | 4 | 2 min 35 s | 9 MB |
+| University of Bergen | 65 | 2.8% | 5 | 6 s | 741 kB |
+| BGR | 60 | 2.6% | 1 | 1 s | 0 kB |
+| 7 others | 178 | 7.7% | 12 | — | 20 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
