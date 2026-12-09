@@ -6,6 +6,35 @@ Origin 2008-05-12T06:28:01.570000Z at 31.002°, 103.322°, depth 19.0 km. [USGS 
 
 Station coverage for the M7.9 Wenchuan, China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Wenchuan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,870 |
+| Stations with a usable record | 1,095 (58.6%) |
+| Stations without a usable record | 775 (41.4%) |
+| Stations used in the images | 895 |
+| From EarthScope | 254 (23.2%) |
+| From other data centers | 841 (76.8%), 13 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 254 | 23.2% |
+| GEOFON | 219 | 20.0% |
+| supplied-public-archive | 145 | 13.2% |
+| INGV | 125 | 11.4% |
+| EPOS-France | 113 | 10.3% |
+| ORFEUS | 65 | 5.9% |
+| BGR | 38 | 3.5% |
+| IGN Spain | 30 | 2.7% |
+| 6 others | 106 | 9.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

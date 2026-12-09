@@ -6,6 +6,44 @@ Origin 2008-11-24T09:02:58.760000Z at 54.203°, 154.322°, depth 492.3 km. [USGS
 
 Station coverage for the M7.3 Milkovo Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Milkovo_Russia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 3,664 |
+| Stations with a usable record | 2,273 (62.0%) |
+| – downloaded in this search | 325 |
+| – already on disk | 1,948 |
+| No data at any data center | 1,363 (37.2%) |
+| Data center failed | 28 (0.8%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 1,519 |
+| From EarthScope | 1,445 (63.6%) |
+| From other data centers | 828 (36.4%), 13 centers |
+| Download time | 7 min 32 s with requests in progress; 13 min 16 s including waiting |
+| Longest data center | SCEDC, 7 min 22 s |
+| Longest single request | SCEDC, 1 min 20 s for responses from 160 stations |
+| Data received | 61 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,445 | 63.6% | 10 | 1 min 45 s | 11 MB |
+| GEOFON | 144 | 6.3% | 10 | 20 s | 976 kB |
+| SCEDC | 140 | 6.2% | 40 | 7 min 22 s | 38 MB |
+| INGV | 125 | 5.5% | 3 | 59 s | 3 MB |
+| EPOS-France | 112 | 4.9% | 1 | 1 s | 0 kB |
+| ORFEUS | 60 | 2.6% | 3 | 2 s | 20 kB |
+| NCEDC | 50 | 2.2% | 6 | 1 min 32 s | 6 MB |
+| BGR | 43 | 1.9% | 0 | — | — |
+| 7 others | 154 | 6.8% | 5 | — | 2 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,35 @@ Origin 2008-03-20T22:32:57.930000Z at 35.490°, 81.467°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.2 Hotan China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hotan_China_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,932 |
+| Stations with a usable record | 1,220 (63.1%) |
+| Stations without a usable record | 712 (36.9%) |
+| Stations used in the images | 837 |
+| From EarthScope | 522 (42.8%) |
+| From other data centers | 698 (57.2%), 11 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 522 | 42.8% |
+| GEOFON | 221 | 18.1% |
+| INGV | 118 | 9.7% |
+| EPOS-France | 112 | 9.2% |
+| ORFEUS | 59 | 4.8% |
+| IGN Spain | 38 | 3.1% |
+| BGR | 37 | 3.0% |
+| ETH Zurich | 31 | 2.5% |
+| 4 others | 82 | 6.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

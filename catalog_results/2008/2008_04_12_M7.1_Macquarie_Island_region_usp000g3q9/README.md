@@ -6,6 +6,30 @@ Origin 2008-04-12T00:30:12.600000Z at -55.664°, 158.453°, depth 16.0 km. [USGS
 
 Station coverage for the M7.1 Macquarie Island region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Macquarie_Island_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 431 |
+| Stations with a usable record | 276 (64.0%) |
+| Stations without a usable record | 155 (36.0%) |
+| Stations used in the images | 207 |
+| From EarthScope | 237 (85.9%) |
+| From other data centers | 39 (14.1%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 237 | 85.9% |
+| GEOFON | 28 | 10.1% |
+| EPOS-France | 10 | 3.6% |
+| ORFEUS | 1 | 0.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

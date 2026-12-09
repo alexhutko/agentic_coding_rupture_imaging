@@ -6,6 +6,45 @@ Origin 2008-07-05T02:12:04.480000Z at 53.882°, 152.886°, depth 632.8 km. [USGS
 
 Station coverage for the M7.7 Sea of Okhotsk earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sea_of_Okhotsk_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 3,442 |
+| Stations with a usable record | 2,080 (60.4%) |
+| – downloaded in this search | 83 |
+| – already on disk | 1,997 |
+| No data at any data center | 1,185 (34.4%) |
+| Data center failed | 19 (0.6%) |
+| Never requested, or cut off | 158 (4.6%) |
+| Stations used in the images | 1,421 |
+| From EarthScope | 1,406 (67.6%) |
+| From other data centers | 674 (32.4%), 12 centers |
+| Download time | 4 min 15 s with requests in progress; 5 min 13 s including waiting |
+| Longest data center | SCEDC, 4 min 9 s |
+| Longest single request | SCEDC, 1 min 20 s for responses from 160 stations |
+| Data received | 48 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,406 | 67.6% | 3 | 31 s | 3 MB |
+| EPOS-France | 134 | 6.4% | 2 | 1 s | 77 kB |
+| INGV | 130 | 6.2% | 2 | 14 s | 904 kB |
+| GEOFON | 127 | 6.1% | 13 | 46 s | 3 MB |
+| ORFEUS | 58 | 2.8% | 3 | 3 s | 20 kB |
+| NCEDC | 50 | 2.4% | 8 | 1 min 28 s | 8 MB |
+| BGR | 36 | 1.7% | 2 | 2 s | 164 kB |
+| IGN Spain | 29 | 1.4% | 0 | — | — |
+| SCEDC | 0 | 0.0% | 20 | 4 min 9 s | 31 MB |
+| 6 others | 110 | 5.3% | 4 | — | 714 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

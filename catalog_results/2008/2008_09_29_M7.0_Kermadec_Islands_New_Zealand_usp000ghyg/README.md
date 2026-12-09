@@ -6,6 +6,31 @@ Origin 2008-09-29T15:19:31.590000Z at -29.756°, -177.683°, depth 36.0 km. [USG
 
 Station coverage for the M7.0 Kermadec Islands New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kermadec_Islands_New_Zealand_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,057 |
+| Stations with a usable record | 498 (47.1%) |
+| Stations without a usable record | 559 (52.9%) |
+| Stations used in the images | 360 |
+| From EarthScope | 477 (95.8%) |
+| From other data centers | 21 (4.2%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 477 | 95.8% |
+| GEOFON | 12 | 2.4% |
+| EPOS-France | 7 | 1.4% |
+| INGV | 1 | 0.2% |
+| SCEDC | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
