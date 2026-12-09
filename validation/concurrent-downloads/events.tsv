@@ -1,0 +1,33 @@
+code	event	candidate_stations	received	no_data	provider_error	never_requested	passes	network_time_s	wall_time_s	http_requests	last_stop	configuration_errors
+old	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm	5753	863	505	1033	3352	1	300.1	302.2	131	event acquisition budget reached	-
+old	2009_09_29_M8.1_Samoa_usp000h1ys	2130	244	249	213	1424	1	265.3	283.9	57	event acquisition budget reached	-
+old	2010_02_27_M7.4_Lebu_Chile_usp000h7sq	1694	288	221	202	983	1	270.4	282.8	70	event acquisition budget reached	-
+old	2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	1244	285	184	219	556	1	298.5	304.5	56	event acquisition budget reached	-
+old	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3387	275	227	2876	9	1	225.2	228.8	82	no data from any center for 60 s	-
+old	2009_08_09_M7.1_Yama_Japan_usp000h04j	3012	378	416	388	1830	1	279.6	285.0	91	event acquisition budget reached	-
+old	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	0	0	0	1097	1	60.0	67.1	1	no data from any center for 60 s	-
+old	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2551	397	398	558	1198	1	279.5	285.0	102	event acquisition budget reached	-
+new-v1	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm	5725	3296	1851	578	0	5	1344.5	3123.8	259	available routes exhausted	none
+new-v1	2009_09_29_M8.1_Samoa_usp000h1ys	2130	1065	643	202	220	3	393.7	1733.3	130	no data from any center for 60 s of network time	none
+new-v1	2010_02_27_M7.4_Lebu_Chile_usp000h7sq	1691	463	220	400	608	2	236.1	1532.1	57	no data from any center for 60 s of network time	none
+new-v1	2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	1237	165	77	5	990	2	139.6	1672.6	33	no data from any center for 60 s of network time	none
+new-v1	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3378	1635	1187	4	552	4	767.0	902.7	189	no data from any center for 60 s of network time	none
+new-v1	2009_08_09_M7.1_Yama_Japan_usp000h04j	2975	1571	1093	311	0	5	1239.3	1276.0	254	available routes exhausted	none
+new-v1	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	508	343	37	209	4	579.1	2794.7	105	no data from any center for 60 s of network time	none
+new-v1	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2545	1314	856	375	0	4	851.8	2599.6	164	available routes exhausted	none
+new-v2	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm	5725	3128	1762	717	118	5	1448.4	3260.2	340	event acquisition budget reached	none
+new-v2	2009_09_29_M8.1_Samoa_usp000h1ys	2130	1184	602	344	0	4	529.0	1882.2	126	available routes exhausted	none
+new-v2	2010_02_27_M7.4_Lebu_Chile_usp000h7sq	1691	874	410	407	0	5	912.7	972.6	150	available routes exhausted	none
+new-v2	2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	1237	429	201	607	0	1	178.4	1801.4	63	available routes exhausted	none
+new-v2	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3378	1570	1077	731	0	5	1124.0	1299.5	260	available routes exhausted	none
+new-v2	2009_08_09_M7.1_Yama_Japan_usp000h04j	2975	1560	1067	348	0	4	949.4	3938.2	255	available routes exhausted	none
+new-v2	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	509	363	225	0	4	626.3	1621.3	101	available routes exhausted	none
+new-v2	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2545	1251	745	549	0	5	1044.6	2985.3	228	available routes exhausted	none
+new	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm	5725	3419	1848	458	0	5	1300.7	3019.2	374	available routes exhausted	none
+new	2009_09_29_M8.1_Samoa_usp000h1ys	2130	1197	685	248	0	3	610.5	2827.9	177	available routes exhausted	none
+new	2010_02_27_M7.4_Lebu_Chile_usp000h7sq	1691	1029	497	165	0	3	516.0	572.6	150	available routes exhausted	none
+new	2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	1237	734	498	5	0	2	330.1	2869.0	120	available routes exhausted	none
+new	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3378	1635	1194	549	0	4	772.5	3647.2	335	available routes exhausted	none
+new	2009_08_09_M7.1_Yama_Japan_usp000h04j	2975	1656	1077	242	0	5	1079.6	1677.1	303	available routes exhausted	none
+new	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	509	343	245	0	3	482.8	531.5	129	available routes exhausted	none
+new	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2545	1489	891	165	0	6	1115.9	1812.4	312	available routes exhausted	none

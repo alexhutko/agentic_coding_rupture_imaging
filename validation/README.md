@@ -6,11 +6,11 @@
 
 ## Downloading data
 
-Start at EarthScope with a known one-minute seismogram. Search all networks through EarthScope FedCatalog and EIDA. Request HHZ and BHZ in bulk, at most 200 channel windows at a time. The host spaces requests by 0.1 s and allows three simultaneous transfers per center. A channel gets at most two attempts at one center, with smaller batches on retry. Three request errors stop that center for the event. HTTP 429 retires it for the run.
+Each earthquake asks for every HHZ and BHZ station 30°–90° from the source, through EarthScope FedCatalog and EIDA routing, EarthScope first. Up to 200 stations go in one request. At most two earthquakes download at once, every request on the host starts at least 0.1 s after the previous one, and each data center has at most three requests under way. A clean "no data" reply is final for that channel. A failed request is retried once in smaller requests, then at the next data center. Three failures close a data center for the rest of the pass, and HTTP 429 (too many requests) closes it for the catalog run.
 
-An event request has 10 s to connect, 20 s without incoming bytes and 40 s total. Routing gets 60 s to read. A 60 s stall across all centers stops the event. No new request starts after 280 s. An empty search prompts a known waveform check when data were expected. Only an empty known minute triggers a 330 s cooldown. [Request rules and receipts](../guides/data-acquisition.md) · [Gorkha, Australia](gorkha-australia/README.md) · [Weekly waveform coverage](../guides/station-availability.md)
+A single request has 10 s to connect. For every 80 stations it asks for, it may pause 20 s without data and is cut off at 40 s. A request that times out as a whole is sent again in half-size requests, down to 25 stations. A pass ends after 280 s of **network time**, counted only while one of the earthquake's own requests is being transferred, or after 150 s of network time with no new data. Stations not reached are requested in another pass, until a pass adds fewer than 1% of the candidates. [How one or several earthquakes are downloaded](../guides/data-acquisition.md) · [Weekly waveform coverage](../guides/station-availability.md)
 
-[Which stations return with standard, double or triple timeouts?](download-timeouts/README.md) · [Australian P records recovered for Gorkha](gorkha-australia/README.md)
+[Which stations return with standard, double or triple time limits?](download-timeouts/README.md) · [Old and new rules with eight earthquakes downloading at once](concurrent-downloads/README.md) · [Station outcomes for each imaged array](download-completeness/README.md) · [Australian P records recovered for Gorkha](gorkha-australia/README.md)
 
 ## Data selection
 

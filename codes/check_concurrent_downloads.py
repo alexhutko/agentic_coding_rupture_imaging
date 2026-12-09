@@ -148,7 +148,7 @@ def report(root, labels, out):
         w.writerow(("code", "event", "candidate_stations", "received", "no_data", "provider_error",
                     "never_requested", "passes", "network_time_s", "wall_time_s",
                     "http_requests", "last_stop", "configuration_errors"))
-        w.writerows(rows)
+        w.writerows([v if v != "" else "-" for v in r] for r in rows)
     with (out / "arrays.tsv").open("w") as stream:
         w = csv.writer(stream, delimiter="\t", lineterminator="\n")
         w.writerow(("code", "event", "array", "candidate_stations", "received", "no_data",
@@ -156,16 +156,31 @@ def report(root, labels, out):
         w.writerows(arrays)
     for label in labels:
         meta = json.loads((root / label / "run.json").read_text())
+        if (root / label / "commit").is_file():
+            meta["commit"] = (root / label / "commit").read_text().strip()
         (out / f"run_{label}.json").write_text(json.dumps(meta, indent=2))
     print((out / "events.tsv").read_text())
     readme(out, labels)
+
+
+TRIAL_NOTES = {
+    "new-v1": "The 60 s no-data limit ended South Sandwich's passes while EarthScope was still assembling "
+              "200-station replies. The limit now scales with request size (150 s).",
+    "new-v2": "A 200-station request that timed out as a whole counted its stations as provider errors "
+              "(510 at South Sandwich). They are now sent again in half-size requests. Chignik's last pass "
+              "spent its time on failing centers and left 118 stations unsent; later passes now send "
+              "never-requested stations first (added after the final run below).",
+    "new": "Final run of this comparison.",
+}
 
 
 def readme(out, labels):
     """Write the public page comparing the old and new rules."""
     events = [r for r in csv.DictReader((out / "events.tsv").open(), delimiter="\t")]
     arrays = [r for r in csv.DictReader((out / "arrays.tsv").open(), delimiter="\t")]
-    old, new = labels
+    # The first label is the old code, the last the current code, and any
+    # labels between them earlier trials of the new rules.
+    old, new, earlier = labels[0], labels[-1], labels[1:-1]
     runs = {label: json.loads((out / f"run_{label}.json").read_text()) for label in labels}
     by = {(r["code"], r["event"]): r for r in events}
     names = [r["event"] for r in events if r["code"] == old]
@@ -201,6 +216,15 @@ def readme(out, labels):
         "download at a time, the clock runs only while an earthquake's own request is being transferred, and "
         "an earthquake that runs out of time gets further passes for the stations not yet requested. "
         "[Download rules](../../guides/data-acquisition.md)",
+        "",
+        "The new rules take longer by the clock for two reasons. They keep requesting until every candidate "
+        "station has been tried instead of stopping after about 5 minutes. And the eight earthquakes take turns, "
+        "two at a time, without using any of their time while they wait. "
+        + ("A station still never requested under the new rules belongs to an earthquake whose latest pass "
+           "added fewer than 1% of its candidates, so no further pass was run. "
+           if total(new, "never_requested") else "")
+        + "**Provider errors** are stations that every data center holding them failed to deliver "
+        "(a timeout, a server error or a broken reply), after one retry in smaller requests.",
         "",
         "## Each earthquake",
         "",
@@ -242,8 +266,19 @@ def readme(out, labels):
                          f"{count(old, net, 'never_requested')} → {count(new, net, 'never_requested')} | "
                          f"{count(old, net, 'no_data')} → {count(new, net, 'no_data')} |")
         lines += ["", "[Texas stations, old rules](chignik_texas_old.tsv) · [Texas stations, new rules](chignik_texas_new.tsv)"]
-    lines += ["", f"Old run started {runs[old]['started_utc'][:16].replace('T', ' ')} UTC and new run "
-              f"{runs[new]['started_utc'][:16].replace('T', ' ')} UTC. The data centers' load differed between the two runs.",
+    if earlier:
+        lines += ["", "## Earlier trials of the new rules", "",
+                  "Each trial exposed a problem that was fixed before the next one.", "",
+                  "| Trial | Code | Received | Provider errors | Never requested | What it showed |",
+                  "|---|---|---:|---:|---:|---|"]
+        for label in [*earlier, new]:
+            lines.append(f"| {label} | `{runs[label].get('commit', '')[:10]}` | {total(label, 'received'):,} | "
+                         f"{total(label, 'provider_error'):,} | {total(label, 'never_requested'):,} | "
+                         f"{TRIAL_NOTES.get(label, '')} |")
+    lines += ["", f"Old run started {runs[old]['started_utc'][:16].replace('T', ' ')} UTC "
+              f"(code `{runs[old].get('commit', '')[:10]}`) and new run "
+              f"{runs[new]['started_utc'][:16].replace('T', ' ')} UTC (code `{runs[new].get('commit', '')[:10]}`). "
+              "The data centers' load differed between the runs.",
               "", "[Each earthquake](events.tsv) · [Each array](arrays.tsv) · "
               "[Test program](../../codes/check_concurrent_downloads.py)", ""]
     (out / "README.md").write_text("\n".join(lines))

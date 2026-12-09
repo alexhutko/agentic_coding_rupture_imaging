@@ -171,7 +171,7 @@ def main():
     with (args.out / "array_completeness.tsv").open("w") as stream:
         w = csv.writer(stream, delimiter="\t", lineterminator="\n")
         w.writerow(header)
-        w.writerows(rows)
+        w.writerows([v if v != "" else "-" for v in r] for r in rows)
     flagged = [r for r in rows if r[-3]]
     events = sorted({r[0] for r in flagged})
     total = Counter()

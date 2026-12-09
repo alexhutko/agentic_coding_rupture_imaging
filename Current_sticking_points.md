@@ -21,3 +21,9 @@ The catalog retains weak arrays for inspection. The two halves of the Denali Pac
 | 2012-04-11 Wharton Basin | Europe and Australia resolve different parts of the multifault rupture. No individual P-wave array tracks every jump. [P-wave maps and long-period centroids](paper/comparisons/Wharton/README.md) |
 
 [Review first-P alignments, least certain cases first](validation/mccc-review/README.md) · [Station selection and alignment](guides/station-selection.md) · [Federated download limits](guides/data-acquisition.md)
+
+<!-- download completeness -->
+## Arrays with stations never requested
+
+708 imaged arrays in 173 earthquakes had more than 5% of the candidate stations in their window never requested because the download time ran out. Re-download them with the time-limit resume, then re-image the arrays that gain stations. [Arrays and counts](validation/download-completeness/README.md)
+<!-- download completeness -->

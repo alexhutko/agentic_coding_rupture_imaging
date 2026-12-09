@@ -1,62 +1,91 @@
-# Downloading seismograms from FDSN centers
+# Downloading seismograms from FDSN data centers
 
-Each earthquake that needs network data starts with a fresh one-minute waveform request to EarthScope. The control is IU.MAJO.00.BHZ from 00:00 to 00:01 UTC on 1 June 2025. The downloader decodes the MiniSEED and checks the channel, sample continuity and time coverage. A verified minute permits that event to proceed. An empty or inconclusive check closes network access for that event. A cached image or a fully prepared station selection can proceed directly to backprojection. [EarthScope dataselect](https://service.earthscope.org/fdsnws/dataselect/1/)
+For each earthquake we want one continuous vertical P seismogram (HHZ, otherwise BHZ) and its instrument response from every broadband station 30°–90° from the source, at all azimuths. Arrays are chosen after the download, from the stations that returned usable records. The seismograms come from EarthScope and the other FDSN data centers. [FDSN data centers](https://www.fdsn.org/datacenters/)
 
-Search EarthScope FedCatalog first, then EIDA routing, for all networks with HHZ or BHZ in the 30°–90° direct-P annulus. A saved event inventory supplies the same routing information on replay. For a channel listed at several centers, try EarthScope first. Channels routed exclusively to another center go to that center. The same station can have several candidate channels. Try alternate routes for HHZ before falling back to BHZ. Retain one continuous P seismogram and its epoch-matched response per station. Geographic and waveform quality selection follows download. The July 2025 Taiwan control recovered seven BATS stations by trying BHZ after HHZ returned no samples. [EarthScope FedCatalog](https://service.earthscope.org/irisws/fedcatalog/1/) · [EIDA routing](https://www.orfeus-eu.org/eidaws/routing/1/)
+**Each earthquake gets about 5 minutes of network time per pass.** Network time counts only the seconds while at least one of that earthquake's own requests is being transferred. Waiting for a free slot behind other earthquakes, and local work such as travel-time tables, do not count. If the time runs out before every station has been requested, the earthquake goes back in the queue for another pass that asks only for the stations not yet tried. Before December 9, 2026 the clock also ran while an earthquake waited behind others. In the 2021 M8.2 Chignik search, 4,046 of the 5,726 candidate stations were never requested, including all 90 TX stations in Texas. [The Chignik decision](../Working_Decisions.md) · [Old and new rules on the same eight earthquakes](../validation/concurrent-downloads/README.md)
 
-The `CLIENT` column in an archived station table records the data-center address used for those seismograms. For a new earthquake, the federators return the advertised service addresses. The FDSN directory lists each operator and the services it maintains. [FDSN data centers](https://www.fdsn.org/datacenters/)
+## Downloading one earthquake, step by step
 
-For waveform credit, use the recording network and deployment active on the earthquake date. The service URL identifies the center that delivered the data. The public reference events list the network datasets beside the station rosters. [FDSN network citation service](https://www.fdsn.org/networks/citation/) · [Published network credits](../REFERENCES.md#earthquake-catalog-and-seismograms)
+1. **Find the stations.** Ask EarthScope's FedCatalog, then the EIDA routing service, for every HHZ and BHZ channel 30°–90° from the source that was operating at the origin time. Each channel comes with the data center that holds it. The list is saved, so a repeat or a later pass does not ask again. [EarthScope FedCatalog](https://service.earthscope.org/irisws/fedcatalog/1/) · [EIDA routing](https://www.orfeus-eu.org/eidaws/routing/1/)
+2. **Order the data centers for each station.** HHZ before BHZ, and the primary location code first. Then EarthScope, then a center that returned this station in the last daily control, then the other centers from fastest to slowest. The daily control records which center returned each station and how fast each center answers. [Station directory](../validation/download-timeouts/station_directory.tsv) · [Center speeds](../validation/download-timeouts/center_speed.tsv)
+3. **Order the stations.** First the IU and II stations of the global network. Then one station in every 10 km cell, the spacing kept after quality selection, so every region is covered early. Then the remaining stations in dense clusters such as Texas or Southern California.
+4. **Wait for a download turn.** At most two earthquakes download at the same time on this host. An earthquake waiting for a turn uses none of its network time.
+5. **Check EarthScope.** Download a known minute, IU.MAJO.00.BHZ from 00:00 to 00:01 UTC on June 1, 2025, and check that it decodes without gaps. If EarthScope cannot return it, this pass makes no further requests. After three failed checks in a row on the host, earthquakes that have not started wait until one shared check succeeds. [EarthScope dataselect](https://service.earthscope.org/fdsnws/dataselect/1/)
+6. **Request the seismograms.** Each request asks one data center for up to 200 stations, from 2½ minutes before the predicted P arrival to 1 minute after the end of the imaging window, together with their responses. Requests to EarthScope go first. A station is finished when a usable record arrives.
+7. **Handle each reply.**
+   - *Data:* keep the record if it covers the P window without gaps and has a response at that time.
+   - *No data:* the data center has nothing for that channel and time. This is final. The same channel is not requested again at any data center, in this pass or a later one. The next channel at that station (for example BHZ after HHZ) is still requested.
+   - *Whole request timed out:* a data center can take a minute or more to assemble 200 records before it sends anything. When a request of more than 25 stations times out as a whole, its stations are sent again in requests half as large, and the rest of that center's requests in the pass are halved too, down to 25 stations. This is not counted as a failure.
+   - *Failure* (timeout of a small request, server error, broken reply): ask once more for just the failed stations, in smaller requests, then try the next data center that holds the station. After three failures a data center is skipped for the rest of the pass, and its unsent stations wait for the next pass.
+8. **End the pass** when every station has a record, has no data on every channel, or has failed at every data center. A pass also ends after 280 s of network time, or after 150 s of network time with no new data from any center.
+9. **Resume if stations were left unsent.** If the time ran out, or a data center was skipped after three failures, the earthquake gives up its turn and waits for another. The next pass asks only for stations not yet requested or whose data center failed, the never-requested ones first. Passes continue until no station is left unsent, a pass adds fewer than 1% of the candidate stations, or six passes have run.
+10. **Write the receipts** described below. Station quality checks and array selection then use the records on disk.
 
-## What a sleeping process is doing
+## Downloading several earthquakes
 
-A process whose command starts with `resources.py --cpus 1 --ram-gb 5` supervises an event worker. Those numbers limit the worker to one core and 5 GB. The supervisor usually sleeps while the child downloads, computes or draws figures. Before launching a child it briefly locks the shared reservation file to account for other jobs. Check `current_download_requests` for active HTTP transfers, including the center, event or aftershock ID and request type. The full catalog admits at most three new aftershock sequences at a time. Events with a completed calibration assessment can start imaging while those sequences are in progress. [Controller](../resource_monitoring/paired_catalog.py) · [Resource accounting](../resource_monitoring/resources.py)
+The catalog prepares many earthquakes at once. With A, B, C and D ready to download:
 
-The timeout comparison requests the same six waveform minutes at all three settings. The whole-search limits are 280, 560 and 840 seconds. The independent 10× reference allows 2,800 seconds. [Measured station returns and the reference list](../validation/download-timeouts/README.md)
-
-## Request limits
-
-| Operation | Catalog setting |
+| Time | What happens |
 |---|---|
-| Starts across all events and centers on this host | At least 0.1 s apart. Includes metadata, controls, redirects and retries. |
-| Simultaneous requests | Three per data center across all local event workers. Independent centers can transfer concurrently. |
-| Bulk POST | Normally 80 channel windows, at most 200. |
-| Retry for missing channels | Two attempts per channel at one center for each service. Only missing channels enter the second request, in batches at most half the original size. A single channel can retry alone. |
-| Center errors | After three request failures, stop starting requests to that center for this earthquake. An ordinary no-data reply does not count as a transport or server error. |
-| HTTP 429 | Cancel requests to that center and retire it for the rest of the catalog run, including later events. A separate run also honors Retry-After, with a 330 s minimum. |
-| Connection and read limits | Connect within 10 s. A read may wait 20 s, including the first byte. A waveform or metadata transfer has a 40 s deadline even if bytes keep arriving. |
-| Federator lookup | 10 s to connect and 60 s without an incoming read, with a 70 s request deadline. |
-| Event-wide limits | Stop after 60 s without useful data from any center. Close admission at 280 s and cancel remaining transfers by 300 s. |
+| Start | A and B get the two download turns. C and D wait; their clocks have not started. |
+| | A and B share each data center's three request slots. While A's request waits for a slot that B is using, A's network time does not advance. |
+| A's first pass ends | A releases its turn. C gets it. If A reached its time limit with stations left, A joins the end of the line behind D. |
+| B finishes | D gets B's turn. |
+| Later | A's second pass starts when a turn is free. It skips every station already on disk or already answered "no data". |
 
-An event awaiting release of an existing EarthScope cooldown stays in the catalog queue. Once its turn for the mandatory EarthScope check arrives, the event network clock starts and includes waiting for a transfer slot. Subsequent waits and a possible second control stay inside that same budget. Newly arriving successful waveform, metadata and routing payloads reset the stall clock. Health probes and error pages cannot keep a stalled event alive. Local travel-time calculations run before acquisition. Local decoding, integrity checks and disk writes can finish after the network deadline. Elapsed network time and elapsed event time are reported separately.
+Every request from every earthquake goes through one queue on the host. Requests start at least 0.1 s apart, and at most three are active at any data center. Alternate host names at EarthScope, GEOFON, EPOS-France and KOERI count as one data center. Imaging of earthquakes whose download is complete runs at the same time, within the shared CPU and memory limits.
 
+## Time limits and request rules
 
-Backprojection takes one CPU per event when many earthquakes are ready. With only a few ready, the local scheduler can assign up to four to an event within the shared CPU and RAM limits. Travel-time tables for the 401 events use 204 distinct catalog focal depths. Preparing the missing tables in advance calculated 124 depths and reused identical tables for 125 other events. This work is local and does not use a data-center request. [Shared-host scheduler](../resource_monitoring/catalog_queue.py) · [Travel-time preparation](../codes/prepare_catalog_travel_times.py) If other users need every available CPU, a running calculation pauses in memory and resumes when CPU time returns. If other users need its RAM as well, the job releases its reservation and retries.
-An unexpectedly empty response prompts a one-minute waveform check at that same center when a known channel is available. An empty known minute pauses further requests there for 330 s. At EarthScope the availability service provides a supplementary check. A timeout or server outage is inconclusive. EarthScope event preflights proceed one at a time. A transient failure permits one more control within the same 60 s stall and 280 s admission limits. The shared preflight pause is at least 20 s or the server’s longer Retry-After. An unreadable body closes that event’s network access. A 429 closes the center immediately, without sending another probe. After three consecutive inconclusive controls across the host, hold unstarted earthquakes in the queue. One shared known-minute check can reopen admission. Failed service checks are spaced by at least 60 s or a longer Retry-After. An earthquake admitted after recovery still performs its own fresh check. A successful preflight records what EarthScope could serve at that moment. A later empty request is checked again when appropriate.
+| Rule | Setting | What it means for the data |
+|---|---|---|
+| Connect | 10 s | The data center must answer within 10 s. |
+| Pause in incoming data | 20 s per 80 stations | A request is abandoned if no data arrive for this long, including before the first byte. A 200-station request may wait 50 s, because a data center can take that long to assemble 200 records before sending any. |
+| One request | 40 s per 80 stations | A request is cut off at this length (100 s for 200 stations) even if data are still arriving. |
+| A whole request of more than 25 stations times out | send its stations again in requests half as large | Later requests to that center in the pass are halved too, down to 25 stations. Not counted as a failure. |
+| A request of 25 stations or fewer fails | retry the failed stations once in smaller requests | Then try the next data center that holds them. |
+| Station lists from the federators | 10 s connect, 60 s pause, 70 s total | For the FedCatalog and EIDA routing replies. |
+| Network time per pass | 280 s, plus 20 s for requests under way | Counted only while a request is being transferred. After that, the earthquake waits for another pass. |
+| No new data | 60 s per 80 stations of network time | The pass ends if no data center sends seismograms, responses or station lists for this long: 150 s with 200-station requests. Before December 9, 2026 it was 60 s and ran while the earthquake waited behind others. |
+| Passes | up to 6 | More passes run while each adds at least 1% of the candidate stations. |
+| Earthquakes downloading at once | 2 | The others wait for a turn without using their time. |
+| Requests at one data center | 3 at a time, host-wide | Shared by all earthquakes. |
+| Request spacing | at least 0.1 s | Across every request on the host. |
+| Stations per request | 200 | The FDSN limit used here. |
+| Three failed requests | that data center is skipped for the rest of the pass | "No data" replies do not count as failures. Stations not yet sent there are tried again in the next pass. |
+| "Request too large" (HTTP 413) | split the request in halves until the center accepts it | Not counted as a failure. EPOS-France accepts fewer than 200 stations in one metadata request. |
+| "Too many requests" (HTTP 429) | that data center is dropped for the rest of the catalog run | Also honors the center's Retry-After time, at least 330 s. |
+| An unexpected "no data" reply | check a known minute at that center | If the known minute is also empty, pause that center for 330 s. |
+| Certificate does not match the address | skip that address and record a configuration problem | Not counted as a data-center failure. KOERI's `eida-service.koeri.boun.edu.tr` is requested as `eida.koeri.boun.edu.tr`, the name its certificate covers. |
 
-[Station counts with standard, double and triple timeouts](../validation/download-timeouts/README.md) · [Gorkha BHZ recovery and the expanded Australian array](../validation/gorkha-australia/README.md#expanded-australian-array)
+How long a single request may wait was tested with every limit doubled and tripled. [Measured station returns](../validation/download-timeouts/README.md)
 
-## Six concurrent catalog downloads
+## Receipts for each earthquake
 
-In the first six events measured with both HTTP clocks, all six known-minute checks returned verified EarthScope seismograms. The 310 client starts were at least 0.1009 s apart. The minimum interval between transmitted headers was 0.1011 s. At most three transfers at a time were active at any center. Network elapsed time ranged from 260.7 to 293.6 s. Stations in hand include previously cached, verified records. The remaining provider gaps are in each earthquake’s receipt.
+The files are in `data/backprojection/<earthquake>/` in the project directory.
 
-| Earthquake | UTC date | HTTP starts | Stations in hand | Network elapsed |
-|---|---|---:|---:|---:|
-| M7.7 Sola, Vanuatu | 2009-10-07 | 44 | 452 | 293.6 s |
-| M7.8 Sola, Vanuatu | 2009-10-07 | 39 | 411 | 277.3 s |
-| M7.4 Sola, Vanuatu | 2009-10-07 | 39 | 387 | 277.1 s |
-| M7.3 Ba, Fiji | 2009-11-09 | 36 | 381 | 269.0 s |
-| M7.1 Gizo, Solomon Islands | 2010-01-03 | 40 | 341 | 291.9 s |
-| M7.0 Léogâne, Haiti | 2010-01-12 | 112 | 618 | 260.7 s |
+| File | Contents |
+|---|---|
+| `acquisition.tsv` | Totals for the whole search. **wanted** is the number of candidate stations. **received** were downloaded and **in_cache** were already on disk. **no_data**: every channel was answered "no data". **provider_error**: requested, but every data center holding it failed. **not_requested_center_closed**: never requested because its data center was skipped after three failures in the last pass. **not_requested_time_budget**: never requested because the time ran out. **cut_off_at_time_limit**: requested, then cancelled when the time ran out. **requested** counts stations actually sent to a data center. **coverage** is `search complete`, `time budget reached` or `provider failures outstanding`. **passes**, **download_elapsed_s** (network time), **turn_wait_s** and **slot_wait_s** show where the time went. **configuration_errors** lists problems such as a certificate mismatch. |
+| `acquisition_passes.tsv` | The same counts for each pass. |
+| `station_outcomes.tsv` | Each candidate station with its distance, azimuth and outcome. |
+| `selected_channels.tsv` | The stations with usable records, the route and the data center that supplied each. |
+| `download_requests.tsv` | Every request: pass, data center, number of stations, HTTP status, bytes, time waiting for a slot and transfer time. |
+| `download_checks.tsv` | The known-minute checks and their results. |
+| `request_log.txt`, `waveforms/index.txt` | The outcome for every channel at every data center. |
 
-## Watching the running catalog
+Older searches (before December 9, 2026) have `search_version` 4 or lower. Their "errors" count also included stations that were never requested.
 
-On the local host, run this in a second terminal. It reads a local text file and makes no network or AI request.
+## How completely was each array downloaded?
 
-```sh
-watch -n 1 cat /home/ahutko/RUPTURE_IMAGING/current_download_requests
-```
+For every imaged array, the candidate stations inside its azimuth window are counted by outcome. Arrays with more than 5% of candidates never requested are listed in [Current_sticking_points.md](../Current_sticking_points.md). [Every array](../validation/download-completeness/README.md)
 
-The file lists waiting and active requests by earthquake, provider, service, number of channels, UTC and worker PID. A short local transaction reserves each transfer slot. Two host-wide clocks pace client dispatch and transmission of the HTTP headers, including when several TLS connections become ready together. Alternate hostnames at EarthScope, GEOFON, EPOS-France and KOERI share their respective center limits. Each worker releases its transfer slot before decoding large MiniSEED or StationXML files. The shared CPU and memory guard limits the acquisition and imaging jobs together.
+## Credits
 
-Under the project’s local `data/backprojection/<event>/` directory, `download_checks.tsv` records the live control channel, minute and result. `download_requests.tsv` lists each admitted HTTP transfer, status, bytes, queue wait, client start, header transmission and duration. `selected_channels.tsv` identifies the stations actually available for imaging. For new selections, the advertised route and the source recorded when the waveform was saved occupy separate columns. Older cached files are checked for interior gaps before reuse. `acquisition.tsv` records totals, elapsed time and outstanding coverage. Older runs retain their original receipts. A completed search with missing providers can still supply an image, and its receipt identifies that limitation. If provider failures leave too few usable stations to image, the catalog records that acquisition outcome separately from a fully searched event with insufficient data. [Catalog driver](../codes/run_catalog.py) · [Queue implementation](../codes/download_queue.py) · [Print guide](../pdfs/guides/data-acquisition.pdf)
+For waveform credit, use the recording network and deployment active on the earthquake date. The service address identifies the data center that delivered the data. [FDSN network citation service](https://www.fdsn.org/networks/citation/) · [Published network credits](../REFERENCES.md#earthquake-catalog-and-seismograms)
+
+## Operating the catalog
+
+To watch requests on the host, run `watch -n 1 cat current_download_requests` from the project directory. It lists the earthquakes holding or waiting for a download turn, and each waiting and active request with its data center, service, number of stations and worker. It reads a local file and makes no network request.
+
+A process whose command starts with `resources.py --cpus 1 --ram-gb 5` supervises one earthquake under the shared CPU and memory limits. It usually sleeps while its worker downloads or computes. [Controller](../resource_monitoring/paired_catalog.py) · [Resource accounting](../resource_monitoring/resources.py) · [Catalog driver](../codes/run_catalog.py) · [Queue](../codes/download_queue.py) · [Print guide](../pdfs/guides/data-acquisition.pdf)

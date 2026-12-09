@@ -108,7 +108,7 @@ Both P-wave presets use one-second source maps and fixed MUSIC windows every sec
 | Wenchuan, Europe | 634 | −10 to 120 s | 18 s | 42 s |
 | 2011-03-11 Tohoku, North America (BP, MUSIC and CS) | 148 | −10 to 174 s | 35 s | 75 s |
 
-The median mainshock download took **4.7 min** among 230 wide station searches that returned new records. A search for eight Gorkha calibration earthquakes took another 3.2 min with part of the data already on disk. These times vary with the array, data center and host load. [Measured runs](../validation/timing/preset_wall_time.tsv) · [Complete event timings](../validation/timing/README.md)
+Before December 9, 2026 the median mainshock download took **4.7 min** among 230 wide station searches. That is the 280 s time limit itself: most searches were cut off rather than finished, so the time is a limit, not a measured speed. The current rules give each earthquake 280 s of network time per pass and repeat passes until the stations are all requested. [How earthquakes are downloaded](data-acquisition.md) A search for eight Gorkha calibration earthquakes took another 3.2 min with part of the data already on disk. These times vary with the array, data center and host load. [Measured runs](../validation/timing/preset_wall_time.tsv) · [Complete event timings](../validation/timing/README.md)
 
 ## Station selection and P alignment
 
