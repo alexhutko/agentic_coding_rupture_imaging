@@ -6,6 +6,34 @@ Origin 2020-01-28T19:10:24.918000Z at 19.419°, -78.756°, depth 14.9 km. [USGS 
 
 Station coverage for the M7.7 Lucea Jamaica earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Lucea_Jamaica_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 4,926 |
+| Stations with a usable record | 900 (18.3%) |
+| Stations without a usable record | 4,026 (81.7%) |
+| Stations used in the images | 467 |
+| From EarthScope | 294 (33.9%) |
+| From other data centers | 572 (66.1%), 6 centers |
+| Data center not recorded | 34 |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 294 | 33.9% |
+| BGR | 119 | 13.7% |
+| University of Bergen | 108 | 12.5% |
+| IGN Spain | 106 | 12.2% |
+| ETH Zurich | 105 | 12.1% |
+| NOA | 85 | 9.8% |
+| NIEP | 49 | 5.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

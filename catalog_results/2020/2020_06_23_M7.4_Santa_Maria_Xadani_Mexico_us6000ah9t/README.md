@@ -6,6 +6,45 @@ Origin 2020-06-23T15:29:04.350000Z at 15.886°, -96.008°, depth 20.0 km. [USGS 
 
 Station coverage for the M7.4 Santa Maria Xadani Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Santa_Maria_Xadani_Mexico_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 3,624 |
+| Stations with a usable record | 2,817 (77.7%) |
+| – downloaded in this search | 1,819 |
+| – already on disk | 998 |
+| No data at any data center | 807 (22.3%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 652 |
+| From EarthScope | 1,313 (46.6%) |
+| From other data centers | 1,504 (53.4%), 12 centers |
+| Download time | 4 min 17 s with requests in progress; 14 min 10 s including waiting |
+| Longest data center | NCEDC, 2 min 4 s |
+| Longest single request | ORFEUS, 1 min 40 s for waveforms from 200 stations |
+| Data received | 183 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,313 | 46.6% | 23 | 1 min 53 s | 79 MB |
+| ORFEUS | 520 | 18.5% | 10 | 1 min 54 s | 41 MB |
+| EPOS-France | 180 | 6.4% | 33 | 1 min 1 s | 41 MB |
+| BGR | 121 | 4.3% | 1 | 1 s | 0 kB |
+| University of Bergen | 114 | 4.0% | 2 | 5 s | 988 kB |
+| GEOFON | 110 | 3.9% | 5 | 5 s | 518 kB |
+| IGN Spain | 109 | 3.9% | 0 | — | — |
+| ETH Zurich | 104 | 3.7% | 1 | 1 s | 0 kB |
+| NCEDC | 57 | 2.0% | 13 | 2 min 4 s | 11 MB |
+| 5 others | 189 | 6.7% | 13 | — | 9 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

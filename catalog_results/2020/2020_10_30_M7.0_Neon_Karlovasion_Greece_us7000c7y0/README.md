@@ -6,6 +6,44 @@ Origin 2020-10-30T11:51:27.348000Z at 37.897°, 26.784°, depth 21.0 km. [USGS e
 
 Station coverage for the M7.0 Neon Karlovasion Greece earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Neon_Karlovasion_Greece_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 2,521 |
+| Stations with a usable record | 1,669 (66.2%) |
+| – downloaded in this search | 1,167 |
+| – already on disk | 502 |
+| No data at any data center | 847 (33.6%) |
+| Data center failed | 5 (0.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 262 |
+| From EarthScope | 1,385 (83.0%) |
+| From other data centers | 284 (17.0%), 8 centers |
+| Download time | 2 min 47 s with requests in progress; 10 min 32 s including waiting |
+| Longest data center | EarthScope, 2 min 43 s |
+| Longest single request | EarthScope, 53 s for waveforms from 200 stations |
+| Data received | 115 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,385 | 83.0% | 30 | 2 min 43 s | 108 MB |
+| GEOFON | 79 | 4.7% | 10 | 11 s | 2 MB |
+| University of Bergen | 56 | 3.4% | 2 | 4 s | 921 kB |
+| IGN Spain | 37 | 2.2% | 0 | — | — |
+| EPOS-France | 33 | 2.0% | 2 | 6 s | 3 MB |
+| ETH Zurich | 30 | 1.8% | 0 | — | — |
+| IPGP | 23 | 1.4% | 2 | 13 s | 2 MB |
+| University of São Paulo | 14 | 0.8% | 3 | 2 s | 1 kB |
+| 2 others | 12 | 0.7% | 1 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
