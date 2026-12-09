@@ -6,6 +6,36 @@ Origin 2010-07-23T22:51:11.840000Z at 6.497°, 123.480°, depth 578.0 km. [USGS 
 
 Station coverage for the M7.6 Bantogon Philippines earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Bantogon_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,220 |
+| Stations with a usable record | 70 (5.7%) |
+| Stations without a usable record | 1,150 (94.3%) |
+| Stations used in the images | 31 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 70 (100.0%), 5 centers |
+| Download time | 1 min 47 s with requests in progress |
+| Longest data center | INGV, 31 s |
+| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
+| Data received | 9 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 41 | 58.6% | 18 | 27 s | 4 MB |
+| University of Bergen | 13 | 18.6% | 12 | 21 s | 1 MB |
+| EPOS-France | 6 | 8.6% | 5 | 9 s | 3 MB |
+| NIEP | 6 | 8.6% | 7 | 6 s | 555 kB |
+| ORFEUS | 4 | 5.7% | 7 | 13 s | 1 MB |
+| INGV | 0 | 0.0% | 6 | 31 s | 0 kB |
+| 2 others | 0 | 0.0% | 7 | — | 1 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

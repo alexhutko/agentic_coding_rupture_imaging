@@ -6,6 +6,35 @@ Origin 2010-08-10T05:23:44.980000Z at -17.541°, 168.069°, depth 25.0 km. [USGS
 
 Station coverage for the M7.3 Port Vila Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Port_Vila_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,174 |
+| Stations with a usable record | 38 (3.2%) |
+| Stations without a usable record | 1,136 (96.8%) |
+| Stations used in the images | 18 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 38 (100.0%), 4 centers |
+| Download time | 1 min 46 s with requests in progress |
+| Longest data center | NCEDC, 1 min 8 s |
+| Longest single request | SCEDC, 20 s for responses from 40 stations |
+| Data received | 20 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 20 | 52.6% | 9 | 21 s | 529 kB |
+| EPOS-France | 10 | 26.3% | 5 | 7 s | 598 kB |
+| SCEDC | 6 | 15.8% | 11 | 1 min 0 s | 12 MB |
+| ORFEUS | 2 | 5.3% | 6 | 5 s | 166 kB |
+| NCEDC | 0 | 0.0% | 6 | 1 min 8 s | 7 MB |
+| 3 others | 0 | 0.0% | 7 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

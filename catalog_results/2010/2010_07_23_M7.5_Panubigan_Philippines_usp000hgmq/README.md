@@ -6,6 +6,32 @@ Origin 2010-07-23T23:15:10.190000Z at 6.776°, 123.259°, depth 640.6 km. [USGS 
 
 Station coverage for the M7.5 Panubigan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Panubigan_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 662 |
+| Stations used in the images | 190 |
+| From EarthScope | 631 (95.3%) |
+| From other data centers | 31 (4.7%), 5 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 631 | 95.3% |
+| NIEP | 18 | 2.7% |
+| EPOS-France | 4 | 0.6% |
+| ORFEUS | 4 | 0.6% |
+| University of Bergen | 4 | 0.6% |
+| GEOFON | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

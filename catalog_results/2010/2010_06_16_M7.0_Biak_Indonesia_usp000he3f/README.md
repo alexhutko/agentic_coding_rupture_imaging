@@ -6,6 +6,29 @@ Origin 2010-06-16T03:16:27.550000Z at -2.174°, 136.543°, depth 18.0 km. [USGS 
 
 Station coverage for the M7.0 Biak Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Biak_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 634 |
+| Stations used in the images | 241 |
+| From EarthScope | 566 (89.3%) |
+| From other data centers | 68 (10.7%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 566 | 89.3% |
+| GEOFON | 36 | 5.7% |
+| EPOS-France | 32 | 5.0% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

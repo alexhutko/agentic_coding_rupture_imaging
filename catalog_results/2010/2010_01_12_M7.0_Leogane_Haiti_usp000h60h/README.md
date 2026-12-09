@@ -6,6 +6,44 @@ Origin 2010-01-12T21:53:10.060000Z at 18.443°, -72.571°, depth 13.0 km. [USGS 
 
 Station coverage for the M7.0 Leogane Haiti earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Leogane_Haiti_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 2,862 |
+| Stations with a usable record | 1,670 (58.4%) |
+| – downloaded in this search | 1,052 |
+| – already on disk | 618 |
+| No data at any data center | 1,023 (35.7%) |
+| Data center failed | 3 (0.1%) |
+| Never requested, or cut off | 166 (5.8%) |
+| Stations used in the images | 444 |
+| From EarthScope | 996 (59.6%) |
+| From other data centers | 674 (40.4%), 14 centers |
+| Download time | 5 min 50 s with requests in progress; 11 min 38 s including waiting |
+| Longest data center | EarthScope, 5 min 28 s |
+| Longest single request | INGV, 2 min 6 s for waveforms from 200 stations |
+| Data received | 114 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 996 | 59.6% | 65 | 5 min 28 s | 70 MB |
+| INGV | 155 | 9.3% | 6 | 2 min 37 s | 12 MB |
+| GEOFON | 98 | 5.9% | 6 | 14 s | 1 MB |
+| ORFEUS | 71 | 4.3% | 5 | 17 s | 1 MB |
+| NCEDC | 49 | 2.9% | 9 | 1 min 33 s | 7 MB |
+| BGR | 48 | 2.9% | 2 | 2 s | 102 kB |
+| NOA | 45 | 2.7% | 0 | — | — |
+| KOERI | 42 | 2.5% | 2 | 31 s | 4 MB |
+| 9 others | 166 | 9.9% | 25 | — | 19 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

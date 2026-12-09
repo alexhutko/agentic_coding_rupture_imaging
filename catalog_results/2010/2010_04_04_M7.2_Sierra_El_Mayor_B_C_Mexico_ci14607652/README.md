@@ -6,6 +6,44 @@ Origin 2010-04-04T22:40:42.360000Z at 32.286°, -115.295°, depth 10.0 km. [USGS
 
 Station coverage for the M7.2 Sierra El Mayor, B.C., Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sierra_El_Mayor_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,017 |
+| Stations with a usable record | 1,269 (62.9%) |
+| – downloaded in this search | 635 |
+| – already on disk | 634 |
+| No data at any data center | 748 (37.1%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 292 |
+| From EarthScope | 782 (61.6%) |
+| From other data centers | 487 (38.4%), 10 centers |
+| Download time | 4 min 20 s with requests in progress; 11 min 38 s including waiting |
+| Longest data center | EarthScope, 4 min 16 s |
+| Longest single request | INGV, 1 min 19 s for waveforms from 62 stations |
+| Data received | 59 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 782 | 61.6% | 46 | 4 min 16 s | 53 MB |
+| GEOFON | 122 | 9.6% | 4 | 12 s | 710 kB |
+| ORFEUS | 118 | 9.3% | 5 | 7 s | 270 kB |
+| EPOS-France | 48 | 3.8% | 5 | 3 s | 146 kB |
+| INGV | 47 | 3.7% | 6 | 1 min 39 s | 4 MB |
+| BGR | 42 | 3.3% | 2 | 3 s | 148 kB |
+| IGN Spain | 42 | 3.3% | 0 | — | — |
+| ETH Zurich | 26 | 2.0% | 1 | 1 s | 0 kB |
+| 3 others | 42 | 3.3% | 6 | — | 648 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,31 @@ Origin 2010-07-23T22:08:11.250000Z at 6.718°, 123.409°, depth 607.1 km. [USGS 
 
 Station coverage for the M7.3 Gadung Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Gadung_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 240 |
+| Stations used in the images | 154 |
+| From EarthScope | 155 (64.6%) |
+| From other data centers | 85 (35.4%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 155 | 64.6% |
+| EPOS-France | 51 | 21.2% |
+| NIEP | 17 | 7.1% |
+| University of Bergen | 13 | 5.4% |
+| ORFEUS | 4 | 1.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

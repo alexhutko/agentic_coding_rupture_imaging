@@ -6,6 +6,29 @@ Origin 2010-10-25T14:42:22.460000Z at -3.487°, 100.082°, depth 20.1 km. [USGS 
 
 Station coverage for the M7.8 Sungai Penuh Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sungai_Penuh_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 166 |
+| Stations used in the images | 129 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 54 (100.0%), 2 centers |
+| Data center not recorded | 112 |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| GEOFON | 52 | 96.3% |
+| University of Bergen | 2 | 3.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

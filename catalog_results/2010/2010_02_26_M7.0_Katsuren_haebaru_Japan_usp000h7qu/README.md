@@ -6,6 +6,44 @@ Origin 2010-02-26T20:31:26.970000Z at 25.930°, 128.425°, depth 25.0 km. [USGS 
 
 Station coverage for the M7.0 Katsuren haebaru Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Katsuren_haebaru_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 2,093 |
+| Stations with a usable record | 1,244 (59.4%) |
+| – downloaded in this search | 647 |
+| – already on disk | 597 |
+| No data at any data center | 823 (39.3%) |
+| Data center failed | 26 (1.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 377 |
+| From EarthScope | 681 (54.7%) |
+| From other data centers | 563 (45.3%), 11 centers |
+| Download time | 3 min 46 s with requests in progress; 12 min 0 s including waiting |
+| Longest data center | EarthScope, 3 min 38 s |
+| Longest single request | INGV, 1 min 26 s for waveforms from 149 stations |
+| Data received | 70 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 681 | 54.7% | 36 | 3 min 38 s | 45 MB |
+| GEOFON | 123 | 9.9% | 4 | 12 s | 735 kB |
+| INGV | 79 | 6.4% | 4 | 2 min 17 s | 9 MB |
+| KOERI | 65 | 5.2% | 2 | 54 s | 8 MB |
+| ORFEUS | 47 | 3.8% | 5 | 10 s | 943 kB |
+| BGR | 46 | 3.7% | 2 | 2 s | 126 kB |
+| EPOS-France | 46 | 3.7% | 0 | — | — |
+| NOA | 45 | 3.6% | 0 | — | — |
+| 4 others | 112 | 9.0% | 13 | — | 6 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

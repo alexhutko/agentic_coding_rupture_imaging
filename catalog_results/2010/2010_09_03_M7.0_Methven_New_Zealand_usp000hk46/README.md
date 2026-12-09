@@ -6,6 +6,29 @@ Origin 2010-09-03T16:35:47.770000Z at -43.522°, 171.830°, depth 12.0 km. [USGS
 
 Station coverage for the M7.0 Methven New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Methven_New_Zealand_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 44 |
+| Stations used in the images | 18 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 44 (100.0%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EPOS-France | 20 | 45.5% |
+| GEOFON | 19 | 43.2% |
+| ORFEUS | 5 | 11.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

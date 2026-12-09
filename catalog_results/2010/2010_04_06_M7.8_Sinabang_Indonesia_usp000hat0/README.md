@@ -6,6 +6,44 @@ Origin 2010-04-06T22:15:01.580000Z at 2.383°, 97.048°, depth 31.0 km. [USGS ev
 
 Station coverage for the M7.8 Sinabang Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sinabang_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,034 |
+| Stations with a usable record | 1,326 (65.2%) |
+| – downloaded in this search | 875 |
+| – already on disk | 451 |
+| No data at any data center | 686 (33.7%) |
+| Data center failed | 22 (1.1%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 351 |
+| From EarthScope | 670 (50.5%) |
+| From other data centers | 656 (49.5%), 10 centers |
+| Download time | 8 min 16 s with requests in progress; 18 min 41 s including waiting |
+| Longest data center | INGV, 6 min 21 s |
+| Longest single request | INGV, 2 min 44 s for waveforms from 200 stations |
+| Data received | 93 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 670 | 50.5% | 28 | 4 min 52 s | 51 MB |
+| INGV | 177 | 13.3% | 12 | 6 min 21 s | 22 MB |
+| GEOFON | 119 | 9.0% | 2 | 12 s | 1 MB |
+| KOERI | 73 | 5.5% | 2 | 51 s | 8 MB |
+| EPOS-France | 69 | 5.2% | 8 | 17 s | 8 MB |
+| ORFEUS | 51 | 3.8% | 5 | 8 s | 885 kB |
+| NOA | 45 | 3.4% | 1 | 3 s | 0 kB |
+| BGR | 38 | 2.9% | 2 | 3 s | 168 kB |
+| 3 others | 84 | 6.3% | 6 | — | 508 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

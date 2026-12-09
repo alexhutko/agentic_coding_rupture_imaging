@@ -6,6 +6,42 @@ Origin 2010-01-03T22:36:25.640000Z at -8.783°, 157.354°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.1 Gizo Solomon Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Gizo_Solomon_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 984 |
+| Stations with a usable record | 674 (68.5%) |
+| – downloaded in this search | 333 |
+| – already on disk | 341 |
+| No data at any data center | 307 (31.2%) |
+| Data center failed | 3 (0.3%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 64 |
+| From EarthScope | 503 (85.0%) |
+| From other data centers | 89 (15.0%), 4 centers |
+| Data center not recorded | 82 |
+| Download time | 4 min 14 s with requests in progress; 13 min 28 s including waiting |
+| Longest data center | EarthScope, 3 min 6 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 25 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 503 | 85.0% | 17 | 3 min 6 s | 15 MB |
+| NCEDC | 45 | 7.6% | 8 | 1 min 27 s | 4 MB |
+| SCEDC | 29 | 4.9% | 13 | 2 min 35 s | 5 MB |
+| EPOS-France | 10 | 1.7% | 0 | — | — |
+| GEOFON | 5 | 0.8% | 2 | 5 s | 42 kB |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

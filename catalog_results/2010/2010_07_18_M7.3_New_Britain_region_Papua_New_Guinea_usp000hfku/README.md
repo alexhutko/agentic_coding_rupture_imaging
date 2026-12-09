@@ -6,6 +6,31 @@ Origin 2010-07-18T13:34:59.360000Z at -5.931°, 150.590°, depth 35.0 km. [USGS 
 
 Station coverage for the M7.3 New Britain region Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](New_Britain_region_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Candidate stations | 925 |
+| Stations with a usable record | 614 (66.4%) |
+| Stations without a usable record | 311 (33.6%) |
+| Stations used in the images | 288 |
+| From EarthScope | 586 (95.4%) |
+| From other data centers | 28 (4.6%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 586 | 95.4% |
+| GEOFON | 18 | 2.9% |
+| EPOS-France | 10 | 1.6% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because too many data center requests failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

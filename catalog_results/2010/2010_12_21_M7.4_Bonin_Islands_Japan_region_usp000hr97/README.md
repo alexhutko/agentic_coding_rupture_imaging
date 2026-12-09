@@ -6,6 +6,33 @@ Origin 2010-12-21T17:19:40.660000Z at 26.901°, 143.698°, depth 14.0 km. [USGS 
 
 Station coverage for the M7.4 Bonin Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bonin_Islands_Japan_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 1,052 |
+| Stations used in the images | 748 |
+| From EarthScope | 947 (90.0%) |
+| From other data centers | 105 (10.0%), 6 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 947 | 90.0% |
+| GEOFON | 39 | 3.7% |
+| NIEP | 32 | 3.0% |
+| University of Bergen | 27 | 2.6% |
+| EPOS-France | 5 | 0.5% |
+| BGR | 1 | 0.1% |
+| ORFEUS | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

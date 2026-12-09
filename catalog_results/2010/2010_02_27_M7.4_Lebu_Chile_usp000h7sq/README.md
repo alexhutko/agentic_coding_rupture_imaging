@@ -6,6 +6,42 @@ Origin 2010-02-27T08:01:23.010000Z at -37.773°, -75.048°, depth 35.0 km. [USGS
 
 Station coverage for the M7.4 Lebu Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Lebu_Chile_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 4 passes |
+| Candidate stations | 1,691 |
+| Stations with a usable record | 1,177 (69.6%) |
+| – downloaded in this search | 965 |
+| – already on disk | 212 |
+| No data at any data center | 513 (30.3%) |
+| Data center failed | 1 (0.1%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 79 |
+| From EarthScope | 955 (81.1%) |
+| From other data centers | 222 (18.9%), 6 centers |
+| Download time | 8 min 52 s with requests in progress; 19 min 16 s including waiting |
+| Longest data center | SCEDC, 7 min 9 s |
+| Longest single request | SCEDC, 1 min 22 s for responses from 164 stations |
+| Data received | 97 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 955 | 81.1% | 47 | 5 min 21 s | 47 MB |
+| SCEDC | 148 | 12.6% | 38 | 7 min 9 s | 43 MB |
+| NCEDC | 36 | 3.1% | 7 | 1 min 19 s | 7 MB |
+| EPOS-France | 26 | 2.2% | 0 | — | — |
+| IGN Spain | 7 | 0.6% | 0 | — | — |
+| GEOFON | 4 | 0.3% | 2 | 1 s | 95 kB |
+| University of São Paulo | 1 | 0.1% | 2 | 3 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

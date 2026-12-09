@@ -6,6 +6,34 @@ Origin 2010-02-27T06:34:11.530000Z at -36.122°, -72.898°, depth 22.9 km. [USGS
 
 Station coverage for the M8.8 Maule, Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Maule_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,713 |
+| Stations with a usable record | 1,110 (64.8%) |
+| Stations without a usable record | 603 (35.2%) |
+| Stations used in the images | 930 |
+| From EarthScope | 867 (78.1%) |
+| From other data centers | 243 (21.9%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 867 | 78.1% |
+| supplied-public-archive | 164 | 14.8% |
+| NCEDC | 42 | 3.8% |
+| EPOS-France | 19 | 1.7% |
+| GEOFON | 8 | 0.7% |
+| IGN Spain | 6 | 0.5% |
+| ORFEUS | 3 | 0.3% |
+| SCEDC | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

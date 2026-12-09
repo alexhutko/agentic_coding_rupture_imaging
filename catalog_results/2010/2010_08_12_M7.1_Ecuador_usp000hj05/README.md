@@ -6,6 +6,35 @@ Origin 2010-08-12T11:54:15.580000Z at -1.266°, -77.306°, depth 206.7 km. [USGS
 
 Station coverage for the M7.1 Ecuador earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ecuador_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 321 |
+| Stations used in the images | 234 |
+| From EarthScope | 68 (21.2%) |
+| From other data centers | 253 (78.8%), 10 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 68 | 21.2% |
+| GEOFON | 49 | 15.3% |
+| IGN Spain | 46 | 14.3% |
+| INGV | 45 | 14.0% |
+| ETH Zurich | 35 | 10.9% |
+| EPOS-France | 26 | 8.1% |
+| ORFEUS | 22 | 6.9% |
+| BGR | 14 | 4.4% |
+| 3 others | 16 | 5.0% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

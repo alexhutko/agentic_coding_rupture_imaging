@@ -6,6 +6,29 @@ Origin 2010-09-29T17:11:25.940000Z at -4.963°, 133.760°, depth 26.0 km. [USGS 
 
 Station coverage for the M7.0 Near the south coast of Papua Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Near_the_south_coast_of_Papua_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 602 |
+| Stations used in the images | 397 |
+| From EarthScope | 558 (92.7%) |
+| From other data centers | 44 (7.3%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 558 | 92.7% |
+| EPOS-France | 31 | 5.1% |
+| GEOFON | 13 | 2.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

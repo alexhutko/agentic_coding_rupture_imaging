@@ -6,6 +6,42 @@ Origin 2010-03-11T14:55:27.510000Z at -34.326°, -71.799°, depth 18.0 km. [USGS
 
 Station coverage for the M7.0 Santa Cruz Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Santa_Cruz_Chile_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,717 |
+| Stations with a usable record | 1,075 (62.6%) |
+| – downloaded in this search | 844 |
+| – already on disk | 231 |
+| No data at any data center | 481 (28.0%) |
+| Data center failed | 1 (0.1%) |
+| Never requested, or cut off | 160 (9.3%) |
+| Stations used in the images | 137 |
+| From EarthScope | 992 (92.3%) |
+| From other data centers | 83 (7.7%), 5 centers |
+| Download time | 5 min 50 s with requests in progress; 9 min 56 s including waiting |
+| Longest data center | EarthScope, 4 min 18 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 65 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 992 | 92.3% | 26 | 4 min 18 s | 46 MB |
+| NCEDC | 46 | 4.3% | 9 | 1 min 22 s | 6 MB |
+| EPOS-France | 25 | 2.3% | 0 | — | — |
+| IGN Spain | 7 | 0.7% | 0 | — | — |
+| GEOFON | 4 | 0.4% | 2 | 8 s | 91 kB |
+| SCEDC | 1 | 0.1% | 13 | 3 min 16 s | 14 MB |
+| 2 others | 0 | 0.0% | 3 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

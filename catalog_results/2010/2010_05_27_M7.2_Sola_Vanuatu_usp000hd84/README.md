@@ -6,6 +6,29 @@ Origin 2010-05-27T17:14:46.570000Z at -13.698°, 166.643°, depth 31.0 km. [USGS
 
 Station coverage for the M7.2 Sola Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sola_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 615 |
+| Stations used in the images | 462 |
+| From EarthScope | 601 (97.7%) |
+| From other data centers | 14 (2.3%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 601 | 97.7% |
+| EPOS-France | 9 | 1.5% |
+| SCEDC | 5 | 0.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
