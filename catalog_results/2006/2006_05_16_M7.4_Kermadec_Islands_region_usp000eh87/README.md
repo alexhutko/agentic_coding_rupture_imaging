@@ -6,6 +6,31 @@ Origin 2006-05-16T10:39:23.340000Z at -31.810°, -179.307°, depth 152.0 km. [US
 
 Station coverage for the M7.4 Kermadec Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kermadec_Islands_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 746 |
+| Stations with a usable record | 349 (46.8%) |
+| Stations without a usable record | 397 (53.2%) |
+| Stations used in the images | 151 |
+| From EarthScope | 331 (94.8%) |
+| From other data centers | 18 (5.2%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 331 | 94.8% |
+| EPOS-France | 10 | 2.9% |
+| GEOFON | 6 | 1.7% |
+| INGV | 1 | 0.3% |
+| ORFEUS | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

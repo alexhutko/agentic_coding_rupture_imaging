@@ -6,6 +6,35 @@ Origin 2006-02-22T22:19:07.800000Z at -21.324°, 33.583°, depth 11.0 km. [USGS 
 
 Station coverage for the M7.0 Chipinge Zimbabwe earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Chipinge_Zimbabwe_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,062 |
+| Stations with a usable record | 647 (60.9%) |
+| Stations without a usable record | 415 (39.1%) |
+| Stations used in the images | 499 |
+| From EarthScope | 278 (43.0%) |
+| From other data centers | 369 (57.0%), 11 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 278 | 43.0% |
+| GEOFON | 133 | 20.6% |
+| INGV | 69 | 10.7% |
+| IGN Spain | 36 | 5.6% |
+| BGR | 30 | 4.6% |
+| EPOS-France | 28 | 4.3% |
+| ETH Zurich | 27 | 4.2% |
+| ORFEUS | 16 | 2.5% |
+| 4 others | 30 | 4.6% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

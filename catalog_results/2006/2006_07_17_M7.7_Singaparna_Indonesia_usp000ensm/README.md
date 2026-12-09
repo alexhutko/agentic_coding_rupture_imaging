@@ -6,6 +6,30 @@ Origin 2006-07-17T08:19:26.680000Z at -9.284°, 107.419°, depth 20.0 km. [USGS 
 
 Station coverage for the M7.7 Singaparna Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Singaparna_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 603 |
+| Stations with a usable record | 351 (58.2%) |
+| Stations without a usable record | 252 (41.8%) |
+| Stations used in the images | 224 |
+| From EarthScope | 270 (76.9%) |
+| From other data centers | 81 (23.1%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 270 | 76.9% |
+| GEOFON | 70 | 19.9% |
+| EPOS-France | 10 | 2.8% |
+| NIEP | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

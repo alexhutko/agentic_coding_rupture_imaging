@@ -6,6 +6,31 @@ Origin 2006-05-03T15:26:40.290000Z at -20.187°, -174.123°, depth 55.0 km. [USG
 
 Station coverage for the M8.0 Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tonga_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,340 |
+| Stations with a usable record | 672 (50.1%) |
+| Stations without a usable record | 668 (49.9%) |
+| Stations used in the images | 498 |
+| From EarthScope | 655 (97.5%) |
+| From other data centers | 17 (2.5%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 655 | 97.5% |
+| EPOS-France | 8 | 1.2% |
+| GEOFON | 6 | 0.9% |
+| ORFEUS | 2 | 0.3% |
+| INGV | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

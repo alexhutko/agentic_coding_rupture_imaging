@@ -6,6 +6,32 @@ Origin 2006-01-02T06:10:49.760000Z at -60.957°, -21.606°, depth 13.0 km. [USGS
 
 Station coverage for the M7.4 East of the South Sandwich Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](East_of_the_South_Sandwich_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 423 |
+| Stations with a usable record | 233 (55.1%) |
+| Stations without a usable record | 190 (44.9%) |
+| Stations used in the images | 124 |
+| From EarthScope | 198 (85.0%) |
+| From other data centers | 35 (15.0%), 5 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 198 | 85.0% |
+| GEOFON | 14 | 6.0% |
+| EPOS-France | 12 | 5.2% |
+| IGN Spain | 5 | 2.1% |
+| University of São Paulo | 3 | 1.3% |
+| INGV | 1 | 0.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,35 @@ Origin 2006-11-15T11:14:13.570000Z at 46.592°, 153.266°, depth 10.0 km. [USGS 
 
 Station coverage for the M8.3 Kuril Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kuril_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 2,868 |
+| Stations with a usable record | 1,712 (59.7%) |
+| Stations without a usable record | 1,156 (40.3%) |
+| Stations used in the images | 1,204 |
+| From EarthScope | 1,157 (67.6%) |
+| From other data centers | 555 (32.4%), 10 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,157 | 67.6% |
+| GEOFON | 312 | 18.2% |
+| INGV | 93 | 5.4% |
+| BGR | 35 | 2.0% |
+| ETH Zurich | 26 | 1.5% |
+| EPOS-France | 24 | 1.4% |
+| University of Bergen | 22 | 1.3% |
+| ICGC | 12 | 0.7% |
+| 3 others | 31 | 1.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

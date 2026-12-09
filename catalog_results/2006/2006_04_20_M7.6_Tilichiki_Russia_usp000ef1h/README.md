@@ -6,6 +6,35 @@ Origin 2006-04-20T23:25:02.150000Z at 60.949°, 167.089°, depth 22.0 km. [USGS 
 
 Station coverage for the M7.6 Tilichiki Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tilichiki_Russia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 2,349 |
+| Stations with a usable record | 1,232 (52.4%) |
+| Stations without a usable record | 1,117 (47.6%) |
+| Stations used in the images | 981 |
+| From EarthScope | 832 (67.5%) |
+| From other data centers | 400 (32.5%), 10 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 832 | 67.5% |
+| GEOFON | 151 | 12.3% |
+| INGV | 78 | 6.3% |
+| BGR | 30 | 2.4% |
+| IGN Spain | 30 | 2.4% |
+| EPOS-France | 28 | 2.3% |
+| ETH Zurich | 27 | 2.2% |
+| University of Bergen | 22 | 1.8% |
+| 3 others | 34 | 2.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

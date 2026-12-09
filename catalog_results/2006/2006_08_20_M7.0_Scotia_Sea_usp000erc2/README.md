@@ -6,6 +6,30 @@ Origin 2006-08-20T03:41:48.040000Z at -61.029°, -34.371°, depth 13.0 km. [USGS
 
 Station coverage for the M7.0 Scotia Sea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Scotia_Sea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 373 |
+| Stations with a usable record | 149 (39.9%) |
+| Stations without a usable record | 224 (60.1%) |
+| Stations used in the images | 77 |
+| From EarthScope | 97 (65.1%) |
+| From other data centers | 52 (34.9%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 97 | 65.1% |
+| GEOFON | 35 | 23.5% |
+| EPOS-France | 13 | 8.7% |
+| University of São Paulo | 4 | 2.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

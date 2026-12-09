@@ -6,6 +6,35 @@ Origin 2006-12-26T12:26:21.140000Z at 21.799°, 120.547°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.1 Hengchun Taiwan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hengchun_Taiwan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,595 |
+| Stations with a usable record | 892 (55.9%) |
+| Stations without a usable record | 703 (44.1%) |
+| Stations used in the images | 606 |
+| From EarthScope | 436 (48.9%) |
+| From other data centers | 456 (51.1%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 436 | 48.9% |
+| GEOFON | 315 | 35.3% |
+| BGR | 33 | 3.7% |
+| ETH Zurich | 27 | 3.0% |
+| INGV | 26 | 2.9% |
+| University of Bergen | 21 | 2.4% |
+| ORFEUS | 13 | 1.5% |
+| EPOS-France | 10 | 1.1% |
+| 2 others | 11 | 1.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
