@@ -6,6 +6,30 @@ Origin 2000-10-04T16:58:44.310000Z at -15.421°, 166.910°, depth 23.0 km. [USGS
 
 Station coverage for the M7.0 Luganville Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Luganville_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 473 |
+| Stations with a usable record | 140 (29.6%) |
+| Stations without a usable record | 333 (70.4%) |
+| Stations used in the images | 86 |
+| From EarthScope | 109 (77.9%) |
+| From other data centers | 31 (22.1%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 109 | 77.9% |
+| NCEDC | 20 | 14.3% |
+| EPOS-France | 7 | 5.0% |
+| GEOFON | 4 | 2.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

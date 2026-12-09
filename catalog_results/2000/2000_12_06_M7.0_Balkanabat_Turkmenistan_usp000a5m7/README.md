@@ -6,6 +6,35 @@ Origin 2000-12-06T17:11:06.400000Z at 39.566°, 54.799°, depth 30.0 km. [USGS e
 
 Station coverage for the M7.0 Balkanabat Turkmenistan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Balkanabat_Turkmenistan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 532 |
+| Stations with a usable record | 234 (44.0%) |
+| Stations without a usable record | 298 (56.0%) |
+| Stations used in the images | 171 |
+| From EarthScope | 131 (56.0%) |
+| From other data centers | 103 (44.0%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 131 | 56.0% |
+| GEOFON | 25 | 10.7% |
+| BGR | 24 | 10.3% |
+| ETH Zurich | 21 | 9.0% |
+| EPOS-France | 12 | 5.1% |
+| University of Bergen | 11 | 4.7% |
+| INGV | 5 | 2.1% |
+| ICGC | 3 | 1.3% |
+| 1 other | 2 | 0.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

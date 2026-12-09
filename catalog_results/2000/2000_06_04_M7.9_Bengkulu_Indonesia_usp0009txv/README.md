@@ -6,6 +6,30 @@ Origin 2000-06-04T16:28:26.170000Z at -4.721°, 102.087°, depth 33.0 km. [USGS 
 
 Station coverage for the M7.9 Bengkulu Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bengkulu_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 354 |
+| Stations with a usable record | 197 (55.6%) |
+| Stations without a usable record | 157 (44.4%) |
+| Stations used in the images | 125 |
+| From EarthScope | 124 (62.9%) |
+| From other data centers | 73 (37.1%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 124 | 62.9% |
+| GEOFON | 57 | 28.9% |
+| EPOS-France | 15 | 7.6% |
+| University of Bergen | 1 | 0.5% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

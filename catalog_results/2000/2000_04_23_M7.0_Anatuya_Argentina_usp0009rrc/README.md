@@ -6,6 +6,30 @@ Origin 2000-04-23T09:27:23.320000Z at -28.307°, -62.990°, depth 608.5 km. [USG
 
 Station coverage for the M7.0 Anatuya Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Anatuya_Argentina_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 624 |
+| Stations with a usable record | 254 (40.7%) |
+| Stations without a usable record | 370 (59.3%) |
+| Stations used in the images | 173 |
+| From EarthScope | 210 (82.7%) |
+| From other data centers | 44 (17.3%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 210 | 82.7% |
+| NCEDC | 20 | 7.9% |
+| GEOFON | 17 | 6.7% |
+| EPOS-France | 7 | 2.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

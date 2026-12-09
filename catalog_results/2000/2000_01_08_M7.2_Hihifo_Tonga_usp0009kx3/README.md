@@ -6,6 +6,31 @@ Origin 2000-01-08T16:47:20.580000Z at -16.925°, -174.248°, depth 183.4 km. [US
 
 Station coverage for the M7.2 Hihifo Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hihifo_Tonga_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 702 |
+| Stations with a usable record | 314 (44.7%) |
+| Stations without a usable record | 388 (55.3%) |
+| Stations used in the images | 217 |
+| From EarthScope | 228 (72.6%) |
+| From other data centers | 86 (27.4%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 228 | 72.6% |
+| GEOFON | 45 | 14.3% |
+| NCEDC | 22 | 7.0% |
+| SCEDC | 13 | 4.1% |
+| EPOS-France | 6 | 1.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

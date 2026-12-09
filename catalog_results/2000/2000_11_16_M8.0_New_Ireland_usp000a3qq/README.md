@@ -6,6 +6,30 @@ Origin 2000-11-16T04:54:56.740000Z at -3.980°, 152.169°, depth 33.0 km. [USGS 
 
 Station coverage for the M8.0 New Ireland earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](New_Ireland_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 393 |
+| Stations with a usable record | 158 (40.2%) |
+| Stations without a usable record | 235 (59.8%) |
+| Stations used in the images | 54 |
+| From EarthScope | 124 (78.5%) |
+| From other data centers | 34 (21.5%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 124 | 78.5% |
+| NCEDC | 16 | 10.1% |
+| EPOS-France | 10 | 6.3% |
+| GEOFON | 8 | 5.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

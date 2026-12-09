@@ -6,6 +6,30 @@ Origin 2000-05-12T18:43:18.120000Z at -23.548°, -66.452°, depth 225.0 km. [USG
 
 Station coverage for the M7.2 San Antonio de los Cobres Argentina earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](San_Antonio_de_los_Cobres_Argentina_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 653 |
+| Stations with a usable record | 254 (38.9%) |
+| Stations without a usable record | 399 (61.1%) |
+| Stations used in the images | 145 |
+| From EarthScope | 213 (83.9%) |
+| From other data centers | 41 (16.1%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 213 | 83.9% |
+| NCEDC | 20 | 7.9% |
+| GEOFON | 15 | 5.9% |
+| EPOS-France | 6 | 2.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,31 @@ Origin 2000-02-25T01:43:58.640000Z at -19.528°, 173.818°, depth 33.0 km. [USGS
 
 Station coverage for the M7.1 Vanuatu region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Vanuatu_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 437 |
+| Stations with a usable record | 144 (33.0%) |
+| Stations without a usable record | 293 (67.0%) |
+| Stations used in the images | 65 |
+| From EarthScope | 88 (61.1%) |
+| From other data centers | 56 (38.9%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 88 | 61.1% |
+| NCEDC | 21 | 14.6% |
+| SCEDC | 18 | 12.5% |
+| GEOFON | 10 | 6.9% |
+| EPOS-France | 7 | 4.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

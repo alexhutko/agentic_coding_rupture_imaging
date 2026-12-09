@@ -6,6 +6,32 @@ Origin 2000-03-28T11:00:22.510000Z at 22.338°, 143.730°, depth 126.5 km. [USGS
 
 Station coverage for the M7.6 Volcano Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Volcano_Islands_Japan_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 632 |
+| Stations with a usable record | 285 (45.1%) |
+| Stations without a usable record | 347 (54.9%) |
+| Stations used in the images | 200 |
+| From EarthScope | 210 (73.7%) |
+| From other data centers | 75 (26.3%), 5 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 210 | 73.7% |
+| NCEDC | 21 | 7.4% |
+| GEOFON | 19 | 6.7% |
+| SCEDC | 18 | 6.3% |
+| EPOS-France | 9 | 3.2% |
+| University of Bergen | 8 | 2.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,29 @@ Origin 2000-05-04T04:21:16.210000Z at -1.105°, 123.573°, depth 26.0 km. [USGS 
 
 Station coverage for the M7.6 Luwuk Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Luwuk_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 304 |
+| Stations with a usable record | 145 (47.7%) |
+| Stations without a usable record | 159 (52.3%) |
+| Stations used in the images | 86 |
+| From EarthScope | 114 (78.6%) |
+| From other data centers | 31 (21.4%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 114 | 78.6% |
+| GEOFON | 17 | 11.7% |
+| EPOS-France | 14 | 9.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

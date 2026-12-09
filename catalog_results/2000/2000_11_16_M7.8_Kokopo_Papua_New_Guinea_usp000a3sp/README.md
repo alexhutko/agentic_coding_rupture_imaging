@@ -6,6 +6,30 @@ Origin 2000-11-16T07:42:16.930000Z at -5.233°, 153.102°, depth 30.0 km. [USGS 
 
 Station coverage for the M7.8 Kokopo Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kokopo_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 387 |
+| Stations with a usable record | 154 (39.8%) |
+| Stations without a usable record | 233 (60.2%) |
+| Stations used in the images | 62 |
+| From EarthScope | 121 (78.6%) |
+| From other data centers | 33 (21.4%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 121 | 78.6% |
+| NCEDC | 16 | 10.4% |
+| EPOS-France | 9 | 5.8% |
+| GEOFON | 8 | 5.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
