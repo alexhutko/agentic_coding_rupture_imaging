@@ -6,6 +6,40 @@ Origin 2019-11-14T16:17:40.578000Z at 1.621°, 126.416°, depth 33.0 km. [USGS e
 
 Station coverage for the M7.1 Ternate Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ternate_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,418 |
+| Stations with a usable record | 948 (66.9%) |
+| – downloaded in this search | 484 |
+| – already on disk | 464 |
+| No data at any data center | 453 (31.9%) |
+| Data center failed | 17 (1.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 270 |
+| From EarthScope | 791 (83.4%) |
+| From other data centers | 157 (16.6%), 4 centers |
+| Download time | 1 min 48 s with requests in progress; 5 min 33 s including waiting |
+| Longest data center | EarthScope, 1 min 23 s |
+| Longest single request | KOERI, 41 s for waveforms from 42 stations |
+| Data received | 45 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 791 | 83.4% | 14 | 1 min 23 s | 42 MB |
+| GEOFON | 81 | 8.5% | 9 | 10 s | 126 kB |
+| EPOS-France | 46 | 4.9% | 1 | 1 s | 0 kB |
+| KOERI | 29 | 3.1% | 2 | 53 s | 3 MB |
+| ORFEUS | 1 | 0.1% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

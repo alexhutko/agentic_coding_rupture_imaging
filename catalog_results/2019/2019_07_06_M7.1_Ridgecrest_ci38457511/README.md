@@ -6,6 +6,44 @@ Origin 2019-07-06T03:19:53.040000Z at 35.770°, -117.599°, depth 8.0 km. [USGS 
 
 Station coverage for the M7.1 Ridgecrest Earthquake Sequence earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ridgecrest_Earthquake_Sequence_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 3,871 |
+| Stations with a usable record | 2,912 (75.2%) |
+| – downloaded in this search | 1,486 |
+| – already on disk | 1,426 |
+| No data at any data center | 959 (24.8%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 730 |
+| From EarthScope | 1,100 (37.8%) |
+| From other data centers | 1,812 (62.2%), 12 centers |
+| Download time | 3 min 9 s with requests in progress; 10 min 2 s including waiting |
+| Longest data center | ORFEUS, 2 min 40 s |
+| Longest single request | ORFEUS, 1 min 39 s for waveforms from 200 stations |
+| Data received | 145 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,100 | 37.8% | 20 | 1 min 52 s | 62 MB |
+| ORFEUS | 523 | 18.0% | 9 | 2 min 40 s | 34 MB |
+| GEOFON | 315 | 10.8% | 5 | 20 s | 2 MB |
+| EPOS-France | 255 | 8.8% | 33 | 1 min 0 s | 41 MB |
+| INGV | 114 | 3.9% | 4 | 1 min 1 s | 4 MB |
+| LMU Munich | 111 | 3.8% | 1 | 2 s | 0 kB |
+| University of Bergen | 111 | 3.8% | 2 | 6 s | 1 MB |
+| BGR | 110 | 3.8% | 2 | 3 s | 240 kB |
+| 5 others | 273 | 9.4% | 2 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
