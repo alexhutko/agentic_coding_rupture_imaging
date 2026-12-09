@@ -6,6 +6,44 @@ Origin 2018-02-16T23:39:39.280000Z at 16.386°, -97.979°, depth 22.0 km. [USGS 
 
 Station coverage for the M7.2 Pinotepa de Don Luis Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pinotepa_de_Don_Luis_Mexico_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 3,119 |
+| Stations with a usable record | 2,466 (79.1%) |
+| – downloaded in this search | 1,068 |
+| – already on disk | 1,398 |
+| No data at any data center | 653 (20.9%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 909 |
+| From EarthScope | 1,228 (49.8%) |
+| From other data centers | 1,238 (50.2%), 12 centers |
+| Download time | 2 min 48 s with requests in progress; 3 min 47 s including waiting |
+| Longest data center | EarthScope, 2 min 26 s |
+| Longest single request | ORFEUS, 1 min 38 s for waveforms from 200 stations |
+| Data received | 87 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,228 | 49.8% | 19 | 2 min 26 s | 58 MB |
+| ORFEUS | 405 | 16.4% | 6 | 1 min 44 s | 13 MB |
+| EPOS-France | 187 | 7.6% | 6 | 16 s | 6 MB |
+| University of Bergen | 105 | 4.3% | 2 | 5 s | 962 kB |
+| GEOFON | 102 | 4.1% | 5 | 32 s | 3 MB |
+| IGN Spain | 98 | 4.0% | 0 | — | — |
+| BGR | 81 | 3.3% | 1 | 1 s | 0 kB |
+| University of São Paulo | 74 | 3.0% | 0 | — | — |
+| 5 others | 186 | 7.5% | 8 | — | 6 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,44 @@ Origin 2018-08-21T21:31:47.600000Z at 10.773°, -62.902°, depth 146.8 km. [USGS
 
 Station coverage for the M7.3 Carupano Venezuela earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Carupano_Venezuela_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 5,601 |
+| Stations with a usable record | 4,212 (75.2%) |
+| – downloaded in this search | 2,941 |
+| – already on disk | 1,271 |
+| No data at any data center | 1,388 (24.8%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 985 |
+| From EarthScope | 1,896 (45.0%) |
+| From other data centers | 2,316 (55.0%), 16 centers |
+| Download time | 10 min 38 s with requests in progress; 19 min 1 s including waiting |
+| Longest data center | EarthScope, 6 min 40 s |
+| Longest single request | INGV, 2 min 11 s for waveforms from 200 stations |
+| Data received | 310 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,896 | 45.0% | 53 | 6 min 40 s | 122 MB |
+| ORFEUS | 532 | 12.6% | 12 | 3 min 43 s | 47 MB |
+| GEOFON | 300 | 7.1% | 11 | 51 s | 15 MB |
+| INGV | 264 | 6.3% | 6 | 3 min 12 s | 21 MB |
+| SCEDC | 233 | 5.5% | 31 | 6 min 4 s | 29 MB |
+| EPOS-France | 182 | 4.3% | 33 | 1 min 1 s | 41 MB |
+| IGN Spain | 106 | 2.5% | 0 | — | — |
+| University of Bergen | 103 | 2.4% | 5 | 7 s | 830 kB |
+| 10 others | 596 | 14.2% | 28 | — | 33 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

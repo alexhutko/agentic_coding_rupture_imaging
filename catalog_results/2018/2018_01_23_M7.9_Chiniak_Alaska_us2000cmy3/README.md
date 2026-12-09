@@ -6,6 +6,44 @@ Origin 2018-01-23T09:31:40.890000Z at 56.004°, -149.166°, depth 14.1 km. [USGS
 
 Station coverage for the M7.9 Chiniak Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Chiniak_Alaska_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 4,900 |
+| Stations with a usable record | 3,507 (71.6%) |
+| – downloaded in this search | 2,399 |
+| – already on disk | 1,108 |
+| No data at any data center | 1,393 (28.4%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 745 |
+| From EarthScope | 1,368 (39.0%) |
+| From other data centers | 2,139 (61.0%), 15 centers |
+| Download time | 10 min 49 s with requests in progress; 19 min 47 s including waiting |
+| Longest data center | SCEDC, 6 min 3 s |
+| Longest single request | INGV, 2 min 12 s for waveforms from 200 stations |
+| Data received | 336 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,368 | 39.0% | 24 | 4 min 9 s | 116 MB |
+| ORFEUS | 495 | 14.1% | 13 | 4 min 11 s | 64 MB |
+| INGV | 287 | 8.2% | 6 | 2 min 51 s | 25 MB |
+| GEOFON | 274 | 7.8% | 9 | 1 min 35 s | 17 MB |
+| EPOS-France | 206 | 5.9% | 33 | 1 min 10 s | 56 MB |
+| SCEDC | 146 | 4.2% | 28 | 6 min 3 s | 44 MB |
+| University of Bergen | 105 | 3.0% | 2 | 4 s | 1 MB |
+| IGN Spain | 99 | 2.8% | 0 | — | — |
+| 8 others | 527 | 15.0% | 8 | — | 13 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

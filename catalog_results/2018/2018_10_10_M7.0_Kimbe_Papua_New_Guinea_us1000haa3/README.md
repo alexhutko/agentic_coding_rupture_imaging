@@ -6,6 +6,39 @@ Origin 2018-10-10T20:48:20.100000Z at -5.701°, 151.205°, depth 39.0 km. [USGS 
 
 Station coverage for the M7.0 Kimbe Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kimbe_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,343 |
+| Stations with a usable record | 991 (73.8%) |
+| – downloaded in this search | 420 |
+| – already on disk | 571 |
+| No data at any data center | 318 (23.7%) |
+| Data center failed | 34 (2.5%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 238 |
+| From EarthScope | 924 (93.2%) |
+| From other data centers | 67 (6.8%), 3 centers |
+| Download time | 2 min 7 s with requests in progress; 2 min 20 s including waiting |
+| Longest data center | EarthScope, 1 min 58 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 30 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 924 | 93.2% | 15 | 1 min 58 s | 30 MB |
+| GEOFON | 50 | 5.0% | 9 | 12 s | 124 kB |
+| NCEDC | 11 | 1.1% | 0 | — | — |
+| EPOS-France | 6 | 0.6% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

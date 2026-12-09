@@ -6,6 +6,42 @@ Origin 2018-09-06T15:49:18.710000Z at -18.474°, 179.350°, depth 670.8 km. [USG
 
 Station coverage for the M7.9 Levuka Fiji earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Levuka_Fiji_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 2,295 |
+| Stations with a usable record | 1,555 (67.8%) |
+| – downloaded in this search | 984 |
+| – already on disk | 571 |
+| No data at any data center | 567 (24.7%) |
+| Data center failed | 113 (4.9%) |
+| Never requested, or cut off | 60 (2.6%) |
+| Stations used in the images | 293 |
+| From EarthScope | 1,276 (82.1%) |
+| From other data centers | 279 (17.9%), 5 centers |
+| Download time | 7 min 43 s with requests in progress; 16 min 27 s including waiting |
+| Longest data center | SCEDC, 5 min 39 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 141 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,276 | 82.1% | 17 | 1 min 57 s | 67 MB |
+| SCEDC | 232 | 14.9% | 31 | 5 min 39 s | 34 MB |
+| GEOFON | 40 | 2.6% | 5 | 13 s | 3 MB |
+| EPOS-France | 5 | 0.3% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+| University of Bergen | 1 | 0.1% | 0 | — | — |
+| 1 other | 0 | 0.0% | 22 | 3 min 44 s | 38 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

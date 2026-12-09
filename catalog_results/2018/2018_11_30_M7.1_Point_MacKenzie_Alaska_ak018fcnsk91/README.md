@@ -6,6 +6,45 @@ Origin 2018-11-30T17:29:29.330000Z at 61.346°, -149.955°, depth 46.7 km. [USGS
 
 Station coverage for the M7.1 Point MacKenzie Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Point_MacKenzie_Alaska_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 5,523 |
+| Stations with a usable record | 3,903 (70.7%) |
+| – downloaded in this search | 2,423 |
+| – already on disk | 1,480 |
+| No data at any data center | 1,620 (29.3%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 1,086 |
+| From EarthScope | 1,488 (38.1%) |
+| From other data centers | 2,415 (61.9%), 16 centers |
+| Download time | 11 min 42 s with requests in progress; 20 min 42 s including waiting |
+| Longest data center | NCEDC, 6 min 9 s |
+| Longest single request | INGV, 2 min 15 s for waveforms from 200 stations |
+| Data received | 305 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,488 | 38.1% | 41 | 5 min 55 s | 111 MB |
+| ORFEUS | 507 | 13.0% | 12 | 3 min 37 s | 63 MB |
+| GEOFON | 352 | 9.0% | 11 | 19 s | 2 MB |
+| INGV | 280 | 7.2% | 7 | 5 min 3 s | 27 MB |
+| EPOS-France | 267 | 6.8% | 45 | 1 min 6 s | 60 MB |
+| SCEDC | 231 | 5.9% | 26 | 6 min 0 s | 27 MB |
+| University of Bergen | 112 | 2.9% | 2 | 5 s | 1 MB |
+| IGN Spain | 105 | 2.7% | 0 | — | — |
+| NCEDC | 20 | 0.5% | 19 | 6 min 9 s | 2 MB |
+| 8 others | 541 | 13.9% | 10 | — | 11 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

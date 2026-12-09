@@ -6,6 +6,44 @@ Origin 2018-12-20T17:01:55.150000Z at 55.100°, 164.699°, depth 16.6 km. [USGS 
 
 Station coverage for the M7.3 Ust Kamchatsk Staryy Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ust_Kamchatsk_Staryy_Russia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 6,019 |
+| Stations with a usable record | 4,289 (71.3%) |
+| – downloaded in this search | 2,886 |
+| – already on disk | 1,403 |
+| No data at any data center | 1,631 (27.1%) |
+| Data center failed | 99 (1.6%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 947 |
+| From EarthScope | 1,833 (42.7%) |
+| From other data centers | 2,456 (57.3%), 15 centers |
+| Download time | 10 min 24 s with requests in progress; 13 min 13 s including waiting |
+| Longest data center | SCEDC, 5 min 25 s |
+| Longest single request | INGV, 1 min 59 s for waveforms from 200 stations |
+| Data received | 316 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,833 | 42.7% | 51 | 4 min 55 s | 142 MB |
+| ORFEUS | 502 | 11.7% | 11 | 3 min 14 s | 42 MB |
+| GEOFON | 393 | 9.2% | 13 | 45 s | 13 MB |
+| INGV | 272 | 6.3% | 6 | 3 min 5 s | 22 MB |
+| EPOS-France | 259 | 6.0% | 15 | 36 s | 28 MB |
+| SCEDC | 229 | 5.3% | 29 | 5 min 25 s | 26 MB |
+| University of Bergen | 112 | 2.6% | 4 | 6 s | 1 MB |
+| KOERI | 109 | 2.5% | 2 | 1 min 31 s | 11 MB |
+| 9 others | 580 | 13.5% | 44 | — | 31 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

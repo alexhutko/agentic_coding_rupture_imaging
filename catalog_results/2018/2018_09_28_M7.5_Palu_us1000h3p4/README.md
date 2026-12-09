@@ -6,6 +6,33 @@ Origin 2018-09-28T10:02:45.250000Z at -0.256°, 119.846°, depth 20.0 km. [USGS 
 
 Station coverage for the M7.5 Palu, Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Palu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,372 |
+| Stations with a usable record | 921 (67.1%) |
+| Stations without a usable record | 451 (32.9%) |
+| Stations used in the images | 474 |
+| From EarthScope | 699 (75.9%) |
+| From other data centers | 222 (24.1%), 6 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 699 | 75.9% |
+| GEOFON | 81 | 8.8% |
+| KOERI | 67 | 7.3% |
+| EPOS-France | 61 | 6.6% |
+| NOA | 8 | 0.9% |
+| ORFEUS | 3 | 0.3% |
+| INGV | 2 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

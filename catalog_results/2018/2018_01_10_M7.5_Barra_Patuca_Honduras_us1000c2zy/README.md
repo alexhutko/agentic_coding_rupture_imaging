@@ -6,6 +6,44 @@ Origin 2018-01-10T02:51:33.290000Z at 17.483°, -83.520°, depth 19.0 km. [USGS 
 
 Station coverage for the M7.5 Barra Patuca Honduras earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Barra_Patuca_Honduras_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 4,256 |
+| Stations with a usable record | 3,311 (77.8%) |
+| – downloaded in this search | 2,354 |
+| – already on disk | 957 |
+| No data at any data center | 944 (22.2%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 717 |
+| From EarthScope | 1,267 (38.3%) |
+| From other data centers | 2,044 (61.7%), 15 centers |
+| Download time | 9 min 20 s with requests in progress; 11 min 55 s including waiting |
+| Longest data center | SCEDC, 6 min 30 s |
+| Longest single request | INGV, 2 min 3 s for waveforms from 200 stations |
+| Data received | 249 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,267 | 38.3% | 29 | 4 min 21 s | 99 MB |
+| ORFEUS | 485 | 14.6% | 8 | 1 min 49 s | 34 MB |
+| GEOFON | 266 | 8.0% | 5 | 35 s | 6 MB |
+| INGV | 250 | 7.6% | 6 | 3 min 8 s | 22 MB |
+| SCEDC | 212 | 6.4% | 27 | 6 min 30 s | 35 MB |
+| EPOS-France | 177 | 5.3% | 15 | 41 s | 31 MB |
+| University of Bergen | 105 | 3.2% | 2 | 4 s | 1 MB |
+| LMU Munich | 95 | 2.9% | 0 | — | — |
+| 9 others | 454 | 13.7% | 21 | — | 21 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

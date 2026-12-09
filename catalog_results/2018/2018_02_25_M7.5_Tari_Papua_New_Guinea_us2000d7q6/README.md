@@ -6,6 +6,39 @@ Origin 2018-02-25T17:44:44.140000Z at -6.070°, 142.754°, depth 25.2 km. [USGS 
 
 Station coverage for the M7.5 Tari Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tari_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,003 |
+| Stations with a usable record | 764 (76.2%) |
+| – downloaded in this search | 179 |
+| – already on disk | 585 |
+| No data at any data center | 230 (22.9%) |
+| Data center failed | 9 (0.9%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 367 |
+| From EarthScope | 694 (90.8%) |
+| From other data centers | 70 (9.2%), 3 centers |
+| Download time | 32 s with requests in progress; 3 min 48 s including waiting |
+| Longest data center | EarthScope, 31 s |
+| Longest single request | EarthScope, 26 s for waveforms from 200 stations |
+| Data received | 12 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 694 | 90.8% | 9 | 31 s | 12 MB |
+| EPOS-France | 43 | 5.6% | 0 | — | — |
+| GEOFON | 26 | 3.4% | 2 | 2 s | 127 kB |
+| INGV | 1 | 0.1% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
