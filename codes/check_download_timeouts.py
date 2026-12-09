@@ -252,19 +252,23 @@ def report(today, controls, work, test_times):
     def change(f):
         diff = len(found[f]) - base
         if not base:
-            return "undefined because standard returned zero stations"
-        return (
-            f"{'increased' if diff > 0 else 'decreased'} by {abs(100 * diff / base):.2f}%"
-            if diff
-            else "stayed the same (0.00% change)"
-        )
+            return "could not be compared because the standard limits returned no stations"
+        if not diff:
+            return "returned the same number of stations as the standard limits"
+        word = "more" if diff > 0 else "fewer"
+        return f"returned {abs(diff):,} {word} stations than the standard limits ({100 * diff / base:+.2f}%)"
 
+    first, last = test_times[0][0], test_times[-1][0]
     lines = [
         "# How long should a waveform request wait?",
         "",
-        f"When the time allowed for each request and the whole search was doubled, the number of stations returning waveforms {change(2)}. When both were tripled, it {change(3)}. Each station counts once, even if it returned all six minutes.",
+        "Every download time limit was set to its standard value, to double and to triple. "
+        f"The same {n:,} broadband stations were asked for the same six one-minute records "
+        f"({first} to {last}, 00:00 and 12:00 UTC) at each setting. "
+        f"Doubling every limit {change(2)}. Tripling every limit {change(3)}. "
+        "Each station counts once, whichever minutes it returned.",
         "",
-        "| Request timeouts | Time to connect | Wait for data | Maximum time per request | Time for the whole search | Stations that returned data | Share of expected stations |",
+        "| Time limits | Connect | Pause in incoming data | One request | Network time for the whole search | Stations that returned data | Share of expected stations |",
         "|---|---:|---:|---:|---:|---:|---:|",
     ]
     for f, label in ((1, "Standard"), (2, "Double"), (3, "Triple")):
@@ -283,11 +287,23 @@ def report(today, controls, work, test_times):
     comparable = sum(counts[1] > 0 for counts in counts_by_minute.values())
     lines += [
         "",
-        "After 280, 560 or 840 s, no new request starts. A download already in progress can take up to 20, 40 or 60 s more, respectively.",
+        "*Network time* counts only seconds while at least one of the search's requests is being "
+        "transferred. Time spent waiting for a free slot at a data center does not count. After 280, 560 "
+        "or 840 s of network time, no new request starts; a request already under way may finish within "
+        "20, 40 or 60 s more.",
+        "",
+        "## What this test does not show",
+        "",
+        "- It downloads **one minute** per station. An earthquake asks for about 6½ minutes per station "
+        "(2½ minutes before the P arrival to 1 minute after the end of the imaging window), so each reply is several times larger.",
+        "- Each search ran **on its own**. In the catalog, several earthquakes share each data center's three "
+        "request slots. [Several earthquakes downloading at once](../concurrent-downloads/README.md) tests that case.",
+        "- Stations are counted **worldwide**. A small change in the total can hide a whole network missing "
+        "from one array. [Station outcomes for each imaged array](../download-completeness/README.md)",
         "",
         "## Stations returning each minute",
         "",
-        "| UTC minute | 280 s | 560 s | 840 s |",
+        "| UTC minute | Standard | Double | Triple |",
         "|---|---:|---:|---:|",
     ]
     for stamp, counts in sorted(counts_by_minute.items()):
@@ -295,92 +311,88 @@ def report(today, controls, work, test_times):
         lines.append(f"| {utc} | {counts[1]:,} | {counts[2]:,} | {counts[3]:,} |")
     gained, lost = len(found[2] - found[1]), len(found[1] - found[2])
     station_sets = (
-        f"All {len(found[1]):,} stations that returned at 280 s also returned at 560 s, which recovered {gained:,} additional stations."
+        f"All {len(found[1]):,} stations that returned with standard limits also returned with double limits, "
+        f"which added {gained:,} stations."
         if not lost else
-        f"Across the six minutes, {gained:,} stations returned at 560 s and missed at 280 s, while {lost:,} returned at 280 s and missed at 560 s."
+        f"Across the six minutes, {gained:,} stations returned only with double limits and {lost:,} only with "
+        "standard limits."
     )
     if found[2] == found[3]:
-        station_sets += " The 560 s and 840 s searches returned exactly the same station list across the six minutes."
+        station_sets += " Double and triple limits returned exactly the same stations."
     else:
-        station_sets += (f" Comparing 560 with 840 s, {len(found[3] - found[2]):,} stations appeared at the longer limit "
-                         f"and {len(found[2] - found[3]):,} appeared only at 560 s.")
+        station_sets += (f" Comparing double with triple limits, {len(found[3] - found[2]):,} stations returned "
+                         f"only with triple limits and {len(found[2] - found[3]):,} only with double limits.")
     lines += [
         "",
-        f"Doubling the limits returned more than 1% additional stations in {above_one_percent[2]} of {comparable} minutes. "
-        f"Tripling them did so in {above_one_percent[3]} of {comparable}. "
-        f"Standard timeouts returned more stations than double in {standard_ahead} of {len(counts_by_minute)} individual minutes. [Request counts](test_minutes.tsv)",
+        f"Doubling the limits returned more than 1% additional stations in {above_one_percent[2]} of {comparable} minutes, "
+        f"and tripling them in {above_one_percent[3]} of {comparable}. "
+        f"Standard limits returned more stations than double limits in {standard_ahead} of {len(counts_by_minute)} minutes. "
+        "[Requests for each search](test_minutes.tsv)",
         "",
         station_sets,
         "",
-        "## Which stations did we expect?",
+        "## Which stations were expected?",
         "",
-        f"We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned HHZ or BHZ samples in any of the four minutes. That gave **{n:,} expected stations**. The **10× baseline** used 100 s to connect, 200 s waiting for data and 400 s to finish each waveform request. It allowed 600 s with no data and 2,800 s to start requests across all archives. The control is repeated once per UTC day. This comparison uses the list from {today}.",
+        "Each UTC day, the control asks for four randomly chosen minutes from two and three weeks earlier, with "
+        "every time limit ten times the standard value (100 s to connect, 200 s for a pause in incoming data, "
+        "400 s for one request and 2,800 s of network time for the search). A station is expected if it returned "
+        f"HHZ or BHZ samples in any of the four minutes. The list from {today} has **{n:,} stations**.",
         "",
-        "The four UTC minutes were "
-        + ", ".join(f"{day} {m // 60:02d}:{m % 60:02d}" for day, m in controls)
-        + ".",
+        "The four minutes were "
+        + ", ".join(f"{day} {m // 60:02d}:{m % 60:02d} UTC" for day, m in controls)
+        + ". The same requests record which data center returned each station and how quickly each center "
+        "answered. Earthquake downloads use that [station directory](station_directory.tsv) and the "
+        "[center speeds](center_speed.tsv) to choose the order of data centers.",
         "",
-        f"All three settings started with the same list of {n:,} stations. We asked for waveforms at 00:00 and 12:00 UTC on {test_times[0][0]}, {test_times[2][0]} and {test_times[4][0]}. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.",
+        "Every setting asked for the same stations and minutes, and each setting went first twice. "
+        "EarthScope was asked first, then the other data centers for stations still missing. "
+        "A station counts as returned when waveform samples fall inside the requested minute.",
         "",
-        f"EarthScope returned the known waveform minute before {verified} of {len(attempts)} searches. The archives returned {throttled} HTTP 429 rate-limit responses. [Per-search checks](test_minutes.tsv)",
+        f"EarthScope returned its known check minute before {verified} of {len(attempts)} searches. "
+        f"The data centers returned {throttled} HTTP 429 (too many requests) replies. "
+        f"The six searches sent {started[0]:,} waveform requests with standard limits, {started[1]:,} with double "
+        f"and {started[2]:,} with triple. {stopped} of {len(attempts)} searches reached their network-time limit "
+        "with requests still unsent. [Checks for each search](test_minutes.tsv)",
         "",
-        f"The six searches started {started[0]:,} waveform requests at standard timeouts, {started[1]:,} at double and {started[2]:,} at triple. Time limits for a search with no incoming data were 60, 120 and 180 s. Across all settings, {stopped} of {len(attempts)} searches reached their respective time limits with requests still waiting.",
-        "",
-        "[Station counts at the four 10× baseline minutes](control_minutes.tsv) · [Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)",
-        "",
-        "## What happened when every search stopped at 280 seconds?",
-        "",
-        "The November 27–29, 2026 comparison returned 5,117 stations at standard timeouts, 5,178 at double (+1.19%) and 4,945 at triple (−3.36%). All 18 searches hit the same 280 s limit. [Counts for each minute](fixed_budget_minutes.tsv) · [Station-by-station returns](fixed_budget_station_returns.tsv)",
-        "",
-        "## Why did the earlier test give different counts?",
-        "",
-        "In the November survey, standard timeouts returned 5,243 stations. Doubling the timeouts increased that count by 2.7% to 5,385. Tripling them decreased it by 3.6% to 5,055. Different stations were requested at a given minute under each setting. Those totals alone could not show whether a shorter timeout helped a particular station.",
-        "",
-        "[November survey counts](timeout_yield.tsv) · [Stations verified in the November survey](available_stations.png) · [Timing individual transfers](timed_transfers.tsv)",
+        "[Four control minutes](control_minutes.tsv) · [Expected stations](expected_stations.tsv) · "
+        "[Latest daily station list](daily_expected_stations.tsv) · [Latest daily control minutes](daily_control_minutes.tsv) · "
+        "[Results for each station](station_returns.tsv) · [How earthquakes are downloaded](../../guides/data-acquisition.md)",
         "",
     ]
     stops = archives_stopped_after_errors(work, attempts)
-    source_minutes = [stamp for stamp, factor, host, _, _ in stops
-                      if factor == 1 and "earthscope.org" in host]
-    if source_minutes:
-        stamp = max(source_minutes, key=lambda t: max(counts_by_minute[t].values()) - min(counts_by_minute[t].values()))
-        counts = counts_by_minute[stamp]
-        affected = sorted({factor for t, factor, host, _, _ in stops if t == stamp and "earthscope.org" in host})
-        retired = " and ".join(f"{280 * k} s" for k in affected)
-        search_word = "search" if len(affected) == 1 else "searches"
-        utc = stamp.replace("T", " ").removesuffix("Z")
-        pos = lines.index("## Which stations did we expect?")
-        lines[pos:pos] = [
-            f"At {utc} UTC, EarthScope reached the three-error limit during the {retired} {search_word}. "
-            f"The known waveform minute had succeeded before the search. Across all archives that minute, "
-            f"{counts[1]:,} stations returned at 280 s, {counts[2]:,} at 560 s and {counts[3]:,} at 840 s. "
-            "[Archives that reached three errors](archive_stops.tsv)",
+    if stops:
+        lines += [
+            "## Data centers that stopped after three errors",
+            "",
+            "After three failed requests, a search stops asking that data center. In "
+            f"{len({(t, f) for t, f, *_ in stops})} of {len(attempts)} searches at least one center stopped this way. "
+            "[Centers and skipped requests](archive_stops.tsv)",
             "",
         ]
     public = Path(__file__).resolve().parents[1] / "validation/download-timeouts"
-    if (public / "fallback_archive_check.tsv").is_file():
-        before = lines.index("## What happened when every search stopped at 280 seconds?")
-        lines[before:before] = [
-            "## What changed when the Spanish archive address was corrected?",
-            "",
-            "The original inventory shortened the Spanish waveform archive address. Four 10× control minutes at the corrected address recovered 59 additional stations. The original list had 5,480 stations and the revised list had 5,539. The two Spanish stations already on the original list returned data in all 18 searches. [Four-minute check for Spain](fallback_archive_check.tsv)",
-            "",
-            "On the original 5,480-station list, the 280, 560 and 840 s searches returned 5,387, 5,391 and 5,391 distinct stations. Longer waits mattered more for some individual minutes. On November 29 at 12:00 UTC, doubling recovered 519 stations, including 416 from Italy’s INGV archive. At the standard limits, that archive stopped after three request errors. [Original counts](original_5480_test_minutes.tsv) · [Stations recovered by archive](original_5480_extra_stations_by_archive.tsv) · [Original 10× control](original_5480_control_minutes.tsv)",
-            "",
-        ]
-    earlier_roster = public / "original_5480_expected_stations.tsv"
-    if test_times[-1][0] == date(2026, 11, 29) and earlier_roster.is_file():
-        original = {(r["network"], r["station"]) for r in read_table(earlier_roster)}
-        expected = {(r["network"], r["station"]) for r in records}
-        if original < expected:
-            common = [len(found[k] & original) for k in (1, 2, 3)]
-            added = [len(found[k] - original) for k in (1, 2, 3)]
-            pos = lines.index("## What happened when every search stopped at 280 seconds?")
-            lines[pos:pos] = [
-                f"On the {len(original):,} stations shared by the two tests, the repeat returned {common[0]:,}, {common[1]:,} and {common[2]:,} stations. "
-                f"On the {len(expected - original):,} added stations, it returned {added[0]}, {added[1]} and {added[2]}. Both tests used the same historical minutes. The requests reached the archives at different times. [Original station list](original_5480_expected_stations.tsv)",
-                "",
-            ]
+    history = []
+    if (public / "2026-11-29_test_minutes.tsv").is_file():
+        history.append(
+            "- **November 27–29, 2026, before the network-time change.** The search time also counted waiting "
+            "for slots, and requests held 48 stations. Standard, double and triple limits returned 5,334, 5,449 "
+            "and 5,449 of 5,539 stations. [Counts](2026-11-29_test_minutes.tsv) · "
+            "[Stations](2026-11-29_station_returns.tsv) · [Expected stations](2026-11-29_expected_stations.tsv)")
+    if (public / "original_5480_test_minutes.tsv").is_file():
+        history.append(
+            "- **The same week on the original 5,480-station list,** before the Spanish archive address was "
+            "corrected: 5,387, 5,391 and 5,391 stations. [Counts](original_5480_test_minutes.tsv) · "
+            "[Spanish archive check](fallback_archive_check.tsv)")
+    if (public / "fixed_budget_minutes.tsv").is_file():
+        history.append(
+            "- **The same week with every search held to 280 s.** Longer limits for single requests returned "
+            "5,117, 5,178 and 4,945 stations: when the whole search has a fixed time, longer waits for single "
+            "requests leave less time for the rest. [Counts](fixed_budget_minutes.tsv)")
+    if (public / "timeout_yield.tsv").is_file():
+        history.append(
+            "- **November survey.** Each setting asked for a different third of the stations, so the totals "
+            "could not be compared station by station. [Counts](timeout_yield.tsv)")
+    if history:
+        lines += ["## Earlier tests", "", *history, ""]
     (work / "README.md").write_text("\n".join(lines))
 
 

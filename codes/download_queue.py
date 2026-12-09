@@ -206,7 +206,7 @@ class RequestQueue:
                     "SELECT event,admitted,queued FROM turns ORDER BY admitted IS NULL, queued"
                 ):
                     print(
-                        "# earthquake",
+                        "# download turn:",
                         event,
                         "downloading since " + utc(admitted)
                         if admitted

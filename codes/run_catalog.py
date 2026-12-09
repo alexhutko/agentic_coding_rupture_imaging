@@ -38,15 +38,21 @@ TIME_LIMITED = ("event acquisition budget reached", "time budget reached")
 
 
 def needs_acquisition(directory):
-    """True when an earthquake has no finished search, or its last search
-    stopped on the download time limit with stations still unrequested."""
+    """True when an earthquake has no finished search, or its last search was
+    made under the earlier single-pass rules (search_version 4 or lower) and
+    stopped on the download time limit. A search under the current rules has
+    already repeated passes until they stopped adding stations."""
     finished = Path(directory) / "acquisition.tsv"
     if not finished.is_file():
         return True
     fields = dict(
         line.split("\t", 1) for line in finished.read_text().splitlines()[1:] if "\t" in line
     )
-    return (
+    try:
+        version = int(fields.get("search_version", "0").strip())
+    except ValueError:
+        version = 0
+    return version < 5 and (
         fields.get("download_stop", "").strip() in TIME_LIMITED
         or fields.get("coverage", "").strip() in TIME_LIMITED
     )

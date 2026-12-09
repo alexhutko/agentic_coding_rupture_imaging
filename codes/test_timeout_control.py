@@ -69,13 +69,14 @@ def test_station_returning_twice_counts_once(tmp_path):
     )
     report(today, reference_minutes(today), tmp_path, trials)
     text = (tmp_path / "README.md").read_text()
-    assert "increased by 100.00%" in text
-    assert "stayed the same (0.00% change)" in text
+    assert "returned 1 more stations than the standard limits (+100.00%)" in text
+    assert "returned the same number of stations as the standard limits" in text
     assert "| Standard | 10 s | 20 s | 40 s | 280 s | 1 of 2 | 50.0% |" in text
     assert "before 18 of 18 searches" in text
-    assert "double in 0 of 6 individual minutes" in text
+    assert "What this test does not show" in text
+    assert "more stations than double limits in 0 of 6 minutes" in text
     assert "more than 1% additional stations in 6 of 6 minutes" in text
-    assert "Tripling them did so in 0 of 6" in text
+    assert "tripling them in 0 of 6" in text
 
     from datetime import datetime, timezone
     from resource_monitoring.update_download_timeouts import update_working_decisions
