@@ -6,6 +6,36 @@ Origin 2023-04-14T09:55:45.220000Z at -6.041°, 112.048°, depth 597.0 km. [USGS
 
 Station coverage for the M7.0 Java Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Java_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,331 |
+| Stations with a usable record | 125 (9.4%) |
+| Stations without a usable record | 1,206 (90.6%) |
+| Stations used in the images | 50 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 125 (100.0%), 6 centers |
+| Download time | 1 min 51 s with requests in progress |
+| Longest data center | GEOFON, 1 min 38 s |
+| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
+| Data received | 17 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EPOS-France | 56 | 44.8% | 11 | 17 s | 7 MB |
+| GEOFON | 28 | 22.4% | 33 | 1 min 38 s | 6 MB |
+| NOA | 18 | 14.4% | 3 | 11 s | 2 MB |
+| NIEP | 17 | 13.6% | 7 | 11 s | 1 MB |
+| INGV | 3 | 2.4% | 7 | 14 s | 111 kB |
+| ORFEUS | 3 | 2.4% | 9 | 11 s | 851 kB |
+| 3 others | 0 | 0.0% | 10 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

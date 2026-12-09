@@ -6,6 +6,33 @@ Origin 2023-04-02T18:04:11.261000Z at -4.323°, 143.166°, depth 70.0 km. [USGS 
 
 Station coverage for the M7.0 Ambunti Papua New Guinea earthquake. Color gives the signed low- frequency first-P CCC. [Full-resolution station map](Ambunti_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,279 |
+| Stations with a usable record | 61 (4.8%) |
+| Stations without a usable record | 1,218 (95.2%) |
+| Stations used in the images | 14 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 61 (100.0%), 3 centers |
+| Download time | 1 min 23 s with requests in progress |
+| Longest data center | GEOFON, 1 min 1 s |
+| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
+| Data received | 5 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EPOS-France | 43 | 70.5% | 8 | 11 s | 3 MB |
+| GEOFON | 17 | 27.9% | 21 | 1 min 1 s | 2 MB |
+| INGV | 1 | 1.6% | 7 | 18 s | 69 kB |
+| 2 others | 0 | 0.0% | 9 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

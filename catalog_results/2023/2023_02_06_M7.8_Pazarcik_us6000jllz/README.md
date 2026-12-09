@@ -6,6 +6,37 @@ Origin 2023-02-06T01:17:34.342000Z at 37.226°, 37.014°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.8 Pazarcik, Kahramanmaras earthquake sequence earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pazarcik_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 2,175 |
+| Stations with a usable record | 307 (14.1%) |
+| Stations without a usable record | 1,868 (85.9%) |
+| Stations used in the images | 136 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 307 (100.0%), 7 centers |
+| Download time | 1 min 15 s with requests in progress |
+| Longest data center | University of Bergen, 40 s |
+| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
+| Data received | 33 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| IGN Spain | 94 | 30.6% | 7 | 21 s | 7 MB |
+| EPOS-France | 86 | 28.0% | 14 | 24 s | 12 MB |
+| University of Bergen | 80 | 26.1% | 17 | 40 s | 7 MB |
+| GEOFON | 23 | 7.5% | 6 | 14 s | 3 MB |
+| ORFEUS | 21 | 6.8% | 7 | 17 s | 3 MB |
+| ETH Zurich | 2 | 0.7% | 8 | 5 s | 129 kB |
+| INGV | 1 | 0.3% | 4 | 11 s | 164 kB |
+| 6 others | 0 | 0.0% | 25 | — | 258 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

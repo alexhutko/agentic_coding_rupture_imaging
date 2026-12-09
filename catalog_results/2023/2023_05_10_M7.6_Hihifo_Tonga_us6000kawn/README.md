@@ -6,6 +6,34 @@ Origin 2023-05-10T16:02:00.334000Z at -15.628°, -174.493°, depth 210.0 km. [US
 
 Station coverage for the M7.6 Hihifo Tonga earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Hihifo_Tonga_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,204 |
+| Stations with a usable record | 34 (1.1%) |
+| Stations without a usable record | 3,170 (98.9%) |
+| Stations used in the images | 20 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 34 (100.0%), 3 centers |
+| Download time | 2 min 28 s with requests in progress |
+| Longest data center | SCEDC, 1 min 17 s |
+| Longest single request | NCEDC, 20 s for responses from 80 stations |
+| Data received | 26 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 25 | 73.5% | 19 | 39 s | 2 MB |
+| EPOS-France | 8 | 23.5% | 9 | 7 s | 414 kB |
+| INGV | 1 | 2.9% | 7 | 21 s | 81 kB |
+| SCEDC | 0 | 0.0% | 8 | 1 min 17 s | 15 MB |
+| 3 others | 0 | 0.0% | 27 | — | 9 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

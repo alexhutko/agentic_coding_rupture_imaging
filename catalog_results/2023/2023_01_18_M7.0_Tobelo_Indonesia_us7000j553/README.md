@@ -6,6 +6,34 @@ Origin 2023-01-18T06:06:11.454000Z at 2.731°, 127.022°, depth 29.7 km. [USGS e
 
 Station coverage for the M7.0 Tobelo Indonesia earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Tobelo_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,482 |
+| Stations with a usable record | 75 (5.1%) |
+| Stations without a usable record | 1,407 (94.9%) |
+| Stations used in the images | 25 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 75 (100.0%), 4 centers |
+| Download time | 1 min 21 s with requests in progress |
+| Longest data center | GEOFON, 51 s |
+| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
+| Data received | 10 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EPOS-France | 58 | 77.3% | 12 | 18 s | 7 MB |
+| GEOFON | 15 | 20.0% | 23 | 51 s | 2 MB |
+| INGV | 1 | 1.3% | 8 | 21 s | 72 kB |
+| ORFEUS | 1 | 1.3% | 9 | 9 s | 506 kB |
+| 4 others | 0 | 0.0% | 15 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

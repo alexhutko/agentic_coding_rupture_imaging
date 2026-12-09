@@ -6,6 +6,34 @@ Origin 2023-01-08T12:32:42.372000Z at -14.947°, 166.879°, depth 29.0 km. [USGS
 
 Station coverage for the M7.0 Port Olry Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Port_Olry_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 2,183 |
+| Stations with a usable record | 36 (1.6%) |
+| Stations without a usable record | 2,147 (98.4%) |
+| Stations used in the images | 16 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 36 (100.0%), 3 centers |
+| Download time | 2 min 31 s with requests in progress |
+| Longest data center | NCEDC, 1 min 13 s |
+| Longest single request | SCEDC, 20 s for responses from 80 stations |
+| Data received | 20 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 27 | 75.0% | 19 | 41 s | 1 MB |
+| EPOS-France | 8 | 22.2% | 8 | 7 s | 540 kB |
+| INGV | 1 | 2.8% | 7 | 9 s | 60 kB |
+| NCEDC | 0 | 0.0% | 6 | 1 min 13 s | 6 MB |
+| 4 others | 0 | 0.0% | 22 | — | 12 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

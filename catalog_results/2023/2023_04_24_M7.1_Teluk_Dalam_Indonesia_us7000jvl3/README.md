@@ -6,6 +6,38 @@ Origin 2023-04-24T20:00:57.265000Z at -0.808°, 98.511°, depth 34.0 km. [USGS e
 
 Station coverage for the M7.1 Teluk Dalam Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Teluk_Dalam_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,262 |
+| Stations with a usable record | 956 (29.3%) |
+| Stations without a usable record | 2,306 (70.7%) |
+| Stations used in the images | 636 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 956 (100.0%), 9 centers |
+| Download time | 3 min 35 s with requests in progress |
+| Longest data center | GEOFON, 1 min 10 s |
+| Longest single request | INGV, 40 s for waveforms from 80 stations |
+| Data received | 88 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| NIEP | 181 | 18.9% | 15 | 1 min 7 s | 13 MB |
+| NOA | 172 | 18.0% | 21 | 57 s | 18 MB |
+| LMU Munich | 144 | 15.1% | 14 | 35 s | 11 MB |
+| University of Bergen | 112 | 11.7% | 13 | 42 s | 9 MB |
+| BGR | 94 | 9.8% | 10 | 31 s | 6 MB |
+| GEOFON | 89 | 9.3% | 14 | 1 min 10 s | 9 MB |
+| ORFEUS | 78 | 8.2% | 18 | 44 s | 8 MB |
+| EPOS-France | 62 | 6.5% | 12 | 18 s | 7 MB |
+| 5 others | 24 | 2.5% | 19 | — | 8 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

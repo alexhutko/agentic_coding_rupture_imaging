@@ -6,6 +6,35 @@ Origin 2023-04-24T00:41:55.894000Z at -29.957°, -177.839°, depth 46.8 km. [USG
 
 Station coverage for the M7.1 Kermadec Islands New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kermadec_Islands_New_Zealand_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,844 |
+| Stations with a usable record | 58 (3.1%) |
+| Stations without a usable record | 1,786 (96.9%) |
+| Stations used in the images | 39 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 58 (100.0%), 5 centers |
+| Download time | 2 min 37 s with requests in progress |
+| Longest data center | GEOFON, 1 min 4 s |
+| Longest single request | NCEDC, 20 s for responses from 40 stations |
+| Data received | 24 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 31 | 53.4% | 16 | 1 min 4 s | 1 MB |
+| EPOS-France | 24 | 41.4% | 8 | 9 s | 2 MB |
+| INGV | 1 | 1.7% | 7 | 8 s | 64 kB |
+| NCEDC | 1 | 1.7% | 8 | 1 min 0 s | 7 MB |
+| University of Bergen | 1 | 1.7% | 2 | 3 s | 82 kB |
+| 3 others | 0 | 0.0% | 26 | — | 13 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
