@@ -6,6 +6,35 @@ Origin 2013-05-24T05:44:48.980000Z at 54.892°, 153.221°, depth 598.1 km. [USGS
 
 Station coverage for the M8.3 Sea of Okhotsk earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sea_of_Okhotsk_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 4,759 |
+| Stations with a usable record | 634 (13.3%) |
+| Stations without a usable record | 4,125 (86.7%) |
+| Stations used in the images | 467 |
+| From EarthScope | 132 (25.0%) |
+| From other data centers | 396 (75.0%), 7 centers |
+| Data center not recorded | 106 |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 132 | 25.0% |
+| NOA | 94 | 17.8% |
+| ETH Zurich | 74 | 14.0% |
+| BGR | 70 | 13.3% |
+| University of Bergen | 58 | 11.0% |
+| NIEP | 54 | 10.2% |
+| IGN Spain | 45 | 8.5% |
+| LMU Munich | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

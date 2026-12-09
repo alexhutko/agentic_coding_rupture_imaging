@@ -6,6 +6,40 @@ Origin 2013-04-06T04:42:35.860000Z at -3.517°, 138.476°, depth 66.0 km. [USGS 
 
 Station coverage for the M7.0 Abepura Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Abepura_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 950 |
+| Stations with a usable record | 692 (72.8%) |
+| – downloaded in this search | 237 |
+| – already on disk | 455 |
+| No data at any data center | 247 (26.0%) |
+| Data center failed | 11 (1.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 318 |
+| From EarthScope | 467 (67.5%) |
+| From other data centers | 225 (32.5%), 4 centers |
+| Download time | 48 s with requests in progress; 3 min 46 s including waiting |
+| Longest data center | EarthScope, 48 s |
+| Longest single request | EarthScope, 40 s for waveforms from 200 stations |
+| Data received | 19 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 467 | 67.5% | 9 | 48 s | 12 MB |
+| GEOFON | 99 | 14.3% | 2 | 9 s | 69 kB |
+| EPOS-France | 90 | 13.0% | 8 | 17 s | 7 MB |
+| ETH Zurich | 33 | 4.8% | 0 | — | — |
+| INGV | 3 | 0.4% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

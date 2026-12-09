@@ -6,6 +6,43 @@ Origin 2013-05-23T17:19:04.750000Z at -23.009°, -177.232°, depth 173.7 km. [US
 
 Station coverage for the M7.4 Vaini Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Vaini_Tonga_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,468 |
+| Stations with a usable record | 375 (25.5%) |
+| – downloaded in this search | 84 |
+| – already on disk | 291 |
+| No data at any data center | 168 (11.4%) |
+| Data center failed | 15 (1.0%) |
+| Never requested, or cut off | 910 (62.0%) |
+| Stations used in the images | 118 |
+| From EarthScope | 280 (74.7%) |
+| From other data centers | 95 (25.3%), 5 centers |
+| Download time | 6 min 24 s with requests in progress; 11 min 38 s including waiting |
+| Longest data center | SCEDC, 5 min 44 s |
+| Longest single request | SCEDC, 1 min 30 s for responses from 179 stations |
+| Data received | 49 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 280 | 74.7% | 13 | 3 min 17 s | 3 kB |
+| NCEDC | 59 | 15.7% | 10 | 1 min 28 s | 15 MB |
+| GEOFON | 25 | 6.7% | 5 | 7 s | 411 kB |
+| EPOS-France | 6 | 1.6% | 1 | under 1 s | 0 kB |
+| ORFEUS | 3 | 0.8% | 3 | 4 s | 515 kB |
+| INGV | 2 | 0.5% | 0 | — | — |
+| SCEDC | 0 | 0.0% | 22 | 5 min 44 s | 34 MB |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

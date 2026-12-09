@@ -6,6 +6,31 @@ Origin 2013-10-15T00:12:32.050000Z at 9.880°, 124.117°, depth 19.0 km. [USGS e
 
 Station coverage for the M7.1 Sagbayan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sagbayan_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,601 |
+| Stations with a usable record | 182 (11.4%) |
+| Stations without a usable record | 1,419 (88.6%) |
+| Stations used in the images | 99 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 88 (100.0%), 4 centers |
+| Data center not recorded | 94 |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| NIEP | 40 | 45.5% |
+| ETH Zurich | 31 | 35.2% |
+| University of Bergen | 10 | 11.4% |
+| NOA | 7 | 8.0% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,36 @@ Origin 2013-09-24T11:29:47.970000Z at 26.951°, 65.501°, depth 15.0 km. [USGS e
 
 Station coverage for the M7.7 Bela Pakistan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bela_Pakistan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 2,899 |
+| Stations with a usable record | 729 (25.1%) |
+| Stations without a usable record | 2,170 (74.9%) |
+| Stations used in the images | 465 |
+| From EarthScope | 48 (7.0%) |
+| From other data centers | 633 (93.0%), 9 centers |
+| Data center not recorded | 48 |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| GEOFON | 194 | 28.5% |
+| NOA | 92 | 13.5% |
+| BGR | 73 | 10.7% |
+| EPOS-France | 69 | 10.1% |
+| University of Bergen | 59 | 8.7% |
+| NIEP | 54 | 7.9% |
+| IGN Spain | 50 | 7.3% |
+| EarthScope | 48 | 7.0% |
+| 2 others | 42 | 6.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

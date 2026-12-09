@@ -6,6 +6,44 @@ Origin 2013-04-16T10:44:20.180000Z at 28.033°, 61.996°, depth 80.0 km. [USGS e
 
 Station coverage for the M7.7 Kh sh Iran earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kh_sh_Iran_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,716 |
+| Stations with a usable record | 1,903 (70.1%) |
+| – downloaded in this search | 971 |
+| – already on disk | 932 |
+| No data at any data center | 795 (29.3%) |
+| Data center failed | 18 (0.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 685 |
+| From EarthScope | 628 (33.0%) |
+| From other data centers | 1,275 (67.0%), 13 centers |
+| Download time | 5 min 55 s with requests in progress; 20 min 10 s including waiting |
+| Longest data center | EarthScope, 3 min 19 s |
+| Longest single request | INGV, 2 min 16 s for waveforms from 200 stations |
+| Data received | 148 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 628 | 33.0% | 24 | 3 min 19 s | 44 MB |
+| EPOS-France | 269 | 14.1% | 37 | 1 min 0 s | 65 MB |
+| INGV | 222 | 11.7% | 6 | 3 min 9 s | 20 MB |
+| GEOFON | 219 | 11.5% | 17 | 54 s | 10 MB |
+| ORFEUS | 157 | 8.3% | 5 | 42 s | 5 MB |
+| NOA | 87 | 4.6% | 1 | 1 s | 0 kB |
+| University of Bergen | 66 | 3.5% | 6 | 6 s | 827 kB |
+| BGR | 64 | 3.4% | 1 | 1 s | 0 kB |
+| 7 others | 191 | 10.0% | 5 | — | 4 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

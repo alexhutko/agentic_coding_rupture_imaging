@@ -6,6 +6,44 @@ Origin 2013-09-25T16:42:43.170000Z at -15.838°, -74.511°, depth 40.0 km. [USGS
 
 Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Atiquipa_Peru_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,671 |
+| Stations with a usable record | 2,005 (75.1%) |
+| – downloaded in this search | 1,494 |
+| – already on disk | 511 |
+| No data at any data center | 665 (24.9%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 225 |
+| From EarthScope | 1,551 (77.4%) |
+| From other data centers | 454 (22.6%), 9 centers |
+| Download time | 7 min 28 s with requests in progress; 21 min 10 s including waiting |
+| Longest data center | SCEDC, 6 min 17 s |
+| Longest single request | SCEDC, 1 min 30 s for responses from 179 stations |
+| Data received | 141 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,551 | 77.4% | 24 | 2 min 58 s | 91 MB |
+| SCEDC | 171 | 8.5% | 30 | 6 min 17 s | 38 MB |
+| GEOFON | 94 | 4.7% | 2 | 9 s | 216 kB |
+| NCEDC | 61 | 3.0% | 6 | 1 min 26 s | 11 MB |
+| IGN Spain | 48 | 2.4% | 0 | — | — |
+| EPOS-France | 43 | 2.1% | 3 | 2 s | 0 kB |
+| ORFEUS | 29 | 1.4% | 0 | — | — |
+| ICGC | 3 | 0.1% | 0 | — | — |
+| 4 others | 5 | 0.2% | 4 | — | 24 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

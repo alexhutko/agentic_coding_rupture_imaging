@@ -6,6 +6,36 @@ Origin 2013-11-17T09:04:55.530000Z at -60.274°, -46.401°, depth 10.0 km. [USGS
 
 Station coverage for the M7.7 Scotia Sea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Scotia_Sea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,206 |
+| Stations with a usable record | 287 (23.8%) |
+| Stations without a usable record | 919 (76.2%) |
+| Stations used in the images | 171 |
+| From EarthScope | 70 (24.4%) |
+| From other data centers | 217 (75.6%), 5 centers |
+| Download time | 3 min 19 s with requests in progress |
+| Longest data center | GEOFON, 2 min 7 s |
+| Longest single request | GEOFON, 34 s for waveforms from 80 stations |
+| Data received | 37 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 116 | 40.4% | 28 | 2 min 7 s | 15 MB |
+| EPOS-France | 70 | 24.4% | 13 | 22 s | 9 MB |
+| EarthScope | 70 | 24.4% | 16 | 1 min 50 s | 10 MB |
+| University of São Paulo | 27 | 9.4% | 5 | 15 s | 2 MB |
+| INGV | 2 | 0.7% | 3 | 5 s | 112 kB |
+| ORFEUS | 2 | 0.7% | 6 | 5 s | 165 kB |
+| 1 other | 0 | 0.0% | 2 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

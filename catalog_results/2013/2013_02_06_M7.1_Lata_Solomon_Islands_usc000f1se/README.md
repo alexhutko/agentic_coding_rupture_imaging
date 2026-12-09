@@ -6,6 +6,43 @@ Origin 2013-02-06T01:23:19.760000Z at -11.183°, 164.882°, depth 10.0 km. [USGS
 
 Station coverage for the M7.1 Lata Solomon Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Lata_Solomon_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,512 |
+| Stations with a usable record | 982 (64.9%) |
+| – downloaded in this search | 522 |
+| – already on disk | 460 |
+| No data at any data center | 348 (23.0%) |
+| Data center failed | 13 (0.9%) |
+| Never requested, or cut off | 169 (11.2%) |
+| Stations used in the images | 146 |
+| From EarthScope | 820 (83.5%) |
+| From other data centers | 162 (16.5%), 6 centers |
+| Download time | 6 min 25 s with requests in progress; 24 min 49 s including waiting |
+| Longest data center | SCEDC, 4 min 27 s |
+| Longest single request | SCEDC, 1 min 27 s for responses from 173 stations |
+| Data received | 67 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 820 | 83.5% | 24 | 3 min 13 s | 35 MB |
+| NCEDC | 56 | 5.7% | 9 | 1 min 21 s | 12 MB |
+| GEOFON | 55 | 5.6% | 2 | 9 s | 77 kB |
+| ETH Zurich | 37 | 3.8% | 0 | — | — |
+| EPOS-France | 6 | 0.6% | 1 | 1 s | 0 kB |
+| SCEDC | 5 | 0.5% | 20 | 4 min 27 s | 20 MB |
+| INGV | 3 | 0.3% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

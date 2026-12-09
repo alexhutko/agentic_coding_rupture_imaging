@@ -6,6 +6,44 @@ Origin 2013-08-30T16:25:02.300000Z at 51.537°, -175.230°, depth 29.0 km. [USGS
 
 Station coverage for the M7.0 Atka Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Atka_Alaska_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 4,598 |
+| Stations with a usable record | 3,291 (71.6%) |
+| – downloaded in this search | 2,386 |
+| – already on disk | 905 |
+| No data at any data center | 1,292 (28.1%) |
+| Data center failed | 15 (0.3%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 491 |
+| From EarthScope | 1,954 (59.4%) |
+| From other data centers | 1,337 (40.6%), 15 centers |
+| Download time | 11 min 20 s with requests in progress; 18 min 48 s including waiting |
+| Longest data center | EarthScope, 7 min 44 s |
+| Longest single request | INGV, 2 min 2 s for waveforms from 200 stations |
+| Data received | 244 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,954 | 59.4% | 54 | 7 min 44 s | 148 MB |
+| GEOFON | 215 | 6.5% | 22 | 2 min 13 s | 18 MB |
+| INGV | 169 | 5.1% | 6 | 2 min 58 s | 13 MB |
+| SCEDC | 169 | 5.1% | 33 | 7 min 11 s | 32 MB |
+| EPOS-France | 157 | 4.8% | 2 | 2 s | 216 kB |
+| ORFEUS | 113 | 3.4% | 7 | 1 min 16 s | 9 MB |
+| KOERI | 89 | 2.7% | 2 | 53 s | 11 MB |
+| ETH Zurich | 73 | 2.2% | 0 | — | — |
+| 8 others | 352 | 10.7% | 16 | — | 13 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
