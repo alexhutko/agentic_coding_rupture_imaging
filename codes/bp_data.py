@@ -684,23 +684,33 @@ def request_tiers(sta, indices, spacing_km=10.0):
     return {i: rank for rank, i in enumerate(ordered)}
 
 
+MIN_CHUNK = 25
+
+
 def download_batches(groups, directory, cache):
     """Dispatch provider batches in round-robin order; at most three workers per center.
 
-    The on-disk queue enforces actual admissions across every event. Balancing
-    the local thread pool lets another center run while a busy one is waiting.
+    Requests start at CHUNK (200) stations. When a request to a center times
+    out, later requests to that center in this pass hold half as many stations,
+    down to MIN_CHUNK. The on-disk queue enforces actual admissions across every
+    event. Balancing the local thread pool lets another center run while a busy
+    one is waiting.
     """
     hosts = sorted(groups, key=lambda h: (center_name(h) != "earthscope", h))
-    batches = {
-        h: deque(groups[h][i : i + CHUNK] for i in range(0, len(groups[h]), CHUNK))
-        for h in hosts
-    }
+    pending = {h: deque(groups[h]) for h in hosts}
+    run = getattr(cache, "run", None)
+    sizes = getattr(run, "batch_sizes", None) if run is not None else None
+    if sizes is None:
+        sizes = {}
+        if run is not None:
+            run.batch_sizes = sizes
     running = {}
     capacity = {h: 0 for h in hosts}
     with ThreadPoolExecutor(max_workers=6) as pool:
 
         def submit(h):
-            batch = batches[h].popleft()
+            size = sizes.get(center_name(h), CHUNK)
+            batch = [pending[h].popleft() for _ in range(min(size, len(pending[h])))]
             fut = pool.submit(
                 fetch_chunk, h, [r for _, _, r in batch], directory, cache
             )
@@ -717,10 +727,10 @@ def download_batches(groups, directory, cache):
                 except DownloadStopped:
                     break
             cache.run._first_earthscope = None
-        while running or any(batches.values()):
+        while running or any(pending.values()):
             for _ in range(3):
                 for h in hosts:
-                    if len(running) < 6 and capacity[h] < 3 and batches[h]:
+                    if len(running) < 6 and capacity[h] < 3 and pending[h]:
                         submit(h)
             if not running:
                 break
@@ -729,6 +739,9 @@ def download_batches(groups, directory, cache):
                 h, batch = running.pop(fut)
                 capacity[h] -= 1
                 results, log = fut.result()
+                if len(batch) > MIN_CHUNK and any("Timeout" in line for line in log):
+                    center = center_name(h)
+                    sizes[center] = max(MIN_CHUNK, min(sizes.get(center, CHUNK), len(batch) // 2))
                 yield h, batch, results, log
 
 

@@ -243,7 +243,10 @@ def exchange(url, params=None, payload=None, *, run, kind, count=0):
             run.misconfigured(center, reason)
             raise ConfigurationError(f"{center}: {reason}") from exc
         except (aiohttp.ClientError, TimeoutError, OSError) as exc:
-            run.error(center)
+            # A large request that times out is split and sent again in smaller
+            # requests. Only timeouts of ordinary-size requests count as failures.
+            if not (isinstance(exc, TimeoutError) and count > REFERENCE_ROWS):
+                run.error(center)
             raise requests.RequestException(
                 f"{center}: {type(exc).__name__} {exc}"
             ) from exc

@@ -171,6 +171,22 @@ class ArrayTests(unittest.TestCase):
         self.assertEqual(sizes, [200, 100, 50, 50, 100, 50, 50])
         self.assertTrue(all(line.split()[3] == "ok" for line in out))
 
+    def test_request_size_halves_after_a_timeout(self):
+        entries = [(("XX", f"S{i}"), i, ("XX", f"S{i}", "", "HHZ", 0, 1)) for i in range(1000)]
+        sizes = []
+
+        def fetch(host, rows, folder, cache):
+            sizes.append(len(rows))
+            note = "ERROR earthscope: SocketTimeoutError Timeout" if len(rows) == 200 else "ok"
+            return ([f"XX.{r[1]}..HHZ 0 1 {'error' if note != 'ok' else 'ok'} {host}\n" for r in rows],
+                    [f"t {host} XX {r[1]} -- HHZ 0 1 {note}\n" for r in rows])
+
+        with patch.object(bp_data, "fetch_chunk", fetch):
+            list(bp_data.download_batches({"https://service.earthscope.org": entries}, ".", None))
+        self.assertEqual(sizes[:3], [200, 200, 200])
+        self.assertTrue(all(n <= 100 for n in sizes[3:]))
+        self.assertEqual(sum(sizes), 1000)
+
     def test_closed_center_is_not_a_time_limit(self):
         from download_queue import DownloadStopped
 
