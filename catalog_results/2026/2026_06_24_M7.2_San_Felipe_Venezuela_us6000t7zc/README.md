@@ -6,6 +6,44 @@ Origin 2026-06-24T22:04:31.806000Z at 10.371°, -68.556°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.2 San Felipe Venezuela earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](San_Felipe_Venezuela_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 4 passes |
+| Candidate stations | 6,939 |
+| Stations with a usable record | 4,768 (68.7%) |
+| – downloaded in this search | 3,580 |
+| – already on disk | 1,188 |
+| No data at any data center | 2,170 (31.3%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 739 |
+| From EarthScope | 2,086 (43.8%) |
+| From other data centers | 2,682 (56.2%), 16 centers |
+| Download time | 18 min 16 s with requests in progress; 34 min 17 s including waiting |
+| Longest data center | INGV, 9 min 32 s |
+| Longest single request | INGV, 3 min 10 s for waveforms from 200 stations |
+| Data received | 420 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 2,086 | 43.8% | 42 | 3 min 50 s | 173 MB |
+| ORFEUS | 531 | 11.1% | 9 | 2 min 35 s | 45 MB |
+| INGV | 400 | 8.4% | 12 | 9 min 32 s | 52 MB |
+| SCEDC | 318 | 6.7% | 52 | 8 min 15 s | 56 MB |
+| EPOS-France | 302 | 6.3% | 36 | 59 s | 44 MB |
+| NCEDC | 253 | 5.3% | 35 | 5 min 51 s | 35 MB |
+| BGR | 144 | 3.0% | 1 | 4 s | 0 kB |
+| NOA | 139 | 2.9% | 1 | 2 s | 0 kB |
+| 9 others | 595 | 12.5% | 18 | — | 15 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

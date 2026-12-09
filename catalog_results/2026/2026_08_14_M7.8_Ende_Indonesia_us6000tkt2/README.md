@@ -6,6 +6,40 @@ Origin 2026-08-14T21:58:21.561000Z at -8.336°, 121.345°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.8 Ende Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ende_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 916 |
+| Stations with a usable record | 565 (61.7%) |
+| – downloaded in this search | 187 |
+| – already on disk | 378 |
+| No data at any data center | 348 (38.0%) |
+| Data center failed | 3 (0.3%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 201 |
+| From EarthScope | 481 (85.1%) |
+| From other data centers | 84 (14.9%), 4 centers |
+| Download time | 54 s with requests in progress; 32 min 36 s including waiting |
+| Longest data center | KOERI, 41 s |
+| Longest single request | KOERI, 33 s for waveforms from 33 stations |
+| Data received | 28 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 481 | 85.1% | 8 | 32 s | 24 MB |
+| EPOS-France | 42 | 7.4% | 0 | — | — |
+| KOERI | 28 | 5.0% | 2 | 41 s | 3 MB |
+| GEOFON | 13 | 2.3% | 2 | 2 s | 274 kB |
+| INGV | 1 | 0.2% | 2 | 6 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

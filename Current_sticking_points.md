@@ -25,5 +25,5 @@ The catalog retains weak arrays for inspection. The two halves of the Denali Pac
 <!-- download completeness -->
 ## Arrays with stations never requested
 
-708 imaged arrays in 173 earthquakes had more than 5% of the candidate stations in their window never requested because the download time ran out. Re-download them with the time-limit resume, then re-image the arrays that gain stations. [Arrays and counts](validation/download-completeness/README.md)
+16 imaged arrays in 4 earthquakes had more than 5% of the candidate stations in their window never requested, and 497 arrays in 249 earthquakes lost more than 5% to data-center failures. Most of those losses are in searches made before December 9, 2026. [Arrays and counts](validation/download-completeness/README.md)
 <!-- download completeness -->

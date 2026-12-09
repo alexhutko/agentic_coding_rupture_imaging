@@ -6,6 +6,44 @@ Origin 2026-10-09T17:56:05.537000Z at 7.607°, -80.757°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.7 Pitaloza Arriba Panama earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pitaloza_Arriba_Panama_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 5 passes |
+| Candidate stations | 5,954 |
+| Stations with a usable record | 4,282 (71.9%) |
+| – downloaded in this search | 3,116 |
+| – already on disk | 1,166 |
+| No data at any data center | 1,449 (24.3%) |
+| Data center failed | 159 (2.7%) |
+| Never requested, or cut off | 64 (1.1%) |
+| Stations used in the images | 718 |
+| From EarthScope | 2,049 (47.9%) |
+| From other data centers | 2,233 (52.1%), 13 centers |
+| Download time | 17 min 45 s with requests in progress; 19 min 36 s including waiting |
+| Longest data center | INGV, 11 min 1 s |
+| Longest single request | INGV, 3 min 6 s for waveforms from 200 stations |
+| Data received | 475 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 2,049 | 47.9% | 76 | 7 min 32 s | 195 MB |
+| ORFEUS | 550 | 12.8% | 11 | 3 min 15 s | 48 MB |
+| INGV | 335 | 7.8% | 15 | 11 min 1 s | 64 MB |
+| SCEDC | 315 | 7.4% | 47 | 7 min 30 s | 57 MB |
+| EPOS-France | 302 | 7.1% | 32 | 59 s | 50 MB |
+| NCEDC | 265 | 6.2% | 38 | 5 min 25 s | 43 MB |
+| University of Bergen | 129 | 3.0% | 4 | 8 s | 1 MB |
+| BGR | 115 | 2.7% | 1 | 1 s | 0 kB |
+| 10 others | 222 | 5.2% | 41 | — | 17 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

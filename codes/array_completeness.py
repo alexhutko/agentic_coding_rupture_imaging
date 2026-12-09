@@ -174,6 +174,8 @@ def main():
         w.writerows([v if v != "" else "-" for v in r] for r in rows)
     flagged = [r for r in rows if r[-3]]
     events = sorted({r[0] for r in flagged})
+    failed = [r for r in rows if r[2] and r[5] / r[2] > args.flag]
+    failed_events = {r[0] for r in failed}
     total = Counter()
     for r in rows:
         for c, n in zip(CLASSES, r[3:7]):
@@ -187,16 +189,19 @@ def main():
         "",
         "- **received**: a usable P record is on disk",
         "- **no data**: the data center answered that it has no data for every channel",
-        "- **provider error**: requested, but the data center failed or was closed for that earthquake",
-        "- **never requested**: the earthquake's download time ran out before the station was requested",
+        "- **provider error**: the data center failed, or was skipped after three failures before this station was requested",
+        "- **never requested**: the download stopped before the station was requested",
         "",
         f"{len(rows):,} arrays from {len({r[0] for r in rows}):,} earthquakes were checked. "
         f"Across them, {total['received']:,} candidate stations were received, {total['no_data']:,} had no data, "
         f"{total['provider_error']:,} had provider errors and {total['never_requested']:,} were never requested. "
         f"**{len(flagged):,} arrays in {len(events):,} earthquakes** have more than {100 * args.flag:g}% of "
-        "their candidates never requested. Those earthquakes are listed in "
-        "[Current_sticking_points.md](../../Current_sticking_points.md) and are re-downloaded with the "
-        "time-limit resume described in the [download guide](../../guides/data-acquisition.md).",
+        f"their candidates never requested, and **{len(failed):,} arrays in {len(failed_events):,} earthquakes** "
+        f"lost more than {100 * args.flag:g}% to data-center failures. "
+        "[Open problems](../../Current_sticking_points.md) · [Download guide](../../guides/data-acquisition.md)",
+        "",
+        "Before 202 earthquakes were downloaded again on December 9, 2026, 708 arrays in 173 earthquakes "
+        "had more than 5% of their candidates never requested.",
         "",
         "[Every array](array_completeness.tsv)",
         "",
@@ -221,9 +226,10 @@ def main():
         block = (
             f"{MARK}\n## Arrays with stations never requested\n\n"
             f"{len(flagged):,} imaged arrays in {len(events):,} earthquakes had more than "
-            f"{100 * args.flag:g}% of the candidate stations in their window never requested because "
-            "the download time ran out. Re-download them with the time-limit resume, then re-image the arrays "
-            "that gain stations. [Arrays and counts](validation/download-completeness/README.md)\n"
+            f"{100 * args.flag:g}% of the candidate stations in their window never requested, and "
+            f"{len(failed):,} arrays in {len(failed_events):,} earthquakes lost more than {100 * args.flag:g}% "
+            "to data-center failures. Most of those losses are in searches made before December 9, 2026. "
+            "[Arrays and counts](validation/download-completeness/README.md)\n"
             f"{MARK}\n"
         )
         page.write_text(text.rstrip() + "\n\n" + block)

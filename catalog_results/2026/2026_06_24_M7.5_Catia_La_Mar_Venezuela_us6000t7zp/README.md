@@ -6,6 +6,45 @@ Origin 2026-06-24T22:05:04.053000Z at 10.595°, -67.221°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.5 Catia La Mar Venezuela earthquake. Color gives the signed low- frequency first-P CCC. [Full-resolution station map](Catia_La_Mar_Venezuela_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 6,970 |
+| Stations with a usable record | 3,809 (54.6%) |
+| – downloaded in this search | 1,166 |
+| – already on disk | 2,643 |
+| No data at any data center | 2,023 (29.0%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 1,137 (16.3%) |
+| Stations used in the images | 35 |
+| From EarthScope | 2,088 (54.8%) |
+| From other data centers | 1,721 (45.2%), 14 centers |
+| Download time | 10 min 0 s with requests in progress; 12 min 32 s including waiting |
+| Longest data center | INGV, 6 min 14 s |
+| Longest single request | INGV, 3 min 52 s for waveforms from 200 stations |
+| Data received | 220 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 2,088 | 54.8% | 12 | 53 s | 76 MB |
+| ORFEUS | 532 | 14.0% | 6 | 1 min 27 s | 16 MB |
+| EPOS-France | 303 | 8.0% | 33 | 1 min 6 s | 49 MB |
+| BGR | 144 | 3.8% | 1 | 2 s | 0 kB |
+| NOA | 140 | 3.7% | 0 | — | — |
+| GEOFON | 136 | 3.6% | 3 | 5 s | 1 MB |
+| University of Bergen | 131 | 3.4% | 0 | — | — |
+| NIEP | 91 | 2.4% | 1 | 2 s | 0 kB |
+| INGV | 0 | 0.0% | 3 | 6 min 14 s | 16 MB |
+| 9 others | 244 | 6.4% | 25 | — | 62 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
