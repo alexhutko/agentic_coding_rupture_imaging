@@ -6,6 +6,30 @@ Origin 2004-02-07T02:42:35.210000Z at -4.003°, 135.023°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.3 Near the south coast of Papua Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Near_the_south_coast_of_Papua_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 515 |
+| Stations with a usable record | 317 (61.6%) |
+| Stations without a usable record | 198 (38.4%) |
+| Stations used in the images | 187 |
+| From EarthScope | 296 (93.4%) |
+| From other data centers | 21 (6.6%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 296 | 93.4% |
+| EPOS-France | 19 | 6.0% |
+| GEOFON | 1 | 0.3% |
+| INGV | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

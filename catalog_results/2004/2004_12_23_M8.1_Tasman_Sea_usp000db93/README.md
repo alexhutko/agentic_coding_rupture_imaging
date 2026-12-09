@@ -6,6 +6,29 @@ Origin 2004-12-23T14:59:04.410000Z at -49.312°, 161.345°, depth 10.0 km. [USGS
 
 Station coverage for the M8.1 Tasman Sea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tasman_Sea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 213 |
+| Stations with a usable record | 106 (49.8%) |
+| Stations without a usable record | 107 (50.2%) |
+| Stations used in the images | 64 |
+| From EarthScope | 87 (82.1%) |
+| From other data centers | 19 (17.9%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 87 | 82.1% |
+| EPOS-France | 14 | 13.2% |
+| GEOFON | 5 | 4.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,34 @@ Origin 2004-09-05T14:57:18.610000Z at 33.184°, 137.071°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.4 Shing Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Shing_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,726 |
+| Stations with a usable record | 848 (49.1%) |
+| Stations without a usable record | 878 (50.9%) |
+| Stations used in the images | 505 |
+| From EarthScope | 549 (64.7%) |
+| From other data centers | 299 (35.3%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 549 | 64.7% |
+| GEOFON | 197 | 23.2% |
+| BGR | 26 | 3.1% |
+| ETH Zurich | 24 | 2.8% |
+| University of Bergen | 20 | 2.4% |
+| EPOS-France | 13 | 1.5% |
+| ORFEUS | 12 | 1.4% |
+| INGV | 7 | 0.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,35 @@ Origin 2004-11-15T09:06:56.560000Z at 4.695°, -77.508°, depth 15.0 km. [USGS e
 
 Station coverage for the M7.2 Pizarro Colombia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pizarro_Colombia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,397 |
+| Stations with a usable record | 613 (43.9%) |
+| Stations without a usable record | 784 (56.1%) |
+| Stations used in the images | 388 |
+| From EarthScope | 398 (64.9%) |
+| From other data centers | 215 (35.1%), 10 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 398 | 64.9% |
+| GEOFON | 50 | 8.2% |
+| BGR | 29 | 4.7% |
+| EPOS-France | 28 | 4.6% |
+| ETH Zurich | 27 | 4.4% |
+| IGN Spain | 27 | 4.4% |
+| University of Bergen | 18 | 2.9% |
+| ORFEUS | 15 | 2.4% |
+| 3 others | 21 | 3.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

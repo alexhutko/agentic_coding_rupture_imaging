@@ -6,6 +6,35 @@ Origin 2004-10-09T21:26:53.690000Z at 11.422°, -86.665°, depth 35.0 km. [USGS 
 
 Station coverage for the M7.0 Masachapa Nicaragua earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Masachapa_Nicaragua_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,303 |
+| Stations with a usable record | 607 (46.6%) |
+| Stations without a usable record | 696 (53.4%) |
+| Stations used in the images | 307 |
+| From EarthScope | 410 (67.5%) |
+| From other data centers | 197 (32.5%), 10 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 410 | 67.5% |
+| GEOFON | 48 | 7.9% |
+| EPOS-France | 33 | 5.4% |
+| IGN Spain | 27 | 4.4% |
+| ETH Zurich | 25 | 4.1% |
+| University of Bergen | 20 | 3.3% |
+| BGR | 14 | 2.3% |
+| ORFEUS | 12 | 2.0% |
+| 3 others | 18 | 3.0% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

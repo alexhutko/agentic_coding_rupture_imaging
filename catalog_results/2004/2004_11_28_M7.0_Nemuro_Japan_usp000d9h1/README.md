@@ -6,6 +6,35 @@ Origin 2004-11-28T18:32:14.130000Z at 43.006°, 145.119°, depth 39.0 km. [USGS 
 
 Station coverage for the M7.0 Nemuro Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Nemuro_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,785 |
+| Stations with a usable record | 726 (40.7%) |
+| Stations without a usable record | 1,059 (59.3%) |
+| Stations used in the images | 582 |
+| From EarthScope | 512 (70.5%) |
+| From other data centers | 214 (29.5%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 512 | 70.5% |
+| GEOFON | 79 | 10.9% |
+| BGR | 27 | 3.7% |
+| ETH Zurich | 27 | 3.7% |
+| EPOS-France | 25 | 3.4% |
+| University of Bergen | 20 | 2.8% |
+| INGV | 12 | 1.7% |
+| ORFEUS | 12 | 1.7% |
+| 2 others | 12 | 1.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

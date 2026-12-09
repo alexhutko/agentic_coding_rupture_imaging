@@ -6,6 +6,31 @@ Origin 2004-07-25T14:35:19.060000Z at -2.427°, 103.981°, depth 582.1 km. [USGS
 
 Station coverage for the M7.3 Jambi City Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Jambi_City_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 690 |
+| Stations with a usable record | 344 (49.9%) |
+| Stations without a usable record | 346 (50.1%) |
+| Stations used in the images | 169 |
+| From EarthScope | 283 (82.3%) |
+| From other data centers | 61 (17.7%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 283 | 82.3% |
+| GEOFON | 47 | 13.7% |
+| EPOS-France | 10 | 2.9% |
+| INGV | 3 | 0.9% |
+| University of Bergen | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

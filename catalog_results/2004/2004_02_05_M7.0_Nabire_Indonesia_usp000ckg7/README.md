@@ -6,6 +6,30 @@ Origin 2004-02-05T21:05:02.840000Z at -3.615°, 135.538°, depth 16.6 km. [USGS 
 
 Station coverage for the M7.0 Nabire Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Nabire_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 515 |
+| Stations with a usable record | 315 (61.2%) |
+| Stations without a usable record | 200 (38.8%) |
+| Stations used in the images | 194 |
+| From EarthScope | 294 (93.3%) |
+| From other data centers | 21 (6.7%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 294 | 93.3% |
+| EPOS-France | 19 | 6.0% |
+| GEOFON | 1 | 0.3% |
+| INGV | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

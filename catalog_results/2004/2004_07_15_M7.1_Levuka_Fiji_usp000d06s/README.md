@@ -6,6 +6,29 @@ Origin 2004-07-15T04:27:14.730000Z at -17.656°, -178.760°, depth 565.5 km. [US
 
 Station coverage for the M7.1 Levuka Fiji earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Levuka_Fiji_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 975 |
+| Stations with a usable record | 439 (45.0%) |
+| Stations without a usable record | 536 (55.0%) |
+| Stations used in the images | 337 |
+| From EarthScope | 312 (71.1%) |
+| From other data centers | 127 (28.9%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 312 | 71.1% |
+| GEOFON | 117 | 26.7% |
+| EPOS-France | 10 | 2.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

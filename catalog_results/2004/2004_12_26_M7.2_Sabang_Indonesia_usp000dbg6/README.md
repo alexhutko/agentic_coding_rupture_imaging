@@ -6,6 +6,35 @@ Origin 2004-12-26T04:21:29.810000Z at 6.910°, 92.958°, depth 39.2 km. [USGS ev
 
 Station coverage for the M7.2 Sabang Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sabang_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 836 |
+| Stations with a usable record | 404 (48.3%) |
+| Stations without a usable record | 432 (51.7%) |
+| Stations used in the images | 259 |
+| From EarthScope | 186 (46.0%) |
+| From other data centers | 218 (54.0%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 186 | 46.0% |
+| GEOFON | 71 | 17.6% |
+| BGR | 29 | 7.2% |
+| EPOS-France | 27 | 6.7% |
+| ETH Zurich | 27 | 6.7% |
+| University of Bergen | 20 | 5.0% |
+| ORFEUS | 13 | 3.2% |
+| INGV | 12 | 3.0% |
+| 2 others | 19 | 4.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,35 @@ Origin 2004-12-26T00:58:53.450000Z at 3.295°, 95.982°, depth 30.0 km. [USGS ev
 
 Station coverage for the M9.1 Great Sumatra-Andaman Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Great_Sumatra_Andaman_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 830 |
+| Stations with a usable record | 417 (50.2%) |
+| Stations without a usable record | 413 (49.8%) |
+| Stations used in the images | 307 |
+| From EarthScope | 146 (35.0%) |
+| From other data centers | 271 (65.0%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 146 | 35.0% |
+| supplied-public-archive | 99 | 23.7% |
+| GEOFON | 57 | 13.7% |
+| BGR | 33 | 7.9% |
+| ETH Zurich | 27 | 6.5% |
+| University of Bergen | 20 | 4.8% |
+| EPOS-France | 15 | 3.6% |
+| ORFEUS | 12 | 2.9% |
+| 1 other | 8 | 1.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
