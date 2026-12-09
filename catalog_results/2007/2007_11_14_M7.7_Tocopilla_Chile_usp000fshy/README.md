@@ -6,6 +6,32 @@ Origin 2007-11-14T15:40:50.530000Z at -22.247°, -69.890°, depth 40.0 km. [USGS
 
 Station coverage for the M7.7 Tocopilla Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tocopilla_Chile_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,797 |
+| Stations with a usable record | 1,058 (58.9%) |
+| Stations without a usable record | 739 (41.1%) |
+| Stations used in the images | 961 |
+| From EarthScope | 933 (88.2%) |
+| From other data centers | 125 (11.8%), 5 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 933 | 88.2% |
+| ORFEUS | 43 | 4.1% |
+| GEOFON | 40 | 3.8% |
+| IGN Spain | 30 | 2.8% |
+| EPOS-France | 11 | 1.0% |
+| SCEDC | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

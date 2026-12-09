@@ -6,6 +6,30 @@ Origin 2007-01-21T11:27:45.060000Z at 1.065°, 126.282°, depth 22.0 km. [USGS e
 
 Station coverage for the M7.5 Ternate Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ternate_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 566 |
+| Stations with a usable record | 284 (50.2%) |
+| Stations without a usable record | 282 (49.8%) |
+| Stations used in the images | 129 |
+| From EarthScope | 258 (90.8%) |
+| From other data centers | 26 (9.2%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 258 | 90.8% |
+| GEOFON | 14 | 4.9% |
+| EPOS-France | 11 | 3.9% |
+| INGV | 1 | 0.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

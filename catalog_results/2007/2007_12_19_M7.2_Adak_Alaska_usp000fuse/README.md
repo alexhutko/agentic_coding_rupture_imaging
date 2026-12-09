@@ -6,6 +6,35 @@ Origin 2007-12-19T09:30:27.930000Z at 51.360°, -179.509°, depth 34.0 km. [USGS
 
 Station coverage for the M7.2 Adak Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Adak_Alaska_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 3,285 |
+| Stations with a usable record | 1,850 (56.3%) |
+| Stations without a usable record | 1,435 (43.7%) |
+| Stations used in the images | 1,321 |
+| From EarthScope | 1,371 (74.1%) |
+| From other data centers | 479 (25.9%), 11 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,371 | 74.1% |
+| GEOFON | 189 | 10.2% |
+| EPOS-France | 103 | 5.6% |
+| BGR | 37 | 2.0% |
+| ETH Zurich | 30 | 1.6% |
+| INGV | 24 | 1.3% |
+| ORFEUS | 24 | 1.3% |
+| University of Bergen | 22 | 1.2% |
+| 4 others | 50 | 2.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,30 @@ Origin 2007-12-09T07:28:20.820000Z at -25.996°, -177.514°, depth 152.5 km. [US
 
 Station coverage for the M7.8 South of the Fiji Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](South_of_the_Fiji_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,457 |
+| Stations with a usable record | 829 (56.9%) |
+| Stations without a usable record | 628 (43.1%) |
+| Stations used in the images | 677 |
+| From EarthScope | 811 (97.8%) |
+| From other data centers | 18 (2.2%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 811 | 97.8% |
+| GEOFON | 9 | 1.1% |
+| EPOS-France | 8 | 1.0% |
+| SCEDC | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

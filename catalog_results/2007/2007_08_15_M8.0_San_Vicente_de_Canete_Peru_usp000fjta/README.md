@@ -6,6 +6,34 @@ Origin 2007-08-15T23:40:57.890000Z at -13.386°, -76.603°, depth 39.0 km. [USGS
 
 Station coverage for the M8.0 Pisco, Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pisco_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,738 |
+| Stations with a usable record | 988 (56.8%) |
+| Stations without a usable record | 750 (43.2%) |
+| Stations used in the images | 819 |
+| From EarthScope | 898 (90.9%) |
+| From other data centers | 90 (9.1%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 898 | 90.9% |
+| IGN Spain | 36 | 3.6% |
+| GEOFON | 23 | 2.3% |
+| ORFEUS | 14 | 1.4% |
+| EPOS-France | 12 | 1.2% |
+| ICGC | 3 | 0.3% |
+| INGV | 1 | 0.1% |
+| SCEDC | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

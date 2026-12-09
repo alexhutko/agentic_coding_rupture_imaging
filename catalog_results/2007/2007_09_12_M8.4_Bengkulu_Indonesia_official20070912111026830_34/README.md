@@ -6,6 +6,34 @@ Origin 2007-09-12T11:10:26.830000Z at -4.438°, 101.367°, depth 34.0 km. [USGS 
 
 Station coverage for the M8.4 Bengkulu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bengkulu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,318 |
+| Stations with a usable record | 764 (58.0%) |
+| Stations without a usable record | 554 (42.0%) |
+| Stations used in the images | 481 |
+| From EarthScope | 474 (62.0%) |
+| From other data centers | 290 (38.0%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 474 | 62.0% |
+| GEOFON | 175 | 22.9% |
+| EPOS-France | 81 | 10.6% |
+| INGV | 15 | 2.0% |
+| NIEP | 13 | 1.7% |
+| NOA | 3 | 0.4% |
+| ORFEUS | 2 | 0.3% |
+| University of Bergen | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

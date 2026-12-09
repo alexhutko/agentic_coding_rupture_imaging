@@ -6,6 +6,35 @@ Origin 2007-11-29T19:00:20.420000Z at 14.944°, -61.274°, depth 156.0 km. [USGS
 
 Station coverage for the M7.4 Basse Pointe Martinique earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Basse_Pointe_Martinique_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 3,261 |
+| Stations with a usable record | 1,808 (55.4%) |
+| Stations without a usable record | 1,453 (44.6%) |
+| Stations used in the images | 1,525 |
+| From EarthScope | 1,087 (60.1%) |
+| From other data centers | 721 (39.9%), 13 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,087 | 60.1% |
+| GEOFON | 337 | 18.6% |
+| EPOS-France | 95 | 5.3% |
+| ORFEUS | 65 | 3.6% |
+| IGN Spain | 39 | 2.2% |
+| INGV | 38 | 2.1% |
+| BGR | 36 | 2.0% |
+| ETH Zurich | 29 | 1.6% |
+| 6 others | 82 | 4.5% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

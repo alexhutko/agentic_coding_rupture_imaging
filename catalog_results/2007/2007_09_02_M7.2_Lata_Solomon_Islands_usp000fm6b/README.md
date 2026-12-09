@@ -6,6 +6,31 @@ Origin 2007-09-02T01:05:18.150000Z at -11.610°, 165.762°, depth 35.0 km. [USGS
 
 Station coverage for the M7.2 Lata Solomon Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Lata_Solomon_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,502 |
+| Stations with a usable record | 870 (57.9%) |
+| Stations without a usable record | 632 (42.1%) |
+| Stations used in the images | 699 |
+| From EarthScope | 856 (98.4%) |
+| From other data centers | 14 (1.6%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 856 | 98.4% |
+| EPOS-France | 6 | 0.7% |
+| GEOFON | 6 | 0.7% |
+| INGV | 1 | 0.1% |
+| SCEDC | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

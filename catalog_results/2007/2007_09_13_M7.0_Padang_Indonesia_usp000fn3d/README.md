@@ -6,6 +6,35 @@ Origin 2007-09-13T03:35:28.720000Z at -2.130°, 99.627°, depth 22.0 km. [USGS e
 
 Station coverage for the M7.0 Padang Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Padang_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,525 |
+| Stations with a usable record | 830 (54.4%) |
+| Stations without a usable record | 695 (45.6%) |
+| Stations used in the images | 617 |
+| From EarthScope | 459 (55.3%) |
+| From other data centers | 371 (44.7%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 459 | 55.3% |
+| GEOFON | 224 | 27.0% |
+| EPOS-France | 78 | 9.4% |
+| INGV | 25 | 3.0% |
+| ORFEUS | 15 | 1.8% |
+| NIEP | 13 | 1.6% |
+| BGR | 11 | 1.3% |
+| University of Bergen | 3 | 0.4% |
+| 1 other | 2 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

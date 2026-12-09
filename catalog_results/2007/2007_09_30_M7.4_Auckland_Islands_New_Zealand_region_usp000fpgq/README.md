@@ -6,6 +6,29 @@ Origin 2007-09-30T05:23:34.070000Z at -49.271°, 164.115°, depth 10.0 km. [USGS
 
 Station coverage for the M7.4 Auckland Islands New Zealand region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Auckland_Islands_New_Zealand_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 277 |
+| Stations with a usable record | 64 (23.1%) |
+| Stations without a usable record | 213 (76.9%) |
+| Stations used in the images | 39 |
+| From EarthScope | 50 (78.1%) |
+| From other data centers | 14 (21.9%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 50 | 78.1% |
+| GEOFON | 8 | 12.5% |
+| EPOS-France | 6 | 9.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

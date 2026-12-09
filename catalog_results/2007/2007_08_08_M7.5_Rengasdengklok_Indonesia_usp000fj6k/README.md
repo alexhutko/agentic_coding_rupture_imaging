@@ -6,6 +6,32 @@ Origin 2007-08-08T17:05:04.920000Z at -5.859°, 107.419°, depth 280.0 km. [USGS
 
 Station coverage for the M7.5 Rengasdengklok Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Rengasdengklok_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,013 |
+| Stations with a usable record | 575 (56.8%) |
+| Stations without a usable record | 438 (43.2%) |
+| Stations used in the images | 370 |
+| From EarthScope | 413 (71.8%) |
+| From other data centers | 162 (28.2%), 5 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 413 | 71.8% |
+| GEOFON | 90 | 15.7% |
+| EPOS-France | 61 | 10.6% |
+| NIEP | 8 | 1.4% |
+| NOA | 2 | 0.3% |
+| INGV | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

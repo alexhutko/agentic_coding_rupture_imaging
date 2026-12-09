@@ -6,6 +6,31 @@ Origin 2007-03-25T00:40:01.610000Z at -20.617°, 169.357°, depth 34.0 km. [USGS
 
 Station coverage for the M7.1 Isangel Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Isangel_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 869 |
+| Stations with a usable record | 435 (50.1%) |
+| Stations without a usable record | 434 (49.9%) |
+| Stations used in the images | 172 |
+| From EarthScope | 421 (96.8%) |
+| From other data centers | 14 (3.2%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 421 | 96.8% |
+| EPOS-France | 7 | 1.6% |
+| GEOFON | 5 | 1.1% |
+| INGV | 1 | 0.2% |
+| SCEDC | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

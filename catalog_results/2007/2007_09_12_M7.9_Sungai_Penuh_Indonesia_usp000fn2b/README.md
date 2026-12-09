@@ -6,6 +6,33 @@ Origin 2007-09-12T23:49:03.720000Z at -2.625°, 100.841°, depth 35.0 km. [USGS 
 
 Station coverage for the M7.9 Sungai Penuh Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sungai_Penuh_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,451 |
+| Stations with a usable record | 769 (53.0%) |
+| Stations without a usable record | 682 (47.0%) |
+| Stations used in the images | 567 |
+| From EarthScope | 443 (57.6%) |
+| From other data centers | 326 (42.4%), 6 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 443 | 57.6% |
+| GEOFON | 207 | 26.9% |
+| EPOS-France | 69 | 9.0% |
+| INGV | 22 | 2.9% |
+| NIEP | 13 | 1.7% |
+| ORFEUS | 13 | 1.7% |
+| University of Bergen | 2 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
