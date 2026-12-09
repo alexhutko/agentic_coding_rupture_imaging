@@ -6,6 +6,45 @@ Origin 2014-06-23T20:53:09.700000Z at 51.849°, 178.735°, depth 109.0 km. [USGS
 
 Station coverage for the M7.9 Rat Islands Aleutian Islands Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Rat_Islands_Aleutian_Islands_Alaska_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 4,879 |
+| Stations with a usable record | 2,980 (61.1%) |
+| – downloaded in this search | 2,312 |
+| – already on disk | 668 |
+| No data at any data center | 1,479 (30.3%) |
+| Data center failed | 17 (0.3%) |
+| Never requested, or cut off | 403 (8.3%) |
+| Stations used in the images | 417 |
+| From EarthScope | 1,899 (63.7%) |
+| From other data centers | 1,081 (36.3%), 13 centers |
+| Download time | 15 min 0 s with requests in progress; 19 min 8 s including waiting |
+| Longest data center | INGV, 13 min 18 s |
+| Longest single request | INGV, 4 min 59 s for waveforms from 200 stations |
+| Data received | 342 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,899 | 63.7% | 32 | 5 min 11 s | 182 MB |
+| GEOFON | 249 | 8.4% | 5 | 36 s | 8 MB |
+| EPOS-France | 151 | 5.1% | 15 | 37 s | 35 MB |
+| KOERI | 125 | 4.2% | 2 | 1 min 6 s | 16 MB |
+| NOA | 95 | 3.2% | 1 | 1 s | 0 kB |
+| ORFEUS | 93 | 3.1% | 5 | 50 s | 7 MB |
+| BGR | 76 | 2.6% | 1 | 1 s | 0 kB |
+| University of Bergen | 72 | 2.4% | 5 | 9 s | 942 kB |
+| INGV | 38 | 1.3% | 7 | 13 min 18 s | 27 MB |
+| 8 others | 182 | 6.1% | 29 | — | 67 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

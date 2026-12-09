@@ -6,6 +6,44 @@ Origin 2014-10-14T03:51:34.460000Z at 12.526°, -88.123°, depth 40.0 km. [USGS 
 
 Station coverage for the M7.3 Intipuca El Salvador earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Intipuca_El_Salvador_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 3,383 |
+| Stations with a usable record | 2,596 (76.7%) |
+| – downloaded in this search | 1,481 |
+| – already on disk | 1,115 |
+| No data at any data center | 786 (23.2%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 690 |
+| From EarthScope | 1,326 (51.1%) |
+| From other data centers | 1,270 (48.9%), 13 centers |
+| Download time | 7 min 48 s with requests in progress; 9 min 25 s including waiting |
+| Longest data center | SCEDC, 6 min 12 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 154 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,326 | 51.1% | 29 | 4 min 21 s | 100 MB |
+| GEOFON | 287 | 11.1% | 6 | 24 s | 7 MB |
+| SCEDC | 208 | 8.0% | 32 | 6 min 12 s | 33 MB |
+| INGV | 116 | 4.5% | 2 | 1 min 10 s | 1 MB |
+| ORFEUS | 111 | 4.3% | 0 | — | — |
+| ETH Zurich | 98 | 3.8% | 0 | — | — |
+| University of Bergen | 96 | 3.7% | 0 | — | — |
+| EPOS-France | 88 | 3.4% | 0 | — | — |
+| 7 others | 266 | 10.2% | 9 | — | 13 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

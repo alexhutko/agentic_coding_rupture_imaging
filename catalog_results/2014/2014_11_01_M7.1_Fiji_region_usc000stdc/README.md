@@ -6,6 +6,41 @@ Origin 2014-11-01T18:57:22.380000Z at -19.690°, -177.759°, depth 434.0 km. [US
 
 Station coverage for the M7.1 Fiji region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Fiji_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,014 |
+| Stations with a usable record | 1,430 (71.0%) |
+| – downloaded in this search | 1,016 |
+| – already on disk | 414 |
+| No data at any data center | 496 (24.6%) |
+| Data center failed | 88 (4.4%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 216 |
+| From EarthScope | 1,080 (75.5%) |
+| From other data centers | 350 (24.5%), 4 centers |
+| Download time | 5 min 31 s with requests in progress; 19 min 24 s including waiting |
+| Longest data center | SCEDC, 4 min 50 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 105 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,080 | 75.5% | 24 | 3 min 12 s | 67 MB |
+| SCEDC | 213 | 14.9% | 25 | 4 min 50 s | 25 MB |
+| NCEDC | 60 | 4.2% | 9 | 1 min 26 s | 13 MB |
+| EPOS-France | 45 | 3.1% | 2 | 1 s | 0 kB |
+| GEOFON | 32 | 2.2% | 2 | 2 s | 86 kB |
+| 2 others | 0 | 0.0% | 2 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

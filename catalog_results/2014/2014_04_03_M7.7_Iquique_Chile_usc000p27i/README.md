@@ -6,6 +6,45 @@ Origin 2014-04-03T02:43:13.110000Z at -20.571°, -70.493°, depth 22.4 km. [USGS
 
 Station coverage for the M7.7 Iquique Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Iquique_Chile_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,751 |
+| Stations with a usable record | 1,828 (66.4%) |
+| – downloaded in this search | 1,444 |
+| – already on disk | 384 |
+| No data at any data center | 736 (26.8%) |
+| Data center failed | 5 (0.2%) |
+| Never requested, or cut off | 182 (6.6%) |
+| Stations used in the images | 202 |
+| From EarthScope | 1,615 (88.3%) |
+| From other data centers | 213 (11.7%), 8 centers |
+| Download time | 5 min 44 s with requests in progress; 8 min 46 s including waiting |
+| Longest data center | SCEDC, 4 min 47 s |
+| Longest single request | SCEDC, 1 min 33 s for responses from 186 stations |
+| Data received | 164 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,615 | 88.3% | 37 | 3 min 26 s | 119 MB |
+| IGN Spain | 68 | 3.7% | 0 | — | — |
+| GEOFON | 60 | 3.3% | 2 | 19 s | 246 kB |
+| NCEDC | 58 | 3.2% | 8 | 1 min 23 s | 15 MB |
+| EPOS-France | 13 | 0.7% | 1 | 1 s | 0 kB |
+| ORFEUS | 10 | 0.5% | 0 | — | — |
+| INGV | 2 | 0.1% | 2 | 2 s | 26 kB |
+| ICGC | 1 | 0.1% | 0 | — | — |
+| SCEDC | 0 | 0.0% | 17 | 4 min 47 s | 30 MB |
+| 4 others | 1 | 0.1% | 3 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

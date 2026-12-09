@@ -6,6 +6,42 @@ Origin 2014-04-19T13:28:00.810000Z at -6.755°, 155.024°, depth 43.4 km. [USGS 
 
 Station coverage for the M7.5 Panguna Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Panguna_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,128 |
+| Stations with a usable record | 793 (70.3%) |
+| – downloaded in this search | 484 |
+| – already on disk | 309 |
+| No data at any data center | 289 (25.6%) |
+| Data center failed | 46 (4.1%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 167 |
+| From EarthScope | 659 (83.1%) |
+| From other data centers | 134 (16.9%), 6 centers |
+| Download time | 1 min 21 s with requests in progress; 4 min 23 s including waiting |
+| Longest data center | NCEDC, 1 min 17 s |
+| Longest single request | EarthScope, 44 s for waveforms from 200 stations |
+| Data received | 56 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 659 | 83.1% | 12 | 1 min 6 s | 36 MB |
+| NCEDC | 50 | 6.3% | 6 | 1 min 17 s | 11 MB |
+| EPOS-France | 47 | 5.9% | 6 | 11 s | 8 MB |
+| ETH Zurich | 15 | 1.9% | 0 | — | — |
+| SCEDC | 15 | 1.9% | 1 | under 1 s | 0 kB |
+| GEOFON | 6 | 0.8% | 2 | 2 s | 92 kB |
+| INGV | 1 | 0.1% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
