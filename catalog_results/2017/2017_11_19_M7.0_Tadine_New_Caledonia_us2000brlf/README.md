@@ -6,6 +6,43 @@ Origin 2017-11-19T22:43:29.250000Z at -21.325°, 168.672°, depth 10.0 km. [USGS
 
 Station coverage for the M7.0 Tadine New Caledonia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tadine_New_Caledonia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,087 |
+| Stations with a usable record | 587 (54.0%) |
+| – downloaded in this search | 267 |
+| – already on disk | 320 |
+| No data at any data center | 252 (23.2%) |
+| Data center failed | 62 (5.7%) |
+| Never requested, or cut off | 186 (17.1%) |
+| Stations used in the images | 151 |
+| From EarthScope | 499 (85.0%) |
+| From other data centers | 88 (15.0%), 5 centers |
+| Download time | 5 min 16 s with requests in progress; 33 min 57 s including waiting |
+| Longest data center | SCEDC, 5 min 12 s |
+| Longest single request | SCEDC, 1 min 34 s for responses from 187 stations |
+| Data received | 51 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 499 | 85.0% | 14 | 2 min 16 s | 12 MB |
+| NCEDC | 66 | 11.2% | 11 | 1 min 59 s | 11 MB |
+| GEOFON | 15 | 2.6% | 2 | 5 s | 105 kB |
+| EPOS-France | 5 | 0.9% | 0 | — | — |
+| INGV | 1 | 0.2% | 0 | — | — |
+| University of Bergen | 1 | 0.2% | 0 | — | — |
+| SCEDC | 0 | 0.0% | 22 | 5 min 12 s | 27 MB |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

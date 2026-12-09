@@ -6,6 +6,37 @@ Origin 2017-01-10T06:13:48.140000Z at 4.478°, 122.617°, depth 627.2 km. [USGS 
 
 Station coverage for the M7.3 Tabiauan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tabiauan_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,301 |
+| Stations with a usable record | 120 (9.2%) |
+| Stations without a usable record | 1,181 (90.8%) |
+| Stations used in the images | 23 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 120 (100.0%), 7 centers |
+| Download time | 1 min 49 s with requests in progress |
+| Longest data center | GEOFON, 1 min 14 s |
+| Longest single request | GEOFON, 20 s for responses from 80 stations |
+| Data received | 19 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 52 | 43.3% | 13 | 1 min 14 s | 11 MB |
+| University of Bergen | 41 | 34.2% | 11 | 25 s | 4 MB |
+| NOA | 11 | 9.2% | 3 | 4 s | 865 kB |
+| EPOS-France | 10 | 8.3% | 8 | 9 s | 2 MB |
+| NIEP | 3 | 2.5% | 8 | 6 s | 415 kB |
+| ORFEUS | 2 | 1.7% | 10 | 13 s | 896 kB |
+| INGV | 1 | 0.8% | 4 | 11 s | 74 kB |
+| 2 others | 0 | 0.0% | 7 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

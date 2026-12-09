@@ -6,6 +6,38 @@ Origin 2017-09-08T04:49:19.180000Z at 15.022°, -93.899°, depth 47.4 km. [USGS 
 
 Station coverage for the M8.2 Tehuantepec, Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tehuantepec_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,302 |
+| Stations with a usable record | 854 (25.9%) |
+| Stations without a usable record | 2,448 (74.1%) |
+| Stations used in the images | 554 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 854 (100.0%), 11 centers |
+| Download time | 3 min 44 s with requests in progress |
+| Longest data center | INGV, 1 min 37 s |
+| Longest single request | ORFEUS, 40 s for waveforms from 80 stations |
+| Data received | 150 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EPOS-France | 200 | 23.4% | 22 | 32 s | 32 MB |
+| University of Bergen | 104 | 12.2% | 12 | 35 s | 10 MB |
+| IGN Spain | 93 | 10.9% | 7 | 21 s | 7 MB |
+| BGR | 90 | 10.5% | 14 | 53 s | 8 MB |
+| University of São Paulo | 80 | 9.4% | 8 | 35 s | 6 MB |
+| LMU Munich | 76 | 8.9% | 8 | 21 s | 9 MB |
+| ETH Zurich | 73 | 8.5% | 8 | 18 s | 8 MB |
+| INGV | 68 | 8.0% | 12 | 1 min 37 s | 10 MB |
+| 7 others | 70 | 8.2% | 51 | — | 60 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

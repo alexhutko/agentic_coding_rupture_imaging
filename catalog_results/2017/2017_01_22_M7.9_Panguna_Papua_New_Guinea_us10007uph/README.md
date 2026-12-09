@@ -6,6 +6,33 @@ Origin 2017-01-22T04:30:22.960000Z at -6.246°, 155.172°, depth 135.0 km. [USGS
 
 Station coverage for the M7.9 Panguna Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Panguna_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Candidate stations | 1,303 |
+| Stations with a usable record | 430 (33.0%) |
+| Stations without a usable record | 873 (67.0%) |
+| Stations used in the images | 330 |
+| From EarthScope | 383 (89.1%) |
+| From other data centers | 47 (10.9%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 383 | 89.1% |
+| SCEDC | 24 | 5.6% |
+| GEOFON | 12 | 2.8% |
+| EPOS-France | 10 | 2.3% |
+| INGV | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because too many data center requests failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
