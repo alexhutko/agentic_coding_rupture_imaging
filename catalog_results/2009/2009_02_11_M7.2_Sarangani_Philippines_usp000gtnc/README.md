@@ -6,6 +6,41 @@ Origin 2009-02-11T17:34:50.490000Z at 3.886°, 126.387°, depth 20.0 km. [USGS e
 
 Station coverage for the M7.2 Sarangani Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sarangani_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 927 |
+| Stations with a usable record | 520 (56.1%) |
+| – downloaded in this search | 69 |
+| – already on disk | 451 |
+| No data at any data center | 398 (42.9%) |
+| Data center failed | 9 (1.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 324 |
+| From EarthScope | 403 (77.5%) |
+| From other data centers | 117 (22.5%), 5 centers |
+| Download time | 39 s with requests in progress; 7 min 44 s including waiting |
+| Longest data center | EarthScope, 39 s |
+| Longest single request | EarthScope, 38 s for waveforms from 72 stations |
+| Data received | 6 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 403 | 77.5% | 4 | 39 s | 3 MB |
+| EPOS-France | 46 | 8.8% | 0 | — | — |
+| GEOFON | 43 | 8.3% | 2 | 5 s | 72 kB |
+| KOERI | 26 | 5.0% | 2 | 17 s | 3 MB |
+| INGV | 1 | 0.2% | 1 | 2 s | 0 kB |
+| University of Bergen | 1 | 0.2% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

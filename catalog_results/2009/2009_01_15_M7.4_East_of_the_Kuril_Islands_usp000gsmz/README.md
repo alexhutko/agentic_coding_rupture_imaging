@@ -6,6 +6,44 @@ Origin 2009-01-15T17:49:39.070000Z at 46.857°, 155.154°, depth 36.0 km. [USGS 
 
 Station coverage for the M7.4 East of the Kuril Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](East_of_the_Kuril_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 4 passes |
+| Candidate stations | 3,568 |
+| Stations with a usable record | 2,287 (64.1%) |
+| – downloaded in this search | 1,109 |
+| – already on disk | 1,178 |
+| No data at any data center | 1,249 (35.0%) |
+| Data center failed | 32 (0.9%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 999 |
+| From EarthScope | 1,438 (62.9%) |
+| From other data centers | 849 (37.1%), 14 centers |
+| Download time | 12 min 1 s with requests in progress; 12 min 16 s including waiting |
+| Longest data center | SCEDC, 7 min 57 s |
+| Longest single request | INGV, 2 min 34 s for waveforms from 200 stations |
+| Data received | 132 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,438 | 62.9% | 24 | 3 min 43 s | 43 MB |
+| SCEDC | 148 | 6.5% | 35 | 7 min 57 s | 43 MB |
+| INGV | 140 | 6.1% | 9 | 4 min 39 s | 12 MB |
+| GEOFON | 127 | 5.6% | 27 | 1 min 46 s | 6 MB |
+| EPOS-France | 120 | 5.2% | 1 | 1 s | 0 kB |
+| KOERI | 61 | 2.7% | 2 | 30 s | 7 MB |
+| NCEDC | 48 | 2.1% | 8 | 1 min 27 s | 6 MB |
+| BGR | 43 | 1.9% | 4 | 15 s | 2 MB |
+| 8 others | 162 | 7.1% | 27 | — | 14 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,44 @@ Origin 2009-08-10T19:55:38.730000Z at 14.099°, 92.902°, depth 24.0 km. [USGS e
 
 Station coverage for the M7.5 Bamboo Flat India earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bamboo_Flat_India_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,966 |
+| Stations with a usable record | 1,080 (54.9%) |
+| – downloaded in this search | 541 |
+| – already on disk | 539 |
+| No data at any data center | 858 (43.6%) |
+| Data center failed | 28 (1.4%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 416 |
+| From EarthScope | 441 (40.8%) |
+| From other data centers | 639 (59.2%), 12 centers |
+| Download time | 3 min 44 s with requests in progress; 6 min 57 s including waiting |
+| Longest data center | INGV, 3 min 13 s |
+| Longest single request | INGV, 2 min 18 s for waveforms from 200 stations |
+| Data received | 71 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 441 | 40.8% | 12 | 2 min 38 s | 45 MB |
+| INGV | 164 | 15.2% | 6 | 3 min 13 s | 14 MB |
+| ORFEUS | 87 | 8.1% | 5 | 10 s | 894 kB |
+| GEOFON | 85 | 7.9% | 2 | 10 s | 976 kB |
+| KOERI | 58 | 5.4% | 2 | 44 s | 8 MB |
+| EPOS-France | 44 | 4.1% | 7 | 4 s | 54 kB |
+| BGR | 41 | 3.8% | 2 | 2 s | 128 kB |
+| NOA | 35 | 3.2% | 0 | — | — |
+| 5 others | 125 | 11.6% | 6 | — | 2 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

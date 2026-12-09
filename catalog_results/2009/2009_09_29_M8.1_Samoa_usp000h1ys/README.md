@@ -6,6 +6,43 @@ Origin 2009-09-29T17:48:10.990000Z at -15.489°, -172.095°, depth 18.0 km. [USG
 
 Station coverage for the M8.1 Samoa earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Samoa_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 2,130 |
+| Stations with a usable record | 1,405 (66.0%) |
+| – downloaded in this search | 1,192 |
+| – already on disk | 213 |
+| No data at any data center | 697 (32.7%) |
+| Data center failed | 28 (1.3%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 145 |
+| From EarthScope | 1,184 (84.3%) |
+| From other data centers | 221 (15.7%), 6 centers |
+| Download time | 10 min 8 s with requests in progress; 14 min 26 s including waiting |
+| Longest data center | EarthScope, 8 min 16 s |
+| Longest single request | EarthScope, 1 min 25 s for waveforms from 100 stations |
+| Data received | 128 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,184 | 84.3% | 52 | 8 min 16 s | 70 MB |
+| SCEDC | 157 | 11.2% | 27 | 6 min 1 s | 48 MB |
+| NCEDC | 52 | 3.7% | 9 | 1 min 45 s | 9 MB |
+| EPOS-France | 8 | 0.6% | 0 | — | — |
+| GEOFON | 2 | 0.1% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+| ORFEUS | 1 | 0.1% | 2 | 2 s | 155 kB |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

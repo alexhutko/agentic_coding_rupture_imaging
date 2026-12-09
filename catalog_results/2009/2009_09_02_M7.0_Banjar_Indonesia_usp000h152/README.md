@@ -6,6 +6,42 @@ Origin 2009-09-02T07:55:01.050000Z at -7.782°, 107.297°, depth 46.0 km. [USGS 
 
 Station coverage for the M7.0 Banjar Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Banjar_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 999 |
+| Stations with a usable record | 462 (46.2%) |
+| – downloaded in this search | 173 |
+| – already on disk | 289 |
+| No data at any data center | 520 (52.1%) |
+| Data center failed | 17 (1.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 201 |
+| From EarthScope | 375 (81.2%) |
+| From other data centers | 87 (18.8%), 5 centers |
+| Download time | 1 min 57 s with requests in progress; 3 min 36 s including waiting |
+| Longest data center | EarthScope, 1 min 56 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 17 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 375 | 81.2% | 12 | 1 min 56 s | 17 MB |
+| GEOFON | 49 | 10.6% | 2 | 2 s | 221 kB |
+| NIEP | 19 | 4.1% | 1 | 1 s | 0 kB |
+| EPOS-France | 10 | 2.2% | 0 | — | — |
+| NOA | 8 | 1.7% | 0 | — | — |
+| INGV | 1 | 0.2% | 2 | 4 s | 41 kB |
+| 1 other | 0 | 0.0% | 1 | 9 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

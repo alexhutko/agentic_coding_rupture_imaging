@@ -6,6 +6,44 @@ Origin 2009-09-30T10:16:09.250000Z at -0.720°, 99.867°, depth 81.0 km. [USGS e
 
 Station coverage for the M7.6 Pariaman Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pariaman_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,619 |
+| Stations with a usable record | 1,061 (65.5%) |
+| – downloaded in this search | 669 |
+| – already on disk | 392 |
+| No data at any data center | 530 (32.7%) |
+| Data center failed | 28 (1.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 263 |
+| From EarthScope | 599 (56.5%) |
+| From other data centers | 462 (43.5%), 9 centers |
+| Download time | 3 min 1 s with requests in progress; 5 min 46 s including waiting |
+| Longest data center | INGV, 2 min 20 s |
+| Longest single request | INGV, 2 min 3 s for waveforms from 189 stations |
+| Data received | 62 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 599 | 56.5% | 11 | 1 min 41 s | 39 MB |
+| INGV | 143 | 13.5% | 4 | 2 min 20 s | 12 MB |
+| GEOFON | 116 | 10.9% | 2 | 14 s | 1 MB |
+| KOERI | 64 | 6.0% | 2 | 43 s | 8 MB |
+| NOA | 31 | 2.9% | 0 | — | — |
+| BGR | 30 | 2.8% | 2 | 2 s | 50 kB |
+| NIEP | 30 | 2.8% | 1 | 1 s | 0 kB |
+| University of Bergen | 17 | 1.6% | 2 | 5 s | 746 kB |
+| 2 others | 31 | 2.9% | 5 | — | 873 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

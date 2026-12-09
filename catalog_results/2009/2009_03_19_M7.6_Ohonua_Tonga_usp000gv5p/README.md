@@ -6,6 +6,42 @@ Origin 2009-03-19T18:17:40.470000Z at -23.043°, -174.660°, depth 31.0 km. [USG
 
 Station coverage for the M7.6 Ohonua Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ohonua_Tonga_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,744 |
+| Stations with a usable record | 1,108 (63.5%) |
+| – downloaded in this search | 902 |
+| – already on disk | 206 |
+| No data at any data center | 451 (25.9%) |
+| Data center failed | 26 (1.5%) |
+| Never requested, or cut off | 159 (9.1%) |
+| Stations used in the images | 104 |
+| From EarthScope | 1,047 (94.5%) |
+| From other data centers | 61 (5.5%), 5 centers |
+| Download time | 6 min 8 s with requests in progress; 7 min 10 s including waiting |
+| Longest data center | SCEDC, 4 min 55 s |
+| Longest single request | SCEDC, 1 min 21 s for responses from 162 stations |
+| Data received | 88 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,047 | 94.5% | 44 | 4 min 0 s | 52 MB |
+| NCEDC | 50 | 4.5% | 8 | 1 min 23 s | 7 MB |
+| EPOS-France | 8 | 0.7% | 0 | — | — |
+| GEOFON | 1 | 0.1% | 1 | 1 s | 0 kB |
+| INGV | 1 | 0.1% | 0 | — | — |
+| ORFEUS | 1 | 0.1% | 2 | 3 s | 151 kB |
+| SCEDC | 0 | 0.0% | 16 | 4 min 55 s | 29 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

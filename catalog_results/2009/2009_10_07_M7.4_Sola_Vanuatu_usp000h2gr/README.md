@@ -6,6 +6,42 @@ Origin 2009-10-07T23:13:48.160000Z at -13.093°, 166.497°, depth 31.1 km. [USGS
 
 Station coverage for the M7.4 Sola Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sola_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 4 passes |
+| Candidate stations | 1,282 |
+| Stations with a usable record | 700 (54.6%) |
+| – downloaded in this search | 313 |
+| – already on disk | 387 |
+| No data at any data center | 493 (38.5%) |
+| Data center failed | 25 (2.0%) |
+| Never requested, or cut off | 64 (5.0%) |
+| Stations used in the images | 94 |
+| From EarthScope | 509 (76.9%) |
+| From other data centers | 153 (23.1%), 5 centers |
+| Data center not recorded | 38 |
+| Download time | 9 min 53 s with requests in progress; 18 min 56 s including waiting |
+| Longest data center | SCEDC, 8 min 33 s |
+| Longest single request | EarthScope, 2 min 25 s for waveforms from 200 stations |
+| Data received | 67 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 509 | 76.9% | 17 | 3 min 46 s | 14 MB |
+| SCEDC | 93 | 14.0% | 48 | 8 min 33 s | 46 MB |
+| NCEDC | 52 | 7.9% | 9 | 1 min 29 s | 7 MB |
+| EPOS-France | 6 | 0.9% | 0 | — | — |
+| GEOFON | 1 | 0.2% | 0 | — | — |
+| INGV | 1 | 0.2% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,30 @@ Origin 2009-01-03T22:33:40.290000Z at -0.691°, 133.305°, depth 23.0 km. [USGS 
 
 Station coverage for the M7.4 Manokwari Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Manokwari_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 817 |
+| Stations with a usable record | 456 (55.8%) |
+| Stations without a usable record | 361 (44.2%) |
+| Stations used in the images | 374 |
+| From EarthScope | 379 (83.1%) |
+| From other data centers | 77 (16.9%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 379 | 83.1% |
+| GEOFON | 39 | 8.6% |
+| EPOS-France | 37 | 8.1% |
+| INGV | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
