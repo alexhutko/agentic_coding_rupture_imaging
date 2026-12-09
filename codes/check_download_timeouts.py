@@ -13,6 +13,7 @@ import os
 from pathlib import Path
 from random import Random
 
+from download_queue import BUDGET, CONNECT_TIMEOUT, GRACE, READ_TIMEOUT, REFERENCE_ROWS
 from survey_broadband import arrange, inventory, minute, read_table, write_table
 
 
@@ -268,13 +269,14 @@ def report(today, controls, work, test_times):
         f"Doubling every limit {change(2)}. Tripling every limit {change(3)}. "
         "Each station counts once, whichever minutes it returned.",
         "",
-        "| Time limits | Connect | Pause in incoming data | One request | Network time for the whole search | Stations that returned data | Share of expected stations |",
-        "|---|---:|---:|---:|---:|---:|---:|",
+        "| Time limits | Connect | Pause in incoming data | Network time for the whole search | Stations that returned data | Share of expected stations |",
+        "|---|---:|---:|---:|---:|---:|",
     ]
     for f, label in ((1, "Standard"), (2, "Double"), (3, "Triple")):
         k = len(found[f])
         lines.append(
-            f"| {label} | {10 * f} s | {20 * f} s | {40 * f} s | {280 * f} s | {k:,} of {n:,} | {100 * k / n:.1f}% |"
+            f"| {label} | {CONNECT_TIMEOUT * f:g} s | {READ_TIMEOUT * f:g} s | "
+            f"{BUDGET * f:g} s | {k:,} of {n:,} | {100 * k / n:.1f}% |"
         )
     above_one_percent = {
         factor: sum(
@@ -287,13 +289,14 @@ def report(today, controls, work, test_times):
     comparable = sum(counts[1] > 0 for counts in counts_by_minute.values())
     lines += [
         "",
-        "The pause and one-request limits are for a request of 80 stations and grow in proportion for "
-        "larger requests; a 200-station request gets 50 s and 100 s at the standard setting.",
+        f"The pause limit is for a request of {REFERENCE_ROWS} stations and grows in proportion for larger "
+        f"requests; a 200-station request may wait {READ_TIMEOUT * 200 / REFERENCE_ROWS:g} s at the standard "
+        "setting, including before the first byte. A request that keeps receiving data is not cut off.",
         "",
         "*Network time* counts only seconds while at least one of the search's requests is being "
-        "transferred. Time spent waiting for a free slot at a data center does not count. After 280, 560 "
-        "or 840 s of network time, no new request starts; a request already under way may finish within "
-        "20, 40 or 60 s more.",
+        f"transferred. Time spent waiting for a free slot at a data center does not count. After "
+        f"{BUDGET:g}, {2 * BUDGET:g} or {3 * BUDGET:g} s of network time, no new request starts; a request "
+        f"already under way may finish within {GRACE:g}, {2 * GRACE:g} or {3 * GRACE:g} s more.",
         "",
         "## What this test does not show",
         "",
@@ -337,8 +340,9 @@ def report(today, controls, work, test_times):
         "## Which stations were expected?",
         "",
         "Each UTC day, the control asks for four randomly chosen minutes from two and three weeks earlier, with "
-        "every time limit ten times the standard value (100 s to connect, 200 s for a pause in incoming data, "
-        "400 s for one request and 2,800 s of network time for the search). A station is expected if it returned "
+        f"every time limit ten times the standard value ({10 * CONNECT_TIMEOUT:g} s to connect, "
+        f"{10 * READ_TIMEOUT:g} s for a pause in incoming data "
+        f"and {10 * BUDGET:,g} s of network time for the search). A station is expected if it returned "
         f"HHZ or BHZ samples in any of the four minutes. The list from {today} has **{n:,} stations**.",
         "",
         "The four minutes were "
@@ -374,6 +378,13 @@ def report(today, controls, work, test_times):
         ]
     public = Path(__file__).resolve().parents[1] / "validation/download-timeouts"
     history = []
+    if (public / "2026-12-06_test_minutes.tsv").is_file():
+        history.append(
+            "- **December 4–6, 2026, with network time and 200-station requests, before the per-request limits "
+            "were doubled** (then 10 s to connect, 20 s pause and 40 s per request for every 80 stations). "
+            "Standard, double and triple limits returned 5,124, 5,547 and 5,548 of 5,664 stations; all 423 "
+            "stations gained by doubling were at INGV. [Counts](2026-12-06_test_minutes.tsv) · "
+            "[Stations](2026-12-06_station_returns.tsv) · [Expected stations](2026-12-06_expected_stations.tsv)")
     if (public / "2026-11-29_test_minutes.tsv").is_file():
         history.append(
             "- **November 27–29, 2026, before the network-time change.** The search time also counted waiting "

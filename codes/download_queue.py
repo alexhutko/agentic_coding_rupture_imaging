@@ -27,12 +27,20 @@ _host_root = CHECKOUT.parent if (CHECKOUT.parent / ".status/downloads/queue.sqli
 PROJECT = Path(os.environ.get("RUPTURE_DOWNLOAD_ROOT", _host_root)).resolve()
 START_INTERVAL = 0.1
 CENTER_SLOTS = 3
-CONNECT_TIMEOUT = 10.0
-READ_TIMEOUT = 20.0
-REQUEST_DEADLINE = 40.0
-# The 20 s pause and 40 s request limits apply to a request of REFERENCE_ROWS
-# stations and grow in proportion for larger requests: a data center can need
-# longer to assemble 200 six-minute records before the first byte arrives.
+# Set on 2026-12-09. The weekly comparison with 200-station requests and the
+# eight-earthquake test showed two kinds of loss at the earlier limits (10 s
+# connect, 20 s pause and 40 s per request for every 80 stations):
+#  * INGV sends steadily but slowly (about 0.75 s per earthquake record). Every
+#    one of its requests that failed was cut off at the one-request limit while
+#    data were still arriving. A request that is receiving data is therefore no
+#    longer cut off; only a pause, or the end of the pass's network time, ends it.
+#  * EarthScope needs about 0.25-0.3 s per station before its first byte, right
+#    at the old 20 s per 80 stations. The pause and connect limits are doubled.
+CONNECT_TIMEOUT = 20.0
+READ_TIMEOUT = 40.0
+# The pause limit applies to a request of REFERENCE_ROWS stations and grows in
+# proportion for larger requests: a data center can need longer to assemble
+# 200 six-minute records before the first byte arrives.
 REFERENCE_ROWS = 80
 ROUTE_READ_TIMEOUT = 60.0
 # The stall and budget clocks count only time while at least one of this

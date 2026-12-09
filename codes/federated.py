@@ -16,7 +16,6 @@ from download_queue import (
     utc,
     CONNECT_TIMEOUT,
     READ_TIMEOUT,
-    REQUEST_DEADLINE,
     REFERENCE_ROWS,
     ROUTE_READ_TIMEOUT,
 )
@@ -97,7 +96,7 @@ def retry_seconds(header, minimum=330.0):
 
 
 async def transfer(url, params, payload, kind, run, count):
-    """Bound DNS/connection, idle reads (including the first byte), and total time."""
+    """Bound DNS/connection and idle reads (including the first byte); routes also total time."""
     import asyncio
     import aiohttp
     from requests.structures import CaseInsensitiveDict
@@ -108,7 +107,10 @@ async def transfer(url, params, payload, kind, run, count):
     size = max(1.0, count / REFERENCE_ROWS) if kind in ("waveform", "station") else 1.0
     read_limit = factor * (ROUTE_READ_TIMEOUT if routing else READ_TIMEOUT * size)
     connect = factor * CONNECT_TIMEOUT
-    duration = connect + read_limit if routing else factor * REQUEST_DEADLINE * size
+    # Station lists from the federators keep a total limit. A waveform or
+    # response request has none: while data keep arriving it continues, and the
+    # pass's network time (checked below every 0.25 s) bounds it.
+    duration = connect + read_limit if routing else None
     timeout = aiohttp.ClientTimeout(
         connect=connect,
         sock_connect=connect,

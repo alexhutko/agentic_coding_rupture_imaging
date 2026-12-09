@@ -283,17 +283,15 @@ class DownloadTests(unittest.TestCase):
         self.assertEqual(len(self.server.times), 4)
         self.assertEqual(self.run_.errors[center_name(self.url)], 3)
 
-    def test_deadline_and_read_before_the_first_byte(self):
-        with (
-            patch.object(federated, "REQUEST_DEADLINE", 0.32),
-            patch.object(federated, "READ_TIMEOUT", 0.10),
-        ):
+    def test_pause_before_the_first_byte_but_no_cut_off_while_data_arrive(self):
+        with patch.object(federated, "READ_TIMEOUT", 0.10):
             with self.assertRaises(requests.RequestException):
                 self.send("/wait")
-            with self.assertRaises(requests.RequestException):
-                self.send("/drip")
+            # 80 bytes over 2.4 s, never pausing 0.1 s: a slow but steady data
+            # center (INGV) is not cut off.
+            self.assertEqual(self.send("/drip").content, b"x" * 80)
         self.assertGreater(self.run_.bytes, 0)
-        self.assertEqual(self.run_.errors[center_name(self.url)], 2)
+        self.assertEqual(self.run_.errors[center_name(self.url)], 1)
 
     def test_event_stall_budget_and_redirect(self):
         self.assertEqual(self.send("/redirect").content, b"sample")
