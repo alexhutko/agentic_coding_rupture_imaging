@@ -6,6 +6,38 @@ Origin 2016-03-02T12:49:48.110000Z at -4.952°, 94.330°, depth 24.0 km. [USGS e
 
 Station coverage for the M7.8 Southwest of Sumatra Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southwest_of_Sumatra_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 2,309 |
+| Stations with a usable record | 712 (30.8%) |
+| Stations without a usable record | 1,597 (69.2%) |
+| Stations used in the images | 495 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 712 (100.0%), 9 centers |
+| Download time | 3 min 26 s with requests in progress |
+| Longest data center | GEOFON, 1 min 32 s |
+| Longest single request | INGV, 40 s for waveforms from 80 stations |
+| Data received | 83 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 247 | 34.7% | 40 | 1 min 32 s | 28 MB |
+| NOA | 98 | 13.8% | 16 | 33 s | 10 MB |
+| ORFEUS | 88 | 12.4% | 14 | 1 min 15 s | 12 MB |
+| EPOS-France | 75 | 10.5% | 13 | 21 s | 10 MB |
+| LMU Munich | 63 | 8.8% | 3 | 20 s | 7 MB |
+| BGR | 53 | 7.4% | 6 | 25 s | 3 MB |
+| NIEP | 43 | 6.0% | 12 | 13 s | 3 MB |
+| University of Bergen | 29 | 4.1% | 8 | 13 s | 3 MB |
+| 4 others | 16 | 2.2% | 15 | — | 7 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

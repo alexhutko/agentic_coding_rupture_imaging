@@ -6,6 +6,45 @@ Origin 2016-04-16T23:58:36.980000Z at 0.382°, -79.922°, depth 20.6 km. [USGS e
 
 Station coverage for the M7.8 Muisne Ecuador earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Muisne_Ecuador_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 3,647 |
+| Stations with a usable record | 2,465 (67.6%) |
+| – downloaded in this search | 1,453 |
+| – already on disk | 1,012 |
+| No data at any data center | 981 (26.9%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 200 (5.5%) |
+| Stations used in the images | 561 |
+| From EarthScope | 1,600 (64.9%) |
+| From other data centers | 865 (35.1%), 13 centers |
+| Download time | 6 min 2 s with requests in progress; 12 min 6 s including waiting |
+| Longest data center | SCEDC, 5 min 7 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 176 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,600 | 64.9% | 39 | 3 min 28 s | 117 MB |
+| ORFEUS | 299 | 12.1% | 0 | — | — |
+| EPOS-France | 122 | 4.9% | 0 | — | — |
+| GEOFON | 87 | 3.5% | 5 | 21 s | 7 MB |
+| IGN Spain | 76 | 3.1% | 0 | — | — |
+| ETH Zurich | 60 | 2.4% | 0 | — | — |
+| NCEDC | 53 | 2.2% | 7 | 1 min 27 s | 14 MB |
+| University of São Paulo | 32 | 1.3% | 0 | — | — |
+| SCEDC | 20 | 0.8% | 17 | 5 min 7 s | 37 MB |
+| 7 others | 116 | 4.7% | 2 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

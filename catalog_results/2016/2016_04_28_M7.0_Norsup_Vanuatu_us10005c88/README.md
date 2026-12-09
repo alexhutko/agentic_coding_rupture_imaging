@@ -6,6 +6,34 @@ Origin 2016-04-28T19:33:24.070000Z at -16.043°, 167.379°, depth 24.0 km. [USGS
 
 Station coverage for the M7.0 Norsup Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Norsup_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,618 |
+| Stations with a usable record | 55 (3.4%) |
+| Stations without a usable record | 1,563 (96.6%) |
+| Stations used in the images | 39 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 55 (100.0%), 3 centers |
+| Download time | 1 min 57 s with requests in progress |
+| Longest data center | NCEDC, 1 min 8 s |
+| Longest single request | SCEDC, 20 s for responses from 80 stations |
+| Data received | 19 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 46 | 83.6% | 18 | 24 s | 2 MB |
+| EPOS-France | 8 | 14.5% | 4 | 4 s | 232 kB |
+| INGV | 1 | 1.8% | 2 | 3 s | 41 kB |
+| NCEDC | 0 | 0.0% | 6 | 1 min 8 s | 5 MB |
+| 3 others | 0 | 0.0% | 21 | — | 12 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,36 @@ Origin 2016-08-19T07:32:22.710000Z at -55.285°, -31.877°, depth 10.0 km. [USGS
 
 Station coverage for the M7.4 South Georgia Island region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](South_Georgia_Island_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,222 |
+| Stations with a usable record | 202 (16.5%) |
+| Stations without a usable record | 1,020 (83.5%) |
+| Stations used in the images | 148 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 202 (100.0%), 6 centers |
+| Download time | 2 min 12 s with requests in progress |
+| Longest data center | GEOFON, 1 min 38 s |
+| Longest single request | GEOFON, 22 s for responses from 13 stations |
+| Data received | 21 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EPOS-France | 71 | 35.1% | 11 | 19 s | 8 MB |
+| University of São Paulo | 62 | 30.7% | 5 | 25 s | 4 MB |
+| GEOFON | 52 | 25.7% | 30 | 1 min 38 s | 8 MB |
+| IGN Spain | 12 | 5.9% | 3 | 10 s | 970 kB |
+| ORFEUS | 4 | 2.0% | 11 | 12 s | 281 kB |
+| INGV | 1 | 0.5% | 2 | 2 s | 41 kB |
+| 2 others | 0 | 0.0% | 7 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

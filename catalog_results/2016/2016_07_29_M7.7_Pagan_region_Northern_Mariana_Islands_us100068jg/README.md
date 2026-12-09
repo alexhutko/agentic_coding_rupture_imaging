@@ -6,6 +6,30 @@ Origin 2016-07-29T21:18:24.740000Z at 18.543°, 145.507°, depth 196.0 km. [USGS
 
 Station coverage for the M7.7 Pagan region Northern Mariana Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pagan_region_Northern_Mariana_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 1,381 |
+| Stations used in the images | 1,017 |
+| From EarthScope | 1,213 (87.8%) |
+| From other data centers | 168 (12.2%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,213 | 87.8% |
+| GEOFON | 103 | 7.5% |
+| University of Bergen | 47 | 3.4% |
+| EPOS-France | 18 | 1.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

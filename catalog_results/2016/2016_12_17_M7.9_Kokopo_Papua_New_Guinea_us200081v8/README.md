@@ -6,6 +6,35 @@ Origin 2016-12-17T10:51:10.500000Z at -4.505°, 153.522°, depth 94.5 km. [USGS 
 
 Station coverage for the M7.9 Kokopo Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kokopo_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,410 |
+| Stations with a usable record | 97 (6.9%) |
+| Stations without a usable record | 1,313 (93.1%) |
+| Stations used in the images | 71 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 97 (100.0%), 5 centers |
+| Download time | 2 min 26 s with requests in progress |
+| Longest data center | GEOFON, 1 min 20 s |
+| Longest single request | GEOFON, 20 s for responses from 15 stations |
+| Data received | 18 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 64 | 66.0% | 13 | 1 min 20 s | 8 MB |
+| SCEDC | 19 | 19.6% | 12 | 55 s | 2 MB |
+| EPOS-France | 11 | 11.3% | 4 | 4 s | 336 kB |
+| NCEDC | 2 | 2.1% | 6 | 51 s | 7 MB |
+| INGV | 1 | 1.0% | 3 | 10 s | 96 kB |
+| 1 other | 0 | 0.0% | 5 | 23 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

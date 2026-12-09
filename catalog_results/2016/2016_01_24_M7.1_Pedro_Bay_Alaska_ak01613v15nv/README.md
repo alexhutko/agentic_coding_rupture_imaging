@@ -6,6 +6,44 @@ Origin 2016-01-24T10:30:29.557000Z at 59.620°, -153.339°, depth 125.6 km. [USG
 
 Station coverage for the M7.1 Pedro Bay Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pedro_Bay_Alaska_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 4,642 |
+| Stations with a usable record | 3,257 (70.2%) |
+| – downloaded in this search | 2,384 |
+| – already on disk | 873 |
+| No data at any data center | 1,385 (29.8%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 517 |
+| From EarthScope | 1,325 (40.7%) |
+| From other data centers | 1,932 (59.3%), 16 centers |
+| Download time | 10 min 37 s with requests in progress; 17 min 29 s including waiting |
+| Longest data center | SCEDC, 7 min 58 s |
+| Longest single request | INGV, 2 min 42 s for waveforms from 200 stations |
+| Data received | 246 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,325 | 40.7% | 43 | 4 min 19 s | 132 MB |
+| ORFEUS | 382 | 11.7% | 7 | 1 min 29 s | 19 MB |
+| GEOFON | 272 | 8.4% | 10 | 2 min 18 s | 21 MB |
+| INGV | 240 | 7.4% | 6 | 3 min 2 s | 19 MB |
+| SCEDC | 211 | 6.5% | 34 | 7 min 58 s | 40 MB |
+| EPOS-France | 145 | 4.5% | 1 | 1 s | 0 kB |
+| NOA | 109 | 3.3% | 1 | 1 s | 0 kB |
+| University of Bergen | 100 | 3.1% | 3 | 8 s | 1 MB |
+| 9 others | 473 | 14.5% | 6 | — | 14 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

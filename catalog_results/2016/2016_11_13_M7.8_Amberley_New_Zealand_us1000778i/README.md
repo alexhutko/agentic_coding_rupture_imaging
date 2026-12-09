@@ -6,6 +6,31 @@ Origin 2016-11-13T11:02:56.340000Z at -42.737°, 173.054°, depth 15.1 km. [USGS
 
 Station coverage for the M7.8 Kaikōura, New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kaikoura_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 608 |
+| Stations with a usable record | 431 (70.9%) |
+| Stations without a usable record | 177 (29.1%) |
+| Stations used in the images | 260 |
+| From EarthScope | 254 (58.9%) |
+| From other data centers | 177 (41.1%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 254 | 58.9% |
+| supplied-public-archive | 118 | 27.4% |
+| GEOFON | 56 | 13.0% |
+| EPOS-France | 2 | 0.5% |
+| INGV | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,41 @@ Origin 2016-08-12T01:26:36.280000Z at -22.477°, 173.117°, depth 16.4 km. [USGS
 
 Station coverage for the M7.2 Southeast of the Loyalty Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southeast_of_the_Loyalty_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,342 |
+| Stations with a usable record | 1,009 (75.2%) |
+| – downloaded in this search | 966 |
+| – already on disk | 43 |
+| No data at any data center | 296 (22.1%) |
+| Data center failed | 37 (2.8%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 11 |
+| From EarthScope | 686 (68.0%) |
+| From other data centers | 323 (32.0%), 4 centers |
+| Download time | 5 min 11 s with requests in progress; 5 min 48 s including waiting |
+| Longest data center | SCEDC, 5 min 7 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 86 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 686 | 68.0% | 17 | 2 min 30 s | 53 MB |
+| SCEDC | 223 | 22.1% | 24 | 5 min 7 s | 25 MB |
+| NCEDC | 57 | 5.6% | 8 | 1 min 25 s | 8 MB |
+| GEOFON | 35 | 3.5% | 0 | — | — |
+| EPOS-France | 8 | 0.8% | 0 | — | — |
+| 2 others | 0 | 0.0% | 2 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

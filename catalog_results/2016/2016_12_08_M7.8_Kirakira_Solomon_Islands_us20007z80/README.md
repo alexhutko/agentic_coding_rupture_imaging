@@ -6,6 +6,33 @@ Origin 2016-12-08T17:38:46.280000Z at -10.681°, 161.327°, depth 40.0 km. [USGS
 
 Station coverage for the M7.8 Kirakira Solomon Islands earthquake. Color gives the signed low- frequency first-P CCC. [Full-resolution station map](Kirakira_Solomon_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,633 |
+| Stations with a usable record | 43 (2.6%) |
+| Stations without a usable record | 1,590 (97.4%) |
+| Stations used in the images | 32 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 43 (100.0%), 3 centers |
+| Download time | 2 min 5 s with requests in progress |
+| Longest data center | GEOFON, 1 min 23 s |
+| Longest single request | GEOFON, 24 s for waveforms from 80 stations |
+| Data received | 38 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 34 | 79.1% | 10 | 1 min 23 s | 11 MB |
+| EPOS-France | 8 | 18.6% | 4 | 4 s | 257 kB |
+| INGV | 1 | 2.3% | 2 | 3 s | 64 kB |
+| 3 others | 0 | 0.0% | 17 | — | 27 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

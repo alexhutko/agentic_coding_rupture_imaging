@@ -6,6 +6,38 @@ Origin 2016-12-25T14:22:27.010000Z at -43.406°, -73.941°, depth 38.0 km. [USGS
 
 Station coverage for the M7.6 Quellon Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Quellon_Chile_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 2,079 |
+| Stations with a usable record | 138 (6.6%) |
+| Stations without a usable record | 1,941 (93.4%) |
+| Stations used in the images | 82 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 138 (100.0%), 8 centers |
+| Download time | 2 min 15 s with requests in progress |
+| Longest data center | GEOFON, 1 min 11 s |
+| Longest single request | GEOFON, 20 s for responses from 12 stations |
+| Data received | 27 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| University of São Paulo | 42 | 30.4% | 5 | 17 s | 3 MB |
+| EPOS-France | 39 | 28.3% | 9 | 11 s | 3 MB |
+| ETH Zurich | 30 | 21.7% | 2 | 8 s | 4 MB |
+| IGN Spain | 8 | 5.8% | 4 | 8 s | 1 MB |
+| NCEDC | 7 | 5.1% | 5 | 12 s | 580 kB |
+| ORFEUS | 7 | 5.1% | 12 | 12 s | 627 kB |
+| GEOFON | 4 | 2.9% | 10 | 1 min 11 s | 2 MB |
+| INGV | 1 | 0.7% | 2 | 4 s | 59 kB |
+| 4 others | 0 | 0.0% | 17 | — | 12 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,42 @@ Origin 2016-05-28T09:46:59.780000Z at -56.241°, -26.935°, depth 78.0 km. [USGS
 
 Station coverage for the M7.2 South Sandwich Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](South_Sandwich_Islands_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,237 |
+| Stations with a usable record | 736 (59.5%) |
+| – downloaded in this search | 598 |
+| – already on disk | 138 |
+| No data at any data center | 496 (40.1%) |
+| Data center failed | 5 (0.4%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 112 |
+| From EarthScope | 539 (73.2%) |
+| From other data centers | 197 (26.8%), 5 centers |
+| Download time | 2 min 26 s with requests in progress; 6 min 38 s including waiting |
+| Longest data center | EarthScope, 2 min 10 s |
+| Longest single request | EarthScope, 50 s for waveforms from 200 stations |
+| Data received | 67 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 539 | 73.2% | 17 | 2 min 10 s | 60 MB |
+| EPOS-France | 72 | 9.8% | 6 | 13 s | 6 MB |
+| University of São Paulo | 56 | 7.6% | 0 | — | — |
+| GEOFON | 51 | 6.9% | 4 | 26 s | 2 MB |
+| IGN Spain | 13 | 1.8% | 0 | — | — |
+| ORFEUS | 5 | 0.7% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

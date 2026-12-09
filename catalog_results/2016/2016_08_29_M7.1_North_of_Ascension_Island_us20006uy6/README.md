@@ -6,6 +6,44 @@ Origin 2016-08-29T04:29:57.860000Z at -0.046°, -17.826°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.1 North of Ascension Island earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](North_of_Ascension_Island_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 4,552 |
+| Stations with a usable record | 2,993 (65.8%) |
+| – downloaded in this search | 2,046 |
+| – already on disk | 947 |
+| No data at any data center | 1,559 (34.2%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 501 |
+| From EarthScope | 1,251 (41.8%) |
+| From other data centers | 1,742 (58.2%), 14 centers |
+| Download time | 6 min 25 s with requests in progress; 13 min 53 s including waiting |
+| Longest data center | EarthScope, 6 min 14 s |
+| Longest single request | INGV, 2 min 19 s for waveforms from 200 stations |
+| Data received | 214 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,251 | 41.8% | 51 | 6 min 14 s | 127 MB |
+| ORFEUS | 345 | 11.5% | 7 | 1 min 26 s | 10 MB |
+| INGV | 272 | 9.1% | 6 | 3 min 6 s | 20 MB |
+| GEOFON | 233 | 7.8% | 10 | 1 min 24 s | 20 MB |
+| EPOS-France | 193 | 6.4% | 16 | 38 s | 23 MB |
+| University of Bergen | 101 | 3.4% | 5 | 6 s | 985 kB |
+| NOA | 98 | 3.3% | 1 | 1 s | 0 kB |
+| KOERI | 97 | 3.2% | 2 | 1 min 4 s | 12 MB |
+| 7 others | 403 | 13.5% | 3 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
