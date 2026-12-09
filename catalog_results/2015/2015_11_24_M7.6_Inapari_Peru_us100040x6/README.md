@@ -6,6 +6,39 @@ Origin 2015-11-24T22:50:54.370000Z at -10.060°, -71.018°, depth 620.6 km. [USG
 
 Station coverage for the M7.6 Inapari Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Inapari_Peru_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 2,790 |
+| Stations with a usable record | 520 (18.6%) |
+| Stations without a usable record | 2,270 (81.4%) |
+| Stations used in the images | 383 |
+| From EarthScope | 120 (23.1%) |
+| From other data centers | 400 (76.9%), 8 centers |
+| Download time | 2 min 36 s with requests in progress |
+| Longest data center | NCEDC, 1 min 18 s |
+| Longest single request | INGV, 24 s for waveforms from 33 stations |
+| Data received | 91 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 120 | 23.1% | 8 | 1 min 9 s | 11 MB |
+| EPOS-France | 110 | 21.2% | 11 | 21 s | 11 MB |
+| GEOFON | 92 | 17.7% | 24 | 44 s | 12 MB |
+| IGN Spain | 79 | 15.2% | 7 | 13 s | 5 MB |
+| ORFEUS | 39 | 7.5% | 13 | 36 s | 4 MB |
+| ETH Zurich | 32 | 6.2% | 7 | 7 s | 2 MB |
+| INGV | 28 | 5.4% | 7 | 44 s | 3 MB |
+| ICGC | 18 | 3.5% | 6 | 4 s | 1 MB |
+| NCEDC | 0 | 0.0% | 6 | 1 min 18 s | 26 MB |
+| 6 others | 2 | 0.4% | 23 | — | 15 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

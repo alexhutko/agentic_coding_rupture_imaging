@@ -6,6 +6,42 @@ Origin 2015-10-20T21:52:02.560000Z at -14.860°, 167.303°, depth 135.0 km. [USG
 
 Station coverage for the M7.1 Port Olry Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Port_Olry_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,680 |
+| Stations with a usable record | 1,273 (75.8%) |
+| – downloaded in this search | 921 |
+| – already on disk | 352 |
+| No data at any data center | 365 (21.7%) |
+| Data center failed | 42 (2.5%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 209 |
+| From EarthScope | 950 (74.6%) |
+| From other data centers | 323 (25.4%), 5 centers |
+| Download time | 7 min 37 s with requests in progress; 15 min 41 s including waiting |
+| Longest data center | SCEDC, 7 min 34 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 101 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 950 | 74.6% | 15 | 2 min 53 s | 50 MB |
+| SCEDC | 206 | 16.2% | 32 | 7 min 34 s | 40 MB |
+| NCEDC | 58 | 4.6% | 6 | 1 min 23 s | 11 MB |
+| GEOFON | 53 | 4.2% | 0 | — | — |
+| EPOS-France | 5 | 0.4% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

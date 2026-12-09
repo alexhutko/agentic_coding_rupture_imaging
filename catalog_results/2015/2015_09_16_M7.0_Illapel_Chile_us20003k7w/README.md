@@ -6,6 +6,44 @@ Origin 2015-09-16T23:18:41.850000Z at -31.562°, -71.426°, depth 28.4 km. [USGS
 
 Station coverage for the M7.0 Illapel Chile earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Illapel_Chile_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 2,232 |
+| Stations with a usable record | 1,554 (69.6%) |
+| – downloaded in this search | 1,206 |
+| – already on disk | 348 |
+| No data at any data center | 677 (30.3%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 34 |
+| From EarthScope | 1,215 (78.2%) |
+| From other data centers | 339 (21.8%), 8 centers |
+| Download time | 7 min 13 s with requests in progress; 12 min 28 s including waiting |
+| Longest data center | SCEDC, 6 min 48 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 142 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,215 | 78.2% | 19 | 2 min 2 s | 88 MB |
+| SCEDC | 207 | 13.3% | 45 | 6 min 48 s | 44 MB |
+| NCEDC | 56 | 3.6% | 6 | 1 min 23 s | 9 MB |
+| EPOS-France | 32 | 2.1% | 0 | — | — |
+| GEOFON | 14 | 0.9% | 0 | — | — |
+| IGN Spain | 13 | 0.8% | 0 | — | — |
+| University of São Paulo | 12 | 0.8% | 0 | — | — |
+| ORFEUS | 4 | 0.3% | 1 | 1 s | 0 kB |
+| 4 others | 1 | 0.1% | 4 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

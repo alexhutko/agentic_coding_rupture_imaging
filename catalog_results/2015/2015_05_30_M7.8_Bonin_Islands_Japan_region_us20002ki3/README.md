@@ -6,6 +6,45 @@ Origin 2015-05-30T11:23:02.110000Z at 27.839°, 140.493°, depth 664.0 km. [USGS
 
 Station coverage for the M7.8 Bonin Islands Japan region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bonin_Islands_Japan_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 3,077 |
+| Stations with a usable record | 1,907 (62.0%) |
+| – downloaded in this search | 1,031 |
+| – already on disk | 876 |
+| No data at any data center | 885 (28.8%) |
+| Data center failed | 85 (2.8%) |
+| Never requested, or cut off | 200 (6.5%) |
+| Stations used in the images | 581 |
+| From EarthScope | 1,215 (63.7%) |
+| From other data centers | 692 (36.3%), 11 centers |
+| Download time | 6 min 2 s with requests in progress; 12 min 30 s including waiting |
+| Longest data center | SCEDC, 5 min 25 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 172 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,215 | 63.7% | 32 | 3 min 59 s | 84 MB |
+| GEOFON | 192 | 10.1% | 8 | 32 s | 3 MB |
+| KOERI | 123 | 6.4% | 2 | 1 min 14 s | 16 MB |
+| University of Bergen | 91 | 4.8% | 6 | 7 s | 955 kB |
+| ORFEUS | 75 | 3.9% | 7 | 51 s | 7 MB |
+| NCEDC | 57 | 3.0% | 7 | 1 min 40 s | 26 MB |
+| BGR | 42 | 2.2% | 1 | 2 s | 0 kB |
+| NIEP | 40 | 2.1% | 1 | 1 s | 0 kB |
+| SCEDC | 19 | 1.0% | 16 | 5 min 25 s | 37 MB |
+| 4 others | 53 | 2.8% | 3 | — | 35 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

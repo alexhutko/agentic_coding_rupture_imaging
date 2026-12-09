@@ -6,6 +6,40 @@ Origin 2015-02-27T13:45:05.370000Z at -7.297°, 122.535°, depth 552.1 km. [USGS
 
 Station coverage for the M7.0 Maumere Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Maumere_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 876 |
+| Stations with a usable record | 657 (75.0%) |
+| – downloaded in this search | 315 |
+| – already on disk | 342 |
+| No data at any data center | 218 (24.9%) |
+| Data center failed | 1 (0.1%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 203 |
+| From EarthScope | 542 (82.5%) |
+| From other data centers | 115 (17.5%), 4 centers |
+| Download time | 39 s with requests in progress; 6 min 22 s including waiting |
+| Longest data center | EarthScope, 38 s |
+| Longest single request | EarthScope, 25 s for waveforms from 139 stations |
+| Data received | 24 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 542 | 82.5% | 6 | 38 s | 16 MB |
+| GEOFON | 47 | 7.2% | 2 | 2 s | 107 kB |
+| EPOS-France | 44 | 6.7% | 7 | 13 s | 6 MB |
+| KOERI | 23 | 3.5% | 2 | 28 s | 2 MB |
+| INGV | 1 | 0.2% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

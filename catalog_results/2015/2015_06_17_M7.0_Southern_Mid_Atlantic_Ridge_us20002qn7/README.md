@@ -6,6 +6,44 @@ Origin 2015-06-17T12:51:32.790000Z at -35.364°, -17.160°, depth 10.0 km. [USGS
 
 Station coverage for the M7.0 Southern Mid Atlantic Ridge earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southern_Mid_Atlantic_Ridge_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 2,448 |
+| Stations with a usable record | 1,595 (65.2%) |
+| – downloaded in this search | 737 |
+| – already on disk | 858 |
+| No data at any data center | 852 (34.8%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 382 |
+| From EarthScope | 520 (32.6%) |
+| From other data centers | 1,075 (67.4%), 13 centers |
+| Download time | 4 min 7 s with requests in progress; 5 min 31 s including waiting |
+| Longest data center | INGV, 3 min 40 s |
+| Longest single request | INGV, 2 min 55 s for waveforms from 200 stations |
+| Data received | 82 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 520 | 32.6% | 11 | 1 min 10 s | 40 MB |
+| INGV | 225 | 14.1% | 6 | 3 min 40 s | 18 MB |
+| GEOFON | 160 | 10.0% | 4 | 31 s | 2 MB |
+| EPOS-France | 147 | 9.2% | 7 | 17 s | 9 MB |
+| NOA | 107 | 6.7% | 1 | 1 s | 0 kB |
+| ETH Zurich | 93 | 5.8% | 1 | 1 s | 0 kB |
+| KOERI | 93 | 5.8% | 2 | 3 min 7 s | 13 MB |
+| IGN Spain | 78 | 4.9% | 0 | — | — |
+| 7 others | 172 | 10.8% | 8 | — | 951 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,38 @@ Origin 2015-07-27T21:41:21.710000Z at -2.629°, 138.528°, depth 48.0 km. [USGS 
 
 Station coverage for the M7.0 Abepura Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Abepura_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 997 |
+| Stations with a usable record | 697 (69.9%) |
+| – downloaded in this search | 259 |
+| – already on disk | 438 |
+| No data at any data center | 238 (23.9%) |
+| Data center failed | 62 (6.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 282 |
+| From EarthScope | 606 (86.9%) |
+| From other data centers | 91 (13.1%), 2 centers |
+| Download time | 41 s with requests in progress; 8 min 11 s including waiting |
+| Longest data center | EarthScope, 40 s |
+| Longest single request | EarthScope, 34 s for waveforms from 200 stations |
+| Data received | 18 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 606 | 86.9% | 6 | 40 s | 18 MB |
+| GEOFON | 49 | 7.0% | 2 | 11 s | 78 kB |
+| EPOS-France | 42 | 6.0% | 1 | under 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

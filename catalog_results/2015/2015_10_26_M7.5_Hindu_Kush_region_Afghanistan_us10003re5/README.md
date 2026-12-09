@@ -6,6 +6,34 @@ Origin 2015-10-26T09:09:42.560000Z at 36.524°, 70.368°, depth 231.0 km. [USGS 
 
 Station coverage for the M7.5 Hindu Kush region Afghanistan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hindu_Kush_region_Afghanistan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,333 |
+| Stations with a usable record | 596 (17.9%) |
+| Stations without a usable record | 2,737 (82.1%) |
+| Stations used in the images | 373 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 471 (100.0%), 7 centers |
+| Data center not recorded | 125 |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| NOA | 101 | 21.4% |
+| University of Bergen | 88 | 18.7% |
+| IGN Spain | 80 | 17.0% |
+| BGR | 77 | 16.3% |
+| ETH Zurich | 57 | 12.1% |
+| NIEP | 41 | 8.7% |
+| LMU Munich | 27 | 5.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

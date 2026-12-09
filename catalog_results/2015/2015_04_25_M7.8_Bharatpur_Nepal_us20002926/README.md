@@ -6,6 +6,35 @@ Origin 2015-04-25T06:11:25.950000Z at 28.230°, 84.731°, depth 8.2 km. [USGS ev
 
 Station coverage for the M7.8 Gorkha, Nepal earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Gorkha_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,269 |
+| Stations with a usable record | 646 (19.8%) |
+| Stations without a usable record | 2,623 (80.2%) |
+| Stations used in the images | 446 |
+| From EarthScope | 67 (12.1%) |
+| From other data centers | 486 (87.9%), 7 centers |
+| Data center not recorded | 93 |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| NOA | 111 | 20.1% |
+| ETH Zurich | 95 | 17.2% |
+| University of Bergen | 84 | 15.2% |
+| BGR | 81 | 14.6% |
+| IGN Spain | 72 | 13.0% |
+| EarthScope | 67 | 12.1% |
+| NIEP | 42 | 7.6% |
+| LMU Munich | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

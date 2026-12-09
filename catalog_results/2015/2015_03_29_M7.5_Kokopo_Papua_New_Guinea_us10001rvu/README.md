@@ -6,6 +6,40 @@ Origin 2015-03-29T23:48:31.010000Z at -4.729°, 152.562°, depth 41.0 km. [USGS 
 
 Station coverage for the M7.5 Kokopo Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kokopo_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,249 |
+| Stations with a usable record | 853 (68.3%) |
+| – downloaded in this search | 463 |
+| – already on disk | 390 |
+| No data at any data center | 305 (24.4%) |
+| Data center failed | 91 (7.3%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 174 |
+| From EarthScope | 752 (88.2%) |
+| From other data centers | 101 (11.8%), 4 centers |
+| Download time | 3 min 8 s with requests in progress; 3 min 57 s including waiting |
+| Longest data center | EarthScope, 3 min 8 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 48 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 752 | 88.2% | 18 | 3 min 8 s | 41 MB |
+| EPOS-France | 47 | 5.5% | 1 | 1 s | 0 kB |
+| NCEDC | 41 | 4.8% | 6 | 1 min 18 s | 8 MB |
+| GEOFON | 12 | 1.4% | 2 | 2 s | 78 kB |
+| INGV | 1 | 0.1% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

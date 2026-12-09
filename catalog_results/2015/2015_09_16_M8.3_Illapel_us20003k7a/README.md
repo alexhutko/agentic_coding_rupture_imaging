@@ -6,6 +6,35 @@ Origin 2015-09-16T22:54:32.860000Z at -31.573°, -71.674°, depth 22.4 km. [USGS
 
 Station coverage for the M8.3 Illapel, Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Illapel_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 2,244 |
+| Stations with a usable record | 1,389 (61.9%) |
+| Stations without a usable record | 855 (38.1%) |
+| Stations used in the images | 904 |
+| From EarthScope | 1,272 (91.6%) |
+| From other data centers | 117 (8.4%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,272 | 91.6% |
+| NCEDC | 46 | 3.3% |
+| EPOS-France | 22 | 1.6% |
+| GEOFON | 16 | 1.2% |
+| IGN Spain | 13 | 0.9% |
+| University of São Paulo | 12 | 0.9% |
+| ORFEUS | 5 | 0.4% |
+| SCEDC | 2 | 0.1% |
+| 1 other | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
