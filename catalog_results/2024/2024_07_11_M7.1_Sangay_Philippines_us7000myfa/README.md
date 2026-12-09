@@ -6,6 +6,44 @@ Origin 2024-07-11T02:13:18.585000Z at 6.084°, 123.150°, depth 639.5 km. [USGS 
 
 Station coverage for the M7.1 Sangay Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sangay_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,830 |
+| Stations with a usable record | 1,067 (58.3%) |
+| – downloaded in this search | 445 |
+| – already on disk | 622 |
+| No data at any data center | 568 (31.0%) |
+| Data center failed | 195 (10.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 415 |
+| From EarthScope | 773 (72.4%) |
+| From other data centers | 294 (27.6%), 8 centers |
+| Download time | 3 min 43 s with requests in progress; 4 min 45 s including waiting |
+| Longest data center | KOERI, 3 min 3 s |
+| Longest single request | KOERI, 2 min 2 s for waveforms from 136 stations |
+| Data received | 55 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 773 | 72.4% | 11 | 2 min 11 s | 42 MB |
+| KOERI | 97 | 9.1% | 2 | 3 min 3 s | 12 MB |
+| University of Bergen | 56 | 5.2% | 2 | 5 s | 802 kB |
+| GEOFON | 46 | 4.3% | 2 | 27 s | 440 kB |
+| EPOS-France | 41 | 3.8% | 0 | — | — |
+| NIEP | 35 | 3.3% | 1 | 1 s | 0 kB |
+| NOA | 13 | 1.2% | 0 | — | — |
+| ORFEUS | 4 | 0.4% | 0 | — | — |
+| 1 other | 2 | 0.2% | 2 | 4 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,44 @@ Origin 2024-12-05T18:44:21.110000Z at 40.374°, -125.022°, depth 10.0 km. [USGS
 
 Station coverage for the M7.0 Offshore Cape Mendocino, California earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Offshore_Cape_Mendocino_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 3,953 |
+| Stations with a usable record | 2,606 (65.9%) |
+| – downloaded in this search | 1,625 |
+| – already on disk | 981 |
+| No data at any data center | 1,347 (34.1%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 727 |
+| From EarthScope | 879 (33.7%) |
+| From other data centers | 1,727 (66.3%), 12 centers |
+| Download time | 4 min 50 s with requests in progress; 18 min 12 s including waiting |
+| Longest data center | INGV, 2 min 41 s |
+| Longest single request | INGV, 2 min 13 s for waveforms from 195 stations |
+| Data received | 173 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 879 | 33.7% | 22 | 2 min 17 s | 71 MB |
+| ORFEUS | 543 | 20.8% | 10 | 2 min 34 s | 41 MB |
+| EPOS-France | 310 | 11.9% | 15 | 40 s | 30 MB |
+| INGV | 172 | 6.6% | 3 | 2 min 41 s | 11 MB |
+| BGR | 169 | 6.5% | 3 | 59 s | 5 MB |
+| University of Bergen | 135 | 5.2% | 4 | 23 s | 7 MB |
+| GEOFON | 127 | 4.9% | 5 | 2 min 14 s | 7 MB |
+| ETH Zurich | 83 | 3.2% | 1 | under 1 s | 0 kB |
+| 5 others | 188 | 7.2% | 7 | — | 2 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

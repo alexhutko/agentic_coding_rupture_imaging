@@ -6,6 +6,44 @@ Origin 2024-01-22T18:09:04.340000Z at 41.255°, 78.654°, depth 13.0 km. [USGS e
 
 Station coverage for the M7.0 Aykol China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Aykol_China_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 4,915 |
+| Stations with a usable record | 3,233 (65.8%) |
+| – downloaded in this search | 2,217 |
+| – already on disk | 1,016 |
+| No data at any data center | 1,646 (33.5%) |
+| Data center failed | 36 (0.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 432 |
+| From EarthScope | 989 (30.6%) |
+| From other data centers | 2,244 (69.4%), 14 centers |
+| Download time | 9 min 8 s with requests in progress; 19 min 22 s including waiting |
+| Longest data center | INGV, 6 min 53 s |
+| Longest single request | INGV, 3 min 2 s for waveforms from 200 stations |
+| Data received | 255 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 989 | 30.6% | 24 | 2 min 22 s | 84 MB |
+| ORFEUS | 553 | 17.1% | 10 | 2 min 15 s | 43 MB |
+| INGV | 389 | 12.0% | 9 | 6 min 53 s | 43 MB |
+| EPOS-France | 235 | 7.3% | 38 | 1 min 5 s | 49 MB |
+| BGR | 155 | 4.8% | 2 | 2 s | 117 kB |
+| NOA | 151 | 4.7% | 1 | 2 s | 0 kB |
+| GEOFON | 135 | 4.2% | 10 | 2 min 13 s | 15 MB |
+| University of Bergen | 133 | 4.1% | 4 | 15 s | 5 MB |
+| 8 others | 493 | 15.2% | 13 | — | 15 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

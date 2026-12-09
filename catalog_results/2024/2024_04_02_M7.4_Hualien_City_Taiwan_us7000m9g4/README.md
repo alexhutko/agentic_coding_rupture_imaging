@@ -6,6 +6,44 @@ Origin 2024-04-02T23:58:12.173000Z at 23.836°, 121.598°, depth 40.0 km. [USGS 
 
 Station coverage for the M7.4 Hualien City Taiwan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hualien_City_Taiwan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 4,797 |
+| Stations with a usable record | 3,149 (65.6%) |
+| – downloaded in this search | 2,251 |
+| – already on disk | 898 |
+| No data at any data center | 1,471 (30.7%) |
+| Data center failed | 177 (3.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 624 |
+| From EarthScope | 1,127 (35.8%) |
+| From other data centers | 2,022 (64.2%), 12 centers |
+| Download time | 5 min 31 s with requests in progress; 10 min 2 s including waiting |
+| Longest data center | INGV, 4 min 2 s |
+| Longest single request | INGV, 2 min 47 s for waveforms from 200 stations |
+| Data received | 224 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,127 | 35.8% | 26 | 2 min 19 s | 100 MB |
+| ORFEUS | 569 | 18.1% | 10 | 2 min 30 s | 40 MB |
+| INGV | 401 | 12.7% | 8 | 4 min 2 s | 34 MB |
+| BGR | 156 | 5.0% | 1 | 1 s | 0 kB |
+| NOA | 152 | 4.8% | 1 | 1 s | 0 kB |
+| University of Bergen | 132 | 4.2% | 4 | 18 s | 5 MB |
+| KOERI | 122 | 3.9% | 2 | 2 min 43 s | 15 MB |
+| GEOFON | 119 | 3.8% | 6 | 54 s | 6 MB |
+| 7 others | 371 | 11.8% | 25 | — | 24 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

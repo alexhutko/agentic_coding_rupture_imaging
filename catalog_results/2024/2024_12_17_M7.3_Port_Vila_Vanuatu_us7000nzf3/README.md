@@ -6,6 +6,44 @@ Origin 2024-12-17T01:47:25.741000Z at -17.691°, 168.084°, depth 54.4 km. [USGS
 
 Station coverage for the M7.3 Port Vila Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Port_Vila_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 2,216 |
+| Stations with a usable record | 1,474 (66.5%) |
+| – downloaded in this search | 978 |
+| – already on disk | 496 |
+| No data at any data center | 542 (24.5%) |
+| Data center failed | 200 (9.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 185 |
+| From EarthScope | 947 (64.2%) |
+| From other data centers | 527 (35.8%), 7 centers |
+| Download time | 10 min 58 s with requests in progress; 19 min 7 s including waiting |
+| Longest data center | SCEDC, 7 min 56 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 126 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 947 | 64.2% | 15 | 1 min 18 s | 44 MB |
+| SCEDC | 300 | 20.4% | 52 | 7 min 56 s | 46 MB |
+| NCEDC | 210 | 14.2% | 31 | 5 min 47 s | 35 MB |
+| GEOFON | 12 | 0.8% | 2 | 5 s | 167 kB |
+| EPOS-France | 2 | 0.1% | 0 | — | — |
+| INGV | 1 | 0.1% | 2 | 4 s | 0 kB |
+| ORFEUS | 1 | 0.1% | 0 | — | — |
+| University of Bergen | 1 | 0.1% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

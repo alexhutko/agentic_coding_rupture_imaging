@@ -6,6 +6,44 @@ Origin 2024-01-01T07:10:09.476000Z at 37.487°, 137.271°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.5 Noto Peninsula, Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Noto_Peninsula_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 6,115 |
+| Stations with a usable record | 4,092 (66.9%) |
+| – downloaded in this search | 3,157 |
+| – already on disk | 935 |
+| No data at any data center | 1,929 (31.5%) |
+| Data center failed | 94 (1.5%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 662 |
+| From EarthScope | 1,624 (39.7%) |
+| From other data centers | 2,468 (60.3%), 13 centers |
+| Download time | 13 min 48 s with requests in progress; 15 min 42 s including waiting |
+| Longest data center | SCEDC, 9 min 10 s |
+| Longest single request | INGV, 2 min 30 s for waveforms from 200 stations |
+| Data received | 455 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,624 | 39.7% | 44 | 4 min 55 s | 188 MB |
+| ORFEUS | 559 | 13.7% | 12 | 4 min 36 s | 61 MB |
+| INGV | 373 | 9.1% | 11 | 4 min 28 s | 53 MB |
+| SCEDC | 279 | 6.8% | 48 | 9 min 10 s | 47 MB |
+| EPOS-France | 201 | 4.9% | 35 | 1 min 9 s | 48 MB |
+| BGR | 153 | 3.7% | 2 | 6 s | 168 kB |
+| NCEDC | 153 | 3.7% | 32 | 5 min 19 s | 37 MB |
+| NOA | 138 | 3.4% | 1 | 1 s | 0 kB |
+| 7 others | 612 | 15.0% | 23 | — | 21 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
