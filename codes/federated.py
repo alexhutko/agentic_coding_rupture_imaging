@@ -256,7 +256,11 @@ def exchange(url, params=None, payload=None, *, run, kind, count=0):
             if response.status_code >= 400 and not empty(response, kind):
                 # 413: the request is larger than this center accepts. It is
                 # split and sent again; it is not a failure of the data center.
-                if response.status_code != 413:
+                # 504 on a large request: the center's own gateway gave up
+                # while it assembled the records (EarthScope stops at 60 s).
+                # Like our own timeout, the stations go again in smaller requests.
+                oversize_gateway = response.status_code == 504 and count > REFERENCE_ROWS
+                if response.status_code != 413 and not oversize_gateway:
                     run.error(center)
                 response.raise_for_status()
             return response

@@ -169,8 +169,15 @@ TRIAL_NOTES = {
     "new-v2": "A 200-station request that timed out as a whole counted its stations as provider errors "
               "(510 at South Sandwich). They are now sent again in half-size requests. Chignik's last pass "
               "spent its time on failing centers and left 118 stations unsent; later passes now send "
-              "never-requested stations first (added after the final run below).",
-    "new": "Final run of this comparison.",
+              "never-requested stations first.",
+    "new-v3": "INGV requests were cut off at 40 s per 80 stations while their data were still arriving, "
+              "and EarthScope's 200-station requests waited at the 20 s per 80 stations pause limit. A request "
+              "receiving data is now not cut off, and the pause limit is 40 s per 80 stations.",
+    "new-v4": "With the longer pause limit, 200-station requests to EarthScope waited until EarthScope's own "
+              "gateway gave up after 60 s (HTTP 504). Three such replies closed EarthScope for the pass, and "
+              "received stations fell to 4,380. A 504 on a large request now counts like a timeout: smaller "
+              "requests follow and it is not a failure. Reduced request sizes now carry into the next pass.",
+    "new": "Current rules.",
 }
 
 

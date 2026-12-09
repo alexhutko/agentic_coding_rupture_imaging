@@ -49,6 +49,7 @@ class Fixture(BaseHTTPRequestHandler):
             status = {
                 "/limited": 429,
                 "/error": 503,
+                "/gateway": 504,
                 "/empty": 204,
                 "/redirect": 302,
             }.get(self.path, 200)
@@ -91,8 +92,8 @@ class DownloadTests(unittest.TestCase):
         self.addCleanup(self.server.server_close)
         self.addCleanup(self.server.shutdown)
 
-    def send(self, path, run=None, kind="waveform"):
-        return federated.exchange(self.url + path, run=run or self.run_, kind=kind)
+    def send(self, path, run=None, kind="waveform", count=0):
+        return federated.exchange(self.url + path, run=run or self.run_, kind=kind, count=count)
 
     def test_concurrent_miniseed_headers_and_samples_are_preserved(self):
         from io import BytesIO
@@ -272,6 +273,17 @@ class DownloadTests(unittest.TestCase):
         self.assertEqual(probe.call_count, 2)
         self.assertEqual(cache.preflight, "verified")
         self.assertEqual(self.q.waiting_time("earthscope"), 0)
+
+    def test_gateway_timeout_on_a_large_request_is_not_a_failure(self):
+        # EarthScope's gateway answers 504 after 60 s while it assembles 200
+        # records. Those stations go again in smaller requests.
+        for _ in range(3):
+            with self.assertRaises(requests.HTTPError):
+                self.send("/gateway", count=200)
+        self.assertEqual(self.run_.errors.get(center_name(self.url), 0), 0)
+        with self.assertRaises(requests.HTTPError):
+            self.send("/gateway", count=40)
+        self.assertEqual(self.run_.errors[center_name(self.url)], 1)
 
     def test_errors_stop_at_three_and_empty_replies_are_separate(self):
         self.send("/empty")

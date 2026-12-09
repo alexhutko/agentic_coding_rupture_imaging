@@ -784,6 +784,9 @@ def acquire_in_passes(ev, dmin, dmax, channels, directory, table, t_end, new_cac
     sent = set()
     for number in range(1, max_passes + 1):
         cache = new_cache()
+        # Keep each center's reduced request size from the previous pass.
+        if caches and getattr(caches[-1].run, "batch_sizes", None):
+            cache.run.batch_sizes = dict(caches[-1].run.batch_sizes)
         caches.append(cache)
         try:
             with cache.run.queue.download_turn(cache.run):
