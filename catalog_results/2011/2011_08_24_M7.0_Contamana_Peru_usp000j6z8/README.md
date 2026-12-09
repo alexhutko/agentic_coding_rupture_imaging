@@ -6,6 +6,38 @@ Origin 2011-08-24T17:46:11.650000Z at -7.641°, -74.525°, depth 147.0 km. [USGS
 
 Station coverage for the M7.0 Contamana Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Contamana_Peru_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,081 |
+| Stations with a usable record | 457 (14.8%) |
+| Stations without a usable record | 2,624 (85.2%) |
+| Stations used in the images | 328 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 457 (100.0%), 8 centers |
+| Download time | 3 min 18 s with requests in progress |
+| Longest data center | ORFEUS, 1 min 12 s |
+| Longest single request | ORFEUS, 32 s for waveforms from 80 stations |
+| Data received | 60 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 176 | 38.5% | 33 | 1 min 5 s | 14 MB |
+| EPOS-France | 95 | 20.8% | 13 | 22 s | 12 MB |
+| ORFEUS | 89 | 19.5% | 23 | 1 min 12 s | 8 MB |
+| IGN Spain | 50 | 10.9% | 3 | 15 s | 3 MB |
+| ICGC | 18 | 3.9% | 5 | 4 s | 913 kB |
+| INGV | 12 | 2.6% | 7 | 36 s | 1 MB |
+| ETH Zurich | 10 | 2.2% | 4 | 5 s | 488 kB |
+| University of São Paulo | 7 | 1.5% | 5 | 7 s | 564 kB |
+| 5 others | 0 | 0.0% | 27 | — | 21 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

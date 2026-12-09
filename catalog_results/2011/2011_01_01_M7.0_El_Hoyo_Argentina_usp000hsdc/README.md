@@ -6,6 +6,44 @@ Origin 2011-01-01T09:56:58.120000Z at -26.803°, -63.136°, depth 576.8 km. [USG
 
 Station coverage for the M7.0 El Hoyo Argentina earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](El_Hoyo_Argentina_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 2,206 |
+| Stations with a usable record | 1,501 (68.0%) |
+| – downloaded in this search | 1,354 |
+| – already on disk | 147 |
+| No data at any data center | 704 (31.9%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 112 |
+| From EarthScope | 1,101 (73.4%) |
+| From other data centers | 400 (26.6%), 8 centers |
+| Download time | 10 min 34 s with requests in progress; 15 min 16 s including waiting |
+| Longest data center | EarthScope, 8 min 16 s |
+| Longest single request | SCEDC, 1 min 21 s for responses from 162 stations |
+| Data received | 128 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,101 | 73.4% | 133 | 8 min 16 s | 82 MB |
+| SCEDC | 156 | 10.4% | 33 | 5 min 26 s | 30 MB |
+| GEOFON | 90 | 6.0% | 15 | 44 s | 4 MB |
+| NCEDC | 48 | 3.2% | 6 | 1 min 18 s | 11 MB |
+| ORFEUS | 48 | 3.2% | 0 | — | — |
+| IGN Spain | 40 | 2.7% | 0 | — | — |
+| EPOS-France | 15 | 1.0% | 0 | — | — |
+| INGV | 2 | 0.1% | 0 | — | — |
+| 2 others | 1 | 0.1% | 1 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

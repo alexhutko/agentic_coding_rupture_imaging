@@ -6,6 +6,34 @@ Origin 2011-09-03T22:55:40.920000Z at -20.671°, 169.716°, depth 185.1 km. [USG
 
 Station coverage for the M7.0 Isangel Vanuatu earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Isangel_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,056 |
+| Stations with a usable record | 35 (3.3%) |
+| Stations without a usable record | 1,021 (96.7%) |
+| Stations used in the images | 13 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 35 (100.0%), 4 centers |
+| Download time | 2 min 50 s with requests in progress |
+| Longest data center | SCEDC, 1 min 40 s |
+| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
+| Data received | 27 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 21 | 60.0% | 11 | 26 s | 578 kB |
+| EPOS-France | 9 | 25.7% | 6 | 5 s | 601 kB |
+| SCEDC | 4 | 11.4% | 9 | 1 min 40 s | 13 MB |
+| INGV | 1 | 2.9% | 2 | 6 s | 37 kB |
+| 3 others | 0 | 0.0% | 24 | — | 12 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

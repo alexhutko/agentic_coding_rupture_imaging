@@ -6,6 +6,44 @@ Origin 2011-06-24T03:09:39.470000Z at 52.050°, -171.836°, depth 52.0 km. [USGS
 
 Station coverage for the M7.3 Fox Islands Aleutian Islands Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Fox_Islands_Aleutian_Islands_Alaska_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 3,897 |
+| Stations with a usable record | 2,749 (70.5%) |
+| – downloaded in this search | 2,105 |
+| – already on disk | 644 |
+| No data at any data center | 1,148 (29.5%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 507 |
+| From EarthScope | 1,651 (60.1%) |
+| From other data centers | 1,098 (39.9%), 15 centers |
+| Download time | 9 min 38 s with requests in progress; 25 min 21 s including waiting |
+| Longest data center | SCEDC, 7 min 7 s |
+| Longest single request | INGV, 3 min 30 s for waveforms from 200 stations |
+| Data received | 206 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,651 | 60.1% | 58 | 5 min 43 s | 132 MB |
+| INGV | 167 | 6.1% | 6 | 3 min 59 s | 13 MB |
+| SCEDC | 166 | 6.0% | 35 | 7 min 7 s | 38 MB |
+| GEOFON | 162 | 5.9% | 3 | 2 s | 53 kB |
+| ORFEUS | 138 | 5.0% | 4 | 5 s | 0 kB |
+| EPOS-France | 86 | 3.1% | 2 | 1 s | 0 kB |
+| KOERI | 65 | 2.4% | 2 | 38 s | 8 MB |
+| NOA | 62 | 2.3% | 0 | — | — |
+| 8 others | 252 | 9.2% | 10 | — | 15 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

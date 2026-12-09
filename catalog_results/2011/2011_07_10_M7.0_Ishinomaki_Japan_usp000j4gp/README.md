@@ -6,6 +6,38 @@ Origin 2011-07-10T00:57:10.800000Z at 38.034°, 143.264°, depth 23.0 km. [USGS 
 
 Station coverage for the M7.0 Ishinomaki Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ishinomaki_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,351 |
+| Stations with a usable record | 756 (22.6%) |
+| Stations without a usable record | 2,595 (77.4%) |
+| Stations used in the images | 534 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 756 (100.0%), 10 centers |
+| Download time | 4 min 20 s with requests in progress |
+| Longest data center | INGV, 2 min 27 s |
+| Longest single request | INGV, 40 s for waveforms from 60 stations |
+| Data received | 78 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 176 | 23.3% | 35 | 1 min 25 s | 15 MB |
+| INGV | 162 | 21.4% | 22 | 2 min 27 s | 13 MB |
+| ORFEUS | 131 | 17.3% | 20 | 1 min 11 s | 10 MB |
+| NOA | 87 | 11.5% | 12 | 18 s | 6 MB |
+| BGR | 52 | 6.9% | 6 | 15 s | 3 MB |
+| EPOS-France | 40 | 5.3% | 14 | 20 s | 5 MB |
+| NIEP | 39 | 5.2% | 7 | 10 s | 2 MB |
+| ETH Zurich | 38 | 5.0% | 4 | 12 s | 2 MB |
+| 8 others | 31 | 4.1% | 42 | — | 23 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

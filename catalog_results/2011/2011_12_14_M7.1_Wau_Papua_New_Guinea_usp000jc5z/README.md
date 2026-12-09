@@ -6,6 +6,39 @@ Origin 2011-12-14T05:04:58.630000Z at -7.551°, 146.809°, depth 135.0 km. [USGS
 
 Station coverage for the M7.1 Wau Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Wau_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 775 |
+| Stations with a usable record | 385 (49.7%) |
+| – downloaded in this search | 100 |
+| – already on disk | 285 |
+| No data at any data center | 369 (47.6%) |
+| Data center failed | 21 (2.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 170 |
+| From EarthScope | 354 (91.9%) |
+| From other data centers | 31 (8.1%), 3 centers |
+| Download time | 33 s with requests in progress; 9 min 22 s including waiting |
+| Longest data center | EarthScope, 32 s |
+| Longest single request | EarthScope, 30 s for waveforms from 200 stations |
+| Data received | 7 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 354 | 91.9% | 5 | 32 s | 7 MB |
+| EPOS-France | 24 | 6.2% | 0 | — | — |
+| GEOFON | 6 | 1.6% | 2 | 10 s | 66 kB |
+| INGV | 1 | 0.3% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

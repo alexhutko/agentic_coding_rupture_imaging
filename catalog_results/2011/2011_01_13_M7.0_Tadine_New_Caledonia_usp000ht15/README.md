@@ -6,6 +6,43 @@ Origin 2011-01-13T16:16:41.540000Z at -20.628°, 168.471°, depth 9.0 km. [USGS 
 
 Station coverage for the M7.0 Tadine New Caledonia earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Tadine_New_Caledonia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 948 |
+| Stations with a usable record | 684 (72.2%) |
+| – downloaded in this search | 607 |
+| – already on disk | 77 |
+| No data at any data center | 248 (26.2%) |
+| Data center failed | 16 (1.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 12 |
+| From EarthScope | 464 (67.8%) |
+| From other data centers | 220 (32.2%), 6 centers |
+| Download time | 7 min 51 s with requests in progress; 14 min 20 s including waiting |
+| Longest data center | SCEDC, 6 min 11 s |
+| Longest single request | SCEDC, 1 min 14 s for responses from 148 stations |
+| Data received | 73 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 464 | 67.8% | 30 | 5 min 4 s | 31 MB |
+| SCEDC | 140 | 20.5% | 29 | 6 min 11 s | 31 MB |
+| NCEDC | 48 | 7.0% | 8 | 1 min 19 s | 11 MB |
+| GEOFON | 18 | 2.6% | 2 | 2 s | 35 kB |
+| EPOS-France | 10 | 1.5% | 0 | — | — |
+| ORFEUS | 3 | 0.4% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

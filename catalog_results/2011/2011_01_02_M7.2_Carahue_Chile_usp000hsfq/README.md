@@ -6,6 +6,44 @@ Origin 2011-01-02T20:20:17.780000Z at -38.355°, -73.326°, depth 24.0 km. [USGS
 
 Station coverage for the M7.2 Carahue Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Carahue_Chile_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 1,816 |
+| Stations with a usable record | 1,087 (59.9%) |
+| – downloaded in this search | 1,015 |
+| – already on disk | 72 |
+| No data at any data center | 566 (31.2%) |
+| Data center failed | 2 (0.1%) |
+| Never requested, or cut off | 161 (8.9%) |
+| Stations used in the images | 52 |
+| From EarthScope | 990 (91.1%) |
+| From other data centers | 97 (8.9%), 8 centers |
+| Download time | 9 min 28 s with requests in progress; 14 min 58 s including waiting |
+| Longest data center | EarthScope, 7 min 54 s |
+| Longest single request | SCEDC, 1 min 21 s for responses from 162 stations |
+| Data received | 100 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 990 | 91.1% | 116 | 7 min 54 s | 74 MB |
+| GEOFON | 32 | 2.9% | 2 | 7 s | 559 kB |
+| NCEDC | 30 | 2.8% | 2 | 21 s | 1 MB |
+| EPOS-France | 15 | 1.4% | 0 | — | — |
+| IGN Spain | 7 | 0.6% | 0 | — | — |
+| SCEDC | 6 | 0.6% | 21 | 4 min 14 s | 25 MB |
+| ORFEUS | 4 | 0.4% | 0 | — | — |
+| University of São Paulo | 2 | 0.2% | 0 | — | — |
+| 2 others | 1 | 0.1% | 1 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

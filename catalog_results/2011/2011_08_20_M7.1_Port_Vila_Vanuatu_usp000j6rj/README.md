@@ -2,6 +2,30 @@
 
 Too few usable stations for an array. No array supplied enough accepted direct P waves for a full-preset image. [Earthquake origin](https://earthquake.usgs.gov/earthquakes/eventpage/usp000j6rj) · [Station selection](../../../guides/station-selection.md) · [Catalog](../../README.md)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Candidate stations | 1,182 |
+| Stations with a usable record | 106 (9.0%) |
+| Stations without a usable record | 1,076 (91.0%) |
+| From EarthScope | 77 (72.6%) |
+| From other data centers | 29 (27.4%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 77 | 72.6% |
+| GEOFON | 19 | 17.9% |
+| EPOS-France | 10 | 9.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because too many data center requests failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

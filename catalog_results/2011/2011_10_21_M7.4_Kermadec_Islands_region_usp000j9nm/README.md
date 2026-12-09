@@ -6,6 +6,35 @@ Origin 2011-10-21T17:57:16.100000Z at -28.993°, -176.238°, depth 33.0 km. [USG
 
 Station coverage for the M7.4 Kermadec Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kermadec_Islands_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,175 |
+| Stations with a usable record | 195 (16.6%) |
+| Stations without a usable record | 980 (83.4%) |
+| Stations used in the images | 81 |
+| From EarthScope | 158 (81.0%) |
+| From other data centers | 37 (19.0%), 3 centers |
+| Download time | 2 min 34 s with requests in progress |
+| Longest data center | SCEDC, 1 min 15 s |
+| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
+| Data received | 39 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 158 | 81.0% | 15 | 55 s | 17 MB |
+| GEOFON | 23 | 11.8% | 12 | 22 s | 792 kB |
+| EPOS-France | 13 | 6.7% | 6 | 7 s | 1 MB |
+| INGV | 1 | 0.5% | 2 | 4 s | 41 kB |
+| SCEDC | 0 | 0.0% | 9 | 1 min 15 s | 11 MB |
+| 2 others | 0 | 0.0% | 20 | — | 10 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

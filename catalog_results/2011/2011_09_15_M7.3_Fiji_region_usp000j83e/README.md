@@ -6,6 +6,35 @@ Origin 2011-09-15T19:31:04.080000Z at -21.611°, -179.528°, depth 644.6 km. [US
 
 Station coverage for the M7.3 Fiji region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Fiji_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,673 |
+| Stations with a usable record | 82 (4.9%) |
+| Stations without a usable record | 1,591 (95.1%) |
+| Stations used in the images | 64 |
+| From EarthScope | 47 (57.3%) |
+| From other data centers | 35 (42.7%), 3 centers |
+| Download time | 2 min 41 s with requests in progress |
+| Longest data center | SCEDC, 1 min 17 s |
+| Longest single request | NCEDC, 20 s for responses from 26 stations |
+| Data received | 31 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 47 | 57.3% | 7 | 1 min 0 s | 6 MB |
+| GEOFON | 21 | 25.6% | 13 | 19 s | 825 kB |
+| EPOS-France | 13 | 15.9% | 6 | 6 s | 967 kB |
+| INGV | 1 | 1.2% | 2 | 5 s | 45 kB |
+| SCEDC | 0 | 0.0% | 7 | 1 min 17 s | 11 MB |
+| 2 others | 0 | 0.0% | 20 | — | 13 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,45 @@ Origin 2011-01-18T20:23:23.480000Z at 28.777°, 63.951°, depth 68.0 km. [USGS e
 
 Station coverage for the M7.2 Dalbandin Pakistan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Dalbandin_Pakistan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 2,359 |
+| Stations with a usable record | 1,538 (65.2%) |
+| – downloaded in this search | 587 |
+| – already on disk | 951 |
+| No data at any data center | 805 (34.1%) |
+| Data center failed | 16 (0.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 700 |
+| From EarthScope | 626 (41.5%) |
+| From other data centers | 883 (58.5%), 13 centers |
+| Data center not recorded | 29 |
+| Download time | 4 min 28 s with requests in progress; 5 min 38 s including waiting |
+| Longest data center | EarthScope, 4 min 27 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 60 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 626 | 41.5% | 24 | 4 min 27 s | 53 MB |
+| INGV | 192 | 12.7% | 2 | 14 s | 1 MB |
+| GEOFON | 158 | 10.5% | 6 | 13 s | 3 MB |
+| ORFEUS | 131 | 8.7% | 0 | — | — |
+| EPOS-France | 87 | 5.8% | 0 | — | — |
+| NOA | 84 | 5.6% | 0 | — | — |
+| BGR | 50 | 3.3% | 0 | — | — |
+| IGN Spain | 45 | 3.0% | 0 | — | — |
+| 6 others | 136 | 9.0% | 2 | — | 3 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

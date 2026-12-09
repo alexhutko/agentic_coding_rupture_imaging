@@ -6,6 +6,44 @@ Origin 2011-10-23T10:41:23.250000Z at 38.721°, 43.508°, depth 18.0 km. [USGS e
 
 Station coverage for the M7.1 Van Turkey earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Van_Turkey_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,884 |
+| Stations with a usable record | 1,199 (63.6%) |
+| – downloaded in this search | 596 |
+| – already on disk | 603 |
+| No data at any data center | 684 (36.3%) |
+| Data center failed | 1 (0.1%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 521 |
+| From EarthScope | 841 (70.1%) |
+| From other data centers | 358 (29.9%), 7 centers |
+| Download time | 2 min 34 s with requests in progress; 5 min 51 s including waiting |
+| Longest data center | EarthScope, 2 min 32 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 54 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 841 | 70.1% | 20 | 2 min 32 s | 42 MB |
+| GEOFON | 118 | 9.8% | 5 | 16 s | 2 MB |
+| EPOS-France | 92 | 7.7% | 8 | 19 s | 10 MB |
+| ORFEUS | 58 | 4.8% | 0 | — | — |
+| IGN Spain | 49 | 4.1% | 0 | — | — |
+| University of Bergen | 24 | 2.0% | 2 | 3 s | 734 kB |
+| ICGC | 16 | 1.3% | 0 | — | — |
+| INGV | 1 | 0.1% | 2 | 3 s | 24 kB |
+| 1 other | 0 | 0.0% | 1 | 3 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

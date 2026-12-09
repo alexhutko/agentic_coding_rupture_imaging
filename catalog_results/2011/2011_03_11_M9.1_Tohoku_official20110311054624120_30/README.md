@@ -6,6 +6,35 @@ Origin 2011-03-11T05:46:24.120000Z at 38.297°, 142.373°, depth 29.0 km. [USGS 
 
 Station coverage for the M9.1 Great Tohoku, Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Great_Tohoku_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 3,350 |
+| Stations with a usable record | 2,094 (62.5%) |
+| Stations without a usable record | 1,256 (37.5%) |
+| Stations used in the images | 1,233 |
+| From EarthScope | 1,112 (53.1%) |
+| From other data centers | 982 (46.9%), 13 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 1,112 | 53.1% |
+| INGV | 180 | 8.6% |
+| GEOFON | 172 | 8.2% |
+| supplied-public-archive | 165 | 7.9% |
+| ORFEUS | 116 | 5.5% |
+| NOA | 78 | 3.7% |
+| KOERI | 67 | 3.2% |
+| BGR | 52 | 2.5% |
+| 6 others | 152 | 7.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
