@@ -1,0 +1,40 @@
+{
+  "label": "new",
+  "started_utc": "2026-12-09T06:42:16.415505+00:00",
+  "wall_s": 2570.3,
+  "events": {
+    "2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm": {
+      "wall_s": 1590.4,
+      "exit": 0
+    },
+    "2009_09_29_M8.1_Samoa_usp000h1ys": {
+      "wall_s": 601.4,
+      "exit": 0
+    },
+    "2010_02_27_M7.4_Lebu_Chile_usp000h7sq": {
+      "wall_s": 1262.2,
+      "exit": 0
+    },
+    "2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu": {
+      "wall_s": 746.3,
+      "exit": 0
+    },
+    "2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d": {
+      "wall_s": 2221.1,
+      "exit": 0
+    },
+    "2009_08_09_M7.1_Yama_Japan_usp000h04j": {
+      "wall_s": 774.0,
+      "exit": 0
+    },
+    "2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h": {
+      "wall_s": 1685.3,
+      "exit": 0
+    },
+    "2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj": {
+      "wall_s": 2570.3,
+      "exit": 0
+    }
+  },
+  "commit": "2dde7537c50a7790a47b6a226620a52a842f6b1e"
+}

@@ -23,11 +23,27 @@ new-v2	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3378	1570	1077	731	
 new-v2	2009_08_09_M7.1_Yama_Japan_usp000h04j	2975	1560	1067	348	0	4	949.4	3938.2	255	available routes exhausted	none
 new-v2	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	509	363	225	0	4	626.3	1621.3	101	available routes exhausted	none
 new-v2	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2545	1251	745	549	0	5	1044.6	2985.3	228	available routes exhausted	none
-new	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm	5725	3419	1848	458	0	5	1300.7	3019.2	374	available routes exhausted	none
-new	2009_09_29_M8.1_Samoa_usp000h1ys	2130	1197	685	248	0	3	610.5	2827.9	177	available routes exhausted	none
-new	2010_02_27_M7.4_Lebu_Chile_usp000h7sq	1691	1029	497	165	0	3	516.0	572.6	150	available routes exhausted	none
-new	2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	1237	734	498	5	0	2	330.1	2869.0	120	available routes exhausted	none
-new	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3378	1635	1194	549	0	4	772.5	3647.2	335	available routes exhausted	none
-new	2009_08_09_M7.1_Yama_Japan_usp000h04j	2975	1656	1077	242	0	5	1079.6	1677.1	303	available routes exhausted	none
-new	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	509	343	245	0	3	482.8	531.5	129	available routes exhausted	none
-new	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2545	1489	891	165	0	6	1115.9	1812.4	312	available routes exhausted	none
+new-v3	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm	5725	3419	1848	458	0	5	1300.7	3019.2	374	available routes exhausted	none
+new-v3	2009_09_29_M8.1_Samoa_usp000h1ys	2130	1197	685	248	0	3	610.5	2827.9	177	available routes exhausted	none
+new-v3	2010_02_27_M7.4_Lebu_Chile_usp000h7sq	1691	1029	497	165	0	3	516.0	572.6	150	available routes exhausted	none
+new-v3	2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	1237	734	498	5	0	2	330.1	2869.0	120	available routes exhausted	none
+new-v3	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3378	1635	1194	549	0	4	772.5	3647.2	335	available routes exhausted	none
+new-v3	2009_08_09_M7.1_Yama_Japan_usp000h04j	2975	1656	1077	242	0	5	1079.6	1677.1	303	available routes exhausted	none
+new-v3	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	509	343	245	0	3	482.8	531.5	129	available routes exhausted	none
+new-v3	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2545	1489	891	165	0	6	1115.9	1812.4	312	available routes exhausted	none
+new-v4	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm	5725	2274	907	2544	0	3	775.2	1590.4	205	available routes exhausted	none
+new-v4	2009_09_29_M8.1_Samoa_usp000h1ys	2130	91	48	1991	0	2	481.2	601.4	77	available routes exhausted	none
+new-v4	2010_02_27_M7.4_Lebu_Chile_usp000h7sq	1691	89	44	1558	0	2	514.3	1262.2	90	available routes exhausted	none
+new-v4	2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	1237	198	103	936	0	2	142.8	746.3	63	available routes exhausted	none
+new-v4	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3378	196	177	3005	0	2	510.4	2221.1	119	available routes exhausted	none
+new-v4	2009_08_09_M7.1_Yama_Japan_usp000h04j	2975	608	406	1961	0	3	758.5	774.0	142	available routes exhausted	none
+new-v4	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	80	57	750	210	2	421.6	1685.3	68	no data from any center for 150 s of network time	none
+new-v4	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2545	844	512	1024	165	4	952.0	2570.3	174	no data from any center for 150 s of network time	none
+new	2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm	5725	3784	1941	0	0	4	845.3	1103.6	234	available routes exhausted	none
+new	2009_09_29_M8.1_Samoa_usp000h1ys	2130	1405	725	0	0	3	711.3	2976.4	108	available routes exhausted	none
+new	2010_02_27_M7.4_Lebu_Chile_usp000h7sq	1691	1177	514	0	0	4	658.5	1442.9	158	available routes exhausted	none
+new	2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu	1237	734	503	0	0	1	274.6	343.6	48	available routes exhausted	none
+new	2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d	3378	2106	1272	0	0	5	1088.9	2217.1	243	available routes exhausted	none
+new	2009_08_09_M7.1_Yama_Japan_usp000h04j	2975	1831	1144	0	0	4	800.1	2943.6	173	available routes exhausted	none
+new	2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h	1097	555	368	174	0	2	295.6	671.9	58	available routes exhausted	none
+new	2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj	2545	1472	909	164	0	3	538.6	2004.2	123	available routes exhausted	none

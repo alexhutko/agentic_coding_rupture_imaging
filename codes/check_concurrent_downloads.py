@@ -261,7 +261,7 @@ def readme(out, labels):
         if path.is_file():
             rows = list(csv.DictReader(path.open(), delimiter="\t"))
             texas[label] = rows
-    if len(texas) == 2:
+    if old in texas and new in texas:
         def count(label, net, kind):
             return sum(r["network"] == net and r["outcome"] == kind for r in texas[label])
         lines += ["", "## Texas stations for Chignik", "",

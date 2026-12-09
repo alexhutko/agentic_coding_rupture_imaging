@@ -1,60 +1,59 @@
 # How long should a waveform request wait?
 
-When the time allowed for each request and the whole search was doubled, the number of stations returning waveforms increased by 2.16%. When both were tripled, it increased by 2.16%. Each station counts once, even if it returned all six minutes.
+Every download time limit was set to its standard value, to double and to triple. The same 5,664 broadband stations were asked for the same six one-minute records (2026-12-04 to 2026-12-06, 00:00 and 12:00 UTC) at each setting. Doubling every limit returned 423 more stations than the standard limits (+8.26%). Tripling every limit returned 424 more stations than the standard limits (+8.27%). Each station counts once, whichever minutes it returned.
 
-| Request timeouts | Time to connect | Wait for data | Maximum time per request | Time for the whole search | Stations that returned data | Share of expected stations |
+| Time limits | Connect | Pause in incoming data | One request | Network time for the whole search | Stations that returned data | Share of expected stations |
 |---|---:|---:|---:|---:|---:|---:|
-| Standard | 10 s | 20 s | 40 s | 280 s | 5,334 of 5,539 | 96.3% |
-| Double | 20 s | 40 s | 80 s | 560 s | 5,449 of 5,539 | 98.4% |
-| Triple | 30 s | 60 s | 120 s | 840 s | 5,449 of 5,539 | 98.4% |
+| Standard | 10 s | 20 s | 40 s | 280 s | 5,124 of 5,664 | 90.5% |
+| Double | 20 s | 40 s | 80 s | 560 s | 5,547 of 5,664 | 97.9% |
+| Triple | 30 s | 60 s | 120 s | 840 s | 5,548 of 5,664 | 98.0% |
 
-After 280, 560 or 840 s, no new request starts. A download already in progress can take up to 20, 40 or 60 s more, respectively.
+The pause and one-request limits are for a request of 80 stations and grow in proportion for larger requests; a 200-station request gets 50 s and 100 s at the standard setting.
+
+*Network time* counts only seconds while at least one of the search's requests is being transferred. Time spent waiting for a free slot at a data center does not count. After 280, 560 or 840 s of network time, no new request starts; a request already under way may finish within 20, 40 or 60 s more.
+
+**What changed after this test.** All 423 stations that returned only with double limits are at INGV (319 in the IV network). INGV sends data steadily but slowly. With standard limits all 30 of its requests timed out; with double limits 10 still did, in both December 4 minutes; with triple limits none did. In the eight-earthquake test, every INGV request that failed was cut off at the one-request limit while its data were still arriving, at about 0.75 s per station against the 0.5 s allowed. EarthScope, separately, needed about 0.25–0.3 s per station before its first byte with 200-station requests, right at the 20 s per 80 stations allowed. From December 9, 2026: a request that keeps receiving data is no longer cut off; only a pause or the end of the pass's network time ends it. The connect and pause limits are doubled (20 s, and 40 s per 80 stations). Network time per pass stays at 280 s, because no search reached it and an earthquake that does gets another pass. [Decision](../../Working_Decisions.md) · [Stations](2026-12-06_station_returns.tsv)
+
+## What this test does not show
+
+- It downloads **one minute** per station. An earthquake asks for about 6½ minutes per station (2½ minutes before the P arrival to 1 minute after the end of the imaging window), so each reply is several times larger.
+- Each search ran **on its own**. In the catalog, several earthquakes share each data center's three request slots. [Several earthquakes downloading at once](../concurrent-downloads/README.md) tests that case.
+- Stations are counted **worldwide**. A small change in the total can hide a whole network missing from one array. [Station outcomes for each imaged array](../download-completeness/README.md)
 
 ## Stations returning each minute
 
-| UTC minute | 280 s | 560 s | 840 s |
+| UTC minute | Standard | Double | Triple |
 |---|---:|---:|---:|
-| 2026-11-27 00:00 | 4,858 | 5,287 | 5,287 |
-| 2026-11-27 12:00 | 4,633 | 5,273 | 5,273 |
-| 2026-11-28 00:00 | 3,342 | 2,664 | 5,274 |
-| 2026-11-28 12:00 | 4,978 | 5,303 | 2,659 |
-| 2026-11-29 00:00 | 5,114 | 5,269 | 5,354 |
-| 2026-11-29 12:00 | 4,641 | 5,362 | 5,362 |
+| 2026-12-04 00:00 | 4,793 | 4,698 | 5,302 |
+| 2026-12-04 12:00 | 4,763 | 4,859 | 5,272 |
+| 2026-12-05 00:00 | 4,868 | 5,288 | 5,288 |
+| 2026-12-05 12:00 | 5,055 | 5,212 | 5,474 |
+| 2026-12-06 00:00 | 4,867 | 5,288 | 5,288 |
+| 2026-12-06 12:00 | 5,050 | 5,468 | 5,468 |
 
-Doubling the limits returned more than 1% additional stations in 5 of 6 minutes. Tripling them did so in 5 of 6. Standard timeouts returned more stations than double in 1 of 6 individual minutes. [Request counts](test_minutes.tsv)
+Doubling the limits returned more than 1% additional stations in 5 of 6 minutes, and tripling them in 6 of 6. Standard limits returned more stations than double limits in 1 of 6 minutes. [Requests for each search](test_minutes.tsv)
 
-All 5,334 stations that returned at 280 s also returned at 560 s, which recovered 115 additional stations. The 560 s and 840 s searches returned exactly the same station list across the six minutes.
+All 5,124 stations that returned with standard limits also returned with double limits, which added 423 stations. Comparing double with triple limits, 1 stations returned only with triple limits and 0 only with double limits.
 
-At 2026-11-28 00:00 UTC, EarthScope reached the three-error limit during the 280 s and 560 s searches. The known waveform minute had succeeded before the search. Across all archives that minute, 3,342 stations returned at 280 s, 2,664 at 560 s and 5,274 at 840 s. [Archives that reached three errors](archive_stops.tsv)
+## Which stations were expected?
 
-## Which stations did we expect?
+Each UTC day, the control asks for four randomly chosen minutes from two and three weeks earlier, with every time limit ten times the standard value (100 s to connect, 200 s for a pause in incoming data, 400 s for one request and 2,800 s of network time for the search). A station is expected if it returned HHZ or BHZ samples in any of the four minutes. The list from 2026-12-09 has **5,664 stations**.
 
-We requested four randomly chosen minutes from two and three weeks earlier. A station went on the list if it returned HHZ or BHZ samples in any of the four minutes. That gave **5,539 expected stations**. The **10× baseline** used 100 s to connect, 200 s waiting for data and 400 s to finish each waveform request. It allowed 600 s with no data and 2,800 s to start requests across all archives. The control is repeated once per UTC day. This comparison uses the list from 2026-12-06.
+The four minutes were 2026-11-18 05:20 UTC, 2026-11-18 10:34 UTC, 2026-11-25 06:53 UTC, 2026-11-25 13:50 UTC. The same requests record which data center returned each station and how quickly each center answered. Earthquake downloads use that [station directory](station_directory.tsv) and the [center speeds](center_speed.tsv) to choose the order of data centers.
 
-The four UTC minutes were 2026-11-15 03:29, 2026-11-15 05:52, 2026-11-22 09:37, 2026-11-22 17:54.
+Every setting asked for the same stations and minutes, and each setting went first twice. EarthScope was asked first, then the other data centers for stations still missing. A station counts as returned when waveform samples fall inside the requested minute.
 
-All three settings started with the same list of 5,539 stations. We asked for waveforms at 00:00 and 12:00 UTC on 2026-11-27, 2026-11-28 and 2026-11-29. Each setting was tested on all six minutes and went first twice. EarthScope was asked first, followed by other federated archives for missing stations. We counted a station once by network and station code whenever waveform samples fell inside the requested minute.
+EarthScope returned its known check minute before 18 of 18 searches. The data centers returned 0 HTTP 429 (too many requests) replies. The six searches sent 516 waveform requests with standard limits, 512 with double and 516 with triple. 0 of 18 searches reached their network-time limit with requests still unsent. [Checks for each search](test_minutes.tsv)
 
-EarthScope returned the known waveform minute before 18 of 18 searches. The archives returned 0 HTTP 429 rate-limit responses. [Per-search checks](test_minutes.tsv)
+[Four control minutes](control_minutes.tsv) · [Expected stations](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Latest daily control minutes](daily_control_minutes.tsv) · [Results for each station](station_returns.tsv) · [How earthquakes are downloaded](../../guides/data-acquisition.md)
 
-The six searches started 1,001 waveform requests at standard timeouts, 1,334 at double and 1,334 at triple. Time limits for a search with no incoming data were 60, 120 and 180 s. Across all settings, 5 of 18 searches reached their respective time limits with requests still waiting.
+## Data centers that stopped after three errors
 
-[Station counts at the four 10× baseline minutes](control_minutes.tsv) · [Expected station list for this comparison](expected_stations.tsv) · [Latest daily station list](daily_expected_stations.tsv) · [Four minutes requested in the latest daily control](daily_control_minutes.tsv) · [Returns for each minute](test_minutes.tsv) · [Results for each station](station_returns.tsv) · [Download rules](../../guides/data-acquisition.md)
+After three failed requests, a search stops asking that data center. In 1 of 18 searches at least one center stopped this way. [Centers and skipped requests](archive_stops.tsv)
 
-## What changed when the Spanish archive address was corrected?
+## Earlier tests
 
-The original inventory shortened the Spanish waveform archive address. Four 10× control minutes at the corrected address recovered 59 additional stations. The original list had 5,480 stations and the revised list had 5,539. The two Spanish stations already on the original list returned data in all 18 searches. [Four-minute check for Spain](fallback_archive_check.tsv)
-
-On the original 5,480-station list, the 280, 560 and 840 s searches returned 5,387, 5,391 and 5,391 distinct stations. Longer waits mattered more for some individual minutes. On November 29 at 12:00 UTC, doubling recovered 519 stations, including 416 from Italy’s INGV archive. At the standard limits, that archive stopped after three request errors. [Original counts](original_5480_test_minutes.tsv) · [Stations recovered by archive](original_5480_extra_stations_by_archive.tsv) · [Original 10× control](original_5480_control_minutes.tsv)
-
-On the 5,480 stations shared by the two tests, the repeat returned 5,276, 5,391 and 5,391 stations. On the 59 added stations, it returned 58, 58 and 58. Both tests used the same historical minutes. The requests reached the archives at different times. [Original station list](original_5480_expected_stations.tsv)
-
-## What happened when every search stopped at 280 seconds?
-
-The November 27–29, 2026 comparison returned 5,117 stations at standard timeouts, 5,178 at double (+1.19%) and 4,945 at triple (−3.36%). All 18 searches hit the same 280 s limit. [Counts for each minute](fixed_budget_minutes.tsv) · [Station-by-station returns](fixed_budget_station_returns.tsv)
-
-## Why did the earlier test give different counts?
-
-In the November survey, standard timeouts returned 5,243 stations. Doubling the timeouts increased that count by 2.7% to 5,385. Tripling them decreased it by 3.6% to 5,055. Different stations were requested at a given minute under each setting. Those totals alone could not show whether a shorter timeout helped a particular station.
-
-[November survey counts](timeout_yield.tsv) · [Stations verified in the November survey](available_stations.png) · [Timing individual transfers](timed_transfers.tsv)
+- **November 27–29, 2026, before the network-time change.** The search time also counted waiting for slots, and requests held 48 stations. Standard, double and triple limits returned 5,334, 5,449 and 5,449 of 5,539 stations. [Counts](2026-11-29_test_minutes.tsv) · [Stations](2026-11-29_station_returns.tsv) · [Expected stations](2026-11-29_expected_stations.tsv)
+- **The same week on the original 5,480-station list,** before the Spanish archive address was corrected: 5,387, 5,391 and 5,391 stations. [Counts](original_5480_test_minutes.tsv) · [Spanish archive check](fallback_archive_check.tsv)
+- **The same week with every search held to 280 s.** Longer limits for single requests returned 5,117, 5,178 and 4,945 stations: when the whole search has a fixed time, longer waits for single requests leave less time for the rest. [Counts](fixed_budget_minutes.tsv)
+- **November survey.** Each setting asked for a different third of the stations, so the totals could not be compared station by station. [Counts](timeout_yield.tsv)

@@ -39,12 +39,13 @@ Every request from every earthquake goes through one queue on the host. Requests
 
 | Rule | Setting | What it means for the data |
 |---|---|---|
-| Connect | 10 s | The data center must answer within 10 s. |
-| Pause in incoming data | 20 s per 80 stations | A request is abandoned if no data arrive for this long, including before the first byte. A 200-station request may wait 50 s, because a data center can take that long to assemble 200 records before sending any. |
-| One request | 40 s per 80 stations | A request is cut off at this length (100 s for 200 stations) even if data are still arriving. |
+| Connect | 20 s | The data center must answer within 20 s. |
+| Pause in incoming data | 40 s per 80 stations | A request is abandoned if no data arrive for this long, including before the first byte. A 200-station request may wait 100 s: EarthScope needs about 0.25–0.3 s per station to assemble records before sending any. |
+| One request | no limit while data arrive | A request that keeps receiving data is not cut off; only a pause or the end of the pass's network time ends it. INGV sends steadily but slowly, about 0.75 s per station. Until December 9, 2026 requests were cut off at 40 s per 80 stations, and nearly every INGV request was lost that way. |
 | A whole request of more than 25 stations times out | send its stations again in requests half as large | Later requests to that center in the pass are halved too, down to 25 stations. Not counted as a failure. |
+| "Gateway timeout" (HTTP 504) on a request of more than 80 stations | treated like a whole request timing out | EarthScope's own gateway gives up after 60 s while it assembles a large request. The stations are sent again in half-size requests, and the reply is not counted as a failure. |
 | A request of 25 stations or fewer fails | retry the failed stations once in smaller requests | Then try the next data center that holds them. |
-| Station lists from the federators | 10 s connect, 60 s pause, 70 s total | For the FedCatalog and EIDA routing replies. |
+| Station lists from the federators | 20 s connect, 60 s pause, 80 s total | For the FedCatalog and EIDA routing replies. |
 | Network time per pass | 280 s, plus 20 s for requests under way | Counted only while a request is being transferred. After that, the earthquake waits for another pass. |
 | No new data | 60 s per 80 stations of network time | The pass ends if no data center sends seismograms, responses or station lists for this long: 150 s with 200-station requests. Before December 9, 2026 it was 60 s and ran while the earthquake waited behind others. |
 | Passes | up to 6 | More passes run while each adds at least 1% of the candidate stations. |
@@ -58,7 +59,7 @@ Every request from every earthquake goes through one queue on the host. Requests
 | An unexpected "no data" reply | check a known minute at that center | If the known minute is also empty, pause that center for 330 s. |
 | Certificate does not match the address | skip that address and record a configuration problem | Not counted as a data-center failure. KOERI's `eida-service.koeri.boun.edu.tr` is requested as `eida.koeri.boun.edu.tr`, the name its certificate covers. |
 
-How long a single request may wait was tested with every limit doubled and tripled. [Measured station returns](../validation/download-timeouts/README.md)
+Each week the limits are tested at their standard values, doubled and tripled, on the same stations and minutes. The December 4–6 test set the current connect, pause and one-request rules. [Measured station returns](../validation/download-timeouts/README.md)
 
 ## Receipts for each earthquake
 
