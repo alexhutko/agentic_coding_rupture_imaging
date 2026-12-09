@@ -1153,10 +1153,13 @@ def main():
     # All routed channels are considered before waveform quality checks.
     # An unavailable HHZ channel permits a second request for BHZ.
     t1 = time.time()
-    counts = dict(wanted=0, in_cache=0, requested=0, received=0, nodata=0, errors=0)
+    counts = dict(wanted=0, in_cache=0, requested=0, received=0, no_data=0, provider_error=0,
+                  not_requested_time_budget=0)
     n_rounds = 0
     if not args.prepared and clients:
-        counts, n_rounds = bp_data.acquire_observations(
+        # Download in passes: each pass has its own network time and a host-wide
+        # download turn. Receipts from every pass are written to cache_dir.
+        counts, passes = bp_data.acquire_in_passes(
             ev,
             par["dmin"],
             par["dmax"],
@@ -1164,9 +1167,9 @@ def main():
             cache_dir,
             (tab_dist, tab_time),
             par["t_end"],
-            download_cache,
+            lambda: bp_data.archive_cache(args.id or str(ev["time"])),
         )
-        download_cache.write_receipts(cache_dir)
+        n_rounds = counts["rounds"]
     if clients:
         sta, _ = bp_data.find_stations(
             ev, par["dmin"], par["dmax"], clients, chans, cache_dir, available_only=True
@@ -1290,16 +1293,17 @@ def main():
     for line in listing:
         print(line)
     print(
-        "  waveforms: %d wanted, %d already in cache at the start, %d requested in %d round(s), %d received, "
-        "%d no data, %d request errors (%.0f s)"
+        "  stations: %d candidates, %d already on disk, %d requested in %d round(s), %d received, "
+        "%d no data, %d provider errors, %d not requested before the time limit (%.0f s)"
         % (
             counts["wanted"],
             counts["in_cache"],
             counts["requested"],
             n_rounds,
             counts["received"],
-            counts["nodata"],
-            counts["errors"],
+            counts.get("no_data", counts.get("nodata", 0)),
+            counts.get("provider_error", counts.get("errors", 0)),
+            counts.get("not_requested_time_budget", 0),
             stage_time["selection and download"],
         )
     )

@@ -134,23 +134,120 @@ class ArrayTests(unittest.TestCase):
             self.assertIn("X.B..BHZ", checked)
             self.assertEqual(origin["X.B..BHZ"], "https://second")
 
-    def test_only_missing_channels_enter_the_smaller_retry(self):
+    def test_only_failed_channels_enter_the_smaller_retry(self):
+        # S0 and S4 return data, S1 and S3 answer "no data", the others fail.
+        # A clean "no data" reply is final; only failed requests are retried.
         rows = [("XX", f"S{i}", "", "HHZ", 0, 1) for i in range(6)]
         calls = []
+        state = {"S0": "ok", "S4": "ok", "S1": "nodata", "S3": "nodata"}
 
         def fetch(host, batch, folder, cache):
             calls.append([r[1] for r in batch])
             return [
-                f"{n}.{sta}..{cha} 0 1 {'ok' if sta in ('S0', 'S4') else 'nodata'} {host}"
+                f"{n}.{sta}..{cha} 0 1 {state.get(sta, 'error')} {host}"
                 for n, sta, loc, cha, _, _ in batch
             ], []
 
         with patch.object(bp_data, "fetch_once", fetch):
             out, _ = bp_data.fetch_chunk("https://center", rows, ".", object())
         self.assertEqual(
-            calls, [["S0", "S1", "S2", "S3", "S4", "S5"], ["S1", "S2", "S3"], ["S5"]]
+            calls, [["S0", "S1", "S2", "S3", "S4", "S5"], ["S2", "S5"]]
         )
         self.assertEqual(len(out), 6)
+
+    def _one_station(self, folder, routes, alternatives=""):
+        heading = "net\tsta\tloc\tcha\tlat\tlon\tprovider\n"
+        (folder / "federated_channels.tsv").write_text(heading + routes)
+        (folder / "alternative_routes.tsv").write_text(heading + alternatives)
+
+    def test_no_data_is_final_at_every_center_but_bhz_is_still_tried(self):
+        ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self._one_station(
+                folder,
+                "XX\tONE\t--\tHHZ\t0\t60\thttps://A\nXX\tONE\t--\tBHZ\t0\t60\thttps://A\n",
+                "XX\tONE\t--\tHHZ\t0\t60\thttps://B\n",
+            )
+            tried = []
+
+            def fake(host, rows, unused, cache):
+                n, station, loc, channel, a, b = rows[0]
+                tried.append((channel, host))
+                state = "nodata" if channel == "HHZ" else "ok"
+                return [f"{n}.{station}.{loc}.{channel} {a} {b} {state} {host}\n"], ["x\n"]
+
+            with (
+                patch.object(bp_data, "fetch_chunk", fake),
+                patch.object(bp_data, "archive_cache", return_value=None),
+            ):
+                counts, _ = bp_data.acquire_observations(
+                    ev, 30, 90, ("HHZ", "BHZ"), folder, ([30, 90], [365, 780]), 120
+                )
+                self.assertEqual(tried, [("HHZ", "https://A"), ("BHZ", "https://A")])
+                self.assertEqual((counts["received"], counts["requested"]), (1, 1))
+                # A later pass does not ask for the HHZ "no data" channel again.
+                tried.clear()
+                counts, _ = bp_data.acquire_observations(
+                    ev, 30, 90, ("HHZ", "BHZ"), folder, ([30, 90], [365, 780]), 120
+                )
+                self.assertNotIn(("HHZ", "https://B"), tried)
+                self.assertNotIn(("HHZ", "https://A"), tried)
+
+    def test_time_limit_is_reported_separately_and_resumed(self):
+        ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self._one_station(
+                folder,
+                "XX\tONE\t--\tHHZ\t0\t60\thttps://A\nXX\tTWO\t--\tHHZ\t0\t61\thttps://A\n"
+                "XX\tTRE\t--\tHHZ\t0\t62\thttps://A\n",
+            )
+            first = {"ONE": "ok", "TWO": "nodata", "TRE": "timelimit"}
+            asked = []
+            plan = [first, {"TRE": "ok"}]
+
+            def fake(host, rows, unused, cache):
+                states = plan[0]
+                asked.extend(s for _, s, *_ in rows)
+                return [f"{n}.{s}.{l}.{c} {a} {b} {states.get(s, 'ok')} {host}\n"
+                        for n, s, l, c, a, b in rows], []
+
+            with (
+                patch.object(bp_data, "fetch_chunk", fake),
+                patch.object(bp_data, "archive_cache", return_value=None),
+            ):
+                counts, _ = bp_data.acquire_observations(
+                    ev, 30, 90, ("HHZ",), folder, ([30, 90], [365, 780]), 120
+                )
+                self.assertEqual(counts["received"], 1)
+                self.assertEqual(counts["no_data"], 1)
+                self.assertEqual(counts["not_requested_time_budget"], 1)
+                self.assertEqual(counts["provider_error"], 0)
+                self.assertEqual(counts["requested"], 2)  # never-sent requests are not counted
+                outcomes = (folder / "station_outcomes.tsv").read_text()
+                self.assertIn("not_requested_time_budget", outcomes)
+                # Resume: only the station that was never requested is asked for.
+                plan.pop(0)
+                asked.clear()
+                counts, _ = bp_data.acquire_observations(
+                    ev, 30, 90, ("HHZ",), folder, ([30, 90], [365, 780]), 120
+                )
+                self.assertNotIn("TWO", asked)
+                self.assertIn("TRE", asked)
+                self.assertEqual(counts["not_requested_time_budget"], 0)
+
+    def test_requests_cover_every_region_before_dense_clusters(self):
+        sta = dict(
+            net=np.array(["TX", "TX", "TX", "IU", "AU"]),
+            lat=np.array([31.0, 31.001, 31.002, 10.0, -30.0]),
+            lon=np.array([-100.0, -100.0, -100.0, 20.0, 140.0]),
+        )
+        order = bp_data.request_tiers(sta, [0, 1, 2, 3, 4])
+        ranked = sorted(order, key=order.get)
+        self.assertEqual(ranked[0], 3)  # GSN first
+        self.assertEqual(set(ranked[1:3]), {0, 4})  # one per 10 km cell next
+        self.assertEqual(set(ranked[3:]), {1, 2})  # then the dense cluster
 
     def test_direct_p_shadow_cannot_generate_a_peak(self):
         import bp_stack

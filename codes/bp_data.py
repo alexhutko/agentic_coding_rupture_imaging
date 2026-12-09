@@ -32,7 +32,7 @@ T_AXIS_START = -140.0  # processed traces start this many s relative to P
 T_AXIS_AFTER_END = 55.0  # and end this many s after P + (BP end time)
 T_GAP_BEFORE = 60.0  # no gap is allowed from this many s before P ...
 T_GAP_AFTER_END = 30.0  # ... to this many s after P + (BP end time)
-CHUNK = 80  # stations per bulk request
+CHUNK = 200  # stations per bulk request (the FDSN limit used here)
 
 
 # ----------------------------------------------------------------------
@@ -548,10 +548,11 @@ def fetch_once(client_name, bulk, cache_dir, cache):
             status[sid] = ("ok", "%d bytes" % len(wave.getbuffer()))
     except Exception as err:
         text = "ERROR " + str(err).strip().split("\n")[0]
+        outcome = stop_outcome(err)
         for net, code, loc, cha, t1, t2 in bulk:
             sid = "%s.%s.%s.%s" % (net, code, loc, cha)
             if sid not in status:
-                status[sid] = ("error", text)
+                status[sid] = (outcome, text)
     for net, code, loc, cha, t1, t2 in bulk:
         sid = "%s.%s.%s.%s" % (net, code, loc, cha)
         log_lines.append(
@@ -576,11 +577,39 @@ def fetch_once(client_name, bulk, cache_dir, cache):
     return index_lines, log_lines
 
 
+def stop_outcome(err):
+    """Name the per-station outcome of a request that did not return data.
+
+    error      sent, and the data center failed (HTTP error, timeout, bad reply)
+    stopped    not sent: this center was closed for the earthquake (three
+               errors, HTTP 429, a cooldown or a configuration problem)
+    timelimit  not sent: the earthquake's download time ran out
+    cutoff     sent, then cancelled when the download time ran out
+    """
+    from download_queue import ConfigurationError
+
+    if isinstance(err, ConfigurationError):
+        return "stopped"
+    if isinstance(err, DownloadStopped):
+        text = str(err)
+        timed = any(k in text for k in ("budget", "no data from any center", "wall-clock"))
+        if timed:
+            return "cutoff" if getattr(err, "sent", False) else "timelimit"
+        return "error" if getattr(err, "sent", False) else "stopped"
+    return "error"
+
+
+# Per-station outcomes that end a channel's search at that center.
+FINAL = {"ok", "nodata"}
+
+
 def fetch_chunk(client_name, bulk, cache_dir, cache=None):
-    """Try each channel twice at most. Only missing rows enter the smaller second POST."""
+    """Retry only stations whose request failed at the data center, once, in
+    smaller batches. A clean "no data" reply is final and is never re-requested.
+    """
     cache = cache or archive_cache(Path(cache_dir).name)
     index, log = fetch_once(client_name, bulk, cache_dir, cache)
-    missing = [i for i, line in enumerate(index) if line.split()[3] != "ok"]
+    missing = [i for i, line in enumerate(index) if line.split()[3] == "error"]
     if not missing or any("429" in line and "ERROR" in line for line in log):
         return index, log
     # A normal empty reply becomes final after its second request. A stopped
@@ -605,30 +634,43 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
     return index, log
 
 
-def distribute_station_requests(batch, sta):
-    """Give distant regions a turn before a dense network consumes the event budget.
+def request_tiers(sta, indices, spacing_km=10.0):
+    """Order stations so that each pass first covers every part of the network.
 
-    Start with the IU and II direct-P channels used by the global array. Then
-    cycle through ten-degree geographic cells. Neither the FDSN route nor the
-    channel retry limit changes when a request moves earlier in its batch.
+    Tier 0: the IU and II stations used by the global array.
+    Tier 1: one station in each 10 km cell, the spacing kept after selection.
+    Tier 2: the remaining stations in dense clusters.
+    Within a tier, take turns among ten-degree geographic cells so that no
+    single dense network fills the first requests.
     """
-    from collections import defaultdict, deque
-    gsn=[]
-    regions=defaultdict(deque)
-    for entry in batch:
-        _,i,_=entry
-        if sta["net"][i] in ("IU","II"):
-            gsn.append(entry)
-        else:
-            cell=(int((sta["lat"][i]+90)//10),int((sta["lon"][i]+180)//10))
-            regions[cell].append(entry)
-    ordered=list(gsn)
-    queues=deque(regions.values())
-    while queues:
-        region=queues.popleft()
-        ordered.append(region.popleft())
-        if region:queues.append(region)
-    return ordered
+    from collections import defaultdict
+
+    tier = {}
+    occupied = set()
+    for i in indices:
+        lat, lon = float(sta["lat"][i]), float(sta["lon"][i])
+        if sta["net"][i] in ("IU", "II"):
+            tier[i] = 0
+            continue
+        step = spacing_km / 111.2
+        cell = (int(np.floor(lat / step)),
+                int(np.floor(lon * max(0.05, np.cos(np.radians(lat))) / step)))
+        tier[i] = 2 if cell in occupied else 1
+        occupied.add(cell)
+    ordered = []
+    for level in (0, 1, 2):
+        regions = defaultdict(deque)
+        for i in indices:
+            if tier[i] == level:
+                cell = (int((sta["lat"][i] + 90) // 10), int((sta["lon"][i] + 180) // 10))
+                regions[cell].append(i)
+        queues = deque(regions.values())
+        while queues:
+            region = queues.popleft()
+            ordered.append(region.popleft())
+            if region:
+                queues.append(region)
+    return {i: rank for rank, i in enumerate(ordered)}
 
 
 def download_batches(groups, directory, cache):
@@ -679,17 +721,117 @@ def download_batches(groups, directory, cache):
                 yield h, batch, results, log
 
 
-def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cache=None, *, cache_only=False):
-    """Obtain one usable vertical P record per station, preferring HHZ.
+# A pass that stopped on its time limit is followed by another pass, until a
+# pass adds fewer than MIN_PASS_GAIN of the candidate stations or MAX_PASSES.
+MAX_PASSES = 6
+MIN_PASS_GAIN = 0.01
+TIME_STOPS = ("event acquisition budget reached", "no data from any center", "pass wall-clock limit")
 
-    Try the advertised routes for a channel before moving to another location
-    or to BHZ. A provider's empty response applies only to that channel, time
-    window and provider. A network error remains retryable. Preserve both the
-    full attempt history and the actual selection for replay without the network.
-    With cache_only=True, rebuild that selection from the existing inventory,
-    continuous MiniSEED and response files. No new HTTP requests are made.
+
+def acquire_in_passes(ev, dmin, dmax, channels, directory, table, t_end, new_cache,
+                      *, max_passes=MAX_PASSES, min_gain=MIN_PASS_GAIN, log=print):
+    """Download in passes until every route is tried or a pass adds little.
+
+    Each pass waits for one of the host's download turns, then gets its own
+    280 s of network time. Stations already on disk are not requested again,
+    and a clean "no data" reply is never repeated. Between passes the turn is
+    released, so other earthquakes waiting for a turn can download.
+
+    new_cache() returns a fresh federated Cache (with its own DownloadRun) for
+    each pass. Returns (summary fields, list of per-pass rows).
+    """
+    directory = Path(directory)
+    caches, rows = [], []
+    sent = set()
+    for number in range(1, max_passes + 1):
+        cache = new_cache()
+        caches.append(cache)
+        try:
+            with cache.run.queue.download_turn(cache.run):
+                counts, rounds = acquire_observations(
+                    ev, dmin, dmax, channels, directory, table, t_end, cache, sent=sent
+                )
+        finally:
+            cache.write_receipts(directory, passes=caches)
+        rows.append(dict(acquisition_pass=number, rounds=rounds, **counts))
+        stop = counts.get("download_stop", "")
+        log(f"{ev.get('id', directory.name)} pass {number}: {counts['received']} new stations, "
+            f"{counts['usable_stations']} in hand of {counts['wanted']}; {stop}", flush=True)
+        timed = stop.startswith(TIME_STOPS)
+        if not timed or not counts["not_requested_time_budget"] + counts["cut_off_at_time_limit"]:
+            break
+        if number > 1 and counts["received"] < min_gain * counts["wanted"]:
+            break
+    final = rows[-1]
+    summary = {k: final[k] for k in ("wanted", "usable_stations", "no_data", "provider_error",
+                                     "cut_off_at_time_limit", "not_requested_time_budget",
+                                     "unresolved_stations", "download_stop",
+                                     "earthscope_preflight")}
+    summary.update(
+        passes=len(rows),
+        in_cache=rows[0]["in_cache"],
+        received=sum(r["received"] for r in rows),
+        requested=len(sent),
+        rounds=sum(r["rounds"] for r in rows),
+        download_elapsed_s=round(sum(r["download_elapsed_s"] for r in rows), 1),
+        event_elapsed_s=round(sum(r["event_elapsed_s"] for r in rows), 1),
+        turn_wait_s=round(sum(r["turn_wait_s"] for r in rows), 1),
+        slot_wait_s=round(sum(r["slot_wait_s"] for r in rows), 1),
+        http_request_starts=sum(r["http_request_starts"] for r in rows),
+        http_bytes_received=sum(r["http_bytes_received"] for r in rows),
+        provider_errors=" | ".join(f"pass {r['acquisition_pass']}: {r['provider_errors']}"
+                                   for r in rows if r["provider_errors"] != "none") or "none",
+        configuration_errors=" | ".join(dict.fromkeys(
+            r["configuration_errors"] for r in rows if r["configuration_errors"] != "none")) or "none",
+    )
+    if summary["unresolved_stations"] == 0:
+        summary["coverage"] = "search complete"
+    elif summary["not_requested_time_budget"] + summary["cut_off_at_time_limit"]:
+        summary["coverage"] = "time budget reached"
+    else:
+        summary["coverage"] = "provider failures outstanding"
+    fields = ["acquisition_pass", "rounds", *OUTCOMES, "requested", "usable_stations",
+              "download_elapsed_s", "event_elapsed_s", "turn_wait_s", "slot_wait_s",
+              "http_request_starts", "http_bytes_received", "download_stop",
+              "provider_errors", "configuration_errors"]
+    text = "\t".join(fields) + "\n" + "".join(
+        "\t".join(str(r.get(k, "")) for k in fields) + "\n" for r in rows)
+    atomic(directory / "acquisition_passes.tsv", text.encode())
+    return summary, rows
+
+
+# Station outcomes written to station_outcomes.tsv and summed in acquisition.tsv.
+OUTCOMES = (
+    "received",
+    "in_cache",
+    "no_data",
+    "provider_error",
+    "cut_off_at_time_limit",
+    "not_requested_time_budget",
+)
+
+
+def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cache=None, *,
+                         cache_only=False, sent=None):
+    """One download pass: obtain one usable vertical P record per station, preferring HHZ.
+
+    Routes for a station are tried in order: HHZ before BHZ, the primary
+    location code first, then EarthScope, a center that recently returned the
+    station, and the other centers from fastest to slowest.
+
+    * A clean "no data" reply for a channel is final at every center for this
+      earthquake, in this pass and later ones. The next channel (for example
+      BHZ after HHZ) can still be requested.
+    * After a failed request the next route for that channel may be tried.
+      A later pass tries failed routes again.
+    * Records already on disk are reused without a request.
+
+    Returns the station counts for this pass and the number of request rounds.
+    station_outcomes.tsv records each candidate station's outcome. With
+    cache_only=True, rebuild the selection from files on disk without requests.
     """
     from obspy import UTCDateTime
+    from station_directory import Directory
 
     directory = Path(directory)
     for sub in ("waveforms", "stations"):
@@ -705,98 +847,100 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
     sta, _ = find_stations(
         ev, dmin, dmax, True, channels, directory, all_routes=True, cache=cache
     )
+    routes = Directory()
     pred = np.interp(sta["dist"], *table)
     options, usable, selected = {}, {}, {}
     for i in range(len(pred)):
         options.setdefault((sta["net"][i], sta["sta"][i]), []).append(i)
-    for choices in options.values():
+    for (net, code), choices in options.items():
         choices.sort(
             key=lambda i: (
                 ("HHZ", "BHZ").index(sta["cha"][i]),
                 location_rank(sta["loc"][i]),
                 sta["loc"][i],
-                center_name(sta["client"][i]) != "earthscope",
+                routes.route_rank(net, code, sta["client"][i]),
                 sta["client"][i],
             )
         )
-    # A datacenter redirect or alias is one route for the two-attempt allowance.
+    # A datacenter redirect or alias is one route.
     for site, choices in options.items():
         unique = {}
         for i in choices:
             unique.setdefault((station_id(sta, i), center_name(sta["client"][i])), i)
         options[site] = list(unique.values())
+    order = request_tiers(sta, [choices[0] for choices in options.values()])
+    first = {site: choices[0] for site, choices in options.items()}
     past, sources, verified_windows = read_index(directory)
-    counts = dict(
-        wanted=len(options),
-        in_cache=0,
-        requested=0,
-        received=0,
-        nodata=0,
-        errors=0,
-        deferred=0,
-    )
+
+    def window(i):
+        arrival = ev["time"] + float(pred[i])
+        return arrival - T_BEFORE_P, arrival + t_end + T_AFTER_END
+
+    def covers(entry, t1, t2):
+        return UTCDateTime(entry[0]) <= t1 + 1 and UTCDateTime(entry[1]) >= t2 - 1
+
+    # Channels that a data center answered with "no data", with the windows asked.
+    from collections import defaultdict
+
+    no_data_windows = defaultdict(list)
+    for (sid, route), entry in past.items():
+        if entry[2] == "nodata":
+            no_data_windows[sid].append(entry)
+    no_data = set()
+    outcome = {}
+    last = {}
+    sent_now = set()
+    attempted = set()
     rounds = 0
-    errors = set()
-    # At each pass try the next choice at every station still missing data.
-    for rank in range(max(map(len, options.values()), default=0)):
+    timed_out = False
+    while not timed_out:
         groups = {}
         for station, choices in options.items():
-            if station in selected or rank >= len(choices):
+            if station in selected:
                 continue
-            i = choices[rank]
-            sid, host = station_id(sta, i), sta["client"][i]
-            arrival = ev["time"] + float(pred[i])
-            t1, t2 = arrival - T_BEFORE_P, arrival + t_end + T_AFTER_END
-            if sid not in usable:
-                # A successful FDSN index entry records coverage and response already
-                # checked before the two files were committed. Older unindexed
-                # inputs still need their MiniSEED epochs inspected.
-                known = verified_windows.get(sid)
-                retained = (known and known[0] <= t1 and known[1] >= t2) and all(
-                    p.is_file() and p.stat().st_size
-                    for p in (
-                        directory / "waveforms" / (sid + ".mseed"),
-                        directory / "stations" / (sid + ".xml"),
+            for i in choices:
+                sid, host = station_id(sta, i), sta["client"][i]
+                t1, t2 = window(i)
+                if sid in no_data or any(covers(e, t1, t2) for e in no_data_windows.get(sid, ())):
+                    no_data.add(sid)
+                    continue
+                if (sid, center_name(host)) in attempted:
+                    continue
+                if sid not in usable:
+                    # A successful FDSN index entry records coverage and response already
+                    # checked before the two files were committed. Older unindexed
+                    # inputs still need their MiniSEED epochs inspected.
+                    known = verified_windows.get(sid)
+                    retained = (known and known[0] <= t1 and known[1] >= t2) and all(
+                        p.is_file() and p.stat().st_size
+                        for p in (
+                            directory / "waveforms" / (sid + ".mseed"),
+                            directory / "stations" / (sid + ".xml"),
+                        )
                     )
+                    usable[sid] = retained or cached_p(
+                        directory,
+                        sid,
+                        t1 + T_BEFORE_P - T_GAP_BEFORE,
+                        t2 - T_AFTER_END + T_GAP_AFTER_END,
+                    )
+                if usable[sid]:
+                    selected[station] = i
+                    outcome[station] = "in_cache"
+                    break
+                if cache_only:
+                    break
+                attempted.add((sid, center_name(host)))
+                groups.setdefault(host, []).append(
+                    (station, i, (sta["net"][i], sta["sta"][i], sta["loc"][i], sta["cha"][i], t1, t2))
                 )
-                usable[sid] = retained or cached_p(
-                    directory,
-                    sid,
-                    arrival - T_GAP_BEFORE,
-                    arrival + t_end + T_GAP_AFTER_END,
-                )
-            if usable[sid]:
-                selected[station] = i
-                counts["in_cache"] += 1
-                continue
-            old = past.get((sid, host))
-            if (
-                old
-                and old[2] == "nodata"
-                and UTCDateTime(old[0]) <= t1 + 1
-                and UTCDateTime(old[1]) >= t2 - 1
-            ):
-                continue
-            if cache_only:
-                errors.add(station)
-                continue
-            groups.setdefault(host, []).append(
-                (
-                    station,
-                    i,
-                    (
-                        sta["net"][i],
-                        sta["sta"][i],
-                        sta["loc"][i],
-                        sta["cha"][i],
-                        t1,
-                        t2,
-                    ),
-                )
-            )
-        if groups:
-            groups={host:distribute_station_requests(batch,sta) for host,batch in groups.items()}
-            rounds += 1
+                break
+        if not groups:
+            break
+        rounds += 1
+        for host in groups:
+            groups[host].sort(key=lambda entry: order.get(first[entry[0]], 0))
+        lines = []
         if hasattr(cache, "run"):
             for host in list(groups):
                 try:
@@ -804,10 +948,10 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
                     if cache.preflight not in (None, "verified"):
                         raise DownloadStopped(cache.preflight)
                     cache.run.queue.check_block(center_name(host), cache.run)
-                except DownloadStopped:
-                    deferred = groups.pop(host)
-                    counts["deferred"] += len(deferred)
-                    errors.update(site for site, _, _ in deferred)
+                except DownloadStopped as stop:
+                    kind = stop_outcome(stop)
+                    for station, i, row in groups.pop(host):
+                        lines.append((station, i, kind, host))
         for host, batch, results, log in download_batches(groups, directory, cache):
             with exclusive(directory / "index.lock"):
                 with (directory / "waveforms/index.txt").open("a") as out:
@@ -815,18 +959,47 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
                 with (directory / "request_log.txt").open("a") as out:
                     out.writelines(log)
             for (station, i, _), line in zip(batch, results, strict=True):
-                sid, t1, t2, outcome, route = line.split()[:5]
-                past[sid, route] = (t1, t2, outcome)
-                counts["requested"] += 1
-                counts[
-                    {"ok": "received", "nodata": "nodata", "error": "errors"}[outcome]
-                ] += 1
-                if outcome == "ok":
+                sid, t1, t2, result, route = line.split()[:5]
+                past[sid, route] = (t1, t2, result)
+                lines.append((station, i, result, route))
+                if result == "ok":
                     usable[sid] = True
                     sources[sid] = route
-                    selected[station] = i
-                elif outcome == "error":
-                    errors.add(station)
+        for station, i, result, route in lines:
+            sid = station_id(sta, i)
+            last[station] = result
+            if result in ("ok", "nodata", "error", "cutoff"):
+                sent_now.add(station)
+            if result == "ok":
+                selected[station] = i
+                outcome[station] = "received"
+            elif result == "nodata":
+                no_data.add(sid)
+            elif result in ("timelimit", "cutoff"):
+                timed_out = True
+    # Classify every candidate station for this pass.
+    for station, choices in options.items():
+        if station in outcome:
+            continue
+        open_routes = [
+            i for i in choices
+            if station_id(sta, i) not in no_data
+        ]
+        if not open_routes:
+            outcome[station] = "no_data"
+        elif timed_out and (
+            last.get(station) in (None, "timelimit")
+            or any((station_id(sta, i), center_name(sta["client"][i])) not in attempted
+                   for i in open_routes)
+        ):
+            outcome[station] = (
+                "cut_off_at_time_limit" if last.get(station) == "cutoff"
+                else "not_requested_time_budget"
+            )
+        elif last.get(station) == "cutoff":
+            outcome[station] = "cut_off_at_time_limit"
+        else:
+            outcome[station] = "provider_error"
     lines = ["net\tsta\tloc\tcha\tlat\tlon\tprovider\twaveform_source"]
     for station, i in sorted(selected.items()):
         lines.append(
@@ -847,7 +1020,23 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
             )
         )
     atomic(directory / "selected_channels.tsv", ("\n".join(lines) + "\n").encode())
-    counts["unresolved_stations"] = len(errors - selected.keys())
+    rows = ["net\tsta\tlat\tlon\tdistance_deg\tazimuth_deg\toutcome\tlast_request"]
+    for station in sorted(options):
+        i = first[station]
+        rows.append("\t".join(map(str, (
+            *station, sta["lat"][i], sta["lon"][i], round(float(sta["dist"][i]), 2),
+            round(float(sta["az"][i]), 2), outcome[station], last.get(station, "-"),
+        ))))
+    atomic(directory / "station_outcomes.tsv", ("\n".join(rows) + "\n").encode())
+    if sent is not None:
+        sent.update(sent_now)
+    counts = dict(wanted=len(options), requested=len(sent_now))
+    for name in OUTCOMES:
+        counts[name] = sum(v == name for v in outcome.values())
+    counts["unresolved_stations"] = sum(
+        v in ("provider_error", "cut_off_at_time_limit", "not_requested_time_budget")
+        for v in outcome.values()
+    )
     counts["usable_stations"] = len(selected)
     if cache is not None:
         counts.update(cache.run.receipt())

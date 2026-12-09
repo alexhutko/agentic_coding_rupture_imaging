@@ -93,6 +93,13 @@ def update():
         if not weekly.exists():
             args += ["--test-end", str(week)]
         py = str(STATE / "science-env/bin/python")
+        # The reporting job runs from atd with a small environment. The resource
+        # guard needs the owner's systemd user bus to limit the job.
+        env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1")
+        runtime = Path("/run/user") / str(os.getuid())
+        if (runtime / "bus").is_socket():
+            env.setdefault("XDG_RUNTIME_DIR", str(runtime))
+            env.setdefault("DBUS_SESSION_BUS_ADDRESS", "unix:path=" + str(runtime / "bus"))
         result = subprocess.run(
             [
                 "nice",
@@ -112,7 +119,7 @@ def update():
             ],
             cwd=REPO,
             check=False,
-            env=dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1"),
+            env=env,
         )
         if result.returncode:
             write(
@@ -129,9 +136,13 @@ def update():
             (work / "control_minutes.tsv").read_bytes(),
             0o644,
         )
+        for name in ("station_directory.tsv", "center_speed.tsv"):
+            write(target / name, (work / name).read_bytes(), 0o644)
         files = [
             target / "daily_expected_stations.tsv",
             target / "daily_control_minutes.tsv",
+            target / "station_directory.tsv",
+            target / "center_speed.tsv",
         ]
         weekly_report = not weekly.exists()
         with file_lock(STATE / "working-decisions.lock"):

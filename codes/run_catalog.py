@@ -34,6 +34,24 @@ def event(row):
     )
 
 
+TIME_LIMITED = ("event acquisition budget reached", "time budget reached")
+
+
+def needs_acquisition(directory):
+    """True when an earthquake has no finished search, or its last search
+    stopped on the download time limit with stations still unrequested."""
+    finished = Path(directory) / "acquisition.tsv"
+    if not finished.is_file():
+        return True
+    fields = dict(
+        line.split("\t", 1) for line in finished.read_text().splitlines()[1:] if "\t" in line
+    )
+    return (
+        fields.get("download_stop", "").strip() in TIME_LIMITED
+        or fields.get("coverage", "").strip() in TIME_LIMITED
+    )
+
+
 def prepare(job):
     import bp_data
     import bp_params
@@ -49,10 +67,11 @@ def prepare(job):
     # Hold one event lock through publication. A waiting duplicate checks the
     # finished receipt before starting its own clock or contacting any center.
     with exclusive(directory / "acquisition.lock"):
-        if stage == "prepare" and finished.is_file():
+        if stage == "prepare" and not needs_acquisition(directory):
             return True
         if (
             stage == "prepare"
+            and not finished.is_file()
             and previous.is_file()
             and (directory / "selected_channels.tsv").is_file()
         ):
@@ -69,6 +88,7 @@ def prepare(job):
                     release="completed previous search; outstanding providers recorded",
                 )
                 return True
+        resumed = finished.is_file()
         from download_queue import RequestQueue, DownloadRun
         from federated import Cache, wait_for_catalog_service
 
@@ -96,11 +116,15 @@ def prepare(job):
                 flush=True,
             )
             return False
-        cache = Cache(
-            ROOT.parent / "data/restart/fdsn",
-            event=ev["id"],
-            run=DownloadRun(ev["id"], queue),
-        )
+
+        def new_cache():
+            return Cache(
+                ROOT.parent / "data/restart/fdsn",
+                event=ev["id"],
+                run=DownloadRun(ev["id"], queue),
+            )
+
+        cache = new_cache()
         try:
             channels = ("HHZ", "BHZ")
             # Compute direct P before the network clock starts. A previously
@@ -115,17 +139,14 @@ def prepare(job):
             if stage == "inventory":
                 cache.write_receipts(directory)
                 return True
-            totals, rounds = bp_data.acquire_observations(
-                ev, 30, 90, channels, directory, (distance, tt), par["t_end"], cache
+            totals, _ = bp_data.acquire_in_passes(
+                ev, 30, 90, channels, directory, (distance, tt), par["t_end"], new_cache
             )
             fields = dict(
-                search_version=4,
+                search_version=5,
                 attempt=attempt,
+                resumed_after_time_limit=int(resumed),
                 waveforms_on_disk=len(list((directory / "waveforms").glob("*.mseed"))),
-                rounds=rounds,
-                coverage="provider failures outstanding"
-                if totals["unresolved_stations"] or cache.routing_errors
-                else "search complete",
                 **totals,
             )
             if cache.routing_errors:
@@ -136,14 +157,14 @@ def prepare(job):
         except Exception as err:
             traceback.print_exc()
             fields = dict(
-                search_version=4,
+                search_version=5,
                 attempt=attempt,
                 coverage="acquisition failed",
                 reason=str(err).splitlines()[0][:240],
                 earthscope_preflight=cache.preflight or "no live request",
                 **cache.run.receipt(),
             )
-        cache.write_receipts(directory)
+            cache.write_receipts(directory)
         fields["utc"] = datetime.now(timezone.utc).isoformat()
         status(previous, **fields)
         if stage == "prepare":
@@ -551,11 +572,8 @@ def main():
         # A fresh process for each earthquake releases ObsPy memory and picks up
         # code updates without interrupting the other events' acquisition budgets.
         if args.stage == "prepare":
-            rows = [
-                row
-                for row in rows
-                if not (CACHE / row["event_name"] / "acquisition.tsv").is_file()
-            ]
+            # New earthquakes, and earthquakes whose last search ran out of time.
+            rows = [row for row in rows if needs_acquisition(CACHE / row["event_name"])]
 
         def acquire_one(row):
             return (

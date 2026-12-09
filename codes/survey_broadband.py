@@ -126,7 +126,9 @@ def inventory(root, days, out):
                 float(r["latitude"]),
                 float(r["longitude"]),
             )
-            answer.setdefault((*site, ES), True)
+            # Use the archive that actually returned the station, not EarthScope by default.
+            archive = archive_root(r.get("returned_by") or ES) or ES
+            answer.setdefault((*site, archive), True)
     write_table(out / "inventory.tsv", FIELDS, sorted(answer))
     c.write_receipts(out / "metadata")
     if not answer:
@@ -156,9 +158,15 @@ def arrange(rows):
     return sites, order
 
 
-def minute(root, out, day, hour, factor, sites, order, batch=48, *,
-           minute_of_hour=None):
-    """Request a minute on HHZ and BHZ, trying EarthScope before the other archives."""
+def minute(root, out, day, hour, factor, sites, order, batch=200, *,
+           minute_of_hour=None, directory=None):
+    """Request a minute on HHZ and BHZ, trying EarthScope before the other archives.
+
+    EarthScope is offered the stations it routes, the stations it returned in
+    the latest station directory, and stations the directory has not seen.
+    Other archives are offered only the stations routed to them. The search
+    waits for one of the host's download turns, like an earthquake.
+    """
     clock = f"{hour:02d}" if minute_of_hour is None else f"{hour:02d}{minute_of_hour:02d}"
     name = f"{day}_{clock}UTC_{factor}x"
     path = out / name
@@ -171,6 +179,15 @@ def minute(root, out, day, hour, factor, sites, order, batch=48, *,
     write_table(path / "search_limits.tsv",
                 ("factor", "connect_s", "idle_read_s", "request_deadline_s", "global_stall_s", "search_budget_s", "finish_grace_s"),
                 [(factor, 10 * factor, 20 * factor, 40 * factor, run.stall, run.budget, run.grace)])
+    with c.run.queue.download_turn(c.run):
+        return _minute(c, path, name, day, hour, factor, sites, order, batch,
+                       minute_of_hour, directory)
+
+
+def _minute(c, path, name, day, hour, factor, sites, order, batch, minute_of_hour, directory):
+    from station_directory import Directory
+
+    known = directory if directory is not None else Directory()
     c.verify_earthscope()
     start = UTCDateTime(day) + 3600 * hour + 60 * (minute_of_hour or 0)
     end = start + 60
@@ -215,12 +232,20 @@ def minute(root, out, day, hour, factor, sites, order, batch=48, *,
                 for k in entries:
                     tries[host, k] += 1
 
+    def offered(site, host, r):
+        if r["provider"] == host:
+            return True
+        if host != ES:
+            return False
+        centers = known.returned.get(site, set())
+        return not centers or "earthscope" in centers
+
     def channels(site, host):
         return sorted(
             {
                 (site[0], site[1], r["location"], r["channel"])
                 for r in sites[site]
-                if host == ES or r["provider"] == host
+                if offered(site, host, r)
             },
             key=lambda k: (k[3] != "HHZ", k[2] not in ("--", "00"), k),
         )

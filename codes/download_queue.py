@@ -31,13 +31,46 @@ CONNECT_TIMEOUT = 10.0
 READ_TIMEOUT = 20.0
 REQUEST_DEADLINE = 40.0
 ROUTE_READ_TIMEOUT = 60.0
+# The stall and budget clocks count only time while at least one of this
+# earthquake's own requests is in flight. Waiting behind other earthquakes for
+# a slot at a data center does not use them.
 STALL = 60.0
 BUDGET = 280.0
 GRACE = 20.0
+# Earthquakes allowed to download at the same time on this host. Others wait
+# their turn before their first waveform request.
+EVENT_SLOTS = int(os.environ.get("RUPTURE_DOWNLOAD_EVENTS", "2"))
+# A safety limit on the wall-clock length of one pass, including waits.
+PASS_WALL_LIMIT = 1800.0
+
+# Host names whose TLS certificate names a different host for the same service.
+# Requests to the left-hand name fail certificate verification.
+CERTIFICATE_HOSTS = {"eida-service.koeri.boun.edu.tr": "eida.koeri.boun.edu.tr"}
 
 
 class DownloadStopped(requests.RequestException):
-    """Admission or an active request stopped under the operator's limits."""
+    """Admission or an active request stopped under the operator's limits.
+
+    ``sent`` records whether the request had already been transmitted. A
+    request stopped while waiting for a slot was never sent to the data center.
+    """
+
+    sent = False
+
+
+class ConfigurationError(requests.RequestException):
+    """The request could not be made as configured (for example a certificate
+    that names another host). This is not an outage at the data center."""
+
+
+def certified_url(url):
+    """Replace a host name with the name its data center's certificate covers."""
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower()
+    if host in CERTIFICATE_HOSTS:
+        netloc = parts.netloc.replace(parts.hostname, CERTIFICATE_HOSTS[host])
+        return parts._replace(netloc=netloc).geturl()
+    return url
 
 
 def center_name(url):
@@ -119,6 +152,9 @@ class RequestQueue:
             db.execute(
                 "CREATE TABLE IF NOT EXISTS health (center TEXT PRIMARY KEY, failures INTEGER)"
             )
+            db.execute("""CREATE TABLE IF NOT EXISTS turns (
+                       run TEXT PRIMARY KEY, event TEXT, pid INTEGER, identity TEXT,
+                       queued REAL, admitted REAL)""")
             self.prune(db)
             self.show(db)
 
@@ -140,13 +176,14 @@ class RequestQueue:
 
     @staticmethod
     def prune(db):
-        for pid, identity in db.execute(
-            "SELECT DISTINCT pid,identity FROM requests"
-        ).fetchall():
-            if process_start(pid) != identity:
-                db.execute(
-                    "DELETE FROM requests WHERE pid=? AND identity=?", (pid, identity)
-                )
+        for table in ("requests", "turns"):
+            for pid, identity in db.execute(
+                f"SELECT DISTINCT pid,identity FROM {table}"
+            ).fetchall():
+                if process_start(pid) != identity:
+                    db.execute(
+                        f"DELETE FROM {table} WHERE pid=? AND identity=?", (pid, identity)
+                    )
 
     def show(self, db):
         rows = db.execute("""SELECT CASE WHEN started IS NULL THEN 'waiting' ELSE 'active' END,
@@ -161,9 +198,21 @@ class RequestQueue:
                 print(
                     "# UTC",
                     utc(now),
-                    "| global starts >= 0.1 s apart | <= 3 active per center",
+                    "| global starts >= 0.1 s apart | <= 3 active per center"
+                    f" | <= {EVENT_SLOTS} earthquakes downloading",
                     file=f,
                 )
+                for event, admitted, queued in db.execute(
+                    "SELECT event,admitted,queued FROM turns ORDER BY admitted IS NULL, queued"
+                ):
+                    print(
+                        "# earthquake",
+                        event,
+                        "downloading since " + utc(admitted)
+                        if admitted
+                        else "waiting for a download turn since " + utc(queued),
+                        file=f,
+                    )
                 health = db.execute(
                     "SELECT failures FROM health WHERE center='earthscope'"
                 ).fetchone()
@@ -271,6 +320,47 @@ class RequestQueue:
             fcntl.flock(handle, fcntl.LOCK_SH)
             with closing(sqlite3.connect(self.db, timeout=5)) as db:
                 yield db
+
+    @contextmanager
+    def download_turn(self, run):
+        """Hold one of EVENT_SLOTS host-wide download turns for this earthquake.
+
+        A turn is an exclusive lock on a small file, released when the block
+        ends or the process exits. The earthquake's network clocks do not run
+        while it waits. The waiting and admitted earthquakes are listed in
+        current_download_requests.
+        """
+        handle = None
+        waiting_since = time.time()
+        with self.transaction() as db:
+            db.execute(
+                "INSERT OR REPLACE INTO turns VALUES(?,?,?,?,?,?)",
+                (run.token, run.event, self.pid, self.identity, waiting_since, None),
+            )
+            self.show(db)
+        try:
+            while handle is None:
+                for i in range(max(1, EVENT_SLOTS)):
+                    candidate = self.mutex.with_name(f"event-turn-{i}.lock").open("a")
+                    try:
+                        fcntl.flock(candidate, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                        handle = candidate
+                        break
+                    except BlockingIOError:
+                        candidate.close()
+                if handle is None:
+                    time.sleep(0.5)
+            run.turn_wait_s += time.time() - waiting_since
+            with self.transaction() as db:
+                db.execute("UPDATE turns SET admitted=? WHERE run=?", (time.time(), run.token))
+                self.show(db)
+            yield
+        finally:
+            if handle is not None:
+                handle.close()
+            with self.transaction() as db:
+                db.execute("DELETE FROM turns WHERE run=?", (run.token,))
+                self.show(db)
 
     def check_block(self, center, run, service=None):
         with self.reader() as db:
@@ -417,7 +507,18 @@ class RequestQueue:
 
 
 class DownloadRun:
-    """One earthquake, across all its providers, redirects, retries and diagnostics."""
+    """One earthquake (or one pass for it), across all its providers, redirects,
+    retries and diagnostics.
+
+    Two clocks limit a pass, and both count only *network time*: seconds during
+    which at least one of this run's requests is in flight. Time spent waiting
+    for a download turn, for a slot behind other earthquakes, or on local work
+    does not count.
+
+    * stall: stop when ``stall`` seconds of network time pass without new data.
+    * budget: start no new request after ``budget`` seconds of network time.
+      A request in flight may continue for ``grace`` seconds more.
+    """
 
     def __init__(
         self,
@@ -427,19 +528,28 @@ class DownloadRun:
         stall=STALL,
         budget=BUDGET,
         grace=GRACE,
+        wall_limit=PASS_WALL_LIMIT,
     ):
         self.event = str(event)
         self.token = uuid4().hex
         self.campaign = os.environ.get("RUPTURE_DOWNLOAD_RUN") or self.token
         self.created = time.time()
         self.created_monotonic = time.monotonic()
-        self.started = self.last_data = self.last_exchange = None
+        self.started = None
         self.history = []
         self.stall, self.budget, self.grace = stall, budget, grace
+        self.wall_limit = wall_limit
         self.errors = {}
+        self.configuration = {}
         self.stopped = ""
         self.bytes = 0
         self.starts = 0
+        self.turn_wait_s = 0.0
+        self.slot_wait_s = 0.0
+        self._active = 0
+        self._active_since = None
+        self._network = 0.0
+        self._data_mark = 0.0
         self._queue = queue
         self._lock = Lock()
         self._first_earthscope = None
@@ -452,42 +562,76 @@ class DownloadRun:
             return self._queue
 
     def begin(self):
-        """Start the event network limits on its first live lookup, including queue wait."""
+        """Note the first live exchange. The clocks start with the first request in flight."""
         with self._lock:
             if self.started is None:
-                self.started = self.last_data = time.monotonic()
+                self.started = time.monotonic()
+
+    def _network_time(self, now):
+        return self._network + (now - self._active_since if self._active else 0.0)
+
+    def network_time(self):
+        with self._lock:
+            return self._network_time(time.monotonic())
+
+    def request_started(self):
+        with self._lock:
+            if self._active == 0:
+                self._active_since = time.monotonic()
+            self._active += 1
+
+    def request_finished(self):
+        with self._lock:
+            self._active -= 1
+            if self._active == 0:
+                self._network += time.monotonic() - self._active_since
+                self._active_since = None
 
     def finished_request(self, record):
         with self._lock:
             self.history.append(record)
-            self.last_exchange = time.monotonic()
+            if "wait_s" in record:
+                self.slot_wait_s += float(record["wait_s"])
 
     def check(self, center=None, active=False):
         now = time.monotonic()
         with self._lock:
+            network = self._network_time(now)
             if (
                 self.started is not None
                 and not self.stopped
-                and now - self.last_data >= self.stall
+                and network - self._data_mark >= self.stall
             ):
-                self.stopped = "no data from any center for %g s" % self.stall
+                self.stopped = "no data from any center for %g s of network time" % self.stall
             if self.stopped:
                 raise DownloadStopped(self.stopped)
-            if self.started is not None and now - self.started >= self.budget + (
-                self.grace if active else 0
-            ):
+            if network >= self.budget + (self.grace if active else 0):
                 raise DownloadStopped("event acquisition budget reached")
+            if (
+                self.started is not None
+                and self.wall_limit
+                and now - self.started >= self.wall_limit
+            ):
+                raise DownloadStopped("pass wall-clock limit reached")
+            if center in self.configuration:
+                raise DownloadStopped(f"{center}: {self.configuration[center]}")
             if self.errors.get(center, 0) >= 3:
                 raise DownloadStopped(f"{center}: three request errors in this event")
 
     def received(self, n):
         with self._lock:
-            self.last_data = time.monotonic()
+            self._data_mark = self._network_time(time.monotonic())
             self.bytes += n
 
     def error(self, center):
         with self._lock:
             self.errors[center] = self.errors.get(center, 0) + 1
+
+    def misconfigured(self, center, reason):
+        """Record a configuration problem. The center is skipped for this run,
+        and the problem does not count as a data-center failure."""
+        with self._lock:
+            self.configuration.setdefault(center, reason)
 
     def admitted(self, center, kind):
         with self._lock:
@@ -501,31 +645,30 @@ class DownloadRun:
 
     def receipt(self):
         now = time.monotonic()
-        elapsed = (
-            0.0
-            if self.started is None
-            else (self.last_exchange or self.started) - self.started
-        )
-        if self.stopped and self.started is not None:
-            elapsed = max(
-                elapsed,
-                min(now - self.started, self.last_data - self.started + self.stall),
-            )
+        with self._lock:
+            network = self._network_time(now)
+        budget_reached = network >= self.budget
         return dict(
             event_elapsed_s=round(now - self.created_monotonic, 1),
-            download_elapsed_s=round(elapsed, 1),
+            download_elapsed_s=round(network, 1),
+            turn_wait_s=round(self.turn_wait_s, 1),
+            slot_wait_s=round(self.slot_wait_s, 1),
             http_request_starts=self.starts,
             http_bytes_received=self.bytes,
             download_stop=self.stopped
             or (
                 "event acquisition budget reached"
-                if self.started is not None and now - self.started >= self.budget
+                if budget_reached
                 else "available routes exhausted"
                 if self.starts
                 else "no live exchanges"
             ),
             provider_errors=", ".join(
                 f"{h}={n}" for h, n in sorted(self.errors.items())
+            )
+            or "none",
+            configuration_errors=" | ".join(
+                f"{h}: {r}" for h, r in sorted(self.configuration.items())
             )
             or "none",
         )

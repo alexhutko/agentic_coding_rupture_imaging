@@ -8,9 +8,11 @@ same bytes. Federated discovery replies give channel epochs and provider routes.
 from collections import defaultdict
 from threading import Lock
 from download_queue import (
+    ConfigurationError,
     DownloadRun,
     DownloadStopped,
     center_name,
+    certified_url,
     utc,
     CONNECT_TIMEOUT,
     READ_TIMEOUT,
@@ -189,6 +191,8 @@ async def transfer(url, params, payload, kind, run, count):
                 return reply
 
     with run.queue.slot(run, center, kind, count):
+        # Network time for this earthquake runs only while a request is in flight.
+        run.request_started()
         request = asyncio.create_task(read_reply())
         try:
             while not request.done():
@@ -202,11 +206,14 @@ async def transfer(url, params, payload, kind, run, count):
             return reply
         except Exception as exc:
             record["outcome"] = str(exc) or type(exc).__name__
+            if isinstance(exc, DownloadStopped):
+                exc.sent = began is not None
             raise
         finally:
             if not request.done():
                 request.cancel()
             await asyncio.gather(request, return_exceptions=True)
+            run.request_finished()
             if began is not None:
                 record.update(
                     finished_utc=utc(time.time()),
@@ -221,11 +228,18 @@ def exchange(url, params=None, payload=None, *, run, kind, count=0):
     import aiohttp
 
     for _ in range(6):
+        url = certified_url(url)
         center = center_name(url)
         try:
             response = asyncio.run(transfer(url, params, payload, kind, run, count))
         except DownloadStopped:
             raise
+        except aiohttp.ClientConnectorCertificateError as exc:
+            # The address does not match the center's certificate. Skip that
+            # center for this run without counting a data-center failure.
+            reason = f"certificate does not cover {urlsplit(url).hostname}"
+            run.misconfigured(center, reason)
+            raise ConfigurationError(f"{center}: {reason}") from exc
         except (aiohttp.ClientError, TimeoutError, OSError) as exc:
             run.error(center)
             raise requests.RequestException(
@@ -419,18 +433,27 @@ class Cache:
                     self.unavailable["earthscope"] = "EarthScope preflight: " + str(exc)
                     raise DownloadStopped(self.unavailable["earthscope"]) from exc
 
-    def write_receipts(self, directory):
-        """List actual exchanges and diagnostic waveform minutes for this earthquake."""
+    def write_receipts(self, directory, passes=None):
+        """List actual exchanges and diagnostic waveform minutes for this earthquake.
+
+        With ``passes`` (this cache and the earlier passes' caches, in order),
+        the tables combine every pass and number each row by its pass.
+        """
+        caches = list(passes) if passes else [self]
+        probes, history = [], []
+        for number, cache in enumerate(caches, 1):
+            probes += [dict(row, acquisition_pass=number) for row in cache.probes]
+            history += [dict(row, acquisition_pass=number) for row in cache.run.history]
         tables = [
             (
                 "download_checks.tsv",
-                "utc purpose provider control waveform_http result availability_http availability_rows availability_error",
-                self.probes,
+                "acquisition_pass utc purpose provider control waveform_http result availability_http availability_rows availability_error",
+                probes,
             ),
             (
                 "download_requests.tsv",
-                "started_utc headers_utc finished_utc center service channels status bytes wait_s elapsed_s request_headers_s response_headers_s max_payload_idle_s outcome",
-                sorted(self.run.history, key=lambda row: row["started_utc"]),
+                "acquisition_pass started_utc headers_utc finished_utc center service channels status bytes wait_s elapsed_s request_headers_s response_headers_s max_payload_idle_s outcome",
+                sorted(history, key=lambda row: (row["acquisition_pass"], row["started_utc"])),
             ),
         ]
         for name, fields, rows in tables:

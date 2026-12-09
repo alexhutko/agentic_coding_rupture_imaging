@@ -207,10 +207,15 @@ def observations(ev, directory, ids, data_cache, model_cache, offline, other_arc
                     seen.add(identity)
         table(directory / name, keys, wanted)
     # Acquisition checks both continuous P and StationXML coverage at the aftershock epoch.
+    from contextlib import nullcontext
+
+    # A live aftershock request takes one of the host's download turns, like a mainshock.
+    turn = nullcontext() if offline else cache.run.queue.download_turn(cache.run)
     try:
-        bp_data.acquire_observations(
-            ev, 30, 90, ("HHZ", "BHZ"), directory, travel, 10.0, cache, cache_only=offline
-        )
+        with turn:
+            bp_data.acquire_observations(
+                ev, 30, 90, ("HHZ", "BHZ"), directory, travel, 10.0, cache, cache_only=offline
+            )
     finally:
         cache.write_receipts(directory)
     sta, _ = bp_data.find_stations(

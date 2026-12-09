@@ -347,3 +347,60 @@ class DownloadTests(unittest.TestCase):
         self.assertEqual(
             calls, ["control", "archive", "archive", "control", "archive", "archive"]
         )
+
+
+class NetworkTimeTests(unittest.TestCase):
+    """The download clocks count only time with this earthquake's request in flight."""
+
+    setUp = DownloadTests.setUp
+    send = DownloadTests.send
+
+    def test_waiting_behind_other_earthquakes_uses_no_network_time(self):
+        # Three other earthquakes hold every slot at this center for ~0.45 s.
+        others = [DownloadRun(f"other-{i}", self.q) for i in range(3)]
+        patient = DownloadRun("patient", self.q, stall=5, budget=0.3, grace=0.1)
+        with ThreadPoolExecutor(4) as pool:
+            busy = [pool.submit(self.send, "/busy", run) for run in others]
+            time.sleep(0.15)
+            reply = pool.submit(self.send, "/ok", patient).result(timeout=10)
+            for job in busy:
+                job.result(timeout=10)
+        self.assertEqual(reply.content, b"sample")
+        self.assertGreater(patient.slot_wait_s, 0.2)
+        self.assertLess(patient.network_time(), 0.3)
+
+    def test_at_most_two_earthquakes_download_at_once(self):
+        import download_queue
+
+        active, peak, lock = [0], [0], threading.Lock()
+
+        def quake(i):
+            run = DownloadRun(f"turn-{i}", self.q)
+            with self.q.download_turn(run):
+                with lock:
+                    active[0] += 1
+                    peak[0] = max(peak[0], active[0])
+                time.sleep(0.3)
+                with lock:
+                    active[0] -= 1
+            return run.turn_wait_s
+
+        with patch.object(download_queue, "EVENT_SLOTS", 2), ThreadPoolExecutor(5) as pool:
+            waits = list(pool.map(quake, range(5)))
+        self.assertEqual(peak[0], 2)
+        self.assertGreater(max(waits), 0.25)
+        self.assertNotIn("turn-", self.q.display.read_text())
+
+    def test_certificate_host_and_configuration_errors(self):
+        from download_queue import certified_url
+
+        self.assertEqual(
+            certified_url("https://eida-service.koeri.boun.edu.tr/fdsnws/dataselect/1/query"),
+            "https://eida.koeri.boun.edu.tr/fdsnws/dataselect/1/query",
+        )
+        self.assertEqual(certified_url(self.url + "/ok"), self.url + "/ok")
+        self.run_.misconfigured("koeri", "certificate does not cover the host")
+        with self.assertRaisesRegex(DownloadStopped, "certificate"):
+            self.run_.check("koeri")
+        self.assertEqual(self.run_.errors, {})
+        self.assertIn("koeri: certificate", self.run_.receipt()["configuration_errors"])

@@ -37,7 +37,7 @@ def fetch_minute(cache, work, day, clock, factor, sites, stations):
             factor,
             sites,
             stations,
-            batch=96,
+            batch=200,
             minute_of_hour=mi,
         )
     return read_table(path)
@@ -82,6 +82,13 @@ def run(today, work, cache, test_end=None):
         raise RuntimeError(
             "None of the four control minutes returned waveform samples."
         )
+    # Which archive returned each station, and how quickly each archive answered.
+    from station_directory import build
+
+    build(
+        [work / f"{day}_{clock // 60:02d}{clock % 60:02d}UTC_10x" for day, clock in controls],
+        work,
+    )
     roster = sorted(returned)
     rows = []
     for sta in roster:

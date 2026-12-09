@@ -1057,15 +1057,16 @@ def write_summary(filename, ev, par, run, results):
     )
     c = run["download"]
     add(
-        "  waveforms: wanted %d, already in cache at the start %d, requested %d, received %d, no data %d, "
-        "request errors %d"
+        "  stations: %d candidates, %d already on disk, %d requested, %d received, %d no data, "
+        "%d provider errors, %d not requested before the time limit"
         % (
             c["wanted"],
             c["in_cache"],
             c["requested"],
             c["received"],
-            c["nodata"],
-            c["errors"],
+            c.get("no_data", c.get("nodata", 0)),
+            c.get("provider_error", c.get("errors", 0)),
+            c.get("not_requested_time_budget", 0),
         )
     )
     add(
