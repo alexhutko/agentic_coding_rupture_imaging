@@ -550,6 +550,9 @@ class DownloadRun:
         self.starts = 0
         self.turn_wait_s = 0.0
         self.slot_wait_s = 0.0
+        # The stall limit grows with the largest requests in use, like the
+        # per-request limits (see REFERENCE_ROWS).
+        self.stall_scale = 1.0
         self._active = 0
         self._active_since = None
         self._network = 0.0
@@ -604,9 +607,12 @@ class DownloadRun:
             if (
                 self.started is not None
                 and not self.stopped
-                and network - self._data_mark >= self.stall
+                and network - self._data_mark >= self.stall * self.stall_scale
             ):
-                self.stopped = "no data from any center for %g s of network time" % self.stall
+                self.stopped = (
+                    "no data from any center for %g s of network time"
+                    % (self.stall * self.stall_scale)
+                )
             if self.stopped:
                 raise DownloadStopped(self.stopped)
             if network >= self.budget + (self.grace if active else 0):

@@ -704,6 +704,10 @@ def download_batches(groups, directory, cache):
         sizes = {}
         if run is not None:
             run.batch_sizes = sizes
+    if run is not None and hasattr(run, "stall_scale"):
+        from download_queue import REFERENCE_ROWS
+
+        run.stall_scale = max(1.0, CHUNK / REFERENCE_ROWS)
     running = {}
     capacity = {h: 0 for h in hosts}
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -926,6 +930,31 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
     while not timed_out:
         groups = {}
         for station, choices in options.items():
+            if station in selected:
+                continue
+            # A usable record already on disk on any channel ends the station's search.
+            for i in choices:
+                sid = station_id(sta, i)
+                if sid not in usable:
+                    t1, t2 = window(i)
+                    known = verified_windows.get(sid)
+                    retained = (known and known[0] <= t1 and known[1] >= t2) and all(
+                        p.is_file() and p.stat().st_size
+                        for p in (
+                            directory / "waveforms" / (sid + ".mseed"),
+                            directory / "stations" / (sid + ".xml"),
+                        )
+                    )
+                    usable[sid] = bool(retained) or cached_p(
+                        directory,
+                        sid,
+                        t1 + T_BEFORE_P - T_GAP_BEFORE,
+                        t2 - T_AFTER_END + T_GAP_AFTER_END,
+                    )
+                if usable[sid]:
+                    selected[station] = i
+                    outcome[station] = "in_cache"
+                    break
             if station in selected:
                 continue
             for i in choices:
