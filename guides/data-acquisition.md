@@ -59,7 +59,7 @@ Every request from every earthquake goes through one queue on the host. Requests
 | An unexpected "no data" reply | check a known minute at that center | If the known minute is also empty, pause that center for 330 s. |
 | Certificate does not match the address | skip that address and record a configuration problem | Not counted as a data-center failure. KOERI's `eida-service.koeri.boun.edu.tr` is requested as `eida.koeri.boun.edu.tr`, the name its certificate covers. |
 
-Each week the limits are tested at their standard values, doubled and tripled, on the same stations and minutes. The December 4–6 test set the current connect, pause and one-request rules. [Measured station returns](../validation/download-timeouts/README.md)
+Each week the limits are tested at their standard values, doubled and tripled, on the same stations and minutes. The December 4–6 test set the current connect, pause and one-request rules. Repeated with those rules, standard limits returned 97.9% of the expected stations and doubled limits 98.0%. In single minutes the standard search sometimes ran out of network time while INGV was still sending; an earthquake sends those stations again in its next pass. [Measured station returns](../validation/download-timeouts/README.md)
 
 ## Receipts for each earthquake
 

@@ -11,11 +11,11 @@ The weekly comparison for December 4–6 ran under the new download rules with 2
 | Pause in incoming data | 40 s per 80 stations (was 20 s): 100 s for 200 stations, including before the first byte. |
 | Connect | 20 s (was 10 s), as in the doubled setting that was tested. |
 | Gateway timeout (HTTP 504) on a request of more than 80 stations | Treated like a whole request timing out: its stations go again in half-size requests, and it does not count toward the three-failure limit. With the longer pause limit, the first repeat of the eight-earthquake test waited for EarthScope's own gateway, which gives up after 60 s on 200-station requests. Three 504 replies closed EarthScope for each pass, and received stations fell from 11,668 to 4,380. A center's reduced request size now also carries into the next pass. |
-| Network time per pass | Unchanged at 280 s. No search in the weekly test reached it, and an earthquake that does gets another pass. |
+| Network time per pass | Unchanged at 280 s. An earthquake that reaches it gets another pass that sends the unfinished stations again; see the repeat of the weekly test below. |
 
 With these limits and the gateway-timeout rule, the same eight earthquakes downloading together received 13,064 stations, against 11,668 under the earlier limits and 2,730 under the rules before December 9. Provider errors fell from 2,077 to 338, and no station was left unrequested. Chignik received 3,784 of its 5,725 candidates with no provider errors; 86 of the 90 TX stations arrived and the other four had no data. [Eight earthquakes](validation/concurrent-downloads/README.md)
 
-**Pending:** the weekly comparison is being repeated with these limits; its result will replace this note.
+The weekly comparison, repeated with these limits on the same 5,664 stations and six minutes, returned 5,545 stations (97.9%) with standard limits, 5,548 (98.0%) doubled and 5,548 tripled. Doubling now adds 3 stations instead of 423. In single minutes, standard limits still returned up to 420 fewer stations than doubled ones. In 5 of the 6 standard searches, INGV requests were still receiving data, for up to 145 s, when the search's 280 s of network time ran out. A slow center now reaches the pass's time limit instead of its own per-request limit. The weekly test makes one pass per minute. An earthquake sends those stations again in its next pass, and all eight earthquakes in the concurrent test ended with every route tried. Network time per pass therefore stays at 280 s; doubling it would only help a single-pass search. [Weekly comparison](validation/download-timeouts/README.md)
 
 ## 2026-12-09 05:08 UTC · Download time no longer runs while an earthquake waits behind others
 

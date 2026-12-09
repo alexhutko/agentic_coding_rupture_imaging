@@ -172,13 +172,15 @@ def minute(root, out, day, hour, factor, sites, order, batch=200, *,
     path = out / name
     path.mkdir(exist_ok=True)
     # Scale the time allowed for one transfer and for the complete station search together.
-    from download_queue import STALL, BUDGET, GRACE
+    from download_queue import STALL, BUDGET, GRACE, CONNECT_TIMEOUT, READ_TIMEOUT, REFERENCE_ROWS
     run = DownloadRun(name, stall=STALL * factor, budget=BUDGET * factor, grace=GRACE * factor)
     c = Cache(root, run=run)
     c.run.timeout_factor = factor
     write_table(path / "search_limits.tsv",
-                ("factor", "connect_s", "idle_read_s", "request_deadline_s", "global_stall_s", "search_budget_s", "finish_grace_s"),
-                [(factor, 10 * factor, 20 * factor, 40 * factor, run.stall, run.budget, run.grace)])
+                ("factor", "connect_s", "pause_s_per_80_stations", "one_request_limit", "global_stall_s",
+                 "search_budget_s", "finish_grace_s"),
+                [(factor, CONNECT_TIMEOUT * factor, READ_TIMEOUT * factor * 80 / REFERENCE_ROWS,
+                  "none while data arrive", run.stall, run.budget, run.grace)])
     with c.run.queue.download_turn(c.run):
         return _minute(c, path, name, day, hour, factor, sites, order, batch,
                        minute_of_hour, directory)

@@ -195,6 +195,20 @@ def run(today, work, cache, test_end=None):
 
 
 
+def budget_cut_offs(work):
+    """Stations whose standard-limit request was unsent or cut off when network time ran out."""
+    centers = defaultdict(int)
+    searches = total = 0
+    for path in sorted((work / "comparison_scaled").glob("*_1x/requests.tsv")):
+        total += 1
+        rows = [q for q in read_table(path) if "budget" in q["outcome"].lower()]
+        searches += bool(rows)
+        for q in rows:
+            centers[q["provider"].split("://")[-1]] += int(q["rows"])
+    ranked = sorted(centers.items(), key=lambda item: (-item[1], item[0]))
+    return dict(searches=searches, total=total, rows=sum(centers.values()), centers=ranked)
+
+
 def archives_stopped_after_errors(work, attempts):
     """Count the bulk requests skipped when an archive reached three errors."""
     root = work / "comparison_scaled"
@@ -328,6 +342,7 @@ def report(today, controls, work, test_times):
     else:
         station_sets += (f" Comparing double with triple limits, {len(found[3] - found[2]):,} stations returned "
                          f"only with triple limits and {len(found[2] - found[3]):,} only with double limits.")
+    cut = budget_cut_offs(work)
     lines += [
         "",
         f"Doubling the limits returned more than 1% additional stations in {above_one_percent[2]} of {comparable} minutes, "
@@ -336,6 +351,20 @@ def report(today, controls, work, test_times):
         "[Requests for each search](test_minutes.tsv)",
         "",
         station_sets,
+    ]
+    if cut["searches"]:
+        top = ("all at " + cut["centers"][0][0] if len(cut["centers"]) == 1 else
+               "mostly at " + ", ".join(f"{center} ({rows:,})" for center, rows in cut["centers"][:3]))
+        lines += [
+            "",
+            f"With standard limits, {cut['searches']} of {cut['total']} searches reached their {BUDGET:g} s of network "
+            f"time with {cut['rows']:,} station requests unsent or still arriving, {top}. A request that keeps "
+            "receiving data is no longer cut off by its own limit, so a slow center can hold a request for two "
+            "minutes or more and reach the search's time limit instead. This test makes one pass per minute; an "
+            "earthquake download sends those stations again in its next pass. "
+            "[Several earthquakes downloading at once](../concurrent-downloads/README.md)",
+        ]
+    lines += [
         "",
         "## Which stations were expected?",
         "",
@@ -359,7 +388,7 @@ def report(today, controls, work, test_times):
         f"The data centers returned {throttled} HTTP 429 (too many requests) replies. "
         f"The six searches sent {started[0]:,} waveform requests with standard limits, {started[1]:,} with double "
         f"and {started[2]:,} with triple. {stopped} of {len(attempts)} searches reached their network-time limit "
-        "with requests still unsent. [Checks for each search](test_minutes.tsv)",
+        "with requests unsent or still arriving. [Checks for each search](test_minutes.tsv)",
         "",
         "[Four control minutes](control_minutes.tsv) · [Expected stations](expected_stations.tsv) · "
         "[Latest daily station list](daily_expected_stations.tsv) · [Latest daily control minutes](daily_control_minutes.tsv) · "
