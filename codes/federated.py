@@ -17,6 +17,7 @@ from download_queue import (
     CONNECT_TIMEOUT,
     READ_TIMEOUT,
     REQUEST_DEADLINE,
+    REFERENCE_ROWS,
     ROUTE_READ_TIMEOUT,
 )
 import fcntl
@@ -104,9 +105,10 @@ async def transfer(url, params, payload, kind, run, count):
     center = center_name(url)
     routing = kind == "routes"
     factor = getattr(run, "timeout_factor", 1)
-    read_limit = factor * (ROUTE_READ_TIMEOUT if routing else READ_TIMEOUT)
+    size = max(1.0, count / REFERENCE_ROWS) if kind in ("waveform", "station") else 1.0
+    read_limit = factor * (ROUTE_READ_TIMEOUT if routing else READ_TIMEOUT * size)
     connect = factor * CONNECT_TIMEOUT
-    duration = connect + read_limit if routing else factor * REQUEST_DEADLINE
+    duration = connect + read_limit if routing else factor * REQUEST_DEADLINE * size
     timeout = aiohttp.ClientTimeout(
         connect=connect,
         sock_connect=connect,
@@ -247,7 +249,10 @@ def exchange(url, params=None, payload=None, *, run, kind, count=0):
             ) from exc
         if not response.is_redirect:
             if response.status_code >= 400 and not empty(response, kind):
-                run.error(center)
+                # 413: the request is larger than this center accepts. It is
+                # split and sent again; it is not a failure of the data center.
+                if response.status_code != 413:
+                    run.error(center)
                 response.raise_for_status()
             return response
         url = urljoin(response.url, response.headers["Location"])

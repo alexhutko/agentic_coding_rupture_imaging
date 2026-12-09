@@ -287,6 +287,9 @@ def report(today, controls, work, test_times):
     comparable = sum(counts[1] > 0 for counts in counts_by_minute.values())
     lines += [
         "",
+        "The pause and one-request limits are for a request of 80 stations and grow in proportion for "
+        "larger requests; a 200-station request gets 50 s and 100 s at the standard setting.",
+        "",
         "*Network time* counts only seconds while at least one of the search's requests is being "
         "transferred. Time spent waiting for a free slot at a data center does not count. After 280, 560 "
         "or 840 s of network time, no new request starts; a request already under way may finish within "

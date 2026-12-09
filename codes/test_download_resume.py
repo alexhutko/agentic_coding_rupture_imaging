@@ -15,6 +15,9 @@ def test_resume_only_old_searches_that_ran_out_of_time(tmp_path):
     assert needs_acquisition(tmp_path / "new")
     assert needs_acquisition(receipt(tmp_path / "a", search_version=4,
                                      download_stop="event acquisition budget reached"))
+    # The earlier 60 s no-data clock also ran while waiting behind other earthquakes.
+    assert needs_acquisition(receipt(tmp_path / "s", search_version=4,
+                                     download_stop="no data from any center for 60 s"))
     assert not needs_acquisition(receipt(tmp_path / "b", search_version=4,
                                          download_stop="available routes exhausted"))
     # The current rules already repeated passes until they stopped adding stations.

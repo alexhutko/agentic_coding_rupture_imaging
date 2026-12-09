@@ -56,6 +56,7 @@ def classify(outcome):
         "in_cache": "received",
         "no_data": "no_data",
         "provider_error": "provider_error",
+        "not_requested_center_closed": "provider_error",
         "cut_off_at_time_limit": "never_requested",
         "not_requested_time_budget": "never_requested",
     }[outcome]
@@ -82,6 +83,14 @@ def station_outcomes(folder, origin):
             if len(parts) >= 5:
                 net, sta = parts[0].split(".")[:2]
                 results[net, sta].append(parts[3])
+    receipt = {}
+    if (folder / "acquisition.tsv").is_file():
+        receipt = {r["field"]: r["value"] for r in read(folder / "acquisition.tsv")}
+    # Before December 9, 2026 a station skipped because its data center had
+    # stopped after three errors also has no request line. Count untried
+    # stations as never requested only when the search ended on a time limit.
+    timed = receipt.get("download_stop", "").startswith(
+        ("event acquisition budget reached", "no data from any center"))
     reasons = defaultdict(list)
     log = folder / "request_log.txt"
     if log.is_file():
@@ -96,8 +105,10 @@ def station_outcomes(folder, origin):
             kind = "received"
         elif tried and all(t == "nodata" for t in tried):
             kind = "no_data"
-        elif not tried or any("budget" in r or "time limit" in r for r in reasons.get(key, [])):
+        elif any("budget" in r or "time limit" in r for r in reasons.get(key, [])):
             kind = "never_requested"
+        elif not tried:
+            kind = "never_requested" if timed else "provider_error"
         else:
             kind = "provider_error"
         out[key] = (lat, lon, kind)

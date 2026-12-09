@@ -155,6 +155,32 @@ class ArrayTests(unittest.TestCase):
         )
         self.assertEqual(len(out), 6)
 
+    def test_request_too_large_is_split_until_accepted(self):
+        rows = [("XX", f"S{i}", "", "HHZ", 0, 1) for i in range(200)]
+        sizes = []
+
+        def fetch(host, batch, folder, cache):
+            sizes.append(len(batch))
+            state = "error" if len(batch) > 60 else "ok"
+            reason = "ERROR 413 Client Error: Content Too Large" if state == "error" else "ok"
+            return ([f"{n}.{s}..{c} 0 1 {state} {host}" for n, s, l, c, _, _ in batch],
+                    [f"t {host} {n} {s} -- {c} 0 1 {reason}\n" for n, s, l, c, _, _ in batch])
+
+        with patch.object(bp_data, "fetch_once", fetch):
+            out, _ = bp_data.fetch_chunk("https://center", rows, ".", object())
+        self.assertEqual(sizes, [200, 100, 50, 50, 100, 50, 50])
+        self.assertTrue(all(line.split()[3] == "ok" for line in out))
+
+    def test_closed_center_is_not_a_time_limit(self):
+        from download_queue import DownloadStopped
+
+        closed = DownloadStopped("earthscope: three request errors in this event")
+        self.assertEqual(bp_data.stop_outcome(closed), "closed")
+        budget = DownloadStopped("event acquisition budget reached")
+        self.assertEqual(bp_data.stop_outcome(budget), "timelimit")
+        budget.sent = True
+        self.assertEqual(bp_data.stop_outcome(budget), "cutoff")
+
     def _one_station(self, folder, routes, alternatives=""):
         heading = "net\tsta\tloc\tcha\tlat\tlon\tprovider\n"
         (folder / "federated_channels.tsv").write_text(heading + routes)

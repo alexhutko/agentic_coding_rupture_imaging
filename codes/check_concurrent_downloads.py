@@ -150,6 +150,97 @@ def report(root, labels, out):
         meta = json.loads((root / label / "run.json").read_text())
         (out / f"run_{label}.json").write_text(json.dumps(meta, indent=2))
     print((out / "events.tsv").read_text())
+    readme(out, labels)
+
+
+def readme(out, labels):
+    """Write the public page comparing the old and new rules."""
+    events = [r for r in csv.DictReader((out / "events.tsv").open(), delimiter="\t")]
+    arrays = [r for r in csv.DictReader((out / "arrays.tsv").open(), delimiter="\t")]
+    old, new = labels
+    runs = {label: json.loads((out / f"run_{label}.json").read_text()) for label in labels}
+    by = {(r["code"], r["event"]): r for r in events}
+    names = [r["event"] for r in events if r["code"] == old]
+
+    def total(label, key):
+        return sum(int(by[label, n][key]) for n in names)
+
+    def short(name):
+        parts = name.split("_")
+        return " ".join(parts[3:-1]).replace("region", "").strip() + f", {parts[0]} {parts[3]}"
+
+    lines = [
+        "# Several earthquakes downloading at once: old and new rules",
+        "",
+        f"The same {len(names)} catalog earthquakes started downloading together, first with the code used "
+        f"before December 9, 2026 and then with the current code. Each run started from an empty cache, so "
+        "every station was requested from the data centers, and both used the host's shared request queue "
+        "(requests at least 0.1 s apart, at most three under way at a data center). All eight earthquakes had "
+        "stopped on the download time limit in the catalog.",
+        "",
+        f"| | Old rules | New rules |",
+        f"|---|---:|---:|",
+        f"| Candidate stations, all eight earthquakes | {total(old, 'candidate_stations'):,} | {total(new, 'candidate_stations'):,} |",
+        f"| Stations received | **{total(old, 'received'):,}** | **{total(new, 'received'):,}** |",
+        f"| No data at the data center | {total(old, 'no_data'):,} | {total(new, 'no_data'):,} |",
+        f"| Provider errors | {total(old, 'provider_error'):,} | {total(new, 'provider_error'):,} |",
+        f"| Never requested (time ran out) | **{total(old, 'never_requested'):,}** | **{total(new, 'never_requested'):,}** |",
+        f"| HTTP requests | {total(old, 'http_requests'):,} | {total(new, 'http_requests'):,} |",
+        f"| Wall-clock time until the last earthquake finished | {runs[old]['wall_s'] / 60:.1f} min | {runs[new]['wall_s'] / 60:.1f} min |",
+        "",
+        "**Old rules:** all eight earthquakes downloaded at once. Each had 280 s, and the clock also ran while "
+        "its requests waited for a slot that another earthquake was using. **New rules:** two earthquakes "
+        "download at a time, the clock runs only while an earthquake's own request is being transferred, and "
+        "an earthquake that runs out of time gets further passes for the stations not yet requested. "
+        "[Download rules](../../guides/data-acquisition.md)",
+        "",
+        "## Each earthquake",
+        "",
+        "| Earthquake | Candidates | Received, old → new | Never requested, old → new | Passes (new) | Network time, new |",
+        "|---|---:|---:|---:|---:|---:|",
+    ]
+    for n in names:
+        o, w = by[old, n], by[new, n]
+        lines.append(f"| {n} | {int(w['candidate_stations']):,} | {int(o['received']):,} → {int(w['received']):,} | "
+                     f"{int(o['never_requested']):,} → {int(w['never_requested']):,} | {w['passes']} | "
+                     f"{float(w['network_time_s'] or 0):.0f} s |")
+    lines += ["", "## Imaged arrays", "",
+              "Candidate stations inside each array's window (its source azimuth ±25° at 30°–90°, or the II, IU "
+              "and IC stations for the global low-frequency array), by outcome.", "",
+              "| Earthquake | Array | Candidates | Received, old → new | Never requested, old → new |",
+              "|---|---|---:|---:|---:|"]
+    arr = {(r["code"], r["event"], r["array"]): r for r in arrays}
+    for (code, n, a), r in sorted(arr.items()):
+        if code != old or (new, n, a) not in arr:
+            continue
+        w = arr[new, n, a]
+        lines.append(f"| {n} | {a} | {int(w['candidate_stations']):,} | {int(r['received']):,} → {int(w['received']):,} | "
+                     f"{int(r['never_requested']):,} → {int(w['never_requested']):,} |")
+    texas = {}
+    for label in labels:
+        path = out / f"chignik_texas_{label}.tsv"
+        if path.is_file():
+            rows = list(csv.DictReader(path.open(), delimiter="\t"))
+            texas[label] = rows
+    if len(texas) == 2:
+        def count(label, net, kind):
+            return sum(r["network"] == net and r["outcome"] == kind for r in texas[label])
+        lines += ["", "## Texas stations for Chignik", "",
+                  "| Network | Stations | Received, old → new | Never requested, old → new | No data, old → new |",
+                  "|---|---:|---:|---:|---:|"]
+        for net in ("TX", "2T"):
+            n_all = sum(r["network"] == net for r in texas[new])
+            lines.append(f"| {net} | {n_all} | {count(old, net, 'received')} → {count(new, net, 'received')} | "
+                         f"{count(old, net, 'never_requested')} → {count(new, net, 'never_requested')} | "
+                         f"{count(old, net, 'no_data')} → {count(new, net, 'no_data')} |")
+        lines += ["", "[Texas stations, old rules](chignik_texas_old.tsv) · [Texas stations, new rules](chignik_texas_new.tsv)"]
+    lines += ["", f"Old run started {runs[old]['started_utc'][:16].replace('T', ' ')} UTC and new run "
+              f"{runs[new]['started_utc'][:16].replace('T', ' ')} UTC. The data centers' load differed between the two runs.",
+              "", "[Each earthquake](events.tsv) · [Each array](arrays.tsv) · "
+              "[Test program](../../codes/check_concurrent_downloads.py)", ""]
+    (out / "README.md").write_text("\n".join(lines))
+    for f in out.iterdir():
+        f.chmod(0o644)
 
 
 if __name__ == "__main__":
@@ -162,6 +253,7 @@ if __name__ == "__main__":
     p.add_argument("--events", nargs="+")
     p.add_argument("--out", type=Path)
     a = p.parse_args()
+    a.root = a.root.resolve()
     if a.action == "prepare":
         prepare(a.root, a.label, a.commit)
     elif a.action == "run":

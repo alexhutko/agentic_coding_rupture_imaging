@@ -34,7 +34,12 @@ def event(row):
     )
 
 
-TIME_LIMITED = ("event acquisition budget reached", "time budget reached")
+TIME_LIMITED = (
+    "event acquisition budget reached",
+    "time budget reached",
+    # Under the earlier rules this clock also ran while waiting behind other earthquakes.
+    "no data from any center for 60 s",
+)
 
 
 def needs_acquisition(directory):

@@ -30,6 +30,10 @@ CENTER_SLOTS = 3
 CONNECT_TIMEOUT = 10.0
 READ_TIMEOUT = 20.0
 REQUEST_DEADLINE = 40.0
+# The 20 s pause and 40 s request limits apply to a request of REFERENCE_ROWS
+# stations and grow in proportion for larger requests: a data center can need
+# longer to assemble 200 six-minute records before the first byte arrives.
+REFERENCE_ROWS = 80
 ROUTE_READ_TIMEOUT = 60.0
 # The stall and budget clocks count only time while at least one of this
 # earthquake's own requests is in flight. Waiting behind other earthquakes for

@@ -595,7 +595,10 @@ def stop_outcome(err):
         timed = any(k in text for k in ("budget", "no data from any center", "wall-clock"))
         if timed:
             return "cutoff" if getattr(err, "sent", False) else "timelimit"
-        return "error" if getattr(err, "sent", False) else "stopped"
+        if getattr(err, "sent", False):
+            return "error"
+        # closed: this center stopped after three failed requests in this pass.
+        return "closed" if "three request errors" in text else "stopped"
     return "error"
 
 
@@ -609,6 +612,14 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
     """
     cache = cache or archive_cache(Path(cache_dir).name)
     index, log = fetch_once(client_name, bulk, cache_dir, cache)
+    # A center that answers 413 accepts smaller requests: split until it does.
+    too_large = [i for i, line in enumerate(index)
+                 if line.split()[3] == "error" and i < len(log) and " 413 " in log[i]]
+    if too_large and len(too_large) == len(bulk) and len(bulk) > 10:
+        half = len(bulk) // 2
+        first, first_log = fetch_chunk(client_name, bulk[:half], cache_dir, cache)
+        second, second_log = fetch_chunk(client_name, bulk[half:], cache_dir, cache)
+        return first + second, log + first_log + second_log
     missing = [i for i, line in enumerate(index) if line.split()[3] == "error"]
     if not missing or any("429" in line and "ERROR" in line for line in log):
         return index, log
@@ -757,13 +768,18 @@ def acquire_in_passes(ev, dmin, dmax, channels, directory, table, t_end, new_cac
         stop = counts.get("download_stop", "")
         log(f"{ev.get('id', directory.name)} pass {number}: {counts['received']} new stations, "
             f"{counts['usable_stations']} in hand of {counts['wanted']}; {stop}", flush=True)
-        timed = stop.startswith(TIME_STOPS)
-        if not timed or not counts["not_requested_time_budget"] + counts["cut_off_at_time_limit"]:
+        timed = stop.startswith(TIME_STOPS) and (
+            counts["not_requested_time_budget"] + counts["cut_off_at_time_limit"])
+        # Stations never sent because their center closed after three failures
+        # also get another pass; a center's failure count starts again each pass.
+        closed = counts["not_requested_center_closed"]
+        if not timed and not closed:
             break
         if number > 1 and counts["received"] < min_gain * counts["wanted"]:
             break
     final = rows[-1]
     summary = {k: final[k] for k in ("wanted", "usable_stations", "no_data", "provider_error",
+                                     "not_requested_center_closed",
                                      "cut_off_at_time_limit", "not_requested_time_budget",
                                      "unresolved_stations", "download_stop",
                                      "earthscope_preflight")}
@@ -806,6 +822,7 @@ OUTCOMES = (
     "in_cache",
     "no_data",
     "provider_error",
+    "not_requested_center_closed",
     "cut_off_at_time_limit",
     "not_requested_time_budget",
 )
@@ -998,6 +1015,8 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
             )
         elif last.get(station) == "cutoff":
             outcome[station] = "cut_off_at_time_limit"
+        elif last.get(station) == "closed":
+            outcome[station] = "not_requested_center_closed"
         else:
             outcome[station] = "provider_error"
     lines = ["net\tsta\tloc\tcha\tlat\tlon\tprovider\twaveform_source"]
@@ -1034,7 +1053,8 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
     for name in OUTCOMES:
         counts[name] = sum(v == name for v in outcome.values())
     counts["unresolved_stations"] = sum(
-        v in ("provider_error", "cut_off_at_time_limit", "not_requested_time_budget")
+        v in ("provider_error", "not_requested_center_closed", "cut_off_at_time_limit",
+              "not_requested_time_budget")
         for v in outcome.values()
     )
     counts["usable_stations"] = len(selected)
