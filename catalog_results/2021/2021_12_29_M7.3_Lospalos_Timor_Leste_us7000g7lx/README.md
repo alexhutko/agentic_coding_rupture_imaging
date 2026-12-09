@@ -6,6 +6,40 @@ Origin 2021-12-29T18:25:51.962000Z at -7.548°, 127.577°, depth 165.5 km. [USGS
 
 Station coverage for the M7.3 Lospalos Timor Leste earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Lospalos_Timor_Leste_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,024 |
+| Stations with a usable record | 626 (61.1%) |
+| – downloaded in this search | 263 |
+| – already on disk | 363 |
+| No data at any data center | 396 (38.7%) |
+| Data center failed | 2 (0.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 212 |
+| From EarthScope | 562 (89.8%) |
+| From other data centers | 64 (10.2%), 4 centers |
+| Download time | 2 min 4 s with requests in progress; 6 min 47 s including waiting |
+| Longest data center | EarthScope, 2 min 3 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 33 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 562 | 89.8% | 18 | 2 min 3 s | 33 MB |
+| EPOS-France | 47 | 7.5% | 0 | — | — |
+| GEOFON | 15 | 2.4% | 0 | — | — |
+| INGV | 1 | 0.2% | 0 | — | — |
+| KOERI | 1 | 0.2% | 2 | 7 s | 235 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

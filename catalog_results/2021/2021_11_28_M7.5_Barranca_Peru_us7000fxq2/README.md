@@ -6,6 +6,44 @@ Origin 2021-11-28T10:52:14.579000Z at -4.467°, -76.813°, depth 126.0 km. [USGS
 
 Station coverage for the M7.5 Barranca Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Barranca_Peru_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 4,266 |
+| Stations with a usable record | 3,150 (73.8%) |
+| – downloaded in this search | 2,462 |
+| – already on disk | 688 |
+| No data at any data center | 1,115 (26.1%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 489 |
+| From EarthScope | 1,807 (57.4%) |
+| From other data centers | 1,343 (42.6%), 13 centers |
+| Download time | 11 min 30 s with requests in progress; 23 min 25 s including waiting |
+| Longest data center | EarthScope, 9 min 2 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 277 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,807 | 57.4% | 78 | 9 min 2 s | 152 MB |
+| ORFEUS | 506 | 16.1% | 8 | 2 min 4 s | 42 MB |
+| SCEDC | 235 | 7.5% | 35 | 7 min 51 s | 31 MB |
+| EPOS-France | 190 | 6.0% | 14 | 34 s | 22 MB |
+| IGN Spain | 116 | 3.7% | 0 | — | — |
+| NCEDC | 114 | 3.6% | 23 | 4 min 8 s | 31 MB |
+| GEOFON | 53 | 1.7% | 4 | 5 s | 280 kB |
+| ETH Zurich | 51 | 1.6% | 1 | 1 s | 0 kB |
+| 8 others | 78 | 2.5% | 5 | — | 136 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

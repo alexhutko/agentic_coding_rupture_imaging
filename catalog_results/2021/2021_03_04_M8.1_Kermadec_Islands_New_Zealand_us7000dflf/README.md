@@ -6,6 +6,43 @@ Origin 2021-03-04T19:28:33.178000Z at -29.723°, -177.279°, depth 28.9 km. [USG
 
 Station coverage for the M8.1 Kermadec Islands, New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kermadec_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 1,542 |
+| Stations with a usable record | 1,001 (64.9%) |
+| – downloaded in this search | 637 |
+| – already on disk | 364 |
+| No data at any data center | 449 (29.1%) |
+| Data center failed | 92 (6.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 99 |
+| From EarthScope | 639 (63.8%) |
+| From other data centers | 362 (36.2%), 6 centers |
+| Download time | 7 min 44 s with requests in progress; 26 min 6 s including waiting |
+| Longest data center | SCEDC, 6 min 12 s |
+| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 102 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 639 | 63.8% | 34 | 3 min 37 s | 38 MB |
+| SCEDC | 231 | 23.1% | 37 | 6 min 12 s | 37 MB |
+| NCEDC | 97 | 9.7% | 18 | 2 min 53 s | 26 MB |
+| GEOFON | 27 | 2.7% | 3 | 17 s | 113 kB |
+| EPOS-France | 5 | 0.5% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+| University of Bergen | 1 | 0.1% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

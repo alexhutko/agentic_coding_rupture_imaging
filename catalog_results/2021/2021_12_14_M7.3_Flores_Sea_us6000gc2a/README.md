@@ -6,6 +6,41 @@ Origin 2021-12-14T03:20:23.809000Z at -7.603°, 122.227°, depth 14.3 km. [USGS 
 
 Station coverage for the M7.3 Flores Sea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Flores_Sea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,079 |
+| Stations with a usable record | 632 (58.6%) |
+| – downloaded in this search | 324 |
+| – already on disk | 308 |
+| No data at any data center | 445 (41.2%) |
+| Data center failed | 2 (0.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 82 |
+| From EarthScope | 551 (87.2%) |
+| From other data centers | 81 (12.8%), 5 centers |
+| Download time | 1 min 19 s with requests in progress; 2 min 35 s including waiting |
+| Longest data center | EarthScope, 1 min 12 s |
+| Longest single request | EarthScope, 47 s for waveforms from 200 stations |
+| Data received | 35 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 551 | 87.2% | 11 | 1 min 12 s | 31 MB |
+| IPGP | 27 | 4.3% | 1 | 1 s | 0 kB |
+| KOERI | 19 | 3.0% | 2 | 20 s | 2 MB |
+| EPOS-France | 17 | 2.7% | 2 | 4 s | 2 MB |
+| GEOFON | 17 | 2.7% | 4 | 10 s | 117 kB |
+| INGV | 1 | 0.2% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

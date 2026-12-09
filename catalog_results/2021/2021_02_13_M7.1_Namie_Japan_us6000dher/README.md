@@ -6,6 +6,44 @@ Origin 2021-02-13T14:07:49.797000Z at 37.727°, 141.775°, depth 44.0 km. [USGS 
 
 Station coverage for the M7.1 Namie Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Namie_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 5,809 |
+| Stations with a usable record | 4,029 (69.4%) |
+| – downloaded in this search | 3,079 |
+| – already on disk | 950 |
+| No data at any data center | 1,701 (29.3%) |
+| Data center failed | 79 (1.4%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 555 |
+| From EarthScope | 1,748 (43.4%) |
+| From other data centers | 2,281 (56.6%), 13 centers |
+| Download time | 13 min 4 s with requests in progress; 17 min 5 s including waiting |
+| Longest data center | SCEDC, 7 min 6 s |
+| Longest single request | INGV, 2 min 8 s for waveforms from 200 stations |
+| Data received | 343 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,748 | 43.4% | 41 | 5 min 33 s | 154 MB |
+| ORFEUS | 571 | 14.2% | 12 | 3 min 13 s | 64 MB |
+| GEOFON | 255 | 6.3% | 12 | 1 min 46 s | 16 MB |
+| INGV | 237 | 5.9% | 5 | 2 min 42 s | 19 MB |
+| SCEDC | 224 | 5.6% | 37 | 7 min 6 s | 29 MB |
+| EPOS-France | 145 | 3.6% | 17 | 39 s | 26 MB |
+| NOA | 131 | 3.3% | 2 | 2 s | 0 kB |
+| LMU Munich | 126 | 3.1% | 3 | 2 s | 0 kB |
+| 8 others | 592 | 14.7% | 30 | — | 36 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

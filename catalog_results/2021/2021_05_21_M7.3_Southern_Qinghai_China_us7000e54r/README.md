@@ -6,6 +6,45 @@ Origin 2021-05-21T18:04:13.565000Z at 34.598°, 98.251°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.3 Southern Qinghai China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southern_Qinghai_China_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 4,687 |
+| Stations with a usable record | 3,131 (66.8%) |
+| – downloaded in this search | 2,290 |
+| – already on disk | 841 |
+| No data at any data center | 1,478 (31.5%) |
+| Data center failed | 78 (1.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 563 |
+| From EarthScope | 974 (31.1%) |
+| From other data centers | 2,157 (68.9%), 14 centers |
+| Download time | 6 min 21 s with requests in progress; 14 min 18 s including waiting |
+| Longest data center | KOERI, 6 min 3 s |
+| Longest single request | KOERI, 2 min 27 s for waveforms from 178 stations |
+| Data received | 264 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 974 | 31.1% | 24 | 2 min 16 s | 83 MB |
+| ORFEUS | 560 | 17.9% | 10 | 3 min 13 s | 53 MB |
+| INGV | 317 | 10.1% | 5 | 2 min 35 s | 23 MB |
+| EPOS-France | 216 | 6.9% | 38 | 1 min 5 s | 48 MB |
+| GEOFON | 216 | 6.9% | 9 | 2 min 49 s | 18 MB |
+| BGR | 133 | 4.2% | 1 | 1 s | 0 kB |
+| LMU Munich | 129 | 4.1% | 4 | 10 s | 6 MB |
+| University of Bergen | 124 | 4.0% | 2 | 4 s | 993 kB |
+| KOERI | 100 | 3.2% | 6 | 6 min 3 s | 26 MB |
+| 8 others | 362 | 11.6% | 14 | — | 7 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

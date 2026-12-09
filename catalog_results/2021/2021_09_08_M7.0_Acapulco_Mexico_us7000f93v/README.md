@@ -6,6 +6,44 @@ Origin 2021-09-08T01:47:47.437000Z at 16.947°, -99.753°, depth 20.0 km. [USGS 
 
 Station coverage for the M7.0 Acapulco Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Acapulco_Mexico_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 3,532 |
+| Stations with a usable record | 2,651 (75.1%) |
+| – downloaded in this search | 1,717 |
+| – already on disk | 934 |
+| No data at any data center | 881 (24.9%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 589 |
+| From EarthScope | 1,293 (48.8%) |
+| From other data centers | 1,358 (51.2%), 12 centers |
+| Download time | 4 min 7 s with requests in progress; 5 min 46 s including waiting |
+| Longest data center | EarthScope, 3 min 47 s |
+| Longest single request | ORFEUS, 1 min 40 s for waveforms from 200 stations |
+| Data received | 173 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,293 | 48.8% | 23 | 3 min 47 s | 83 MB |
+| ORFEUS | 530 | 20.0% | 10 | 2 min 28 s | 39 MB |
+| EPOS-France | 217 | 8.2% | 34 | 1 min 3 s | 43 MB |
+| University of Bergen | 122 | 4.6% | 2 | 8 s | 1 MB |
+| IGN Spain | 121 | 4.6% | 0 | — | — |
+| GEOFON | 93 | 3.5% | 3 | 18 s | 486 kB |
+| BGR | 86 | 3.2% | 1 | 1 s | 0 kB |
+| ETH Zurich | 60 | 2.3% | 2 | 1 s | 58 kB |
+| 6 others | 129 | 4.9% | 14 | — | 7 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

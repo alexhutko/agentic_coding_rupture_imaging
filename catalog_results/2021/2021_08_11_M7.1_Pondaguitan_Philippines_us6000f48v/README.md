@@ -6,6 +6,43 @@ Origin 2021-08-11T17:46:13.143000Z at 6.475°, 126.715°, depth 55.1 km. [USGS e
 
 Station coverage for the M7.1 Pondaguitan Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pondaguitan_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,589 |
+| Stations with a usable record | 959 (60.4%) |
+| – downloaded in this search | 356 |
+| – already on disk | 603 |
+| No data at any data center | 556 (35.0%) |
+| Data center failed | 74 (4.7%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 310 |
+| From EarthScope | 781 (81.4%) |
+| From other data centers | 178 (18.6%), 7 centers |
+| Download time | 1 min 59 s with requests in progress; 6 min 28 s including waiting |
+| Longest data center | KOERI, 1 min 28 s |
+| Longest single request | KOERI, 1 min 6 s for waveforms from 71 stations |
+| Data received | 47 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 781 | 81.4% | 11 | 1 min 8 s | 40 MB |
+| GEOFON | 49 | 5.1% | 6 | 19 s | 294 kB |
+| EPOS-France | 47 | 4.9% | 1 | under 1 s | 0 kB |
+| KOERI | 42 | 4.4% | 2 | 1 min 28 s | 6 MB |
+| University of Bergen | 26 | 2.7% | 2 | 4 s | 753 kB |
+| NOA | 11 | 1.1% | 1 | 3 s | 0 kB |
+| ORFEUS | 2 | 0.2% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

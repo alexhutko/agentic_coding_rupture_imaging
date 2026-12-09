@@ -6,6 +6,43 @@ Origin 2021-08-22T21:33:18.983000Z at -60.285°, -24.874°, depth 6.0 km. [USGS 
 
 Station coverage for the M7.1 South Sandwich Islands region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](South_Sandwich_Islands_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,339 |
+| Stations with a usable record | 623 (46.5%) |
+| – downloaded in this search | 414 |
+| – already on disk | 209 |
+| No data at any data center | 655 (48.9%) |
+| Data center failed | 61 (4.6%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 119 |
+| From EarthScope | 409 (65.7%) |
+| From other data centers | 214 (34.3%), 6 centers |
+| Download time | 2 min 54 s with requests in progress; 18 min 43 s including waiting |
+| Longest data center | EarthScope, 2 min 53 s |
+| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
+| Data received | 59 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 409 | 65.7% | 23 | 2 min 53 s | 48 MB |
+| EPOS-France | 55 | 8.8% | 3 | 7 s | 3 MB |
+| University of São Paulo | 44 | 7.1% | 0 | — | — |
+| IGN Spain | 41 | 6.6% | 0 | — | — |
+| GEOFON | 39 | 6.3% | 6 | 38 s | 5 MB |
+| IPGP | 29 | 4.7% | 2 | 10 s | 2 MB |
+| ORFEUS | 6 | 1.0% | 1 | 1 s | 0 kB |
+| 1 other | 0 | 0.0% | 1 | 2 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

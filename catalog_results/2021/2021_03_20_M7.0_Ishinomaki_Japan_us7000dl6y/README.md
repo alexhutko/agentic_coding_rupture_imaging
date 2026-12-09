@@ -6,6 +6,45 @@ Origin 2021-03-20T09:09:43.966000Z at 38.452°, 141.648°, depth 43.0 km. [USGS 
 
 Station coverage for the M7.0 Ishinomaki Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ishinomaki_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 5,922 |
+| Stations with a usable record | 3,911 (66.0%) |
+| – downloaded in this search | 2,854 |
+| – already on disk | 1,057 |
+| No data at any data center | 1,669 (28.2%) |
+| Data center failed | 80 (1.4%) |
+| Never requested, or cut off | 262 (4.4%) |
+| Stations used in the images | 673 |
+| From EarthScope | 1,831 (46.8%) |
+| From other data centers | 2,080 (53.2%), 12 centers |
+| Download time | 9 min 13 s with requests in progress; 10 min 26 s including waiting |
+| Longest data center | SCEDC, 4 min 48 s |
+| Longest single request | INGV, 2 min 14 s for waveforms from 200 stations |
+| Data received | 318 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,831 | 46.8% | 35 | 3 min 17 s | 150 MB |
+| ORFEUS | 572 | 14.6% | 10 | 2 min 16 s | 44 MB |
+| INGV | 276 | 7.1% | 8 | 2 min 52 s | 21 MB |
+| GEOFON | 210 | 5.4% | 7 | 45 s | 3 MB |
+| EPOS-France | 155 | 4.0% | 33 | 1 min 4 s | 37 MB |
+| NOA | 138 | 3.5% | 1 | 1 s | 0 kB |
+| BGR | 128 | 3.3% | 1 | 1 s | 0 kB |
+| LMU Munich | 127 | 3.2% | 7 | 22 s | 11 MB |
+| SCEDC | 0 | 0.0% | 19 | 4 min 48 s | 18 MB |
+| 5 others | 474 | 12.1% | 23 | — | 32 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

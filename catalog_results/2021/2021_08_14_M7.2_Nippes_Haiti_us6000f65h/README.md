@@ -6,6 +6,44 @@ Origin 2021-08-14T12:29:08.454000Z at 18.433°, -73.482°, depth 10.0 km. [USGS 
 
 Station coverage for the M7.2 Nippes Haiti earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Nippes_Haiti_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 5,367 |
+| Stations with a usable record | 3,811 (71.0%) |
+| – downloaded in this search | 2,635 |
+| – already on disk | 1,176 |
+| No data at any data center | 1,555 (29.0%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 463 |
+| From EarthScope | 1,394 (36.6%) |
+| From other data centers | 2,417 (63.4%), 16 centers |
+| Download time | 12 min 25 s with requests in progress; 18 min 9 s including waiting |
+| Longest data center | SCEDC, 6 min 29 s |
+| Longest single request | INGV, 2 min 25 s for waveforms from 200 stations |
+| Data received | 329 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,394 | 36.6% | 26 | 4 min 8 s | 101 MB |
+| ORFEUS | 576 | 15.1% | 12 | 4 min 3 s | 69 MB |
+| INGV | 323 | 8.5% | 8 | 4 min 34 s | 37 MB |
+| SCEDC | 235 | 6.2% | 36 | 6 min 29 s | 31 MB |
+| EPOS-France | 212 | 5.6% | 37 | 1 min 16 s | 46 MB |
+| GEOFON | 159 | 4.2% | 5 | 1 min 34 s | 9 MB |
+| BGR | 128 | 3.4% | 1 | 1 s | 0 kB |
+| LMU Munich | 127 | 3.3% | 3 | 2 s | 0 kB |
+| 10 others | 657 | 17.2% | 34 | — | 35 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

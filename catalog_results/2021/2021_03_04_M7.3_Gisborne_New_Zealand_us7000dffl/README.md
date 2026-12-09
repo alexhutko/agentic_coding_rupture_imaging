@@ -6,6 +6,41 @@ Origin 2021-03-04T13:27:34.647000Z at -37.479°, 179.458°, depth 10.0 km. [USGS
 
 Station coverage for the M7.3 Gisborne New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Gisborne_New_Zealand_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 694 |
+| Stations with a usable record | 413 (59.5%) |
+| – downloaded in this search | 98 |
+| – already on disk | 315 |
+| No data at any data center | 201 (29.0%) |
+| Data center failed | 80 (11.5%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 213 |
+| From EarthScope | 357 (87.7%) |
+| From other data centers | 50 (12.3%), 4 centers |
+| Data center not recorded | 6 |
+| Download time | 39 s with requests in progress; 15 min 47 s including waiting |
+| Longest data center | EarthScope, 38 s |
+| Longest single request | EarthScope, 32 s for waveforms from 200 stations |
+| Data received | 11 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 357 | 87.7% | 10 | 38 s | 11 MB |
+| GEOFON | 42 | 10.3% | 1 | 1 s | 0 kB |
+| EPOS-France | 6 | 1.5% | 0 | — | — |
+| INGV | 1 | 0.2% | 0 | — | — |
+| University of Bergen | 1 | 0.2% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
