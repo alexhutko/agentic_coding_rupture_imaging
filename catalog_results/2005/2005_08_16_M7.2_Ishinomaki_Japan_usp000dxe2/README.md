@@ -6,6 +6,34 @@ Origin 2005-08-16T02:46:28.400000Z at 38.276°, 142.039°, depth 36.0 km. [USGS 
 
 Station coverage for the M7.2 Ishinomaki Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Ishinomaki_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,980 |
+| Stations with a usable record | 984 (49.7%) |
+| Stations without a usable record | 996 (50.3%) |
+| Stations used in the images | 704 |
+| From EarthScope | 726 (73.8%) |
+| From other data centers | 258 (26.2%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 726 | 73.8% |
+| GEOFON | 90 | 9.1% |
+| INGV | 56 | 5.7% |
+| BGR | 29 | 2.9% |
+| ETH Zurich | 27 | 2.7% |
+| EPOS-France | 24 | 2.4% |
+| University of Bergen | 20 | 2.0% |
+| ORFEUS | 12 | 1.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

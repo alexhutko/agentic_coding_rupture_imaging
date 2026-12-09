@@ -6,6 +6,34 @@ Origin 2005-11-14T21:38:51.420000Z at 38.107°, 144.896°, depth 11.0 km. [USGS 
 
 Station coverage for the M7.0 Kamaishi Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kamaishi_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 2,089 |
+| Stations with a usable record | 965 (46.2%) |
+| Stations without a usable record | 1,124 (53.8%) |
+| Stations used in the images | 752 |
+| From EarthScope | 666 (69.0%) |
+| From other data centers | 299 (31.0%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 666 | 69.0% |
+| GEOFON | 132 | 13.7% |
+| INGV | 59 | 6.1% |
+| BGR | 29 | 3.0% |
+| ETH Zurich | 27 | 2.8% |
+| University of Bergen | 21 | 2.2% |
+| EPOS-France | 18 | 1.9% |
+| ORFEUS | 13 | 1.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

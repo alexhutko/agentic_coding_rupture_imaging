@@ -6,6 +6,35 @@ Origin 2005-06-15T02:50:54.190000Z at 41.292°, -125.953°, depth 16.0 km. [USGS
 
 Station coverage for the M7.2 Big Lagoon California earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Big_Lagoon_California_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,139 |
+| Stations with a usable record | 643 (56.5%) |
+| Stations without a usable record | 496 (43.5%) |
+| Stations used in the images | 394 |
+| From EarthScope | 376 (58.5%) |
+| From other data centers | 267 (41.5%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 376 | 58.5% |
+| GEOFON | 75 | 11.7% |
+| IGN Spain | 35 | 5.4% |
+| EPOS-France | 31 | 4.8% |
+| INGV | 30 | 4.7% |
+| BGR | 29 | 4.5% |
+| ETH Zurich | 27 | 4.2% |
+| University of Bergen | 20 | 3.1% |
+| 2 others | 20 | 3.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

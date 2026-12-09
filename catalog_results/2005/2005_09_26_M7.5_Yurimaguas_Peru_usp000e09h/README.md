@@ -6,6 +6,35 @@ Origin 2005-09-26T01:55:37.670000Z at -5.678°, -76.398°, depth 115.0 km. [USGS
 
 Station coverage for the M7.5 Yurimaguas Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Yurimaguas_Peru_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,528 |
+| Stations with a usable record | 732 (47.9%) |
+| Stations without a usable record | 796 (52.1%) |
+| Stations used in the images | 489 |
+| From EarthScope | 616 (84.2%) |
+| From other data centers | 116 (15.8%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 616 | 84.2% |
+| IGN Spain | 35 | 4.8% |
+| GEOFON | 29 | 4.0% |
+| EPOS-France | 26 | 3.6% |
+| ETH Zurich | 9 | 1.2% |
+| ICGC | 9 | 1.2% |
+| INGV | 4 | 0.5% |
+| ORFEUS | 3 | 0.4% |
+| 1 other | 1 | 0.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

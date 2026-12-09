@@ -6,6 +6,34 @@ Origin 2005-03-28T16:09:36.530000Z at 2.085°, 97.108°, depth 30.0 km. [USGS ev
 
 Station coverage for the M8.6 Nias–Simeulue, Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](NiasSimeulue_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 861 |
+| Stations with a usable record | 462 (53.7%) |
+| Stations without a usable record | 399 (46.3%) |
+| Stations used in the images | 312 |
+| From EarthScope | 244 (52.8%) |
+| From other data centers | 218 (47.2%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 244 | 52.8% |
+| GEOFON | 71 | 15.4% |
+| INGV | 38 | 8.2% |
+| BGR | 27 | 5.8% |
+| ETH Zurich | 26 | 5.6% |
+| EPOS-France | 23 | 5.0% |
+| University of Bergen | 20 | 4.3% |
+| ORFEUS | 13 | 2.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

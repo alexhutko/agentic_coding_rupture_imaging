@@ -6,6 +6,31 @@ Origin 2005-02-05T12:23:18.940000Z at 5.293°, 123.337°, depth 525.0 km. [USGS 
 
 Station coverage for the M7.1 Palimbang Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Palimbang_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 597 |
+| Stations with a usable record | 292 (48.9%) |
+| Stations without a usable record | 305 (51.1%) |
+| Stations used in the images | 146 |
+| From EarthScope | 252 (86.3%) |
+| From other data centers | 40 (13.7%), 4 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 252 | 86.3% |
+| GEOFON | 15 | 5.1% |
+| EPOS-France | 14 | 4.8% |
+| University of Bergen | 10 | 3.4% |
+| INGV | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

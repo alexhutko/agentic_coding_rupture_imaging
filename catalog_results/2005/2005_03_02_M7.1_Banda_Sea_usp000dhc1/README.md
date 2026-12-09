@@ -6,6 +6,30 @@ Origin 2005-03-02T10:42:12.230000Z at -6.527°, 129.933°, depth 201.7 km. [USGS
 
 Station coverage for the M7.1 Banda Sea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Banda_Sea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 500 |
+| Stations with a usable record | 230 (46.0%) |
+| Stations without a usable record | 270 (54.0%) |
+| Stations used in the images | 142 |
+| From EarthScope | 213 (92.6%) |
+| From other data centers | 17 (7.4%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 213 | 92.6% |
+| EPOS-France | 15 | 6.5% |
+| GEOFON | 1 | 0.4% |
+| INGV | 1 | 0.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,32 @@ Origin 2005-06-13T22:44:33.900000Z at -19.987°, -69.197°, depth 115.6 km. [USG
 
 Station coverage for the M7.8 Iquique Chile earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Iquique_Chile_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,143 |
+| Stations with a usable record | 505 (44.2%) |
+| Stations without a usable record | 638 (55.8%) |
+| Stations used in the images | 353 |
+| From EarthScope | 438 (86.7%) |
+| From other data centers | 67 (13.3%), 5 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 438 | 86.7% |
+| IGN Spain | 34 | 6.7% |
+| GEOFON | 17 | 3.4% |
+| EPOS-France | 10 | 2.0% |
+| ICGC | 4 | 0.8% |
+| University of São Paulo | 2 | 0.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

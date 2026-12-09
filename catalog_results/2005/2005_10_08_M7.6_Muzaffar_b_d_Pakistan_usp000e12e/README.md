@@ -6,6 +6,35 @@ Origin 2005-10-08T03:50:40.800000Z at 34.539°, 73.588°, depth 26.0 km. [USGS e
 
 Station coverage for the M7.6 Muzaffar b d Pakistan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Muzaffar_b_d_Pakistan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,184 |
+| Stations with a usable record | 617 (52.1%) |
+| Stations without a usable record | 567 (47.9%) |
+| Stations used in the images | 499 |
+| From EarthScope | 290 (47.0%) |
+| From other data centers | 327 (53.0%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 290 | 47.0% |
+| GEOFON | 100 | 16.2% |
+| INGV | 66 | 10.7% |
+| IGN Spain | 34 | 5.5% |
+| BGR | 31 | 5.0% |
+| EPOS-France | 27 | 4.4% |
+| ETH Zurich | 26 | 4.2% |
+| University of Bergen | 20 | 3.2% |
+| 2 others | 23 | 3.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

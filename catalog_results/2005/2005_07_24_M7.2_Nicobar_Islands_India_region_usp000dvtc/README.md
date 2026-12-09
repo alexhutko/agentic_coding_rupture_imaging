@@ -6,6 +6,35 @@ Origin 2005-07-24T15:42:06.210000Z at 7.920°, 92.190°, depth 16.0 km. [USGS ev
 
 Station coverage for the M7.2 Nicobar Islands India region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Nicobar_Islands_India_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 963 |
+| Stations with a usable record | 468 (48.6%) |
+| Stations without a usable record | 495 (51.4%) |
+| Stations used in the images | 326 |
+| From EarthScope | 227 (48.5%) |
+| From other data centers | 241 (51.5%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 227 | 48.5% |
+| GEOFON | 88 | 18.8% |
+| BGR | 30 | 6.4% |
+| EPOS-France | 28 | 6.0% |
+| ETH Zurich | 27 | 5.8% |
+| University of Bergen | 20 | 4.3% |
+| IGN Spain | 19 | 4.1% |
+| INGV | 17 | 3.6% |
+| 1 other | 12 | 2.6% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
