@@ -6,6 +6,35 @@ Origin 2002-06-28T17:19:30.270000Z at 43.752°, 130.666°, depth 566.0 km. [USGS
 
 Station coverage for the M7.3 Dongning China earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Dongning_China_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,174 |
+| Stations with a usable record | 439 (37.4%) |
+| Stations without a usable record | 735 (62.6%) |
+| Stations used in the images | 328 |
+| From EarthScope | 279 (63.6%) |
+| From other data centers | 160 (36.4%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 279 | 63.6% |
+| GEOFON | 98 | 22.3% |
+| ETH Zurich | 23 | 5.2% |
+| EPOS-France | 14 | 3.2% |
+| University of Bergen | 12 | 2.7% |
+| ICGC | 6 | 1.4% |
+| INGV | 3 | 0.7% |
+| ORFEUS | 3 | 0.7% |
+| 1 other | 1 | 0.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

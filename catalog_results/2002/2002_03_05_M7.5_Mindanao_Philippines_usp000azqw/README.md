@@ -6,6 +6,30 @@ Origin 2002-03-05T21:16:09.130000Z at 6.033°, 124.249°, depth 31.0 km. [USGS e
 
 Station coverage for the M7.5 Mindanao Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Mindanao_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 476 |
+| Stations with a usable record | 258 (54.2%) |
+| Stations without a usable record | 218 (45.8%) |
+| Stations used in the images | 173 |
+| From EarthScope | 228 (88.4%) |
+| From other data centers | 30 (11.6%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 228 | 88.4% |
+| EPOS-France | 14 | 5.4% |
+| GEOFON | 14 | 5.4% |
+| University of Bergen | 2 | 0.8% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

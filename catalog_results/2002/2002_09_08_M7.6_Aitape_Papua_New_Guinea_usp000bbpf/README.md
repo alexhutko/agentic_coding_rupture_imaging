@@ -6,6 +6,29 @@ Origin 2002-09-08T18:44:23.710000Z at -3.302°, 142.945°, depth 13.0 km. [USGS 
 
 Station coverage for the M7.6 Aitape Papua New Guinea earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Aitape_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 468 |
+| Stations with a usable record | 215 (45.9%) |
+| Stations without a usable record | 253 (54.1%) |
+| Stations used in the images | 156 |
+| From EarthScope | 196 (91.2%) |
+| From other data centers | 19 (8.8%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 196 | 91.2% |
+| EPOS-France | 17 | 7.9% |
+| GEOFON | 2 | 0.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

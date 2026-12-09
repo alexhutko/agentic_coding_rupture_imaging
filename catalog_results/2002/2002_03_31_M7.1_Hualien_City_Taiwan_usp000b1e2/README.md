@@ -6,6 +6,34 @@ Origin 2002-03-31T06:52:50.490000Z at 24.279°, 122.179°, depth 32.8 km. [USGS 
 
 Station coverage for the M7.1 Hualien City Taiwan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hualien_City_Taiwan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 759 |
+| Stations with a usable record | 353 (46.5%) |
+| Stations without a usable record | 406 (53.5%) |
+| Stations used in the images | 233 |
+| From EarthScope | 205 (58.1%) |
+| From other data centers | 148 (41.9%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 205 | 58.1% |
+| GEOFON | 65 | 18.4% |
+| BGR | 25 | 7.1% |
+| ETH Zurich | 24 | 6.8% |
+| EPOS-France | 15 | 4.2% |
+| University of Bergen | 14 | 4.0% |
+| ORFEUS | 3 | 0.8% |
+| INGV | 2 | 0.6% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

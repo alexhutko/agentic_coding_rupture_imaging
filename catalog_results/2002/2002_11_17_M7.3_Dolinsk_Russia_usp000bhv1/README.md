@@ -6,6 +6,35 @@ Origin 2002-11-17T04:53:53.540000Z at 47.824°, 146.209°, depth 459.1 km. [USGS
 
 Station coverage for the M7.3 Dolinsk Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Dolinsk_Russia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,390 |
+| Stations with a usable record | 567 (40.8%) |
+| Stations without a usable record | 823 (59.2%) |
+| Stations used in the images | 441 |
+| From EarthScope | 353 (62.3%) |
+| From other data centers | 214 (37.7%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 353 | 62.3% |
+| GEOFON | 96 | 16.9% |
+| ETH Zurich | 24 | 4.2% |
+| BGR | 22 | 3.9% |
+| EPOS-France | 21 | 3.7% |
+| IGN Spain | 15 | 2.6% |
+| University of Bergen | 12 | 2.1% |
+| ORFEUS | 11 | 1.9% |
+| 2 others | 13 | 2.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

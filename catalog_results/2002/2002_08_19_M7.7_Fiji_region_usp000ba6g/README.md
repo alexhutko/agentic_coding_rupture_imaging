@@ -6,6 +6,30 @@ Origin 2002-08-19T11:01:01.190000Z at -21.696°, -179.513°, depth 580.0 km. [US
 
 Station coverage for the M7.7 Fiji region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Fiji_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 638 |
+| Stations with a usable record | 244 (38.2%) |
+| Stations without a usable record | 394 (61.8%) |
+| Stations used in the images | 117 |
+| From EarthScope | 208 (85.2%) |
+| From other data centers | 36 (14.8%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 208 | 85.2% |
+| NCEDC | 20 | 8.2% |
+| EPOS-France | 12 | 4.9% |
+| GEOFON | 4 | 1.6% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

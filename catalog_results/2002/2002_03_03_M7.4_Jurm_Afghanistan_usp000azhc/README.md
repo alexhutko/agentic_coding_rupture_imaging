@@ -6,6 +6,35 @@ Origin 2002-03-03T12:08:19.740000Z at 36.502°, 70.482°, depth 225.6 km. [USGS 
 
 Station coverage for the M7.4 Jurm Afghanistan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Jurm_Afghanistan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 711 |
+| Stations with a usable record | 341 (48.0%) |
+| Stations without a usable record | 370 (52.0%) |
+| Stations used in the images | 278 |
+| From EarthScope | 171 (50.1%) |
+| From other data centers | 170 (49.9%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 171 | 50.1% |
+| GEOFON | 75 | 22.0% |
+| BGR | 25 | 7.3% |
+| ETH Zurich | 24 | 7.0% |
+| University of Bergen | 15 | 4.4% |
+| EPOS-France | 14 | 4.1% |
+| ICGC | 7 | 2.1% |
+| INGV | 6 | 1.8% |
+| 2 others | 4 | 1.2% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

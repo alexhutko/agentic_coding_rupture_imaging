@@ -6,6 +6,35 @@ Origin 2002-11-03T22:12:41.518000Z at 63.514°, -147.453°, depth 4.2 km. [USGS 
 
 Station coverage for the M7.9 Denali Fault, Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Denali_Fault_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,351 |
+| Stations with a usable record | 600 (44.4%) |
+| Stations without a usable record | 751 (55.6%) |
+| Stations used in the images | 482 |
+| From EarthScope | 230 (38.3%) |
+| From other data centers | 370 (61.7%), 11 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 230 | 38.3% |
+| supplied-public-archive | 165 | 27.5% |
+| GEOFON | 91 | 15.2% |
+| ETH Zurich | 24 | 4.0% |
+| BGR | 22 | 3.7% |
+| EPOS-France | 13 | 2.2% |
+| University of Bergen | 12 | 2.0% |
+| ORFEUS | 11 | 1.8% |
+| 4 others | 32 | 5.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

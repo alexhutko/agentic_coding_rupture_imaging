@@ -6,6 +6,30 @@ Origin 2002-01-02T17:22:48.760000Z at -17.600°, 167.856°, depth 21.0 km. [USGS
 
 Station coverage for the M7.2 Port Vila Vanuatu earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Port_Vila_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 554 |
+| Stations with a usable record | 197 (35.6%) |
+| Stations without a usable record | 357 (64.4%) |
+| Stations used in the images | 125 |
+| From EarthScope | 165 (83.8%) |
+| From other data centers | 32 (16.2%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 165 | 83.8% |
+| NCEDC | 20 | 10.2% |
+| EPOS-France | 10 | 5.1% |
+| GEOFON | 2 | 1.0% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

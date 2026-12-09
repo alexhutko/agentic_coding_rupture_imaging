@@ -6,6 +6,34 @@ Origin 2002-11-02T01:26:10.700000Z at 2.824°, 96.085°, depth 30.0 km. [USGS ev
 
 Station coverage for the M7.4 Sinabang Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sinabang_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 783 |
+| Stations with a usable record | 389 (49.7%) |
+| Stations without a usable record | 394 (50.3%) |
+| Stations used in the images | 228 |
+| From EarthScope | 209 (53.7%) |
+| From other data centers | 180 (46.3%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 209 | 53.7% |
+| GEOFON | 85 | 21.9% |
+| ETH Zurich | 25 | 6.4% |
+| BGR | 21 | 5.4% |
+| EPOS-France | 19 | 4.9% |
+| ORFEUS | 12 | 3.1% |
+| University of Bergen | 12 | 3.1% |
+| INGV | 6 | 1.5% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
