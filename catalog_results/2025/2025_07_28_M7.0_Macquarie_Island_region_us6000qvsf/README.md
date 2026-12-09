@@ -6,6 +6,41 @@ Origin 2025-07-28T22:10:35.109000Z at -57.605°, 157.039°, depth 31.0 km. [USGS
 
 Station coverage for the M7.0 Macquarie Island region earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Macquarie_Island_region_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 822 |
+| Stations with a usable record | 404 (49.1%) |
+| – downloaded in this search | 123 |
+| – already on disk | 281 |
+| No data at any data center | 237 (28.8%) |
+| Data center failed | 181 (22.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 142 |
+| From EarthScope | 346 (85.6%) |
+| From other data centers | 58 (14.4%), 4 centers |
+| Download time | 22 s with requests in progress; 10 min 16 s including waiting |
+| Longest data center | EarthScope, 20 s |
+| Longest single request | EarthScope, 14 s for waveforms from 192 stations |
+| Data received | 16 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 346 | 85.6% | 5 | 20 s | 11 MB |
+| EPOS-France | 34 | 8.4% | 6 | 12 s | 5 MB |
+| GEOFON | 20 | 5.0% | 4 | 4 s | 211 kB |
+| University of São Paulo | 3 | 0.7% | 0 | — | — |
+| University of Bergen | 1 | 0.2% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

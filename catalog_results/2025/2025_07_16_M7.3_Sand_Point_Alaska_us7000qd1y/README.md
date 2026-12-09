@@ -6,6 +6,36 @@ Origin 2025-07-16T20:37:41.667000Z at 54.565°, -160.469°, depth 38.0 km. [USGS
 
 Station coverage for the M7.3 Sand Point, Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Sand_Point_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 6,250 |
+| Stations with a usable record | 797 (12.8%) |
+| Stations without a usable record | 5,453 (87.2%) |
+| Stations used in the images | 549 |
+| From EarthScope | 195 (24.6%) |
+| From other data centers | 598 (75.4%), 8 centers |
+| Data center not recorded | 4 |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 195 | 24.6% |
+| NOA | 148 | 18.7% |
+| University of Bergen | 119 | 15.0% |
+| BGR | 94 | 11.9% |
+| ETH Zurich | 80 | 10.1% |
+| IGN Spain | 63 | 7.9% |
+| LMU Munich | 49 | 6.2% |
+| NIEP | 36 | 4.5% |
+| 1 other | 9 | 1.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

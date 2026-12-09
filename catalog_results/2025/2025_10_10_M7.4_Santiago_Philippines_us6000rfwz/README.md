@@ -6,6 +6,44 @@ Origin 2025-10-10T01:43:59.585000Z at 7.287°, 126.690°, depth 59.4 km. [USGS e
 
 Station coverage for the M7.4 Santiago Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Santiago_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,741 |
+| Stations with a usable record | 1,041 (59.8%) |
+| – downloaded in this search | 458 |
+| – already on disk | 583 |
+| No data at any data center | 523 (30.0%) |
+| Data center failed | 177 (10.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 363 |
+| From EarthScope | 794 (76.3%) |
+| From other data centers | 247 (23.7%), 9 centers |
+| Download time | 2 min 9 s with requests in progress; 10 min 34 s including waiting |
+| Longest data center | KOERI, 1 min 55 s |
+| Longest single request | KOERI, 1 min 26 s for waveforms from 90 stations |
+| Data received | 60 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 794 | 76.3% | 12 | 1 min 4 s | 46 MB |
+| KOERI | 83 | 8.0% | 2 | 1 min 55 s | 9 MB |
+| University of Bergen | 52 | 5.0% | 2 | 3 s | 805 kB |
+| GEOFON | 50 | 4.8% | 4 | 30 s | 500 kB |
+| IPGP | 32 | 3.1% | 2 | 9 s | 2 MB |
+| EPOS-France | 12 | 1.2% | 2 | 5 s | 2 MB |
+| NOA | 11 | 1.1% | 0 | — | — |
+| ORFEUS | 3 | 0.3% | 0 | — | — |
+| 3 others | 4 | 0.4% | 4 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

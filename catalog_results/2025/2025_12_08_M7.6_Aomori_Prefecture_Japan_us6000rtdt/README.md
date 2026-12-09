@@ -6,6 +6,45 @@ Origin 2025-12-08T14:15:09.896000Z at 40.998°, 142.184°, depth 40.7 km. [USGS 
 
 Station coverage for the M7.6 Aomori Prefecture, Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Aomori_Prefecture_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 5 passes |
+| Candidate stations | 7,234 |
+| Stations with a usable record | 4,687 (64.8%) |
+| – downloaded in this search | 3,597 |
+| – already on disk | 1,090 |
+| No data at any data center | 1,956 (27.0%) |
+| Data center failed | 186 (2.6%) |
+| Never requested, or cut off | 405 (5.6%) |
+| Stations used in the images | 781 |
+| From EarthScope | 2,254 (48.1%) |
+| From other data centers | 2,433 (51.9%), 15 centers |
+| Download time | 25 min 0 s with requests in progress; 37 min 41 s including waiting |
+| Longest data center | INGV, 20 min 59 s |
+| Longest single request | INGV, 4 min 59 s for waveforms from 200 stations |
+| Data received | 544 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 2,254 | 48.1% | 38 | 3 min 36 s | 214 MB |
+| ORFEUS | 546 | 11.6% | 13 | 2 min 33 s | 51 MB |
+| SCEDC | 309 | 6.6% | 48 | 9 min 8 s | 57 MB |
+| EPOS-France | 305 | 6.5% | 45 | 1 min 20 s | 71 MB |
+| NCEDC | 246 | 5.2% | 38 | 5 min 47 s | 37 MB |
+| NOA | 159 | 3.4% | 1 | 2 s | 0 kB |
+| BGR | 144 | 3.1% | 1 | 1 s | 0 kB |
+| GEOFON | 142 | 3.0% | 10 | 1 min 26 s | 9 MB |
+| INGV | 76 | 1.6% | 16 | 20 min 59 s | 75 MB |
+| 8 others | 506 | 10.8% | 15 | — | 30 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

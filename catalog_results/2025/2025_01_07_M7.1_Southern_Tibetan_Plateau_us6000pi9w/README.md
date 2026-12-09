@@ -6,6 +6,44 @@ Origin 2025-01-07T01:05:16.734000Z at 28.604°, 87.378°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.1 Southern Tibetan Plateau earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southern_Tibetan_Plateau_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 4,864 |
+| Stations with a usable record | 3,160 (65.0%) |
+| – downloaded in this search | 2,039 |
+| – already on disk | 1,121 |
+| No data at any data center | 1,506 (31.0%) |
+| Data center failed | 198 (4.1%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 682 |
+| From EarthScope | 854 (27.0%) |
+| From other data centers | 2,306 (73.0%), 14 centers |
+| Download time | 5 min 29 s with requests in progress; 23 min 17 s including waiting |
+| Longest data center | INGV, 3 min 25 s |
+| Longest single request | INGV, 2 min 46 s for waveforms from 200 stations |
+| Data received | 234 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 854 | 27.0% | 21 | 1 min 44 s | 57 MB |
+| ORFEUS | 547 | 17.3% | 10 | 2 min 2 s | 41 MB |
+| INGV | 407 | 12.9% | 7 | 3 min 25 s | 33 MB |
+| EPOS-France | 307 | 9.7% | 45 | 1 min 9 s | 61 MB |
+| GEOFON | 159 | 5.0% | 9 | 1 min 41 s | 16 MB |
+| BGR | 156 | 4.9% | 1 | 3 s | 0 kB |
+| NOA | 139 | 4.4% | 1 | 1 s | 0 kB |
+| University of Bergen | 135 | 4.3% | 2 | 4 s | 973 kB |
+| 8 others | 456 | 14.4% | 14 | — | 25 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,35 @@ Origin 2025-03-28T06:20:52.715000Z at 22.011°, 95.936°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.7 Mandalay, Burma (Myanmar) earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Mandalay_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 4,671 |
+| Stations with a usable record | 3,214 (68.8%) |
+| Stations without a usable record | 1,457 (31.2%) |
+| Stations used in the images | 1,846 |
+| From EarthScope | 807 (25.1%) |
+| From other data centers | 2,407 (74.9%), 15 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 807 | 25.1% |
+| ORFEUS | 566 | 17.6% |
+| INGV | 420 | 13.1% |
+| EPOS-France | 336 | 10.5% |
+| GEOFON | 213 | 6.6% |
+| NOA | 168 | 5.2% |
+| University of Bergen | 134 | 4.2% |
+| KOERI | 124 | 3.9% |
+| 8 others | 446 | 13.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

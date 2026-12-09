@@ -6,6 +6,42 @@ Origin 2025-03-30T12:18:50.362000Z at -20.304°, -174.072°, depth 29.0 km. [USG
 
 Station coverage for the M7.0 Pangai Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Pangai_Tonga_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 3,002 |
+| Stations with a usable record | 2,158 (71.9%) |
+| – downloaded in this search | 1,768 |
+| – already on disk | 390 |
+| No data at any data center | 796 (26.5%) |
+| Data center failed | 48 (1.6%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 238 |
+| From EarthScope | 1,634 (75.7%) |
+| From other data centers | 524 (24.3%), 5 centers |
+| Download time | 10 min 24 s with requests in progress; 11 min 14 s including waiting |
+| Longest data center | SCEDC, 9 min 34 s |
+| Longest single request | NCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 188 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,634 | 75.7% | 27 | 3 min 14 s | 118 MB |
+| SCEDC | 299 | 13.9% | 61 | 9 min 34 s | 49 MB |
+| NCEDC | 209 | 9.7% | 26 | 4 min 22 s | 21 MB |
+| GEOFON | 14 | 0.6% | 4 | 23 s | 100 kB |
+| INGV | 1 | 0.0% | 2 | 4 s | 0 kB |
+| University of Bergen | 1 | 0.0% | 0 | — | — |
+| 2 others | 0 | 0.0% | 3 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

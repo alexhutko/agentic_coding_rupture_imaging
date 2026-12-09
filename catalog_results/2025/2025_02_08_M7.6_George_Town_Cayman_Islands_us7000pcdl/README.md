@@ -6,6 +6,45 @@ Origin 2025-02-08T23:23:14.697000Z at 17.651°, -82.395°, depth 14.3 km. [USGS 
 
 Station coverage for the M7.6 George Town Cayman Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](George_Town_Cayman_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 5,448 |
+| Stations with a usable record | 3,667 (67.3%) |
+| – downloaded in this search | 2,517 |
+| – already on disk | 1,150 |
+| No data at any data center | 1,433 (26.3%) |
+| Data center failed | 1 (0.0%) |
+| Never requested, or cut off | 347 (6.4%) |
+| Stations used in the images | 733 |
+| From EarthScope | 1,393 (38.0%) |
+| From other data centers | 2,274 (62.0%), 14 centers |
+| Download time | 9 min 44 s with requests in progress; 29 min 6 s including waiting |
+| Longest data center | SCEDC, 5 min 31 s |
+| Longest single request | INGV, 2 min 7 s for waveforms from 200 stations |
+| Data received | 333 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,393 | 38.0% | 25 | 2 min 11 s | 96 MB |
+| ORFEUS | 552 | 15.1% | 11 | 3 min 6 s | 61 MB |
+| INGV | 408 | 11.1% | 7 | 2 min 59 s | 36 MB |
+| EPOS-France | 298 | 8.1% | 43 | 1 min 6 s | 52 MB |
+| NCEDC | 214 | 5.8% | 26 | 4 min 10 s | 28 MB |
+| BGR | 169 | 4.6% | 1 | 7 s | 0 kB |
+| GEOFON | 137 | 3.7% | 5 | 1 min 31 s | 7 MB |
+| University of Bergen | 133 | 3.6% | 2 | 3 s | 1 MB |
+| SCEDC | 0 | 0.0% | 21 | 5 min 31 s | 39 MB |
+| 9 others | 363 | 9.9% | 14 | — | 13 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

@@ -6,6 +6,45 @@ Origin 2025-12-06T20:41:49.288000Z at 60.313°, -139.541°, depth 10.3 km. [USGS
 
 Station coverage for the M7.0 Hubbard Glacier earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Hubbard_Glacier_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 3 passes |
+| Candidate stations | 5,783 |
+| Stations with a usable record | 3,635 (62.9%) |
+| – downloaded in this search | 2,546 |
+| – already on disk | 1,089 |
+| No data at any data center | 2,148 (37.1%) |
+| Data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 624 |
+| From EarthScope | 1,270 (35.0%) |
+| From other data centers | 2,363 (65.0%), 15 centers |
+| Data center not recorded | 2 |
+| Download time | 10 min 48 s with requests in progress; 12 min 52 s including waiting |
+| Longest data center | INGV, 6 min 22 s |
+| Longest single request | INGV, 3 min 7 s for waveforms from 200 stations |
+| Data received | 342 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,270 | 35.0% | 32 | 3 min 24 s | 123 MB |
+| ORFEUS | 549 | 15.1% | 12 | 3 min 51 s | 57 MB |
+| INGV | 404 | 11.1% | 9 | 6 min 22 s | 44 MB |
+| EPOS-France | 326 | 9.0% | 45 | 1 min 11 s | 66 MB |
+| NOA | 157 | 4.3% | 1 | 1 s | 0 kB |
+| BGR | 144 | 4.0% | 1 | 1 s | 0 kB |
+| GEOFON | 140 | 3.9% | 8 | 22 s | 6 MB |
+| University of Bergen | 131 | 3.6% | 2 | 6 s | 960 kB |
+| 8 others | 512 | 14.1% | 36 | — | 46 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

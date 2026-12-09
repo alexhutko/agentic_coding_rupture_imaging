@@ -6,6 +6,42 @@ Origin 2025-10-10T20:29:20.075000Z at -60.188°, -61.816°, depth 5.6 km. [USGS 
 
 Station coverage for the M7.6 Drake Passage earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Drake_Passage_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,163 |
+| Stations with a usable record | 486 (41.8%) |
+| – downloaded in this search | 230 |
+| – already on disk | 256 |
+| No data at any data center | 653 (56.1%) |
+| Data center failed | 24 (2.1%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 138 |
+| From EarthScope | 359 (73.9%) |
+| From other data centers | 127 (26.1%), 5 centers |
+| Download time | 56 s with requests in progress; 3 min 29 s including waiting |
+| Longest data center | EarthScope, 56 s |
+| Longest single request | EarthScope, 41 s for waveforms from 200 stations |
+| Data received | 40 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 359 | 73.9% | 10 | 56 s | 39 MB |
+| EPOS-France | 71 | 14.6% | 0 | — | — |
+| University of São Paulo | 29 | 6.0% | 3 | 3 s | 0 kB |
+| GEOFON | 19 | 3.9% | 2 | 28 s | 2 MB |
+| ORFEUS | 7 | 1.4% | 1 | 1 s | 0 kB |
+| INGV | 1 | 0.2% | 2 | 6 s | 0 kB |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
