@@ -6,6 +6,41 @@ Origin 2026-04-01T22:48:13.063000Z at 1.093°, 126.235°, depth 35.0 km. [USGS e
 
 Station coverage for the M7.4 Bitung Indonesia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bitung_Indonesia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026 |
+| Candidate stations | 1,236 |
+| Stations with a usable record | 778 (62.9%) |
+| – downloaded in this search | 276 |
+| – already on disk | 502 |
+| No data at any data center | 419 (33.9%) |
+| Data center failed | 39 (3.2%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 311 |
+| From EarthScope | 684 (87.9%) |
+| From other data centers | 94 (12.1%), 5 centers |
+| Download time | 1 min 14 s with requests in progress; 16 min 0 s including waiting |
+| Longest data center | EarthScope, 58 s |
+| Longest single request | EarthScope, 36 s for waveforms from 200 stations |
+| Data received | 41 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 684 | 87.9% | 12 | 58 s | 36 MB |
+| EPOS-France | 43 | 5.5% | 1 | under 1 s | 0 kB |
+| KOERI | 38 | 4.9% | 2 | 51 s | 5 MB |
+| GEOFON | 11 | 1.4% | 4 | 21 s | 97 kB |
+| INGV | 1 | 0.1% | 2 | 11 s | 0 kB |
+| ORFEUS | 1 | 0.1% | 0 | — | — |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

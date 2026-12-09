@@ -6,6 +6,41 @@ Origin 2026-03-24T04:37:51.627000Z at -18.539°, -175.476°, depth 234.0 km. [US
 
 Station coverage for the M7.5 Neiafu Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Neiafu_Tonga_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 9, 2026, after 2 passes |
+| Candidate stations | 3,230 |
+| Stations with a usable record | 2,260 (70.0%) |
+| – downloaded in this search | 1,926 |
+| – already on disk | 334 |
+| No data at any data center | 805 (24.9%) |
+| Data center failed | 165 (5.1%) |
+| Never requested, or cut off | 0 (0.0%) |
+| Stations used in the images | 184 |
+| From EarthScope | 1,685 (74.6%) |
+| From other data centers | 575 (25.4%), 4 centers |
+| Download time | 9 min 20 s with requests in progress; 19 min 45 s including waiting |
+| Longest data center | SCEDC, 8 min 43 s |
+| Longest single request | NCEDC, 1 min 40 s for responses from 200 stations |
+| Data received | 234 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,685 | 74.6% | 26 | 2 min 14 s | 141 MB |
+| SCEDC | 313 | 13.8% | 46 | 8 min 43 s | 56 MB |
+| NCEDC | 253 | 11.2% | 34 | 4 min 56 s | 37 MB |
+| GEOFON | 8 | 0.4% | 4 | 39 s | 116 kB |
+| University of Bergen | 1 | 0.0% | 0 | — | — |
+| 2 others | 0 | 0.0% | 4 | — | 0 kB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
