@@ -7,7 +7,7 @@ Each imaged array has a window of candidate stations: the array's source azimuth
 - **provider error**: the data center failed, or was skipped after three failures before this station was requested
 - **never requested**: the download stopped before the station was requested
 
-1,840 arrays from 395 earthquakes were checked. Across them, 612,827 candidate stations were received, 283,267 had no data, 102,340 had provider errors and 3,972 were never requested. **16 arrays in 4 earthquakes** have more than 5% of their candidates never requested, and **497 arrays in 249 earthquakes** lost more than 5% to data-center failures. [Open problems](../../Current_sticking_points.md) · [Download guide](../../guides/data-acquisition.md)
+1,840 arrays from 395 earthquakes were checked. Counting a station once for each array that includes it, 612,827 candidates were received, 283,267 had no data, 102,340 had provider errors and 3,972 were never requested. **16 arrays in 4 earthquakes** have more than 5% of their candidates never requested, and **497 arrays in 249 earthquakes** lost more than 5% to data-center failures. [Open problems](../../Current_sticking_points.md) · [Download guide](../../guides/data-acquisition.md)
 
 Before 202 earthquakes were downloaded again on December 9, 2026, 708 arrays in 173 earthquakes had more than 5% of their candidates never requested.
 

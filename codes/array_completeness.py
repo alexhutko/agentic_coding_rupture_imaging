@@ -193,8 +193,9 @@ def main():
         "- **never requested**: the download stopped before the station was requested",
         "",
         f"{len(rows):,} arrays from {len({r[0] for r in rows}):,} earthquakes were checked. "
-        f"Across them, {total['received']:,} candidate stations were received, {total['no_data']:,} had no data, "
-        f"{total['provider_error']:,} had provider errors and {total['never_requested']:,} were never requested. "
+        f"Counting a station once for each array that includes it, {total['received']:,} candidates were received, "
+        f"{total['no_data']:,} had no data, {total['provider_error']:,} had provider errors and "
+        f"{total['never_requested']:,} were never requested. "
         f"**{len(flagged):,} arrays in {len(events):,} earthquakes** have more than {100 * args.flag:g}% of "
         f"their candidates never requested, and **{len(failed):,} arrays in {len(failed_events):,} earthquakes** "
         f"lost more than {100 * args.flag:g}% to data-center failures. "
