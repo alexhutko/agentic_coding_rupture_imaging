@@ -6,6 +6,38 @@ Origin 2022-09-19T18:05:08.217000Z at 18.455°, -102.956°, depth 26.9 km. [USGS
 
 Station coverage for the M7.6 Aguililla Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Aguililla_Mexico_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,573 |
+| Stations with a usable record | 813 (22.8%) |
+| Stations without a usable record | 2,760 (77.2%) |
+| Stations used in the images | 237 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 813 (100.0%), 10 centers |
+| Download time | 3 min 30 s with requests in progress |
+| Longest data center | ORFEUS, 1 min 51 s |
+| Longest single request | ORFEUS, 40 s for waveforms from 80 stations |
+| Data received | 103 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| ORFEUS | 241 | 29.6% | 20 | 1 min 51 s | 44 MB |
+| University of Bergen | 131 | 16.1% | 18 | 39 s | 11 MB |
+| IGN Spain | 115 | 14.1% | 5 | 17 s | 7 MB |
+| GEOFON | 100 | 12.3% | 40 | 46 s | 11 MB |
+| BGR | 91 | 11.2% | 8 | 25 s | 7 MB |
+| University of São Paulo | 71 | 8.7% | 9 | 32 s | 6 MB |
+| ETH Zurich | 36 | 4.4% | 8 | 11 s | 4 MB |
+| ICGC | 22 | 2.7% | 7 | 6 s | 2 MB |
+| 6 others | 6 | 0.7% | 26 | — | 11 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

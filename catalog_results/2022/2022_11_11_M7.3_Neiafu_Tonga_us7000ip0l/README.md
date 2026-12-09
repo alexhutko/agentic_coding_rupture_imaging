@@ -6,6 +6,35 @@ Origin 2022-11-11T10:48:46.710000Z at -19.288°, -172.147°, depth 37.0 km. [USG
 
 Station coverage for the M7.3 Neiafu Tonga earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Neiafu_Tonga_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 2,948 |
+| Stations with a usable record | 46 (1.6%) |
+| Stations without a usable record | 2,902 (98.4%) |
+| Stations used in the images | 19 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 46 (100.0%), 4 centers |
+| Download time | 2 min 27 s with requests in progress |
+| Longest data center | NCEDC, 1 min 2 s |
+| Longest single request | SCEDC, 20 s for responses from 80 stations |
+| Data received | 25 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| GEOFON | 32 | 69.6% | 18 | 28 s | 1 MB |
+| EPOS-France | 12 | 26.1% | 9 | 8 s | 1 MB |
+| INGV | 1 | 2.2% | 7 | 12 s | 69 kB |
+| University of Bergen | 1 | 2.2% | 2 | 4 s | 72 kB |
+| NCEDC | 0 | 0.0% | 6 | 1 min 2 s | 9 MB |
+| 3 others | 0 | 0.0% | 28 | — | 13 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

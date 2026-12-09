@@ -6,6 +6,39 @@ Origin 2022-05-26T12:02:21.110000Z at -14.908°, -70.292°, depth 236.0 km. [USG
 
 Station coverage for the M7.2 Azangaro Peru earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Azangaro_Peru_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 3,212 |
+| Stations with a usable record | 310 (9.7%) |
+| Stations without a usable record | 2,902 (90.3%) |
+| Stations used in the images | 189 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 310 (100.0%), 8 centers |
+| Download time | 1 min 56 s with requests in progress |
+| Longest data center | NCEDC, 58 s |
+| Longest single request | NCEDC, 20 s for responses from 58 stations |
+| Data received | 51 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EPOS-France | 127 | 41.0% | 19 | 29 s | 14 MB |
+| IGN Spain | 118 | 38.1% | 7 | 13 s | 7 MB |
+| ICGC | 21 | 6.8% | 7 | 6 s | 2 MB |
+| ORFEUS | 19 | 6.1% | 19 | 25 s | 3 MB |
+| GEOFON | 17 | 5.5% | 5 | 7 s | 2 MB |
+| ETH Zurich | 6 | 1.9% | 8 | 6 s | 819 kB |
+| INGV | 1 | 0.3% | 8 | 16 s | 105 kB |
+| University of Bergen | 1 | 0.3% | 2 | 5 s | 75 kB |
+| NCEDC | 0 | 0.0% | 8 | 58 s | 10 MB |
+| 5 others | 0 | 0.0% | 24 | — | 11 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

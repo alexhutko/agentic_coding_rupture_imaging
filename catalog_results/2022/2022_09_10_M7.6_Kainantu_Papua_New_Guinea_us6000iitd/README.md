@@ -6,6 +6,28 @@ Origin 2022-09-10T23:47:00.233000Z at -6.294°, 146.504°, depth 116.0 km. [USGS
 
 Station coverage for the M7.6 Kainantu Papua New Guinea earthquake. Color gives the signed low- frequency first-P CCC. [Full-resolution station map](Kainantu_Papua_New_Guinea_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 32 |
+| Stations used in the images | 16 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 32 (100.0%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| GEOFON | 23 | 71.9% |
+| EPOS-France | 9 | 28.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

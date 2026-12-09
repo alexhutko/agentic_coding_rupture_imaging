@@ -6,6 +6,29 @@ Origin 2022-09-14T11:04:06.558000Z at -21.191°, 170.267°, depth 137.0 km. [USG
 
 Station coverage for the M7.0 Isangel Vanuatu earthquake. Color gives the signed low-frequency first-P CCC. [Full-resolution station map](Isangel_Vanuatu_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 34 |
+| Stations used in the images | 10 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 34 (100.0%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| GEOFON | 25 | 73.5% |
+| EPOS-France | 8 | 23.5% |
+| University of Bergen | 1 | 2.9% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

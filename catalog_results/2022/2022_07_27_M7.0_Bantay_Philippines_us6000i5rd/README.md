@@ -6,6 +6,35 @@ Origin 2022-07-27T00:43:26.871000Z at 17.521°, 120.818°, depth 33.7 km. [USGS 
 
 Station coverage for the M7.0 Bantay Philippines earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Bantay_Philippines_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 1,070 |
+| Stations used in the images | 480 |
+| From EarthScope | 0 (0.0%) |
+| From other data centers | 1,070 (100.0%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| ORFEUS | 425 | 39.7% |
+| NIEP | 134 | 12.5% |
+| University of Bergen | 129 | 12.1% |
+| BGR | 104 | 9.7% |
+| INGV | 95 | 8.9% |
+| LMU Munich | 65 | 6.1% |
+| EPOS-France | 58 | 5.4% |
+| NOA | 45 | 4.2% |
+| 1 other | 15 | 1.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

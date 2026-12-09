@@ -6,6 +6,30 @@ Origin 2022-11-22T02:03:06.891000Z at -9.820°, 159.603°, depth 14.0 km. [USGS 
 
 Station coverage for the M7.0 Malango Solomon Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Malango_Solomon_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Records on disk | From an earlier search (see below) |
+| Stations with a usable record | 274 |
+| Stations used in the images | 207 |
+| From EarthScope | 242 (88.3%) |
+| From other data centers | 32 (11.7%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 242 | 88.3% |
+| GEOFON | 22 | 8.0% |
+| EPOS-France | 9 | 3.3% |
+| INGV | 1 | 0.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The latest search, on December 3, 2026, did not replace these records** because EarthScope's known-minute check failed.
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

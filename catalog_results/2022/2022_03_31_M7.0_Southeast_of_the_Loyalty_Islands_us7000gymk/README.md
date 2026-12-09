@@ -6,6 +6,35 @@ Origin 2022-03-31T05:44:01.146000Z at -22.586°, 170.374°, depth 10.0 km. [USGS
 
 Station coverage for the M7.0 Southeast of the Loyalty Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Southeast_of_the_Loyalty_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 1,317 |
+| Stations with a usable record | 187 (14.2%) |
+| Stations without a usable record | 1,130 (85.8%) |
+| Stations used in the images | 45 |
+| From EarthScope | 152 (81.3%) |
+| From other data centers | 35 (18.7%), 3 centers |
+| Download time | 2 min 13 s with requests in progress |
+| Longest data center | SCEDC, 1 min 1 s |
+| Longest single request | NCEDC, 20 s for responses from 40 stations |
+| Data received | 38 MB |
+
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 152 | 81.3% | 10 | 35 s | 17 MB |
+| GEOFON | 26 | 13.9% | 17 | 23 s | 870 kB |
+| EPOS-France | 8 | 4.3% | 8 | 7 s | 707 kB |
+| University of Bergen | 1 | 0.5% | 2 | 4 s | 83 kB |
+| SCEDC | 0 | 0.0% | 10 | 1 min 1 s | 13 MB |
+| 3 others | 0 | 0.0% | 26 | — | 6 MB |
+
+Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
