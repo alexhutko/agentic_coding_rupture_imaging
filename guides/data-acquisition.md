@@ -75,6 +75,8 @@ The files are in `data/backprojection/<earthquake>/` in the project directory.
 | `download_checks.tsv` | The known-minute checks and their results. |
 | `request_log.txt`, `waveforms/index.txt` | The outcome for every channel at every data center. |
 
+Each earthquake's [catalog page](../catalog_results/README.md) summarizes these files under "Download statistics": stations obtained, the share from EarthScope, download time, and the data center and single request that took longest. Searches before December 3, 2026 did not log request times. `python3 codes/download_statistics.py` refreshes the summaries.
+
 Older searches (before December 9, 2026) have `search_version` 4 or lower. Their "errors" count also included stations that were never requested.
 
 ## How completely was each array downloaded?

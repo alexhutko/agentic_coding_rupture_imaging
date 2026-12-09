@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-09 21:50 UTC · Download statistics on every earthquake page
+
+Each catalog page now lists, below its station map, the stations obtained, the share from EarthScope and from each other data center, the download time, and the data center and single request that took longest (investigator request). A station is credited to the data center that delivered its usable record, not to the one first listed for it. Download time counts seconds with a request in progress; time including waiting is given beside it. Searches before December 3 did not log request times, so their pages say "Not recorded". Where the download was repeated after the images were made, the page says so. [Example: Chignik](catalog_results/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) · [Download guide](guides/data-acquisition.md)
+
+**Pending:** the last nine earthquakes get their table when their repeated download finishes.
+
 ## 2026-12-09 06:42 UTC · A request is no longer cut off while its data arrive
 
 <!-- request limits 2026-12-09 -->

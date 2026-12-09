@@ -160,8 +160,9 @@ def print_docs(names):
             .replace("<!-- live -->", "")
             .replace("<!-- /live -->", "")
         )
-        if name == "Working_Decisions.md":
-            # Dated measurement markers belong to the publishing job and are hidden on GitHub.
+        event_page = re.fullmatch(r"catalog_results/[0-9]{4}/[\w.-]+/README\.md", name)
+        if name == "Working_Decisions.md" or event_page:
+            # Section markers belong to the publishing job and are hidden on GitHub.
             text = re.sub(r"(?m)^<!--[^\n]*?-->[ \t]*\n?", "", text)
         if name == "README.md":
             text = re.sub(r"(?m)^</?details>|^<summary>.*?</summary>$", "", text)
@@ -189,6 +190,8 @@ def print_docs(names):
             if name in {"Project_iteration.md", "DECISIONS.md"}
             else ""
         )
+        if event_page:
+            extra += "th:first-child,td:first-child{white-space:nowrap}table{margin-bottom:.15in}"
         if name == "guides/README.md":
             extra += "pre,table{break-inside:avoid}td:first-child{min-width:23%}"
         if name == "guides/multi-cmt.md":

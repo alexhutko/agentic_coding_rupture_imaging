@@ -19,6 +19,7 @@ from pathlib import Path
 
 from bp_params import event_filename, event_place
 from bp_plots import array_name
+from download_statistics import for_page, insert
 from network_credits import DATASET_FIELDS, network_datasets, registry_index
 from PIL import Image
 
@@ -191,7 +192,10 @@ def prepare(row):
                 "[Station selection](../../../guides/station-selection.md) · [Catalog](../../README.md)\n")
         station_tables(None, dst, [], row["utc"][:10], {})
         write_table(dst / "media.tsv", ("filename", "bytes", "sha256"), [])
-        write(dst / "README.md", text + "\n" + wphase_section(name) + "\n", 0o644)
+        page = text + "\n" + wphase_section(name) + "\n"
+        if downloads := for_page(name, info, dst):
+            page = insert(page, downloads)
+        write(dst / "README.md", page, 0o644)
         print_docs([str((dst / "README.md").relative_to(ROOT))])
         if receipt(name) != info:
             raise RuntimeError(f"Event changed during publication: {name}")
@@ -311,7 +315,10 @@ def prepare(row):
         )
     station_tables(src, dst, arrays, row["utc"][:10], registry_index())
     write_table(dst / "media.tsv", ("filename", "bytes", "sha256"), sorted(manifest))
-    write(dst / "README.md", "\n\n".join(text) + "\n", 0o644)
+    page = "\n\n".join(text) + "\n"
+    if downloads := for_page(name, info, dst):
+        page = insert(page, downloads)
+    write(dst / "README.md", page, 0o644)
     print_docs([str((dst / "README.md").relative_to(ROOT))])
     if receipt(name) != info:
         raise RuntimeError(f"Event changed during publication: {name}")
