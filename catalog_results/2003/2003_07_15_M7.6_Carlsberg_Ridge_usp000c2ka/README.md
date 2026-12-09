@@ -6,6 +6,35 @@ Origin 2003-07-15T20:27:50.530000Z at -2.598°, 68.382°, depth 10.0 km. [USGS e
 
 Station coverage for the M7.6 Carlsberg Ridge earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Carlsberg_Ridge_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,073 |
+| Stations with a usable record | 575 (53.6%) |
+| Stations without a usable record | 498 (46.4%) |
+| Stations used in the images | 322 |
+| From EarthScope | 293 (51.0%) |
+| From other data centers | 282 (49.0%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 293 | 51.0% |
+| GEOFON | 115 | 20.0% |
+| EPOS-France | 48 | 8.3% |
+| IGN Spain | 30 | 5.2% |
+| ETH Zurich | 26 | 4.5% |
+| BGR | 25 | 4.3% |
+| University of Bergen | 12 | 2.1% |
+| ORFEUS | 11 | 1.9% |
+| 2 others | 15 | 2.6% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

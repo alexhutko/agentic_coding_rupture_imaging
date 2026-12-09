@@ -6,6 +6,35 @@ Origin 2003-09-27T11:33:25.080000Z at 50.038°, 87.813°, depth 16.0 km. [USGS e
 
 Station coverage for the M7.3 Aktash Russia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Aktash_Russia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,188 |
+| Stations with a usable record | 568 (47.8%) |
+| Stations without a usable record | 620 (52.2%) |
+| Stations used in the images | 286 |
+| From EarthScope | 301 (53.0%) |
+| From other data centers | 267 (47.0%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 301 | 53.0% |
+| GEOFON | 144 | 25.4% |
+| IGN Spain | 31 | 5.5% |
+| ETH Zurich | 26 | 4.6% |
+| EPOS-France | 25 | 4.4% |
+| University of Bergen | 12 | 2.1% |
+| ORFEUS | 11 | 1.9% |
+| INGV | 10 | 1.8% |
+| 2 others | 8 | 1.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

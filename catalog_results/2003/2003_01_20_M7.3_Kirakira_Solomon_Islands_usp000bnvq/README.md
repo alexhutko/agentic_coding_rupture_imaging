@@ -6,6 +6,29 @@ Origin 2003-01-20T08:43:06.070000Z at -10.491°, 160.770°, depth 33.0 km. [USGS
 
 Station coverage for the M7.3 Kirakira Solomon Islands earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Kirakira_Solomon_Islands_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 683 |
+| Stations with a usable record | 286 (41.9%) |
+| Stations without a usable record | 397 (58.1%) |
+| Stations used in the images | 220 |
+| From EarthScope | 272 (95.1%) |
+| From other data centers | 14 (4.9%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 272 | 95.1% |
+| EPOS-France | 13 | 4.5% |
+| GEOFON | 1 | 0.3% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

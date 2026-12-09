@@ -6,6 +6,35 @@ Origin 2003-01-22T02:06:34.610000Z at 18.770°, -104.104°, depth 24.0 km. [USGS
 
 Station coverage for the M7.6 Cuyutlan Mexico earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Cuyutlan_Mexico_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 3, 2026 |
+| Candidate stations | 730 |
+| Stations with a usable record | 286 (39.2%) |
+| Stations without a usable record | 444 (60.8%) |
+| Stations used in the images | 129 |
+| From EarthScope | 134 (46.9%) |
+| From other data centers | 152 (53.1%), 10 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 134 | 46.9% |
+| GEOFON | 79 | 27.6% |
+| EPOS-France | 15 | 5.2% |
+| IGN Spain | 15 | 5.2% |
+| University of São Paulo | 15 | 5.2% |
+| University of Bergen | 12 | 4.2% |
+| ICGC | 6 | 2.1% |
+| BGR | 4 | 1.4% |
+| 3 others | 6 | 2.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

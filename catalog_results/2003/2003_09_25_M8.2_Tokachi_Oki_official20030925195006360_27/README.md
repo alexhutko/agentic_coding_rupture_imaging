@@ -6,6 +6,35 @@ Origin 2003-09-25T19:50:06.360000Z at 41.815°, 143.910°, depth 27.0 km. [USGS 
 
 Station coverage for the M8.2 Tokachi-Oki earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tokachi_Oki_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,537 |
+| Stations with a usable record | 635 (41.3%) |
+| Stations without a usable record | 902 (58.7%) |
+| Stations used in the images | 442 |
+| From EarthScope | 422 (66.5%) |
+| From other data centers | 213 (33.5%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 422 | 66.5% |
+| GEOFON | 109 | 17.2% |
+| EPOS-France | 39 | 6.1% |
+| ETH Zurich | 26 | 4.1% |
+| University of Bergen | 12 | 1.9% |
+| ORFEUS | 11 | 1.7% |
+| INGV | 8 | 1.3% |
+| ICGC | 5 | 0.8% |
+| 1 other | 3 | 0.5% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

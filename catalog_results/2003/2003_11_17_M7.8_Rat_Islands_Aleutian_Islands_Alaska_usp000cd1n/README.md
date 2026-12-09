@@ -6,6 +6,34 @@ Origin 2003-11-17T06:43:06.800000Z at 51.146°, 178.650°, depth 33.0 km. [USGS 
 
 Station coverage for the M7.8 Rat Islands Aleutian Islands Alaska earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Rat_Islands_Aleutian_Islands_Alaska_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,722 |
+| Stations with a usable record | 673 (39.1%) |
+| Stations without a usable record | 1,049 (60.9%) |
+| Stations used in the images | 387 |
+| From EarthScope | 482 (71.6%) |
+| From other data centers | 191 (28.4%), 7 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 482 | 71.6% |
+| GEOFON | 87 | 12.9% |
+| EPOS-France | 37 | 5.5% |
+| ETH Zurich | 26 | 3.9% |
+| IGN Spain | 14 | 2.1% |
+| ORFEUS | 12 | 1.8% |
+| University of Bergen | 12 | 1.8% |
+| INGV | 3 | 0.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

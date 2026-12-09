@@ -6,6 +6,30 @@ Origin 2003-12-27T16:00:59.450000Z at -22.015°, 169.766°, depth 10.0 km. [USGS
 
 Station coverage for the M7.3 Tadine New Caledonia earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Tadine_New_Caledonia_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 625 |
+| Stations with a usable record | 275 (44.0%) |
+| Stations without a usable record | 350 (56.0%) |
+| Stations used in the images | 96 |
+| From EarthScope | 257 (93.5%) |
+| From other data centers | 18 (6.5%), 3 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 257 | 93.5% |
+| EPOS-France | 14 | 5.1% |
+| GEOFON | 3 | 1.1% |
+| INGV | 1 | 0.4% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

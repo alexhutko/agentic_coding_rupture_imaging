@@ -6,6 +6,33 @@ Origin 2003-05-26T09:24:33.400000Z at 38.849°, 141.568°, depth 68.0 km. [USGS 
 
 Station coverage for the M7.0 Funato Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Funato_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,321 |
+| Stations with a usable record | 525 (39.7%) |
+| Stations without a usable record | 796 (60.3%) |
+| Stations used in the images | 373 |
+| From EarthScope | 320 (61.0%) |
+| From other data centers | 205 (39.0%), 6 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 320 | 61.0% |
+| GEOFON | 105 | 20.0% |
+| EPOS-France | 47 | 9.0% |
+| ETH Zurich | 26 | 5.0% |
+| ORFEUS | 11 | 2.1% |
+| University of Bergen | 11 | 2.1% |
+| INGV | 5 | 1.0% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

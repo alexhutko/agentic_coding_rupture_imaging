@@ -6,6 +6,29 @@ Origin 2003-08-21T12:12:49.790000Z at -45.104°, 167.144°, depth 28.0 km. [USGS
 
 Station coverage for the M7.2 Te Anau New Zealand earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Te_Anau_New_Zealand_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 234 |
+| Stations with a usable record | 97 (41.5%) |
+| Stations without a usable record | 137 (58.5%) |
+| Stations used in the images | 44 |
+| From EarthScope | 82 (84.5%) |
+| From other data centers | 15 (15.5%), 2 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 82 | 84.5% |
+| EPOS-France | 12 | 12.4% |
+| GEOFON | 3 | 3.1% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

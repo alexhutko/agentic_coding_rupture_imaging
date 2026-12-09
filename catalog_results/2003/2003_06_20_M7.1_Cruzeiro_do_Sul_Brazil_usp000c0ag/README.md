@@ -6,6 +6,35 @@ Origin 2003-06-20T06:19:38.910000Z at -7.606°, -71.722°, depth 558.1 km. [USGS
 
 Station coverage for the M7.1 Cruzeiro do Sul Brazil earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Cruzeiro_do_Sul_Brazil_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,054 |
+| Stations with a usable record | 419 (39.8%) |
+| Stations without a usable record | 635 (60.2%) |
+| Stations used in the images | 222 |
+| From EarthScope | 301 (71.8%) |
+| From other data centers | 118 (28.2%), 9 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 301 | 71.8% |
+| IGN Spain | 30 | 7.2% |
+| GEOFON | 27 | 6.4% |
+| ETH Zurich | 25 | 6.0% |
+| EPOS-France | 19 | 4.5% |
+| ICGC | 6 | 1.4% |
+| INGV | 4 | 1.0% |
+| University of São Paulo | 4 | 1.0% |
+| 2 others | 3 | 0.7% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |

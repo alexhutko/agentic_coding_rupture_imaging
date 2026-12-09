@@ -6,6 +6,35 @@ Origin 2003-09-25T21:08:00.030000Z at 41.774°, 143.593°, depth 33.0 km. [USGS 
 
 Station coverage for the M7.4 Shizunai furukawach Japan earthquake. Colors identify the regional arrays. Open black circles identify GSN stations included in the low-frequency stack. [Full-resolution station map](Shizunai_furukawach_Japan_station_arrays.pdf)
 
+<!-- download statistics -->
+## Download statistics
+
+| Measure | Value |
+|---|---|
+| Search finished | December 2, 2026 |
+| Candidate stations | 1,534 |
+| Stations with a usable record | 629 (41.0%) |
+| Stations without a usable record | 905 (59.0%) |
+| Stations used in the images | 144 |
+| From EarthScope | 419 (66.6%) |
+| From other data centers | 210 (33.4%), 8 centers |
+| Download time | Not recorded for this search |
+
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 419 | 66.6% |
+| GEOFON | 108 | 17.2% |
+| EPOS-France | 38 | 6.0% |
+| ETH Zurich | 26 | 4.1% |
+| University of Bergen | 12 | 1.9% |
+| ORFEUS | 10 | 1.6% |
+| INGV | 8 | 1.3% |
+| ICGC | 5 | 0.8% |
+| 1 other | 3 | 0.5% |
+
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+<!-- end download statistics -->
+
 ## W-phase magnitude
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
