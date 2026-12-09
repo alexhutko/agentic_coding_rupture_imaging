@@ -108,7 +108,15 @@ def report(root, labels, out):
             folder = root / label / "data/backprojection" / name
             r = receipt(folder)
             origin = (float(catalog[name]["lat"]), float(catalog[name]["lon"]))
-            outcomes = station_outcomes(folder, origin)
+            if (folder / "federated_channels.tsv").is_file():
+                outcomes = station_outcomes(folder, origin)
+            else:
+                # The search failed before it had a station list. Count every
+                # candidate found by another run as never requested.
+                other = next(root / l / "data/backprojection" / name for l in labels
+                             if (root / l / "data/backprojection" / name / "federated_channels.tsv").is_file())
+                outcomes = {k: (lat, lon, "never_requested")
+                            for k, (lat, lon, _) in station_outcomes(other, origin).items()}
             counts = {k: sum(v[2] == k for v in outcomes.values())
                       for k in ("received", "no_data", "provider_error", "never_requested")}
             rows.append((label, name, len(outcomes), *counts.values(),

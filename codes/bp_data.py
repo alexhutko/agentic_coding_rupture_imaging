@@ -621,6 +621,17 @@ def fetch_chunk(client_name, bulk, cache_dir, cache=None):
         second, second_log = fetch_chunk(client_name, bulk[half:], cache_dir, cache)
         return first + second, log + first_log + second_log
     missing = [i for i, line in enumerate(index) if line.split()[3] == "error"]
+    # A large request that timed out as a whole says nothing about its stations:
+    # the center was still assembling the records. Return them as "resize" so
+    # the next round sends them again in the smaller requests that
+    # download_batches now uses for this center.
+    if (len(missing) == len(bulk) > MIN_CHUNK
+            and any("Timeout" in line for line in log)):
+        for i in missing:
+            fields = index[i].split(" ")
+            fields[3] = "resize"
+            index[i] = " ".join(fields)
+        return index, log
     if not missing or any("429" in line and "ERROR" in line for line in log):
         return index, log
     # A normal empty reply becomes final after its second request. A stopped
@@ -1021,6 +1032,10 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
                 sid, t1, t2, result, route = line.split()[:5]
                 past[sid, route] = (t1, t2, result)
                 lines.append((station, i, result, route))
+                if result == "resize":
+                    # Sent again next round, in a smaller request.
+                    attempted.discard((sid, center_name(host)))
+                    sent_now.add(station)
                 if result == "ok":
                     usable[sid] = True
                     sources[sid] = route

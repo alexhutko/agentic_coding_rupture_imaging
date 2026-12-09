@@ -187,6 +187,25 @@ class ArrayTests(unittest.TestCase):
         self.assertTrue(all(n <= 100 for n in sizes[3:]))
         self.assertEqual(sum(sizes), 1000)
 
+    def test_large_request_timeout_is_resent_smaller_not_failed(self):
+        calls = []
+
+        def once(host, rows, folder, cache):
+            calls.append(len(rows))
+            return ([f"XX.{r[1]}..HHZ 0 1 error {host}\n" for r in rows],
+                    [f"t {host} XX {r[1]} -- HHZ 0 1 ERROR earthscope: SocketTimeoutError Timeout\n"
+                     for r in rows])
+
+        rows = [("XX", f"S{i}", "", "HHZ", 0, 1) for i in range(200)]
+        with patch.object(bp_data, "fetch_once", once):
+            index, _ = bp_data.fetch_chunk("https://service.earthscope.org", rows, ".", object())
+            self.assertEqual(calls, [200])
+            self.assertTrue(all(line.split()[3] == "resize" for line in index))
+            calls.clear()
+            index, _ = bp_data.fetch_chunk("https://service.earthscope.org", rows[:25], ".", object())
+            self.assertEqual(calls, [25, 12, 12, 1])
+            self.assertTrue(all(line.split()[3] == "error" for line in index))
+
     def test_closed_center_is_not_a_time_limit(self):
         from download_queue import DownloadStopped
 
@@ -235,6 +254,27 @@ class ArrayTests(unittest.TestCase):
                 )
                 self.assertNotIn(("HHZ", "https://B"), tried)
                 self.assertNotIn(("HHZ", "https://A"), tried)
+
+    def test_resized_stations_are_requested_again_in_the_same_pass(self):
+        ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self._one_station(folder, "XX\tONE\t--\tHHZ\t0\t60\thttps://A\n")
+            replies = ["resize", "ok"]
+
+            def fake(host, rows, unused, cache):
+                state = replies.pop(0)
+                return [f"{n}.{s}.{l}.{c} {a} {b} {state} {host}\n"
+                        for n, s, l, c, a, b in rows], []
+
+            with (
+                patch.object(bp_data, "fetch_chunk", fake),
+                patch.object(bp_data, "archive_cache", return_value=None),
+            ):
+                counts, rounds = bp_data.acquire_observations(
+                    ev, 30, 90, ("HHZ",), folder, ([30, 90], [365, 780]), 120
+                )
+            self.assertEqual((counts["received"], counts["provider_error"], rounds), (1, 0, 2))
 
     def test_time_limit_is_reported_separately_and_resumed(self):
         ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
