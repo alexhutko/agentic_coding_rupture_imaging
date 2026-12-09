@@ -276,6 +276,27 @@ class ArrayTests(unittest.TestCase):
                 )
             self.assertEqual((counts["received"], counts["provider_error"], rounds), (1, 0, 2))
 
+    def test_later_pass_sends_never_requested_stations_first(self):
+        ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self._one_station(
+                folder, "IU\tONE\t--\tHHZ\t0\t60\thttps://A\nXX\tTWO\t--\tHHZ\t10\t60\thttps://A\n"
+            )
+            order = []
+
+            def fake(host, rows, unused, cache):
+                order.extend(s for _, s, *_ in rows)
+                return [f"{n}.{s}.{l}.{c} {a} {b} error {host}\n" for n, s, l, c, a, b in rows], []
+
+            with (
+                patch.object(bp_data, "fetch_chunk", fake),
+                patch.object(bp_data, "archive_cache", return_value=None),
+            ):
+                bp_data.acquire_observations(ev, 30, 90, ("HHZ",), folder,
+                                             ([30, 90], [365, 780]), 120, sent={("IU", "ONE")})
+            self.assertEqual(order, ["TWO", "ONE"])  # IU would otherwise go first
+
     def test_time_limit_is_reported_separately_and_resumed(self):
         ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
         with TemporaryDirectory() as tmp:

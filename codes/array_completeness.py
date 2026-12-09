@@ -203,8 +203,8 @@ def main():
     ]
     if flagged:
         lines += ["| Earthquake | Array | Candidates | Never requested |", "|---|---|---:|---:|"]
-        for r in sorted(flagged, key=lambda r: -float(r[8]))[:40]:
-            lines.append(f"| {r[0]} | {r[1]} | {r[2]:,} | {r[6]:,} ({100 * float(r[8]):.0f}%) |")
+        for r in sorted(flagged, key=lambda r: -float(r[7]))[:40]:
+            lines.append(f"| {r[0]} | {r[1]} | {r[2]:,} | {r[6]:,} ({100 * float(r[7]):.0f}%) |")
         if len(flagged) > 40:
             lines.append(f"| … {len(flagged) - 40} more in the table | | | |")
         lines.append("")

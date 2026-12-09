@@ -1008,8 +1008,11 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
         if not groups:
             break
         rounds += 1
+        # Stations never sent in an earlier pass go before stations whose data
+        # center failed before, so repeated failures cannot use up a pass.
+        earlier = sent or set()
         for host in groups:
-            groups[host].sort(key=lambda entry: order.get(first[entry[0]], 0))
+            groups[host].sort(key=lambda entry: (entry[0] in earlier, order.get(first[entry[0]], 0)))
         lines = []
         if hasattr(cache, "run"):
             for host in list(groups):
