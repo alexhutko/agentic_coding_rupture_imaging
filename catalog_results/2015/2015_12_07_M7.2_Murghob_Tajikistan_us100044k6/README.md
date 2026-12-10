@@ -11,35 +11,36 @@ Station coverage for the M7.2 Murghob Tajikistan earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,508 |
-| Stations with a usable record | 2,455 (70.0%) |
-| – downloaded in this search | 898 |
-| – already on disk | 1,557 |
-| No data at any data center | 1,002 (28.6%) |
-| Data center failed | 51 (1.5%) |
+| Stations with a usable record | 2,496 (71.2%) |
+| – downloaded in this search | 41 |
+| – already on disk | 2,455 |
+| No data at any data center | 1,012 (28.8%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 274 |
-| From EarthScope | 822 (33.5%) |
-| From other data centers | 1,633 (66.5%), 13 centers |
-| Download time | 3 min 41 s with requests in progress; 4 min 48 s including waiting |
-| Longest data center | INGV, 3 min 9 s |
-| Longest single request | INGV, 2 min 20 s for waveforms from 200 stations |
-| Data received | 92 MB |
+| From EarthScope | 822 (32.9%) |
+| From other data centers | 1,674 (67.1%), 14 centers |
+| Download time | 6 s while data centers were working on requests; 27 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 6 s |
+| Single request that took longest | AusPass, 5 s for seismograms from 51 stations |
+| Data received | 3 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 822 | 33.5% | 15 | 1 min 40 s | 54 MB |
-| ORFEUS | 377 | 15.4% | 0 | — | — |
-| GEOFON | 267 | 10.9% | 8 | 1 min 7 s | 5 MB |
-| INGV | 235 | 9.6% | 6 | 3 min 9 s | 21 MB |
-| EPOS-France | 145 | 5.9% | 2 | 8 s | 3 MB |
-| NOA | 110 | 4.5% | 0 | — | — |
-| University of Bergen | 97 | 4.0% | 0 | — | — |
+| EarthScope | 822 | 32.9% | 0 | — | — |
+| ORFEUS | 377 | 15.1% | 0 | — | — |
+| GEOFON | 267 | 10.7% | 0 | — | — |
+| INGV | 235 | 9.4% | 0 | — | — |
+| EPOS-France | 145 | 5.8% | 0 | — | — |
+| NOA | 110 | 4.4% | 0 | — | — |
+| University of Bergen | 97 | 3.9% | 0 | — | — |
 | IGN Spain | 79 | 3.2% | 0 | — | — |
-| 6 others | 323 | 13.2% | 2 | — | 10 MB |
+| AusPass | 41 | 1.6% | 2 | 6 s | 3 MB |
+| 6 others | 323 | 12.9% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

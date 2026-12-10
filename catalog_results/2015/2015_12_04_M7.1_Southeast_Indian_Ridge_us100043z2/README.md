@@ -11,27 +11,35 @@ Station coverage for the M7.1 Southeast Indian Ridge earthquake. Colors identify
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 909 |
-| Stations with a usable record | 156 (17.2%) |
-| Stations without a usable record | 753 (82.8%) |
+| Stations with a usable record | 589 (64.8%) |
+| – downloaded in this search | 433 |
+| – already on disk | 156 |
+| No data at any data center | 308 (33.9%) |
+| The data center failed | 12 (1.3%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 90 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 156 (100.0%), 4 centers |
-| Download time | 56 s with requests in progress |
-| Longest data center | GEOFON, 41 s |
-| Longest single request | GEOFON, 15 s for waveforms from 80 stations |
-| Data received | 15 MB |
+| From EarthScope | 396 (67.2%) |
+| From other data centers | 193 (32.8%), 5 centers |
+| Download time | 2 min 0 s while data centers were working on requests; 9 min 53 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 1 min 59 s |
+| Single request that took longest | EarthScope, 53 s for seismograms from 200 stations |
+| Data received | 28 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 96 | 61.5% | 24 | 41 s | 8 MB |
-| EPOS-France | 51 | 32.7% | 13 | 16 s | 6 MB |
-| INGV | 6 | 3.8% | 2 | 10 s | 361 kB |
-| ORFEUS | 3 | 1.9% | 12 | 9 s | 513 kB |
-| 4 others | 0 | 0.0% | 12 | — | 1 kB |
+| EarthScope | 396 | 67.2% | 11 | 1 min 59 s | 25 MB |
+| GEOFON | 96 | 16.3% | 3 | 5 s | 1 kB |
+| EPOS-France | 51 | 8.7% | 0 | — | — |
+| AusPass | 37 | 6.3% | 2 | 5 s | 3 MB |
+| INGV | 6 | 1.0% | 0 | — | — |
+| ORFEUS | 3 | 0.5% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

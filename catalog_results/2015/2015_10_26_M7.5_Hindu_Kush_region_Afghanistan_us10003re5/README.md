@@ -11,27 +11,38 @@ Station coverage for the M7.5 Hindu Kush region Afghanistan earthquake. Colors i
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 3,333 |
-| Stations with a usable record | 596 (17.9%) |
-| Stations without a usable record | 2,737 (82.1%) |
+| Stations with a usable record | 2,379 (71.4%) |
+| – downloaded in this search | 1,783 |
+| – already on disk | 596 |
+| No data at any data center | 954 (28.6%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 373 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 471 (100.0%), 7 centers |
+| From EarthScope | 705 (31.3%) |
+| From other data centers | 1,549 (68.7%), 14 centers |
 | Data center not recorded | 125 |
-| Download time | Not recorded for this search |
+| Download time | 7 min 6 s while data centers were working on requests; 8 min 52 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 4 min 53 s |
+| Single request that took longest | INGV, 2 min 43 s for seismograms from 200 stations |
+| Data received | 168 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| NOA | 101 | 21.4% |
-| University of Bergen | 88 | 18.7% |
-| IGN Spain | 80 | 17.0% |
-| BGR | 77 | 16.3% |
-| ETH Zurich | 57 | 12.1% |
-| NIEP | 41 | 8.7% |
-| LMU Munich | 27 | 5.7% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 705 | 31.3% | 45 | 4 min 53 s | 59 MB |
+| ORFEUS | 299 | 13.3% | 10 | 4 min 0 s | 33 MB |
+| GEOFON | 263 | 11.7% | 12 | 2 min 51 s | 21 MB |
+| INGV | 232 | 10.3% | 6 | 3 min 24 s | 26 MB |
+| EPOS-France | 153 | 6.8% | 10 | 16 s | 15 MB |
+| NOA | 101 | 4.5% | 1 | 3 s | 0 kB |
+| University of Bergen | 97 | 4.3% | 6 | 8 s | 947 kB |
+| IGN Spain | 80 | 3.5% | 0 | — | — |
+| 7 others | 324 | 14.4% | 9 | — | 13 MB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

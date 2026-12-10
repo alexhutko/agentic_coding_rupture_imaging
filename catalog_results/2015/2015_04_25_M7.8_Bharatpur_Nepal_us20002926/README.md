@@ -11,28 +11,38 @@ Station coverage for the M7.8 Gorkha, Nepal earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 3,269 |
-| Stations with a usable record | 646 (19.8%) |
-| Stations without a usable record | 2,623 (80.2%) |
+| Stations with a usable record | 2,210 (67.6%) |
+| – downloaded in this search | 1,564 |
+| – already on disk | 646 |
+| No data at any data center | 1,059 (32.4%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 446 |
-| From EarthScope | 67 (12.1%) |
-| From other data centers | 486 (87.9%), 7 centers |
+| From EarthScope | 675 (31.9%) |
+| From other data centers | 1,442 (68.1%), 14 centers |
 | Data center not recorded | 93 |
-| Download time | Not recorded for this search |
+| Download time | 7 min 54 s while data centers were working on requests; 21 min 7 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 5 min 6 s |
+| Single request that took longest | INGV, 3 min 6 s for seismograms from 200 stations |
+| Data received | 124 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| NOA | 111 | 20.1% |
-| ETH Zurich | 95 | 17.2% |
-| University of Bergen | 84 | 15.2% |
-| BGR | 81 | 14.6% |
-| IGN Spain | 72 | 13.0% |
-| EarthScope | 67 | 12.1% |
-| NIEP | 42 | 7.6% |
-| LMU Munich | 1 | 0.2% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 675 | 31.9% | 42 | 5 min 6 s | 46 MB |
+| GEOFON | 297 | 14.0% | 12 | 1 min 32 s | 23 MB |
+| INGV | 226 | 10.7% | 6 | 4 min 2 s | 19 MB |
+| EPOS-France | 135 | 6.4% | 12 | 15 s | 13 MB |
+| KOERI | 116 | 5.5% | 2 | 1 min 6 s | 14 MB |
+| NOA | 111 | 5.2% | 1 | 1 s | 0 kB |
+| ORFEUS | 105 | 5.0% | 9 | 45 s | 5 MB |
+| ETH Zurich | 95 | 4.5% | 1 | 1 s | 0 kB |
+| 7 others | 357 | 16.9% | 14 | — | 5 MB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

@@ -11,35 +11,36 @@ Station coverage for the M7.1 Northern Mid Atlantic Ridge earthquake. Colors ide
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 4,092 |
 | Stations with a usable record | 2,962 (72.4%) |
-| – downloaded in this search | 2,190 |
-| – already on disk | 772 |
-| No data at any data center | 1,129 (27.6%) |
-| Data center failed | 1 (0.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 2,962 |
+| No data at any data center | 1,130 (27.6%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 303 |
 | From EarthScope | 1,882 (63.5%) |
 | From other data centers | 1,080 (36.5%), 11 centers |
-| Download time | 11 min 29 s with requests in progress; 12 min 10 s including waiting |
-| Longest data center | INGV, 7 min 21 s |
-| Longest single request | INGV, 3 min 35 s for waveforms from 200 stations |
-| Data received | 220 MB |
+| Download time | 1 s while data centers were working on requests; 6 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,882 | 63.5% | 30 | 4 min 15 s | 138 MB |
-| GEOFON | 223 | 7.5% | 2 | 6 s | 199 kB |
-| SCEDC | 216 | 7.3% | 34 | 6 min 43 s | 40 MB |
-| INGV | 160 | 5.4% | 8 | 7 min 21 s | 17 MB |
-| KOERI | 115 | 3.9% | 2 | 2 min 13 s | 15 MB |
+| EarthScope | 1,882 | 63.5% | 0 | — | — |
+| GEOFON | 223 | 7.5% | 0 | — | — |
+| SCEDC | 216 | 7.3% | 0 | — | — |
+| INGV | 160 | 5.4% | 0 | — | — |
+| KOERI | 115 | 3.9% | 0 | — | — |
 | NOA | 112 | 3.8% | 0 | — | — |
-| NCEDC | 57 | 1.9% | 7 | 1 min 27 s | 10 MB |
+| NCEDC | 57 | 1.9% | 0 | — | — |
 | NIEP | 55 | 1.9% | 0 | — | — |
-| 4 others | 142 | 4.8% | 7 | — | 623 kB |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 4 others | 142 | 4.8% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

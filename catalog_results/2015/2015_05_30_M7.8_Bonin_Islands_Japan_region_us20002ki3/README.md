@@ -11,36 +11,35 @@ Station coverage for the M7.8 Bonin Islands Japan region earthquake. Colors iden
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,077 |
-| Stations with a usable record | 1,907 (62.0%) |
-| – downloaded in this search | 1,031 |
-| – already on disk | 876 |
-| No data at any data center | 885 (28.8%) |
-| Data center failed | 85 (2.8%) |
-| Never requested, or cut off | 200 (6.5%) |
+| Stations with a usable record | 2,170 (70.5%) |
+| – downloaded in this search | 263 |
+| – already on disk | 1,907 |
+| No data at any data center | 907 (29.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 581 |
-| From EarthScope | 1,215 (63.7%) |
-| From other data centers | 692 (36.3%), 11 centers |
-| Download time | 6 min 2 s with requests in progress; 12 min 30 s including waiting |
-| Longest data center | SCEDC, 5 min 25 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 172 MB |
+| From EarthScope | 1,215 (56.0%) |
+| From other data centers | 955 (44.0%), 12 centers |
+| Download time | 2 min 19 s while data centers were working on requests; 8 min 6 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 17 s |
+| Single request that took longest | SCEDC, 29 s for instrument responses from 20 stations |
+| Data received | 5 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,215 | 63.7% | 32 | 3 min 59 s | 84 MB |
-| GEOFON | 192 | 10.1% | 8 | 32 s | 3 MB |
-| KOERI | 123 | 6.4% | 2 | 1 min 14 s | 16 MB |
-| University of Bergen | 91 | 4.8% | 6 | 7 s | 955 kB |
-| ORFEUS | 75 | 3.9% | 7 | 51 s | 7 MB |
-| NCEDC | 57 | 3.0% | 7 | 1 min 40 s | 26 MB |
-| BGR | 42 | 2.2% | 1 | 2 s | 0 kB |
-| NIEP | 40 | 2.1% | 1 | 1 s | 0 kB |
-| SCEDC | 19 | 1.0% | 16 | 5 min 25 s | 37 MB |
-| 4 others | 53 | 2.8% | 3 | — | 35 kB |
+| EarthScope | 1,215 | 56.0% | 0 | — | — |
+| SCEDC | 213 | 9.8% | 11 | 2 min 17 s | 2 MB |
+| GEOFON | 192 | 8.8% | 0 | — | — |
+| KOERI | 123 | 5.7% | 0 | — | — |
+| University of Bergen | 91 | 4.2% | 0 | — | — |
+| ORFEUS | 75 | 3.5% | 0 | — | — |
+| AusPass | 69 | 3.2% | 2 | 6 s | 4 MB |
+| NCEDC | 57 | 2.6% | 0 | — | — |
+| 5 others | 135 | 6.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
