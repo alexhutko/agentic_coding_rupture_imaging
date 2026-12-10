@@ -37,6 +37,8 @@ def event(row):
 # Version 6 (December 9, 2026): response requests have their own size at each
 # center, and times are sent without a trailing Z, which AusPass needs.
 SEARCH_VERSION = 6
+# Data centers known to stop answering when a download limit is reached.
+LIMITED_CENTERS = ("earthscope", "auspass.edu.au")
 
 
 def read_receipt(path):
@@ -54,8 +56,9 @@ def receipt_version(fields):
 
 def needs_acquisition(directory):
     """True when an earthquake has no finished search, when its last search
-    failed before requesting stations, or when a search under earlier rules
-    left stations without an answer. A search under the current rules has
+    failed before requesting stations, when a data center stopped answering
+    because its download limit was reached, or when a search under earlier rules
+    left stations without an answer. Any other search under the current rules has
     already repeated passes until they stopped helping, so it is not repeated."""
     finished = Path(directory) / "acquisition.tsv"
     if not finished.is_file():
@@ -63,6 +66,8 @@ def needs_acquisition(directory):
     fields = read_receipt(finished)
     coverage = fields.get("coverage", "").strip()
     if coverage == "acquisition failed":
+        return True
+    if coverage != "search complete" and fields.get("limit_reached_at", "none") != "none":
         return True
     return receipt_version(fields) < SEARCH_VERSION and coverage != "search complete"
 
@@ -183,6 +188,10 @@ def prepare(job):
                 waveforms_on_disk=len(list((directory / "waveforms").glob("*.mseed"))),
                 **totals,
             )
+            # Centers that answered "too many requests" (HTTP 429), for example when
+            # EarthScope's daily limit is used up. A later run asks them again.
+            limited = [c for c in LIMITED_CENTERS if queue.retired(campaign, c)]
+            fields["limit_reached_at"] = ", ".join(limited) or "none"
             if cache.routing_errors:
                 fields["routing_notes"] = " | ".join(
                     dict.fromkeys(cache.routing_errors)

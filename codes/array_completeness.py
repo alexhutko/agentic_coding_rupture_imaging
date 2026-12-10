@@ -130,6 +130,14 @@ def window(name, origin, lats, lons, nets):
     return inside & (np.abs((az - center + 180) % 360 - 180) <= HALFWIDTH)
 
 
+def amount(arrays, events, bold=False):
+    """Begin a sentence with the number of arrays, or with "No array has"."""
+    if not arrays:
+        return "**No array** has" if bold else "No imaged array has"
+    text = f"{len(arrays):,} arrays in {len(events):,} earthquakes"
+    return (f"**{text}**" if bold else text) + " have"
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--flag", type=float, default=0.05, help="never-requested share that flags an array")
@@ -183,26 +191,32 @@ def main():
     lines = [
         "# How completely was each array downloaded?",
         "",
-        f"Each imaged array has a window of candidate stations: the array's source azimuth ±{HALFWIDTH:g}° "
-        "at 30°–90° distance, the II, IU and IC stations for the global low-frequency array, "
-        "or 1,500 km around central Alaska. For every candidate station the table gives the download outcome:",
+        "A good worldwide total can hide a whole region that is missing. So for every imaged array we list the "
+        "stations that could have been part of it, and what happened to each one in the download.",
         "",
-        "- **received**: a usable P record is on disk",
-        "- **no data**: the data center answered that it has no data for every channel",
-        "- **provider error**: the data center failed, or was skipped after three failures before this station was requested",
-        "- **never requested**: the download stopped before the station was requested",
+        f"**Which stations could be part of an array?** Those within ±{HALFWIDTH:g}° of its azimuth from the "
+        "earthquake, at 30°–90° distance. For the global low-frequency array they are the II, IU and IC stations. "
+        "For the special Alaska array they are the stations within 1,500 km of central Alaska.",
+        "",
+        "Each station has one of four outcomes:",
+        "",
+        "- **received**: we have a usable P-wave seismogram",
+        "- **no data**: the data centers have nothing for this station at that time",
+        "- **data center failed**: the data center did not answer properly, or had already failed three times (`provider_error` in the table)",
+        "- **never requested**: the download ended before we asked for this station",
         "",
         f"{len(rows):,} arrays from {len({r[0] for r in rows}):,} earthquakes were checked. "
         f"Counting a station once for each array that includes it, {total['received']:,} candidates were received, "
-        f"{total['no_data']:,} had no data, {total['provider_error']:,} had provider errors and "
+        f"{total['no_data']:,} had no data, {total['provider_error']:,} were lost because a data center failed, and "
         f"{total['never_requested']:,} were never requested. "
-        f"**{len(flagged):,} arrays in {len(events):,} earthquakes** have more than {100 * args.flag:g}% of "
-        f"their candidates never requested, and **{len(failed):,} arrays in {len(failed_events):,} earthquakes** "
+        f"{amount(flagged, events, bold=True)} more than {100 * args.flag:g}% of "
+        f"{'their' if flagged else 'its'} candidates never requested, and **{len(failed):,} arrays in {len(failed_events):,} earthquakes** "
         f"lost more than {100 * args.flag:g}% to data-center failures. "
         "[Open problems](../../Current_sticking_points.md) · [Download guide](../../guides/data-acquisition.md)",
         "",
-        "Before 202 earthquakes were downloaded again on December 9, 2026, 708 arrays in 173 earthquakes "
-        "had more than 5% of their candidates never requested.",
+        "Before the downloads were repeated on December 9 and 10, 2026, 708 arrays in 173 earthquakes "
+        "had more than 5% of their candidates never requested. Most images in the catalog were made before then, "
+        "so they do not yet use the stations gained.",
         "",
         "[Every array](array_completeness.tsv)",
         "",
@@ -226,10 +240,10 @@ def main():
             text = text[:start].rstrip() + "\n\n" + text[end + len(MARK):].lstrip() if end >= 0 else text[:start]
         block = (
             f"{MARK}\n## Arrays with stations never requested\n\n"
-            f"{len(flagged):,} imaged arrays in {len(events):,} earthquakes had more than "
-            f"{100 * args.flag:g}% of the candidate stations in their window never requested, and "
+            f"{amount(flagged, events)} more than "
+            f"{100 * args.flag:g}% of {'their' if flagged else 'its'} possible stations never requested, and "
             f"{len(failed):,} arrays in {len(failed_events):,} earthquakes lost more than {100 * args.flag:g}% "
-            "to data-center failures. Most of those losses are in searches made before December 9, 2026. "
+            "to data-center failures. "
             "[Arrays and counts](validation/download-completeness/README.md)\n"
             f"{MARK}\n"
         )

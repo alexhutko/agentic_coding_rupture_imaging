@@ -150,7 +150,7 @@ def section(name, used=None, imaged=None, cache=None):
         rows.append(("Records on disk", "From an earlier search (see below)"))
     else:
         passes = int(receipt.get("passes", 1))
-        rows.append(("Search finished", day(receipt["utc"]) + (f", after {passes} passes" if passes > 1 else "")))
+        rows.append(("Search finished", day(receipt["utc"]) + (f", after {passes} rounds" if passes > 1 else "")))
     if wanted:
         rows.append(("Candidate stations", f"{wanted:,}"))
     rows.append(("Stations with a usable record", share(len(found), wanted)))
@@ -159,7 +159,7 @@ def section(name, used=None, imaged=None, cache=None):
             ("– downloaded in this search", f"{int(receipt['received']):,}"),
             ("– already on disk", f"{int(receipt['in_cache']):,}"),
             ("No data at any data center", share(int(receipt["no_data"]), wanted)),
-            ("Data center failed", share(int(receipt["provider_error"]), wanted)),
+            ("The data center failed", share(int(receipt["provider_error"]), wanted)),
             ("Never requested, or cut off", share(sum(int(receipt[k]) for k in (
                 "not_requested_center_closed", "not_requested_time_budget", "cut_off_at_time_limit")), wanted)),
         ]
@@ -176,15 +176,15 @@ def section(name, used=None, imaged=None, cache=None):
         rows.append(("Data center not recorded", f"{counts[UNRECORDED]:,}"))
     if centers:
         slow = max(centers, key=lambda c: centers[c]["seconds"])
-        text = duration(busy) + " with requests in progress"
+        text = duration(busy) + " while data centers were working on requests"
         if detailed:
-            text += f"; {duration(float(receipt['event_elapsed_s']))} including waiting"
-        what = "waveforms" if longest[2] == "waveform" else "responses"
+            text += f"; {duration(float(receipt['event_elapsed_s']))} including time spent waiting for other earthquakes"
+        what = "seismograms" if longest[2] == "waveform" else "instrument responses"
         n = longest[3]
         rows += [
             ("Download time", text),
-            ("Longest data center", f"{label(slow)}, {duration(centers[slow]['seconds'])}"),
-            ("Longest single request", f"{label(longest[1])}, {duration(longest[0])} for {what} "
+            ("Data center that took longest", f"{label(slow)}, {duration(centers[slow]['seconds'])}"),
+            ("Single request that took longest", f"{label(longest[1])}, {duration(longest[0])} for {what} "
                                        f"from {n:,} station{'s' * (n != 1)}"),
             ("Data received", volume(sum(c["bytes"] for c in centers.values()))),
         ]
@@ -221,14 +221,14 @@ def section(name, used=None, imaged=None, cache=None):
 
     notes = ["Stations are counted by the data center that delivered the usable record."]
     if centers:
-        notes.append("Time counts seconds with at least one waveform or response request in progress at that center. "
-                     "Centers are asked at the same time, so their times add to more than the total.")
+        notes.append("Time is how long each center was working on at least one of our requests. "
+                     "Several centers work at the same time, so their times add up to more than the total.")
         if detailed and int(receipt["in_cache"]):
-            notes.append("Requests, times and data received cover this search only, not the records already on disk.")
+            notes.append("Requests, times and data received are for this download only. They leave out seismograms that were already on disk.")
     lines += ["", " ".join(notes) + " [How earthquakes are downloaded](../../../guides/data-acquisition.md)"]
     if earlier:
-        why = ("EarthScope's known-minute check failed" if receipt.get("coverage") == "acquisition failed"
-               else "too many data center requests failed")
+        why = ("EarthScope did not answer the check made before each download" if receipt.get("coverage") == "acquisition failed"
+               else "too many requests to the data centers failed")
         lines += ["", f"**The latest search, on {day(receipt['utc'])}, did not replace these records** because {why}."]
     if used is not None and imaged and datetime.fromisoformat(receipt["utc"]) > datetime.fromisoformat(imaged):
         lines += ["", f"**The images on this page were made on {day(imaged)}, before this download finished.** "

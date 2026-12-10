@@ -35,6 +35,7 @@ from resource_monitoring.common import (
     write,
 )
 from resource_monitoring.print_docs import print_docs, wrap_lines, TEXT_TITLES
+from resource_monitoring import claude_usage
 from resource_monitoring.resources import account, active_reservations, cpu_allocation_by_nice, headroom, reading
 
 LIVE = ("STATUS.txt", "STATUS_detailed.txt", "README_prompt", "README.md")
@@ -299,7 +300,7 @@ def landing_status(summary, limits):
     amounts = " · ".join(values) or "See the editable limits file for the current settings."
     lines = summary.splitlines()
     # Leave the full four-level operating report one click from the scientific index.
-    selected = lines[:7]
+    selected = lines[:8]
     for label in ("Phase ", "Native BP rebuild ", "BP, MUSIC and CS ", "BP archive on GitHub ", "Current constraint "):
         for i, line in enumerate(lines):
             if line.startswith(label):
@@ -459,15 +460,21 @@ def refresh():
         constraint=info.get("hold_reason", constraint)
     if (STATE / "revision-production-hold").exists():
         phase, constraint = info["phase"], info["hold_reason"]
+    claude_total = claude_usage.usage()
+    claude_top = []
+    if claude_total:
+        hours = sum(g["active_h"] for g in claude_total["groups"].values())
+        claude_top = [f"Claude, at API prices  ${claude_total['dollars']:.2f} | {hours:.2f} h active | since {iso(claude_total['first'])[:10]}"]
     lines = [
         f"RUPTURE IMAGING   {iso(now)}",
-        f"AI dollars, estimated  ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g} | Astra 6.2",
-        f"AI time, estimated     {split}",
+        f"Codex dollars, est.    ${usage['dollars']:.2f} cumulative | cap ${limits.get('AI_USD', 0):g} | Astra 6.2",
+        f"Codex time, est.       {split}",
+        *claude_top,
         f"Local CPU              {local['cpu_usec'] / 3.6e9:.4f} core-h | now {busy:.1f} busy | peak {local['peak_cpus']:.1f} | cap {limits.get('CPUS', 0):g}",
         f"CPU allocation         {reserved:g} reserved ({priority}) | {max(0, allowed):.1f} available incl. reserved",
         f"Local memory peak      {local['peak_memory_bytes'] / 1e9:.2f} GB | cap {limits.get('RAM_GB', 0):g} GB",
         f"Project disk           {disk / 1e9:.2f} GB | cap {limits.get('DISK_GB', 0):g} GB",
-        f"AI estimate through    {iso(usage['last'])} | unpriced or missing {usage['unpriced_or_unavailable']}",
+        f"Codex use through      {iso(usage['last'])} | unpriced or missing {usage['unpriced_or_unavailable']}",
         f"Active worker groups   {int(active)} | {check} | reasoning floor xhigh; validation and iteration max",
         "",
         "Phase                  " + phase,
@@ -544,12 +551,16 @@ def refresh():
         peak_catalog = REPO / "catalog_comparisons"
         total = sum(1 for _ in peak_catalog.glob("[0-9][0-9][0-9][0-9]/*/full/*/*_peaks.tsv"))
         simple += f"\nBP stacking roots      {rendered:,}/{total:,} arrays compared at N=1, 2 and 3."
-    usage_rows = ["AI effort / service       Active hours       Estimated USD      Priced responses"]
+    usage_rows = ["WORK BY CODEX (Astra 6.2, OpenAI)", "",
+                  "AI effort / service       Active hours       Estimated USD      Priced responses"]
     for group in sorted(usage["hours"]):
         usage_rows.append(f"{group.replace('.', '/'):<26} {usage['hours'][group]:>10.2f} {usage['dollars_by_level'].get(group,0):>19.2f} {usage['priced_responses'].get(group,0):>21,d}")
     usage_rows.append("Time is estimated from response timestamps, excluding tool waits. Dollar estimates use recorded tokens, cached inputs, model and service tier. Unpriced records are omitted from the dollar total.")
     explain = info["detail"]
     simple += "\n\n" + "\n".join(usage_rows[:-1]) + "\n"
+    claude = claude_usage.lines(usage["dollars"], limits.get("AI_USD"))
+    if claude:
+        simple += "\n" + wrap_lines("\n".join(claude), width=86, continuation=" " * 12) + "\n"
     explain = [*explain, usage_rows[-1]]
 
     def paragraphs(items):

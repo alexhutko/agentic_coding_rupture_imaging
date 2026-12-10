@@ -48,8 +48,8 @@ def test_counts_sources_and_times(tmp_path):
     assert "| From EarthScope | 1 (50.0%) |" in text
     assert "| From other data centers | 1 (50.0%), 1 center |" in text
     assert "| Data center not recorded | 1 |" in text
-    assert "37 s with requests in progress; 1 min 40 s including waiting" in text
-    assert "| Longest data center | INGV, 30 s |" in text
+    assert "37 s while data centers were working on requests; 1 min 40 s including time spent waiting for other earthquakes" in text
+    assert "| Data center that took longest | INGV, 30 s |" in text
     assert "| INGV | 1 | 50.0% | 1 | 30 s | 1 MB |" in text
     assert "| Data received | 3 MB |" in text
 
@@ -61,7 +61,7 @@ def test_page_says_when_images_predate_the_download(tmp_path):
 def test_searches_without_request_logs_report_no_time(tmp_path):
     text = event(tmp_path, version=3, requests=False)
     assert "| Download time | Not recorded for this search |" in text
-    assert "Longest data center" not in text
+    assert "Data center that took longest" not in text
     assert "Never requested" not in text
 
 

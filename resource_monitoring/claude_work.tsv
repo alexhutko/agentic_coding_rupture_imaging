@@ -1,0 +1,8 @@
+date	work
+2026-12-08	Found why 4,046 of 5,726 stations were never requested for the 2021 Chignik earthquake.
+2026-12-09	Rewrote the download rules and tested them on eight earthquakes: 13,064 stations received instead of 2,730.
+2026-12-09	Downloaded 202 earthquakes again that had run out of time.
+2026-12-09	Repeated the weekly test of time limits and added a count of missing stations for every imaged array.
+2026-12-09	Added a table of download statistics to all 401 earthquake pages.
+2026-12-10	Fixed the slow instrument responses at the California data centers and the empty replies from AusPass.
+2026-12-10	Downloaded 373 earthquakes again. All 401 now have a finished search. Usable station records rose from 489,259 to 581,570.

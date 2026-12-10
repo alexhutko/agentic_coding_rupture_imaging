@@ -7,6 +7,7 @@ same bytes. Federated discovery replies give channel epochs and provider routes.
 
 from collections import defaultdict
 from threading import Lock
+import earthscope_login
 from download_queue import (
     ConfigurationError,
     DownloadRun,
@@ -121,6 +122,8 @@ async def transfer(url, params, payload, kind, run, count):
         ceil_threshold=float("inf"),
     )
 
+    # Ask for the login before waiting for a slot, outside the download time.
+    login = await asyncio.to_thread(earthscope_login.headers, url)
     queued = time.monotonic()
     record = dict(
         center=center, service=kind, channels=count, status="no headers", bytes=0
@@ -151,6 +154,7 @@ async def transfer(url, params, payload, kind, run, count):
             timeout=timeout, trust_env=True, trace_configs=[tracing]
         ) as session:
             headers = {"Content-Type": "text/plain"} if payload is not None else {}
+            headers.update(login)
             async with session.request(
                 "POST" if payload is not None else "GET",
                 url,
@@ -167,6 +171,7 @@ async def transfer(url, params, payload, kind, run, count):
                 record["status"] = reply.status_code = incoming.status
                 reply.url = str(incoming.url)
                 reply.transfer_timing = record
+                reply.used_login = bool(login)
                 reply.headers = CaseInsensitiveDict(incoming.headers)
                 reply.reason = incoming.reason
                 if incoming.status == 429:
@@ -279,7 +284,12 @@ def exchange(url, params=None, payload=None, *, run, kind, count=0):
                 # while it assembled the records (EarthScope stops at 60 s).
                 # Like our own timeout, the stations go again in smaller requests.
                 oversize_gateway = response.status_code == 504 and splits(kind, count)
-                if response.status_code != 413 and not oversize_gateway:
+                # 401: EarthScope refused an expired or invalid login. The next
+                # request goes without one, so this is not a failure of the center.
+                refused_login = response.status_code == 401 and getattr(response, "used_login", False)
+                if refused_login:
+                    earthscope_login.rejected()
+                if response.status_code != 413 and not oversize_gateway and not refused_login:
                     run.error(center)
                 response.raise_for_status()
             return response

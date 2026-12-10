@@ -24,6 +24,11 @@ def test_repeat_searches_that_failed_or_left_stations_unanswered(tmp_path):
                                          coverage="provider failures outstanding"))
     # EarthScope did not answer the check, so no station was requested.
     assert needs_acquisition(receipt(tmp_path / "f", search_version=6, coverage="acquisition failed"))
+    # A data center reached its download limit (HTTP 429): ask it again in a later run.
+    assert needs_acquisition(receipt(tmp_path / "l", search_version=6, limit_reached_at="earthscope",
+                                     coverage="provider failures outstanding"))
+    assert not needs_acquisition(receipt(tmp_path / "d", search_version=6, limit_reached_at="earthscope",
+                                         coverage="search complete"))
 
 
 def test_only_auspass_no_data_is_forgotten(tmp_path):

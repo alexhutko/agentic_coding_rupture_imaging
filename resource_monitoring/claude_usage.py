@@ -1,0 +1,192 @@
+"""Measure what Claude Code did on this project, for the Status pages.
+
+Claude Code keeps a log of every session on this computer. From those logs this
+module adds up, for this project only:
+  active time    from each request to the end of Claude's reply. Time spent
+                 running commands or waiting for the investigator is left out.
+  thinking time  the part of it that Claude spent thinking before answering
+  tokens, and what they would cost at Anthropic's published API prices
+Message text is never copied.
+
+The shares of the 5-hour and weekly limits are not in those logs. Claude Code
+gives them only to a "status line" program while a session is open. To record
+them, add this to ~/.claude/settings.json (it also shows them in the terminal):
+
+  "statusLine": {"type": "command", "command": "python3 PATH/claude_usage.py"}
+
+Readings start then; earlier use cannot be recovered. The limits belong to the
+whole Claude account, so the percentages include work on other projects.
+"""
+from collections import Counter, defaultdict
+from datetime import datetime, timezone
+import csv
+import json
+from pathlib import Path
+import sys
+import time
+
+REPO = Path(__file__).resolve().parents[1]
+PROJECT = REPO.parent
+LOGS = Path.home() / ".claude/projects"
+READINGS = PROJECT / ".status/claude-limits.tsv"
+WORK = Path(__file__).with_name("claude_work.tsv")
+# US dollars per million tokens: input, output, cache read, cache write for
+# 5 minutes and for 1 hour. Fast mode costs twice as much.
+PRICES = {"claude-opus-5-5": (4.0, 20.0, 0.20, 5.0, 8.0)}
+HIGH = {"five_hour": 80.0, "seven_day": 50.0}
+GAP = 900.0  # a longer silence between two readings is not counted
+
+
+def seconds(stamp):
+    return datetime.fromisoformat(stamp.replace("Z", "+00:00")).timestamp()
+
+
+def in_project(folder, project=PROJECT):
+    try:
+        return Path(folder).resolve().is_relative_to(project)
+    except (OSError, TypeError, ValueError):
+        return False
+
+
+def price(model, use):
+    """API list price of one reply in dollars, or None for a model without a price here."""
+    if model not in PRICES:
+        return None
+    plain, out, read, five, hour = PRICES[model]
+    stored = use.get("cache_creation") or {}
+    hour_tokens = stored.get("ephemeral_1h_input_tokens", 0)
+    five_tokens = use.get("cache_creation_input_tokens", 0) - hour_tokens
+    total = (plain * use.get("input_tokens", 0) + out * use.get("output_tokens", 0)
+             + read * use.get("cache_read_input_tokens", 0) + five * five_tokens + hour * hour_tokens)
+    return total * (2 if use.get("speed") == "fast" else 1) / 1e6
+
+
+def usage(logs=LOGS, project=PROJECT):
+    """Totals by model and effort, or None when there is no Claude Code log."""
+    replies, thinking, commands = {}, Counter(), 0
+    for path in sorted(Path(logs).glob("*/**/*.jsonl")):
+        asked = None
+        with path.open(errors="replace") as stream:
+            for line in stream:
+                if '"assistant"' not in line and '"user"' not in line:
+                    continue
+                try:
+                    entry = json.loads(line)
+                except ValueError:
+                    continue  # the last line may still be being written
+                stamp = entry.get("timestamp")
+                if not stamp or not in_project(entry.get("cwd"), project):
+                    continue
+                if entry.get("type") == "user":
+                    asked = seconds(stamp)
+                elif entry.get("type") == "assistant" and "usage" in entry.get("message", {}):
+                    message = entry["message"]
+                    # One reply is logged in several parts that repeat its usage.
+                    part = replies.setdefault(message["id"], dict(
+                        start=asked or seconds(stamp), end=0.0, model=message.get("model", ""),
+                        effort=entry.get("effort") or "not recorded"))
+                    part["end"] = max(part["end"], seconds(stamp))
+                    part["use"] = message["usage"]
+                    thinking[message["id"]] += (entry.get("thinkingDurationMs") or 0) / 1000
+                    commands += sum(b.get("type") == "tool_use" and b.get("name") == "Bash"
+                                    for b in message.get("content", []) if isinstance(b, dict))
+    replies = {k: r for k, r in replies.items() if r["model"].startswith("claude")}
+    if not replies:
+        return None
+    groups = defaultdict(lambda: dict(active_h=0.0, thinking_h=0.0, dollars=0.0, replies=0, unpriced=0))
+    for key, r in replies.items():
+        g = groups[r["model"], r["effort"]]
+        g["active_h"] += max(0.0, r["end"] - r["start"]) / 3600
+        g["thinking_h"] += thinking[key] / 3600
+        g["replies"] += 1
+        cost = price(r["model"], r["use"])
+        g["unpriced"] += cost is None
+        g["dollars"] += cost or 0.0
+    return dict(groups=dict(groups), commands=commands,
+                first=min(r["start"] for r in replies.values()),
+                last=max(r["end"] for r in replies.values()),
+                dollars=sum(g["dollars"] for g in groups.values()))
+
+
+def limit_summary(path=READINGS):
+    """Latest and highest reading, and hours spent above the marks, for each limit."""
+    if not Path(path).is_file():
+        return None
+    with Path(path).open() as stream:
+        rows = [(float(r["time"]), r["limit"], float(r["used_percent"]))
+                for r in csv.DictReader(stream, delimiter="\t")]
+    result = {}
+    for name, mark in HIGH.items():
+        mine = [(t, used) for t, limit, used in rows if limit == name]
+        if not mine:
+            continue
+        above = sum(min(b[0] - a[0], GAP) for a, b in zip(mine, mine[1:])
+                    if a[1] > mark and b[0] - a[0] <= GAP)
+        result[name] = dict(latest=mine[-1][1], highest=max(u for _, u in mine), since=mine[0][0],
+                            above_h=above / 3600, mark=mark)
+    return result or None
+
+
+def lines(codex_dollars=None, cap=None, logs=LOGS, readings=READINGS, work=WORK):
+    """Text of the Claude section."""
+    total = usage(logs)
+    if not total:
+        return []
+
+    def day(t, form="%Y-%m-%d %H:%M UTC"):
+        return datetime.fromtimestamp(t, timezone.utc).strftime(form)
+
+    groups = total["groups"]
+    active = sum(g["active_h"] for g in groups.values())
+    think = sum(g["thinking_h"] for g in groups.values())
+    out = [
+        "WORK BY CLAUDE (Claude Code, Anthropic)",
+        "",
+        f"Period                 {day(total['first'])} to {day(total['last'])}",
+        f"Active time            {active:.2f} h, of which {think:.2f} h thinking (running commands not included)",
+        f"Cost at API prices     ${total['dollars']:.2f} for the tokens used, at published prices",
+    ]
+    if codex_dollars is not None and cap:
+        out.append(f"Codex and Claude       ${codex_dollars + total['dollars']:.2f} together | project cap ${cap:g}")
+    out.append(f"Commands run           {total['commands']:,}")
+    limits = limit_summary(readings)
+    names = {"five_hour": "5-hour limit ", "seven_day": "Weekly limit "}
+    if limits:
+        for key, v in limits.items():
+            out.append(f"{names[key]:<23}{v['latest']:.0f}% used now | highest {v['highest']:.0f}% | "
+                       f"{v['above_h']:.1f} h above {v['mark']:.0f}% since {day(v['since'], '%Y-%m-%d')}")
+    else:
+        out.append("5-hour, weekly limits  Not recorded: Claude Code does not log these percentages")
+    out += ["", "Model and effort      Active hours  Thinking hours  Cost at API prices  Replies"]
+    for (model, effort), g in sorted(groups.items(), key=lambda x: -x[1]["active_h"]):
+        cost = "no price" if g["unpriced"] == g["replies"] else f"${g['dollars']:.2f}"
+        out.append(f"{model.removeprefix('claude-') + ' / ' + effort:<22}{g['active_h']:>12.2f}"
+                   f"{g['thinking_h']:>16.2f}{cost:>20}{g['replies']:>9,}")
+    if Path(work).is_file():
+        out += ["", "What Claude did"]
+        with Path(work).open() as stream:
+            for r in csv.DictReader(stream, delimiter="\t"):
+                out.append(f"{r['date']:<12}{r['work']}")
+    return out
+
+
+def record(text, path=READINGS):
+    """Status-line program: save the limits Claude Code reports and print them."""
+    limits = json.loads(text).get("rate_limits") or {}
+    now, rows, shown = time.time(), [], []
+    for name, title in (("five_hour", "5-hour"), ("seven_day", "week")):
+        used = (limits.get(name) or {}).get("used_percentage")
+        if used is not None:
+            rows.append(f"{now:.0f}\t{name}\t{used:g}\t{limits[name].get('resets_at') or ''}\n")
+            shown.append(f"{title} {used:.0f}%")
+    last = path.stat().st_mtime if path.is_file() else 0
+    if rows and now - last >= 60:
+        new = not path.is_file()
+        with path.open("a") as stream:
+            stream.write(("time\tlimit\tused_percent\tresets_at\n" if new else "") + "".join(rows))
+        path.chmod(0o600)
+    return "Claude limits used: " + " · ".join(shown) if shown else ""
+
+
+if __name__ == "__main__":
+    print(record(sys.stdin.read()))

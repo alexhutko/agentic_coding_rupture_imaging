@@ -164,20 +164,18 @@ def report(root, labels, out):
 
 
 TRIAL_NOTES = {
-    "new-v1": "The 60 s no-data limit ended South Sandwich's passes while EarthScope was still assembling "
-              "200-station replies. The limit now scales with request size (150 s).",
-    "new-v2": "A 200-station request that timed out as a whole counted its stations as provider errors "
-              "(510 at South Sandwich). They are now sent again in half-size requests. Chignik's last pass "
-              "spent its time on failing centers and left 118 stations unsent; later passes now send "
-              "never-requested stations first.",
-    "new-v3": "INGV requests were cut off at 40 s per 80 stations while their data were still arriving, "
-              "and EarthScope's 200-station requests waited at the 20 s per 80 stations pause limit. A request "
-              "receiving data is now not cut off, and the pause limit is 40 s per 80 stations.",
-    "new-v4": "With the longer pause limit, 200-station requests to EarthScope waited until EarthScope's own "
-              "gateway gave up after 60 s (HTTP 504). Three such replies closed EarthScope for the pass, and "
-              "received stations fell to 4,380. A 504 on a large request now counts like a timeout: smaller "
-              "requests follow and it is not a failure. Reduced request sizes now carry into the next pass.",
-    "new": "Current rules.",
+    "new-v1": "EarthScope sometimes needs more than a minute to prepare 200 seismograms, but we gave up after 60 s without new "
+              "data. We now wait 150 s.",
+    "new-v2": "When a request for 200 stations took too long, we counted all its stations as lost. We now ask again "
+              "for half as many at a time. One earthquake also spent its last round on centers that were failing, so "
+              "stations not yet asked for now go first.",
+    "new-v3": "Requests to INGV in Italy were stopped while their data were still arriving, and EarthScope was often "
+              "just too slow for our limit. A request that is receiving data is no longer stopped, and the longest "
+              "silence allowed is twice as long: 0.5 s per station.",
+    "new-v4": "With the longer limit, EarthScope itself gave up on large requests after 60 s. Three such replies made "
+              "us stop asking EarthScope. We now ask again for half as many stations, and do not count this as a "
+              "failure.",
+    "new": "The rules of December 9, 2026. On December 10 we added smaller requests for instrument responses.",
 }
 
 
@@ -202,40 +200,37 @@ def readme(out, labels):
     lines = [
         "# Several earthquakes downloading at once: old and new rules",
         "",
-        f"The same {len(names)} catalog earthquakes started downloading together, first with the code used "
-        f"before December 9, 2026 and then with the current code. Each run started from an empty cache, so "
-        "every station was requested from the data centers, and both used the host's shared request queue "
-        "(requests at least 0.1 s apart, at most three under way at a data center). All eight earthquakes had "
-        "stopped on the download time limit in the catalog.",
+        "**In short:** under the rules we used before December 9, 2026, earthquakes that downloaded at the same time "
+        "used up each other's time, and half of the stations were never asked for. Under the new rules every "
+        "station is asked for.",
         "",
-        f"| | Old rules | New rules |",
-        f"|---|---:|---:|",
-        f"| Candidate stations, all eight earthquakes | {total(old, 'candidate_stations'):,} | {total(new, 'candidate_stations'):,} |",
+        f"We started the same {len(names)} earthquakes together, once with the old rules and once with the new ones. "
+        "Both tests began with no seismograms on disk. These earthquakes had all run out of time in the catalog.",
+        "",
+        "| | Old rules | New rules |",
+        "|---|---:|---:|",
+        f"| Candidate stations, all {len(names)} earthquakes | {total(old, 'candidate_stations'):,} | {total(new, 'candidate_stations'):,} |",
         f"| Stations received | **{total(old, 'received'):,}** | **{total(new, 'received'):,}** |",
         f"| No data at the data center | {total(old, 'no_data'):,} | {total(new, 'no_data'):,} |",
-        f"| Provider errors | {total(old, 'provider_error'):,} | {total(new, 'provider_error'):,} |",
-        f"| Never requested (time ran out) | **{total(old, 'never_requested'):,}** | **{total(new, 'never_requested'):,}** |",
-        f"| HTTP requests | {total(old, 'http_requests'):,} | {total(new, 'http_requests'):,} |",
-        f"| Wall-clock time until the last earthquake finished | {runs[old]['wall_s'] / 60:.1f} min | {runs[new]['wall_s'] / 60:.1f} min |",
+        f"| Lost because a data center failed | {total(old, 'provider_error'):,} | {total(new, 'provider_error'):,} |",
+        f"| Never requested, because time ran out | **{total(old, 'never_requested'):,}** | **{total(new, 'never_requested'):,}** |",
+        f"| Requests sent | {total(old, 'http_requests'):,} | {total(new, 'http_requests'):,} |",
+        f"| Time until the last earthquake finished | {runs[old]['wall_s'] / 60:.1f} min | {runs[new]['wall_s'] / 60:.1f} min |",
         "",
-        "**Old rules:** all eight earthquakes downloaded at once. Each had 280 s, and the clock also ran while "
-        "its requests waited for a slot that another earthquake was using. **New rules:** two earthquakes "
-        "download at a time, the clock runs only while an earthquake's own request is being transferred, and "
-        "an earthquake that runs out of time gets further passes for the stations not yet requested. "
-        "[Download rules](../../guides/data-acquisition.md)",
+        "**Old rules.** All the earthquakes downloaded at once. Each had 280 s, and its stopwatch kept running while "
+        "it waited for a data center that was busy with another earthquake.",
         "",
-        "The new rules take longer by the clock for two reasons. They keep requesting until every candidate "
-        "station has been tried instead of stopping after about 5 minutes. And the eight earthquakes take turns, "
-        "two at a time, without using any of their time while they wait. "
-        + ("A station still never requested under the new rules belongs to an earthquake whose latest pass "
-           "added fewer than 1% of its candidates, so no further pass was run. "
-           if total(new, "never_requested") else "")
-        + "**Provider errors** are stations that every data center holding them failed to deliver "
-        "(a timeout, a server error or a broken reply), after one retry in smaller requests.",
+        "**New rules.** Two earthquakes download at a time. The stopwatch of an earthquake runs only while a data "
+        "center is working on its requests. If its time runs out, the earthquake goes to the back of the line and "
+        "later asks for the stations that are left. [How earthquakes are downloaded](../../guides/data-acquisition.md)",
         "",
+        "The new rules take longer because they continue until every station has been asked for.",
+        "",
+        *(["A station still never requested under the new rules belongs to an earthquake whose last round gained "
+           "fewer than 1% of its candidates, so it stopped there.", ""] if total(new, "never_requested") else []),
         "## Each earthquake",
         "",
-        "| Earthquake | Candidates | Received, old → new | Never requested, old → new | Passes (new) | Network time, new |",
+        "| Earthquake | Candidates | Received, old → new | Never requested, old → new | Rounds (new) | Downloading time (new) |",
         "|---|---:|---:|---:|---:|---:|",
     ]
     for n in names:
@@ -244,8 +239,8 @@ def readme(out, labels):
                      f"{int(o['never_requested']):,} → {int(w['never_requested']):,} | {w['passes']} | "
                      f"{float(w['network_time_s'] or 0):.0f} s |")
     lines += ["", "## Imaged arrays", "",
-              "Candidate stations inside each array's window (its source azimuth ±25° at 30°–90°, or the II, IU "
-              "and IC stations for the global low-frequency array), by outcome.", "",
+              "The stations that could have been part of each array: those within ±25° of its azimuth at 30°–90°, or "
+              "the II, IU and IC stations for the global low-frequency array.", "",
               "| Earthquake | Array | Candidates | Received, old → new | Never requested, old → new |",
               "|---|---|---:|---:|---:|"]
     arr = {(r["code"], r["event"], r["array"]): r for r in arrays}
@@ -275,8 +270,8 @@ def readme(out, labels):
         lines += ["", "[Texas stations, old rules](chignik_texas_old.tsv) · [Texas stations, new rules](chignik_texas_new.tsv)"]
     if earlier:
         lines += ["", "## Earlier trials of the new rules", "",
-                  "Each trial exposed a problem that was fixed before the next one.", "",
-                  "| Trial | Code | Received | Provider errors | Never requested | What it showed |",
+                  "We needed five trials to reach the present rules. Each one showed a problem, which we fixed before the next.", "",
+                  "| Trial | Program version | Received | Data center failed | Never requested | What it showed |",
                   "|---|---|---:|---:|---:|---|"]
         for label in [*earlier, new]:
             lines.append(f"| {label} | `{runs[label].get('commit', '')[:10]}` | {total(label, 'received'):,} | "
@@ -285,7 +280,7 @@ def readme(out, labels):
     lines += ["", f"Old run started {runs[old]['started_utc'][:16].replace('T', ' ')} UTC "
               f"(code `{runs[old].get('commit', '')[:10]}`) and new run "
               f"{runs[new]['started_utc'][:16].replace('T', ' ')} UTC (code `{runs[new].get('commit', '')[:10]}`). "
-              "The data centers' load differed between the runs.",
+              "The data centers may have been more or less busy in one test than in the other.",
               "", "[Each earthquake](events.tsv) · [Each array](arrays.tsv) · "
               "[Test program](../../codes/check_concurrent_downloads.py)", ""]
     (out / "README.md").write_text("\n".join(lines))
