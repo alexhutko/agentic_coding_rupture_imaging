@@ -3,16 +3,17 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-10 06:00:00 UTC
-AI dollars, estimated  $922.92 cumulative | cap $1000 | Astra 6.2
-AI time, estimated     max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Local CPU              590.3447 core-h | now 4.7 busy | peak 51.9 | cap 50
-CPU allocation         20 reserved (20 nice + 0 non-nice) | 50.0 available incl.
+RUPTURE IMAGING   2026-12-10 06:07:18 UTC
+Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
+Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
+Claude, at API prices  $50.75 | 1.47 h active | since 2026-12-08
+Local CPU              591.0336 core-h | now 4.3 busy | peak 51.9 | cap 50
+CPU allocation         13 reserved (13 nice + 0 non-nice) | 50.0 available incl.
     reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.09 GB | cap 500 GB
-AI estimate through    2026-12-08 18:13:14 UTC | unpriced or missing 0
-Active worker groups   4 | within limits | reasoning floor xhigh; validation and
+Project disk           468.75 GB | cap 500 GB
+Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
+Active worker groups   3 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
@@ -62,8 +63,47 @@ Forecast               With the Vanuatu raw P records in hand, compute and plots
 
 BP stacking roots      1,840/1,849 arrays compared at N=1, 2 and 3.
 
+WORK BY CODEX (Astra 6.2, OpenAI)
+
 AI effort / service       Active hours       Estimated USD      Priced responses
 max/standard                    27.24              808.69                 7,690
 xhigh/fast                       0.08                4.46                    23
 xhigh/standard                   4.50              109.76                 1,015
+
+WORK BY CLAUDE (Claude Code, Anthropic)
+
+Period                 2026-12-08 18:11 UTC to 2026-12-10 06:06 UTC
+Active time            1.47 h, of which 0.54 h thinking. Time spent running commands is
+    not
+            included.
+Cost at API prices     $50.75 for the tokens used, at Anthropic's published prices
+Codex and Claude       $973.67 together | project cap $1000
+Commands run           555
+5-hour, weekly limits  Not recorded. Claude Code does not keep these percentages in its
+            logs.
+
+Model and effort                Active hours   Thinking hours   Cost at API prices
+            Replies
+opus-5-5 / high                         1.45             0.54               $50.75
+            554
+haiku-5-5 / medium                      0.02             0.01             no price
+            3
+
+What Claude did
+2026-12-08  Found why 4,046 of 5,726 stations were never requested for the 2021 Chignik
+            earthquake.
+2026-12-09  Rewrote the download rules and tested them on eight earthquakes: 13,064
+    stations
+            received instead of 2,730.
+2026-12-09  Downloaded 202 earthquakes again that had run out of time.
+2026-12-09  Repeated the weekly test of time limits and added a count of missing
+    stations
+            for every imaged array.
+2026-12-09  Added a table of download statistics to all 401 earthquake pages.
+2026-12-10  Fixed the slow instrument responses at the California data centers and the
+    empty
+            replies from AusPass.
+2026-12-10  Downloaded 373 earthquakes again. All 401 now have a finished search. Usable
+            station records rose from 489,259 to 581,570.
+
 ```
