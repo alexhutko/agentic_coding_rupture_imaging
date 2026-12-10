@@ -884,6 +884,7 @@ def image_array(job, res, wave, sta_info):
     )
 
     m = res["m_root"]
+    m["clutter"] = bp_metrics.map_clutter(cube["root"], cube["direct_p"])
 
     res["grade"], res["reasons"], res["warnings"] = bp_metrics.quality(m, sta_info, par)
 
@@ -1356,6 +1357,16 @@ def main():
         results.append(res)
         if not res["dropped"]:
             fields = image_array(job, res, wave, sta_info)
+            clutter = res["m_root"]["clutter"]
+            if clutter > bp_params.CLUTTER_NOT_PUBLISHED:
+                res["dropped"] = True
+                res["message"] = (
+                    "BP (N=%g) map too cluttered (%.0f%% of it is brighter than %.0f%% of the maximum, limit %.0f%%): "
+                    "array left out" % (res["nroot"], 100 * clutter, 100 * bp_params.CLUTTER_LEVEL,
+                                        100 * bp_params.CLUTTER_NOT_PUBLISHED)
+                )
+                del fields, wave
+                continue
             if (
                 multiple_regional
                 and res["kind"] == "regional" and not res["overlaps"]
@@ -1405,7 +1416,7 @@ def main():
     good = [res for res in results if not res["dropped"]]
     if len(good) == 0:
         raise SystemExit(
-            "STOP: no array had enough usable stations. See stations_*.txt in %s"
+            "STOP: no array had enough usable stations and a clear enough image. See stations_*.txt in %s"
             % out_dir
         )
     par["migration_axes"] = bp_plots.migration_limits(good)

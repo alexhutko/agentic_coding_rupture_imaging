@@ -106,6 +106,14 @@ LEVEL_TRACK = 0.05  # relative peak power for a compact, isolated source
 LEVEL_BURST = 0.50  # local maxima called "bursts" (EarthScope)
 LEVEL_MANY_PEAKS = 0.70  # quality rule: count of local maxima above this (EarthScope)
 MAX_MANY_PEAKS = 5
+# Clutter: the share of the BP map, summed over the rupture, that is brighter than
+# CLUTTER_LEVEL of its maximum. Investigator's limits of December 10, 2026. Arrays
+# above 20% lose one grade. Arrays above 40% get a D and are left out of the results:
+# only a quarter of them showed a clear source, against 90% of the arrays below 20%.
+# Grades and clutter describe the BP image (Nth-root stack) only, not MUSIC or CS.
+CLUTTER_LEVEL = 0.20
+CLUTTER_LOSES_GRADE = 0.20
+CLUTTER_NOT_PUBLISHED = 0.40
 MAG_DESIGN_MIN = 6.5  # below this the method is not expected to resolve the source
 
 # ----------------------------------------------------------------------

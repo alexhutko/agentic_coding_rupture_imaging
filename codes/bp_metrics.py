@@ -500,10 +500,25 @@ def rupture_metrics(pk, ev_lat, ev_lon, n_lat, n_lon, arf):
     return m
 
 
+def map_clutter(power, covered=None):
+    """Share of the source map brighter than 20% of its maximum, after summing power over time.
+
+    power[n_g, n_t] is the beam power. covered[n_g] marks grid points with a direct P.
+    """
+    summed = np.asarray(power.sum(axis=1), dtype=float)
+    if covered is not None:
+        summed = summed[np.asarray(covered, dtype=bool)]
+    top = summed.max() if len(summed) else 0.0
+    return float(np.mean(summed > bp_params.CLUTTER_LEVEL * top)) if top > 0 else 1.0
+
+
 def quality(m, sta_info, par):
     """
     Quality grade A (best) to D for one array, with reasons, plus warnings
     that do not change the grade.
+
+    The grade describes the BP image (Nth-root stack, N = 3 in the catalog) on
+    the stations used by BP alone. MUSIC and CS have no grade of their own.
 
     Inputs:  m         output of rupture_metrics() (Nth-root cube)
              sta_info  dictionary: n_used, mean_cc_lo, az_spread, dist_spread,
@@ -547,7 +562,15 @@ def quality(m, sta_info, par):
         reasons.append("a burst lies on the edge of the grid")
     if sta_info["pass2"] == "discarded":
         reasons.append("BP-band alignment refinement failed and was discarded")
+    clutter = m.get("clutter", 0.0)
+    if clutter > bp_params.CLUTTER_LOSES_GRADE:
+        reasons.append(
+            "cluttered map (%.0f%% of it is brighter than %.0f%% of the maximum)"
+            % (100 * clutter, 100 * bp_params.CLUTTER_LEVEL)
+        )
     grade = "ABCD"[min(3, len(reasons))]
+    if clutter > bp_params.CLUTTER_NOT_PUBLISHED:
+        grade = "D"
 
     warnings = []
     if par["mag_source"] != "given":

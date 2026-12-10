@@ -423,7 +423,7 @@ def banner_text(res, par):
             "SOURCE SPATIAL EXTENT UNRESOLVED: image is not distinguishable from a point source for this array"
         )
     if res.get("grade", "") == "D":
-        lines.append("LOW QUALITY (grade D): %s" % "; ".join(res["reasons"]))
+        lines.append("LOW QUALITY (BP grade D): %s" % "; ".join(res["reasons"]))
     if par["mag"] < bp_params.MAG_DESIGN_MIN:
         lines.append(
             "M %.1f is below the M %.1f design range: the method is not well suited to this event"
@@ -1431,7 +1431,7 @@ def fig_arrays(good, combined, ev, par, out_dir, make_pdf):
         "the Nth-root stack for one array, normalized to its maximum; circles are the location of the "
         "largest beam power at each second, colored by time after origin, area proportional to power "
         "(same extent, color scales and symbols as Figure 2; arrows point to the arrays). COMBINED is the sum of the normalized images of the regional arrays "
-        "with quality grade A or B; each array was aligned separately, so this is an incoherent sum, "
+        "with BP quality grade A or B; each array was aligned separately, so this is an incoherent sum, "
         "not a joint stack. "
         "GLOBAL_LF uses stations at all azimuths in the low band, with polarities flipped where "
         "needed. Bottom: largest beam power against time for every array, and a table of the rupture "

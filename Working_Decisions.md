@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-10 19:32 UTC · Cluttered BP maps lose a grade, or are left out
+
+A BP (N=3) map is cluttered when much of it is bright. Above 20% clutter, an array loses one letter. Above 40%, it is left out (investigator decision). The grades are for BP (N=3) only, not for MUSIC or CS.
+
+The rule applies to every new image. The published catalog has not been changed yet. **For the investigator:** is 40% or 50% the better limit for leaving an array out? [Figure and limits](validation/array-clutter/README.md)
+
 ## 2026-12-10 16:51 UTC · Writing rules for every page
 
 No page uses the first person, singular or plural (investigator decision). Pages, captions and code comments name the program, the test or the project instead. An automatic test checks every page.
