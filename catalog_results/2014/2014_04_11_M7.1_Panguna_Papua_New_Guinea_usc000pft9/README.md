@@ -11,33 +11,34 @@ Station coverage for the M7.1 Panguna Papua New Guinea earthquake. Colors identi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,160 |
-| Stations with a usable record | 816 (70.3%) |
-| – downloaded in this search | 398 |
-| – already on disk | 418 |
-| No data at any data center | 298 (25.7%) |
-| Data center failed | 46 (4.0%) |
+| Stations with a usable record | 855 (73.7%) |
+| – downloaded in this search | 39 |
+| – already on disk | 816 |
+| No data at any data center | 305 (26.3%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 259 |
-| From EarthScope | 664 (81.4%) |
-| From other data centers | 152 (18.6%), 6 centers |
-| Download time | 1 min 33 s with requests in progress; 7 min 25 s including waiting |
-| Longest data center | EarthScope, 1 min 32 s |
-| Longest single request | EarthScope, 56 s for waveforms from 200 stations |
-| Data received | 43 MB |
+| From EarthScope | 664 (77.7%) |
+| From other data centers | 191 (22.3%), 7 centers |
+| Download time | 11 s while data centers were working on requests; 16 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 11 s |
+| Single request that took longest | AusPass, 9 s for seismograms from 46 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 664 | 81.4% | 12 | 1 min 32 s | 34 MB |
-| NCEDC | 50 | 6.1% | 6 | 1 min 18 s | 10 MB |
-| EPOS-France | 48 | 5.9% | 1 | 1 s | 0 kB |
-| ETH Zurich | 24 | 2.9% | 0 | — | — |
-| SCEDC | 15 | 1.8% | 1 | under 1 s | 0 kB |
-| GEOFON | 14 | 1.7% | 3 | 2 s | 61 kB |
+| EarthScope | 664 | 77.7% | 0 | — | — |
+| NCEDC | 50 | 5.8% | 0 | — | — |
+| EPOS-France | 48 | 5.6% | 0 | — | — |
+| AusPass | 39 | 4.6% | 2 | 11 s | 2 MB |
+| ETH Zurich | 24 | 2.8% | 0 | — | — |
+| SCEDC | 15 | 1.8% | 0 | — | — |
+| GEOFON | 14 | 1.6% | 0 | — | — |
 | INGV | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

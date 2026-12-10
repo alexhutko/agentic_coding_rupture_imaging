@@ -11,34 +11,34 @@ Station coverage for the M7.6 Kirakira Solomon Islands earthquake. Colors identi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,422 |
-| Stations with a usable record | 1,050 (73.8%) |
-| – downloaded in this search | 692 |
-| – already on disk | 358 |
-| No data at any data center | 327 (23.0%) |
-| Data center failed | 45 (3.2%) |
+| Stations with a usable record | 1,089 (76.6%) |
+| – downloaded in this search | 39 |
+| – already on disk | 1,050 |
+| No data at any data center | 333 (23.4%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 249 |
-| From EarthScope | 744 (70.9%) |
-| From other data centers | 306 (29.1%), 6 centers |
-| Download time | 6 min 46 s with requests in progress; 7 min 56 s including waiting |
-| Longest data center | SCEDC, 6 min 40 s |
-| Longest single request | SCEDC, 1 min 28 s for responses from 175 stations |
-| Data received | 104 MB |
+| From EarthScope | 744 (68.3%) |
+| From other data centers | 345 (31.7%), 7 centers |
+| Download time | 12 s while data centers were working on requests; 23 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 11 s |
+| Single request that took longest | AusPass, 9 s for seismograms from 45 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 744 | 70.9% | 14 | 1 min 39 s | 44 MB |
-| SCEDC | 169 | 16.1% | 32 | 6 min 40 s | 45 MB |
-| NCEDC | 59 | 5.6% | 8 | 1 min 25 s | 15 MB |
-| EPOS-France | 45 | 4.3% | 1 | under 1 s | 0 kB |
-| ETH Zurich | 25 | 2.4% | 0 | — | — |
-| GEOFON | 7 | 0.7% | 4 | 9 s | 103 kB |
+| EarthScope | 744 | 68.3% | 0 | — | — |
+| SCEDC | 169 | 15.5% | 0 | — | — |
+| NCEDC | 59 | 5.4% | 0 | — | — |
+| EPOS-France | 45 | 4.1% | 0 | — | — |
+| AusPass | 39 | 3.6% | 2 | 11 s | 2 MB |
+| ETH Zurich | 25 | 2.3% | 0 | — | — |
+| GEOFON | 7 | 0.6% | 0 | — | — |
 | INGV | 1 | 0.1% | 0 | — | — |
-| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

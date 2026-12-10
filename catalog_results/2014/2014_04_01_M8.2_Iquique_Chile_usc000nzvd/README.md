@@ -11,36 +11,35 @@ Station coverage for the M8.2 Iquique, Chile earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,784 |
-| Stations with a usable record | 1,852 (66.5%) |
-| – downloaded in this search | 1,474 |
-| – already on disk | 378 |
-| No data at any data center | 745 (26.8%) |
-| Data center failed | 1 (0.0%) |
-| Never requested, or cut off | 186 (6.7%) |
+| Stations with a usable record | 2,027 (72.8%) |
+| – downloaded in this search | 175 |
+| – already on disk | 1,852 |
+| No data at any data center | 757 (27.2%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 204 |
-| From EarthScope | 1,625 (87.7%) |
-| From other data centers | 227 (12.3%), 8 centers |
-| Download time | 6 min 0 s with requests in progress; 17 min 1 s including waiting |
-| Longest data center | SCEDC, 5 min 16 s |
-| Longest single request | SCEDC, 1 min 33 s for responses from 186 stations |
-| Data received | 189 MB |
+| From EarthScope | 1,625 (80.2%) |
+| From other data centers | 402 (19.8%), 9 centers |
+| Download time | 2 min 1 s while data centers were working on requests; 3 min 50 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 59 s |
+| Single request that took longest | SCEDC, 29 s for instrument responses from 20 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,625 | 87.7% | 28 | 3 min 18 s | 133 MB |
-| IGN Spain | 69 | 3.7% | 0 | — | — |
-| GEOFON | 63 | 3.4% | 2 | 6 s | 252 kB |
-| NCEDC | 57 | 3.1% | 8 | 1 min 27 s | 20 MB |
-| EPOS-France | 22 | 1.2% | 4 | 3 s | 139 kB |
+| EarthScope | 1,625 | 80.2% | 0 | — | — |
+| SCEDC | 175 | 8.6% | 12 | 1 min 59 s | 2 MB |
+| IGN Spain | 69 | 3.4% | 0 | — | — |
+| GEOFON | 63 | 3.1% | 0 | — | — |
+| NCEDC | 57 | 2.8% | 0 | — | — |
+| EPOS-France | 22 | 1.1% | 0 | — | — |
 | ORFEUS | 10 | 0.5% | 0 | — | — |
-| ICGC | 3 | 0.2% | 0 | — | — |
-| INGV | 2 | 0.1% | 2 | 7 s | 28 kB |
-| SCEDC | 0 | 0.0% | 15 | 5 min 16 s | 37 MB |
-| 3 others | 1 | 0.1% | 2 | — | 0 kB |
+| ICGC | 3 | 0.1% | 0 | — | — |
+| 3 others | 3 | 0.1% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

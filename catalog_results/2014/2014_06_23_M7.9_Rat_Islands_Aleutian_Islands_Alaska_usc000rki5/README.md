@@ -11,36 +11,35 @@ Station coverage for the M7.9 Rat Islands Aleutian Islands Alaska earthquake. Co
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 4,879 |
-| Stations with a usable record | 2,980 (61.1%) |
-| – downloaded in this search | 2,312 |
-| – already on disk | 668 |
-| No data at any data center | 1,479 (30.3%) |
-| Data center failed | 17 (0.3%) |
-| Never requested, or cut off | 403 (8.3%) |
+| Stations with a usable record | 3,340 (68.5%) |
+| – downloaded in this search | 360 |
+| – already on disk | 2,980 |
+| No data at any data center | 1,539 (31.5%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 417 |
-| From EarthScope | 1,899 (63.7%) |
-| From other data centers | 1,081 (36.3%), 13 centers |
-| Download time | 15 min 0 s with requests in progress; 19 min 8 s including waiting |
-| Longest data center | INGV, 13 min 18 s |
-| Longest single request | INGV, 4 min 59 s for waveforms from 200 stations |
-| Data received | 342 MB |
+| From EarthScope | 1,899 (56.9%) |
+| From other data centers | 1,441 (43.1%), 15 centers |
+| Download time | 2 min 50 s while data centers were working on requests; 6 min 15 s including time spent waiting for other earthquakes |
+| Data center that took longest | INGV, 2 min 45 s |
+| Single request that took longest | INGV, 2 min 5 s for seismograms from 200 stations |
+| Data received | 16 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,899 | 63.7% | 32 | 5 min 11 s | 182 MB |
-| GEOFON | 249 | 8.4% | 5 | 36 s | 8 MB |
-| EPOS-France | 151 | 5.1% | 15 | 37 s | 35 MB |
-| KOERI | 125 | 4.2% | 2 | 1 min 6 s | 16 MB |
-| NOA | 95 | 3.2% | 1 | 1 s | 0 kB |
-| ORFEUS | 93 | 3.1% | 5 | 50 s | 7 MB |
-| BGR | 76 | 2.6% | 1 | 1 s | 0 kB |
-| University of Bergen | 72 | 2.4% | 5 | 9 s | 942 kB |
-| INGV | 38 | 1.3% | 7 | 13 min 18 s | 27 MB |
-| 8 others | 182 | 6.1% | 29 | — | 67 MB |
+| EarthScope | 1,899 | 56.9% | 0 | — | — |
+| GEOFON | 249 | 7.5% | 1 | 1 s | 0 kB |
+| INGV | 193 | 5.8% | 4 | 2 min 45 s | 13 MB |
+| SCEDC | 187 | 5.6% | 11 | 1 min 31 s | 2 MB |
+| EPOS-France | 151 | 4.5% | 0 | — | — |
+| KOERI | 125 | 3.7% | 0 | — | — |
+| NOA | 95 | 2.8% | 0 | — | — |
+| ORFEUS | 94 | 2.8% | 2 | 2 s | 20 kB |
+| 8 others | 347 | 10.4% | 3 | — | 727 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

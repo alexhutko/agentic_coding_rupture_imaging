@@ -11,35 +11,36 @@ Station coverage for the M7.3 Intipuca El Salvador earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,383 |
 | Stations with a usable record | 2,596 (76.7%) |
-| – downloaded in this search | 1,481 |
-| – already on disk | 1,115 |
-| No data at any data center | 786 (23.2%) |
-| Data center failed | 1 (0.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 2,596 |
+| No data at any data center | 787 (23.3%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 690 |
 | From EarthScope | 1,326 (51.1%) |
 | From other data centers | 1,270 (48.9%), 13 centers |
-| Download time | 7 min 48 s with requests in progress; 9 min 25 s including waiting |
-| Longest data center | SCEDC, 6 min 12 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 154 MB |
+| Download time | 3 s while data centers were working on requests; 5 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,326 | 51.1% | 29 | 4 min 21 s | 100 MB |
-| GEOFON | 287 | 11.1% | 6 | 24 s | 7 MB |
-| SCEDC | 208 | 8.0% | 32 | 6 min 12 s | 33 MB |
-| INGV | 116 | 4.5% | 2 | 1 min 10 s | 1 MB |
+| EarthScope | 1,326 | 51.1% | 0 | — | — |
+| GEOFON | 287 | 11.1% | 0 | — | — |
+| SCEDC | 208 | 8.0% | 0 | — | — |
+| INGV | 116 | 4.5% | 0 | — | — |
 | ORFEUS | 111 | 4.3% | 0 | — | — |
 | ETH Zurich | 98 | 3.8% | 0 | — | — |
 | University of Bergen | 96 | 3.7% | 0 | — | — |
 | EPOS-France | 88 | 3.4% | 0 | — | — |
-| 7 others | 266 | 10.2% | 9 | — | 13 MB |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 6 others | 266 | 10.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

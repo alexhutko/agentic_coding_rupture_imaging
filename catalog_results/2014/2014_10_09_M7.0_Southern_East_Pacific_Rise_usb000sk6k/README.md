@@ -11,34 +11,34 @@ Station coverage for the M7.0 Southern East Pacific Rise earthquake. Colors iden
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,110 |
-| Stations with a usable record | 2,049 (65.9%) |
-| – downloaded in this search | 1,612 |
-| – already on disk | 437 |
-| No data at any data center | 845 (27.2%) |
-| Data center failed | 16 (0.5%) |
-| Never requested, or cut off | 200 (6.4%) |
+| Stations with a usable record | 2,253 (72.4%) |
+| – downloaded in this search | 204 |
+| – already on disk | 2,049 |
+| No data at any data center | 857 (27.6%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 307 |
-| From EarthScope | 1,818 (88.7%) |
-| From other data centers | 231 (11.3%), 6 centers |
-| Download time | 5 min 42 s with requests in progress; 16 min 34 s including waiting |
-| Longest data center | SCEDC, 4 min 33 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 159 MB |
+| From EarthScope | 1,818 (80.7%) |
+| From other data centers | 435 (19.3%), 7 centers |
+| Download time | 1 min 45 s while data centers were working on requests; 6 min 6 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 1 min 45 s |
+| Single request that took longest | SCEDC, 29 s for instrument responses from 20 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,818 | 88.7% | 31 | 4 min 2 s | 123 MB |
-| GEOFON | 82 | 4.0% | 2 | 11 s | 51 kB |
-| NCEDC | 61 | 3.0% | 8 | 1 min 22 s | 7 MB |
-| University of São Paulo | 42 | 2.0% | 0 | — | — |
-| EPOS-France | 24 | 1.2% | 2 | 1 s | 0 kB |
-| SCEDC | 20 | 1.0% | 20 | 4 min 33 s | 28 MB |
+| EarthScope | 1,818 | 80.7% | 0 | — | — |
+| SCEDC | 210 | 9.3% | 11 | 1 min 45 s | 2 MB |
+| GEOFON | 82 | 3.6% | 0 | — | — |
+| NCEDC | 61 | 2.7% | 0 | — | — |
+| University of São Paulo | 42 | 1.9% | 0 | — | — |
+| EPOS-France | 24 | 1.1% | 0 | — | — |
+| AusPass | 14 | 0.6% | 2 | 2 s | 485 kB |
 | ORFEUS | 2 | 0.1% | 0 | — | — |
-| 2 others | 0 | 0.0% | 2 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

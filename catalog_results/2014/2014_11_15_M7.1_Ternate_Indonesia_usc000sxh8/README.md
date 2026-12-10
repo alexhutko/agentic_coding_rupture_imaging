@@ -11,33 +11,34 @@ Station coverage for the M7.1 Ternate Indonesia earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,030 |
-| Stations with a usable record | 719 (69.8%) |
-| – downloaded in this search | 328 |
-| – already on disk | 391 |
-| No data at any data center | 294 (28.5%) |
-| Data center failed | 17 (1.7%) |
+| Stations with a usable record | 734 (71.3%) |
+| – downloaded in this search | 15 |
+| – already on disk | 719 |
+| No data at any data center | 296 (28.7%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 243 |
-| From EarthScope | 556 (77.3%) |
-| From other data centers | 163 (22.7%), 6 centers |
-| Download time | 1 min 50 s with requests in progress; 17 min 13 s including waiting |
-| Longest data center | EarthScope, 1 min 50 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 29 MB |
+| From EarthScope | 556 (75.7%) |
+| From other data centers | 178 (24.3%), 7 centers |
+| Download time | 5 s while data centers were working on requests; 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 4 s |
+| Single request that took longest | AusPass, 3 s for seismograms from 17 stations |
+| Data received | 541 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 556 | 77.3% | 10 | 1 min 50 s | 25 MB |
-| GEOFON | 62 | 8.6% | 2 | 2 s | 92 kB |
-| EPOS-France | 45 | 6.3% | 1 | 1 s | 0 kB |
-| KOERI | 42 | 5.8% | 2 | 42 s | 4 MB |
-| ETH Zurich | 12 | 1.7% | 0 | — | — |
+| EarthScope | 556 | 75.7% | 0 | — | — |
+| GEOFON | 62 | 8.4% | 0 | — | — |
+| EPOS-France | 45 | 6.1% | 0 | — | — |
+| KOERI | 42 | 5.7% | 0 | — | — |
+| AusPass | 15 | 2.0% | 2 | 4 s | 541 kB |
+| ETH Zurich | 12 | 1.6% | 0 | — | — |
 | INGV | 1 | 0.1% | 0 | — | — |
 | ORFEUS | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
