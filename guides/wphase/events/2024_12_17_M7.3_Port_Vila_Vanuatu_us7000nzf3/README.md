@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 5 | — | — | 7.3 | insufficient records |
-| +30 min | 9 | 108.8 | 7.13 | 7.3 | fit |
-| +45 min | 13 | 75.9 | 7.14 | 7.3 | fit |
+| +20 min | 8 | 139.8 | 7.28 | 7.3 | fit |
+| +30 min | 16 | 129.2 | 7.22 | 7.3 | fit |
+| +45 min | 27 | 65.9 | 7.20 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 120–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2024_12_17_M7.3_Port_Vila_Vanuatu_us7000nzf3_W_phase_station_fits.pdf)
 

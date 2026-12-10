@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 102.9° | 7.69 | 7.7 | 90.1% |
-| +30 min | 22 | 83.3° | 7.70 | 7.7 | 85.2% |
-| +45 min | 27 | 66.6° | 7.71 | 7.7 | 83.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 102.5° | 7.71 | 7.7 | 95.9% | good |
+| +30 min | 23 | 86.9° | 7.70 | 7.7 | 92.3% | good |
+| +45 min | 35 | 40.1° | 7.71 | 7.7 | 84.2% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us60007idc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/2020_01_28_M7.7_Lucea_Jamaica_us60007idc_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_01_28_M7.7_Lucea_Jamaica_us60007idc/full/README.md)
 

@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 123.1 | 7.57 | 7.6 | fit |
-| +30 min | 18 | 70.9 | 7.59 | 7.6 | fit |
-| +45 min | 22 | 70.9 | 7.60 | 7.6 | fit |
+| +20 min | 7 | — | — | 7.6 | insufficient records |
+| +30 min | 28 | 81.4 | 7.54 | 7.6 | fit |
+| +45 min | 37 | 44.1 | 7.52 | 7.6 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 150–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e_W_phase_station_fits.pdf)
 

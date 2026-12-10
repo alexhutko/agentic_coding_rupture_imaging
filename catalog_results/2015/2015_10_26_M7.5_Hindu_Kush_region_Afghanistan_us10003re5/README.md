@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 95.9° | 7.50 | 7.5 | 64.6% |
-| +30 min | 19 | 66.0° | 7.49 | 7.5 | 70.3% |
-| +45 min | 24 | 66.0° | 7.50 | 7.5 | 70.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 75.9° | 7.49 | 7.5 | 81.9% | good |
+| +30 min | 31 | 65.7° | 7.49 | 7.5 | 79.0% | good |
+| +45 min | 38 | 48.5° | 7.49 | 7.5 | 79.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10003re5&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_10_26_M7.5_Hindu_Kush_region_Afghanistan_us10003re5/full/README.md)
 

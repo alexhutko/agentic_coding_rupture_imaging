@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 55.5° | 7.58 | 7.6 | 70.3% |
-| +30 min | 30 | 32.1° | 7.59 | 7.6 | 71.2% |
-| +45 min | 38 | 32.0° | 7.59 | 7.6 | 71.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 62.7° | 7.64 | 7.6 | 94.1% | good |
+| +30 min | 30 | 60.9° | 7.63 | 7.6 | 91.0% | good |
+| +45 min | 43 | 30.7° | 7.63 | 7.6 | 90.6% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000j36j&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_01_09_M7.6_Pulau_Pulau_Tanimbar_Indonesia_us7000j36j/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 80.3° | 7.23 | 7.3 | 74.5% |
-| +30 min | 16 | 80.3° | 7.22 | 7.3 | 71.3% |
-| +45 min | 16 | 80.3° | 7.23 | 7.3 | 73.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 83.6° | 7.28 | 7.3 | 89.8% | good |
+| +30 min | 25 | 37.1° | 7.28 | 7.3 | 86.3% | good |
+| +45 min | 31 | 37.1° | 7.27 | 7.3 | 84.8% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000gez7&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_08_21_M7.3_Carupano_Venezuela_us1000gez7/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 7 | — |
-| +30 min | 4 | — | insufficient records | 7 | — |
-| +45 min | 6 | — | insufficient records | 7 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 183.0° | 6.93 | 7 | 85.8% | good |
+| +30 min | 25 | 47.1° | 6.94 | 7 | 81.8% | good |
+| +45 min | 40 | 45.3° | 6.95 | 7 | 77.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000f93v&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_09_08_M7.0_Acapulco_Mexico_us7000f93v/full/README.md)
 

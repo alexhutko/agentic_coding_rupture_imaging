@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 106.4° | 7.13 | 7.2 | 81.4% |
-| +30 min | 17 | 106.4° | 7.10 | 7.2 | 81.6% |
-| +45 min | 18 | 102.7° | 7.09 | 7.2 | 87.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 108.2° | 7.19 | 7.2 | 94.6% | good |
+| +30 min | 28 | 97.2° | 7.12 | 7.2 | 82.7% | good |
+| +45 min | 42 | 62.4° | 7.11 | 7.2 | 79.6% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000kg30&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_07_16_M7.2_Sand_Point_Alaska_us7000kg30/full/README.md)
 

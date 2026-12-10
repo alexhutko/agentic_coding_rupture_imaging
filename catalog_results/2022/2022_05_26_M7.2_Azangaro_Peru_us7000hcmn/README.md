@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7.2 | — |
-| +30 min | 11 | 161.5° | 7.21 | 7.2 | 60.2% |
-| +45 min | 14 | 86.2° | 7.21 | 7.2 | 68.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 85.1° | 7.19 | 7.2 | 81.6% | good |
+| +30 min | 19 | 77.4° | 7.19 | 7.2 | 82.2% | good |
+| +45 min | 28 | 65.0° | 7.19 | 7.2 | 81.2% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000hcmn&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_05_26_M7.2_Azangaro_Peru_us7000hcmn/full/README.md)
 

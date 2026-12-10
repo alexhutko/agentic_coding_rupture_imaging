@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 12 | 111.3° | 6.90 | 7 | 39.0% |
-| +45 min | 17 | 100.9° | 6.91 | 7 | 36.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 114.4° | 6.71 | 7 | 80.7% | good |
+| +30 min | 30 | 62.0° | 6.79 | 7 | 72.5% | good |
+| +45 min | 47 | 55.1° | 6.83 | 7 | 69.8% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000jdt7&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/2013_08_30_M7.0_Atka_Alaska_usb000jdt7_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_08_30_M7.0_Atka_Alaska_usb000jdt7/full/README.md)
 

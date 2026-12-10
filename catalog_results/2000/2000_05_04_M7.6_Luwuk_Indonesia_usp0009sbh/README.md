@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 120.5° | 7.92 | 7.5 | 87.4% |
-| +30 min | 18 | 86.9° | 7.91 | 7.5 | 84.9% |
-| +45 min | 26 | 63.7° | 7.90 | 7.5 | 85.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 120.5° | 7.58 | 7.5 | 91.9% | good |
+| +30 min | 26 | 95.5° | 7.59 | 7.5 | 91.0% | good |
+| +45 min | 34 | 62.7° | 7.59 | 7.5 | 90.3% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009sbh&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_05_04_M7.6_Luwuk_Indonesia_usp0009sbh/full/README.md)
 

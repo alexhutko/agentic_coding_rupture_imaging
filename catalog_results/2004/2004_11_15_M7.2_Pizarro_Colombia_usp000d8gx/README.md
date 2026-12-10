@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | 7.1 | — |
-| +30 min | 8 | 92.3° | 7.14 | 7.1 | 88.0% |
-| +45 min | 13 | 83.9° | 7.14 | 7.1 | 81.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 4 | — | insufficient records | 7.1 | — | — |
+| +30 min | 11 | 83.9° | 7.22 | 7.1 | 75.3% | good |
+| +45 min | 17 | 83.9° | 7.22 | 7.1 | 59.9% | decent |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d8gx&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_11_15_M7.2_Pizarro_Colombia_usp000d8gx/full/README.md)
 

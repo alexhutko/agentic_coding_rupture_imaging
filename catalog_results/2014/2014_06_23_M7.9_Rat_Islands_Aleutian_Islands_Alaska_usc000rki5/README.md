@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 99.5° | 7.88 | 7.9 | 85.0% |
-| +30 min | 29 | 70.9° | 7.86 | 7.9 | 77.3% |
-| +45 min | 35 | 69.7° | 7.86 | 7.9 | 77.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 117.4° | 7.88 | 7.9 | 76.2% | good |
+| +30 min | 38 | 57.0° | 7.92 | 7.9 | 83.1% | good |
+| +45 min | 57 | 56.7° | 7.92 | 7.9 | 86.5% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000rki5&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2014/2014_06_23_M7.9_Rat_Islands_Aleutian_Islands_Alaska_usc000rki5/full/README.md)
 

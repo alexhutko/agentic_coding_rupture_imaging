@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 11 | 70.9° | 7.36 | 7 | 69.4% |
-| +45 min | 19 | 54.3° | 7.27 | 7 | 67.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 7 | — | — |
+| +30 min | 11 | 79.8° | 7.18 | 7 | 80.3% | good |
+| +45 min | 18 | 56.4° | 7.15 | 7 | 75.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gazv&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_06_30_M7.0_South_Sandwich_Islands_region_usp000gazv/full/README.md)
 

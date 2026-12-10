@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | 8.6 | — |
-| +30 min | 21 | 38.0° | 8.51 | 8.6 | 67.0% |
-| +45 min | 30 | 30.3° | 8.48 | 8.6 | 67.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 195.8° | 8.39 | 8.6 | 57.0% | decent |
+| +30 min | 31 | 36.4° | 8.49 | 8.6 | 61.3% | good |
+| +45 min | 40 | 57.7° | 8.54 | 8.6 | 68.8% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20050328160936530_30&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_03_28_M8.6_Singkil_Indonesia_official20050328160936530_30/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 53.2° | 7.50 | 7.5 | 80.5% |
-| +30 min | 26 | 53.2° | 7.51 | 7.5 | 81.9% |
-| +45 min | 29 | 53.2° | 7.51 | 7.5 | 82.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 125.2° | 7.51 | 7.5 | 91.5% | good |
+| +30 min | 31 | 50.7° | 7.54 | 7.5 | 91.1% | good |
+| +45 min | 50 | 35.1° | 7.54 | 7.5 | 91.3% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m0xl&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_01_01_M7.5_Noto_Peninsula_Japan_us6000m0xl/full/README.md)
 

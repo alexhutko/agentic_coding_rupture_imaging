@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.3 | — |
-| +30 min | 11 | 134.6° | 7.28 | 7.3 | 89.9% |
-| +45 min | 15 | 106.0° | 7.27 | 7.3 | 88.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 3 | — | insufficient records | 7.3 | — | — |
+| +30 min | 12 | 157.1° | 7.32 | 7.3 | 86.8% | good |
+| +45 min | 20 | 124.2° | 7.31 | 7.3 | 84.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000417i&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2019/2019_06_15_M7.3_Kermadec_Islands_New_Zealand_us6000417i/full/README.md)
 

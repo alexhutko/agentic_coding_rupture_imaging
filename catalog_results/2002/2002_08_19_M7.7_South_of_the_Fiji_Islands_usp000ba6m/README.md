@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | — | — |
-| +30 min | 14 | 77.4° | 7.66 | — | 18.5% |
-| +45 min | 22 | 46.1° | 7.66 | — | 23.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | — | — | — |
+| +30 min | 14 | 154.3° | 7.71 | — | 26.3% | poor |
+| +45 min | 33 | 95.6° | 7.76 | — | 36.6% | poor |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ba6m&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_08_19_M7.7_South_of_the_Fiji_Islands_usp000ba6m/full/README.md)
 

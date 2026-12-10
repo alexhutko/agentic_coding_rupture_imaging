@@ -40,17 +40,17 @@ Stations are counted by the data center that delivered the usable record. [How e
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 116.3° | 7.44 | 7.4 | 82.7% |
-| +30 min | 19 | 85.3° | 7.41 | 7.4 | 73.6% |
-| +45 min | 20 | 53.0° | 7.40 | 7.4 | 74.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 14 | 109.3° | 7.40 | 7.4 | 96.8% | good |
+| +30 min | 26 | 83.3° | 7.39 | 7.4 | 95.0% | good |
+| +45 min | 36 | 39.7° | 7.39 | 7.4 | 94.4% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000slss&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/2026_04_01_M7.4_Bitung_Indonesia_us6000slss_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_04_01_M7.4_Bitung_Indonesia_us6000slss/full/README.md)
 

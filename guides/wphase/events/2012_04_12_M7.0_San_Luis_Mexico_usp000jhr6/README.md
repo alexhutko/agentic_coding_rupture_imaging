@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 1 | — | — | 7 | insufficient records |
-| +30 min | 1 | — | — | 7 | insufficient records |
-| +45 min | 1 | — | — | 7 | insufficient records |
+| +20 min | 2 | — | — | 7 | insufficient records |
+| +30 min | 2 | — | — | 7 | insufficient records |
+| +45 min | 2 | — | — | 7 | insufficient records |
 
 ![Observed and synthetic displacement and station coverage](2012_04_12_M7.0_San_Luis_Mexico_usp000jhr6_W_phase_station_fits.png)
 

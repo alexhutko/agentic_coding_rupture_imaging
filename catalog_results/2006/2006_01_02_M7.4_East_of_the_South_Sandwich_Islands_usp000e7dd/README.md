@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 17 | 78.0° | 7.56 | 7.4 | 66.6% |
-| +45 min | 26 | 78.0° | 7.54 | 7.4 | 64.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 3 | — | insufficient records | 7.4 | — | — |
+| +30 min | 12 | 78.0° | 7.57 | 7.4 | 89.9% | good |
+| +45 min | 19 | 65.4° | 7.51 | 7.4 | 87.9% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e7dd&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_01_02_M7.4_East_of_the_South_Sandwich_Islands_usp000e7dd/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 97.3° | 7.65 | 7.7 | 88.0% |
-| +30 min | 22 | 97.3° | 7.64 | 7.7 | 67.4% |
-| +45 min | 28 | 66.0° | 7.64 | 7.7 | 69.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 14 | 131.8° | 7.65 | 7.7 | 93.1% | good |
+| +30 min | 36 | 60.8° | 7.66 | 7.7 | 93.8% | good |
+| +45 min | 52 | 44.0° | 7.67 | 7.7 | 94.0% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gbc0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_07_05_M7.7_Sea_of_Okhotsk_usp000gbc0/full/README.md)
 

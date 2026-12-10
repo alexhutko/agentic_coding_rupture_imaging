@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.3 | — |
-| +30 min | 9 | 164.2° | 7.30 | 7.3 | 74.8% |
-| +45 min | 12 | 94.2° | 7.31 | 7.3 | 70.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 175.4° | 7.24 | 7.3 | 68.5% | good |
+| +30 min | 24 | 147.5° | 7.28 | 7.3 | 68.8% | good |
+| +45 min | 36 | 77.5° | 7.30 | 7.3 | 83.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j3mq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_06_24_M7.3_Fox_Islands_Aleutian_Islands_Alaska_usp000j3mq/full/README.md)
 

@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 6.9 | — |
-| +30 min | 9 | 280.4° | 7.00 (poor coverage or fit) | 6.9 | 33.7% |
-| +45 min | 8 | 280.4° | 7.03 (poor coverage or fit) | 6.9 | 38.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 4 | — | insufficient records | 6.9 | — | — |
+| +30 min | 14 | 158.1° | 7.10 | 6.9 | 33.5% | poor |
+| +45 min | 16 | 158.1° | 7.09 | 6.9 | 33.5% | poor |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gu5x&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. The event solution failed the azimuthal coverage or overall fit test. [Station fits and full-size figure](../../../guides/wphase/events/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_02_18_M7.0_Kermadec_Islands_region_usp000gu5x/full/README.md)
 

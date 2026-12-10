@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 94.5 | 7.36 | 7.3 | fit |
-| +30 min | 19 | 50.0 | 7.34 | 7.3 | fit |
-| +45 min | 24 | 40.5 | 7.34 | 7.3 | fit |
+| +20 min | 17 | 135.1 | 7.41 | 7.3 | fit |
+| +30 min | 33 | 46.0 | 7.38 | 7.3 | fit |
+| +45 min | 45 | 38.7 | 7.37 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 120–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2010_12_21_M7.4_Bonin_Islands_Japan_region_usp000hr97_W_phase_station_fits.pdf)
 

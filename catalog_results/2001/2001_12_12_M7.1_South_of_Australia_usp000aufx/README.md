@@ -31,17 +31,17 @@ Stations are counted by the data center that delivered the usable record. [How e
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 74.4° | 7.25 | 7.1 | 61.2% |
-| +30 min | 17 | 68.6° | 7.25 | 7.1 | 53.8% |
-| +45 min | 22 | 60.6° | 7.28 | 7.1 | 66.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 142.0° | 7.11 | 7.1 | 63.4% | good |
+| +30 min | 16 | 65.6° | 7.16 | 7.1 | 66.8% | good |
+| +45 min | 24 | 65.6° | 7.19 | 7.1 | 73.5% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000aufx&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_12_12_M7.1_South_of_Australia_usp000aufx/2001_12_12_M7.1_South_of_Australia_usp000aufx_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_12_12_M7.1_South_of_Australia_usp000aufx/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_12_12_M7.1_South_of_Australia_usp000aufx/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_12_12_M7.1_South_of_Australia_usp000aufx/full/README.md)
 

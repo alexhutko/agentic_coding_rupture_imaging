@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 7.1 | — |
-| +30 min | 2 | — | insufficient records | 7.1 | — |
-| +45 min | 5 | — | insufficient records | 7.1 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 3 | — | insufficient records | 7.1 | — | — |
+| +30 min | 7 | — | insufficient records | 7.1 | — | — |
+| +45 min | 9 | 118.7° | 7.11 | 7.1 | 91.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jgsw&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_03_25_M7.1_Constitucion_Chile_usp000jgsw/full/README.md)
 

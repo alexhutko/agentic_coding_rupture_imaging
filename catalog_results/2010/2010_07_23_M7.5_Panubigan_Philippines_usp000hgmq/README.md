@@ -45,11 +45,11 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | 7.4 | — |
-| +30 min | 1 | — | insufficient records | 7.4 | — |
-| +45 min | 2 | — | insufficient records | 7.4 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 0 | — | insufficient records | 7.4 | — | — |
+| +30 min | 0 | — | insufficient records | 7.4 | — | — |
+| +45 min | 0 | — | insufficient records | 7.4 | — | — |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hgmq&format=xml&includeallmagnitudes=true).
 

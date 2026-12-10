@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 2 | — | — | 7.8 | insufficient records |
-| +30 min | 13 | 60.0 | 8.02 | 7.8 | fit |
-| +45 min | 27 | 55.5 | 7.95 | 7.8 | fit |
+| +20 min | 11 | 142.6 | 7.87 | 7.8 | fit |
+| +30 min | 33 | 61.9 | 7.85 | 7.8 | fit |
+| +45 min | 54 | 46.7 | 7.85 | 7.8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 150–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g_W_phase_station_fits.pdf)
 

@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 84.3 | 8.03 | 8 | fit |
-| +30 min | 20 | 73.6 | 8.00 | 8 | fit |
-| +45 min | 34 | 49.3 | 8.01 | 8 | fit |
+| +20 min | 10 | 106.7 | 8.06 | 8 | fit |
+| +30 min | 21 | 84.3 | 8.05 | 8 | fit |
+| +45 min | 38 | 52.9 | 8.03 | 8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2019_05_26_M8.0_Navarro_Peru_us60003sc0_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 150–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2019_05_26_M8.0_Navarro_Peru_us60003sc0_W_phase_station_fits.pdf)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7.3 | — |
-| +30 min | 12 | 86.7° | 6.89 | 7.3 | 16.0% |
-| +45 min | 15 | 68.1° | 6.89 | 7.3 | 27.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 127.6° | 7.53 | 7.3 | 60.9% | good |
+| +30 min | 28 | 41.1° | 7.46 | 7.3 | 50.7% | decent |
+| +45 min | 48 | 35.2° | 7.34 | 7.3 | 43.1% | decent |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jwjn&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_12_07_M7.3_Funato_Japan_usp000jwjn/2012_12_07_M7.3_Funato_Japan_usp000jwjn_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_12_07_M7.3_Funato_Japan_usp000jwjn/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_12_07_M7.3_Funato_Japan_usp000jwjn/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_12_07_M7.3_Funato_Japan_usp000jwjn/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 16 | 59.5° | 7.67 | 7.7 | 86.0% |
-| +30 min | 26 | 44.0° | 7.68 | 7.7 | 83.7% |
-| +45 min | 29 | 35.5° | 7.68 | 7.7 | 83.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 94.9° | 7.74 | 7.7 | 91.6% | good |
+| +30 min | 34 | 76.6° | 7.73 | 7.7 | 89.9% | good |
+| +45 min | 45 | 51.8° | 7.74 | 7.7 | 79.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000g7x7&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_04_16_M7.7_Kh_sh_Iran_usb000g7x7/full/README.md)
 

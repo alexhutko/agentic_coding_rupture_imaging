@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 8.3 | — |
-| +30 min | 22 | 88.3° | 8.23 | 8.3 | 65.5% |
-| +45 min | 30 | 57.7° | 8.21 | 8.3 | 69.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 144.1° | 8.33 | 8.3 | 86.6% | good |
+| +30 min | 30 | 79.2° | 8.29 | 8.3 | 85.1% | good |
+| +45 min | 47 | 79.2° | 8.23 | 8.3 | 86.9% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000exfn&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2006_11_15_M8.3_Kuril_Islands_usp000exfn/2006_11_15_M8.3_Kuril_Islands_usp000exfn_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_11_15_M8.3_Kuril_Islands_usp000exfn/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_11_15_M8.3_Kuril_Islands_usp000exfn/full/README.md)
 

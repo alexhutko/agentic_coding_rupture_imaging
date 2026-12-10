@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7.6 | — |
-| +30 min | 14 | 93.0° | 7.63 | 7.6 | 84.3% |
-| +45 min | 21 | 93.0° | 7.62 | 7.6 | 81.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 7.6 | — | — |
+| +30 min | 12 | 156.0° | 7.65 | 7.6 | 92.8% | good |
+| +45 min | 31 | 114.8° | 7.64 | 7.6 | 83.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ba6g&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_08_19_M7.7_Fiji_region_usp000ba6g/2002_08_19_M7.7_Fiji_region_usp000ba6g_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_08_19_M7.7_Fiji_region_usp000ba6g/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_08_19_M7.7_Fiji_region_usp000ba6g/full/README.md)
 

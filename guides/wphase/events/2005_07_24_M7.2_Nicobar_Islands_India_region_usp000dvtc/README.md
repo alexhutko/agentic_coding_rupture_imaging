@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 4 | — | — | 7.2 | insufficient records |
-| +30 min | 18 | 70.7 | 7.41 | 7.2 | fit |
-| +45 min | 23 | 49.4 | 7.39 | 7.2 | fit |
+| +20 min | 8 | 283.2 | 7.39 | 7.2 | poor coverage or fit |
+| +30 min | 26 | 53.4 | 7.38 | 7.2 | fit |
+| +45 min | 38 | 47.7 | 7.35 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 120–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc_W_phase_station_fits.pdf)
 

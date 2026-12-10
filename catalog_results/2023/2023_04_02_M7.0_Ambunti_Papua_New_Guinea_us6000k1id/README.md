@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 146.1° | 7.10 | 7 | 78.1% |
-| +30 min | 17 | 105.9° | 7.09 | 7 | 80.0% |
-| +45 min | 21 | 91.4° | 7.09 | 7 | 79.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 143.4° | 7.10 | 7 | 87.4% | good |
+| +30 min | 28 | 52.6° | 7.08 | 7 | 83.4% | good |
+| +45 min | 34 | 43.7° | 7.09 | 7 | 83.4% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000k1id&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_04_02_M7.0_Ambunti_Papua_New_Guinea_us6000k1id/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 107.1° | 7.12 | 7 | 59.9% |
-| +30 min | 18 | 53.6° | 7.12 | 7 | 62.1% |
-| +45 min | 19 | 53.6° | 7.12 | 7 | 62.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 160.1° | 7.13 | 7 | 91.8% | good |
+| +30 min | 22 | 51.5° | 7.13 | 7 | 88.4% | good |
+| +45 min | 33 | 35.5° | 7.13 | 7 | 84.6% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000dl6y&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_03_20_M7.0_Ishinomaki_Japan_us7000dl6y/full/README.md)
 

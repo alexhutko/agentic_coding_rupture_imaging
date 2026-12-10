@@ -1,6 +1,6 @@
 station	latitude	longitude	distance_deg	azimuth_deg	SNR	variance_reduction
+BK.CMB.00	38.0346	-120.3865	82.94	323.12	2.1	unavailable
 G.CRZF.00	-46.43	51.861	87.01	144.62	2.44	unavailable
-8A.OMUT.	-18.4093	16.6364	78.99	104.83	2.06	unavailable
-NZ.BKZ.10	-39.1657	176.4925	85.52	226.27	2.04	unavailable
-NZ.KHZ.10	-42.416	173.539	85.27	222.32	2.0	unavailable
-NZ.ODZ.10	-45.044	170.6446	85.19	218.95	2.21	unavailable
+IU.COR.00	44.5855	-123.3046	89.3	325.79	3.16	unavailable
+IU.SNZO.00	-41.3087	174.7043	85.28	223.73	2.36	unavailable
+IU.TSUM.00	-19.2023	17.5838	79.38	105.98	2.04	unavailable

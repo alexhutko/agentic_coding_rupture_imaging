@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 56.0° | 7.80 | 7.8 | 61.3% |
-| +30 min | 28 | 56.0° | 7.79 | 7.8 | 77.8% |
-| +45 min | 32 | 26.1° | 7.79 | 7.8 | 78.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 16 | 109.3° | 7.84 | 7.8 | 93.9% | good |
+| +30 min | 33 | 43.6° | 7.85 | 7.8 | 80.3% | good |
+| +45 min | 44 | 42.2° | 7.85 | 7.8 | 96.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002ki3&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_05_30_M7.8_Bonin_Islands_Japan_region_us20002ki3/full/README.md)
 

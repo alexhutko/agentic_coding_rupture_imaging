@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 103.0° | 8.04 | 8.2 | 67.2% |
-| +30 min | 30 | 84.8° | 8.02 | 8.2 | 58.6% |
-| +45 min | 36 | 45.8° | 8.03 | 8.2 | 61.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 102.2° | 8.23 | 8.2 | 76.7% | good |
+| +30 min | 32 | 71.4° | 8.20 | 8.2 | 68.9% | good |
+| +45 min | 52 | 62.6° | 8.21 | 8.2 | 73.2% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak0219neiszm&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm/full/README.md)
 

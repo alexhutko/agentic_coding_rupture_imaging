@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 117.0° | 8.71 | 8.8 | 81.3% |
-| +30 min | 36 | 69.7° | 8.68 | 8.8 | 71.9% |
-| +45 min | 68 | 51.9° | 8.76 | 8.8 | 69.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 8.8 | — | — |
+| +30 min | 15 | 83.7° | 8.81 | 8.8 | 69.1% | good |
+| +45 min | 31 | 48.5° | 8.82 | 8.8 | 92.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20100227063411530_30&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_02_27_M8.8_Maule_official20100227063411530_30/2010_02_27_M8.8_Maule_official20100227063411530_30_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_27_M8.8_Maule_official20100227063411530_30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_02_27_M8.8_Maule_official20100227063411530_30/full/README.md)
 

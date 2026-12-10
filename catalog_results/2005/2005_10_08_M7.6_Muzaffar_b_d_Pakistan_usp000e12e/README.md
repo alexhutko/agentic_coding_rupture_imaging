@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 123.1° | 7.57 | 7.6 | 41.8% |
-| +30 min | 18 | 70.9° | 7.59 | 7.6 | 71.3% |
-| +45 min | 22 | 70.9° | 7.60 | 7.6 | 66.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 7.6 | — | — |
+| +30 min | 28 | 81.4° | 7.54 | 7.6 | 87.3% | good |
+| +45 min | 37 | 44.1° | 7.52 | 7.6 | 85.3% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e12e&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_10_08_M7.6_Muzaffar_b_d_Pakistan_usp000e12e/full/README.md)
 

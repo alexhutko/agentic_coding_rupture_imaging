@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 16 | 95.7° | 7.20 | 7.1 | 77.6% |
-| +45 min | 19 | 72.3° | 7.20 | 7.1 | 77.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 3 | — | insufficient records | 7.1 | — | — |
+| +30 min | 17 | 113.7° | 7.16 | 7.1 | 77.3% | good |
+| +45 min | 28 | 68.0° | 7.14 | 7.1 | 77.2% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20006uy6&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_08_29_M7.1_North_of_Ascension_Island_us20006uy6/full/README.md)
 

@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 77.8° | 7.42 | 7.4 | 86.7% |
-| +30 min | 22 | 77.8° | 7.43 | 7.4 | 84.2% |
-| +45 min | 27 | 65.3° | 7.43 | 7.4 | 84.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 14 | 132.1° | 7.41 | 7.4 | 89.5% | good |
+| +30 min | 28 | 61.4° | 7.41 | 7.4 | 85.1% | good |
+| +45 min | 39 | 55.5° | 7.41 | 7.4 | 86.3% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fpca&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_09_28_M7.5_Volcano_Islands_Japan_region_usp000fpca/full/README.md)
 

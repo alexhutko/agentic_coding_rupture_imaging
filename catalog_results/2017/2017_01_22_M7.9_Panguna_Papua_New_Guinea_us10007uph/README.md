@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 90.1° | 7.86 | 7.9 | 83.7% |
-| +30 min | 25 | 77.8° | 7.86 | 7.9 | 79.6% |
-| +45 min | 36 | 55.3° | 7.86 | 7.9 | 78.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 146.5° | 7.89 | 7.9 | 96.0% | good |
+| +30 min | 29 | 49.3° | 7.89 | 7.9 | 90.3% | good |
+| +45 min | 42 | 49.3° | 7.89 | 7.9 | 88.8% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10007uph&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2017/2017_01_22_M7.9_Panguna_Papua_New_Guinea_us10007uph/full/README.md)
 

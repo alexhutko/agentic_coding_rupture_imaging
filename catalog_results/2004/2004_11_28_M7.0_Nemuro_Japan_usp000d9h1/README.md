@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7 | — |
-| +30 min | 9 | 107.7° | 6.93 | 7 | 87.6% |
-| +45 min | 9 | 134.5° | 6.95 | 7 | 47.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 134.0° | 6.98 | 7 | 87.0% | good |
+| +30 min | 25 | 50.1° | 6.99 | 7 | 73.8% | good |
+| +45 min | 37 | 42.2° | 6.99 | 7 | 62.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d9h1&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_11_28_M7.0_Nemuro_Japan_usp000d9h1/full/README.md)
 

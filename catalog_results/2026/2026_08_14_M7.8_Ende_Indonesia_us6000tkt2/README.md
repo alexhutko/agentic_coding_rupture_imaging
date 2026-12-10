@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 67.0° | 7.76 | 7.8 | 81.5% |
-| +30 min | 24 | 55.1° | 7.73 | 7.8 | 79.9% |
-| +45 min | 31 | 33.8° | 7.73 | 7.8 | 80.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 70.6° | 7.76 | 7.8 | 87.7% | good |
+| +30 min | 26 | 47.2° | 7.77 | 7.8 | 86.2% | good |
+| +45 min | 34 | 47.2° | 7.80 | 7.8 | 90.2% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tkt2&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_08_14_M7.8_Ende_Indonesia_us6000tkt2/full/README.md)
 

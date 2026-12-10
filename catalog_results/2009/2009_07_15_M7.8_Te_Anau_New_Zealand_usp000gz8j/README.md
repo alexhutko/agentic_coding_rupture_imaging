@@ -34,14 +34,14 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 138.5° | 7.74 | 7.8 | 78.4% |
-| +30 min | 22 | 58.8° | 7.78 | 7.8 | 78.4% |
-| +45 min | 29 | 38.9° | 7.78 | 7.8 | 78.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 120.3° | 7.78 | 7.8 | 77.9% | good |
+| +30 min | 21 | 52.3° | 7.81 | 7.8 | 80.4% | good |
+| +45 min | 29 | 43.0° | 7.78 | 7.8 | 80.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gz8j&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_07_15_M7.8_Te_Anau_New_Zealand_usp000gz8j/README.md) · [W-phase method](../../../guides/wphase.md)

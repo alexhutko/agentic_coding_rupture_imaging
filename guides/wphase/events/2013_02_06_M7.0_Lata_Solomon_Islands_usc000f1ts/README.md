@@ -2,9 +2,9 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 2 | — | — | 7 | insufficient records |
-| +30 min | 4 | — | — | 7 | insufficient records |
-| +45 min | 4 | — | — | 7 | insufficient records |
+| +20 min | 3 | — | — | 7 | insufficient records |
+| +30 min | 5 | — | — | 7 | insufficient records |
+| +45 min | 5 | — | — | 7 | insufficient records |
 
 ![Observed and synthetic displacement and station coverage](2013_02_06_M7.0_Lata_Solomon_Islands_usc000f1ts_W_phase_station_fits.png)
 

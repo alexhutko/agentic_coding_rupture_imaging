@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 125.3° | 8.22 | 8.3 | 76.0% |
-| +30 min | 25 | 77.3° | 8.17 | 8.3 | 67.4% |
-| +45 min | 56 | 49.0° | 8.20 | 8.3 | 72.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 93.9° | 8.21 | 8.3 | 78.6% | good |
+| +30 min | 14 | 76.5° | 8.21 | 8.3 | 94.1% | good |
+| +45 min | 28 | 55.3° | 8.21 | 8.3 | 94.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20003k7a&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_09_16_M8.3_Illapel_us20003k7a/2015_09_16_M8.3_Illapel_us20003k7a_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_09_16_M8.3_Illapel_us20003k7a/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_09_16_M8.3_Illapel_us20003k7a/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_09_16_M8.3_Illapel_us20003k7a/full/README.md)
 

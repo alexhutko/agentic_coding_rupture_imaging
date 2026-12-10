@@ -36,14 +36,14 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.6 | — |
-| +30 min | 17 | 61.0° | 7.71 | 7.6 | 76.4% |
-| +45 min | 24 | 58.0° | 7.70 | 7.6 | 73.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 7.6 | — | — |
+| +30 min | 15 | 74.8° | 7.54 | 7.6 | 89.4% | good |
+| +45 min | 26 | 56.2° | 7.55 | 7.6 | 79.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j48h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_07_06_M7.6_Kermadec_Islands_region_usp000j48h/README.md) · [W-phase method](../../../guides/wphase.md)

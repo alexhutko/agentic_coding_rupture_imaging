@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7.4 | — |
-| +30 min | 16 | 84.7° | 7.32 | 7.4 | 63.2% |
-| +45 min | 18 | 55.7° | 7.31 | 7.4 | 64.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 107.6° | 7.36 | 7.4 | 82.2% | good |
+| +30 min | 19 | 113.9° | 7.32 | 7.4 | 74.9% | good |
+| +45 min | 24 | 63.1° | 7.32 | 7.4 | 74.6% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fzau&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_02_20_M7.4_Sinabang_Indonesia_usp000fzau/full/README.md)
 

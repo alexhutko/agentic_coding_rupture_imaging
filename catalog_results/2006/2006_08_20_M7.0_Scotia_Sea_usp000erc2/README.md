@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | 7 | — |
-| +30 min | 11 | 123.8° | 7.22 | 7 | 53.7% |
-| +45 min | 16 | 111.5° | 7.18 | 7 | 40.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 3 | — | insufficient records | 7 | — | — |
+| +30 min | 11 | 122.0° | 7.28 | 7 | 66.5% | good |
+| +45 min | 17 | 98.1° | 7.17 | 7 | 65.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000erc2&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2006_08_20_M7.0_Scotia_Sea_usp000erc2/2006_08_20_M7.0_Scotia_Sea_usp000erc2_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_08_20_M7.0_Scotia_Sea_usp000erc2/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_08_20_M7.0_Scotia_Sea_usp000erc2/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_08_20_M7.0_Scotia_Sea_usp000erc2/full/README.md)
 

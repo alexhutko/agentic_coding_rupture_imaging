@@ -135,6 +135,14 @@ def wphase_catalog(stamp):
     return events
 
 
+def fit_quality(variance_reduction):
+    """Words for the variance reduction, with the limits of Clinton et al. (2006)."""
+    if not variance_reduction:
+        return "—"
+    v = float(variance_reduction)
+    return "good" if v >= 0.6 else "decent" if v >= 0.4 else "poor"
+
+
 def wphase_section(name):
     """Show the station counts, magnitudes and observed fits on the BP event page."""
     from usgs_wphase_catalog import catalog_value, catalog_credit
@@ -150,24 +158,27 @@ def wphase_section(name):
         return ""
     url = "../../../guides/wphase/events/" + name + "/"
     lines = ["## W-phase magnitude", "",
-             "| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |",
-             "|---|---:|---:|---:|---:|---:|"]
+             "| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |",
+             "|---|---:|---:|---:|---:|---:|---|"]
     for r in sorted(rows, key=lambda row: int(row["minutes"])):
         gap = r["azimuth_gap_deg"] + "°" if r["azimuth_gap_deg"] else "—"
         vr = f'{100 * float(r["variance_reduction"]):.1f}%' if r["variance_reduction"] else "—"
         solution = f'{float(r["Mw"]):.2f}' if r.get("Mw") else r["status"]
         if r.get("Mw") and r["status"] != "fit":
             solution += " (poor coverage or fit)"
-        lines.append(f'| +{r["minutes"]} min | {r["stations"]} | {gap} | {solution} | {catalog_mw} | {vr} |')
+        lines.append(f'| +{r["minutes"]} min | {r["stations"]} | {gap} | {solution} | {catalog_mw} | {vr} | {fit_quality(r["variance_reduction"])} |')
     if catalog_url:
         link = f"[USGS catalog]({catalog_url})"
         lines.extend(["", (f"The {link} lists no W-phase magnitude for this earthquake." if catalog_mw == "—" else f"{catalog_credit(name)}[Catalog W-phase magnitude]({catalog_url}).")])
     # The station figure uses the latest deadline with an estimated tensor.
     with (folder / "station_fits.tsv").open() as stream:
         fitted = any(row["variance_reduction"] not in ("", "unavailable") for row in csv.DictReader(stream, delimiter="\t"))
+    solved = [r for r in rows if r.get("shortest_period_s")]
+    last = max(solved, key=lambda r: int(r["minutes"])) if solved else {}
+    periods = f'{last.get("shortest_period_s", 100)}–{last.get("longest_period_s", 500)} s'
     description = ("All three stations shown were accepted. Their seismograms show the poorest, median and best "
-                   "three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s "
-                   "(0.002–0.010 Hz). Map colors give the station variance reduction."
+                   "three-component fits. Observed and calculated displacements are filtered to periods of "
+                   f"{periods}. Map colors give the station variance reduction."
                    if fitted else "Station coverage for the W-phase estimate. No waveform fit qualified.")
     if fitted and not any(r["status"] == "fit" for r in rows):
         description += " The event solution failed the azimuthal coverage or overall fit test."

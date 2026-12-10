@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — | — |
-| +30 min | 5 | — | insufficient records | — | — |
-| +45 min | 7 | — | insufficient records | — | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 0 | — | insufficient records | — | — | — |
+| +30 min | 3 | — | insufficient records | — | — | — |
+| +45 min | 14 | 99.4° | 6.79 | — | 1.3% | poor |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h94v&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_03_11_M7.0_Santa_Cruz_Chile_usp000h94v/full/README.md)
 

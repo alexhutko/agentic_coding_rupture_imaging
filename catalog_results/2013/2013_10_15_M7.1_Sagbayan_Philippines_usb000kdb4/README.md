@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 66.1° | 7.09 | 7.1 | 87.9% |
-| +30 min | 17 | 66.1° | 7.11 | 7.1 | 85.1% |
-| +45 min | 17 | 66.1° | 7.11 | 7.1 | 85.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 119.4° | 7.12 | 7.1 | 90.1% | good |
+| +30 min | 21 | 104.4° | 7.13 | 7.1 | 90.7% | good |
+| +45 min | 28 | 56.1° | 7.13 | 7.1 | 90.2% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000kdb4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_10_15_M7.1_Sagbayan_Philippines_usb000kdb4/full/README.md)
 

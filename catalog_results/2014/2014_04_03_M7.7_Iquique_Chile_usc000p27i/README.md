@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 94.3° | 7.67 | 7.7 | 93.8% |
-| +30 min | 17 | 62.2° | 7.66 | 7.7 | 74.4% |
-| +45 min | 21 | 62.2° | 7.66 | 7.7 | 91.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 86.4° | 7.68 | 7.7 | 90.7% | good |
+| +30 min | 18 | 75.9° | 7.70 | 7.7 | 93.3% | good |
+| +45 min | 30 | 71.9° | 7.66 | 7.7 | 94.5% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000p27i&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2014_04_03_M7.7_Iquique_Chile_usc000p27i/2014_04_03_M7.7_Iquique_Chile_usc000p27i_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_04_03_M7.7_Iquique_Chile_usc000p27i/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_04_03_M7.7_Iquique_Chile_usc000p27i/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2014/2014_04_03_M7.7_Iquique_Chile_usc000p27i/full/README.md)
 

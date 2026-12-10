@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | 7 | — |
-| +30 min | 7 | — | insufficient records | 7 | — |
-| +45 min | 5 | — | insufficient records | 7 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 3 | — | insufficient records | 7 | — | — |
+| +30 min | 14 | 69.2° | 6.94 | 7 | 86.5% | good |
+| +45 min | 27 | 69.2° | 6.94 | 7 | 86.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000ip8h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_11_12_M7.0_Fiji_region_us7000ip8h/2022_11_12_M7.0_Fiji_region_us7000ip8h_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2022_11_12_M7.0_Fiji_region_us7000ip8h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_11_12_M7.0_Fiji_region_us7000ip8h/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_11_12_M7.0_Fiji_region_us7000ip8h/full/README.md)
 

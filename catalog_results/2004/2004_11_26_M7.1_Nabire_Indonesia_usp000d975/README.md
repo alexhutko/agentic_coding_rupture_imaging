@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.1 | — |
-| +30 min | 14 | 88.5° | 6.99 | 7.1 | 80.7% |
-| +45 min | 17 | 73.7° | 6.97 | 7.1 | 81.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 7.1 | — | — |
+| +30 min | 23 | 88.5° | 7.03 | 7.1 | 78.1% | good |
+| +45 min | 31 | 48.1° | 7.03 | 7.1 | 79.0% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d975&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/2004_11_26_M7.1_Nabire_Indonesia_usp000d975_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_11_26_M7.1_Nabire_Indonesia_usp000d975/full/README.md)
 

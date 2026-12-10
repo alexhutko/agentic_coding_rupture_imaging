@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 15 | 99.6° | 7.05 | 7 | 72.8% |
-| +45 min | 18 | 99.6° | 7.04 | 7 | 71.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 119.2° | 6.92 | 7 | 83.6% | good |
+| +30 min | 26 | 80.0° | 7.01 | 7 | 59.9% | decent |
+| +45 min | 32 | 74.7° | 7.01 | 7 | 64.2% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bsvs&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_03_17_M7.1_Rat_Islands_Aleutian_Islands_Alaska_usp000bsvs/full/README.md)
 

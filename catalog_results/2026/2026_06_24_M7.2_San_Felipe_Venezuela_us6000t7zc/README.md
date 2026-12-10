@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 113.5° | 7.75 | 7.2 | 54.0% |
-| +30 min | 21 | 46.0° | 7.79 | 7.2 | 43.9% |
-| +45 min | 23 | 46.0° | 7.78 | 7.2 | 43.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 106.2° | 7.51 | 7.2 | 94.9% | good |
+| +30 min | 26 | 46.0° | 7.51 | 7.2 | 91.8% | good |
+| +45 min | 37 | 46.0° | 7.50 | 7.2 | 90.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000t7zc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_06_24_M7.2_San_Felipe_Venezuela_us6000t7zc/full/README.md)
 

@@ -35,14 +35,14 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 12 | 100.5° | 6.93 | 7 | 78.7% |
-| +45 min | 14 | 84.7° | 6.94 | 7 | 73.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 121.0° | 6.92 | 7 | 85.1% | good |
+| +30 min | 18 | 92.5° | 6.89 | 7 | 80.2% | good |
+| +45 min | 24 | 73.2° | 6.90 | 7 | 79.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10006jbi&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_09_01_M7.0_Gisborne_New_Zealand_us10006jbi/README.md) · [W-phase method](../../../guides/wphase.md)

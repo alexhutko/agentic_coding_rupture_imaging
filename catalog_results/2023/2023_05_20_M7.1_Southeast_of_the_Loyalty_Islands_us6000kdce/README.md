@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 9 | 118.8° | 7.19 | 7.1 | 91.4% |
-| +45 min | 11 | 118.8° | 7.19 | 7.1 | 90.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 7.1 | — | — |
+| +30 min | 11 | 88.1° | 7.19 | 7.1 | 90.6% | good |
+| +45 min | 19 | 88.1° | 7.18 | 7.1 | 90.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000kdce&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_05_20_M7.1_Southeast_of_the_Loyalty_Islands_us6000kdce/full/README.md)
 

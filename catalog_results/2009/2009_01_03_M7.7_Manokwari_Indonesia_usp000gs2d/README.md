@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 51.6° | 7.57 | 7.6 | 72.1% |
-| +30 min | 20 | 52.1° | 7.51 | 7.6 | 80.8% |
-| +45 min | 26 | 52.1° | 7.51 | 7.6 | 79.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 118.7° | 7.69 | 7.6 | 83.4% | good |
+| +30 min | 27 | 94.4° | 7.58 | 7.6 | 86.9% | good |
+| +45 min | 36 | 45.3° | 7.59 | 7.6 | 87.2% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gs2d&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_01_03_M7.7_Manokwari_Indonesia_usp000gs2d/full/README.md)
 

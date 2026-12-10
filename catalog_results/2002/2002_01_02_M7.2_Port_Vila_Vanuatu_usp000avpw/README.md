@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 1 | — | insufficient records | 7.2 | — |
-| +30 min | 1 | — | insufficient records | 7.2 | — |
-| +45 min | 2 | — | insufficient records | 7.2 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 6 | — | insufficient records | 7.2 | — | — |
+| +30 min | 8 | 125.3° | 7.25 | 7.2 | 90.3% | good |
+| +45 min | 15 | 125.3° | 7.25 | 7.2 | 88.6% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000avpw&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_01_02_M7.2_Port_Vila_Vanuatu_usp000avpw/full/README.md)
 

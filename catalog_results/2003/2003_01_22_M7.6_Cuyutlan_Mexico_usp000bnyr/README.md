@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. [How e
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 185.8° | 7.36 | 7.4 | 50.9% |
-| +30 min | 23 | 47.3° | 7.33 | 7.4 | 70.7% |
-| +45 min | 27 | 47.3° | 7.32 | 7.4 | 74.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 183.4° | 7.30 | 7.4 | 82.7% | good |
+| +30 min | 17 | 50.0° | 7.30 | 7.4 | 79.8% | good |
+| +45 min | 27 | 50.0° | 7.31 | 7.4 | 90.5% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bnyr&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_01_22_M7.6_Cuyutlan_Mexico_usp000bnyr/full/README.md)
 

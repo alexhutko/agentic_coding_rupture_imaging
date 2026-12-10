@@ -534,7 +534,7 @@ def refresh():
         for receipt in folder.glob("*/magnitudes.tsv"):
             with receipt.open() as stream:
                 windows.extend(row for row in csv.DictReader(stream,delimiter="\t")
-                               if row.get("source_model")=="causal_triangle_1")
+                               if row.get("source_model")=="two_pass_1")
         if windows:
             assessed=len({row["event"] for row in windows})
             usable=sum(row["minutes"]=="45" and row["status"]=="fit" for row in windows)

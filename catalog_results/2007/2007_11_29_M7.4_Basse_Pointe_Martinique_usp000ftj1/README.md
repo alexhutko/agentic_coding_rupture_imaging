@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 95.3° | 7.41 | 7.4 | 65.2% |
-| +30 min | 19 | 67.2° | 7.42 | 7.4 | 62.9% |
-| +45 min | 22 | 67.2° | 7.42 | 7.4 | 67.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 83.4° | 7.41 | 7.4 | 90.3% | good |
+| +30 min | 26 | 45.2° | 7.41 | 7.4 | 87.7% | good |
+| +45 min | 34 | 39.6° | 7.41 | 7.4 | 87.5% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ftj1&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_11_29_M7.4_Basse_Pointe_Martinique_usp000ftj1/full/README.md)
 

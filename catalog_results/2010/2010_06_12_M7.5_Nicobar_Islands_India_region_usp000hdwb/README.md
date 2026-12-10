@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 66.2° | 7.36 | 7.4 | 75.6% |
-| +30 min | 28 | 36.2° | 7.42 | 7.4 | 75.0% |
-| +45 min | 33 | 36.2° | 7.42 | 7.4 | 74.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 15 | 86.0° | 7.47 | 7.4 | 76.0% | good |
+| +30 min | 31 | 48.5° | 7.41 | 7.4 | 80.9% | good |
+| +45 min | 47 | 39.8° | 7.40 | 7.4 | 79.5% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hdwb&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_06_12_M7.5_Nicobar_Islands_India_region_usp000hdwb/full/README.md)
 

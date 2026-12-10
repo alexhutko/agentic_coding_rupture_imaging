@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7.3 | — |
-| +30 min | 6 | — | insufficient records | 7.3 | — |
-| +45 min | 6 | — | insufficient records | 7.3 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 6 | — | insufficient records | 7.3 | — | — |
+| +30 min | 13 | 85.2° | 7.27 | 7.3 | 94.0% | good |
+| +45 min | 26 | 85.2° | 7.27 | 7.3 | 92.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000fr0b&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/2021_10_02_M7.3_Vanuatu_region_us6000fr0b_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_10_02_M7.3_Vanuatu_region_us6000fr0b/full/README.md)
 

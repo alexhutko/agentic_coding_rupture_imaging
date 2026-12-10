@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 125.9° | 7.80 | 7.8 | 87.6% |
-| +30 min | 18 | 93.4° | 7.79 | 7.8 | 85.4% |
-| +45 min | 32 | 39.4° | 7.80 | 7.8 | 85.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 7.8 | — | — |
+| +30 min | 15 | 84.0° | 7.83 | 7.8 | 94.0% | good |
+| +45 min | 31 | 39.4° | 7.83 | 7.8 | 92.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fu3q&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_12_09_M7.8_South_of_the_Fiji_Islands_usp000fu3q/full/README.md)
 

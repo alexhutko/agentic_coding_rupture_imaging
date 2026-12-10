@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 153.8° | 7.09 | 7 | 73.2% |
-| +30 min | 17 | 103.2° | 7.10 | 7 | 64.2% |
-| +45 min | 18 | 82.0° | 7.09 | 7 | 64.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 171.3° | 7.07 | 7 | 95.0% | good |
+| +30 min | 27 | 154.7° | 7.07 | 7 | 90.9% | good |
+| +45 min | 42 | 72.8° | 7.08 | 7 | 89.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000n7n8&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_08_17_M7.0_Petropavlovsk_Kamchatsky_Russia_us7000n7n8/full/README.md)
 

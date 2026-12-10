@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 136.4° | 6.98 | 6.9 | 89.8% |
-| +30 min | 17 | 77.1° | 6.98 | 6.9 | 63.3% |
-| +45 min | 20 | 64.0° | 6.97 | 6.9 | 85.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 109.7° | 6.91 | 6.9 | 81.4% | good |
+| +30 min | 27 | 89.6° | 6.89 | 6.9 | 79.9% | good |
+| +45 min | 34 | 48.5° | 6.89 | 6.9 | 79.3% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000by7n&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_05_26_M7.0_Tobelo_Indonesia_usp000by7n/full/README.md)
 

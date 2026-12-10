@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 76.2° | 7.81 | 7.8 | 72.6% |
-| +30 min | 25 | 69.0° | 7.76 | 7.8 | 81.7% |
-| +45 min | 35 | 69.0° | 7.76 | 7.8 | 79.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 97.8° | 7.81 | 7.8 | 96.9% | good |
+| +30 min | 36 | 28.5° | 7.80 | 7.8 | 94.3% | good |
+| +45 min | 49 | 28.1° | 7.81 | 7.8 | 92.9% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10004u1y&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_03_02_M7.8_Southwest_of_Sumatra_Indonesia_us10004u1y/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 142.8° | 7.47 | 7.4 | 83.9% |
-| +30 min | 19 | 81.3° | 7.46 | 7.4 | 83.1% |
-| +45 min | 29 | 48.9° | 7.46 | 7.4 | 80.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 200.4° | 7.46 (poor coverage or fit) | 7.4 | 90.2% | good |
+| +30 min | 18 | 81.3° | 7.46 | 7.4 | 84.2% | good |
+| +45 min | 33 | 58.5° | 7.47 | 7.4 | 82.9% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tjl2&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_08_10_M7.4_San_Jose_del_Palmar_Colombia_us6000tjl2/full/README.md)
 

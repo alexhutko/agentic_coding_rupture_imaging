@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 111.7° | 7.48 | 7.5 | 91.2% |
-| +30 min | 22 | 78.8° | 7.43 | 7.5 | 87.7% |
-| +45 min | 23 | 78.8° | 7.43 | 7.5 | 83.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 111.7° | 7.47 | 7.5 | 94.2% | good |
+| +30 min | 30 | 111.7° | 7.47 | 7.5 | 92.0% | good |
+| +45 min | 34 | 111.7° | 7.47 | 7.5 | 91.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000f34b&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_01_21_M7.5_Ternate_Indonesia_usp000f34b/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.1 | — |
-| +30 min | 12 | 88.8° | 7.10 | 7.1 | 64.0% |
-| +45 min | 12 | 88.8° | 7.10 | 7.1 | 62.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 94.1° | 7.08 | 7.1 | 93.3% | good |
+| +30 min | 21 | 81.9° | 7.08 | 7.1 | 86.0% | good |
+| +45 min | 26 | 64.4° | 7.08 | 7.1 | 69.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000sasz&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_02_22_M7.1_Kota_Belud_Malaysia_us6000sasz/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 12 | 63.9° | 8.25 | 8.16 | 82.3% |
-| +30 min | 25 | 40.0° | 8.23 | 8.16 | 71.9% |
-| +45 min | 30 | 38.2° | 8.22 | 8.16 | 71.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 122.3° | 8.27 | 8.16 | 59.8% | decent |
+| +30 min | 25 | 63.4° | 8.25 | 8.16 | 76.3% | good |
+| +45 min | 38 | 63.2° | 8.23 | 8.16 | 80.2% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20030925195006360_27&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_09_25_M8.2_Tokachi_Oki_official20030925195006360_27/full/README.md)
 

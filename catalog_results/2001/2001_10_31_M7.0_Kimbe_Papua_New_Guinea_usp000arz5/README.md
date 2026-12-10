@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 138.1° | 6.87 | 7 | 52.8% |
-| +30 min | 15 | 57.0° | 6.92 | 7 | 53.8% |
-| +45 min | 15 | 57.0° | 6.92 | 7 | 57.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 6 | — | insufficient records | 7 | — | — |
+| +30 min | 23 | 70.8° | 6.91 | 7 | 71.8% | good |
+| +45 min | 29 | 70.8° | 6.93 | 7 | 73.3% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000arz5&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_10_31_M7.0_Kimbe_Papua_New_Guinea_usp000arz5/full/README.md)
 

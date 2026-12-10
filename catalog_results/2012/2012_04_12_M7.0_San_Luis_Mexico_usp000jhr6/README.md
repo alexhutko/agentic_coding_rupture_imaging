@@ -46,11 +46,11 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 1 | — | insufficient records | 7 | — |
-| +30 min | 1 | — | insufficient records | 7 | — |
-| +45 min | 1 | — | insufficient records | 7 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 2 | — | insufficient records | 7 | — | — |
+| +30 min | 2 | — | insufficient records | 7 | — | — |
+| +45 min | 2 | — | insufficient records | 7 | — | — |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jhr6&format=xml&includeallmagnitudes=true).
 

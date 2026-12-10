@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 239.1° | 7.25 (poor coverage or fit) | 7.3 | 90.1% |
-| +30 min | 18 | 77.6° | 7.26 | 7.3 | 91.1% |
-| +45 min | 24 | 77.6° | 7.26 | 7.3 | 79.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 143.0° | 7.26 | 7.3 | 91.0% | good |
+| +30 min | 23 | 85.6° | 7.27 | 7.3 | 93.3% | good |
+| +45 min | 33 | 71.3° | 7.26 | 7.3 | 92.5% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009xzy&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_08_06_M7.4_Bonin_Islands_Japan_region_usp0009xzy/full/README.md)
 

@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 86.1° | 7.26 | 7.3 | 87.0% |
-| +30 min | 16 | 86.1° | 7.25 | 7.3 | 65.6% |
-| +45 min | 18 | 57.9° | 7.24 | 7.3 | 48.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 16 | 86.1° | 7.26 | 7.3 | 84.5% | good |
+| +30 min | 23 | 86.1° | 7.27 | 7.3 | 86.1% | good |
+| +45 min | 31 | 57.9° | 7.27 | 7.3 | 85.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hgmd&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_07_23_M7.3_Gadung_Philippines_usp000hgmd/full/README.md)
 

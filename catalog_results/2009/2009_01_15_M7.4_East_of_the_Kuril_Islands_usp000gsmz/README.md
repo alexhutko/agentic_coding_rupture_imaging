@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. [How e
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 146.8° | 7.34 | 7.4 | 85.3% |
-| +30 min | 22 | 61.9° | 7.36 | 7.4 | 66.3% |
-| +45 min | 27 | 61.9° | 7.35 | 7.4 | 69.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 146.8° | 7.33 | 7.4 | 90.6% | good |
+| +30 min | 31 | 42.5° | 7.34 | 7.4 | 81.2% | good |
+| +45 min | 50 | 42.5° | 7.35 | 7.4 | 77.3% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gsmz&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_01_15_M7.4_East_of_the_Kuril_Islands_usp000gsmz/full/README.md)
 

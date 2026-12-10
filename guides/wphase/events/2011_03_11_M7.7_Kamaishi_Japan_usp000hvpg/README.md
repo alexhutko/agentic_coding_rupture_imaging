@@ -3,7 +3,7 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 0 | — | — | — | insufficient records |
-| +30 min | 1 | — | — | — | insufficient records |
+| +30 min | 0 | — | — | — | insufficient records |
 | +45 min | 0 | — | — | — | insufficient records |
 
 ![Observed and synthetic displacement and station coverage](2011_03_11_M7.7_Kamaishi_Japan_usp000hvpg_W_phase_station_fits.png)

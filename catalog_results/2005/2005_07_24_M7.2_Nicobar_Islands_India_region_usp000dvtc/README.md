@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7.2 | — |
-| +30 min | 18 | 70.7° | 7.41 | 7.2 | 89.9% |
-| +45 min | 23 | 49.4° | 7.39 | 7.2 | 91.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 283.2° | 7.39 (poor coverage or fit) | 7.2 | 89.1% | good |
+| +30 min | 26 | 53.4° | 7.38 | 7.2 | 87.0% | good |
+| +45 min | 38 | 47.7° | 7.35 | 7.2 | 86.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000dvtc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_07_24_M7.2_Nicobar_Islands_India_region_usp000dvtc/full/README.md)
 

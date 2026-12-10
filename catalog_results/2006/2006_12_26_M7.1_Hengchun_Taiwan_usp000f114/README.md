@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 160.2° | 6.98 | 7 | 90.4% |
-| +30 min | 14 | 82.1° | 6.99 | 7 | 84.2% |
-| +45 min | 15 | 82.1° | 6.98 | 7 | 83.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 128.4° | 6.96 | 7 | 92.6% | good |
+| +30 min | 19 | 82.1° | 6.94 | 7 | 88.9% | good |
+| +45 min | 32 | 57.0° | 6.93 | 7 | 85.0% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000f114&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_12_26_M7.1_Hengchun_Taiwan_usp000f114/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7.2 | — |
-| +30 min | 8 | 147.6° | 7.13 | 7.2 | 85.0% |
-| +45 min | 13 | 74.1° | 7.13 | 7.2 | 71.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 149.0° | 7.20 | 7.2 | 80.5% | good |
+| +30 min | 17 | 149.0° | 7.14 | 7.2 | 77.4% | good |
+| +45 min | 23 | 87.3° | 7.13 | 7.2 | 83.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000n8tq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_06_28_M7.2_Atiquipa_Peru_us6000n8tq/full/README.md)
 

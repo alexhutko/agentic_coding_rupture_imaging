@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 7 | — |
-| +30 min | 10 | 108.6° | 7.08 | 7 | 67.6% |
-| +45 min | 10 | 108.6° | 7.09 | 7 | 67.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 2 | — | insufficient records | 7 | — | — |
+| +30 min | 11 | 101.7° | 7.09 | 7 | 65.5% | good |
+| +45 min | 21 | 41.6° | 7.05 | 7 | 66.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000l5zn&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_11_25_M7.0_Falkland_Islands_region_usb000l5zn/full/README.md)
 

@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 5 | — | — | 7.4 | insufficient records |
-| +30 min | 10 | 182.0 | 7.37 | 7.4 | fit |
-| +45 min | 16 | 94.0 | 7.37 | 7.4 | fit |
+| +20 min | 6 | — | — | 7.4 | insufficient records |
+| +30 min | 12 | 156.2 | 7.36 | 7.4 | fit |
+| +45 min | 25 | 47.5 | 7.37 | 7.4 | fit |
 
 ![Observed and synthetic displacement and station coverage](2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 120–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2006_05_16_M7.4_Kermadec_Islands_region_usp000eh87_W_phase_station_fits.pdf)
 

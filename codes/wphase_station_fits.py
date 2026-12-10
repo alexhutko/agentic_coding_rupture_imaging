@@ -18,10 +18,11 @@ from obspy.taup import TauPyModel
 from scipy.optimize import brentq
 
 from bp_params import event_place
-from cmt_inversion import Fit, Greens, read_records, moment
+from cmt_inversion import Fit, Greens, read_records
 from cmt_records import prepare
 from station_maps import StationMap
-from wphase_magnitude import PERIODS
+from wphase_magnitude import record_folders
+from wphase_source import FIRST_PERIODS, magnitude
 from usgs_wphase_catalog import catalog_value, catalog_credit
 
 
@@ -53,6 +54,8 @@ def gallery(event, raw_dirs, green, rows, out):
     catalog_mw, catalog_url = catalog_value(name)
     m = int(row["minutes"])
     obs = model = pred = vr = None
+    periods = tuple(float(row.get(k) or p) for k, p in zip(("shortest_period_s", "longest_period_s"), FIRST_PERIODS))
+    band = f"{periods[0]:g}–{periods[1]:g} s"
     with tempfile.TemporaryDirectory() as scratch:
         src = Path(scratch) / "observed.npz"
         try:
@@ -61,11 +64,11 @@ def gallery(event, raw_dirs, green, rows, out):
                 raw_dirs,
                 src,
                 record_end_s=m * 60,
-                response_periods=PERIODS,
+                response_periods=FIRST_PERIODS,
                 minimum_stations=1,
             )
             obs = read_records(
-                src, event, PERIODS, "W", minimum_distance=20, minimum_stations=1
+                src, event, periods, "W", minimum_distance=20, minimum_stations=1
             )
         except ValueError as exc:
             if not str(exc).startswith("Only "):
@@ -73,20 +76,15 @@ def gallery(event, raw_dirs, green, rows, out):
     if row.get("Mw"):
         if obs is None or len(obs.ids) != int(row["stations"]):
             raise ValueError("Station count changed for " + name)
-        model = Fit(event, obs, Greens(green, PERIODS), np.arange(len(obs.ids)))
-        source = (
-            0,
-            0,
-            float(row["center_s"]),
-            float(row["green_depth_km"]),
-            float(row["half_duration_s"]),
-        )
-        mt, _ = model.tensors([source])
-        pred = model.column(source) @ mt.ravel()
-        mw = (2 / 3) * (np.log10(float(moment(mt[0]))) - 9.1)
+        model = Fit(event, obs, Greens(green, periods), np.arange(len(obs.ids)))
+        parts = [row[k].split("/") for k in ("east_km", "north_km", "center_s", "green_depth_km", "half_duration_s")]
+        sources = [tuple(map(float, source)) for source in zip(*parts)]
+        mt, _ = model.tensors(sources)
+        pred = model.design(sources) @ mt.ravel()
+        mw = magnitude(mt)
         err = model.y - pred
         if (
-            abs(mw - float(row["Mw"])) > 0.5 * 10 ** -len(row["Mw"].partition(".")[2]) + 1e-8
+            abs(mw - float(row["Mw"])) > 0.0051
             or abs(1 - err @ err / model.norm - float(row["variance_reduction"]))
             > 0.00051
         ):
@@ -214,7 +212,7 @@ def gallery(event, raw_dirs, green, rows, out):
             0.5,
             0.035,
             "All three stations were accepted. Black curves show recorded displacement and orange curves show the synthetic fit.\n"
-            "Both were filtered to periods of 100–500 s (0.002–0.010 Hz). Each station has one scale for all three components.",
+            f"Both were filtered to periods of {band}. Each station has one scale for all three components.",
             ha="center",
             fontsize=8,
         )
@@ -237,7 +235,7 @@ def gallery(event, raw_dirs, green, rows, out):
     page = f"# {title} · W phase\n\n{table}\n![Observed and synthetic displacement and station coverage]({figure}.png)\n\n"
     page += f"The map shows the +{m} min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion."
     if vr is not None:
-        page += f" All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation."
+        page += f" All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of {band}. A value below zero means the residual has more energy than the observation."
         if row["status"] != "fit":
             page += (
                 " This event failed the overall fit or azimuthal coverage requirement."
@@ -277,12 +275,7 @@ def gallery(event, raw_dirs, green, rows, out):
 
 def from_archive(project, event, out):
     name = event["event_name"]
-    folders = [
-        project / "data/multicmt/records" / name / "FDSN",
-        project / "data/multicmt/independent" / name / "FDSN",
-        project / "data/longperiod" / name,
-        project / "data/wphase" / name,
-    ]
+    folders = record_folders(project, name)
     with (project / "results/wphase" / name / "magnitudes.tsv").open() as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
     return gallery(event, folders, project / "data/multicmt/greens", rows, out)

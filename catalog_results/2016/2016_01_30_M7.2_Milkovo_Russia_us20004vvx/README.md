@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.2 | — |
-| +30 min | 15 | 124.1° | 7.17 | 7.2 | 81.7% |
-| +45 min | 19 | 84.5° | 7.18 | 7.2 | 82.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 154.0° | 7.20 | 7.2 | 90.9% | good |
+| +30 min | 30 | 82.9° | 7.21 | 7.2 | 79.6% | good |
+| +45 min | 46 | 46.0° | 7.21 | 7.2 | 88.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20004vvx&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/2016_01_30_M7.2_Milkovo_Russia_us20004vvx_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_01_30_M7.2_Milkovo_Russia_us20004vvx/full/README.md)
 

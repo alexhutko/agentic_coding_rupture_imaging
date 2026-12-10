@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 144.5° | 7.14 | 7 | 76.6% |
-| +30 min | 15 | 62.1° | 7.14 | 7 | 77.6% |
-| +45 min | 17 | 51.9° | 7.20 | 7 | 81.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 7 | — | — |
+| +30 min | 16 | 51.9° | 7.20 | 7 | 79.5% | good |
+| +45 min | 21 | 51.9° | 7.18 | 7 | 73.4% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h60h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/2010_01_12_M7.0_Leogane_Haiti_usp000h60h_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_01_12_M7.0_Leogane_Haiti_usp000h60h/full/README.md)
 

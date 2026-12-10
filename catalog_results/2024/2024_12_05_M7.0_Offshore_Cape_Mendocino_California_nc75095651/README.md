@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 13 | 103.3° | 7.15 | 7 | 82.3% |
-| +45 min | 20 | 73.2° | 7.13 | 7 | 62.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 7 | — | — |
+| +30 min | 19 | 104.7° | 7.00 | 7 | 85.3% | good |
+| +45 min | 34 | 73.2° | 7.01 | 7 | 82.3% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75095651&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_12_05_M7.0_Offshore_Cape_Mendocino_California_nc75095651/full/README.md)
 

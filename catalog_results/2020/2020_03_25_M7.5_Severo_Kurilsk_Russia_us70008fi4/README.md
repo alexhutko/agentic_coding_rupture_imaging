@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 164.5° | 7.50 | 7.5 | 90.5% |
-| +30 min | 24 | 83.0° | 7.47 | 7.5 | 83.3% |
-| +45 min | 31 | 64.5° | 7.46 | 7.5 | 82.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 147.0° | 7.46 | 7.5 | 91.3% | good |
+| +30 min | 34 | 47.2° | 7.47 | 7.5 | 88.2% | good |
+| +45 min | 54 | 44.3° | 7.47 | 7.5 | 88.4% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70008fi4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_03_25_M7.5_Severo_Kurilsk_Russia_us70008fi4/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7.2 | — |
-| +30 min | 14 | 66.9° | 7.45 | 7.2 | 57.8% |
-| +45 min | 17 | 66.0° | 7.43 | 7.2 | 56.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 125.0° | 7.38 | 7.2 | 79.5% | good |
+| +30 min | 26 | 48.9° | 7.37 | 7.2 | 75.5% | good |
+| +45 min | 38 | 48.9° | 7.37 | 7.2 | 72.1% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d3ka&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_09_05_M7.2_Shing_Japan_usp000d3ka/2004_09_05_M7.2_Shing_Japan_usp000d3ka_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_09_05_M7.2_Shing_Japan_usp000d3ka/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_09_05_M7.2_Shing_Japan_usp000d3ka/full/README.md)
 

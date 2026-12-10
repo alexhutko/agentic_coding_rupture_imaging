@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 3 | — | — | 8.3 | insufficient records |
-| +30 min | 14 | 80.5 | 8.32 | 8.3 | fit |
-| +45 min | 30 | 75.4 | 8.32 | 8.3 | fit |
+| +20 min | 10 | 145.4 | 8.33 | 8.3 | fit |
+| +30 min | 29 | 74.1 | 8.33 | 8.3 | fit |
+| +45 min | 41 | 44.3 | 8.33 | 8.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 200–1000 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2013_05_24_M8.3_Sea_of_Okhotsk_usb000h4jh_W_phase_station_fits.pdf)
 

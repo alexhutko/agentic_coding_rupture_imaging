@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 73.6° | 7.54 | 7.3 | 85.1% |
-| +30 min | 24 | 42.5° | 7.52 | 7.3 | 81.8% |
-| +45 min | 28 | 35.2° | 7.50 | 7.3 | 80.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 67.9° | 7.47 | 7.3 | 90.1% | good |
+| +30 min | 31 | 48.6° | 7.38 | 7.3 | 89.2% | good |
+| +45 min | 41 | 28.2° | 7.37 | 7.3 | 87.8% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000gc2a&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_12_14_M7.3_Flores_Sea_us6000gc2a/2021_12_14_M7.3_Flores_Sea_us6000gc2a_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_12_14_M7.3_Flores_Sea_us6000gc2a/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_12_14_M7.3_Flores_Sea_us6000gc2a/full/README.md)
 

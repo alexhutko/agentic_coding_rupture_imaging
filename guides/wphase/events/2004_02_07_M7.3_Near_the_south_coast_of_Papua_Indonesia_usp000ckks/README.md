@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 161.7 | 7.52 | 7.2 | fit |
-| +30 min | 15 | 99.1 | 7.51 | 7.2 | fit |
-| +45 min | 21 | 47.4 | 7.50 | 7.2 | fit |
+| +20 min | 10 | 94.4 | 7.24 | 7.2 | fit |
+| +30 min | 27 | 82.3 | 7.25 | 7.2 | fit |
+| +45 min | 33 | 46.2 | 7.25 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 120–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2004_02_07_M7.3_Near_the_south_coast_of_Papua_Indonesia_usp000ckks_W_phase_station_fits.pdf)
 

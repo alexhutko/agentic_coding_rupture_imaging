@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | — | — |
-| +30 min | 3 | — | insufficient records | — | — |
-| +45 min | 6 | — | insufficient records | — | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 1 | — | insufficient records | — | — | — |
+| +30 min | 6 | — | insufficient records | — | — | — |
+| +45 min | 24 | 55.7° | 6.90 | — | 50.6% | decent |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000ingi&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_11_09_M7.0_South_of_the_Fiji_Islands_us7000ingi/full/README.md)
 

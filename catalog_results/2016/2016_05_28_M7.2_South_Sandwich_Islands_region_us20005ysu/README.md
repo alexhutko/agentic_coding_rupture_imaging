@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 7.2 | — |
-| +30 min | 8 | 97.7° | 7.16 | 7.2 | 78.1% |
-| +45 min | 12 | 78.9° | 7.16 | 7.2 | 77.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 2 | — | insufficient records | 7.2 | — | — |
+| +30 min | 10 | 108.9° | 7.13 | 7.2 | 80.0% | good |
+| +45 min | 20 | 95.9° | 7.14 | 7.2 | 77.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20005ysu&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_05_28_M7.2_South_Sandwich_Islands_region_us20005ysu/full/README.md)
 

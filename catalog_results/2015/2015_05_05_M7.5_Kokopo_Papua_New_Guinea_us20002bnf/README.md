@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.5 | — |
-| +30 min | 21 | 65.2° | 7.42 | 7.5 | 77.7% |
-| +45 min | 24 | 65.2° | 7.42 | 7.5 | 77.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 196.6° | 7.44 | 7.5 | 93.7% | good |
+| +30 min | 28 | 46.2° | 7.45 | 7.5 | 87.3% | good |
+| +45 min | 38 | 46.2° | 7.45 | 7.5 | 86.8% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002bnf&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_05_05_M7.5_Kokopo_Papua_New_Guinea_us20002bnf/full/README.md)
 

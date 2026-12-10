@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 9 | 84.0° | 7.16 | 7.1 | 35.9% |
-| +45 min | 14 | 84.0° | 7.09 | 7.1 | 37.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 120.7° | 7.43 | 7.1 | 90.7% | good |
+| +30 min | 19 | 108.4° | 7.45 | 7.1 | 84.3% | good |
+| +45 min | 33 | 41.1° | 7.43 | 7.1 | 80.6% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000tp5q&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_02_13_M7.1_Northern_Mid_Atlantic_Ridge_usb000tp5q/full/README.md)
 

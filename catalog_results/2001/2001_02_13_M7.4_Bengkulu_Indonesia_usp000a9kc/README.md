@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 118.5° | 7.44 | 7.4 | 65.9% |
-| +30 min | 15 | 69.4° | 7.40 | 7.4 | 57.1% |
-| +45 min | 21 | 61.8° | 7.40 | 7.4 | 54.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 142.7° | 7.45 | 7.4 | 75.7% | good |
+| +30 min | 21 | 69.4° | 7.41 | 7.4 | 67.8% | good |
+| +45 min | 27 | 69.4° | 7.40 | 7.4 | 68.6% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a9kc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_02_13_M7.4_Bengkulu_Indonesia_usp000a9kc/full/README.md)
 

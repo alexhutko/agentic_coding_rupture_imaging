@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 7.4 | — |
-| +30 min | 9 | 118.2° | 7.47 | 7.4 | 80.7% |
-| +45 min | 20 | 44.1° | 7.46 | 7.4 | 83.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 4 | — | insufficient records | 7.4 | — | — |
+| +30 min | 15 | 71.9° | 7.56 | 7.4 | 89.8% | good |
+| +45 min | 30 | 35.9° | 7.49 | 7.4 | 82.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pwkn&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_05_02_M7.4_Drake_Passage_us7000pwkn/2025_05_02_M7.4_Drake_Passage_us7000pwkn_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_05_02_M7.4_Drake_Passage_us7000pwkn/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_05_02_M7.4_Drake_Passage_us7000pwkn/full/README.md)
 

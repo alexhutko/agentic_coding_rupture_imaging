@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 6.9 | — |
-| +30 min | 7 | — | insufficient records | 6.9 | — |
-| +45 min | 6 | — | insufficient records | 6.9 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 6.9 | — | — |
+| +30 min | 23 | 84.5° | 6.84 | 6.9 | 88.4% | good |
+| +45 min | 29 | 47.7° | 6.83 | 6.9 | 82.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000cbpa&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_10_31_M7.0_Ishinomaki_Japan_usp000cbpa/full/README.md)
 

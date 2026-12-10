@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 16 | 78.0° | 7.04 | 7 | 30.5% |
-| +45 min | 21 | 40.3° | 7.09 | 7 | 54.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 3 | — | insufficient records | 7 | — | — |
+| +30 min | 7 | — | insufficient records | 7 | — | — |
+| +45 min | 17 | 60.5° | 7.12 | 7 | 46.3% | decent |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000eamh&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2006/2006_02_22_M7.0_Chipinge_Zimbabwe_usp000eamh/full/README.md)
 

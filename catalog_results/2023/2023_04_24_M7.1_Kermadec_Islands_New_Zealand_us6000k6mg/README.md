@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 7.1 | — |
-| +30 min | 6 | — | insufficient records | 7.1 | — |
-| +45 min | 7 | — | insufficient records | 7.1 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 2 | — | insufficient records | 7.1 | — | — |
+| +30 min | 7 | — | insufficient records | 7.1 | — | — |
+| +45 min | 18 | 102.0° | 7.14 | 7.1 | 76.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000k6mg&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_04_24_M7.1_Kermadec_Islands_New_Zealand_us6000k6mg/full/README.md)
 

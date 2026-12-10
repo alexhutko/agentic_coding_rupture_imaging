@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 11 | 103.0 | 8.04 | 8.2 | fit |
-| +30 min | 30 | 84.8 | 8.02 | 8.2 | fit |
-| +45 min | 36 | 45.8 | 8.03 | 8.2 | fit |
+| +20 min | 9 | 102.2 | 8.23 | 8.2 | fit |
+| +30 min | 32 | 71.4 | 8.20 | 8.2 | fit |
+| +45 min | 52 | 62.6 | 8.21 | 8.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 200–1000 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2021_07_29_M8.2_Chignik_Alaska_ak0219neiszm_W_phase_station_fits.pdf)
 

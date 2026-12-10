@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.4 | — |
-| +30 min | 16 | 64.1° | 7.37 | 7.4 | 82.0% |
-| +45 min | 23 | 58.8° | 7.37 | 7.4 | 69.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 101.8° | 7.38 | 7.4 | 91.9% | good |
+| +30 min | 18 | 75.0° | 7.38 | 7.4 | 91.9% | good |
+| +45 min | 27 | 69.7° | 7.38 | 7.4 | 93.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000n05d&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2024/2024_07_19_M7.4_San_Pedro_de_Atacama_Chile_us7000n05d/full/README.md)
 

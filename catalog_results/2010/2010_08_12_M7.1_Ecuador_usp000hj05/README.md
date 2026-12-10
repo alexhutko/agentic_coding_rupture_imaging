@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 129.9° | 7.06 | 7.1 | 74.4% |
-| +30 min | 13 | 87.4° | 7.06 | 7.1 | 64.5% |
-| +45 min | 15 | 87.4° | 7.07 | 7.1 | 63.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 154.0° | 7.07 | 7.1 | 79.8% | good |
+| +30 min | 15 | 149.6° | 7.07 | 7.1 | 84.1% | good |
+| +45 min | 25 | 134.7° | 7.08 | 7.1 | 76.2% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hj05&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_08_12_M7.1_Ecuador_usp000hj05/2010_08_12_M7.1_Ecuador_usp000hj05_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_08_12_M7.1_Ecuador_usp000hj05/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_08_12_M7.1_Ecuador_usp000hj05/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_08_12_M7.1_Ecuador_usp000hj05/full/README.md)
 

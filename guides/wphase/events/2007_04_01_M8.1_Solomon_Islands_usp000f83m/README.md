@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 177.1 | 8.12 | 8.1 | fit |
-| +30 min | 20 | 85.2 | 8.07 | 8.1 | fit |
-| +45 min | 29 | 54.0 | 8.04 | 8.1 | fit |
+| +20 min | 7 | — | — | 8.1 | insufficient records |
+| +30 min | 23 | 54.4 | 8.08 | 8.1 | fit |
+| +45 min | 35 | 49.4 | 8.08 | 8.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_04_01_M8.1_Solomon_Islands_usp000f83m_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 150–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2007_04_01_M8.1_Solomon_Islands_usp000f83m_W_phase_station_fits.pdf)
 

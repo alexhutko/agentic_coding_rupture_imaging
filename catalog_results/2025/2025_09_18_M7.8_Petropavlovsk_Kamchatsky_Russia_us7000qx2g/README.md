@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 7.8 | — |
-| +30 min | 13 | 60.0° | 8.02 | 7.8 | 74.6% |
-| +45 min | 27 | 55.5° | 7.95 | 7.8 | 73.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 142.6° | 7.87 | 7.8 | 96.3% | good |
+| +30 min | 33 | 61.9° | 7.85 | 7.8 | 93.3% | good |
+| +45 min | 54 | 46.7° | 7.85 | 7.8 | 93.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000qx2g&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_09_18_M7.8_Petropavlovsk_Kamchatsky_Russia_us7000qx2g/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 109.1° | 7.27 | 7 | 80.9% |
-| +30 min | 16 | 95.7° | 7.19 | 7 | 75.9% |
-| +45 min | 17 | 73.5° | 7.18 | 7 | 76.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 106.3° | 7.07 | 7 | 67.9% | good |
+| +30 min | 29 | 50.0° | 7.05 | 7 | 90.0% | good |
+| +45 min | 41 | 41.4° | 7.05 | 7 | 80.3% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20005iis&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/2016_04_15_M7.0_Kumamoto_Japan_us20005iis_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_04_15_M7.0_Kumamoto_Japan_us20005iis/full/README.md)
 

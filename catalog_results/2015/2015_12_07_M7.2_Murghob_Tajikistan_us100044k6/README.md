@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 122.7° | 7.20 | 7.2 | 86.5% |
-| +30 min | 18 | 81.5° | 7.26 | 7.2 | 71.4% |
-| +45 min | 21 | 81.5° | 7.25 | 7.2 | 72.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 79.2° | 7.21 | 7.2 | 90.6% | good |
+| +30 min | 27 | 60.7° | 7.37 | 7.2 | 78.9% | good |
+| +45 min | 36 | 60.7° | 7.36 | 7.2 | 74.2% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us100044k6&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_12_07_M7.2_Murghob_Tajikistan_us100044k6/full/README.md)
 

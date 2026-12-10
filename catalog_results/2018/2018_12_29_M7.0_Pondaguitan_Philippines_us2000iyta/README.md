@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7 | — |
-| +30 min | 13 | 92.8° | 6.87 | 7 | 50.2% |
-| +45 min | 16 | 92.8° | 6.87 | 7 | 35.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 14 | 97.4° | 6.92 | 7 | 81.4% | good |
+| +30 min | 27 | 91.3° | 6.90 | 7 | 76.2% | good |
+| +45 min | 41 | 38.6° | 6.91 | 7 | 75.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000iyta&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_12_29_M7.0_Pondaguitan_Philippines_us2000iyta/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 84.3° | 8.03 | 8 | 81.2% |
-| +30 min | 20 | 73.6° | 8.00 | 8 | 78.8% |
-| +45 min | 34 | 49.3° | 8.01 | 8 | 74.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 106.7° | 8.06 | 8 | 84.7% | good |
+| +30 min | 21 | 84.3° | 8.05 | 8 | 89.6% | good |
+| +45 min | 38 | 52.9° | 8.03 | 8 | 93.4% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us60003sc0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_05_26_M8.0_Navarro_Peru_us60003sc0/2019_05_26_M8.0_Navarro_Peru_us60003sc0_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_05_26_M8.0_Navarro_Peru_us60003sc0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2019/2019_05_26_M8.0_Navarro_Peru_us60003sc0/full/README.md)
 

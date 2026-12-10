@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 177.1° | 8.12 | 8.1 | 65.3% |
-| +30 min | 20 | 85.2° | 8.07 | 8.1 | 52.5% |
-| +45 min | 29 | 54.0° | 8.04 | 8.1 | 51.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 8.1 | — | — |
+| +30 min | 23 | 54.4° | 8.08 | 8.1 | 90.4% | good |
+| +45 min | 35 | 49.4° | 8.08 | 8.1 | 84.2% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000f83m&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_04_01_M8.1_Solomon_Islands_usp000f83m/2007_04_01_M8.1_Solomon_Islands_usp000f83m_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_04_01_M8.1_Solomon_Islands_usp000f83m/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_04_01_M8.1_Solomon_Islands_usp000f83m/full/README.md)
 

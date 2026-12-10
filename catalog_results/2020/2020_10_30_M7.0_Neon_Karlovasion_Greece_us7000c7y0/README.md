@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 89.4° | 7.19 | 7 | 49.6% |
-| +30 min | 16 | 89.4° | 7.04 | 7 | 48.6% |
-| +45 min | 18 | 89.4° | 7.02 | 7 | 50.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 67.0° | 7.08 | 7 | 66.0% | good |
+| +30 min | 29 | 42.4° | 6.98 | 7 | 79.0% | good |
+| +45 min | 47 | 32.6° | 6.97 | 7 | 77.9% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000c7y0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_10_30_M7.0_Neon_Karlovasion_Greece_us7000c7y0/full/README.md)
 

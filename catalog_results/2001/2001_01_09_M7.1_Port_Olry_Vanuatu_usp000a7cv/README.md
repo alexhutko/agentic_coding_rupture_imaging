@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 128.8° | 7.01 | 7 | 96.1% |
-| +30 min | 13 | 61.3° | 7.01 | 7 | 94.7% |
-| +45 min | 17 | 61.3° | 7.02 | 7 | 85.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 128.8° | 7.02 | 7 | 96.7% | good |
+| +30 min | 14 | 61.3° | 7.02 | 7 | 95.0% | good |
+| +45 min | 20 | 61.3° | 7.02 | 7 | 94.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a7cv&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_01_09_M7.1_Port_Olry_Vanuatu_usp000a7cv/full/README.md)
 

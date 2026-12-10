@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 11 | 78.7° | 7.32 | 7 | 48.6% |
-| +45 min | 15 | 78.7° | 7.36 | 7 | 44.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 7 | — | — |
+| +30 min | 13 | 97.3° | 7.20 | 7 | 56.4% | decent |
+| +45 min | 21 | 59.5° | 7.24 | 7 | 44.7% | decent |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000g3q9&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_04_12_M7.1_Macquarie_Island_region_usp000g3q9/full/README.md)
 

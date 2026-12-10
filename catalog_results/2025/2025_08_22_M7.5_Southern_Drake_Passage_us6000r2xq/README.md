@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 2 | — | insufficient records | 7.5 | — |
-| +30 min | 13 | 76.4° | 7.68 | 7.5 | 85.3% |
-| +45 min | 21 | 47.8° | 7.67 | 7.5 | 83.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 7.5 | — | — |
+| +30 min | 18 | 99.7° | 7.54 | 7.5 | 93.9% | good |
+| +45 min | 33 | 41.8° | 7.55 | 7.5 | 85.9% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000r2xq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_08_22_M7.5_Southern_Drake_Passage_us6000r2xq/full/README.md)
 

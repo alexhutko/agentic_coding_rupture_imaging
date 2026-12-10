@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 201.2° | 7.11 (poor coverage or fit) | 7.1 | 53.8% |
-| +30 min | 13 | 84.8° | 7.09 | 7.1 | 70.3% |
-| +45 min | 15 | 84.8° | 7.09 | 7.1 | 69.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 129.2° | 7.06 | 7.1 | 92.9% | good |
+| +30 min | 19 | 46.8° | 7.08 | 7.1 | 90.9% | good |
+| +45 min | 24 | 46.8° | 7.07 | 7.1 | 87.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002das&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_05_07_M7.1_Panguna_Papua_New_Guinea_us20002das/full/README.md)
 

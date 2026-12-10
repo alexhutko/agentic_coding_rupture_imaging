@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 6.8 | — |
-| +30 min | 11 | 119.1° | 6.88 | 6.8 | 88.6% |
-| +45 min | 17 | 119.1° | 6.87 | 6.8 | 87.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 6.8 | — | — |
+| +30 min | 19 | 61.5° | 6.87 | 6.8 | 89.7% | good |
+| +45 min | 31 | 61.5° | 6.87 | 6.8 | 86.2% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a18v&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_10_04_M7.0_Luganville_Vanuatu_usp000a18v/full/README.md)
 

@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 82.7° | 7.58 | 7.6 | 88.0% |
-| +30 min | 18 | 63.4° | 7.58 | 7.6 | 85.9% |
-| +45 min | 27 | 58.2° | 7.58 | 7.6 | 85.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 7.6 | — | — |
+| +30 min | 15 | 82.7° | 7.61 | 7.6 | 90.3% | good |
+| +45 min | 22 | 82.7° | 7.60 | 7.6 | 91.3% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000aj40&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_07_07_M7.6_Punta_de_Bombon_Peru_usp000aj40/full/README.md)
 

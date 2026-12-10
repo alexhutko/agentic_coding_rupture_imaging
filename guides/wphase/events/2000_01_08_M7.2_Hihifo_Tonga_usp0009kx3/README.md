@@ -3,12 +3,12 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 6 | — | — | 7.2 | insufficient records |
-| +30 min | 10 | 87.2 | 7.16 | 7.2 | fit |
-| +45 min | 16 | 66.8 | 7.16 | 7.2 | fit |
+| +30 min | 11 | 88.7 | 7.15 | 7.2 | fit |
+| +45 min | 23 | 110.3 | 7.15 | 7.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 120–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2000_01_08_M7.2_Hihifo_Tonga_usp0009kx3_W_phase_station_fits.pdf)
 

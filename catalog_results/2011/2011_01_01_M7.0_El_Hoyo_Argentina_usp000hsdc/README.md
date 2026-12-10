@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7 | — |
-| +30 min | 4 | — | insufficient records | 7 | — |
-| +45 min | 6 | — | insufficient records | 7 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 4 | — | insufficient records | 7 | — | — |
+| +30 min | 5 | — | insufficient records | 7 | — | — |
+| +45 min | 9 | 112.5° | 7.03 | 7 | 73.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hsdc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_01_M7.0_El_Hoyo_Argentina_usp000hsdc/full/README.md)
 

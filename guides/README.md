@@ -33,7 +33,7 @@ These programs make images of where and when a large earthquake radiated P waves
 | MUSIC, same stations | 13 s | 17 s | about +15 min |
 | Compare BP, MUSIC and CS, same stations | 31 s | 39 s | about +15 min |
 | Tohoku CS tutorial, 148 stations and three methods | 35 s | 75 s | released records, about +17 min for comparable live P data |
-| W-phase magnitude, catalog medians on one CPU | 4.5 s | 4.4 s | +20 or +45 min |
+| W-phase magnitude, catalog medians on one CPU | 5.1 s | 5.4 s | +20 or +45 min |
 | Multi-CMT, Wharton Basin | 5 s | 13 s | +1 h 25 min |
 | Multi-CMT, Sumatra, first-hour W phase | 10 s | 33 s | +1 h |
 | Multi-CMT, Sumatra, mantle waves | 14 s | 127 s | +9 h 27 min |

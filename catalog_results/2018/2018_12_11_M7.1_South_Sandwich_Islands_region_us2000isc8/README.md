@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.1 | — |
-| +30 min | 12 | 83.2° | 7.11 | 7.1 | 74.9% |
-| +45 min | 15 | 54.8° | 7.10 | 7.1 | 78.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 4 | — | insufficient records | 7.1 | — | — |
+| +30 min | 12 | 76.7° | 7.09 | 7.1 | 66.5% | good |
+| +45 min | 18 | 64.7° | 7.10 | 7.1 | 67.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000isc8&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_12_11_M7.1_South_Sandwich_Islands_region_us2000isc8/full/README.md)
 

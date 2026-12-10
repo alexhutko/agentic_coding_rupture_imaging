@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 12 | 156.2° | 7.08 | 7.1 | 82.3% |
-| +45 min | 17 | 87.2° | 7.08 | 7.1 | 82.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 90.2° | 7.07 | 7.1 | 82.4% | good |
+| +30 min | 26 | 90.2° | 7.09 | 7.1 | 77.1% | good |
+| +45 min | 38 | 60.3° | 7.09 | 7.1 | 75.3% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak01613v15nv&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_01_24_M7.1_Pedro_Bay_Alaska_ak01613v15nv/full/README.md)
 

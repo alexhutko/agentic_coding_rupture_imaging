@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.3 | — |
-| +30 min | 12 | 95.4° | 7.25 | 7.3 | 67.0% |
-| +45 min | 19 | 56.3° | 7.26 | 7.3 | 68.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 163.1° | 7.28 | 7.3 | 95.4% | good |
+| +30 min | 13 | 101.4° | 7.27 | 7.3 | 93.4% | good |
+| +45 min | 31 | 35.0° | 7.26 | 7.3 | 86.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000ip0l&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_11_11_M7.3_Neiafu_Tonga_us7000ip0l/full/README.md)
 

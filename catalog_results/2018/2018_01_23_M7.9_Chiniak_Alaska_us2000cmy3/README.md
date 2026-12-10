@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 104.2° | 7.95 | 7.9 | 84.8% |
-| +30 min | 33 | 66.7° | 8.01 | 7.9 | 70.8% |
-| +45 min | 40 | 44.9° | 7.99 | 7.9 | 70.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 92.1° | 7.90 | 7.9 | 85.7% | good |
+| +30 min | 34 | 73.5° | 7.92 | 7.9 | 84.6% | good |
+| +45 min | 60 | 35.2° | 7.91 | 7.9 | 85.6% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000cmy3&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_01_23_M7.9_Chiniak_Alaska_us2000cmy3/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 9 | 157.7° | 6.92 | 7 | 52.4% |
-| +45 min | 9 | 157.7° | 6.92 | 7 | 52.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 138.2° | 6.94 | 7 | 85.1% | good |
+| +30 min | 33 | 39.9° | 6.93 | 7 | 76.7% | good |
+| +45 min | 55 | 39.9° | 6.94 | 7 | 68.4% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70007pa9&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_02_13_M7.0_Kurilsk_Russia_us70007pa9/full/README.md)
 

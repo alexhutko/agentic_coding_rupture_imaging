@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | 7.1 | — |
-| +30 min | 4 | — | insufficient records | 7.1 | — |
-| +45 min | 7 | — | insufficient records | 7.1 | — |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 87.8° | 7.12 | 7.1 | 89.8% | good |
+| +30 min | 30 | 44.8° | 7.14 | 7.1 | 88.5% | good |
+| +45 min | 36 | 44.8° | 7.14 | 7.1 | 89.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000pi9w&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w_W_phase_station_fits.png)
 
-Station coverage for the W-phase estimate. No waveform fit qualified. [Station fits and full-size figure](../../../guides/wphase/events/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_01_07_M7.1_Southern_Tibetan_Plateau_us6000pi9w/full/README.md)
 

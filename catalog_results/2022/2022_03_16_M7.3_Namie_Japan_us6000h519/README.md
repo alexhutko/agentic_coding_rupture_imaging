@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 99.0° | 7.28 | 7.3 | 62.6% |
-| +30 min | 18 | 85.4° | 7.29 | 7.3 | 63.8% |
-| +45 min | 22 | 66.3° | 7.29 | 7.3 | 61.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 121.7° | 7.35 | 7.3 | 92.0% | good |
+| +30 min | 26 | 40.7° | 7.35 | 7.3 | 88.4% | good |
+| +45 min | 43 | 35.1° | 7.35 | 7.3 | 87.2% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000h519&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_03_16_M7.3_Namie_Japan_us6000h519/2022_03_16_M7.3_Namie_Japan_us6000h519_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_03_16_M7.3_Namie_Japan_us6000h519/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_03_16_M7.3_Namie_Japan_us6000h519/full/README.md)
 

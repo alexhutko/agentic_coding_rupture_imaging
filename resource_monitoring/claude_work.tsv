@@ -15,3 +15,5 @@ date	work
 2026-12-10	Tested 100 selected stations for the W phase. Magnitudes off by more than 0.15 fell from 56 to 23 earthquakes.
 2026-12-10	Added a limit for cluttered BP maps, and drew 66 arrays to judge it.
 2026-12-10	Tested 50, 100, 150 and 200 stations, longer periods and several sources for the W phase.
+2026-12-10	Put the two-pass W-phase method into the program and calculated all 401 earthquakes again. Magnitudes off by more than 0.15 fell from 56 to 26.
+2026-12-10	Reduced the project on this computer from 481 to 223 GB.

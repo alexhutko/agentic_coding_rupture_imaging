@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 0 | — | insufficient records | 7.6 | — |
-| +30 min | 9 | 99.6° | 7.65 | 7.6 | 75.0% |
-| +45 min | 14 | 80.2° | 7.64 | 7.6 | 78.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 216.2° | 7.51 (poor coverage or fit) | 7.6 | 89.3% | good |
+| +30 min | 28 | 50.5° | 7.53 | 7.6 | 90.2% | good |
+| +45 min | 44 | 36.4° | 7.51 | 7.6 | 89.5% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rtdt&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_12_08_M7.6_Aomori_Prefecture_Japan_us6000rtdt/full/README.md)
 

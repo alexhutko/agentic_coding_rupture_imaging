@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.2 | — |
-| +30 min | 12 | 79.3° | 7.45 | 7.2 | 55.2% |
-| +45 min | 19 | 79.3° | 7.42 | 7.2 | 54.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 7.2 | — | — |
+| +30 min | 15 | 115.1° | 7.43 | 7.2 | 84.9% | good |
+| +45 min | 25 | 83.3° | 7.42 | 7.2 | 87.6% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hhuc&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_08_10_M7.3_Port_Vila_Vanuatu_usp000hhuc/full/README.md)
 

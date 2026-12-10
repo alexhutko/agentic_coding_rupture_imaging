@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 86.1° | 7.93 | 8.2 | 83.2% |
-| +30 min | 19 | 76.6° | 7.93 | 8.2 | 81.4% |
-| +45 min | 34 | 51.0° | 7.95 | 8.2 | 74.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 84.3° | 8.07 | 8.2 | 77.0% | good |
+| +30 min | 17 | 82.3° | 8.00 | 8.2 | 80.8% | good |
+| +45 min | 28 | 51.9° | 8.02 | 8.2 | 73.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fjta&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_08_15_M8.0_San_Vicente_de_Canete_Peru_usp000fjta/full/README.md)
 

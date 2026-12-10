@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 114.8° | 7.15 | 7.0 | 83.6% |
-| +30 min | 17 | 73.4° | 7.14 | 7.0 | 80.0% |
-| +45 min | 20 | 71.8° | 7.14 | 7.0 | 80.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 118.8° | 7.05 | 7.0 | 83.1% | good |
+| +30 min | 25 | 81.0° | 7.04 | 7.0 | 69.8% | good |
+| +45 min | 32 | 39.2° | 7.04 | 7.0 | 80.9% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000j553&format=geojson).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2023/2023_01_18_M7.0_Tobelo_Indonesia_us7000j553/full/README.md)
 

@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 19 | 84.9° | 7.59 | 7.4 | 67.3% |
-| +45 min | 24 | 54.2° | 7.58 | 7.4 | 84.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 110.2° | 7.45 | 7.4 | 89.8% | good |
+| +30 min | 26 | 84.9° | 7.45 | 7.4 | 90.8% | good |
+| +45 min | 33 | 60.4° | 7.44 | 7.4 | 90.1% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000azqw&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_03_05_M7.5_Mindanao_Philippines_usp000azqw/full/README.md)
 

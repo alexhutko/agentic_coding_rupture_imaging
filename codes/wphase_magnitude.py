@@ -1,9 +1,9 @@
-"""Estimate single-centroid W-phase Mw at a specified time after the origin.
+"""Estimate the W-phase moment magnitude at a specified time after the origin.
 
 Truncate the original three-component counts before removing the response.
 Use complete W-phase windows (P to P + 15 seconds per degree), ending at
 least 100 seconds before the last sample. Fit five deviatoric tensor components
-in physical displacement units at the catalog hypocenter and depth. The USGS
+in physical displacement units, in two passes (wphase_source.py). The USGS
 magnitude enters only the final comparison.
 """
 
@@ -15,15 +15,14 @@ import re
 import tempfile
 import time
 import numpy as np
-from cmt_greens import build
-from cmt_inversion import Fit, Greens, moment, read_records
+from cmt_inversion import Fit, Greens, read_records
 from cmt_records import prepare
 from run_multi_cmt import reference_event
+import wphase_source as ws
 
 
-PERIODS = (100, 500)
 MINUTES = (20, 30, 45)
-SOURCE_MODEL = "causal_triangle_1"
+SOURCE_MODEL = "two_pass_1"
 COLUMNS = (
     "event",
     "minutes",
@@ -37,6 +36,13 @@ COLUMNS = (
     "center_s",
     "half_duration_s",
     "variance_reduction",
+    "first_pass_Mw",
+    "shortest_period_s",
+    "longest_period_s",
+    "east_km",
+    "north_km",
+    "sources",
+    "second_source_gain",
     "Mw",
     "USGS_magnitude",
     "USGS_type",
@@ -60,12 +66,6 @@ def fit_windows(event, raw_dirs, green_dir, out, cutoffs):
     out = Path(out)
     out.mkdir(exist_ok=True, parents=True)
     depth = float(event["depth_km"])
-    # Green functions are shared by nearby depths. Keep the depth used in each result.
-    step = 5 if depth < 70 else 10
-    bank_depth = max(5, step * round(depth / step))
-    known = [float(p.stem[5:-2]) for p in Path(green_dir).glob("PREM_*km.npz")]
-    if known and min(abs(x - depth) for x in known) < abs(bank_depth - depth):
-        bank_depth = min(known, key=lambda x: abs(depth - x))
     results = []
     for minutes in cutoffs:
         started = time.monotonic()
@@ -73,7 +73,6 @@ def fit_windows(event, raw_dirs, green_dir, out, cutoffs):
             event=event["event_name"],
             minutes=minutes,
             hypocentral_depth_km=depth,
-            green_depth_km=bank_depth,
             source_model=SOURCE_MODEL,
             USGS_magnitude=event["mag"],
             USGS_type=event["mag_type"],
@@ -86,12 +85,19 @@ def fit_windows(event, raw_dirs, green_dir, out, cutoffs):
                     raw_dirs,
                     source,
                     record_end_s=60 * minutes,
-                    response_periods=PERIODS,
+                    response_periods=ws.FIRST_PERIODS,
                 )
-                obs = read_records(source, event, PERIODS, "W", minimum_distance=20)
-            with (Path(green_dir) / f"PREM_{bank_depth:g}km.lock").open("a") as lock:
-                fcntl.flock(lock, fcntl.LOCK_EX)
-                build(Path(green_dir) / "qssp", green_dir, bank_depth)
+                first = read_records(source, event, ws.FIRST_PERIODS, "W", minimum_distance=20)
+                bank = ws.green_depth(green_dir, depth)
+                fit = Fit(event, first, Greens(green_dir, ws.FIRST_PERIODS), np.arange(len(first.ids)))
+                first_mw = ws.magnitude(ws.at_position(fit, 0, 0, bank)[2])
+                # Second pass. At longer or shorter periods a few stations can
+                # fail the noise check, so select the stations again.
+                periods = ws.second_periods(first_mw)
+                try:
+                    obs = read_records(source, event, periods, "W", minimum_distance=20)
+                except ValueError:
+                    obs, periods = first, ws.FIRST_PERIODS
             obs_ids = np.arange(len(obs.ids))
             with (out / f"{minutes}min_stations.tsv").open("w") as f:
                 f.write("station\tdistance_deg\tazimuth_deg\tP_s\tW_end_s\tSNR\n")
@@ -106,26 +112,36 @@ def fit_windows(event, raw_dirs, green_dir, out, cutoffs):
                 maximum_distance_deg=f"{max(obs.delta):.1f}",
                 azimuth_gap_deg=f"{gap:.1f}",
             )
-            model = Fit(event, obs, Greens(green_dir, PERIODS), obs_ids)
-            best = None
-            for half in (4, 12, 24, 48, 80, 128, 200, 280):
-                # Test source times without supplying a magnitude or a published centroid.
-                for center in (4, 12, 24, 40, 60, 90, 125, 165, 220, 285, 335):
-                    if center < half:
-                        continue  # A triangular pulse cannot start before the earthquake.
-                    source = (0, 0, center, bank_depth, half)
-                    tensor, error = model.tensors([source])
-                    if best is None or error < best[0]:
-                        best = (error, source, tensor)
-            _, source, tensor = best
-            mw = (2 / 3) * (np.log10(float(moment(tensor[0]))) - 9.1)
-            variance = 1 - model.misfit([source], tensor)
+            green = Greens(green_dir, periods)
+            model = Fit(event, obs, green, obs_ids)
+            best = ws.at_position(model, 0, 0, bank)
+            if first_mw >= ws.MOVE_FROM:
+                best = ws.move(model, best, ws.search_depths(green_dir, depth))
+            sources, tensor = [best[1]], best[2]
+            mw = ws.magnitude(tensor)
+            if mw >= ws.TWO_SOURCES_FROM and len(obs_ids) >= 24 and gap <= 200:
+                gain = ws.second_source_gain(event, obs, green, best[1], mw)
+                rec["second_source_gain"] = f"{gain:.3f}"
+                if gain >= ws.TWO_SOURCE_GAIN:
+                    sources = ws.two_sources(model, best[1], mw)
+                    tensor, _ = model.tensors(sources)
+                    mw = ws.magnitude(tensor)
+            variance = 1 - model.misfit(sources, tensor)
             if not np.isfinite(mw):
                 raise ValueError("nonfinite fitted moment")
+            # A second source is written after the first, separated by a slash.
+            column = lambda k: "/".join(f"{source[k]:.6g}" for source in sources)
             rec.update(
                 status="fit" if gap <= 200 and variance > 0 else "poor coverage or fit",
-                center_s=source[2],
-                half_duration_s=source[4],
+                first_pass_Mw=f"{first_mw:.2f}",
+                shortest_period_s=periods[0],
+                longest_period_s=periods[1],
+                east_km=column(0),
+                north_km=column(1),
+                center_s=column(2),
+                green_depth_km=column(3),
+                half_duration_s=column(4),
+                sources=len(sources),
                 variance_reduction=f"{variance:.3f}",
                 Mw=f"{mw:.2f}",
                 Mw_minus_USGS=f"{mw - float(event['mag']):.3f}",
@@ -165,73 +181,25 @@ def fit_windows(event, raw_dirs, green_dir, out, cutoffs):
     return results
 
 
-def recorded_until(folders, utc):
-    """Last contiguous sample per response-backed LH channel, in seconds after origin."""
-    from collections import defaultdict
-    from obspy import UTCDateTime, read_inventory
-    from federated import read_mseed
-
-    origin = UTCDateTime(utc)
-    segments = defaultdict(list)
-    responses = set()
-    for folder in folders:
-        for xml in folder.glob("*.xml"):
-            for net in read_inventory(str(xml)):
-                for station in net:
-                    for channel in station:
-                        if channel.response is not None and channel.is_active(
-                            time=origin
-                        ):
-                            responses.add(
-                                ".".join(
-                                    (
-                                        net.code,
-                                        station.code,
-                                        channel.location_code,
-                                        channel.code,
-                                    )
-                                )
-                            )
-        for path in folder.glob("*.mseed"):
-            for trace in read_mseed(str(path), headonly=True):
-                if trace.stats.channel.startswith("LH"):
-                    segments[trace.id].append(
-                        (trace.stats.starttime - origin, trace.stats.endtime - origin)
-                    )
-    ends = {}
-    for channel, series in segments.items():
-        if channel not in responses:
-            continue
-        last = -1000
-        for start, end in sorted(series):
-            if start > last + 1.1:
-                break
-            last = max(last, end)
-        if last > 0:
-            ends[channel] = last
-    return ends
+def record_folders(work, name):
+    """Seismograms of the GSN+ stations (gsn_plus.py)."""
+    return [Path(work) / "data/wphase-gsn" / name]
 
 
 def run_event(event, work, cutoffs, offline=False):
     """Use local long-period records where available and share the depth-specific QSSP bank."""
-    from cmt_records import download
     from run_multi_cmt import source_checkout
     from cmt_greens import compile_qssp
 
     name = event["event_name"]
-    raw = work / "data/wphase" / name
-    candidates = [
-        work / "data/multicmt/records" / name / "FDSN",
-        work / "data/multicmt/independent" / name / "FDSN",
-        work / "data/longperiod" / name,
-        raw,
-    ]
+    raw = work / "data/wphase-gsn" / name
+    candidates = record_folders(work, name)
     out = work / "results/wphase" / name
     out.mkdir(parents=True, exist_ok=True)
     if not offline:
-        from collections import defaultdict
         from requests import RequestException
         from federated import atomic
+        from gsn_plus import download
 
         raw.mkdir(parents=True, exist_ok=True)
         with (raw / "download.lock").open("a") as guard:
@@ -239,46 +207,19 @@ def run_event(event, work, cutoffs, offline=False):
             requested = 60 * max(cutoffs)
             marker = raw / "requested_through_s.txt"
             if not marker.exists() or int(marker.read_text()) < requested:
-                ends = recorded_until(candidates, event["utc"])
-                through = defaultdict(set)
-                for sid, end in ends.items():
-                    station, _, channel = sid.rpartition(".")
-                    if end >= requested - 2:
-                        through[station].add(channel)
-                complete = sum(
-                    "LHZ" in channels
-                    and ({"LHN", "LHE"} <= channels or {"LH1", "LH2"} <= channels)
-                    for channels in through.values()
-                )
-                if complete < 8 or marker.exists():
-                    try:
-                        download(
-                            event,
-                            raw,
-                            count=55,
-                            record_end_s=requested,
-                            available_through=ends,
-                        )
-                    except RequestException as exc:
-                        atomic(
-                            out / "download-result.txt",
-                            (
-                                type(exc).__name__ + ": waveform archive unavailable\n"
-                            ).encode(),
-                        )
-                    except ValueError as exc:
-                        if (
-                            str(exc)
-                            != "No three-component LH stations returned by the federation"
-                        ):
-                            raise
-                        atomic(
-                            out / "download-result.txt",
-                            b"No three-component stations in the archive reply\n",
-                        )
-                    else:
-                        atomic(marker, f"{requested}\n".encode())
+                try:
+                    received = download(event, raw, requested)
+                except RequestException as exc:
+                    atomic(
+                        out / "download-result.txt",
+                        (type(exc).__name__ + ": waveform archive unavailable\n").encode(),
+                    )
+                else:
+                    atomic(marker, f"{requested}\n".encode())
+                    if received:
                         (out / "download-result.txt").unlink(missing_ok=True)
+                    else:
+                        atomic(out / "download-result.txt", b"No listed station returned records\n")
     green = work / "data/multicmt/greens"
     green.mkdir(exist_ok=True, parents=True)
     if not (green / "qssp").is_file() and not offline:

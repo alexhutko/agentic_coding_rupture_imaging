@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | 8.4 | — |
-| +30 min | 18 | 62.2° | 8.24 | 8.4 | 61.3% |
-| +45 min | 32 | 29.2° | 8.23 | 8.4 | 67.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 190.2° | 8.40 | 8.4 | 79.8% | good |
+| +30 min | 26 | 75.4° | 8.38 | 8.4 | 89.9% | good |
+| +45 min | 39 | 51.5° | 8.37 | 8.4 | 89.4% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20070912111026830_34&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_09_12_M8.4_Bengkulu_Indonesia_official20070912111026830_34/full/README.md)
 

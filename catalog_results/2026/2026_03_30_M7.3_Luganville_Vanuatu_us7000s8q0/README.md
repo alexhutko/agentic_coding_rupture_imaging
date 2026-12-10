@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 89.8° | 7.33 | 7.3 | 83.2% |
-| +30 min | 20 | 58.1° | 7.33 | 7.3 | 82.7% |
-| +45 min | 23 | 58.1° | 7.33 | 7.3 | 82.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 127.9° | 7.33 | 7.3 | 93.5% | good |
+| +30 min | 22 | 71.2° | 7.33 | 7.3 | 90.6% | good |
+| +45 min | 35 | 62.3° | 7.33 | 7.3 | 90.6% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000s8q0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_03_30_M7.3_Luganville_Vanuatu_us7000s8q0/full/README.md)
 

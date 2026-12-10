@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 139.7° | 7.99 | 7.6 | 48.8% |
-| +30 min | 25 | 49.7° | 7.85 | 7.6 | 46.4% |
-| +45 min | 37 | 35.1° | 7.79 | 7.6 | 48.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 6 | — | insufficient records | 7.6 | — | — |
+| +30 min | 24 | 50.1° | 7.65 | 7.6 | 86.8% | good |
+| +45 min | 45 | 35.1° | 7.67 | 7.6 | 89.6% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c2ka&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2003/2003_07_15_M7.6_Carlsberg_Ridge_usp000c2ka/full/README.md)
 

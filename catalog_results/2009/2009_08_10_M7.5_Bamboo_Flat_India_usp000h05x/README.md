@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 65.9° | 7.47 | 7.5 | 85.4% |
-| +30 min | 25 | 55.5° | 7.46 | 7.5 | 80.1% |
-| +45 min | 29 | 54.0° | 7.46 | 7.5 | 79.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 14 | 74.6° | 7.49 | 7.5 | 86.7% | good |
+| +30 min | 24 | 55.5° | 7.46 | 7.5 | 83.8% | good |
+| +45 min | 42 | 54.0° | 7.47 | 7.5 | 84.0% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h05x&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_08_10_M7.5_Bamboo_Flat_India_usp000h05x/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 3 | — | insufficient records | 7 | — |
-| +30 min | 9 | 145.4° | 7.04 | 7 | 59.8% |
-| +45 min | 11 | 84.3° | 7.05 | 7 | 65.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 104.7° | 7.03 | 7 | 79.9% | good |
+| +30 min | 24 | 66.9° | 7.05 | 7 | 73.0% | good |
+| +45 min | 35 | 66.9° | 7.05 | 7 | 70.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ak018fcnsk91&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_11_30_M7.1_Point_MacKenzie_Alaska_ak018fcnsk91/full/README.md)
 

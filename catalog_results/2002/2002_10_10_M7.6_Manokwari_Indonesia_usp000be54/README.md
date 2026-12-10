@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7.7 | — |
-| +30 min | 15 | 76.4° | 7.80 | 7.7 | 77.9% |
-| +45 min | 23 | 42.8° | 7.77 | 7.7 | 76.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 120.4° | 7.81 | 7.7 | 84.5% | good |
+| +30 min | 23 | 96.5° | 7.61 | 7.7 | 89.7% | good |
+| +45 min | 30 | 62.9° | 7.63 | 7.7 | 89.4% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000be54&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_10_10_M7.6_Manokwari_Indonesia_usp000be54/full/README.md)
 

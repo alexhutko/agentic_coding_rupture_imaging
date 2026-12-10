@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 86.4° | 7.51 | 7.5 | 83.3% |
-| +30 min | 17 | 80.5° | 7.50 | 7.5 | 80.2% |
-| +45 min | 25 | 80.5° | 7.51 | 7.5 | 77.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 86.4° | 7.53 | 7.5 | 91.5% | good |
+| +30 min | 15 | 86.4° | 7.49 | 7.5 | 81.2% | good |
+| +45 min | 27 | 60.1° | 7.49 | 7.5 | 80.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000e09h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2005/2005_09_26_M7.5_Yurimaguas_Peru_usp000e09h/full/README.md)
 

@@ -35,14 +35,14 @@ Stations are counted by the data center that delivered the usable record. [How e
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 110.6° | 8.38 | 8.1 | 15.3% |
-| +30 min | 19 | 61.2° | 8.30 | 8.1 | 20.4% |
-| +45 min | 26 | 45.5° | 8.26 | 8.1 | 20.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 4 | — | insufficient records | 8.1 | — | — |
+| +30 min | 16 | 76.1° | 7.97 | 8.1 | 61.8% | good |
+| +45 min | 21 | 64.5° | 7.88 | 8.1 | 43.5% | decent |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000f53e&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_08_12_M8.1_South_Sandwich_Islands_us6000f53e/README.md) · [W-phase method](../../../guides/wphase.md)

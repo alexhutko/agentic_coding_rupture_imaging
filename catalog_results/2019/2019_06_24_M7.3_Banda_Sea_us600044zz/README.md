@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7.3 | — |
-| +30 min | 8 | 87.5° | 7.24 | 7.3 | 62.1% |
-| +45 min | 10 | 87.4° | 7.25 | 7.3 | 61.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 109.4° | 7.26 | 7.3 | 77.8% | good |
+| +30 min | 28 | 66.8° | 7.26 | 7.3 | 78.0% | good |
+| +45 min | 37 | 31.8° | 7.26 | 7.3 | 77.6% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us600044zz&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2019_06_24_M7.3_Banda_Sea_us600044zz/2019_06_24_M7.3_Banda_Sea_us600044zz_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_06_24_M7.3_Banda_Sea_us600044zz/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2019_06_24_M7.3_Banda_Sea_us600044zz/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2019/2019_06_24_M7.3_Banda_Sea_us600044zz/full/README.md)
 

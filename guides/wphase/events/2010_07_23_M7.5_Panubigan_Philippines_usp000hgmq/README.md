@@ -3,8 +3,8 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 0 | — | — | 7.4 | insufficient records |
-| +30 min | 1 | — | — | 7.4 | insufficient records |
-| +45 min | 2 | — | — | 7.4 | insufficient records |
+| +30 min | 0 | — | — | 7.4 | insufficient records |
+| +45 min | 0 | — | — | 7.4 | insufficient records |
 
 ![Observed and synthetic displacement and station coverage](2010_07_23_M7.5_Panubigan_Philippines_usp000hgmq_W_phase_station_fits.png)
 

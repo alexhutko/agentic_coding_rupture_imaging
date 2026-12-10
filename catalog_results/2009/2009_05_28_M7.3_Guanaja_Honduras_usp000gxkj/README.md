@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 11 | 152.8° | 7.46 | 7.3 | 84.1% |
-| +30 min | 21 | 123.0° | 7.43 | 7.3 | 82.3% |
-| +45 min | 26 | 82.3° | 7.42 | 7.3 | 74.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 148.0° | 7.46 | 7.3 | 90.6% | good |
+| +30 min | 20 | 148.0° | 7.46 | 7.3 | 89.0% | good |
+| +45 min | 32 | 82.3° | 7.45 | 7.3 | 87.5% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gxkj&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_05_28_M7.3_Guanaja_Honduras_usp000gxkj/full/README.md)
 

@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 105.2° | 7.81 | 7.8 | 84.9% |
-| +30 min | 17 | 105.2° | 7.76 | 7.8 | 81.7% |
-| +45 min | 27 | 49.7° | 7.77 | 7.8 | 81.1% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 92.4° | 7.77 | 7.8 | 95.8% | good |
+| +30 min | 21 | 92.4° | 7.78 | 7.8 | 90.9% | good |
+| +45 min | 36 | 59.7° | 7.78 | 7.8 | 93.9% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20005j32&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/2016_04_16_M7.8_Muisne_Ecuador_us20005j32_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2016/2016_04_16_M7.8_Muisne_Ecuador_us20005j32/full/README.md)
 

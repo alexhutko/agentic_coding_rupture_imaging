@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.1 | — |
-| +30 min | 14 | 109.0° | 7.05 | 7.1 | 83.0% |
-| +45 min | 15 | 109.0° | 7.04 | 7.1 | 81.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 6 | — | insufficient records | 7.1 | — | — |
+| +30 min | 21 | 63.3° | 7.10 | 7.1 | 73.4% | good |
+| +45 min | 26 | 56.4° | 7.09 | 7.1 | 69.8% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000f40j&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2013/2013_02_08_M7.1_Lata_Solomon_Islands_usc000f40j/full/README.md)
 

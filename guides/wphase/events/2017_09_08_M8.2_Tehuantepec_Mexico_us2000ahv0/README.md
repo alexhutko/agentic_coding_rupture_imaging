@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 188.6 | 8.07 | 8.2 | fit |
-| +30 min | 20 | 49.8 | 8.17 | 8.2 | fit |
-| +45 min | 32 | 22.5 | 8.18 | 8.2 | fit |
+| +20 min | 12 | 186.9 | 8.08 | 8.2 | fit |
+| +30 min | 24 | 86.6 | 8.13 | 8.2 | fit |
+| +45 min | 39 | 42.6 | 8.12 | 8.2 | fit |
 
 ![Observed and synthetic displacement and station coverage](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 200–1000 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_W_phase_station_fits.pdf)
 

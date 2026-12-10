@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 169.7° | 7.62 | 7.7 | 91.2% |
-| +30 min | 17 | 96.7° | 7.62 | 7.7 | 88.2% |
-| +45 min | 29 | 45.0° | 7.62 | 7.7 | 87.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 211.5° | 7.66 (poor coverage or fit) | 7.7 | 95.5% | good |
+| +30 min | 20 | 87.3° | 7.64 | 7.7 | 95.9% | good |
+| +45 min | 36 | 56.0° | 7.64 | 7.7 | 93.5% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u18k&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2026/2026_10_09_M7.7_Pitaloza_Arriba_Panama_us6000u18k/full/README.md)
 

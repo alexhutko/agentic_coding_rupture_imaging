@@ -3,7 +3,7 @@
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
 | +20 min | 0 | — | — | — | insufficient records |
-| +30 min | 1 | — | — | — | insufficient records |
+| +30 min | 0 | — | — | — | insufficient records |
 | +45 min | 0 | — | — | — | insufficient records |
 
 ![Observed and synthetic displacement and station coverage](2007_09_13_M7.0_Padang_Indonesia_usp000fn3d_W_phase_station_fits.png)

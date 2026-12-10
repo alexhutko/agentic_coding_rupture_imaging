@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 187.1° | 7.33 | 7.3 | 68.1% |
-| +30 min | 14 | 107.8° | 7.27 | 7.3 | 68.8% |
-| +45 min | 19 | 80.6° | 7.27 | 7.3 | 86.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 187.1° | 7.24 | 7.3 | 60.7% | good |
+| +30 min | 17 | 79.3° | 7.26 | 7.3 | 92.0% | good |
+| +45 min | 30 | 78.0° | 7.29 | 7.3 | 87.9% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci14607652&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_04_04_M7.2_Sierra_El_Mayor_B_C_Mexico_ci14607652/full/README.md)
 

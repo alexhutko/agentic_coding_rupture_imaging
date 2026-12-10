@@ -43,17 +43,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7 | — |
-| +30 min | 13 | 109.2° | 6.99 | 7 | 58.4% |
-| +45 min | 15 | 73.0° | 6.99 | 7 | 55.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 7 | — | — |
+| +30 min | 31 | 49.0° | 6.96 | 7 | 83.7% | good |
+| +45 min | 37 | 33.7° | 6.96 | 7 | 83.5% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000ttkd&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_02_27_M7.0_Maumere_Indonesia_usc000ttkd/full/README.md)
 

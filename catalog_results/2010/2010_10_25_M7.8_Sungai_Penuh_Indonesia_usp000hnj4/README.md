@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 55.0° | 7.80 | 7.8 | 75.9% |
-| +30 min | 29 | 40.0° | 7.79 | 7.8 | 63.9% |
-| +45 min | 31 | 40.0° | 7.79 | 7.8 | 73.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 145.7° | 7.75 | 7.8 | 93.1% | good |
+| +30 min | 31 | 54.9° | 7.77 | 7.8 | 90.1% | good |
+| +45 min | 37 | 43.8° | 7.77 | 7.8 | 92.4% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hnj4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_10_25_M7.8_Sungai_Penuh_Indonesia_usp000hnj4/full/README.md)
 

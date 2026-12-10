@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 115.1° | 7.46 | — | 82.6% |
-| +30 min | 12 | 106.4° | 7.45 | — | 82.9% |
-| +45 min | 13 | 106.4° | 7.42 | — | 68.8% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 121.3° | 7.41 | — | 89.4% | good |
+| +30 min | 13 | 99.3° | 7.42 | — | 90.5% | good |
+| +45 min | 18 | 82.8° | 7.42 | — | 90.5% | good |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hfku&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_07_18_M7.3_New_Britain_region_Papua_New_Guinea_usp000hfku/full/README.md)
 

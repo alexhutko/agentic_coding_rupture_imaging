@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7 | — |
-| +30 min | 11 | 88.1° | 6.90 | 7 | 36.1% |
-| +45 min | 11 | 88.1° | 6.88 | 7 | 33.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 13 | 137.7° | 6.92 | 7 | 57.2% | decent |
+| +30 min | 29 | 70.7° | 6.94 | 7 | 63.1% | good |
+| +45 min | 38 | 69.2° | 6.95 | 7 | 64.1% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h152&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/2009_09_02_M7.0_Banjar_Indonesia_usp000h152_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_09_02_M7.0_Banjar_Indonesia_usp000h152/full/README.md)
 

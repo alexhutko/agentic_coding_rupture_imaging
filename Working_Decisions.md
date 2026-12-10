@@ -1,5 +1,17 @@
 # Working decisions
 
+## 2026-12-10 20:57 UTC · Better W-phase magnitudes for the whole catalog
+
+All 401 earthquakes were calculated again in two passes, with 100 selected stations (GSN+). The first pass gives a magnitude. The second uses the periods that Duputel et al. (2012) recommend for that magnitude. From Mw 7.5 the source may move away from the hypocenter (investigator decision). From Mw 8.5 a second source is tried.
+
+| 45 minutes of records | Earlier | Now |
+|---|---:|---:|
+| Earthquakes with a magnitude | 370 | 393 |
+| Off by more than 0.15 (of the same 370) | 56 | 26 |
+| Off by more than 0.2 | 30 | 14 |
+
+Two earthquakes became clearly worse: the 2015 M7.1 on the northern Mid-Atlantic Ridge, and the 2021 M7.5 South Sandwich Islands. [Method and results](guides/wphase.md)
+
 ## 2026-12-10 19:32 UTC · Cluttered BP maps lose a grade, or are left out
 
 A BP (N=3) map is cluttered when much of it is bright. Above 20% clutter, an array loses one letter. Above 40%, it is left out (investigator decision). The grades are for BP (N=3) only, not for MUSIC or CS.

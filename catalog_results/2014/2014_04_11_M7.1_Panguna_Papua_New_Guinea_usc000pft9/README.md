@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7.1 | — |
-| +30 min | 11 | 86.0° | 7.06 | 7.1 | 77.4% |
-| +45 min | 12 | 86.0° | 7.06 | 7.1 | 77.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 132.0° | 7.10 | 7.1 | 92.1% | good |
+| +30 min | 22 | 47.7° | 7.07 | 7.1 | 89.3% | good |
+| +45 min | 28 | 47.7° | 7.07 | 7.1 | 89.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000pft9&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2014/2014_04_11_M7.1_Panguna_Papua_New_Guinea_usc000pft9/full/README.md)
 

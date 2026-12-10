@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.3 | — |
-| +30 min | 11 | 132.9° | 7.29 | 7.3 | 74.6% |
-| +45 min | 15 | 95.4° | 7.29 | 7.3 | 76.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 132.9° | 7.24 | 7.3 | 92.1% | good |
+| +30 min | 28 | 119.3° | 7.25 | 7.3 | 89.5% | good |
+| +45 min | 39 | 69.1° | 7.26 | 7.3 | 90.0% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gpbs&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2008/2008_11_24_M7.3_Milkovo_Russia_usp000gpbs/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 159.5° | 7.23 | 7.3 | 90.3% |
-| +30 min | 20 | 44.7° | 7.23 | 7.3 | 85.6% |
-| +45 min | 22 | 44.7° | 7.23 | 7.3 | 85.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 162.2° | 7.21 | 7.3 | 91.6% | good |
+| +30 min | 22 | 52.5° | 7.23 | 7.3 | 87.1% | good |
+| +45 min | 30 | 46.9° | 7.23 | 7.3 | 87.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000slwn&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2014/2014_10_14_M7.3_Intipuca_El_Salvador_usb000slwn/full/README.md)
 

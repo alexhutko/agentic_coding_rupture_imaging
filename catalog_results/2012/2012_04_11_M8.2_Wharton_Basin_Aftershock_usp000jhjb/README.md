@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | — | — |
-| +30 min | 8 | 67.3° | 8.25 | — | 31.5% |
-| +45 min | 8 | 67.3° | 8.25 | — | 31.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 130.4° | 8.45 | — | 45.7% | decent |
+| +30 min | 13 | 130.4° | 8.27 | — | 37.6% | poor |
+| +45 min | 13 | 130.4° | 8.27 | — | 37.5% | poor |
 
 The [USGS catalog](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jhjb&format=geojson) lists no W-phase magnitude for this earthquake.
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_04_11_M8.2_Wharton_Basin_Aftershock_usp000jhjb/full/README.md)
 

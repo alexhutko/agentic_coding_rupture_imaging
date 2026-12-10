@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 8 | 94.3 | 7.67 | 7.7 | fit |
-| +30 min | 17 | 62.2 | 7.66 | 7.7 | fit |
-| +45 min | 21 | 62.2 | 7.66 | 7.7 | fit |
+| +20 min | 9 | 86.4 | 7.68 | 7.7 | fit |
+| +30 min | 18 | 75.9 | 7.70 | 7.7 | fit |
+| +45 min | 30 | 71.9 | 7.66 | 7.7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2014_04_03_M7.7_Iquique_Chile_usc000p27i_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 150–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2014_04_03_M7.7_Iquique_Chile_usc000p27i_W_phase_station_fits.pdf)
 

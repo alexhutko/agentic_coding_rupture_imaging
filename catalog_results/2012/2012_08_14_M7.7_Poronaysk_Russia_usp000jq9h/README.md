@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7.7 | — |
-| +30 min | 17 | 64.7° | 7.63 | 7.7 | 78.7% |
-| +45 min | 20 | 54.2° | 7.64 | 7.7 | 78.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 139.8° | 7.62 | 7.7 | 85.5% | good |
+| +30 min | 29 | 77.8° | 7.68 | 7.7 | 87.5% | good |
+| +45 min | 43 | 40.5° | 7.66 | 7.7 | 87.9% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jq9h&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_08_14_M7.7_Poronaysk_Russia_usp000jq9h/full/README.md)
 

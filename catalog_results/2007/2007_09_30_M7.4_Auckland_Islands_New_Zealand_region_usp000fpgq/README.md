@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 120.1° | 7.46 | 7.4 | 74.0% |
-| +30 min | 16 | 72.7° | 7.49 | 7.4 | 75.0% |
-| +45 min | 21 | 39.7° | 7.37 | 7.4 | 74.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 121.3° | 7.41 | 7.4 | 70.8% | good |
+| +30 min | 14 | 74.0° | 7.44 | 7.4 | 83.4% | good |
+| +45 min | 23 | 47.4° | 7.44 | 7.4 | 82.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fpgq&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2007/2007_09_30_M7.4_Auckland_Islands_New_Zealand_region_usp000fpgq/full/README.md)
 

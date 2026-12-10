@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 14 | 59.9° | 7.54 | 7.6 | 56.7% |
-| +30 min | 31 | 52.4° | 7.55 | 7.6 | 57.5% |
-| +45 min | 39 | 52.4° | 7.56 | 7.6 | 64.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 16 | 156.8° | 7.54 | 7.6 | 74.2% | good |
+| +30 min | 27 | 50.0° | 7.56 | 7.6 | 91.7% | good |
+| +45 min | 37 | 50.0° | 7.57 | 7.6 | 90.8% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009qb4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_03_28_M7.6_Volcano_Islands_Japan_region_usp0009qb4/full/README.md)
 

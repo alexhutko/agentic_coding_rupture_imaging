@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 126.4° | 8.55 | 8.6 | 64.5% |
-| +30 min | 46 | 49.1° | 8.43 | 8.6 | 66.1% |
-| +45 min | 69 | 20.2° | 8.42 | 8.6 | 66.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 126.4° | 8.68 | 8.6 | 86.6% | good |
+| +30 min | 33 | 49.1° | 8.58 | 8.6 | 86.0% | good |
+| +45 min | 49 | 33.1° | 8.56 | 8.6 | 87.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20120411083836720_20&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2012/2012_04_11_M8.6_Wharton_Basin_official20120411083836720_20/full/README.md)
 

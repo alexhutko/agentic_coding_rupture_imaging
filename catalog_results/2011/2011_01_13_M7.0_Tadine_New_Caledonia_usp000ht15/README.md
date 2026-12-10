@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7 | — |
-| +30 min | 8 | 135.6° | 7.08 | 7 | 87.4% |
-| +45 min | 9 | 135.6° | 7.08 | 7 | 85.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 129.2° | 6.97 | 7 | 89.5% | good |
+| +30 min | 19 | 70.1° | 6.97 | 7 | 86.0% | good |
+| +45 min | 30 | 53.6° | 6.96 | 7 | 76.3% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ht15&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_13_M7.0_Tadine_New_Caledonia_usp000ht15/full/README.md)
 

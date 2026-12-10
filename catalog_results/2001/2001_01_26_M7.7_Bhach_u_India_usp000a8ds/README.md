@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 181.0° | 7.54 | 7.6 | 74.7% |
-| +30 min | 30 | 57.9° | 7.52 | 7.6 | 72.3% |
-| +45 min | 36 | 39.1° | 7.53 | 7.6 | 73.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 7.6 | — | — |
+| +30 min | 29 | 57.9° | 7.59 | 7.6 | 92.1% | good |
+| +45 min | 39 | 44.9° | 7.59 | 7.6 | 89.6% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000a8ds&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/2001_01_26_M7.7_Bhach_u_India_usp000a8ds_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_01_26_M7.7_Bhach_u_India_usp000a8ds/full/README.md)
 

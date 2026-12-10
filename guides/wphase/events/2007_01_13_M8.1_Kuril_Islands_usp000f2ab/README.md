@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 123.7 | 7.94 | 8 | fit |
-| +30 min | 25 | 89.2 | 7.97 | 8 | fit |
-| +45 min | 27 | 64.9 | 7.97 | 8 | fit |
+| +20 min | 10 | 146.8 | 8.07 | 8 | fit |
+| +30 min | 27 | 67.2 | 8.04 | 8 | fit |
+| +45 min | 39 | 58.6 | 8.05 | 8 | fit |
 
 ![Observed and synthetic displacement and station coverage](2007_01_13_M8.1_Kuril_Islands_usp000f2ab_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 200–1000 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2007_01_13_M8.1_Kuril_Islands_usp000f2ab_W_phase_station_fits.pdf)
 

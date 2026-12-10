@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 145.3° | 6.97 | 7 | 79.1% |
-| +30 min | 18 | 125.8° | 7.04 | 7 | 64.0% |
-| +45 min | 18 | 125.8° | 7.04 | 7 | 65.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 118.4° | 6.96 | 7 | 89.5% | good |
+| +30 min | 19 | 59.9° | 7.12 | 7 | 57.8% | decent |
+| +45 min | 38 | 47.0° | 7.06 | 7 | 69.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h7qu&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–250 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2010/2010_02_26_M7.0_Katsuren_haebaru_Japan_usp000h7qu/full/README.md)
 

@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 7 | — | insufficient records | 7.1 | — |
-| +30 min | 14 | 108.5° | 7.10 | 7.1 | 80.4% |
-| +45 min | 15 | 84.8° | 7.10 | 7.1 | 61.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 176.7° | 7.11 | 7.1 | 92.4% | good |
+| +30 min | 18 | 61.4° | 7.11 | 7.1 | 88.6% | good |
+| +45 min | 26 | 61.4° | 7.11 | 7.1 | 88.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10003q0q&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_10_20_M7.1_Port_Olry_Vanuatu_us10003q0q/full/README.md)
 

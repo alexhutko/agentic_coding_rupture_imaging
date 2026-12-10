@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 109.7° | 7.09 | 7.1 | 71.7% |
-| +30 min | 14 | 94.3° | 7.07 | 7.1 | 65.3% |
-| +45 min | 16 | 94.3° | 7.07 | 7.1 | 64.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 116.7° | 7.12 | 7.1 | 83.0% | good |
+| +30 min | 21 | 97.7° | 7.09 | 7.1 | 77.7% | good |
+| +45 min | 28 | 97.7° | 7.09 | 7.1 | 75.4% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jc5z&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_12_14_M7.1_Wau_Papua_New_Guinea_usp000jc5z/full/README.md)
 

@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 7.4 | — |
-| +30 min | 12 | 124.5° | 7.46 | 7.4 | 65.1% |
-| +45 min | 18 | 110.1° | 7.46 | 7.4 | 66.6% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 15 | 97.9° | 7.46 | 7.4 | 86.4% | good |
+| +30 min | 27 | 92.4° | 7.48 | 7.4 | 83.6% | good |
+| +45 min | 41 | 43.7° | 7.48 | 7.4 | 75.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rfwz&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2025/2025_10_10_M7.4_Santiago_Philippines_us6000rfwz/full/README.md)
 

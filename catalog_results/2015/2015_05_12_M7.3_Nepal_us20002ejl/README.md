@@ -47,17 +47,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 145.1° | 7.23 | 7.3 | 85.1% |
-| +30 min | 16 | 94.4° | 7.23 | 7.3 | 78.3% |
-| +45 min | 17 | 94.4° | 7.23 | 7.3 | 77.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 153.1° | 7.21 | 7.3 | 91.2% | good |
+| +30 min | 24 | 55.4° | 7.22 | 7.3 | 87.3% | good |
+| +45 min | 27 | 55.4° | 7.22 | 7.3 | 87.6% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002ejl&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2015_05_12_M7.3_Nepal_us20002ejl/2015_05_12_M7.3_Nepal_us20002ejl_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_12_M7.3_Nepal_us20002ejl/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2015_05_12_M7.3_Nepal_us20002ejl/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2015/2015_05_12_M7.3_Nepal_us20002ejl/full/README.md)
 

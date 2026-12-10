@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 82.8° | 7.11 | 7 | 89.2% |
-| +30 min | 16 | 67.6° | 7.11 | 7 | 87.1% |
-| +45 min | 19 | 67.6° | 7.10 | 7 | 87.0% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 11 | 61.9° | 7.05 | 7 | 88.6% | good |
+| +30 min | 20 | 61.9° | 7.06 | 7 | 87.5% | good |
+| +45 min | 24 | 51.3° | 7.05 | 7 | 87.2% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000aa8b&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_02_24_M7.1_Ternate_Indonesia_usp000aa8b/full/README.md)
 

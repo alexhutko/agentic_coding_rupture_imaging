@@ -41,17 +41,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 134.4° | 7.54 | 7.6 | 78.6% |
-| +30 min | 32 | 30.4° | 7.58 | 7.6 | 64.8% |
-| +45 min | 36 | 30.4° | 7.58 | 7.6 | 65.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 150.2° | 7.55 | 7.6 | 94.8% | good |
+| +30 min | 28 | 53.0° | 7.56 | 7.6 | 90.4% | good |
+| +45 min | 36 | 45.0° | 7.56 | 7.6 | 91.7% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000iitd&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2022/2022_09_10_M7.6_Kainantu_Papua_New_Guinea_us6000iitd/full/README.md)
 

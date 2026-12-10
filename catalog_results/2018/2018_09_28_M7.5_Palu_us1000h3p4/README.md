@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 6 | — | insufficient records | 7.5 | — |
-| +30 min | 11 | 99.3° | 7.74 | 7.5 | 64.6% |
-| +45 min | 17 | 60.2° | 7.73 | 7.5 | 63.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 17 | 57.6° | 7.52 | 7.5 | 95.0% | good |
+| +30 min | 35 | 44.1° | 7.56 | 7.5 | 95.2% | good |
+| +45 min | 45 | 35.6° | 7.57 | 7.5 | 95.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000h3p4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2018_09_28_M7.5_Palu_us1000h3p4/2018_09_28_M7.5_Palu_us1000h3p4_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_09_28_M7.5_Palu_us1000h3p4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2018_09_28_M7.5_Palu_us1000h3p4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2018/2018_09_28_M7.5_Palu_us1000h3p4/full/README.md)
 

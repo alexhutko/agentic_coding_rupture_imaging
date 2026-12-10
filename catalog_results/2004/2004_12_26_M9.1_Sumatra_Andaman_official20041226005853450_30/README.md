@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 8 | 93.1° | 8.96 | 9.2 | 33.7% |
-| +30 min | 37 | 47.4° | 8.97 | 9.2 | 37.8% |
-| +45 min | 56 | 23.9° | 8.93 | 9.2 | 40.7% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 9 | 106.7° | 9.26 | 9.2 | 35.4% | poor |
+| +30 min | 28 | 47.4° | 8.93 | 9.2 | 55.4% | decent |
+| +45 min | 41 | 28.6° | 9.10 | 9.2 | 69.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20041226005853450_30&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2004/2004_12_26_M9.1_Sumatra_Andaman_official20041226005853450_30/full/README.md)
 

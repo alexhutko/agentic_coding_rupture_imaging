@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 10 | 115.8 | 8.16 | 8.1 | fit |
-| +30 min | 22 | 67.9 | 8.19 | 8.1 | fit |
-| +45 min | 35 | 35.4 | 8.14 | 8.1 | fit |
+| +20 min | 12 | 115.8 | 8.20 | 8.1 | fit |
+| +30 min | 15 | 97.7 | 8.18 | 8.1 | fit |
+| +45 min | 25 | 46.1 | 8.09 | 8.1 | fit |
 
 ![Observed and synthetic displacement and station coverage](2004_12_23_M8.1_Tasman_Sea_usp000db93_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 200–1000 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2004_12_23_M8.1_Tasman_Sea_usp000db93_W_phase_station_fits.pdf)
 

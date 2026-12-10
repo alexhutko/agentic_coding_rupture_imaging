@@ -48,17 +48,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 13 | 161.5° | 7.18 | 7.2 | 89.6% |
-| +30 min | 24 | 53.6° | 7.18 | 7.2 | 85.8% |
-| +45 min | 24 | 68.0° | 7.18 | 7.2 | 84.4% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 10 | 177.1° | 7.19 | 7.2 | 84.1% | good |
+| +30 min | 34 | 49.7° | 7.22 | 7.2 | 79.0% | good |
+| +45 min | 41 | 49.7° | 7.21 | 7.2 | 79.5% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000htb4&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2011/2011_01_18_M7.2_Dalbandin_Pakistan_usp000htb4/full/README.md)
 

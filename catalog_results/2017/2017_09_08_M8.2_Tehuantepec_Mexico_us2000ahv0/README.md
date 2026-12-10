@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 10 | 188.6° | 8.07 | 8.2 | 61.3% |
-| +30 min | 20 | 49.8° | 8.17 | 8.2 | 71.3% |
-| +45 min | 32 | 22.5° | 8.18 | 8.2 | 71.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 186.9° | 8.08 | 8.2 | 75.4% | good |
+| +30 min | 24 | 86.6° | 8.13 | 8.2 | 71.0% | good |
+| +45 min | 39 | 42.6° | 8.12 | 8.2 | 70.5% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000ahv0&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2017/2017_09_08_M8.2_Tehuantepec_Mexico_us2000ahv0/full/README.md)
 

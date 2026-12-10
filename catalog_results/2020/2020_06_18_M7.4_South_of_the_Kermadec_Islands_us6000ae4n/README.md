@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 4 | — | insufficient records | 7.4 | — |
-| +30 min | 5 | — | insufficient records | 7.4 | — |
-| +45 min | 8 | 106.2° | 7.46 | 7.4 | 91.9% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 138.4° | 7.48 | 7.4 | 95.4% | good |
+| +30 min | 19 | 76.4° | 7.50 | 7.4 | 77.9% | good |
+| +45 min | 30 | 38.3° | 7.44 | 7.4 | 84.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ae4n&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2020/2020_06_18_M7.4_South_of_the_Kermadec_Islands_us6000ae4n/full/README.md)
 

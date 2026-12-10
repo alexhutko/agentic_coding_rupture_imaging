@@ -46,17 +46,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 115.9° | 7.26 | 7.3 | 94.5% |
-| +30 min | 16 | 78.4° | 7.25 | 7.3 | 88.9% |
-| +45 min | 21 | 48.3° | 7.25 | 7.3 | 80.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 12 | 115.9° | 7.24 | 7.3 | 93.6% | good |
+| +30 min | 22 | 81.8° | 7.24 | 7.3 | 87.1% | good |
+| +45 min | 32 | 47.6° | 7.24 | 7.3 | 86.5% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bhv1&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 120–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2002/2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1/full/README.md)
 

@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 2 | — | — | 7 | insufficient records |
-| +30 min | 6 | — | — | 7 | insufficient records |
-| +45 min | 13 | 89.8 | 7.13 | 7 | fit |
+| +20 min | 11 | 78.9 | 7.01 | 7 | fit |
+| +30 min | 32 | 77.4 | 6.94 | 7 | fit |
+| +45 min | 54 | 56.2 | 6.93 | 7 | fit |
 
 ![Observed and synthetic displacement and station coverage](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–250 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2025_12_06_M7.0_Hubbard_Glacier_us6000rsy1_W_phase_station_fits.pdf)
 

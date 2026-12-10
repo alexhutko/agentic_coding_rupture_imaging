@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 111.0° | 7.67 | 7.5 | 17.0% |
-| +30 min | 19 | 62.2° | 7.59 | 7.5 | 31.8% |
-| +45 min | 25 | 45.7° | 7.56 | 7.5 | 28.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 4 | — | insufficient records | 7.5 | — | — |
+| +30 min | 16 | 75.6° | 8.39 | 7.5 | 47.2% | decent |
+| +45 min | 18 | 64.2° | 8.13 | 7.5 | 46.6% | decent |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000f4ly&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2021/2021_08_12_M7.5_South_Sandwich_Islands_region_us6000f4ly/full/README.md)
 

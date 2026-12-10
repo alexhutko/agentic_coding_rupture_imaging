@@ -45,17 +45,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 9 | 96.6° | 7.59 | 7.7 | 83.5% |
-| +30 min | 17 | 95.5° | 7.58 | 7.7 | 82.9% |
-| +45 min | 21 | 83.4° | 7.58 | 7.7 | 81.3% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 8 | 134.8° | 7.61 | 7.7 | 96.3% | good |
+| +30 min | 23 | 58.4° | 7.58 | 7.7 | 89.8% | good |
+| +45 min | 34 | 58.4° | 7.59 | 7.7 | 88.0% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h2g9&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2009/2009_10_07_M7.7_Sola_Vanuatu_usp000h2g9/full/README.md)
 

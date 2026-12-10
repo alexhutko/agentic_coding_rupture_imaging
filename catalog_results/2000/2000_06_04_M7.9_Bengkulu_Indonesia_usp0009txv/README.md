@@ -42,17 +42,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 8.1 | — |
-| +30 min | 21 | 43.9° | 7.89 | 8.1 | 57.9% |
-| +45 min | 31 | 29.5° | 7.86 | 8.1 | 57.5% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 7 | — | insufficient records | 8.1 | — | — |
+| +30 min | 26 | 89.1° | 8.01 | 8.1 | 67.5% | good |
+| +45 min | 36 | 48.2° | 8.01 | 8.1 | 66.7% | good |
 
 ComCat credits Duputel with the catalog W-phase magnitude. [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009txv&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 150–500 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2000/2000_06_04_M7.9_Bengkulu_Indonesia_usp0009txv/full/README.md)
 

@@ -2,13 +2,13 @@
 
 | Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Result |
 |---|---:|---:|---:|---:|---|
-| +20 min | 9 | 115.9 | 7.26 | 7.3 | fit |
-| +30 min | 16 | 78.4 | 7.25 | 7.3 | fit |
-| +45 min | 21 | 48.3 | 7.25 | 7.3 | fit |
+| +20 min | 12 | 115.9 | 7.24 | 7.3 | fit |
+| +30 min | 22 | 81.8 | 7.24 | 7.3 | fit |
+| +45 min | 32 | 47.6 | 7.24 | 7.3 | fit |
 
 ![Observed and synthetic displacement and station coverage](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_W_phase_station_fits.png)
 
-The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). A value below zero means the residual has more energy than the observation.
+The map shows the +45 min station set. The contours enclose the distances with a complete W-phase record at each deadline. Only stations between 20° and 90° enter the inversion. All three example stations were accepted. They show the lowest, median and highest three-component variance reduction. Observed and synthetic displacements are filtered to periods of 120–500 s. A value below zero means the residual has more energy than the observation.
 
 [Full-size figure](2002_11_17_M7.3_Dolinsk_Russia_usp000bhv1_W_phase_station_fits.pdf)
 

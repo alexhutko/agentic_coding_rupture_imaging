@@ -44,17 +44,17 @@ Stations are counted by the data center that delivered the usable record. Time i
 
 ## W-phase magnitude
 
-| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction |
-|---|---:|---:|---:|---:|---:|
-| +20 min | 5 | — | insufficient records | 8.4 | — |
-| +30 min | 13 | 76.1° | 8.32 | 8.4 | 60.1% |
-| +45 min | 27 | 70.6° | 8.22 | 8.4 | 39.2% |
+| Data through | Stations | Azimuthal gap | Calculated Mw | USGS catalog Mww | Variance reduction | Fit quality |
+|---|---:|---:|---:|---:|---:|---|
+| +20 min | 5 | — | insufficient records | 8.4 | — | — |
+| +30 min | 12 | 154.8° | 8.33 | 8.4 | 62.0% | good |
+| +45 min | 21 | 61.1° | 8.40 | 8.4 | 83.1% | good |
 
 [Catalog W-phase magnitude](https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=official20010623203314130_33&format=xml&includeallmagnitudes=true).
 
 ![W-phase stations and displacement records](../../../guides/wphase/events/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33_W_phase_station_fits.png)
 
-All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 100–500 s (0.002–0.010 Hz). Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/README.md) · [W-phase method](../../../guides/wphase.md)
+All three stations shown were accepted. Their seismograms show the poorest, median and best three-component fits. Observed and calculated displacements are filtered to periods of 200–1000 s. Map colors give the station variance reduction. [Station fits and full-size figure](../../../guides/wphase/events/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/README.md) · [W-phase method](../../../guides/wphase.md)
 
 [BP, MUSIC and CS on the same stations](../../../catalog_comparisons/2001/2001_06_23_M8.4_Atico_Peru_official20010623203314130_33/full/README.md)
 
