@@ -1,5 +1,11 @@
 # Working decisions
 
+## 2026-12-10 23:06 UTC · "No data" at one data center is not "no data" everywhere
+
+All 401 earthquakes are being downloaded again from scratch to test the rules (investigator request). Among the first 24, 169 of 36,987 stations were missing that earlier downloads had found. Nearly all are European stations that EarthScope also lists. EarthScope answered "no data", and the program then skipped the home center. When 40 of them were asked for again at the home center, all 40 sent data.
+
+**New rule:** a "no data" answer counts only for the center that gave it. The other centers that list the station are asked once. For the 2011 Tohoku earthquake this recovered 74 of 75 missing stations in 69 seconds. [How earthquakes are downloaded](guides/data-acquisition.md)
+
 ## 2026-12-10 20:57 UTC · Better W-phase magnitudes for the whole catalog
 
 All 401 earthquakes were calculated again in two passes, with 100 selected stations (GSN+). The first pass gives a magnitude. The second uses the periods that Duputel et al. (2012) recommend for that magnitude. From Mw 7.5 the source may move away from the hypocenter (investigator decision). From Mw 8.5 a second source is tried.

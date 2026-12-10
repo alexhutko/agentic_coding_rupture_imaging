@@ -956,9 +956,10 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
     location code first, then EarthScope, a center that recently returned the
     station, and the other centers from fastest to slowest.
 
-    * A clean "no data" reply for a channel is final at every center for this
-      earthquake, in this pass and later ones. The next channel (for example
-      BHZ after HHZ) can still be requested.
+    * A clean "no data" reply is final for that channel at that center, in this
+      pass and later ones. Another center that lists the channel is still asked
+      once: EarthScope lists some European stations whose seismograms only the
+      home center has (40 of 40 tested on December 10, 2026).
     * After a failed request the next route for that channel may be tried.
       A later pass tries failed routes again.
     * Records already on disk are reused without a request.
@@ -1016,13 +1017,13 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
     def covers(entry, t1, t2):
         return UTCDateTime(entry[0]) <= t1 + 1 and UTCDateTime(entry[1]) >= t2 - 1
 
-    # Channels that a data center answered with "no data", with the windows asked.
+    # Channels that a data center answered with "no data", by center, with the windows asked.
     from collections import defaultdict
 
     no_data_windows = defaultdict(list)
     for (sid, route), entry in past.items():
         if entry[2] == "nodata":
-            no_data_windows[sid].append(entry)
+            no_data_windows[sid, center_name(route)].append(entry)
     no_data = set()
     outcome = {}
     last = {}
@@ -1063,10 +1064,11 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
             for i in choices:
                 sid, host = station_id(sta, i), sta["client"][i]
                 t1, t2 = window(i)
-                if sid in no_data or any(covers(e, t1, t2) for e in no_data_windows.get(sid, ())):
-                    no_data.add(sid)
+                asked = (sid, center_name(host))
+                if asked in no_data or any(covers(e, t1, t2) for e in no_data_windows.get(asked, ())):
+                    no_data.add(asked)
                     continue
-                if (sid, center_name(host)) in attempted:
+                if asked in attempted:
                     continue
                 if sid not in usable:
                     # A successful FDSN index entry records coverage and response already
@@ -1143,7 +1145,7 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
                 selected[station] = i
                 outcome[station] = "received"
             elif result == "nodata":
-                no_data.add(sid)
+                no_data.add((sid, center_name(route)))
             elif result in ("timelimit", "cutoff"):
                 timed_out = True
     # Classify every candidate station for this pass.
@@ -1152,7 +1154,7 @@ def acquire_observations(ev, dmin, dmax, channels, directory, table, t_end, cach
             continue
         open_routes = [
             i for i in choices
-            if station_id(sta, i) not in no_data
+            if (station_id(sta, i), center_name(sta["client"][i])) not in no_data
         ]
         if not open_routes:
             outcome[station] = "no_data"

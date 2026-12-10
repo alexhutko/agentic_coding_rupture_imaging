@@ -221,7 +221,7 @@ class ArrayTests(unittest.TestCase):
         (folder / "federated_channels.tsv").write_text(heading + routes)
         (folder / "alternative_routes.tsv").write_text(heading + alternatives)
 
-    def test_no_data_is_final_at_every_center_but_bhz_is_still_tried(self):
+    def test_no_data_is_final_at_one_center_and_the_others_are_still_asked(self):
         ev = dict(lat=0.0, lon=0.0, time=UTCDateTime("2010-01-01"))
         with TemporaryDirectory() as tmp:
             folder = Path(tmp)
@@ -245,9 +245,9 @@ class ArrayTests(unittest.TestCase):
                 counts, _ = bp_data.acquire_observations(
                     ev, 30, 90, ("HHZ", "BHZ"), folder, ([30, 90], [365, 780]), 120
                 )
-                self.assertEqual(tried, [("HHZ", "https://A"), ("BHZ", "https://A")])
+                self.assertEqual(tried, [("HHZ", "https://A"), ("HHZ", "https://B"), ("BHZ", "https://A")])
                 self.assertEqual((counts["received"], counts["requested"]), (1, 1))
-                # A later pass does not ask for the HHZ "no data" channel again.
+                # A later pass asks neither center for the HHZ channel again.
                 tried.clear()
                 counts, _ = bp_data.acquire_observations(
                     ev, 30, 90, ("HHZ", "BHZ"), folder, ([30, 90], [365, 780]), 120

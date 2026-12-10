@@ -42,7 +42,7 @@ The weekly test of time limits uses a different list. Its *expected* stations ar
    | The data center | What the program does |
    |---|---|
    | sends a seismogram | Keeps it if it has no gaps around the P wave. |
-   | says it has no data | Never asks for that channel again, at any data center. It still tries the station's other channel, for example BHZ after HHZ. |
+   | says it has no data | Never asks that center for the channel again. It asks the other centers that list it once, and then tries the station's other channel, for example BHZ after HHZ. |
    | takes too long over a large request | Asks again for half as many stations at a time. This does not count as a failure. |
    | fails on a small request | Asks once more, then tries the next data center that has the station. |
    | fails three times | Leaves that center alone until the next round. |
