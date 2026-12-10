@@ -19,6 +19,7 @@ We ask EarthScope and the other data centers for every broadband station at 30°
 | Do the accepted stations align on the same first P pulse? | [Catalog record sections, ambiguous cases first](mccc-review/README.md) · [Mandalay before and after](mandalay-selection/README.md) · [Palu window lengths and cycle skipping](music-reference/palu-mccc/README.md) |
 | How should an emergent first P be aligned? | [Kaikōura, Antarctica and the low-frequency first pass](kaikoura/README.md) |
 | How many neighboring stations can be removed? | [Interstation spacing on three arrays](station-spacing/README.md) · [Sparse Japanese station geometries](station-density/README.md) |
+| Can rejected stations form a second array? | [Six earthquakes, with Chignik maps](second-arrays/README.md) |
 | Does the instrument response affect the location? | [Wenchuan Europe and Maule GSN, fixed and reselected stations](instrument-response/README.md) |
 | Does the array support a higher frequency? | [Tohoku from Alaska in three passbands](tohoku-alaska/README.md) |
 | Did EarthScope use the same stations? | [Published station lists and their provenance](earthscope-stations/README.md) |

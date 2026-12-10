@@ -8,6 +8,10 @@ Open questions, and results that should be read with care. Decisions already mad
 
 One test is to split an array into two halves and see whether CS puts the source in the same place with each half. For Denali seen from the Pacific, the two halves agreed at 0 of the 17 seconds that could be compared. For Tohoku seen from North America, they agreed at 37 of 37. [Figures and measurements](validation/cs-array-quality/README.md)
 
+## 10 December 2026 · New images for the catalog?
+
+**Two open questions for the investigator.** Should stations that do not match their array form a second array, if at least 50 of them agree with each other? And should the catalog images be made again with the stations gained on December 9 and 10? Only Chignik uses them so far. [Test of second arrays](validation/second-arrays/README.md)
+
 ## Where interpretation remains uncertain
 
 | Earthquake and observations | What the data support |

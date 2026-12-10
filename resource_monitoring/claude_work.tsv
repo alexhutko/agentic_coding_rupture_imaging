@@ -6,3 +6,6 @@ date	work
 2026-12-09	Added a table of download statistics to all 401 earthquake pages.
 2026-12-10	Fixed the slow instrument responses at the California data centers and the empty replies from AusPass.
 2026-12-10	Downloaded 373 earthquakes again. All 401 now have a finished search. Usable station records rose from 489,259 to 581,570.
+2026-12-10	Published new images of the 2021 Chignik earthquake, with 13 arrays instead of 4.
+2026-12-10	Rewrote the guides in plain language and added EarthScope sign-in to the download program.
+2026-12-10	Tested second arrays made from rejected stations on six earthquakes.

@@ -1,5 +1,13 @@
 # Working decisions
 
+## 2026-12-10 06:50 UTC · A second array from rejected stations: tested, not yet adopted
+
+Stations with good records are rejected when their first P does not look like the others in their array. We put those stations through the same alignment and checks as an array of their own, for six earthquakes (investigator request).
+
+Second arrays with at least 50 stations were as good as the main arrays, or better. For Chignik the second North America array (154 stations) shows one clear BP source for 63 seconds, against 25 for the main array. For Tohoku it agrees better with arrays in other directions (58 km against 92 km). Second arrays with 30 or fewer stations were mostly poor.
+
+**For the investigator:** adopt second arrays with at least 50 stations, and make the catalog images again with the new downloads? [Maps and all results](validation/second-arrays/README.md)
+
 ## 2026-12-10 06:30 UTC · New images for the 2021 Chignik earthquake
 
 The investigator compared the old and new images and chose to publish the new ones.
