@@ -3,11 +3,11 @@
 [Plain text](STATUS.txt) · [PDF](pdfs/STATUS.pdf)
 
 ```text
-RUPTURE IMAGING   2026-12-10 17:01:20 UTC
+RUPTURE IMAGING   2026-12-10 17:01:51 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $69.08 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 1.89 h | medium (Haiku 5.5) 0.04 h
+Claude, at API prices  $69.40 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 1.90 h | medium (Haiku 5.5) 0.04 h
 Claude current limits used: 5-hour 31% | weekly 25% | read 2026-12-10 17:01 UTC
 Opus 5.5, time above 80% of 5-hour limit: 0.00 h | recorded since 2026-12-10
 Opus 5.5, time above 50% of weekly limit: 0.00 h | recorded since 2026-12-10
@@ -20,9 +20,9 @@ Active worker groups   0 | within limits | reasoning floor xhigh; validation and
     iteration
                        max
 
-Phase                  Full catalog published. The six-minute download test and
-    six-event
-                       calibration review are complete.
+Phase                  Full catalog published (December 6 images). New page layout,
+    second
+                       arrays and a longer W-phase station list are under review.
 Catalog                401 events = 9 original references + 2 additional comparisons +
     390
                        catalog-only
@@ -41,22 +41,27 @@ Development subsets    3 frozen event images | 0 imaging | separate from final
 Data downloads         401 federated inventories | 401 event requests finished
 Native BP in progress  0 imaging | 0 failed requests awaiting selection from disk | 27
                        imaged from those cached records
-Current constraint     All six reference earthquakes have calibration outcomes on two
-                       arrays. The catalog and validation pages are available for
-    review.
-Questions for operator  No investigator decision is needed for the current tests. |
+Current constraint     The catalog images date from December 6. Only the 2021 Chignik
+    images
+                       use the stations gained on December 9-10 (489,259 to 581,570
+    usable
+                       records).
+Questions for operator  1) Approve the new event-page layout (13 examples). 2) Adopt
+    second
+                       arrays with at least 50 stations? 3) Make the catalog images
+    again
+                       with the new stations? 4) Use one speed measurement in all
+    figures? |
                        Current_sticking_points.md
 Full catalog and validation published.
-Across six minutes the corrected 5,539-station comparison returned 5,334, 5,449 and
-    5,449
-                       stations at 280, 560 and 840 s. Doubling improved 5 of six
-    minutes by
-                       more than 1%.
-Next milestone         The daily waveform control and ten-minute status updates
-    continue.
-                       Working_Decisions.md links the latest experiments and the
-    remaining
-                       investigator choices.
+Latest weekly test of download limits (December 4-6): 5,545, 5,548 and 5,548 of 5,664
+                       stations with standard, double and triple limits. The limits in
+    use
+                       are long enough.
+Next milestone         W-phase: finish the GSN+ station list and test 45 to 120 minute
+                       records. Then the approved page layout for all earthquakes. The
+    daily
+                       waveform test and ten-minute status updates continue.
 Forecast               With the Vanuatu raw P records in hand, compute and plots took
     15/20
                        s for BP, 13/17 s for MUSIC and 31/39 s for all three P methods
@@ -78,13 +83,13 @@ WORK BY CLAUDE (Claude Code, Anthropic)
 Period                 2026-12-08 18:11 UTC to 2026-12-10 17:01 UTC
 Active time            1.93 h, of which 0.70 h thinking (running commands not
             included)
-Cost at API prices     $69.08 for the tokens used, at published prices
-Commands run           699
+Cost at API prices     $69.40 for the tokens used, at published prices
+Commands run           701
 5-hour limit           31% used now | highest 31% | 0.0 h above 80% since 2026-12-10
 Weekly limit           25% used now | highest 25% | 0.0 h above 50% since 2026-12-10
 
 Model and effort      Active hours  Thinking hours  Cost at API prices  Replies
-opus-5-5 / high               1.89            0.69              $69.08      681
+opus-5-5 / high               1.90            0.69              $69.40      683
 haiku-5-5 / medium            0.04            0.01            no price       15
 
 What Claude did
@@ -107,5 +112,6 @@ What Claude did
 2026-12-10  Tested second arrays made from rejected stations on six earthquakes.
 2026-12-10  Removed the first person from every page and bare links to tables from the
             guides.
+2026-12-10  Drafted a new layout for the event pages, with 13 earthquakes to review.
 
 ```

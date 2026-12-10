@@ -15,23 +15,24 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-10 17:01:20 UTC
+RUPTURE IMAGING   2026-12-10 17:01:51 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $69.08 cumulative | since 2026-12-08 | Opus 5.5
-Claude time, est.      high 1.89 h | medium (Haiku 5.5) 0.04 h
+Claude, at API prices  $69.40 cumulative | since 2026-12-08 | Opus 5.5
+Claude time, est.      high 1.90 h | medium (Haiku 5.5) 0.04 h
 Claude current limits used: 5-hour 31% | weekly 25% | read 2026-12-10 17:01 UTC
 Opus 5.5, time above 80% of 5-hour limit: 0.00 h | recorded since 2026-12-10
 Opus 5.5, time above 50% of weekly limit: 0.00 h | recorded since 2026-12-10
-Phase                  Full catalog published. The six-minute download test and six-event
-                       calibration review are complete.
+Phase                  Full catalog published (December 6 images). New page layout, second
+                       arrays and a longer W-phase station list are under review.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
 BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies | rebuilt
                        edition
-Current constraint     All six reference earthquakes have calibration outcomes on two
-                       arrays. The catalog and validation pages are available for review.
+Current constraint     The catalog images date from December 6. Only the 2021 Chignik images
+                       use the stations gained on December 9-10 (489,259 to 581,570 usable
+                       records).
 ```
 
 [Full status](STATUS.md) · [Detailed status](STATUS_detailed.md)
