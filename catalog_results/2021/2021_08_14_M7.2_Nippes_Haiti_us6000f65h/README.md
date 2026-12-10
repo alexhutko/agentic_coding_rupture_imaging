@@ -11,35 +11,36 @@ Station coverage for the M7.2 Nippes Haiti earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 5,367 |
 | Stations with a usable record | 3,811 (71.0%) |
-| – downloaded in this search | 2,635 |
-| – already on disk | 1,176 |
-| No data at any data center | 1,555 (29.0%) |
-| Data center failed | 1 (0.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 3,811 |
+| No data at any data center | 1,556 (29.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 463 |
 | From EarthScope | 1,394 (36.6%) |
 | From other data centers | 2,417 (63.4%), 16 centers |
-| Download time | 12 min 25 s with requests in progress; 18 min 9 s including waiting |
-| Longest data center | SCEDC, 6 min 29 s |
-| Longest single request | INGV, 2 min 25 s for waveforms from 200 stations |
-| Data received | 329 MB |
+| Download time | 3 s while data centers were working on requests; 8 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,394 | 36.6% | 26 | 4 min 8 s | 101 MB |
-| ORFEUS | 576 | 15.1% | 12 | 4 min 3 s | 69 MB |
-| INGV | 323 | 8.5% | 8 | 4 min 34 s | 37 MB |
-| SCEDC | 235 | 6.2% | 36 | 6 min 29 s | 31 MB |
-| EPOS-France | 212 | 5.6% | 37 | 1 min 16 s | 46 MB |
-| GEOFON | 159 | 4.2% | 5 | 1 min 34 s | 9 MB |
-| BGR | 128 | 3.4% | 1 | 1 s | 0 kB |
-| LMU Munich | 127 | 3.3% | 3 | 2 s | 0 kB |
-| 10 others | 657 | 17.2% | 34 | — | 35 MB |
+| EarthScope | 1,394 | 36.6% | 0 | — | — |
+| ORFEUS | 576 | 15.1% | 0 | — | — |
+| INGV | 323 | 8.5% | 0 | — | — |
+| SCEDC | 235 | 6.2% | 0 | — | — |
+| EPOS-France | 212 | 5.6% | 0 | — | — |
+| GEOFON | 159 | 4.2% | 0 | — | — |
+| BGR | 128 | 3.4% | 0 | — | — |
+| LMU Munich | 127 | 3.3% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 9 others | 657 | 17.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

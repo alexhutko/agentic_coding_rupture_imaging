@@ -7,34 +7,30 @@ Too few usable stations for an array. No array supplied enough accepted direct P
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,288 |
 | Stations with a usable record | 613 (47.6%) |
-| – downloaded in this search | 164 |
-| – already on disk | 449 |
+| – downloaded in this search | 0 |
+| – already on disk | 613 |
 | No data at any data center | 638 (49.5%) |
-| Data center failed | 37 (2.9%) |
+| The data center failed | 37 (2.9%) |
 | Never requested, or cut off | 0 (0.0%) |
 | From EarthScope | 387 (64.3%) |
 | From other data centers | 215 (35.7%), 6 centers |
 | Data center not recorded | 11 |
-| Download time | 1 min 2 s with requests in progress; 10 min 17 s including waiting |
-| Longest data center | EarthScope, 57 s |
-| Longest single request | EarthScope, 45 s for waveforms from 200 stations |
-| Data received | 20 MB |
+| Download time | Not recorded for this search |
 
-| Data center | Stations | Share | Requests | Time | Received |
-|---|---:|---:|---:|---:|---:|
-| EarthScope | 387 | 64.3% | 10 | 57 s | 12 MB |
-| EPOS-France | 54 | 9.0% | 2 | 7 s | 3 MB |
-| University of São Paulo | 44 | 7.3% | 0 | — | — |
-| IGN Spain | 41 | 6.8% | 0 | — | — |
-| GEOFON | 40 | 6.6% | 4 | 15 s | 2 MB |
-| IPGP | 30 | 5.0% | 2 | 11 s | 3 MB |
-| ORFEUS | 6 | 1.0% | 1 | 1 s | 0 kB |
-| 1 other | 0 | 0.0% | 1 | 3 s | 0 kB |
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 387 | 64.3% |
+| EPOS-France | 54 | 9.0% |
+| University of São Paulo | 44 | 7.3% |
+| IGN Spain | 41 | 6.8% |
+| GEOFON | 40 | 6.6% |
+| IPGP | 30 | 5.0% |
+| ORFEUS | 6 | 1.0% |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 <!-- end download statistics -->
 
 ## W-phase magnitude

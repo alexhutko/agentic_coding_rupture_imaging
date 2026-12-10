@@ -17,14 +17,14 @@ Station coverage for the M7.0 Acapulco Mexico earthquake. Colors identify the re
 | – downloaded in this search | 1,717 |
 | – already on disk | 934 |
 | No data at any data center | 881 (24.9%) |
-| Data center failed | 0 (0.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 589 |
 | From EarthScope | 1,293 (48.8%) |
 | From other data centers | 1,358 (51.2%), 12 centers |
-| Download time | 4 min 7 s with requests in progress; 5 min 46 s including waiting |
-| Longest data center | EarthScope, 3 min 47 s |
-| Longest single request | ORFEUS, 1 min 40 s for waveforms from 200 stations |
+| Download time | 4 min 7 s while data centers were working on requests; 5 min 46 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 3 min 47 s |
+| Single request that took longest | ORFEUS, 1 min 40 s for seismograms from 200 stations |
 | Data received | 173 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
@@ -39,7 +39,7 @@ Station coverage for the M7.0 Acapulco Mexico earthquake. Colors identify the re
 | ETH Zurich | 60 | 2.3% | 2 | 1 s | 58 kB |
 | 6 others | 129 | 4.9% | 14 | — | 7 MB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

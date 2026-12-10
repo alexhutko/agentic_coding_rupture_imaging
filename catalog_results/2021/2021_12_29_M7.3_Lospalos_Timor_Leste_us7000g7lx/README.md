@@ -11,31 +11,32 @@ Station coverage for the M7.3 Lospalos Timor Leste earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,024 |
 | Stations with a usable record | 626 (61.1%) |
-| – downloaded in this search | 263 |
-| – already on disk | 363 |
-| No data at any data center | 396 (38.7%) |
-| Data center failed | 2 (0.2%) |
+| – downloaded in this search | 0 |
+| – already on disk | 626 |
+| No data at any data center | 398 (38.9%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 212 |
 | From EarthScope | 562 (89.8%) |
 | From other data centers | 64 (10.2%), 4 centers |
-| Download time | 2 min 4 s with requests in progress; 6 min 47 s including waiting |
-| Longest data center | EarthScope, 2 min 3 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 33 MB |
+| Download time | 1 s while data centers were working on requests; 5 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 2 stations |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 562 | 89.8% | 18 | 2 min 3 s | 33 MB |
+| EarthScope | 562 | 89.8% | 0 | — | — |
 | EPOS-France | 47 | 7.5% | 0 | — | — |
 | GEOFON | 15 | 2.4% | 0 | — | — |
 | INGV | 1 | 0.2% | 0 | — | — |
-| KOERI | 1 | 0.2% | 2 | 7 s | 235 kB |
+| KOERI | 1 | 0.2% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

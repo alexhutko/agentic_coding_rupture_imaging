@@ -11,33 +11,33 @@ Station coverage for the M7.5 South Sandwich Islands region earthquake. Colors i
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,285 |
-| Stations with a usable record | 612 (47.6%) |
-| – downloaded in this search | 204 |
-| – already on disk | 408 |
-| No data at any data center | 648 (50.4%) |
-| Data center failed | 25 (1.9%) |
+| Stations with a usable record | 613 (47.7%) |
+| – downloaded in this search | 1 |
+| – already on disk | 612 |
+| No data at any data center | 672 (52.3%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 182 |
-| From EarthScope | 378 (61.8%) |
-| From other data centers | 234 (38.2%), 5 centers |
-| Download time | 4 min 47 s with requests in progress; 11 min 26 s including waiting |
-| Longest data center | EarthScope, 4 min 26 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 37 MB |
+| From EarthScope | 378 (61.7%) |
+| From other data centers | 235 (38.3%), 6 centers |
+| Download time | 6 s while data centers were working on requests; 9 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 5 s |
+| Single request that took longest | AusPass, 4 s for instrument responses from 1 station |
+| Data received | 143 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 378 | 61.8% | 66 | 4 min 26 s | 33 MB |
-| EPOS-France | 96 | 15.7% | 5 | 6 s | 1 MB |
-| GEOFON | 45 | 7.4% | 12 | 29 s | 2 MB |
+| EarthScope | 378 | 61.7% | 0 | — | — |
+| EPOS-France | 96 | 15.7% | 0 | — | — |
+| GEOFON | 45 | 7.3% | 0 | — | — |
 | University of São Paulo | 43 | 7.0% | 0 | — | — |
 | IGN Spain | 41 | 6.7% | 0 | — | — |
-| ORFEUS | 9 | 1.5% | 6 | 6 s | 283 kB |
-| 1 other | 0 | 0.0% | 1 | 2 s | 0 kB |
+| ORFEUS | 9 | 1.5% | 0 | — | — |
+| AusPass | 1 | 0.2% | 2 | 5 s | 143 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
