@@ -6,7 +6,7 @@
 
 ```text
 Earthquake rupture imaging · next-session handoff
-RUPTURE IMAGING   2026-12-10 23:30:01 UTC
+RUPTURE IMAGING   2026-12-10 23:40:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50
                        h
@@ -15,11 +15,11 @@ Claude time, est.      high 3.28 h | medium (Haiku 5.5) 0.08 h
 Claude current limits used: 5-hour 46% | weekly 41% | read 2026-12-10 23:21 UTC
 Opus 5.5, time above 80% of 5-hour limit: high 1.07 h | recorded since 2026-12-10
 Opus 5.5, time above 50% of weekly limit: 0.00 h | recorded since 2026-12-10
-Local CPU              682.6337 core-h | now 40.2 busy | peak 51.9 | cap 50
+Local CPU              687.9185 core-h | now 5.0 busy | peak 51.9 | cap 50
 CPU allocation         45 reserved (45 nice + 0 non-nice) | 50.0 available incl.
                        reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           248.69 GB | cap 600 GB
+Project disk           249.51 GB | cap 600 GB
 Codex use through      2026-12-08 18:13:14 UTC | unpriced or missing 0
 Active worker groups   2 | within limits | reasoning floor xhigh; validation and
                        iteration max
