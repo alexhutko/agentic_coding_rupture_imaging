@@ -11,33 +11,34 @@ Station coverage for the M7.5 Tadine New Caledonia earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,407 |
-| Stations with a usable record | 1,032 (73.3%) |
-| – downloaded in this search | 345 |
-| – already on disk | 687 |
-| No data at any data center | 273 (19.4%) |
-| Data center failed | 102 (7.2%) |
+| Stations with a usable record | 1,109 (78.8%) |
+| – downloaded in this search | 77 |
+| – already on disk | 1,032 |
+| No data at any data center | 298 (21.2%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 411 |
-| From EarthScope | 723 (70.1%) |
-| From other data centers | 309 (29.9%), 6 centers |
-| Download time | 8 min 19 s with requests in progress; 27 min 23 s including waiting |
-| Longest data center | SCEDC, 8 min 16 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 76 MB |
+| From EarthScope | 723 (65.2%) |
+| From other data centers | 386 (34.8%), 7 centers |
+| Download time | 11 s while data centers were working on requests; 16 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 11 s |
+| Single request that took longest | AusPass, 8 s for seismograms from 102 stations |
+| Data received | 5 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 723 | 70.1% | 4 | 27 s | 7 MB |
-| SCEDC | 191 | 18.5% | 43 | 8 min 16 s | 46 MB |
-| NCEDC | 69 | 6.7% | 15 | 2 min 14 s | 24 MB |
-| GEOFON | 42 | 4.1% | 2 | 2 s | 124 kB |
+| EarthScope | 723 | 65.2% | 0 | — | — |
+| SCEDC | 191 | 17.2% | 0 | — | — |
+| AusPass | 77 | 6.9% | 2 | 11 s | 5 MB |
+| NCEDC | 69 | 6.2% | 0 | — | — |
+| GEOFON | 42 | 3.8% | 0 | — | — |
 | EPOS-France | 5 | 0.5% | 0 | — | — |
 | INGV | 1 | 0.1% | 0 | — | — |
 | University of Bergen | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

@@ -11,33 +11,34 @@ Station coverage for the M7.1 South Sandwich Islands region earthquake. Colors i
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,134 |
 | Stations with a usable record | 511 (45.1%) |
-| – downloaded in this search | 172 |
-| – already on disk | 339 |
-| No data at any data center | 615 (54.2%) |
-| Data center failed | 8 (0.7%) |
+| – downloaded in this search | 0 |
+| – already on disk | 511 |
+| No data at any data center | 623 (54.9%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 209 |
 | From EarthScope | 336 (65.8%) |
 | From other data centers | 175 (34.2%), 6 centers |
-| Download time | 2 min 27 s with requests in progress; 4 min 59 s including waiting |
-| Longest data center | EarthScope, 2 min 16 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 35 MB |
+| Download time | 1 s while data centers were working on requests; 7 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 8 stations |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 336 | 65.8% | 19 | 2 min 16 s | 23 MB |
-| EPOS-France | 61 | 11.9% | 6 | 13 s | 8 MB |
+| EarthScope | 336 | 65.8% | 0 | — | — |
+| EPOS-France | 61 | 11.9% | 0 | — | — |
 | University of São Paulo | 58 | 11.4% | 0 | — | — |
 | IGN Spain | 34 | 6.7% | 0 | — | — |
-| GEOFON | 17 | 3.3% | 7 | 32 s | 4 MB |
+| GEOFON | 17 | 3.3% | 0 | — | — |
 | ORFEUS | 4 | 0.8% | 0 | — | — |
 | INGV | 1 | 0.2% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

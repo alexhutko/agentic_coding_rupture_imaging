@@ -3,7 +3,7 @@ network	distinct_stations	registered_network_name	dataset_doi	fdsn_record
 3K	4	TROODOS:  Tomography and Receiver function Observations of an Ophiolite using Data Obtained from Seismology	10.7914/SN/3K_2016	https://www.fdsn.org/networks/detail/3K_2016/
 4T	1	Texas Seismological Network	10.7914/SN/4T_2018	https://www.fdsn.org/networks/detail/4T_2018/
 5H	10	Central Virginia and South Carolina seismic monitoring experiment	10.7914/SN/5H_2017	https://www.fdsn.org/networks/detail/5H_2017/
-5Q	1	West Greenland Moulins […]	10.7914/h6ar-x071	https://www.fdsn.org/networks/detail/5Q_2018/
+5Q	1	West Greenland Moulins, Sermeq Avannarleq, Greenland	10.7914/h6ar-x071	https://www.fdsn.org/networks/detail/5Q_2018/
 6A	7	Teno Valley Seismic Network	10.7914/SN/6A_2017	https://www.fdsn.org/networks/detail/6A_2017/
 7C	7	The Mackenzie Mountains Transect: Active Deformation from Margin to Craton	10.7914/SN/7C_2015	https://www.fdsn.org/networks/detail/7C_2015/
 8A	13	AfricaArray - Namibia	10.7914/SN/8A_2015	https://www.fdsn.org/networks/detail/8A_2015/

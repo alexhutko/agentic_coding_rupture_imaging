@@ -11,35 +11,36 @@ Station coverage for the M7.1 Atiquipa Peru earthquake. Colors identify the regi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,592 |
 | Stations with a usable record | 1,830 (70.6%) |
-| – downloaded in this search | 1,219 |
-| – already on disk | 611 |
-| No data at any data center | 759 (29.3%) |
-| Data center failed | 3 (0.1%) |
+| – downloaded in this search | 0 |
+| – already on disk | 1,830 |
+| No data at any data center | 760 (29.3%) |
+| The data center failed | 2 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 474 |
 | From EarthScope | 1,359 (74.3%) |
 | From other data centers | 471 (25.7%), 11 centers |
-| Download time | 7 min 14 s with requests in progress; 8 min 53 s including waiting |
-| Longest data center | SCEDC, 6 min 29 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 136 MB |
+| Download time | 2 s while data centers were working on requests; 4 s including time spent waiting for other earthquakes |
+| Data center that took longest | University of São Paulo, 2 s |
+| Single request that took longest | University of São Paulo, 1 s for seismograms from 1 station |
+| Data received | 1 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,359 | 74.3% | 36 | 3 min 33 s | 88 MB |
-| SCEDC | 215 | 11.7% | 30 | 6 min 29 s | 30 MB |
+| EarthScope | 1,359 | 74.3% | 0 | — | — |
+| SCEDC | 215 | 11.7% | 0 | — | — |
 | IGN Spain | 92 | 5.0% | 0 | — | — |
-| NCEDC | 68 | 3.7% | 15 | 2 min 5 s | 17 MB |
-| GEOFON | 32 | 1.7% | 5 | 10 s | 1 MB |
-| EPOS-France | 27 | 1.5% | 1 | 1 s | 0 kB |
-| ORFEUS | 20 | 1.1% | 1 | 1 s | 0 kB |
+| NCEDC | 68 | 3.7% | 0 | — | — |
+| GEOFON | 32 | 1.7% | 0 | — | — |
+| EPOS-France | 27 | 1.5% | 0 | — | — |
+| ORFEUS | 20 | 1.1% | 0 | — | — |
 | ETH Zurich | 9 | 0.5% | 0 | — | — |
-| 4 others | 8 | 0.4% | 6 | — | 1 kB |
+| University of São Paulo | 1 | 0.1% | 3 | 2 s | 1 kB |
+| 4 others | 7 | 0.4% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

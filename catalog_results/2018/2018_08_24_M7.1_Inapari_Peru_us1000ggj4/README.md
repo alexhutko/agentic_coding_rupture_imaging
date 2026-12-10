@@ -11,35 +11,36 @@ Station coverage for the M7.1 Inapari Peru earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,953 |
 | Stations with a usable record | 2,083 (70.5%) |
-| – downloaded in this search | 1,231 |
-| – already on disk | 852 |
-| No data at any data center | 869 (29.4%) |
-| Data center failed | 1 (0.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 2,083 |
+| No data at any data center | 870 (29.5%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 639 |
 | From EarthScope | 1,389 (66.7%) |
 | From other data centers | 694 (33.3%), 10 centers |
-| Download time | 5 min 42 s with requests in progress; 11 min 37 s including waiting |
-| Longest data center | SCEDC, 5 min 16 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 143 MB |
+| Download time | 2 s while data centers were working on requests; 7 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,389 | 66.7% | 26 | 2 min 46 s | 85 MB |
-| SCEDC | 233 | 11.2% | 27 | 5 min 16 s | 28 MB |
-| EPOS-France | 152 | 7.3% | 1 | under 1 s | 0 kB |
+| EarthScope | 1,389 | 66.7% | 0 | — | — |
+| SCEDC | 233 | 11.2% | 0 | — | — |
+| EPOS-France | 152 | 7.3% | 0 | — | — |
 | IGN Spain | 105 | 5.0% | 0 | — | — |
-| NCEDC | 70 | 3.4% | 13 | 2 min 8 s | 23 MB |
-| GEOFON | 62 | 3.0% | 6 | 15 s | 7 MB |
-| ETH Zurich | 20 | 1.0% | 1 | 1 s | 0 kB |
-| INGV | 20 | 1.0% | 1 | 2 s | 0 kB |
+| NCEDC | 70 | 3.4% | 0 | — | — |
+| GEOFON | 62 | 3.0% | 0 | — | — |
+| ETH Zurich | 20 | 1.0% | 0 | — | — |
+| INGV | 20 | 1.0% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
 | 3 others | 32 | 1.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

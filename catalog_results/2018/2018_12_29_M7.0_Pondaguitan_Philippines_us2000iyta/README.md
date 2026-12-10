@@ -11,34 +11,35 @@ Station coverage for the M7.0 Pondaguitan Philippines earthquake. Colors identif
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,608 |
-| Stations with a usable record | 1,115 (69.3%) |
-| – downloaded in this search | 559 |
-| – already on disk | 556 |
-| No data at any data center | 441 (27.4%) |
-| Data center failed | 52 (3.2%) |
+| Stations with a usable record | 1,154 (71.8%) |
+| – downloaded in this search | 39 |
+| – already on disk | 1,115 |
+| No data at any data center | 454 (28.2%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 299 |
-| From EarthScope | 887 (79.6%) |
-| From other data centers | 228 (20.4%), 7 centers |
-| Download time | 1 min 30 s with requests in progress; 12 min 2 s including waiting |
-| Longest data center | EarthScope, 1 min 14 s |
-| Longest single request | EarthScope, 45 s for waveforms from 200 stations |
-| Data received | 37 MB |
+| From EarthScope | 887 (76.9%) |
+| From other data centers | 267 (23.1%), 8 centers |
+| Download time | 11 s while data centers were working on requests; 26 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 11 s |
+| Single request that took longest | AusPass, 9 s for seismograms from 52 stations |
+| Data received | 2 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 887 | 79.6% | 11 | 1 min 14 s | 31 MB |
-| GEOFON | 87 | 7.8% | 10 | 17 s | 303 kB |
-| KOERI | 54 | 4.8% | 2 | 39 s | 5 MB |
-| EPOS-France | 40 | 3.6% | 2 | 1 s | 54 kB |
-| University of Bergen | 39 | 3.5% | 2 | 3 s | 658 kB |
+| EarthScope | 887 | 76.9% | 0 | — | — |
+| GEOFON | 87 | 7.5% | 0 | — | — |
+| KOERI | 54 | 4.7% | 0 | — | — |
+| EPOS-France | 40 | 3.5% | 0 | — | — |
+| AusPass | 39 | 3.4% | 2 | 11 s | 2 MB |
+| University of Bergen | 39 | 3.4% | 0 | — | — |
 | NOA | 5 | 0.4% | 0 | — | — |
 | ORFEUS | 2 | 0.2% | 0 | — | — |
-| INGV | 1 | 0.1% | 0 | — | — |
+| 1 other | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

@@ -11,30 +11,27 @@ Station coverage for the M7.0 Kimbe Papua New Guinea earthquake. Colors identify
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,343 |
 | Stations with a usable record | 991 (73.8%) |
-| – downloaded in this search | 420 |
-| – already on disk | 571 |
+| – downloaded in this search | 0 |
+| – already on disk | 991 |
 | No data at any data center | 318 (23.7%) |
-| Data center failed | 34 (2.5%) |
+| The data center failed | 34 (2.5%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 238 |
 | From EarthScope | 924 (93.2%) |
 | From other data centers | 67 (6.8%), 3 centers |
-| Download time | 2 min 7 s with requests in progress; 2 min 20 s including waiting |
-| Longest data center | EarthScope, 1 min 58 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 30 MB |
+| Download time | Not recorded for this search |
 
-| Data center | Stations | Share | Requests | Time | Received |
-|---|---:|---:|---:|---:|---:|
-| EarthScope | 924 | 93.2% | 15 | 1 min 58 s | 30 MB |
-| GEOFON | 50 | 5.0% | 9 | 12 s | 124 kB |
-| NCEDC | 11 | 1.1% | 0 | — | — |
-| EPOS-France | 6 | 0.6% | 0 | — | — |
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 924 | 93.2% |
+| GEOFON | 50 | 5.0% |
+| NCEDC | 11 | 1.1% |
+| EPOS-France | 6 | 0.6% |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

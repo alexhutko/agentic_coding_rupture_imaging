@@ -11,20 +11,20 @@ Station coverage for the M7.1 Point MacKenzie Alaska earthquake. Colors identify
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 9, 2026, after 3 rounds |
 | Candidate stations | 5,523 |
 | Stations with a usable record | 3,903 (70.7%) |
 | – downloaded in this search | 2,423 |
 | – already on disk | 1,480 |
 | No data at any data center | 1,620 (29.3%) |
-| Data center failed | 0 (0.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,086 |
 | From EarthScope | 1,488 (38.1%) |
 | From other data centers | 2,415 (61.9%), 16 centers |
-| Download time | 11 min 42 s with requests in progress; 20 min 42 s including waiting |
-| Longest data center | NCEDC, 6 min 9 s |
-| Longest single request | INGV, 2 min 15 s for waveforms from 200 stations |
+| Download time | 11 min 42 s while data centers were working on requests; 20 min 42 s including time spent waiting for other earthquakes |
+| Data center that took longest | NCEDC, 6 min 9 s |
+| Single request that took longest | INGV, 2 min 15 s for seismograms from 200 stations |
 | Data received | 305 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
@@ -40,7 +40,7 @@ Station coverage for the M7.1 Point MacKenzie Alaska earthquake. Colors identify
 | NCEDC | 20 | 0.5% | 19 | 6 min 9 s | 2 MB |
 | 8 others | 541 | 13.9% | 10 | — | 11 MB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
