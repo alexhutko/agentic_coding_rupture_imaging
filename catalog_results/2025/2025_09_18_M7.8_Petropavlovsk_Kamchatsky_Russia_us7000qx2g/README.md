@@ -11,35 +11,35 @@ Station coverage for the M7.8 Petropavlovsk Kamchatsky Russia earthquake. Colors
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 7,213 |
-| Stations with a usable record | 4,502 (62.4%) |
-| – downloaded in this search | 3,482 |
-| – already on disk | 1,020 |
-| No data at any data center | 2,192 (30.4%) |
-| Data center failed | 177 (2.5%) |
-| Never requested, or cut off | 342 (4.7%) |
+| Stations with a usable record | 4,823 (66.9%) |
+| – downloaded in this search | 321 |
+| – already on disk | 4,502 |
+| No data at any data center | 2,390 (33.1%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 677 |
-| From EarthScope | 2,122 (47.1%) |
-| From other data centers | 2,380 (52.9%), 14 centers |
-| Download time | 12 min 55 s with requests in progress; 26 min 38 s including waiting |
-| Longest data center | INGV, 7 min 9 s |
-| Longest single request | INGV, 3 min 7 s for waveforms from 200 stations |
-| Data received | 482 MB |
+| From EarthScope | 2,122 (44.0%) |
+| From other data centers | 2,701 (56.0%), 16 centers |
+| Download time | 3 min 1 s while data centers were working on requests; 6 min 22 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 58 s |
+| Single request that took longest | SCEDC, 34 s for instrument responses from 20 stations |
+| Data received | 4 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 2,122 | 47.1% | 54 | 4 min 42 s | 200 MB |
-| ORFEUS | 464 | 10.3% | 13 | 2 min 48 s | 45 MB |
-| INGV | 409 | 9.1% | 12 | 7 min 9 s | 54 MB |
-| EPOS-France | 307 | 6.8% | 45 | 1 min 4 s | 70 MB |
-| NCEDC | 237 | 5.3% | 26 | 4 min 14 s | 29 MB |
-| NOA | 171 | 3.8% | 1 | 1 s | 0 kB |
-| GEOFON | 147 | 3.3% | 8 | 1 min 34 s | 6 MB |
-| BGR | 145 | 3.2% | 3 | 1 min 25 s | 9 MB |
-| 9 others | 500 | 11.1% | 40 | — | 69 MB |
+| EarthScope | 2,122 | 44.0% | 0 | — | — |
+| ORFEUS | 464 | 9.6% | 0 | — | — |
+| INGV | 409 | 8.5% | 0 | — | — |
+| SCEDC | 318 | 6.6% | 21 | 2 min 58 s | 3 MB |
+| EPOS-France | 307 | 6.4% | 0 | — | — |
+| NCEDC | 237 | 4.9% | 0 | — | — |
+| NOA | 171 | 3.5% | 0 | — | — |
+| GEOFON | 147 | 3.0% | 0 | — | — |
+| 9 others | 648 | 13.4% | 2 | — | 452 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

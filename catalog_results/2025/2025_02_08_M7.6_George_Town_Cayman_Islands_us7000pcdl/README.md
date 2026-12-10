@@ -11,36 +11,35 @@ Station coverage for the M7.6 George Town Cayman Islands earthquake. Colors iden
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 9, 2026 |
 | Candidate stations | 5,448 |
-| Stations with a usable record | 3,667 (67.3%) |
-| – downloaded in this search | 2,517 |
-| – already on disk | 1,150 |
-| No data at any data center | 1,433 (26.3%) |
-| Data center failed | 1 (0.0%) |
-| Never requested, or cut off | 347 (6.4%) |
+| Stations with a usable record | 3,963 (72.7%) |
+| – downloaded in this search | 296 |
+| – already on disk | 3,667 |
+| No data at any data center | 1,485 (27.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 733 |
-| From EarthScope | 1,393 (38.0%) |
-| From other data centers | 2,274 (62.0%), 14 centers |
-| Download time | 9 min 44 s with requests in progress; 29 min 6 s including waiting |
-| Longest data center | SCEDC, 5 min 31 s |
-| Longest single request | INGV, 2 min 7 s for waveforms from 200 stations |
-| Data received | 333 MB |
+| From EarthScope | 1,393 (35.2%) |
+| From other data centers | 2,570 (64.8%), 15 centers |
+| Download time | 3 min 2 s while data centers were working on requests; 4 min 13 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 3 min 1 s |
+| Single request that took longest | SCEDC, 29 s for instrument responses from 20 stations |
+| Data received | 3 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,393 | 38.0% | 25 | 2 min 11 s | 96 MB |
-| ORFEUS | 552 | 15.1% | 11 | 3 min 6 s | 61 MB |
-| INGV | 408 | 11.1% | 7 | 2 min 59 s | 36 MB |
-| EPOS-France | 298 | 8.1% | 43 | 1 min 6 s | 52 MB |
-| NCEDC | 214 | 5.8% | 26 | 4 min 10 s | 28 MB |
-| BGR | 169 | 4.6% | 1 | 7 s | 0 kB |
-| GEOFON | 137 | 3.7% | 5 | 1 min 31 s | 7 MB |
-| University of Bergen | 133 | 3.6% | 2 | 3 s | 1 MB |
-| SCEDC | 0 | 0.0% | 21 | 5 min 31 s | 39 MB |
-| 9 others | 363 | 9.9% | 14 | — | 13 MB |
+| EarthScope | 1,393 | 35.2% | 0 | — | — |
+| ORFEUS | 552 | 13.9% | 0 | — | — |
+| INGV | 408 | 10.3% | 0 | — | — |
+| EPOS-France | 298 | 7.5% | 0 | — | — |
+| SCEDC | 296 | 7.5% | 19 | 3 min 1 s | 3 MB |
+| NCEDC | 214 | 5.4% | 0 | — | — |
+| BGR | 169 | 4.3% | 0 | — | — |
+| GEOFON | 137 | 3.5% | 0 | — | — |
+| 9 others | 496 | 12.5% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

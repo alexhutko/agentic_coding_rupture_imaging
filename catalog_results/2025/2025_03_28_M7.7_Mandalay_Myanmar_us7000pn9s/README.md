@@ -11,28 +11,37 @@ Station coverage for the M7.7 Mandalay, Burma (Myanmar) earthquake. Colors ident
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 4,671 |
-| Stations with a usable record | 3,214 (68.8%) |
-| Stations without a usable record | 1,457 (31.2%) |
+| Stations with a usable record | 3,290 (70.4%) |
+| – downloaded in this search | 76 |
+| – already on disk | 3,214 |
+| No data at any data center | 1,381 (29.6%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,846 |
-| From EarthScope | 807 (25.1%) |
-| From other data centers | 2,407 (74.9%), 15 centers |
-| Download time | Not recorded for this search |
+| From EarthScope | 807 (24.5%) |
+| From other data centers | 2,483 (75.5%), 16 centers |
+| Download time | 48 s while data centers were working on requests; 3 min 20 s including time spent waiting for other earthquakes |
+| Data center that took longest | BGR, 47 s |
+| Single request that took longest | BGR, 45 s for seismograms from 102 stations |
+| Data received | 7 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 807 | 25.1% |
-| ORFEUS | 566 | 17.6% |
-| INGV | 420 | 13.1% |
-| EPOS-France | 336 | 10.5% |
-| GEOFON | 213 | 6.6% |
-| NOA | 168 | 5.2% |
-| University of Bergen | 134 | 4.2% |
-| KOERI | 124 | 3.9% |
-| 8 others | 446 | 13.9% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 807 | 24.5% | 0 | — | — |
+| ORFEUS | 566 | 17.2% | 0 | — | — |
+| INGV | 420 | 12.8% | 0 | — | — |
+| EPOS-France | 336 | 10.2% | 0 | — | — |
+| GEOFON | 213 | 6.5% | 0 | — | — |
+| NOA | 168 | 5.1% | 0 | — | — |
+| BGR | 154 | 4.7% | 2 | 47 s | 6 MB |
+| University of Bergen | 134 | 4.1% | 0 | — | — |
+| 9 others | 492 | 15.0% | 3 | — | 254 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

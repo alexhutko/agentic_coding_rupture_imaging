@@ -11,36 +11,35 @@ Station coverage for the M7.6 Aomori Prefecture, Japan earthquake. Colors identi
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 5 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 7,234 |
-| Stations with a usable record | 4,687 (64.8%) |
-| – downloaded in this search | 3,597 |
-| – already on disk | 1,090 |
-| No data at any data center | 1,956 (27.0%) |
-| Data center failed | 186 (2.6%) |
-| Never requested, or cut off | 405 (5.6%) |
+| Stations with a usable record | 5,004 (69.2%) |
+| – downloaded in this search | 317 |
+| – already on disk | 4,687 |
+| No data at any data center | 2,230 (30.8%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 781 |
-| From EarthScope | 2,254 (48.1%) |
-| From other data centers | 2,433 (51.9%), 15 centers |
-| Download time | 25 min 0 s with requests in progress; 37 min 41 s including waiting |
-| Longest data center | INGV, 20 min 59 s |
-| Longest single request | INGV, 4 min 59 s for waveforms from 200 stations |
-| Data received | 544 MB |
+| From EarthScope | 2,254 (45.0%) |
+| From other data centers | 2,750 (55.0%), 16 centers |
+| Download time | 2 min 45 s while data centers were working on requests; 7 min 37 s including time spent waiting for other earthquakes |
+| Data center that took longest | INGV, 2 min 41 s |
+| Single request that took longest | INGV, 2 min 11 s for seismograms from 200 stations |
+| Data received | 19 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 2,254 | 48.1% | 38 | 3 min 36 s | 214 MB |
-| ORFEUS | 546 | 11.6% | 13 | 2 min 33 s | 51 MB |
-| SCEDC | 309 | 6.6% | 48 | 9 min 8 s | 57 MB |
-| EPOS-France | 305 | 6.5% | 45 | 1 min 20 s | 71 MB |
-| NCEDC | 246 | 5.2% | 38 | 5 min 47 s | 37 MB |
-| NOA | 159 | 3.4% | 1 | 2 s | 0 kB |
-| BGR | 144 | 3.1% | 1 | 1 s | 0 kB |
-| GEOFON | 142 | 3.0% | 10 | 1 min 26 s | 9 MB |
-| INGV | 76 | 1.6% | 16 | 20 min 59 s | 75 MB |
-| 8 others | 506 | 10.8% | 15 | — | 30 MB |
+| EarthScope | 2,254 | 45.0% | 4 | 2 s | 0 kB |
+| ORFEUS | 546 | 10.9% | 0 | — | — |
+| INGV | 392 | 7.8% | 4 | 2 min 41 s | 19 MB |
+| SCEDC | 309 | 6.2% | 1 | under 1 s | 0 kB |
+| EPOS-France | 305 | 6.1% | 0 | — | — |
+| NCEDC | 246 | 4.9% | 1 | under 1 s | 0 kB |
+| NOA | 159 | 3.2% | 0 | — | — |
+| BGR | 144 | 2.9% | 0 | — | — |
+| 9 others | 649 | 13.0% | 2 | — | 43 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

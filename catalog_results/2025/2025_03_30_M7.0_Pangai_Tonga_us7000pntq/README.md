@@ -11,33 +11,33 @@ Station coverage for the M7.0 Pangai Tonga earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 3,002 |
-| Stations with a usable record | 2,158 (71.9%) |
-| – downloaded in this search | 1,768 |
-| – already on disk | 390 |
-| No data at any data center | 796 (26.5%) |
-| Data center failed | 48 (1.6%) |
+| Stations with a usable record | 2,160 (72.0%) |
+| – downloaded in this search | 2 |
+| – already on disk | 2,158 |
+| No data at any data center | 842 (28.0%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 238 |
-| From EarthScope | 1,634 (75.7%) |
-| From other data centers | 524 (24.3%), 5 centers |
-| Download time | 10 min 24 s with requests in progress; 11 min 14 s including waiting |
-| Longest data center | SCEDC, 9 min 34 s |
-| Longest single request | NCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 188 MB |
+| From EarthScope | 1,634 (75.6%) |
+| From other data centers | 526 (24.4%), 6 centers |
+| Download time | 3 s while data centers were working on requests; 5 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 2 s for seismograms from 48 stations |
+| Data received | 246 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,634 | 75.7% | 27 | 3 min 14 s | 118 MB |
-| SCEDC | 299 | 13.9% | 61 | 9 min 34 s | 49 MB |
-| NCEDC | 209 | 9.7% | 26 | 4 min 22 s | 21 MB |
-| GEOFON | 14 | 0.6% | 4 | 23 s | 100 kB |
-| INGV | 1 | 0.0% | 2 | 4 s | 0 kB |
+| EarthScope | 1,634 | 75.6% | 0 | — | — |
+| SCEDC | 299 | 13.8% | 0 | — | — |
+| NCEDC | 209 | 9.7% | 0 | — | — |
+| GEOFON | 14 | 0.6% | 0 | — | — |
+| AusPass | 2 | 0.1% | 2 | 3 s | 246 kB |
+| INGV | 1 | 0.0% | 0 | — | — |
 | University of Bergen | 1 | 0.0% | 0 | — | — |
-| 2 others | 0 | 0.0% | 3 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

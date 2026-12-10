@@ -11,35 +11,36 @@ Station coverage for the M7.4 Santiago Philippines earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,741 |
 | Stations with a usable record | 1,041 (59.8%) |
-| – downloaded in this search | 458 |
-| – already on disk | 583 |
-| No data at any data center | 523 (30.0%) |
-| Data center failed | 177 (10.2%) |
+| – downloaded in this search | 0 |
+| – already on disk | 1,041 |
+| No data at any data center | 700 (40.2%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 363 |
 | From EarthScope | 794 (76.3%) |
 | From other data centers | 247 (23.7%), 9 centers |
-| Download time | 2 min 9 s with requests in progress; 10 min 34 s including waiting |
-| Longest data center | KOERI, 1 min 55 s |
-| Longest single request | KOERI, 1 min 26 s for waveforms from 90 stations |
-| Data received | 60 MB |
+| Download time | 2 s while data centers were working on requests; 25 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 177 stations |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 794 | 76.3% | 12 | 1 min 4 s | 46 MB |
-| KOERI | 83 | 8.0% | 2 | 1 min 55 s | 9 MB |
-| University of Bergen | 52 | 5.0% | 2 | 3 s | 805 kB |
-| GEOFON | 50 | 4.8% | 4 | 30 s | 500 kB |
-| IPGP | 32 | 3.1% | 2 | 9 s | 2 MB |
-| EPOS-France | 12 | 1.2% | 2 | 5 s | 2 MB |
+| EarthScope | 794 | 76.3% | 0 | — | — |
+| KOERI | 83 | 8.0% | 0 | — | — |
+| University of Bergen | 52 | 5.0% | 0 | — | — |
+| GEOFON | 50 | 4.8% | 0 | — | — |
+| IPGP | 32 | 3.1% | 0 | — | — |
+| EPOS-France | 12 | 1.2% | 0 | — | — |
 | NOA | 11 | 1.1% | 0 | — | — |
 | ORFEUS | 3 | 0.3% | 0 | — | — |
-| 3 others | 4 | 0.4% | 4 | — | 0 kB |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 2 others | 4 | 0.4% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

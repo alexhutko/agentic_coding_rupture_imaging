@@ -11,29 +11,38 @@ Station coverage for the M7.3 Sand Point, Alaska earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 3 rounds |
 | Candidate stations | 6,250 |
-| Stations with a usable record | 797 (12.8%) |
-| Stations without a usable record | 5,453 (87.2%) |
+| Stations with a usable record | 4,207 (67.3%) |
+| – downloaded in this search | 3,410 |
+| – already on disk | 797 |
+| No data at any data center | 2,043 (32.7%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 549 |
-| From EarthScope | 195 (24.6%) |
-| From other data centers | 598 (75.4%), 8 centers |
+| From EarthScope | 1,480 (35.2%) |
+| From other data centers | 2,723 (64.8%), 15 centers |
 | Data center not recorded | 4 |
-| Download time | Not recorded for this search |
+| Download time | 12 min 37 s while data centers were working on requests; 14 min 23 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 10 min 6 s |
+| Single request that took longest | INGV, 4 min 1 s for seismograms from 200 stations |
+| Data received | 286 MB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 195 | 24.6% |
-| NOA | 148 | 18.7% |
-| University of Bergen | 119 | 15.0% |
-| BGR | 94 | 11.9% |
-| ETH Zurich | 80 | 10.1% |
-| IGN Spain | 63 | 7.9% |
-| LMU Munich | 49 | 6.2% |
-| NIEP | 36 | 4.5% |
-| 1 other | 9 | 1.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,480 | 35.2% | 76 | 10 min 6 s | 110 MB |
+| ORFEUS | 533 | 12.7% | 13 | 3 min 3 s | 41 MB |
+| INGV | 414 | 9.9% | 8 | 6 min 31 s | 36 MB |
+| EPOS-France | 330 | 7.9% | 23 | 27 s | 27 MB |
+| SCEDC | 314 | 7.5% | 24 | 4 min 13 s | 30 MB |
+| BGR | 164 | 3.9% | 3 | 1 min 0 s | 4 MB |
+| NOA | 148 | 3.5% | 1 | 1 s | 0 kB |
+| GEOFON | 142 | 3.4% | 9 | 1 min 30 s | 9 MB |
+| 8 others | 678 | 16.1% | 23 | — | 28 MB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude
