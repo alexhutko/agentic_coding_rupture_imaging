@@ -11,30 +11,27 @@ Station coverage for the M7.1 Banda Sea earthquake. Color gives the signed low-f
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 942 |
 | Stations with a usable record | 593 (63.0%) |
-| – downloaded in this search | 221 |
-| – already on disk | 372 |
+| – downloaded in this search | 0 |
+| – already on disk | 593 |
 | No data at any data center | 312 (33.1%) |
-| Data center failed | 37 (3.9%) |
+| The data center failed | 37 (3.9%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 12 |
 | From EarthScope | 533 (89.9%) |
 | From other data centers | 60 (10.1%), 3 centers |
-| Download time | 2 min 23 s with requests in progress; 5 min 52 s including waiting |
-| Longest data center | EarthScope, 2 min 21 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 31 MB |
+| Download time | Not recorded for this search |
 
-| Data center | Stations | Share | Requests | Time | Received |
-|---|---:|---:|---:|---:|---:|
-| EarthScope | 533 | 89.9% | 19 | 2 min 21 s | 31 MB |
-| EPOS-France | 43 | 7.3% | 0 | — | — |
-| GEOFON | 16 | 2.7% | 4 | 32 s | 130 kB |
-| INGV | 1 | 0.2% | 2 | 3 s | 0 kB |
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 533 | 89.9% |
+| EPOS-France | 43 | 7.3% |
+| GEOFON | 16 | 2.7% |
+| INGV | 1 | 0.2% |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

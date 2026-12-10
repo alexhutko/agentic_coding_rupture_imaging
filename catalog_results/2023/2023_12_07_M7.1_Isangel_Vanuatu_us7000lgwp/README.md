@@ -11,34 +11,35 @@ Station coverage for the M7.1 Isangel Vanuatu earthquake. Colors identify the re
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,569 |
-| Stations with a usable record | 1,074 (68.5%) |
-| – downloaded in this search | 745 |
-| – already on disk | 329 |
-| No data at any data center | 445 (28.4%) |
-| Data center failed | 50 (3.2%) |
+| Stations with a usable record | 1,075 (68.5%) |
+| – downloaded in this search | 1 |
+| – already on disk | 1,074 |
+| No data at any data center | 494 (31.5%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 147 |
 | From EarthScope | 632 (58.8%) |
-| From other data centers | 442 (41.2%), 7 centers |
-| Download time | 11 min 29 s with requests in progress; 54 min 2 s including waiting |
-| Longest data center | SCEDC, 8 min 46 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 108 MB |
+| From other data centers | 443 (41.2%), 8 centers |
+| Download time | 2 s while data centers were working on requests; 46 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 50 stations |
+| Data received | 42 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 632 | 58.8% | 13 | 1 min 3 s | 33 MB |
-| SCEDC | 266 | 24.8% | 53 | 8 min 46 s | 45 MB |
-| NCEDC | 155 | 14.4% | 32 | 5 min 30 s | 31 MB |
-| GEOFON | 16 | 1.5% | 2 | 30 s | 93 kB |
+| EarthScope | 632 | 58.8% | 0 | — | — |
+| SCEDC | 266 | 24.7% | 0 | — | — |
+| NCEDC | 155 | 14.4% | 0 | — | — |
+| GEOFON | 16 | 1.5% | 0 | — | — |
 | EPOS-France | 2 | 0.2% | 0 | — | — |
-| INGV | 1 | 0.1% | 2 | 4 s | 0 kB |
+| AusPass | 1 | 0.1% | 2 | 1 s | 42 kB |
+| INGV | 1 | 0.1% | 0 | — | — |
 | ORFEUS | 1 | 0.1% | 0 | — | — |
-| University of Bergen | 1 | 0.1% | 0 | — | — |
+| 1 other | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

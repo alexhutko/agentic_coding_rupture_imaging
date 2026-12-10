@@ -11,35 +11,35 @@ Station coverage for the M7.6 Gamut Philippines earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,618 |
-| Stations with a usable record | 936 (57.8%) |
-| – downloaded in this search | 545 |
-| – already on disk | 391 |
-| No data at any data center | 526 (32.5%) |
-| Data center failed | 156 (9.6%) |
+| Stations with a usable record | 973 (60.1%) |
+| – downloaded in this search | 37 |
+| – already on disk | 936 |
+| No data at any data center | 598 (37.0%) |
+| The data center failed | 47 (2.9%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 262 |
-| From EarthScope | 638 (68.2%) |
-| From other data centers | 298 (31.8%), 8 centers |
-| Download time | 2 min 25 s with requests in progress; 4 min 40 s including waiting |
-| Longest data center | EarthScope, 2 min 24 s |
-| Longest single request | KOERI, 1 min 10 s for waveforms from 98 stations |
-| Data received | 82 MB |
+| From EarthScope | 656 (67.4%) |
+| From other data centers | 317 (32.6%), 9 centers |
+| Download time | 34 s while data centers were working on requests; 40 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 33 s |
+| Single request that took longest | EarthScope, 22 s for seismograms from 94 stations |
+| Data received | 16 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 638 | 68.2% | 16 | 2 min 24 s | 69 MB |
-| KOERI | 82 | 8.8% | 2 | 1 min 34 s | 10 MB |
-| University of Bergen | 58 | 6.2% | 2 | 2 s | 92 kB |
-| EPOS-France | 57 | 6.1% | 0 | — | — |
-| GEOFON | 53 | 5.7% | 2 | 17 s | 3 MB |
-| NIEP | 28 | 3.0% | 0 | — | — |
-| NOA | 13 | 1.4% | 0 | — | — |
-| ORFEUS | 4 | 0.4% | 0 | — | — |
-| 2 others | 3 | 0.3% | 1 | — | 0 kB |
+| EarthScope | 656 | 67.4% | 6 | 33 s | 12 MB |
+| KOERI | 82 | 8.4% | 0 | — | — |
+| University of Bergen | 58 | 6.0% | 0 | — | — |
+| EPOS-France | 57 | 5.9% | 0 | — | — |
+| GEOFON | 53 | 5.4% | 0 | — | — |
+| NIEP | 28 | 2.9% | 0 | — | — |
+| AusPass | 19 | 2.0% | 2 | 6 s | 4 MB |
+| NOA | 13 | 1.3% | 0 | — | — |
+| 2 others | 7 | 0.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

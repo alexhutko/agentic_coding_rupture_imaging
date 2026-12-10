@@ -11,27 +11,35 @@ Station coverage for the M7.0 Port Olry Vanuatu earthquake. Colors identify the 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,183 |
-| Stations with a usable record | 36 (1.6%) |
-| Stations without a usable record | 2,147 (98.4%) |
+| Stations with a usable record | 1,574 (72.1%) |
+| – downloaded in this search | 1,538 |
+| – already on disk | 36 |
+| No data at any data center | 609 (27.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 16 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 36 (100.0%), 3 centers |
-| Download time | 2 min 31 s with requests in progress |
-| Longest data center | NCEDC, 1 min 13 s |
-| Longest single request | SCEDC, 20 s for responses from 80 stations |
-| Data received | 20 MB |
+| From EarthScope | 1,017 (64.6%) |
+| From other data centers | 557 (35.4%), 6 centers |
+| Download time | 4 min 5 s while data centers were working on requests; 8 min 2 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 3 min 53 s |
+| Single request that took longest | EarthScope, 1 min 0 s for seismograms from 200 stations |
+| Data received | 106 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| GEOFON | 27 | 75.0% | 19 | 41 s | 1 MB |
-| EPOS-France | 8 | 22.2% | 8 | 7 s | 540 kB |
-| INGV | 1 | 2.8% | 7 | 9 s | 60 kB |
-| NCEDC | 0 | 0.0% | 6 | 1 min 13 s | 6 MB |
-| 4 others | 0 | 0.0% | 22 | — | 12 MB |
+| EarthScope | 1,017 | 64.6% | 28 | 3 min 53 s | 67 MB |
+| SCEDC | 282 | 17.9% | 21 | 3 min 1 s | 16 MB |
+| NCEDC | 122 | 7.8% | 9 | 1 min 8 s | 9 MB |
+| AusPass | 117 | 7.4% | 2 | 16 s | 14 MB |
+| GEOFON | 27 | 1.7% | 0 | — | — |
+| EPOS-France | 8 | 0.5% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

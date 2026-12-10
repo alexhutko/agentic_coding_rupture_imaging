@@ -11,29 +11,37 @@ Station coverage for the M7.0 Java Indonesia earthquake. Colors identify the reg
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,331 |
-| Stations with a usable record | 125 (9.4%) |
-| Stations without a usable record | 1,206 (90.6%) |
+| Stations with a usable record | 671 (50.4%) |
+| – downloaded in this search | 546 |
+| – already on disk | 125 |
+| No data at any data center | 660 (49.6%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 50 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 125 (100.0%), 6 centers |
-| Download time | 1 min 51 s with requests in progress |
-| Longest data center | GEOFON, 1 min 38 s |
-| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
-| Data received | 17 MB |
+| From EarthScope | 444 (66.2%) |
+| From other data centers | 227 (33.8%), 7 centers |
+| Download time | 2 min 3 s while data centers were working on requests; 5 min 58 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 1 min 59 s |
+| Single request that took longest | KOERI, 52 s for seismograms from 160 stations |
+| Data received | 49 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EPOS-France | 56 | 44.8% | 11 | 17 s | 7 MB |
-| GEOFON | 28 | 22.4% | 33 | 1 min 38 s | 6 MB |
-| NOA | 18 | 14.4% | 3 | 11 s | 2 MB |
-| NIEP | 17 | 13.6% | 7 | 11 s | 1 MB |
-| INGV | 3 | 2.4% | 7 | 14 s | 111 kB |
-| ORFEUS | 3 | 2.4% | 9 | 11 s | 851 kB |
-| 3 others | 0 | 0.0% | 10 | — | 0 kB |
+| EarthScope | 444 | 66.2% | 17 | 1 min 59 s | 38 MB |
+| KOERI | 102 | 15.2% | 2 | 1 min 4 s | 11 MB |
+| EPOS-France | 56 | 8.3% | 0 | — | — |
+| GEOFON | 28 | 4.2% | 0 | — | — |
+| NOA | 18 | 2.7% | 0 | — | — |
+| NIEP | 17 | 2.5% | 0 | — | — |
+| INGV | 3 | 0.4% | 0 | — | — |
+| ORFEUS | 3 | 0.4% | 0 | — | — |
+| 1 other | 0 | 0.0% | 1 | under 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

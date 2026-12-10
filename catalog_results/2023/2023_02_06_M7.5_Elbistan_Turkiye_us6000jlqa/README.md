@@ -11,27 +11,38 @@ Station coverage for the M7.5 Elbistan, Kahramanmaras earthquake sequence earthq
 
 | Measure | Value |
 |---|---|
-| Search finished | December 2, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,161 |
 | Stations with a usable record | 1,365 (63.2%) |
-| Stations without a usable record | 796 (36.8%) |
+| – downloaded in this search | 0 |
+| – already on disk | 1,365 |
+| No data at any data center | 796 (36.8%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 760 |
 | From EarthScope | 1,016 (74.4%) |
 | From other data centers | 349 (25.6%), 7 centers |
-| Download time | Not recorded for this search |
+| Download time | 3 s while data centers were working on requests; 3 min 22 s including time spent waiting for other earthquakes |
+| Data center that took longest | KOERI, 1 s |
+| Single request that took longest | KOERI, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
-| Data center | Stations | Share |
-|---|---:|---:|
-| EarthScope | 1,016 | 74.4% |
-| IGN Spain | 97 | 7.1% |
-| EPOS-France | 84 | 6.2% |
-| University of Bergen | 77 | 5.6% |
-| GEOFON | 71 | 5.2% |
-| ORFEUS | 17 | 1.2% |
-| ETH Zurich | 2 | 0.1% |
-| INGV | 1 | 0.1% |
+| Data center | Stations | Share | Requests | Time | Received |
+|---|---:|---:|---:|---:|---:|
+| EarthScope | 1,016 | 74.4% | 0 | — | — |
+| IGN Spain | 97 | 7.1% | 0 | — | — |
+| EPOS-France | 84 | 6.2% | 0 | — | — |
+| University of Bergen | 77 | 5.6% | 0 | — | — |
+| GEOFON | 71 | 5.2% | 0 | — | — |
+| ORFEUS | 17 | 1.2% | 0 | — | — |
+| ETH Zurich | 2 | 0.1% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+| KOERI | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 1 other | 0 | 0.0% | 1 | 1 s | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

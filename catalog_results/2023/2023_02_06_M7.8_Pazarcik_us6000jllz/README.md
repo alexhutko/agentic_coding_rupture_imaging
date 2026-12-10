@@ -11,30 +11,37 @@ Station coverage for the M7.8 Pazarcik, Kahramanmaras earthquake sequence earthq
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,175 |
-| Stations with a usable record | 307 (14.1%) |
-| Stations without a usable record | 1,868 (85.9%) |
+| Stations with a usable record | 1,288 (59.2%) |
+| – downloaded in this search | 981 |
+| – already on disk | 307 |
+| No data at any data center | 887 (40.8%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 136 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 307 (100.0%), 7 centers |
-| Download time | 1 min 15 s with requests in progress |
-| Longest data center | University of Bergen, 40 s |
-| Longest single request | EarthScope, 20 s for waveforms from 80 stations |
-| Data received | 33 MB |
+| From EarthScope | 968 (75.2%) |
+| From other data centers | 320 (24.8%), 7 centers |
+| Download time | 3 min 54 s while data centers were working on requests; 8 min 42 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 3 min 17 s |
+| Single request that took longest | EarthScope, 44 s for seismograms from 200 stations |
+| Data received | 76 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| IGN Spain | 94 | 30.6% | 7 | 21 s | 7 MB |
-| EPOS-France | 86 | 28.0% | 14 | 24 s | 12 MB |
-| University of Bergen | 80 | 26.1% | 17 | 40 s | 7 MB |
-| GEOFON | 23 | 7.5% | 6 | 14 s | 3 MB |
-| ORFEUS | 21 | 6.8% | 7 | 17 s | 3 MB |
-| ETH Zurich | 2 | 0.7% | 8 | 5 s | 129 kB |
-| INGV | 1 | 0.3% | 4 | 11 s | 164 kB |
-| 6 others | 0 | 0.0% | 25 | — | 258 kB |
+| EarthScope | 968 | 75.2% | 28 | 3 min 17 s | 75 MB |
+| IGN Spain | 94 | 7.3% | 0 | — | — |
+| EPOS-France | 86 | 6.7% | 0 | — | — |
+| University of Bergen | 80 | 6.2% | 0 | — | — |
+| GEOFON | 36 | 2.8% | 6 | 42 s | 353 kB |
+| ORFEUS | 21 | 1.6% | 0 | — | — |
+| ETH Zurich | 2 | 0.2% | 0 | — | — |
+| INGV | 1 | 0.1% | 0 | — | — |
+| 2 others | 0 | 0.0% | 2 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

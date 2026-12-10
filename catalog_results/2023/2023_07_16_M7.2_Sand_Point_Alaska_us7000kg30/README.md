@@ -11,35 +11,35 @@ Station coverage for the M7.2 Sand Point, Alaska earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 6,447 |
-| Stations with a usable record | 3,907 (60.6%) |
-| – downloaded in this search | 2,827 |
-| – already on disk | 1,080 |
-| No data at any data center | 2,207 (34.2%) |
-| Data center failed | 0 (0.0%) |
-| Never requested, or cut off | 333 (5.2%) |
+| Stations with a usable record | 4,194 (65.1%) |
+| – downloaded in this search | 287 |
+| – already on disk | 3,907 |
+| No data at any data center | 2,253 (34.9%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 721 |
-| From EarthScope | 1,499 (38.4%) |
-| From other data centers | 2,408 (61.6%), 14 centers |
-| Download time | 11 min 8 s with requests in progress; 19 min 32 s including waiting |
-| Longest data center | EarthScope, 7 min 51 s |
-| Longest single request | INGV, 1 min 50 s for waveforms from 200 stations |
-| Data received | 357 MB |
+| From EarthScope | 1,499 (35.7%) |
+| From other data centers | 2,695 (64.3%), 15 centers |
+| Download time | 2 min 57 s while data centers were working on requests; 6 min 33 s including time spent waiting for other earthquakes |
+| Data center that took longest | SCEDC, 2 min 56 s |
+| Single request that took longest | SCEDC, 40 s for instrument responses from 20 stations |
+| Data received | 3 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,499 | 38.4% | 69 | 7 min 51 s | 151 MB |
-| ORFEUS | 538 | 13.8% | 11 | 2 min 29 s | 44 MB |
-| INGV | 379 | 9.7% | 10 | 4 min 44 s | 38 MB |
-| EPOS-France | 247 | 6.3% | 38 | 1 min 8 s | 52 MB |
-| NIEP | 166 | 4.2% | 1 | 1 s | 0 kB |
-| LMU Munich | 158 | 4.0% | 3 | 2 s | 0 kB |
-| BGR | 157 | 4.0% | 1 | 1 s | 0 kB |
-| NOA | 144 | 3.7% | 2 | 44 s | 5 MB |
-| 8 others | 619 | 15.8% | 59 | — | 67 MB |
+| EarthScope | 1,499 | 35.7% | 0 | — | — |
+| ORFEUS | 538 | 12.8% | 0 | — | — |
+| INGV | 379 | 9.0% | 0 | — | — |
+| SCEDC | 287 | 6.8% | 19 | 2 min 56 s | 3 MB |
+| EPOS-France | 247 | 5.9% | 0 | — | — |
+| NIEP | 166 | 4.0% | 0 | — | — |
+| LMU Munich | 158 | 3.8% | 0 | — | — |
+| BGR | 157 | 3.7% | 0 | — | — |
+| 8 others | 763 | 18.2% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

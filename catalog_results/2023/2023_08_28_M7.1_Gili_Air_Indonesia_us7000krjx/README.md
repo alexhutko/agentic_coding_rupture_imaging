@@ -11,33 +11,30 @@ Station coverage for the M7.1 Gili Air Indonesia earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026 |
+| Search finished | December 10, 2026 |
 | Candidate stations | 1,203 |
 | Stations with a usable record | 658 (54.7%) |
-| – downloaded in this search | 316 |
-| – already on disk | 342 |
+| – downloaded in this search | 0 |
+| – already on disk | 658 |
 | No data at any data center | 505 (42.0%) |
-| Data center failed | 40 (3.3%) |
+| The data center failed | 40 (3.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 207 |
 | From EarthScope | 502 (76.3%) |
 | From other data centers | 156 (23.7%), 6 centers |
-| Download time | 2 min 56 s with requests in progress; 9 min 22 s including waiting |
-| Longest data center | EarthScope, 2 min 47 s |
-| Longest single request | EarthScope, 1 min 0 s for waveforms from 200 stations |
-| Data received | 50 MB |
+| Download time | Not recorded for this search |
 
-| Data center | Stations | Share | Requests | Time | Received |
-|---|---:|---:|---:|---:|---:|
-| EarthScope | 502 | 76.3% | 27 | 2 min 47 s | 42 MB |
-| KOERI | 60 | 9.1% | 2 | 1 min 5 s | 7 MB |
-| EPOS-France | 41 | 6.2% | 0 | — | — |
-| GEOFON | 28 | 4.3% | 6 | 12 s | 1 MB |
-| NOA | 24 | 3.6% | 0 | — | — |
-| INGV | 2 | 0.3% | 2 | 4 s | 0 kB |
-| ORFEUS | 1 | 0.2% | 0 | — | — |
+| Data center | Stations | Share |
+|---|---:|---:|
+| EarthScope | 502 | 76.3% |
+| KOERI | 60 | 9.1% |
+| EPOS-France | 41 | 6.2% |
+| GEOFON | 28 | 4.3% |
+| NOA | 24 | 3.6% |
+| INGV | 2 | 0.3% |
+| ORFEUS | 1 | 0.2% |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

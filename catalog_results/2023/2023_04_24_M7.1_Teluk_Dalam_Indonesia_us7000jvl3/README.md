@@ -11,31 +11,37 @@ Station coverage for the M7.1 Teluk Dalam Indonesia earthquake. Colors identify 
 
 | Measure | Value |
 |---|---|
-| Search finished | December 3, 2026 |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 3,262 |
-| Stations with a usable record | 956 (29.3%) |
-| Stations without a usable record | 2,306 (70.7%) |
+| Stations with a usable record | 2,066 (63.3%) |
+| – downloaded in this search | 1,110 |
+| – already on disk | 956 |
+| No data at any data center | 1,188 (36.4%) |
+| The data center failed | 7 (0.2%) |
+| Never requested, or cut off | 1 (0.0%) |
 | Stations used in the images | 636 |
-| From EarthScope | 0 (0.0%) |
-| From other data centers | 956 (100.0%), 9 centers |
-| Download time | 3 min 35 s with requests in progress |
-| Longest data center | GEOFON, 1 min 10 s |
-| Longest single request | INGV, 40 s for waveforms from 80 stations |
-| Data received | 88 MB |
+| From EarthScope | 500 (24.2%) |
+| From other data centers | 1,566 (75.8%), 12 centers |
+| Download time | 4 min 33 s while data centers were working on requests; 6 min 33 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 3 min 17 s |
+| Single request that took longest | INGV, 2 min 20 s for seismograms from 200 stations |
+| Data received | 98 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| NIEP | 181 | 18.9% | 15 | 1 min 7 s | 13 MB |
-| NOA | 172 | 18.0% | 21 | 57 s | 18 MB |
-| LMU Munich | 144 | 15.1% | 14 | 35 s | 11 MB |
-| University of Bergen | 112 | 11.7% | 13 | 42 s | 9 MB |
-| BGR | 94 | 9.8% | 10 | 31 s | 6 MB |
-| GEOFON | 89 | 9.3% | 14 | 1 min 10 s | 9 MB |
-| ORFEUS | 78 | 8.2% | 18 | 44 s | 8 MB |
-| EPOS-France | 62 | 6.5% | 12 | 18 s | 7 MB |
-| 5 others | 24 | 2.5% | 19 | — | 8 MB |
+| EarthScope | 500 | 24.2% | 30 | 3 min 17 s | 44 MB |
+| INGV | 354 | 17.1% | 9 | 2 min 55 s | 26 MB |
+| NIEP | 181 | 8.8% | 6 | 4 s | 1 kB |
+| NOA | 172 | 8.3% | 0 | — | — |
+| LMU Munich | 144 | 7.0% | 0 | — | — |
+| AusPass | 126 | 6.1% | 6 | 12 s | 15 MB |
+| University of Bergen | 112 | 5.4% | 0 | — | — |
+| GEOFON | 110 | 5.3% | 8 | 53 s | 1 MB |
+| 5 others | 367 | 17.8% | 2 | — | 11 MB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+
+**The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
 
 ## W-phase magnitude

@@ -11,33 +11,33 @@ Station coverage for the M7.2 Houma Tonga earthquake. Colors identify the region
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,650 |
-| Stations with a usable record | 1,759 (66.4%) |
-| – downloaded in this search | 1,269 |
-| – already on disk | 490 |
-| No data at any data center | 691 (26.1%) |
-| Data center failed | 200 (7.5%) |
+| Stations with a usable record | 1,875 (70.8%) |
+| – downloaded in this search | 116 |
+| – already on disk | 1,759 |
+| No data at any data center | 775 (29.2%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 294 |
-| From EarthScope | 1,301 (74.0%) |
-| From other data centers | 458 (26.0%), 5 centers |
-| Download time | 11 min 35 s with requests in progress; 35 min 10 s including waiting |
-| Longest data center | SCEDC, 10 min 28 s |
-| Longest single request | SCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 162 MB |
+| From EarthScope | 1,301 (69.4%) |
+| From other data centers | 574 (30.6%), 6 centers |
+| Download time | 44 s while data centers were working on requests; 1 min 9 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 44 s |
+| Single request that took longest | AusPass, 30 s for seismograms from 200 stations |
+| Data received | 15 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,301 | 74.0% | 21 | 2 min 4 s | 80 MB |
-| SCEDC | 300 | 17.1% | 68 | 10 min 28 s | 54 MB |
-| NCEDC | 139 | 7.9% | 27 | 4 min 37 s | 29 MB |
-| GEOFON | 15 | 0.9% | 4 | 5 s | 111 kB |
+| EarthScope | 1,301 | 69.4% | 0 | — | — |
+| SCEDC | 300 | 16.0% | 0 | — | — |
+| NCEDC | 139 | 7.4% | 0 | — | — |
+| AusPass | 116 | 6.2% | 2 | 44 s | 15 MB |
+| GEOFON | 15 | 0.8% | 0 | — | — |
 | EPOS-France | 3 | 0.2% | 0 | — | — |
 | University of Bergen | 1 | 0.1% | 0 | — | — |
-| 2 others | 0 | 0.0% | 3 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
