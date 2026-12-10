@@ -15,20 +15,20 @@ Each page starts with maps from the three methods, summed over the whole rupture
 ## Status
 
 ```text
-RUPTURE IMAGING   2026-12-10 06:10:00 UTC
+RUPTURE IMAGING   2026-12-10 06:20:00 UTC
 Codex dollars, est.    $922.92 cumulative | cap $1000 | Astra 6.2
 Codex time, est.       max/standard 27.24 h | xhigh/fast 0.08 h | xhigh/standard 4.50 h
-Claude, at API prices  $51.61 | 1.49 h active | since 2026-12-08
-Local CPU              591.3306 core-h | now 12.5 busy | peak 51.9 | cap 50
-CPU allocation         16 reserved (5 nice + 11 non-nice) | 50.0 available incl. reserved
+Claude, at API prices  $54.84 | 1.57 h active | since 2026-12-08
+Local CPU              592.7195 core-h | now 4.0 busy | peak 51.9 | cap 50
+CPU allocation         7 reserved (4 nice + 3 non-nice) | 50.0 available incl. reserved
 Local memory peak      119.60 GB | cap 500 GB
-Project disk           468.33 GB | cap 500 GB
+Project disk           468.69 GB | cap 500 GB
 Phase                  Full catalog published. The six-minute download test and six-event
                        calibration review are complete.
 Native BP rebuild      401/401 completed | 395 imaged | 6 insufficient recordings | 0
                        execution errors
 BP, MUSIC and CS        Full-resolution catalog 401/401 outcomes | 401 verified on GitHub
-BP archive on GitHub   395/401 earthquakes imaged | 9,562 figures | 2,198 movies | rebuilt
+BP archive on GitHub   395/401 earthquakes imaged | 9,598 figures | 2,207 movies | rebuilt
                        edition
 Current constraint     All six reference earthquakes have calibration outcomes on two
                        arrays. The catalog and validation pages are available for review.
