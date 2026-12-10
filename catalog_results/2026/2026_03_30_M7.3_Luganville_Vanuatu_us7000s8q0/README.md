@@ -11,32 +11,32 @@ Station coverage for the M7.3 Luganville Vanuatu earthquake. Colors identify the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 2,379 |
 | Stations with a usable record | 1,671 (70.2%) |
-| – downloaded in this search | 1,343 |
-| – already on disk | 328 |
+| – downloaded in this search | 0 |
+| – already on disk | 1,671 |
 | No data at any data center | 548 (23.0%) |
-| Data center failed | 160 (6.7%) |
+| The data center failed | 160 (6.7%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 227 |
 | From EarthScope | 1,090 (65.2%) |
 | From other data centers | 581 (34.8%), 4 centers |
-| Download time | 9 min 18 s with requests in progress; 26 min 46 s including waiting |
-| Longest data center | SCEDC, 7 min 45 s |
-| Longest single request | NCEDC, 1 min 40 s for responses from 200 stations |
-| Data received | 152 MB |
+| Download time | 3 s while data centers were working on requests; 5 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 3 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 80 stations |
+| Data received | 1 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,090 | 65.2% | 18 | 1 min 13 s | 72 MB |
-| SCEDC | 316 | 18.9% | 52 | 7 min 45 s | 48 MB |
-| NCEDC | 254 | 15.2% | 34 | 4 min 55 s | 32 MB |
-| GEOFON | 10 | 0.6% | 2 | 22 s | 80 kB |
-| EPOS-France | 1 | 0.1% | 1 | 1 s | 0 kB |
-| 2 others | 0 | 0.0% | 3 | — | 0 kB |
+| EarthScope | 1,090 | 65.2% | 0 | — | — |
+| SCEDC | 316 | 18.9% | 0 | — | — |
+| NCEDC | 254 | 15.2% | 0 | — | — |
+| GEOFON | 10 | 0.6% | 0 | — | — |
+| EPOS-France | 1 | 0.1% | 0 | — | — |
+| AusPass | 0 | 0.0% | 3 | 3 s | 1 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

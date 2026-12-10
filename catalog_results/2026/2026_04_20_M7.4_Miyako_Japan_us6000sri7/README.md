@@ -11,35 +11,36 @@ Station coverage for the M7.4 Miyako Japan earthquake. Colors identify the regio
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 5 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 7,081 |
-| Stations with a usable record | 4,871 (68.8%) |
-| – downloaded in this search | 3,789 |
-| – already on disk | 1,082 |
-| No data at any data center | 2,054 (29.0%) |
-| Data center failed | 156 (2.2%) |
+| Stations with a usable record | 4,872 (68.8%) |
+| – downloaded in this search | 1 |
+| – already on disk | 4,871 |
+| No data at any data center | 2,209 (31.2%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 597 |
 | From EarthScope | 2,157 (44.3%) |
-| From other data centers | 2,714 (55.7%), 13 centers |
-| Download time | 20 min 13 s with requests in progress; 27 min 36 s including waiting |
-| Longest data center | INGV, 16 min 37 s |
-| Longest single request | INGV, 4 min 59 s for waveforms from 200 stations |
-| Data received | 467 MB |
+| From other data centers | 2,715 (55.7%), 14 centers |
+| Download time | 2 s while data centers were working on requests; 7 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 2 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 156 stations |
+| Data received | 39 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 2,157 | 44.3% | 40 | 3 min 30 s | 190 MB |
-| ORFEUS | 554 | 11.4% | 11 | 3 min 20 s | 48 MB |
-| INGV | 384 | 7.9% | 13 | 16 min 37 s | 63 MB |
-| SCEDC | 319 | 6.5% | 47 | 8 min 16 s | 47 MB |
-| EPOS-France | 284 | 5.8% | 44 | 1 min 21 s | 61 MB |
-| NCEDC | 261 | 5.4% | 35 | 5 min 0 s | 33 MB |
-| BGR | 147 | 3.0% | 1 | 1 s | 0 kB |
+| EarthScope | 2,157 | 44.3% | 0 | — | — |
+| ORFEUS | 554 | 11.4% | 0 | — | — |
+| INGV | 384 | 7.9% | 0 | — | — |
+| SCEDC | 319 | 6.5% | 0 | — | — |
+| EPOS-France | 284 | 5.8% | 0 | — | — |
+| NCEDC | 261 | 5.4% | 0 | — | — |
+| BGR | 147 | 3.0% | 0 | — | — |
 | NOA | 146 | 3.0% | 0 | — | — |
-| 7 others | 619 | 12.7% | 23 | — | 24 MB |
+| AusPass | 1 | 0.0% | 2 | 2 s | 39 kB |
+| 6 others | 619 | 12.7% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

@@ -11,35 +11,36 @@ Station coverage for the M7.2 San Felipe Venezuela earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 6,939 |
 | Stations with a usable record | 4,768 (68.7%) |
-| – downloaded in this search | 3,580 |
-| – already on disk | 1,188 |
-| No data at any data center | 2,170 (31.3%) |
-| Data center failed | 1 (0.0%) |
+| – downloaded in this search | 0 |
+| – already on disk | 4,768 |
+| No data at any data center | 2,171 (31.3%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 739 |
 | From EarthScope | 2,086 (43.8%) |
 | From other data centers | 2,682 (56.2%), 16 centers |
-| Download time | 18 min 16 s with requests in progress; 34 min 17 s including waiting |
-| Longest data center | INGV, 9 min 32 s |
-| Longest single request | INGV, 3 min 10 s for waveforms from 200 stations |
-| Data received | 420 MB |
+| Download time | 1 s while data centers were working on requests; 5 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 1 station |
+| Data received | 0 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 2,086 | 43.8% | 42 | 3 min 50 s | 173 MB |
-| ORFEUS | 531 | 11.1% | 9 | 2 min 35 s | 45 MB |
-| INGV | 400 | 8.4% | 12 | 9 min 32 s | 52 MB |
-| SCEDC | 318 | 6.7% | 52 | 8 min 15 s | 56 MB |
-| EPOS-France | 302 | 6.3% | 36 | 59 s | 44 MB |
-| NCEDC | 253 | 5.3% | 35 | 5 min 51 s | 35 MB |
-| BGR | 144 | 3.0% | 1 | 4 s | 0 kB |
-| NOA | 139 | 2.9% | 1 | 2 s | 0 kB |
-| 9 others | 595 | 12.5% | 18 | — | 15 MB |
+| EarthScope | 2,086 | 43.8% | 0 | — | — |
+| ORFEUS | 531 | 11.1% | 0 | — | — |
+| INGV | 400 | 8.4% | 0 | — | — |
+| SCEDC | 318 | 6.7% | 0 | — | — |
+| EPOS-France | 302 | 6.3% | 0 | — | — |
+| NCEDC | 253 | 5.3% | 0 | — | — |
+| BGR | 144 | 3.0% | 0 | — | — |
+| NOA | 139 | 2.9% | 0 | — | — |
+| AusPass | 0 | 0.0% | 1 | 1 s | 0 kB |
+| 9 others | 595 | 12.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

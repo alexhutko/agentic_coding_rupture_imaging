@@ -11,35 +11,36 @@ Station coverage for the M7.3 Puerto Madero Mexico earthquake. Colors identify t
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 4,491 |
 | Stations with a usable record | 3,294 (73.3%) |
-| – downloaded in this search | 2,326 |
-| – already on disk | 968 |
+| – downloaded in this search | 0 |
+| – already on disk | 3,294 |
 | No data at any data center | 1,195 (26.6%) |
-| Data center failed | 2 (0.0%) |
+| The data center failed | 2 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 557 |
 | From EarthScope | 1,447 (43.9%) |
 | From other data centers | 1,847 (56.1%), 13 centers |
-| Download time | 10 min 39 s with requests in progress; 27 min 59 s including waiting |
-| Longest data center | NCEDC, 5 min 29 s |
-| Longest single request | INGV, 1 min 48 s for waveforms from 123 stations |
-| Data received | 262 MB |
+| Download time | 5 s while data centers were working on requests; 7 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 5 s |
+| Single request that took longest | AusPass, 4 s for seismograms from 2 stations |
+| Data received | 1 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 1,447 | 43.9% | 26 | 2 min 23 s | 94 MB |
-| ORFEUS | 523 | 15.9% | 10 | 2 min 19 s | 40 MB |
-| EPOS-France | 321 | 9.7% | 36 | 1 min 3 s | 51 MB |
-| NCEDC | 258 | 7.8% | 34 | 5 min 29 s | 32 MB |
-| BGR | 141 | 4.3% | 3 | 41 s | 5 MB |
-| SCEDC | 139 | 4.2% | 31 | 5 min 7 s | 26 MB |
-| University of Bergen | 129 | 3.9% | 2 | 3 s | 961 kB |
-| GEOFON | 89 | 2.7% | 4 | 4 s | 683 kB |
-| 7 others | 247 | 7.5% | 12 | — | 12 MB |
+| EarthScope | 1,447 | 43.9% | 0 | — | — |
+| ORFEUS | 523 | 15.9% | 0 | — | — |
+| EPOS-France | 321 | 9.7% | 0 | — | — |
+| NCEDC | 258 | 7.8% | 0 | — | — |
+| BGR | 141 | 4.3% | 0 | — | — |
+| SCEDC | 139 | 4.2% | 0 | — | — |
+| University of Bergen | 129 | 3.9% | 0 | — | — |
+| GEOFON | 89 | 2.7% | 0 | — | — |
+| AusPass | 0 | 0.0% | 3 | 5 s | 1 kB |
+| 6 others | 247 | 7.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

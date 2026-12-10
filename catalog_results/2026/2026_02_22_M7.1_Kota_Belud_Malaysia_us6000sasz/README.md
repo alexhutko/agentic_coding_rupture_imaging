@@ -11,35 +11,36 @@ Station coverage for the M7.1 Kota Belud Malaysia earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 3 passes |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 2,407 |
-| Stations with a usable record | 1,336 (55.5%) |
-| – downloaded in this search | 484 |
-| – already on disk | 852 |
-| No data at any data center | 869 (36.1%) |
-| Data center failed | 192 (8.0%) |
+| Stations with a usable record | 1,337 (55.5%) |
+| – downloaded in this search | 1 |
+| – already on disk | 1,336 |
+| No data at any data center | 1,039 (43.2%) |
+| The data center failed | 21 (0.9%) |
 | Never requested, or cut off | 10 (0.4%) |
 | Stations used in the images | 555 |
 | From EarthScope | 774 (57.9%) |
-| From other data centers | 562 (42.1%), 9 centers |
-| Download time | 6 min 35 s with requests in progress; 21 min 59 s including waiting |
-| Longest data center | KOERI, 6 min 13 s |
-| Longest single request | KOERI, 2 min 36 s for waveforms from 200 stations |
-| Data received | 91 MB |
+| From other data centers | 563 (42.1%), 10 centers |
+| Download time | 5 s while data centers were working on requests; 6 s including time spent waiting for other earthquakes |
+| Data center that took longest | LMU Munich, 3 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 171 stations |
+| Data received | 40 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 774 | 57.9% | 14 | 59 s | 48 MB |
-| NOA | 137 | 10.3% | 1 | 1 s | 0 kB |
-| KOERI | 120 | 9.0% | 8 | 6 min 13 s | 39 MB |
-| NIEP | 96 | 7.2% | 1 | 1 s | 0 kB |
-| GEOFON | 65 | 4.9% | 7 | 32 s | 3 MB |
-| University of Bergen | 65 | 4.9% | 2 | 3 s | 782 kB |
-| EPOS-France | 55 | 4.1% | 1 | under 1 s | 0 kB |
+| EarthScope | 774 | 57.9% | 0 | — | — |
+| NOA | 137 | 10.2% | 0 | — | — |
+| KOERI | 120 | 9.0% | 0 | — | — |
+| NIEP | 96 | 7.2% | 0 | — | — |
+| GEOFON | 65 | 4.9% | 0 | — | — |
+| University of Bergen | 65 | 4.9% | 0 | — | — |
+| EPOS-France | 55 | 4.1% | 0 | — | — |
 | ORFEUS | 11 | 0.8% | 0 | — | — |
-| 3 others | 13 | 1.0% | 13 | — | 225 kB |
+| LMU Munich | 6 | 0.4% | 6 | 3 s | 1 kB |
+| 2 others | 8 | 0.6% | 2 | — | 39 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

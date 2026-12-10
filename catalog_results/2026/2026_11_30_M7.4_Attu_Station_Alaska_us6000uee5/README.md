@@ -11,35 +11,35 @@ Station coverage for the M7.4 Attu Station Alaska earthquake. Colors identify th
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 7,242 |
-| Stations with a usable record | 4,819 (66.5%) |
-| – downloaded in this search | 3,276 |
-| – already on disk | 1,543 |
-| No data at any data center | 2,382 (32.9%) |
-| Data center failed | 41 (0.6%) |
+| Stations with a usable record | 4,823 (66.6%) |
+| – downloaded in this search | 4 |
+| – already on disk | 4,819 |
+| No data at any data center | 2,399 (33.1%) |
+| The data center failed | 20 (0.3%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,008 |
-| From EarthScope | 2,093 (43.4%) |
-| From other data centers | 2,726 (56.6%), 15 centers |
-| Download time | 15 min 47 s with requests in progress; 16 min 41 s including waiting |
-| Longest data center | SCEDC, 8 min 24 s |
-| Longest single request | INGV, 3 min 54 s for waveforms from 200 stations |
-| Data received | 412 MB |
+| From EarthScope | 2,097 (43.5%) |
+| From other data centers | 2,726 (56.5%), 15 centers |
+| Download time | 8 s while data centers were working on requests; 17 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 7 s |
+| Single request that took longest | EarthScope, 4 s for seismograms from 11 stations |
+| Data received | 582 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 2,093 | 43.4% | 75 | 6 min 2 s | 179 MB |
-| ORFEUS | 581 | 12.1% | 10 | 3 min 12 s | 42 MB |
-| INGV | 406 | 8.4% | 9 | 4 min 27 s | 34 MB |
-| SCEDC | 313 | 6.5% | 55 | 8 min 24 s | 53 MB |
-| EPOS-France | 301 | 6.2% | 33 | 1 min 1 s | 40 MB |
-| NCEDC | 265 | 5.5% | 38 | 5 min 3 s | 42 MB |
-| NOA | 134 | 2.8% | 1 | 1 s | 0 kB |
-| KOERI | 128 | 2.7% | 4 | 3 min 30 s | 17 MB |
-| 9 others | 598 | 12.4% | 24 | — | 5 MB |
+| EarthScope | 2,097 | 43.5% | 5 | 7 s | 582 kB |
+| ORFEUS | 581 | 12.0% | 0 | — | — |
+| INGV | 406 | 8.4% | 0 | — | — |
+| SCEDC | 313 | 6.5% | 0 | — | — |
+| EPOS-France | 301 | 6.2% | 0 | — | — |
+| NCEDC | 265 | 5.5% | 0 | — | — |
+| NOA | 134 | 2.8% | 0 | — | — |
+| KOERI | 128 | 2.7% | 0 | — | — |
+| 9 others | 598 | 12.4% | 3 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

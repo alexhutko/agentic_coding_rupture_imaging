@@ -11,35 +11,35 @@ Station coverage for the M7.7 Pitaloza Arriba Panama earthquake. Colors identify
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 5 passes |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 5,954 |
-| Stations with a usable record | 4,282 (71.9%) |
-| – downloaded in this search | 3,116 |
-| – already on disk | 1,166 |
-| No data at any data center | 1,449 (24.3%) |
-| Data center failed | 159 (2.7%) |
+| Stations with a usable record | 4,289 (72.0%) |
+| – downloaded in this search | 7 |
+| – already on disk | 4,282 |
+| No data at any data center | 1,457 (24.5%) |
+| The data center failed | 144 (2.4%) |
 | Never requested, or cut off | 64 (1.1%) |
 | Stations used in the images | 718 |
-| From EarthScope | 2,049 (47.9%) |
+| From EarthScope | 2,056 (47.9%) |
 | From other data centers | 2,233 (52.1%), 13 centers |
-| Download time | 17 min 45 s with requests in progress; 19 min 36 s including waiting |
-| Longest data center | INGV, 11 min 1 s |
-| Longest single request | INGV, 3 min 6 s for waveforms from 200 stations |
-| Data received | 475 MB |
+| Download time | 10 s while data centers were working on requests; 1 min 19 s including time spent waiting for other earthquakes |
+| Data center that took longest | EarthScope, 7 s |
+| Single request that took longest | EarthScope, 4 s for seismograms from 6 stations |
+| Data received | 3 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 2,049 | 47.9% | 76 | 7 min 32 s | 195 MB |
-| ORFEUS | 550 | 12.8% | 11 | 3 min 15 s | 48 MB |
-| INGV | 335 | 7.8% | 15 | 11 min 1 s | 64 MB |
-| SCEDC | 315 | 7.4% | 47 | 7 min 30 s | 57 MB |
-| EPOS-France | 302 | 7.1% | 32 | 59 s | 50 MB |
-| NCEDC | 265 | 6.2% | 38 | 5 min 25 s | 43 MB |
-| University of Bergen | 129 | 3.0% | 4 | 8 s | 1 MB |
-| BGR | 115 | 2.7% | 1 | 1 s | 0 kB |
-| 10 others | 222 | 5.2% | 41 | — | 17 MB |
+| EarthScope | 2,056 | 47.9% | 5 | 7 s | 761 kB |
+| ORFEUS | 550 | 12.8% | 0 | — | — |
+| INGV | 335 | 7.8% | 0 | — | — |
+| SCEDC | 315 | 7.3% | 0 | — | — |
+| EPOS-France | 302 | 7.0% | 0 | — | — |
+| NCEDC | 265 | 6.2% | 0 | — | — |
+| University of Bergen | 129 | 3.0% | 0 | — | — |
+| BGR | 115 | 2.7% | 0 | — | — |
+| 9 others | 222 | 5.2% | 13 | — | 2 MB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

@@ -11,36 +11,35 @@ Station coverage for the M7.5 Catia La Mar Venezuela earthquake. Color gives the
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026, after 2 rounds |
 | Candidate stations | 6,970 |
-| Stations with a usable record | 3,809 (54.6%) |
-| – downloaded in this search | 1,166 |
-| – already on disk | 2,643 |
-| No data at any data center | 2,023 (29.0%) |
-| Data center failed | 1 (0.0%) |
-| Never requested, or cut off | 1,137 (16.3%) |
+| Stations with a usable record | 4,785 (68.7%) |
+| – downloaded in this search | 976 |
+| – already on disk | 3,809 |
+| No data at any data center | 2,185 (31.3%) |
+| The data center failed | 0 (0.0%) |
+| Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 35 |
-| From EarthScope | 2,088 (54.8%) |
-| From other data centers | 1,721 (45.2%), 14 centers |
-| Download time | 10 min 0 s with requests in progress; 12 min 32 s including waiting |
-| Longest data center | INGV, 6 min 14 s |
-| Longest single request | INGV, 3 min 52 s for waveforms from 200 stations |
-| Data received | 220 MB |
+| From EarthScope | 2,088 (43.6%) |
+| From other data centers | 2,697 (56.4%), 17 centers |
+| Download time | 4 min 42 s while data centers were working on requests; 7 min 51 s including time spent waiting for other earthquakes |
+| Data center that took longest | INGV, 4 min 33 s |
+| Single request that took longest | INGV, 4 min 19 s for seismograms from 200 stations |
+| Data received | 45 MB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 2,088 | 54.8% | 12 | 53 s | 76 MB |
-| ORFEUS | 532 | 14.0% | 6 | 1 min 27 s | 16 MB |
-| EPOS-France | 303 | 8.0% | 33 | 1 min 6 s | 49 MB |
-| BGR | 144 | 3.8% | 1 | 2 s | 0 kB |
-| NOA | 140 | 3.7% | 0 | — | — |
-| GEOFON | 136 | 3.6% | 3 | 5 s | 1 MB |
-| University of Bergen | 131 | 3.4% | 0 | — | — |
-| NIEP | 91 | 2.4% | 1 | 2 s | 0 kB |
-| INGV | 0 | 0.0% | 3 | 6 min 14 s | 16 MB |
-| 9 others | 244 | 6.4% | 25 | — | 62 MB |
+| EarthScope | 2,088 | 43.6% | 6 | 2 s | 0 kB |
+| ORFEUS | 532 | 11.1% | 0 | — | — |
+| INGV | 404 | 8.4% | 7 | 4 min 33 s | 35 MB |
+| SCEDC | 319 | 6.7% | 20 | 3 min 0 s | 3 MB |
+| EPOS-France | 303 | 6.3% | 0 | — | — |
+| NCEDC | 253 | 5.3% | 14 | 2 min 20 s | 7 MB |
+| BGR | 144 | 3.0% | 0 | — | — |
+| NOA | 140 | 2.9% | 0 | — | — |
+| 11 others | 602 | 12.6% | 3 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

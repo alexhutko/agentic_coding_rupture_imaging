@@ -11,35 +11,36 @@ Station coverage for the M7.4 San Jose del Palmar Colombia earthquake. Colors id
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 4 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 6,211 |
 | Stations with a usable record | 4,534 (73.0%) |
-| – downloaded in this search | 3,619 |
-| – already on disk | 915 |
-| No data at any data center | 1,670 (26.9%) |
-| Data center failed | 7 (0.1%) |
+| – downloaded in this search | 0 |
+| – already on disk | 4,534 |
+| No data at any data center | 1,673 (26.9%) |
+| The data center failed | 4 (0.1%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 598 |
 | From EarthScope | 2,146 (47.3%) |
 | From other data centers | 2,388 (52.7%), 13 centers |
-| Download time | 18 min 10 s with requests in progress; 36 min 47 s including waiting |
-| Longest data center | INGV, 9 min 41 s |
-| Longest single request | INGV, 3 min 41 s for waveforms from 200 stations |
-| Data received | 443 MB |
+| Download time | 3 s while data centers were working on requests; 10 s including time spent waiting for other earthquakes |
+| Data center that took longest | NIEP, 2 s |
+| Single request that took longest | NIEP, 1 s for seismograms from 4 stations |
+| Data received | 1 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 2,146 | 47.3% | 45 | 6 min 10 s | 177 MB |
-| ORFEUS | 533 | 11.8% | 11 | 3 min 18 s | 45 MB |
-| INGV | 409 | 9.0% | 12 | 9 min 41 s | 57 MB |
-| SCEDC | 313 | 6.9% | 54 | 8 min 28 s | 55 MB |
-| EPOS-France | 298 | 6.6% | 46 | 1 min 4 s | 64 MB |
-| NCEDC | 258 | 5.7% | 37 | 5 min 12 s | 40 MB |
-| BGR | 147 | 3.2% | 1 | 2 s | 0 kB |
-| University of Bergen | 125 | 2.8% | 2 | 4 s | 1 MB |
-| 9 others | 305 | 6.7% | 26 | — | 3 MB |
+| EarthScope | 2,146 | 47.3% | 0 | — | — |
+| ORFEUS | 533 | 11.8% | 0 | — | — |
+| INGV | 409 | 9.0% | 0 | — | — |
+| SCEDC | 313 | 6.9% | 0 | — | — |
+| EPOS-France | 298 | 6.6% | 0 | — | — |
+| NCEDC | 258 | 5.7% | 0 | — | — |
+| BGR | 147 | 3.2% | 0 | — | — |
+| University of Bergen | 125 | 2.8% | 0 | — | — |
+| NIEP | 0 | 0.0% | 3 | 2 s | 1 kB |
+| 7 others | 305 | 6.7% | 1 | — | 0 kB |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->

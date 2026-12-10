@@ -11,35 +11,36 @@ Station coverage for the M7.0 Nagqu China earthquake. Colors identify the region
 
 | Measure | Value |
 |---|---|
-| Search finished | December 9, 2026, after 2 passes |
+| Search finished | December 10, 2026 |
 | Candidate stations | 4,836 |
-| Stations with a usable record | 3,235 (66.9%) |
-| – downloaded in this search | 1,816 |
-| – already on disk | 1,419 |
-| No data at any data center | 1,584 (32.8%) |
-| Data center failed | 17 (0.4%) |
+| Stations with a usable record | 3,236 (66.9%) |
+| – downloaded in this search | 1 |
+| – already on disk | 3,235 |
+| No data at any data center | 1,600 (33.1%) |
+| The data center failed | 0 (0.0%) |
 | Never requested, or cut off | 0 (0.0%) |
 | Stations used in the images | 1,019 |
 | From EarthScope | 957 (29.6%) |
-| From other data centers | 2,278 (70.4%), 14 centers |
-| Download time | 7 min 43 s with requests in progress; 27 min 24 s including waiting |
-| Longest data center | ORFEUS, 5 min 0 s |
-| Longest single request | INGV, 3 min 29 s for waveforms from 200 stations |
-| Data received | 226 MB |
+| From other data centers | 2,279 (70.4%), 15 centers |
+| Download time | 2 s while data centers were working on requests; 8 s including time spent waiting for other earthquakes |
+| Data center that took longest | AusPass, 1 s |
+| Single request that took longest | AusPass, 1 s for seismograms from 17 stations |
+| Data received | 35 kB |
 
 | Data center | Stations | Share | Requests | Time | Received |
 |---|---:|---:|---:|---:|---:|
-| EarthScope | 957 | 29.6% | 18 | 2 min 15 s | 42 MB |
-| ORFEUS | 556 | 17.2% | 11 | 5 min 0 s | 55 MB |
-| INGV | 427 | 13.2% | 9 | 4 min 40 s | 38 MB |
-| EPOS-France | 324 | 10.0% | 44 | 1 min 6 s | 68 MB |
-| NOA | 141 | 4.4% | 1 | 1 s | 0 kB |
-| KOERI | 135 | 4.2% | 4 | 3 min 2 s | 17 MB |
-| GEOFON | 131 | 4.0% | 6 | 33 s | 3 MB |
-| University of Bergen | 128 | 4.0% | 3 | 4 s | 956 kB |
-| 8 others | 436 | 13.5% | 12 | — | 3 MB |
+| EarthScope | 957 | 29.6% | 0 | — | — |
+| ORFEUS | 556 | 17.2% | 0 | — | — |
+| INGV | 427 | 13.2% | 0 | — | — |
+| EPOS-France | 324 | 10.0% | 0 | — | — |
+| NOA | 141 | 4.4% | 0 | — | — |
+| KOERI | 135 | 4.2% | 0 | — | — |
+| GEOFON | 131 | 4.0% | 0 | — | — |
+| University of Bergen | 128 | 4.0% | 0 | — | — |
+| AusPass | 1 | 0.0% | 2 | 1 s | 35 kB |
+| 7 others | 436 | 13.5% | 0 | — | — |
 
-Stations are counted by the data center that delivered the usable record. Time counts seconds with at least one waveform or response request in progress at that center. Centers are asked at the same time, so their times add to more than the total. Requests, times and data received cover this search only, not the records already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
+Stations are counted by the data center that delivered the usable record. Time is how long each center was working on at least one of our requests. Several centers work at the same time, so their times add up to more than the total. Requests, times and data received are for this download only. They leave out seismograms that were already on disk. [How earthquakes are downloaded](../../../guides/data-acquisition.md)
 
 **The images on this page were made on December 6, 2026, before this download finished.** They use the stations that were available then.
 <!-- end download statistics -->
